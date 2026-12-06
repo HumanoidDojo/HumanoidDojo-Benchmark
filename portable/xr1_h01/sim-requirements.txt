@@ -1,0 +1,17 @@
+absl-py==2.5.1
+etils==1.15.0
+flatbuffers==25.12.19
+fsspec==2026.9.0
+glfw==2.11.0
+mujoco==3.3.1
+numpy==2.2.5
+onnxruntime==1.32.0
+packaging==26.4
+pillow==13.0.0
+protobuf==7.36.2
+PyOpenGL==3.1.10
+PyYAML==6.0.3
+scipy==1.15.3
+typing_extensions==4.16.0
+zipp==4.1.2
+zstandard==0.25.0

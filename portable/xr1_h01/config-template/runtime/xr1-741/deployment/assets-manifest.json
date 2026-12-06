@@ -1,0 +1,759 @@
+{
+  "tasks": {
+    "H01": {
+      "task_id": "H01",
+      "scene": "reference_apartment",
+      "task": {
+        "id": "H01",
+        "domain": "家庭",
+        "difficulty": "低",
+        "category": "pick_and_place",
+        "instruction": "抱起桌面上的纸箱",
+        "objects": [
+          "H_carton",
+          "dining_table"
+        ],
+        "stages": [
+          "双臂抱持",
+          "离开桌面并保持"
+        ],
+        "scenes": [
+          "reference_apartment"
+        ],
+        "constraints": [],
+        "reset": {
+          "H_bottle": {
+            "position": [
+              6.239999641019191,
+              4.849999340920166,
+              0.7599353010079825
+            ],
+            "quaternion": [
+              0.9999999986817965,
+              -4.7316334766612074e-05,
+              1.707406156710586e-05,
+              1.0297994632777797e-05
+            ]
+          }
+        },
+        "joint_reset": {},
+        "source_sha256": "9f1bbda6c1d44688afdcc95ba42f1e8110cb24b1bb94c9f184e1d791c0f945a2",
+        "robot_spawn": {
+          "xy": [
+            6.85,
+            4.35
+          ],
+          "yaw": -3.1415925166035117,
+          "operation_side": "authored front-side approach",
+          "validated": true
+        },
+        "goals": {},
+        "layout": {},
+        "visual_only_bodies": [
+          "H_doll_bed",
+          "H_doll_small",
+          "H_fruit",
+          "H_fruit_banana",
+          "H_fruit_lemon",
+          "H_fruit_pear",
+          "H_frying_pan",
+          "H_soap",
+          "H_toy_bin",
+          "H_trash_lid",
+          "H_trash_pedal",
+          "accent_chair",
+          "balcony_chair_a",
+          "balcony_chair_b",
+          "balcony_door",
+          "entry_door",
+          "fridge_door_0",
+          "fridge_door_1",
+          "kitchen_base_0_door_0",
+          "kitchen_base_0_door_1",
+          "kitchen_sink_door_0",
+          "kitchen_sink_door_1",
+          "laundry_door",
+          "left_bath_sink_door_0",
+          "left_bath_sink_door_1",
+          "left_bathroom_door",
+          "left_bed_pillow_0",
+          "left_bed_pillow_1",
+          "left_bedroom_door",
+          "left_chair",
+          "left_nightstand_a_door_0",
+          "left_nightstand_b_door_0",
+          "left_shower_door",
+          "right_bath_sink_door_0",
+          "right_bath_sink_door_1",
+          "right_bathroom_door",
+          "right_bed_pillow_0",
+          "right_bed_pillow_1",
+          "right_bedroom_door",
+          "right_nightstand_a_door_0",
+          "right_nightstand_b_door_0",
+          "right_shower_door",
+          "right_wardrobe_door_0",
+          "right_wardrobe_door_1",
+          "washer_door_0"
+        ],
+        "visual_only_joint_poses": {},
+        "physics_profile": {
+          "mode": "operation_regions",
+          "factory_background_physics": "not_applicable",
+          "active_props": [
+            "H_bottle",
+            "H_bowl",
+            "H_carton",
+            "H_cup",
+            "dining_chair_0",
+            "dining_chair_1",
+            "dining_chair_2"
+          ],
+          "visual_only_props": [
+            "H_doll_bed",
+            "H_doll_small",
+            "H_fruit",
+            "H_fruit_banana",
+            "H_fruit_lemon",
+            "H_fruit_pear",
+            "H_frying_pan",
+            "H_soap",
+            "H_toy_bin",
+            "H_trash_lid",
+            "H_trash_pedal",
+            "accent_chair",
+            "balcony_chair_a",
+            "balcony_chair_b",
+            "balcony_door",
+            "entry_door",
+            "fridge_door_0",
+            "fridge_door_1",
+            "kitchen_base_0_door_0",
+            "kitchen_base_0_door_1",
+            "kitchen_sink_door_0",
+            "kitchen_sink_door_1",
+            "laundry_door",
+            "left_bath_sink_door_0",
+            "left_bath_sink_door_1",
+            "left_bathroom_door",
+            "left_bed_pillow_0",
+            "left_bed_pillow_1",
+            "left_bedroom_door",
+            "left_chair",
+            "left_nightstand_a_door_0",
+            "left_nightstand_b_door_0",
+            "left_shower_door",
+            "right_bath_sink_door_0",
+            "right_bath_sink_door_1",
+            "right_bathroom_door",
+            "right_bed_pillow_0",
+            "right_bed_pillow_1",
+            "right_bedroom_door",
+            "right_nightstand_a_door_0",
+            "right_nightstand_b_door_0",
+            "right_shower_door",
+            "right_wardrobe_door_0",
+            "right_wardrobe_door_1",
+            "washer_door_0"
+          ],
+          "operation_regions": [
+            {
+              "anchor": "H_bottle",
+              "min_xy": [
+                5.423319144850298,
+                4.033323079942596
+              ],
+              "max_xy": [
+                7.056687891155944,
+                5.666697874237016
+              ]
+            },
+            {
+              "anchor": "H_carton",
+              "min_xy": [
+                5.135318108270632,
+                3.424318108270633
+              ],
+              "max_xy": [
+                7.104681691729367,
+                5.275681691729368
+              ]
+            },
+            {
+              "anchor": "dining_table",
+              "min_xy": [
+                4.470318398270632,
+                1.800318198270632
+              ],
+              "max_xy": [
+                7.169682001729368,
+                5.799681801729368
+              ]
+            },
+            {
+              "anchor": "g1_spatial_spawn_envelope",
+              "min_xy": [
+                6.1499999999999995,
+                3.6499999999999995
+              ],
+              "max_xy": [
+                7.55,
+                5.05
+              ]
+            }
+          ],
+          "support_stations": [
+            "dining_table"
+          ],
+          "region_margin_m": 0.6,
+          "spatial_randomization_envelope_m": 0.17468180172936765,
+          "robot_spawn_radius_m": 0.3,
+          "scope": "All movable mechanisms intersecting source/destination work areas and push corridors; fixed structural collisions retained"
+        }
+      },
+      "model": "@WORKSPACE@/runtime/xr1-741/active/assets/full40/H01/model.mjb",
+      "model_sha256": "59ebac4b73969728eb6014932820c698a8ca7604841e6aaea5491a186ef8b660",
+      "dimensions": {
+        "nq": 99,
+        "nv": 91,
+        "nu": 43,
+        "nbody": 223,
+        "ngeom": 1339
+      },
+      "size": [
+        10.8,
+        12.8,
+        2.75
+      ],
+      "interaction_catalog": {
+        "openable": [
+          {
+            "id": "entry_door",
+            "joint": "entry_door_joint",
+            "kind": "hinge"
+          },
+          {
+            "id": "left_bedroom_door",
+            "joint": "left_bedroom_door_joint",
+            "kind": "hinge"
+          },
+          {
+            "id": "right_bedroom_door",
+            "joint": "right_bedroom_door_joint",
+            "kind": "hinge"
+          },
+          {
+            "id": "left_bathroom_door",
+            "joint": "left_bathroom_door_joint",
+            "kind": "hinge"
+          },
+          {
+            "id": "right_bathroom_door",
+            "joint": "right_bathroom_door_joint",
+            "kind": "hinge"
+          },
+          {
+            "id": "laundry_door",
+            "joint": "laundry_door_joint",
+            "kind": "hinge"
+          },
+          {
+            "id": "balcony_door",
+            "joint": "balcony_door_joint",
+            "kind": "hinge"
+          },
+          {
+            "id": "left_nightstand_a_door_0",
+            "joint": "left_nightstand_a_door_0_joint",
+            "kind": "hinge"
+          },
+          {
+            "id": "left_nightstand_b_door_0",
+            "joint": "left_nightstand_b_door_0_joint",
+            "kind": "hinge"
+          },
+          {
+            "id": "right_nightstand_a_door_0",
+            "joint": "right_nightstand_a_door_0_joint",
+            "kind": "hinge"
+          },
+          {
+            "id": "right_nightstand_b_door_0",
+            "joint": "right_nightstand_b_door_0_joint",
+            "kind": "hinge"
+          },
+          {
+            "id": "right_wardrobe_door_0",
+            "joint": "right_wardrobe_door_0_joint",
+            "kind": "hinge"
+          },
+          {
+            "id": "right_wardrobe_door_1",
+            "joint": "right_wardrobe_door_1_joint",
+            "kind": "hinge"
+          },
+          {
+            "id": "fridge_door_0",
+            "joint": "fridge_door_0_joint",
+            "kind": "hinge"
+          },
+          {
+            "id": "fridge_door_1",
+            "joint": "fridge_door_1_joint",
+            "kind": "hinge"
+          },
+          {
+            "id": "kitchen_sink_door_0",
+            "joint": "kitchen_sink_door_0_joint",
+            "kind": "hinge"
+          },
+          {
+            "id": "kitchen_sink_door_1",
+            "joint": "kitchen_sink_door_1_joint",
+            "kind": "hinge"
+          },
+          {
+            "id": "kitchen_base_0_door_0",
+            "joint": "kitchen_base_0_door_0_joint",
+            "kind": "hinge"
+          },
+          {
+            "id": "kitchen_base_0_door_1",
+            "joint": "kitchen_base_0_door_1_joint",
+            "kind": "hinge"
+          },
+          {
+            "id": "washer_door_0",
+            "joint": "washer_door_0_joint",
+            "handle_site": "washer_door_0_grasp",
+            "range_deg": [
+              0,
+              88
+            ]
+          },
+          {
+            "id": "left_bath_sink_door_0",
+            "joint": "left_bath_sink_door_0_joint",
+            "kind": "hinge"
+          },
+          {
+            "id": "left_bath_sink_door_1",
+            "joint": "left_bath_sink_door_1_joint",
+            "kind": "hinge"
+          },
+          {
+            "id": "left_shower_door",
+            "joint": "left_shower_door_joint",
+            "kind": "slide"
+          },
+          {
+            "id": "right_bath_sink_door_0",
+            "joint": "right_bath_sink_door_0_joint",
+            "kind": "hinge"
+          },
+          {
+            "id": "right_bath_sink_door_1",
+            "joint": "right_bath_sink_door_1_joint",
+            "kind": "hinge"
+          },
+          {
+            "id": "right_shower_door",
+            "joint": "right_shower_door_joint",
+            "kind": "slide"
+          },
+          {
+            "id": "H_trash_lid",
+            "joint": "H_trash_lid_joint",
+            "handle_site": "H_trash_lid_grasp",
+            "range_deg": [
+              0,
+              90
+            ]
+          },
+          {
+            "id": "H_trash_pedal",
+            "joint": "H_trash_pedal_joint",
+            "handle_site": "H_trash_pedal_grasp",
+            "range_deg": [
+              0,
+              15
+            ]
+          }
+        ],
+        "movable": [
+          {
+            "id": "left_bed_pillow_0",
+            "body": "left_bed_pillow_0",
+            "joint": "left_bed_pillow_0_free",
+            "mass_kg": 0.3
+          },
+          {
+            "id": "left_bed_pillow_1",
+            "body": "left_bed_pillow_1",
+            "joint": "left_bed_pillow_1_free",
+            "mass_kg": 0.3
+          },
+          {
+            "id": "left_chair",
+            "body": "left_chair",
+            "joint": "left_chair_free",
+            "mass_kg": 5.9
+          },
+          {
+            "id": "right_bed_pillow_0",
+            "body": "right_bed_pillow_0",
+            "joint": "right_bed_pillow_0_free",
+            "mass_kg": 0.3
+          },
+          {
+            "id": "right_bed_pillow_1",
+            "body": "right_bed_pillow_1",
+            "joint": "right_bed_pillow_1_free",
+            "mass_kg": 0.3
+          },
+          {
+            "id": "accent_chair",
+            "body": "accent_chair",
+            "joint": "accent_chair_free",
+            "mass_kg": 5.9
+          },
+          {
+            "id": "dining_chair_0",
+            "body": "dining_chair_0",
+            "joint": "dining_chair_0_free",
+            "mass_kg": 5.9
+          },
+          {
+            "id": "dining_chair_1",
+            "body": "dining_chair_1",
+            "joint": "dining_chair_1_free",
+            "mass_kg": 5.9
+          },
+          {
+            "id": "dining_chair_2",
+            "body": "dining_chair_2",
+            "joint": "dining_chair_2_free",
+            "mass_kg": 5.9
+          },
+          {
+            "id": "balcony_chair_a",
+            "body": "balcony_chair_a",
+            "joint": "balcony_chair_a_free",
+            "mass_kg": 5.9
+          },
+          {
+            "id": "balcony_chair_b",
+            "body": "balcony_chair_b",
+            "joint": "balcony_chair_b_free",
+            "mass_kg": 5.9
+          },
+          {
+            "id": "H_carton",
+            "body": "H_carton",
+            "mass_kg": 0.8,
+            "grasp_site": "H_carton_grasp",
+            "asset": "H_carton"
+          },
+          {
+            "id": "H_bowl",
+            "body": "H_bowl",
+            "mass_kg": 0.15,
+            "grasp_site": "H_bowl_grasp",
+            "asset": "H_bowl"
+          },
+          {
+            "id": "H_cup",
+            "body": "H_cup",
+            "mass_kg": 0.1,
+            "grasp_site": "H_cup_grasp",
+            "asset": "H_cup"
+          },
+          {
+            "id": "H_bottle",
+            "body": "H_bottle",
+            "mass_kg": 0.52,
+            "grasp_site": "H_bottle_grasp",
+            "asset": "beverage_bottle_500ml"
+          },
+          {
+            "id": "H_soap",
+            "body": "H_soap",
+            "mass_kg": 0.5,
+            "grasp_site": "H_soap_grasp",
+            "asset": "H_soap"
+          },
+          {
+            "id": "H_doll_bed",
+            "body": "H_doll_bed",
+            "mass_kg": 0.0728,
+            "grasp_site": "H_doll_bed_grasp",
+            "asset": "H_doll_bed"
+          },
+          {
+            "id": "H_toy_bin",
+            "body": "H_toy_bin",
+            "mass_kg": 0.4,
+            "grasp_site": "H_toy_bin_grasp",
+            "asset": "H_toy_bin"
+          },
+          {
+            "id": "H_fruit",
+            "body": "H_fruit",
+            "mass_kg": 0.17,
+            "grasp_site": "H_fruit_grasp",
+            "asset": "ambientCG_3DApple002"
+          },
+          {
+            "id": "H_fruit_pear",
+            "body": "H_fruit_pear",
+            "mass_kg": 0.18,
+            "grasp_site": "H_fruit_pear_grasp",
+            "asset": "ambientCG_3DPear004"
+          },
+          {
+            "id": "H_fruit_lemon",
+            "body": "H_fruit_lemon",
+            "mass_kg": 0.11,
+            "grasp_site": "H_fruit_lemon_grasp",
+            "asset": "ambientCG_3DLemon001"
+          },
+          {
+            "id": "H_fruit_banana",
+            "body": "H_fruit_banana",
+            "mass_kg": 0.13,
+            "grasp_site": "H_fruit_banana_grasp",
+            "asset": "refined_fruit_banana"
+          },
+          {
+            "id": "H_frying_pan",
+            "body": "H_frying_pan",
+            "mass_kg": 0.75,
+            "grasp_site": "H_frying_pan_grasp",
+            "asset": "open_nonstick_frying_pan"
+          },
+          {
+            "id": "H_doll_small",
+            "body": "H_doll_small",
+            "mass_kg": 0.0728,
+            "grasp_site": "H_doll_small_grasp",
+            "asset": "H_doll_small"
+          }
+        ],
+        "fixed_decor_is_not_task_stock": true
+      },
+      "baseline_qpos": [
+        4.9000001,
+        2.9300001,
+        -2.1296776e-06,
+        0.707106901185372,
+        -1.2848320203241179e-06,
+        -1.2848311203241036e-06,
+        0.7071066611853681,
+        4.9000001,
+        3.8,
+        -2.1296776e-06,
+        0.707106901185372,
+        -1.2848320203241179e-06,
+        -1.2848311203241036e-06,
+        0.7071066611853681,
+        4.9000001,
+        4.6700001,
+        -2.1296776e-06,
+        0.707106901185372,
+        -1.2848320203241179e-06,
+        -1.2848311203241036e-06,
+        0.7071066611853681,
+        6.173623751096673,
+        4.384354501469018,
+        0.75998294,
+        0.9995990168698823,
+        1.7360352294276738e-17,
+        4.768623092847764e-19,
+        0.028316169810990822,
+        6.1999998,
+        3.02,
+        0.75999933,
+        1.0,
+        3.8835597e-12,
+        -2.2436675e-12,
+        -1.4519098e-19,
+        6.2399988,
+        3.6500001,
+        0.75999933,
+        0.9999999999761773,
+        -3.221578599923253e-16,
+        6.902575899835562e-06,
+        1.3831536999670494e-18,
+        6.239999641019191,
+        4.849999340920166,
+        0.7599353010079825,
+        0.9999999986817965,
+        -4.7316334766612074e-05,
+        1.707406156710586e-05,
+        1.0297994632777797e-05,
+        6.674487290813528,
+        4.5360156441671124,
+        0.7599974887960349,
+        0.03962857406700541,
+        0.0,
+        0.0,
+        -0.9992144795375094,
+        -0.312,
+        0.0,
+        0.0,
+        0.669,
+        -0.363,
+        0.0,
+        -0.312,
+        0.0,
+        0.0,
+        0.669,
+        -0.363,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.2,
+        0.2,
+        0.0,
+        0.6,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.8,
+        1.2,
+        -0.45,
+        -0.6,
+        -0.45,
+        -0.6,
+        0.2,
+        -0.2,
+        0.0,
+        0.6,
+        0.0,
+        0.0,
+        0.0,
+        -0.0,
+        -0.8,
+        -1.2,
+        0.45,
+        0.6,
+        0.45,
+        0.6
+      ],
+      "baseline_qvel": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "prompt": "Pick up the cardboard box from the table.",
+      "camera_id": 0,
+      "cases": [
+        {
+          "path": "@WORKSPACE@/runtime/xr1-741/active/assets/full40/H01/initial-00.npz",
+          "sha256": "f7a233822d42e20c6ece885449c56238e730a909709a9edefb6d8160c5c6912a",
+          "manifest": "@WORKSPACE@/runtime/xr1-741/active/assets/full40/H01/initial-00.json",
+          "case_id": "reference_apartment-H01-000000-1644082919423472343",
+          "episode_seed": 1644082919423472343
+        },
+        {
+          "path": "@WORKSPACE@/runtime/xr1-741/active/assets/full40/H01/initial-01.npz",
+          "sha256": "bef2b0f7015a945f01eeec9580c0fda830dcd31398464f291055d3b6b83949a9",
+          "manifest": "@WORKSPACE@/runtime/xr1-741/active/assets/full40/H01/initial-01.json",
+          "case_id": "reference_apartment-H01-000001-6088284593327200504",
+          "episode_seed": 6088284593327200504
+        }
+      ],
+      "initialization": "20 frozen native spatial randomizations; not claimed to be training frame0"
+    }
+  }
+}

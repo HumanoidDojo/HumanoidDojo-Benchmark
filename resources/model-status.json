@@ -82,7 +82,16 @@
         "validation/runtime/xr1-prior-training.json",
         "validation/runtime/xr1-prior-reload.json",
         "validation/runtime/psi0-xr1-summary.json"
-      ]
+      ],
+      "closed_loop_example": {
+        "status": "passed",
+        "task": "H01",
+        "initial_state": "01",
+        "checkpoint_step": 40000,
+        "guide": "portable/xr1_h01/README.md",
+        "evidence": "portable/xr1_h01/validation.json",
+        "scope": "one frozen case, not aggregate benchmark success rate"
+      }
     },
     {
       "model": "XiaomiXR1",

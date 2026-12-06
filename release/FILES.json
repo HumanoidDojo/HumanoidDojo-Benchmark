@@ -1,6 +1,6 @@
 {
-  "candidate_id": "HumanoidDojo-runtime-rc7-20261206",
-  "algorithm": "sha256",
+  "candidate_id": "HumanoidDojo-xr1-h01-741-v1",
+  "scope": "local technical review candidate; not a publication decision",
   "files": [
     {
       "path": ".gitattributes",
@@ -34,13 +34,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 3256,
-      "sha256": "da4c2ef75421bc80a5e1379ec7fbd226898da7d70ced185df9a5c1ae142f4cca"
+      "bytes": 4025,
+      "sha256": "3c1012aff7c47374a84f56381cfac713f8e515c9dd6dd05884ca58a46dd88d3d"
     },
     {
       "path": "THIRD_PARTY.md",
-      "bytes": 6032,
-      "sha256": "b86851344c06042dbe1a24f8ddaa9d1889f3f90603db1952eb4bbd9c1961ccd2"
+      "bytes": 6490,
+      "sha256": "cd60bf106dba0d57cbe418e15ca4f5b26f08094983e74197a9a221d803465255"
     },
     {
       "path": "benchmark/README.md",
@@ -7824,8 +7824,8 @@
     },
     {
       "path": "docs/CURRENT-SCOPE.md",
-      "bytes": 1566,
-      "sha256": "024e68f90e46b66f94b4dd22048a0fa506a68eab9c90d8dbf4a51f6e30333e4a"
+      "bytes": 2074,
+      "sha256": "39256210f3b77d1da505bd599f2dd04305f358d5a11cce1b26f67e660a12d577"
     },
     {
       "path": "docs/INSTALL.md",
@@ -7844,8 +7844,8 @@
     },
     {
       "path": "docs/MANUAL-PUBLICATION.md",
-      "bytes": 1550,
-      "sha256": "218c9109dbdfa5acb6b2bb83e15d98d9986bfd2e1065c3de9ebea36cff715867"
+      "bytes": 2115,
+      "sha256": "37e69a7e3ed7df844be611e49a6cc674cf61d686f4c6b30de335db73fbba43af"
     },
     {
       "path": "docs/MANUAL-PUBLISH.md",
@@ -8119,8 +8119,8 @@
     },
     {
       "path": "policies/XR1/README.md",
-      "bytes": 1483,
-      "sha256": "6ab69390415945c4f3f37d4136a406397cfd4437103323185901bf44626728cf"
+      "bytes": 1748,
+      "sha256": "72a4804082ce0a8e63c7095063805f9128532f96e67b829c904d19fd56ab3de5"
     },
     {
       "path": "policies/XR1/environment-record.json",
@@ -13883,6 +13883,3116 @@
       "sha256": "3fdeb591fcaeda20386813c5b4a41a46e87aa4ad5ba40401b726ec1123650f0e"
     },
     {
+      "path": "portable/xr1_h01/.dockerignore",
+      "bytes": 84,
+      "sha256": "9e183c2912912b6140b432fb16db6a10a505d59052f578a53ea303604a7e91d5"
+    },
+    {
+      "path": "portable/xr1_h01/Dockerfile.policy",
+      "bytes": 599,
+      "sha256": "07deb027379aea86cb4aa051fdddcbe839954359044678b56cc4b881cf4070be"
+    },
+    {
+      "path": "portable/xr1_h01/Dockerfile.sim",
+      "bytes": 380,
+      "sha256": "95f9ee91d35168775851562c0b96809e66e877777e916aa72d479e135654e800"
+    },
+    {
+      "path": "portable/xr1_h01/README.md",
+      "bytes": 6858,
+      "sha256": "15d8e9aa60140ddeba57c07c8d4bba36ccb6f7180cba13ed12bd0cd2f5fb41c9"
+    },
+    {
+      "path": "portable/xr1_h01/config-template/runtime/xr1-741/active/figure_dojo/_fixed_render/scene_profiles/reference_apartment.json",
+      "bytes": 1679,
+      "sha256": "c94116379505e16090fc47bad1a8bd0d209cac03c6cd037fc56f16704c77875f"
+    },
+    {
+      "path": "portable/xr1_h01/config-template/runtime/xr1-741/deployment/assets-manifest.json",
+      "bytes": 19786,
+      "sha256": "32e1e462dcdca516d6817c1c2111ad2ea8fc3ac2773911be114ae7148d1d19e3"
+    },
+    {
+      "path": "portable/xr1_h01/config-template/runtime/xr1-741/deployment/checkpoint.json",
+      "bytes": 5780,
+      "sha256": "d789b79ffa8ad532db1b87ec51419ba16a4a27f4b4a704ce7fbe14b1affa16a7"
+    },
+    {
+      "path": "portable/xr1_h01/config-template/runtime/xr1-741/deployment/config.json",
+      "bytes": 22291,
+      "sha256": "f0a8d536485e2c4ec282817701713f328a6f2c72163d9e67912a247482acfb30"
+    },
+    {
+      "path": "portable/xr1_h01/fetch.py",
+      "bytes": 2702,
+      "sha256": "f8b8d90b09c5767268775b2ae37b3efcba7e2055c9db50a4ca99fe3b733dcd36"
+    },
+    {
+      "path": "portable/xr1_h01/install.py",
+      "bytes": 4037,
+      "sha256": "d236e28bf677ee1f33008f727d1b767defa2303ecd1ebd79f7f8d0231e40bc0e"
+    },
+    {
+      "path": "portable/xr1_h01/policy-requirements.txt",
+      "bytes": 2511,
+      "sha256": "c67162dac8fd60b680361d249f6323da8985e02ea31b81366c20472d274d8d0e"
+    },
+    {
+      "path": "portable/xr1_h01/release.json",
+      "bytes": 2392,
+      "sha256": "accfb87c12885b453a0dc926809869ab9d5ce8b23c5fa66fa5e5a30d7523afae"
+    },
+    {
+      "path": "portable/xr1_h01/run.py",
+      "bytes": 6883,
+      "sha256": "7cc21d97db8ede3593fe3518db6a79161972383c4be6116a71c9a1d9847153fa"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/humanoidbench/humanoidbench/__init__.py",
+      "bytes": 253,
+      "sha256": "e33a4c674ffef892a058c3b9ec8d01166491bbb3c8caa3e63e51564e49274ff9"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/humanoidbench/humanoidbench/__main__.py",
+      "bytes": 47,
+      "sha256": "79ee6f134c5c5193377cf9b189cbdcc3e2095e49ba9cec310114441c15a917c4"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/humanoidbench/humanoidbench/cli.py",
+      "bytes": 5843,
+      "sha256": "cdf701635cb9cb2df3f91ab15d64406009ff04e238126aff348cafc4c87e2d0a"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/humanoidbench/humanoidbench/controllers/__init__.py",
+      "bytes": 46,
+      "sha256": "82637d1bc7585b1ae6baf2ce819566e77729e79f530bd345a527a689e75b6d6d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/humanoidbench/humanoidbench/controllers/groot_wbc.py",
+      "bytes": 3772,
+      "sha256": "d3e0a5821650120d9403d038b5d50a749dd0ed5640adba48a5a2f0921db6d16d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/humanoidbench/humanoidbench/deformable.py",
+      "bytes": 1864,
+      "sha256": "b9c80eaa2efde3b08d675c728f05e272e4286231af66f64e6c398965357ce7ed"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/humanoidbench/humanoidbench/dual_engine.py",
+      "bytes": 5555,
+      "sha256": "4a15a26d1467ad6260ab89fff4354abff76cbaa5112b581e79a140c66de07046"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/humanoidbench/humanoidbench/env.py",
+      "bytes": 6128,
+      "sha256": "2b3ca23b9af47c4787b2b526fe393fdd57e024fa268e5bfee3718d66438db65a"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/humanoidbench/humanoidbench/execution/__init__.py",
+      "bytes": 77,
+      "sha256": "85e196ae197309de788303e1a9d8f0947dcd30221dd6517e6649b13bcea31f29"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/humanoidbench/humanoidbench/execution/camera.py",
+      "bytes": 4314,
+      "sha256": "1d93294031f3c0b1cf1280b58f1c33145695b9553388fc24bfcb973e257c5566"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/humanoidbench/humanoidbench/execution/controller.py",
+      "bytes": 15187,
+      "sha256": "17c950336f60843c35383ec253fadd60cd65089d9226c452eb12c6a45ce32b6c"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/humanoidbench/humanoidbench/execution/evaluator.py",
+      "bytes": 6771,
+      "sha256": "ee4602f056c147eec833bfc766218a6ec03950b4afefb50f4a814b14dd187400"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/humanoidbench/humanoidbench/execution/geometry.py",
+      "bytes": 5989,
+      "sha256": "c829921d23952b41ab8a75c899ed7b6614167f6b87a8fd41b851def980d3efc8"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/humanoidbench/humanoidbench/execution/plans.py",
+      "bytes": 3550,
+      "sha256": "d18f13612494826baf0c45ee2c1ad7e43f0229f7579a0f1d2c3a6a6492f65012"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/humanoidbench/humanoidbench/ground_support.py",
+      "bytes": 2249,
+      "sha256": "89f7ce269bcbdb7c39b207ef90a2fe0309ac729d8eb0f82914e588456088275d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/humanoidbench/humanoidbench/hud.py",
+      "bytes": 3020,
+      "sha256": "83678df3ef347e98b3bfe31ab75f3155ab115ad821eda449dc64a62a4183a656"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/humanoidbench/humanoidbench/interaction.py",
+      "bytes": 3301,
+      "sha256": "1b290f9dba98b704f0f372579a868059c53586cf17ccd52c49f7babd25ddaace"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/humanoidbench/humanoidbench/layout.py",
+      "bytes": 10494,
+      "sha256": "e03854dae08114a8f661c116d199fe8e5dd4debb1e707080a37c0ae67234d3cb"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/humanoidbench/humanoidbench/layout_preview.py",
+      "bytes": 2210,
+      "sha256": "9062aef2f3e002d50a16087abf99a900bbc5b22baa0ab5fe878c5c513312f4d8"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/humanoidbench/humanoidbench/live_reload.py",
+      "bytes": 1808,
+      "sha256": "647e08c618fd613ef21ea6ea8ec60dfa58237d9e5842551b5fc1c972394e049b"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/humanoidbench/humanoidbench/magnetic_board.py",
+      "bytes": 4294,
+      "sha256": "977011602769943bd00e4fac514e0cbc3748d96b2e36abf51bfd022ebda81dfc"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/humanoidbench/humanoidbench/mouse_view.py",
+      "bytes": 12350,
+      "sha256": "f9965fb92238f327a95dca72452c39dd0f10c87ea4c6517be0d6040918bbc27f"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/humanoidbench/humanoidbench/plush_volume.py",
+      "bytes": 2553,
+      "sha256": "b84ffda8acf97e0198a3d5e1fc03f1aff74a1c4bfd24547172c48ec4785f3e9a"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/humanoidbench/humanoidbench/tasks.py",
+      "bytes": 1700,
+      "sha256": "d0e0d0b4b81df25c7e159a9e1b1ab3b98277bd42099ae7eebd2fd3a35668a9c9"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/humanoidbench/humanoidbench/validation.py",
+      "bytes": 2430,
+      "sha256": "6398c12dd379f0a3fdcd03cdd09975b1843cecdb7343d405534f696b1da31d91"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/humanoidbench/humanoidbench/whiteboard.py",
+      "bytes": 1562,
+      "sha256": "3f701d6f73f6bce0106a403c452d0e605d74f9ceac05ef0af5501ab918077c82"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_a05_benchmark.py",
+      "bytes": 16566,
+      "sha256": "a0eede3e57efa3a2a79f21a78715c00f82a27102eff1b60d6a0982e8397556cc"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_a05_measurements.py",
+      "bytes": 16716,
+      "sha256": "cd4ee0afc060d9ed1f30e4ab778d8e4f2b8fd73d6757607c41d0bc0475911c4a"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_a05_quality.py",
+      "bytes": 4427,
+      "sha256": "c2fb56fba7adb5bfafb18afd570bd1e3c1b4645015a4d9c079eee88e5df191c1"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_benchmark_results.py",
+      "bytes": 9069,
+      "sha256": "6b9f5b05b539901038849f6b64fc004282a7c36120929d5bb0941e8526fc2cb9"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_camera_client.py",
+      "bytes": 10082,
+      "sha256": "27c54db8c6a55286b59110280ecbe23b7caff47ad3073c857016a93396ca35f4"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_camera_preview.py",
+      "bytes": 12859,
+      "sha256": "fe38b61051c8965d6ad36c793e52de5cb7f29421045e089583a1ffe8b5d86549"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_capture_quality.py",
+      "bytes": 1723,
+      "sha256": "651f9a694713324a18e31cd6ec67606c317aad66d35a7dd45c291c4c5cfbe967"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_capture_stream.py",
+      "bytes": 13401,
+      "sha256": "d047bdb5639a761001012dfb6e0cf402f428e4cc8094e90baf2dad1e61b33bc8"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_checkpoint_benchmark.py",
+      "bytes": 17533,
+      "sha256": "855d30e61a4adb75f073f2dcd47d26cf7f9fbf5044d29ca4867c6781cbfcebda"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_closeup_view.py",
+      "bytes": 14784,
+      "sha256": "975ae9351d13b13e2883247f930b2a341bfe5d4a27fee344b745a8c0924f2212"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_collect_pico_logs.py",
+      "bytes": 5352,
+      "sha256": "1aeb0d54c764818dbf2585e532e9af19ddeb80299e7edc8594abed97dc601221"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_collection_status.py",
+      "bytes": 10982,
+      "sha256": "aaab38696fe063ac5e0d2f444ecaf3d925d8b98c33fb1a7191f7f16e7550fcb9"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_dataset_efficiency.py",
+      "bytes": 6008,
+      "sha256": "4064556c82e8b3057ed99cba585556b79dc5a94b03ec24426e7f8ab40c73e02e"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_dataset_reference.py",
+      "bytes": 17249,
+      "sha256": "5793a10ccb9ac6745278e376d928616110576a251e7d3946513ac7ea6d7660ec"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_dataset_subset_metadata.py",
+      "bytes": 19270,
+      "sha256": "9b4929c38886ecf3e0a0ed7acc810c838657244a4c39b2b63ad6750a8749ee87"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_deferred_autorender.py",
+      "bytes": 11631,
+      "sha256": "c8709169b88b80de35b9134e0fd27ec8dc2dfe4e4354e6dcf31d4e6466d3483e"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_deferred_dataset.py",
+      "bytes": 27310,
+      "sha256": "933c87cbd8c9be1dd6e2758c493d051d6420c14b722c1193f7557b92b312bf49"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_deferred_episode.py",
+      "bytes": 20673,
+      "sha256": "acf5bfda85d491c3aaa334e8f23d165fadd30922df5a8e5544ab0c1f71c2b50e"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_deferred_episode_capture.py",
+      "bytes": 13337,
+      "sha256": "ca4166d7a8d54594d267e2e49b1747e08ea8f8f55079fb091bc59564c6ab3394"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_dex3_demo.py",
+      "bytes": 24854,
+      "sha256": "ef7be76b07e9a18b51ded3e20ac6dede20407acec6613e9e8348d938964447f6"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_dex3_tactile_dds.py",
+      "bytes": 2657,
+      "sha256": "2934109a8cafedda7f4fd110a6fb3773d88554b0db37dc0b1d331d587ec31f7e"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_filter_discarded.py",
+      "bytes": 16880,
+      "sha256": "829e3d990dc313b823ed2cc9bd2e7e2089b0db977f587d7cdb49aa15ac0dafd6"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_humanoidbench_bridge.py",
+      "bytes": 14284,
+      "sha256": "6a31fa913b84592097c42d3ec754340171a1cb79e5096c496ef414b8bdb895dc"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_humanoidbench_camera_mounts.py",
+      "bytes": 13225,
+      "sha256": "a0ec2b214947d29b97e2e37de79ff870c0d383f6f8c59026f07d3853fb18543d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_humanoidbench_cameras.py",
+      "bytes": 3587,
+      "sha256": "852e21d2d811ae2b99ab094f14152b9a3ccac8c7046ca735ea9de0e1aec6a23f"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_humanoidbench_display.py",
+      "bytes": 11497,
+      "sha256": "fef2bb0618d89bb3c01ad3ac99b82df623bc5a37a4df1c7cef016f8029a6bcf7"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_humanoidbench_eval.py",
+      "bytes": 27127,
+      "sha256": "2f24c3c7d6640291d4f0f6eb4d8558a4ec3994bcdf0fe7097dfa29d56279e337"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_humanoidbench_factory_cart.py",
+      "bytes": 4622,
+      "sha256": "c384290151404f32be17abdd3534f3334def3974d42a81d795579cea3aaf6101"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_humanoidbench_grasp_assist.py",
+      "bytes": 7726,
+      "sha256": "1f0051b46b3148c583de8393512e53aa602589e7c5d0a05930ff128765441b2e"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_humanoidbench_isaac.py",
+      "bytes": 29309,
+      "sha256": "1c48437f24e8398d1fa1bea9f4f22a7d4b69b1fe40c7661da65f40dd80ae3a79"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_humanoidbench_mujoco_cameras.py",
+      "bytes": 5768,
+      "sha256": "39f55c691aa1c23d06270f5e9949d34275fc22c1c7182c16f02721815ec052d3"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_humanoidbench_perf.py",
+      "bytes": 3731,
+      "sha256": "bbd3d6d14f8b6af066d25005a3f24e0d87de440a0dacfa4dd7f6466ec36d17b3"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_humanoidbench_regions.py",
+      "bytes": 6533,
+      "sha256": "ece8405a9134e84a9d5c7dabda5fe9c964a890b5ee7086a16d005b88891db378"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_humanoidbench_stream.py",
+      "bytes": 12214,
+      "sha256": "57f0ddc139062a9ecf7a7884dfa39242272a2b455139376f8a3bedd8eef48444"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_humanoidbench_tasks.py",
+      "bytes": 15249,
+      "sha256": "8d31bdd0075a5497a323c40a4093350c29fbbe032afc30e813189dc0092dbb97"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_humanoidbench_teleop.py",
+      "bytes": 54486,
+      "sha256": "aabf91fd4abd1a7db5383b902b4222fe55164c69744f97babb56d18d8bfcb957"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_humanoidbench_viewer.py",
+      "bytes": 10942,
+      "sha256": "26a256704be537eb0c19d6ac24177f8dc9088824cf1bf47bf4cf471deef6b714"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_humanoidbench_visibility.py",
+      "bytes": 2432,
+      "sha256": "ce0f3975d129ffecf00a812bcbc365882bd25b81aa9bd566fecb9bbbd51aae08"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_latency_annotations.py",
+      "bytes": 8878,
+      "sha256": "d2aca90f404c3f836ec3fc95236d2e55f8c0b9525d1e8991454a67d6079deb37"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_local_render.py",
+      "bytes": 12944,
+      "sha256": "85f323524bb67fcaf1c7f8480be5e8e63ab5d013f9c2b70bf7c856ff271b9ecf"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_local_render_compare.py",
+      "bytes": 20858,
+      "sha256": "37354e571c84920857aee21626ea6f3a77b8db6e1ca5e36e91ca5bdb2c7ce5f6"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_local_render_parallel.py",
+      "bytes": 26248,
+      "sha256": "5d7dba432a703095b408eba31029539a2b410137a1baa4ad57dc9988be69d658"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_motion_quality.py",
+      "bytes": 85712,
+      "sha256": "1a8c307957ddef86c0eeb010ccd1bbb8f615a71ee007693d42a650d06c45f8dc"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_motion_quality_dataset.py",
+      "bytes": 13053,
+      "sha256": "16c1e0a6473cadc7264dac4bc58f06f77f575923c4945ac673786cc645c3e10a"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_motion_quality_io.py",
+      "bytes": 6367,
+      "sha256": "61e232c7b2bb449c087e9c7fc9ebe8791c84775a9b68a13e146fa6127a975632"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_motion_quality_observer.py",
+      "bytes": 37957,
+      "sha256": "471606c7513c70a6df77487b683433ce3a5d7e3a53f2dd307f0e35f777051ff8"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_pico_pitch.py",
+      "bytes": 1442,
+      "sha256": "9af6dff9a9a8eaf42b058c17c66683db838b5b1f81e84fd1988a0f5d2f73c70d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_pico_scene_reset.py",
+      "bytes": 2167,
+      "sha256": "f6ceff7cedc46f3463dd9bb6f47b06ab8ed43d576eb0214dd601b048a8732ddb"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_pico_tracking_guard.py",
+      "bytes": 8728,
+      "sha256": "fe7b9003629c4bfd034afbe3daf0004ad8f0a33d4d130a6afa5c1f912649003a"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_policy_api.py",
+      "bytes": 6625,
+      "sha256": "add02339b137e29a311c16a2fdd5d856c28c68236aeef3b482953daa3dea4393"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_policy_camera_view.py",
+      "bytes": 5115,
+      "sha256": "6604e401e6b35a734a9a2fc13aead6c6173741c00f3852b4b5f9677754ebe148"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_policy_checkpoint_identity.py",
+      "bytes": 3627,
+      "sha256": "8e60351202cdbd0923af2014167efa4a7f7fad3c44bad4ea2ceaf65b07888b9c"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_policy_rtc.py",
+      "bytes": 9591,
+      "sha256": "cc31f052b7f8ccbb5a7138cae72b54279816fecdaa0cda43f7e00ccbbe7cf2a4"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_policy_stream.py",
+      "bytes": 14188,
+      "sha256": "aeafef97c05278592da9f1f62fc0193e2c0482ddeeeafb830cfe6ae15ab010ac"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_pose_alignment.py",
+      "bytes": 7109,
+      "sha256": "aa9660e761c50f504b6d05fb0abb0fd3a96d542e1007556917711b14846d6f36"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_pose_trace.py",
+      "bytes": 9144,
+      "sha256": "ee505ea62a2402336f657e140f5beca1c39d203f37d730c6d6561cfa77db8dea"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_recoverable_deviations.py",
+      "bytes": 22411,
+      "sha256": "1564569aa5c3292a52861b1f004988f434c559e7267db9cb079737faa18b1721"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_render_paths.py",
+      "bytes": 12881,
+      "sha256": "aee72d915c06c6ab254198039120b39702b14e77fdf72dab1815b983c791d2f9"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_scene_appearance.py",
+      "bytes": 7096,
+      "sha256": "b28084cdf29cbf67a15391e4cd8958da88cd19b6a8168d55004ffdb5f665b403"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_scene_appearance_mjcf.py",
+      "bytes": 4115,
+      "sha256": "9d8fa6b7d47464658c332f7cf3bb5c95d567f3c9dc1b99faa63256887ef54fc7"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_scene_appearance_usd.py",
+      "bytes": 10608,
+      "sha256": "7ac098675d879e29a538aeda589f6cac80a2d463a5e401adc61ef70184edc2df"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_scene_appearance_uv.py",
+      "bytes": 1395,
+      "sha256": "5047c9fa9d20ec2c783509f282d4bd4ba3c38e567c13e6f9f22028d4af83764d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_scene_appearance_uv_usd.py",
+      "bytes": 5120,
+      "sha256": "6284f84567e9d667778e560a39232b43c3c33f4e5d85e9b71fe5468842e50c88"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_scene_recording.py",
+      "bytes": 15327,
+      "sha256": "d36b93274bb3c4a56b9a93052817e1e6decd12627d3f27989d2fcdb7eff16e7a"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_scoring_copy.py",
+      "bytes": 999,
+      "sha256": "e266a4cfce967c8c2c6a90e8e732eb8c11beeba3f18dd96ea6f80f552c078858"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_scoring_observer.py",
+      "bytes": 89313,
+      "sha256": "5fdc844fb578600d806bb6c78f18eb0cf53e128dff709a6febc1f9b0dbc9b8cf"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_scoring_panel.py",
+      "bytes": 23271,
+      "sha256": "2876877bb55e8d02f60a47c395201757a6e69e2f3e6b349527464a4fff588daf"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_scoring_runtime.py",
+      "bytes": 29183,
+      "sha256": "7c8e15034b1271be9c2ed3ca10424a66982b8cf6028c0d5e970327213d131adb"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_smoke_test.py",
+      "bytes": 5632,
+      "sha256": "4ce50c9956c50f6fcd135bbe03f7a9aa511ab617304d457faf0b756e32506420"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_sonic_data_exporter.py",
+      "bytes": 52641,
+      "sha256": "5400c8a68f5ffc8fc68ebfc6a715802a8924f4786393542e802792b6cf5cd705"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_sonic_dds_worker.py",
+      "bytes": 3798,
+      "sha256": "2e2b396040f3a2ac7e95aef8421c9502a1f8c77dd8b255c071a5f60ca3d0c25c"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_sonic_demo.py",
+      "bytes": 69431,
+      "sha256": "86cce90978d0c5c0cd905b055856b8a9e31e0ec95e4764ff1794447041e981bf"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_sonic_instances.py",
+      "bytes": 9249,
+      "sha256": "e583ac873da779402d7abcc2d5962dbe1563a2f39aad1985e06ea9814fbf9b1c"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_sonic_pico.py",
+      "bytes": 9373,
+      "sha256": "e7547290ce050d27bfce82138d6de6b691b39372c5378768a7fdea1f14288f63"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_sonic_policy_runner.py",
+      "bytes": 9779,
+      "sha256": "b297bddc76e6a0528125b4cf4f4805cfae6e7731e2592611e8dfd655b8d6204d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_spatial_case_io.py",
+      "bytes": 3344,
+      "sha256": "66ed898e3b94fbe139fe6d6111ecdc53935c35a3ecbdfb3ea18fbc52a4a90623"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_spatial_randomization.py",
+      "bytes": 26734,
+      "sha256": "0a204cdf04260913163ee856a39d4cc5766af1b48c5c4bbfc5268ada7fb16187"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_tactile.py",
+      "bytes": 19729,
+      "sha256": "2906c94dee922c22efbca193b9a46460b02c1f260e26d0dc22b4ddb836e5e041"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_tactile_view.py",
+      "bytes": 8258,
+      "sha256": "36a024c76f8d1f680aa4ea0d4f4637ebe97bdb36f736f51530de7d00a3b335f7"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_task_scoring.py",
+      "bytes": 41247,
+      "sha256": "0f0647fd710bbca0e5954e40cdc71fc3c522c9b682189dd12cdb1d2beb5acd92"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_taxel_layout.py",
+      "bytes": 3822,
+      "sha256": "c9701e4be2a51d95bb5140180aa0d875b0c818b9329f72a3621bf713e9e3dd7f"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_teleop_monitor.py",
+      "bytes": 4170,
+      "sha256": "eacac7b6c4cd9b7915500033e04c96ea1ac2611145b3f9830a017b7f13e53b15"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_viewer.py",
+      "bytes": 12370,
+      "sha256": "9aa2156369721a2ac67c5d7ebabf2b08d9f9353d5a63a768e263eedb5e9be3ad"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/native/robocasa-tools/g1_wrist_camera_mounts.py",
+      "bytes": 14077,
+      "sha256": "c2e48eb4da8ef5592b5a63f1f82ef2582734ebacd2a9f9cccd4cbce4c6ae9fec"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/sonic/LICENSE",
+      "bytes": 8886,
+      "sha256": "24ab66be50d1aca4fc5e029ef76ce4ceaac6557ea21665caf4b140695a76ffee"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/sonic/native_controller_reference/gear_sonic/scripts/pico_manager_thread_server.py",
+      "bytes": 88295,
+      "sha256": "049a81bc0d52a66599420336087937168ff8beea487c881271969353196ce1a2"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/sonic/native_controller_reference/gear_sonic/utils/mujoco_sim/unitree_sdk2py_bridge.py",
+      "bytes": 16855,
+      "sha256": "9873d67aa6b9dcbe2ceba2c9d0a8810ba0e303fbd3fc3a6bcfde24fb111ab3a3"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/sonic/native_controller_reference/gear_sonic/utils/teleop/vis/vr3pt_pose_visualizer.py",
+      "bytes": 76939,
+      "sha256": "f223df8e7e1863e37a423aa80619e0ea42a67f1569df9c1d6e2487af08c4d3a6"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/tools/sonic_policy_backend.py",
+      "bytes": 25055,
+      "sha256": "84ee6b4070f50fa76cb866f999624ab9d54d1b3f8945a7a9d9bf5d2c110e6ece"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/offline_eval_20261202/native_batch/action_tools.py",
+      "bytes": 1458,
+      "sha256": "6fdfa4c57efff701450465b84756d6981027e01369b67103cb4c3231edd90b6a"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/offline_eval_20261202/native_batch/isaac_bridge.py",
+      "bytes": 5494,
+      "sha256": "170bd893878cef464da7b6874eca79e5dc251e56b762783e520f364b4c6875b6"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/offline_eval_20261202/native_batch/isaac_transport.py",
+      "bytes": 977,
+      "sha256": "60a50df75ca9b5b7c30e3a1919910a277bc60d1042c6871a3ffe02588899b872"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/offline_eval_20261202/native_batch/render_server.py",
+      "bytes": 17169,
+      "sha256": "56f7ecf7eb504f0e98cc0865776fae427d1e06bae96900c132edc9a51375d7dd"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/offline_eval_20261202/native_batch/shared_renderer.py",
+      "bytes": 2168,
+      "sha256": "b8a7a532127f8d77e6945ce2430127b058a23291a52ccf95abe70561ecf90a40"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/camera_profile.py",
+      "bytes": 874,
+      "sha256": "8d16faff7ca8b03478e0f1db59135523bf6b46e7595b23133809e3df0db35bfb"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/collect_trial.before-formal-export.py",
+      "bytes": 11271,
+      "sha256": "98613d32f7460afc3bc8afb39b5d22d8e8ee95d41a2056ad53ce51d6364ff263"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/collect_trial.py",
+      "bytes": 12927,
+      "sha256": "4eca67cf661639bdb0fe5eed053d0dade0439afb588f002ef239540a1b65a467"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/compact_recorder.py",
+      "bytes": 1934,
+      "sha256": "11c662a5cfeac38fbe308bf6e3688a8e1071f7bee537f880217ddf9ca1681253"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/device_policy.py",
+      "bytes": 4649,
+      "sha256": "85c496986d7c8972977b13bfb57b6771f0eda9619eb70777982ac225eada7103"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/figure_renderer.py",
+      "bytes": 10626,
+      "sha256": "386d549c620cedf3fed3b290e7d621cae207b90bb6a515362b5fe1641809f00a"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/figure_renderer_optimized.py",
+      "bytes": 10564,
+      "sha256": "bd7dae93c1f950f7a0435292bb46078062902d75c16933cc898939c766f16f41"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/fullspeed.py",
+      "bytes": 17808,
+      "sha256": "17e7b2fc643ec0661233132f9b0164e4cb1a202693f3269e9fbb01fd3576b239"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/gpu_slots.py",
+      "bytes": 5296,
+      "sha256": "8bfd41c2ec5b20f079a05c53b61d484456db1f3c473a37edfd0f73030e653f26"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/h05_binding.py",
+      "bytes": 1068,
+      "sha256": "0f6fad220c36d3dbe5c7011183f531b90bed6cd857366576eb608cfbd89fcf0f"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/native_worker.py",
+      "bytes": 11949,
+      "sha256": "25f43bd7ff176644baefbd1960269937509886d8affa1e9950ec4546d461bf47"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/optional_isaac.py",
+      "bytes": 5431,
+      "sha256": "265d76caf2ce80baabde7998c36f6389361f773e42416e92cc2edaf340ac16f3"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/outcome_monitor.py",
+      "bytes": 9191,
+      "sha256": "9b56dcb0d9a447ddd1e1bcce656dac3b7576b5a888181e3146e3e6ba46df51b9"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/outcome_physics.py",
+      "bytes": 29691,
+      "sha256": "a9e46a5729c7354b49ea2ec97ec37590f67bab76acb2e8b931132d20bedc8623"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/outcome_rules_v1/test_rules.py",
+      "bytes": 9548,
+      "sha256": "1e9c65c51120baa4fbff6904f367909c1ef0f8719ff47e11baed52fd174b9f25"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/outcome_rules_v1/verdict_reference.py",
+      "bytes": 6494,
+      "sha256": "9d15889b283b54131e9bac31bcdb1d0588d15bd13a1295b420ecf2c4baeda91b"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/pi05_borrow_client.py",
+      "bytes": 8541,
+      "sha256": "d88158bf195cad72883f134bc2b573c437f0e1e9540e89c4442436169b1379fb"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/queue_ui.py",
+      "bytes": 8142,
+      "sha256": "5111000f570f35a0d5a8c8170752988401600610d28490de44a83fc8e3607799"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/render_pool.py",
+      "bytes": 9943,
+      "sha256": "6ebcbcdff21fb676c8813d7946510185f6777fa7cb16c8a7260bbce80dec2309"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/runtime_admission.py",
+      "bytes": 2481,
+      "sha256": "ffb9c600cfa7d2f485085b1a6c533af7d3d1ea0076f29fa125d14b6991739291"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/sampled_archive.py",
+      "bytes": 9869,
+      "sha256": "cb988e02125db4a995986db4da53fda518003f68e4407d99e83ff4ff472d06d4"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/scene_queue.py",
+      "bytes": 19526,
+      "sha256": "4dc0b8ad7f38f27ed76835ce62670e85b8c56f7a5579ba7f0f1a7591860d2779"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/scene_updates.py",
+      "bytes": 3432,
+      "sha256": "78e80519adf12a7c3c6ee66ae53f6a32b550bf87df1944d2ead4f8a468c51f8c"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/scene_worker.py",
+      "bytes": 30402,
+      "sha256": "91f2078264175be7637a32e7672e2d47736fefcf49c8830bb7ddec2d2a44eaba"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/task_partition.py",
+      "bytes": 3220,
+      "sha256": "79844e34632cf9fecb46f1abc22c661f44cfbb52b3a99b541d1279324064d7fa"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/task_render_proxy.py",
+      "bytes": 9107,
+      "sha256": "3dcc38f84cbf484f208657096822227a34a390b6a2b123399470ce58a9eda9e8"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/terminal_monitor.py",
+      "bytes": 2479,
+      "sha256": "92f2b137efb7a28f6ae7fcb1bf9ea8498765ea0de208594b967f84eb48c6751b"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/test_scene_gpu_pool.py",
+      "bytes": 4787,
+      "sha256": "93618b559a6507894eff391f8a53674b34a8aaa20c096dd105425b6977a22f18"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/test_scene_queue.py",
+      "bytes": 5531,
+      "sha256": "0e1aa7350fa4939724129af811c28f309348997dd643f0d9e21e4c197ba24324"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/trajectory_archive.py",
+      "bytes": 13782,
+      "sha256": "951a3acdec50f4279093e5a84754567fb034afa65b2410771b8f86f7e8c61b9d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/humanoidbench/humanoidbench/__init__.py",
+      "bytes": 253,
+      "sha256": "e33a4c674ffef892a058c3b9ec8d01166491bbb3c8caa3e63e51564e49274ff9"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/humanoidbench/humanoidbench/__main__.py",
+      "bytes": 47,
+      "sha256": "79ee6f134c5c5193377cf9b189cbdcc3e2095e49ba9cec310114441c15a917c4"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/humanoidbench/humanoidbench/benchmark_extensions.py",
+      "bytes": 7013,
+      "sha256": "b2b26762c9d519449b41ad327c368dee716a6e050678e1fa847dc0b02af13fce"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/humanoidbench/humanoidbench/cli.py",
+      "bytes": 5852,
+      "sha256": "3e6f6e945366daa307e7fd44db3096400133c3223375247cbd535870c471cb0d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/humanoidbench/humanoidbench/controllers/__init__.py",
+      "bytes": 46,
+      "sha256": "82637d1bc7585b1ae6baf2ce819566e77729e79f530bd345a527a689e75b6d6d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/humanoidbench/humanoidbench/controllers/groot_wbc.py",
+      "bytes": 3772,
+      "sha256": "d3e0a5821650120d9403d038b5d50a749dd0ed5640adba48a5a2f0921db6d16d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/humanoidbench/humanoidbench/deformable.py",
+      "bytes": 1864,
+      "sha256": "b9c80eaa2efde3b08d675c728f05e272e4286231af66f64e6c398965357ce7ed"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/humanoidbench/humanoidbench/dual_engine.py",
+      "bytes": 5555,
+      "sha256": "4a15a26d1467ad6260ab89fff4354abff76cbaa5112b581e79a140c66de07046"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/humanoidbench/humanoidbench/env.py",
+      "bytes": 7687,
+      "sha256": "e86371fcb20b4f2d389454638726e41ff7f566649412c49a88467aa4c89c9cc2"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/humanoidbench/humanoidbench/execution/__init__.py",
+      "bytes": 77,
+      "sha256": "85e196ae197309de788303e1a9d8f0947dcd30221dd6517e6649b13bcea31f29"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/humanoidbench/humanoidbench/execution/camera.py",
+      "bytes": 4314,
+      "sha256": "1d93294031f3c0b1cf1280b58f1c33145695b9553388fc24bfcb973e257c5566"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/humanoidbench/humanoidbench/execution/controller.py",
+      "bytes": 18038,
+      "sha256": "f1d47e8046a001a841151c955c85db6509bae1de46b6acbdbaba50b5439dc362"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/humanoidbench/humanoidbench/execution/evaluator.py",
+      "bytes": 8845,
+      "sha256": "0aab2f40186c63ceb878de0bdd30c30205092fc882ecc813e7b8a2582f478ba2"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/humanoidbench/humanoidbench/execution/geometry.py",
+      "bytes": 5989,
+      "sha256": "c829921d23952b41ab8a75c899ed7b6614167f6b87a8fd41b851def980d3efc8"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/humanoidbench/humanoidbench/execution/i10_pallet.py",
+      "bytes": 3741,
+      "sha256": "fb171701d1bf38a991dfc7551a2d7bb1a2e63928bbd442b940a85c6a177836f9"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/humanoidbench/humanoidbench/execution/plans.py",
+      "bytes": 4234,
+      "sha256": "3e64c4e610a1014b8c814f3923ca27cb049bf941eb5d65ed3ff3f9c8c4ed5cb8"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/humanoidbench/humanoidbench/execution/r10_cart.py",
+      "bytes": 14832,
+      "sha256": "1a06802bbb24c88cb5230b7cb766578011177cc8af8b9176ba78024b00d2793b"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/humanoidbench/humanoidbench/ground_support.py",
+      "bytes": 2249,
+      "sha256": "89f7ce269bcbdb7c39b207ef90a2fe0309ac729d8eb0f82914e588456088275d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/humanoidbench/humanoidbench/hud.py",
+      "bytes": 3020,
+      "sha256": "83678df3ef347e98b3bfe31ab75f3155ab115ad821eda449dc64a62a4183a656"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/humanoidbench/humanoidbench/interaction.py",
+      "bytes": 3301,
+      "sha256": "1b290f9dba98b704f0f372579a868059c53586cf17ccd52c49f7babd25ddaace"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/humanoidbench/humanoidbench/layout.py",
+      "bytes": 10494,
+      "sha256": "e03854dae08114a8f661c116d199fe8e5dd4debb1e707080a37c0ae67234d3cb"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/humanoidbench/humanoidbench/layout_preview.py",
+      "bytes": 2210,
+      "sha256": "9062aef2f3e002d50a16087abf99a900bbc5b22baa0ab5fe878c5c513312f4d8"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/humanoidbench/humanoidbench/live_reload.py",
+      "bytes": 1808,
+      "sha256": "647e08c618fd613ef21ea6ea8ec60dfa58237d9e5842551b5fc1c972394e049b"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/humanoidbench/humanoidbench/magnetic_board.py",
+      "bytes": 4294,
+      "sha256": "977011602769943bd00e4fac514e0cbc3748d96b2e36abf51bfd022ebda81dfc"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/humanoidbench/humanoidbench/mouse_view.py",
+      "bytes": 12350,
+      "sha256": "f9965fb92238f327a95dca72452c39dd0f10c87ea4c6517be0d6040918bbc27f"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/humanoidbench/humanoidbench/plush_volume.py",
+      "bytes": 2553,
+      "sha256": "b84ffda8acf97e0198a3d5e1fc03f1aff74a1c4bfd24547172c48ec4785f3e9a"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/humanoidbench/humanoidbench/r10_cart.py",
+      "bytes": 21842,
+      "sha256": "6fa2d8ae52e09580ab732d58a2343e4b511780bcc22c73a2ad630a50b7b2b14c"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/humanoidbench/humanoidbench/tasks.py",
+      "bytes": 2280,
+      "sha256": "40c91f2792213dfaa04a2ad96c4ee715c18d5c384e881c4aafcbac7961d26b0e"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/humanoidbench/humanoidbench/validation.py",
+      "bytes": 2430,
+      "sha256": "6398c12dd379f0a3fdcd03cdd09975b1843cecdb7343d405534f696b1da31d91"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/humanoidbench/humanoidbench/whiteboard.py",
+      "bytes": 1562,
+      "sha256": "3f701d6f73f6bce0106a403c452d0e605d74f9ceac05ef0af5501ab918077c82"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/analyze_g1_pose_trace.py",
+      "bytes": 6191,
+      "sha256": "b9aa2c8e90335bb8b56f62901a64e40cbd5ed9a7fc113752a101ce4ea62628cc"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/appearance_randomization.py",
+      "bytes": 3015,
+      "sha256": "70aa00a2a02f023be92de2134d0b930962c5fc2cbc1fa99670c33f9105966c4c"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/audit_H01_beverage_contacts.py",
+      "bytes": 8611,
+      "sha256": "64a4d1affb4855d68073bb1ae10ecee335a0f28d3c47c64bdc26413a03a01d45"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/build_g1_appearance_assets.py",
+      "bytes": 9060,
+      "sha256": "53b4703f8a85d24c58f946c5a79b50a92bf7d8bfe477396cb83d8cdb90cd8079"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/build_g1_benchfer.py",
+      "bytes": 14357,
+      "sha256": "2498d967ee12de9239797604d3b138024260b6b537e5fe2a3cf76cc26a5566f8"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/build_g1_dex3_assets.py",
+      "bytes": 13167,
+      "sha256": "950d26f83c95cc41156f750369af252066e3e2df518ba7d0dc5487f5e529f2d5"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/build_photo_conference_assets.py",
+      "bytes": 20018,
+      "sha256": "7da542da2b2118c2066ddc8c8bcac73ea8e213b618274770acf74953ef57dd0d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/capture_reset_appearance.py",
+      "bytes": 2126,
+      "sha256": "6f650c244f4e7e6e1dd6b32a44e73d1a23136402d2afc563e58be24fc360702d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_dex3_mutual_touch.py",
+      "bytes": 17123,
+      "sha256": "ae4934bf7e9fca3a54c24e8097c611bc31bee49227fd13c247c60bf0c069b4fc"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_dex3_tactile_coverage.py",
+      "bytes": 10858,
+      "sha256": "cd05813410e8a956763bfc87cbb5e8091f048f4ac60a75ef81008aa1af0f7c92"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_dex3_taxels.py",
+      "bytes": 7242,
+      "sha256": "44fd2bcaa6f4c4b9b5e2590a14faa17ce9ae99791c13a4295a9179ee5f53b902"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_a05_benchmark.py",
+      "bytes": 18296,
+      "sha256": "a2c7209c711544a020246529cda08d537af573268a1504b62feb273e27a72e99"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_a05_capture.py",
+      "bytes": 5426,
+      "sha256": "961ceac6316c1db77737827c483076daebab9ec805fe5942a4f0b4bc200a2831"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_a05_gui.py",
+      "bytes": 7998,
+      "sha256": "14f58686db417ce306d2437690ffc723b08d2c3dd23c870b9654d8866e85d6cc"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_a05_integration.py",
+      "bytes": 11523,
+      "sha256": "098872d31e64e4add135a61948c0af53a2af1da482230d6351173cc8448c3cb6"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_a05_performance.py",
+      "bytes": 5674,
+      "sha256": "77c070fd2b9d9742f5ba00c0ce65742467b9f609f2ed96d5170a7403e6df796c"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_benchmark_capture_end.py",
+      "bytes": 11199,
+      "sha256": "763df428af3923eedf9373459e99f9075159f7f56a6bbba69ece1c13e41b411e"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_bottle_spawn.py",
+      "bytes": 6656,
+      "sha256": "229952ab01da75a0231d6402d7619a4727d613c1479e479ef93dde3507beca20"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_camera_client.py",
+      "bytes": 3027,
+      "sha256": "a1f69a34dbc20f7d764e3df42ae77171ee75a432004a224df1ac0dc1edd50a80"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_camera_contact_scope.py",
+      "bytes": 2871,
+      "sha256": "417e5724911e28b2419ba8516320a25250703b8e3abdb57e5f88d642cfa0ccf0"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_camera_preview.py",
+      "bytes": 11701,
+      "sha256": "6d4f871f93cec63e34ec9f20b95caf933d30c77f3fd1f1feb6b025a074a1ed6a"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_cameras.py",
+      "bytes": 3254,
+      "sha256": "d5863ab72d09ed7991ff19fabc199544dae36952b24f3b9dc1409aaeb4d5de57"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_capture_pause.py",
+      "bytes": 14358,
+      "sha256": "1eb4e8be5fdd9ad5f2c699f1860eeeff388fe5497b3dadb17ed286abaac208cf"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_capture_quality.py",
+      "bytes": 14404,
+      "sha256": "9e2ca9ab1df43cba523b282e0e13ed394619d6a4be32148fc5d7bc8ede034784"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_capture_schedule.py",
+      "bytes": 16974,
+      "sha256": "8543b631b2f06c02b3e48ba98be20b6c9c86b38384f1193e443b20fd5c69abc8"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_capture_stream.py",
+      "bytes": 3809,
+      "sha256": "8ae9b212d7ec8db1478354d906ee4f35085ee03a50b1bca19ae528603c874b98"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_checkpoint_benchmark.py",
+      "bytes": 3834,
+      "sha256": "d10990a21a04c6ae4b40da256685cb03638a2d83f151c6e065f8cd540a3e64ad"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_closeup_schedule.py",
+      "bytes": 12981,
+      "sha256": "bcb06c5c099acb755ddcccedee462d4c161c33b3802dd72c305290d9d759be52"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_closeup_view.py",
+      "bytes": 19488,
+      "sha256": "5ab68b76ced0878a067f3f141cdb2536e20226b63d7d0fc079a4bb8adb110a47"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_collection_status.py",
+      "bytes": 9519,
+      "sha256": "907c9bbdcdab039e7bbb76748349c1e61d4415dafc0a1e90bb773f87538e7494"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_contact_scope.py",
+      "bytes": 3087,
+      "sha256": "23ce3e28aaf68070a95009ef19a6ea228c8dab44077294a8202a92f1fc5720b8"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_contact_visibility.py",
+      "bytes": 6226,
+      "sha256": "f68d1b8d5eb71005e20e8cb8b9fb892d7f8433e25407068f21341eb3b35d5530"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_control_step_limit.py",
+      "bytes": 5287,
+      "sha256": "637737f61fe8436360333d8d6716fc4bf0724d7d1b0ba32249cbbcc83f0e7e03"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_d405_mounts.py",
+      "bytes": 8231,
+      "sha256": "7308e03503ff8dcc434325467aa5d4481f1bc3a2691fbcbd38424d415f6dd29f"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_dataset_alignment.py",
+      "bytes": 5438,
+      "sha256": "8ecfb33d9fb59735cf47566ddf58415a129b91694155ab0be019afad302c2d3f"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_dataset_efficiency.py",
+      "bytes": 4046,
+      "sha256": "7dfea908ecf980d5782c050e307ffa4582ea476c24b18464fb910789542f07fb"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_dataset_reference.py",
+      "bytes": 8445,
+      "sha256": "a074555f73c573776951ecc249ac34c947585743505f119c21303d9c7da48ef7"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_dataset_sessions.py",
+      "bytes": 4291,
+      "sha256": "0836b7c1bd148cf1af29af485461e979d7c4c1c3a828425991d6129326012fd7"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_dataset_subset_metadata.py",
+      "bytes": 3887,
+      "sha256": "9a379a42d9ccecb920eb171e3ecf2c1555161926955b079b9fd6c73da0439bcd"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_dataset_token_sender.py",
+      "bytes": 14236,
+      "sha256": "4e7437e7ec6cc70f36e38d240e405fa0da427211d7f63a98a78aa47b0b6dbdce"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_deferred_autorender.py",
+      "bytes": 15307,
+      "sha256": "3e189ff6c459fba08d8d8678e99bc6a257ca62dc9de61039a751eb966b6450e1"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_deferred_dataset.py",
+      "bytes": 18275,
+      "sha256": "f0cfad9ac56672c223670ab4eba13649a997311cf5862ed8e032b3408d6e31e5"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_deferred_episode.py",
+      "bytes": 12638,
+      "sha256": "57e1b05123ee62b865703bb8241d2e3cf1ddebe4e46da9098c5528c18bbc587d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_equal_quality.py",
+      "bytes": 9742,
+      "sha256": "d1159f738a2a53620c6070d024a177f5ee1162e1ce5a89a2cc9bf8aef65e493c"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_factory_part_candidates.py",
+      "bytes": 14162,
+      "sha256": "da2c899df3e7904029f53a289cd9cfe41925a6f7154e8cd5de8bc0bff3b365fb"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_factory_source_clearance.py",
+      "bytes": 3358,
+      "sha256": "df61c5ee7f4625b1fa28a90296a82cd78d9f63acc5437e8bb04e1411d96f7a7d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_h03_placement_repickup_waiver.py",
+      "bytes": 8639,
+      "sha256": "542716b95ea8ac1aa4ccf4d5c1c0e82010deba9af967f4d933923b8c10f3bdf5"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_h07_terminal_freeze.py",
+      "bytes": 7746,
+      "sha256": "7ae049aad746bc643b6ae8b467e8150f1d0e8a8578afefc180d50c60ce8dffa5"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_h07_washer_collision.py",
+      "bytes": 6720,
+      "sha256": "62854c2065ec3d0f72533788e18f93b9fcee96ac89ffd6148a52f8bebd134f0a"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_h10_head_camera.py",
+      "bytes": 17234,
+      "sha256": "07e55ecc976b3e7ced1608e87a21b1001496e8a8bbf5c8c2ec63c2dc4745d1ba"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_humanoidbench.py",
+      "bytes": 10327,
+      "sha256": "d08419fc9ad4f843458fce60930695a9918112d95f55c5648778a624af1baaeb"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_humanoidbench_camera_mounts.py",
+      "bytes": 10134,
+      "sha256": "455d73136e22325b730317e47095d6d2f3c6957e141e4ba3013be04ec3d5437a"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_humanoidbench_control_cadence.py",
+      "bytes": 5048,
+      "sha256": "d42b7403c12c23100782c67813bcfbe802c2ef94811cdb1c413887e29c4974e7"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_humanoidbench_cup_diameter.py",
+      "bytes": 8087,
+      "sha256": "9201c961de00a84a79399f2cf3457475c3f0e00837fa89c9a914f3475f4fd2b5"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_humanoidbench_dex3.py",
+      "bytes": 8909,
+      "sha256": "1249d8a7dc653e37ad065c24f9b03d8dfbda2166a256b650393933ded540401e"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_humanoidbench_display.py",
+      "bytes": 5322,
+      "sha256": "84eb38183936c31eae821da284492680ae7b11c6e649412719a08b776f10ef86"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_humanoidbench_factory_cart.py",
+      "bytes": 6924,
+      "sha256": "1136ec8e91de171706696396b31364679f78018c2844461d3ae2bda5bdc7cea8"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_humanoidbench_factory_realtime.py",
+      "bytes": 13105,
+      "sha256": "ee0c02b35ddf129dff4637502de6a00733459776e277a4e2129f7e80028c8d34"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_humanoidbench_frontend.py",
+      "bytes": 12562,
+      "sha256": "3aa9371dd6141914c8ba4adc71d36023e325cf3bcceb4ff714cc43216d81cba3"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_humanoidbench_policy_latency.py",
+      "bytes": 9131,
+      "sha256": "362f605d43e2c198be73332a41a6b43544235565c6136818a2e9107806ba59af"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_i09_push_freeze.py",
+      "bytes": 12125,
+      "sha256": "0e9a84a5a49ab88da82c03ad9500f2c7f2607b45abc1703d8757108b44312c0e"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_i10_edge_placement.py",
+      "bytes": 10256,
+      "sha256": "50e80b9b29f6c7429f291b08715814a1e1f616dc76fdbbdde6c16ce6afe78354"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_i10_terminal_freeze.py",
+      "bytes": 4422,
+      "sha256": "dc9d0211387d10b4d3140f9d82b710862a9a76bab61a6fb429512b11d9954359"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_isaac_camera_latency.py",
+      "bytes": 7269,
+      "sha256": "d2302b8efbb2a9aa4abf5531482b5388a32ed7c9cabd698fa2ca9e2755d5355c"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_left_parts_mapping.py",
+      "bytes": 18942,
+      "sha256": "76bd33c260bb499c853f2c05deeb98bd4057da48de85fb565e7fcb5bff987a3d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_magnetic_board.py",
+      "bytes": 11270,
+      "sha256": "3277427c8da6fca71b0c353e143b4aeb3b8e0a21b138597d811ce21546ff1890"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_menu_toggle.py",
+      "bytes": 2305,
+      "sha256": "e7a27d3aa4f7aa0e67aa73a639c801999f38c9cd3876a6688f6fed65681b00e7"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_motion_quality.py",
+      "bytes": 34072,
+      "sha256": "195b48136305802f88b3f7934532eb4d35a76859a84e3bdcbd262c8aeefd8627"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_o04_terminal_freeze.py",
+      "bytes": 7455,
+      "sha256": "0f013cf9802212f588b598b99ab569de748b27d434fe1d00d8097b0812c0b3c0"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_o05_meeting_table.py",
+      "bytes": 15534,
+      "sha256": "e78812c05356eaeaf7e3ec8d78653a6044aeda0186ef1cbbea037d4e054128c8"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_o06_push_freeze.py",
+      "bytes": 15097,
+      "sha256": "59e2b46c2548ca89fa50a997dcd58bb8813d5cb833946b05286b008b6b1f74e2"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_o07_single_hand.py",
+      "bytes": 6810,
+      "sha256": "350a34481f61c5e18a5c01b42c2af4a4b942006edec755375e6eb82aad0cc2aa"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_o08_place_freeze.py",
+      "bytes": 7542,
+      "sha256": "521696354e62103bc8436755f83938a8878f8c1fb795e3a8a5155fafb854d01f"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_o10_eraser_friction.py",
+      "bytes": 14736,
+      "sha256": "3880639e4df21443b713d1c413a94b65e07e67fd431f8aae99004c3b96432835"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_o11_drawer.py",
+      "bytes": 9778,
+      "sha256": "2252aaa4fff879b4b72b763ff8dbaefa1ac97ba6671cc763f659dc78af5d63b0"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_pico_pitch.py",
+      "bytes": 8476,
+      "sha256": "de7d187e012a40de4da675cd10ca306e9e591fb133a682584d75d555fc275962"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_pico_sdk_clients.py",
+      "bytes": 6395,
+      "sha256": "517e8b66125edfa221cd2cac6811f439bcdafa86004ec14418ca3f8b85be0b97"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_pico_tracking_guard.py",
+      "bytes": 16003,
+      "sha256": "3e676e81062a948c235356cbd1f6b1212eb823e31f7c846182b3c1571e2449dd"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_policy_api.py",
+      "bytes": 7061,
+      "sha256": "0bcfdc88f7022576ea233a528c97157f9ad9027caa98f862157984802e270cb6"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_policy_rtc.py",
+      "bytes": 7752,
+      "sha256": "a46187f7522dd62bbe30641cc2c8a3f0182760f6140501d3a24f0b6741c520bc"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_pose_alignment.py",
+      "bytes": 8516,
+      "sha256": "9af234dcae34fd96d344ee37c83c677d2c8c8f7fe1fc7b10de54ac018d50b616"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_pose_pause.py",
+      "bytes": 7938,
+      "sha256": "dc6bc8ac5d3791459a01f22ddebd07c92f3349279ce0828f6fd81bd919171f2d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_pose_pause_live.py",
+      "bytes": 13400,
+      "sha256": "0a2e3575e593173909bdd8e516347d4dbffad095521bd75802a0d55de6412f1d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_pose_trace.py",
+      "bytes": 6778,
+      "sha256": "3dba5ae880cc3cbf08c2787af13952009ba4f36583af1730d1c79d0712a27e35"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_preview_render_performance.py",
+      "bytes": 9826,
+      "sha256": "6bf3be439b4cad3e064b86a637399fa9d984d29b2cf78feca4ffb96c767813eb"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_r01_terminal_freeze.py",
+      "bytes": 5171,
+      "sha256": "dd8eea8c6f6e534f1c2ed8087db234f9c547d185756fcaaea5b244a24889fa08"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_r02_terminal_freeze.py",
+      "bytes": 5766,
+      "sha256": "5cc5f8773790e3186c1ee6346e5d3a853e2d540f41e18041da7760bb459d935d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_r05_empty_tier.py",
+      "bytes": 5114,
+      "sha256": "0785440f7e12e9331860e83c19954c19fb0ea1e7b6470aa5ccc61e388c6be2ce"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_r06_any_box.py",
+      "bytes": 8904,
+      "sha256": "fa48698a465087b489f90607974a1f8b8c6fe67203874761588ba126297cccf3"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_r06_edge_placement.py",
+      "bytes": 16706,
+      "sha256": "6e808044e3a3bf87d176138aeec732dc4d46282d8bc5cf8c43ce18f53aafd325"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_r06_open_basket.py",
+      "bytes": 7924,
+      "sha256": "31f9b61ebe48d164359dfc73269fc88577a7c57143d0618fc86ce425180ab9c1"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_r07_checkout.py",
+      "bytes": 10997,
+      "sha256": "239e02190d7c552912543cb85a801ac2dd62138a524008f912ac7290443c3233"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_r07_door_physics.py",
+      "bytes": 10022,
+      "sha256": "267eff294e89b5da77b18bb21b86e1090e49098e13c26fffbc99e725c438a8bf"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_r07_edge_placement.py",
+      "bytes": 10366,
+      "sha256": "6e34ea3b314640a9234c1445d94c5de51eda067f9f5a17c6c57afd2968a43dee"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_r07_handle.py",
+      "bytes": 7671,
+      "sha256": "700ad842ac3619c23aacf61cafd653f3bf09d0396e24979051f7f83f85d2a278"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_r07_settle.py",
+      "bytes": 7462,
+      "sha256": "4bac1844419c64176ca62662f2da7710ec19919279567da6eb072d5a61034b43"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_r07_terminal_freeze.py",
+      "bytes": 10151,
+      "sha256": "d89ebba9985900c57f657de3c397a23c72167e5769c28ae6b5aa32fc2c6ffd5e"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_r08_bending_fall.py",
+      "bytes": 7374,
+      "sha256": "71204aad0254eac6214b8c2932cbf8fe10f9c689c394cbdf898bd0a3d0e16dc7"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_r08_handle.py",
+      "bytes": 10892,
+      "sha256": "07b99aa9041d1dfaa9ec44bfcf234d54c8161d16137ab78b4ecaaaf1a2d719e9"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_r10_cart_scoring.py",
+      "bytes": 63117,
+      "sha256": "9aeadd12507b145a52bdcf717b15a8583de0e8df4f58820a8375c53649e87c07"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_r11_barcode.py",
+      "bytes": 10130,
+      "sha256": "b1d48e18a565d9bc5c8f60c15b270afd0287587b55653ee271669826ddf1ea28"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_realtime_cpu.py",
+      "bytes": 13315,
+      "sha256": "91d6855cba7d281353ba84ff1faa595a0ef75b9785f32a5be7a82aad1cce7098"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_realtime_gc.py",
+      "bytes": 5201,
+      "sha256": "5ceaa6b76135a565a700b1a2ba2eea4b387da8612f98702daacf63802a79431b"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_realtime_stop.py",
+      "bytes": 3958,
+      "sha256": "ac0ad7ede96a6037a520c21a5efc6f6579141049dde9ac6c95d8f8a2be86c15f"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_render_schedule.py",
+      "bytes": 1533,
+      "sha256": "d1b04ff59bfbdc2b4569e2b2edcb27eb287d1573979aee696191d8d24115a763"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_reviewed_retail_geometry.py",
+      "bytes": 3056,
+      "sha256": "e271b960209c09bffbf205cd81bf63ed34a20422be51fa03ac505e31e6a5c538"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_scene_appearance.py",
+      "bytes": 5405,
+      "sha256": "aa726292f314ca3b244cc745d3ad979e2143637356085d47cef61d332d4e8534"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_scene_reset.py",
+      "bytes": 15786,
+      "sha256": "12547eb150b5e5892bffa82ad8bfe153bb8d483992c95bc7451bc4ec44798564"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_scoring_eval_pipeline.py",
+      "bytes": 4647,
+      "sha256": "084d3bf95cc701f7c572af509e99f669c316becfe11b2b3cca30ac221c846092"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_scoring_floor_drop.py",
+      "bytes": 10204,
+      "sha256": "2bec25f78e62d384a6e77495c6e1f27588234bc34211a5baf8acc9d9c0384302"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_scoring_h10_deposit.py",
+      "bytes": 10409,
+      "sha256": "eb3e72633b45611cf189bee8c8d00ece1e56a33b6b26874f77ec83dff8b2ecaa"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_scoring_h10_pedal.py",
+      "bytes": 9134,
+      "sha256": "90bf8fe1c2e6cc08044eac4b7a28860b6ea9c7da87b47330a4eb8bdf6748c48f"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_scoring_observer.py",
+      "bytes": 28335,
+      "sha256": "508944f17d447c216171c5cc5f3c619856b9270b9b2fbd2e9ecd7de45c141cbd"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_scoring_panel.py",
+      "bytes": 16840,
+      "sha256": "df43d3212565f4cf2023331ae524027725a284d924e3eba12460aa6f1d0c3101"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_scoring_region_cache.py",
+      "bytes": 4284,
+      "sha256": "20621153b242e557b0f222ccad42843e57ab41d00f193679200715514351865a"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_scoring_runtime.py",
+      "bytes": 25001,
+      "sha256": "be51ff0ac4b71f4a86f8f87aaffbcb91a6cac3320dfa14ef99e832f8bcddb983"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_sonic_arm_limits.py",
+      "bytes": 8229,
+      "sha256": "0abc0b5e8cdf56ad07cfe37b3dd268df58198cea0050f865a22b4f1c3c4302ab"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_sonic_collection.py",
+      "bytes": 7816,
+      "sha256": "b635012a2b369f1cbe95e3ccc1efb44e0cac8c1cf0b6add9b52c8ee38e613c25"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_sonic_cpu_engine.py",
+      "bytes": 6842,
+      "sha256": "1c5c81d4e3918ca60e8c1e36bcd41c43977d7958b50c0804c18dac4726ea71b4"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_sonic_instances.py",
+      "bytes": 9937,
+      "sha256": "076fa231ade6d5362fd0a6f363de63afd2031ae6b7fc7220f648935c8425c004"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_sonic_runtime.py",
+      "bytes": 3070,
+      "sha256": "c6a264883da3299ba48d0ea15bde9806c896a1f49d3653c033def685b584dd77"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_sonic_teleop.py",
+      "bytes": 11378,
+      "sha256": "b00ac17c165519a3540f8be167e22a4e7f6e506d17e2de24db85f10899f7fed0"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_spatial_episode_links.py",
+      "bytes": 9030,
+      "sha256": "d4de7c92c22fd7ff7a55cba7d79d257f68c4a9e88079e1871bc0502e98f66fa3"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_spatial_pipeline.py",
+      "bytes": 13934,
+      "sha256": "89b6950f4ccd7973c6e41b2b219d73b34d50d9bc983986f2e19a940c086ffc7b"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_spatial_randomization.py",
+      "bytes": 16655,
+      "sha256": "fe889f13da3d2024dcffe82feb771ac1a9c172a270a5dde17faa3b9bd3c10931"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_tactile.py",
+      "bytes": 14014,
+      "sha256": "47045b69bbbd6a5297c813321e6d079a7608efd24c7b2004c3564833beb96d7b"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_tactile_filter.py",
+      "bytes": 10057,
+      "sha256": "0ce95ce0ec1b3d1005cbd5434667fa5d6cdbec59c52946ff1a124d13a4a03f08"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_tactile_live.py",
+      "bytes": 14346,
+      "sha256": "2a0dc0bedae4e9bd6c63911c3c3775469e10eeb4cc848d3d64d046703145ec2d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_tactile_visibility.py",
+      "bytes": 6421,
+      "sha256": "e26584796d7efa09eaee5ac9097f7327074072ef27fa35e58bf18859da576d2c"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_task_contact_scope.py",
+      "bytes": 7382,
+      "sha256": "437f2560398ab2cde4557e21fe72461580eb40f31b2eb1f6857a4998821874ef"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_task_expansion_integration.py",
+      "bytes": 5799,
+      "sha256": "95a172606c5b93cc04e16826ff870f0ef06485e6a498a325e122853bf8d2e124"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_task_scoring.py",
+      "bytes": 24770,
+      "sha256": "2b01c9b2ab8ad3b01dc87cfaec10a260424b69a1e6676c5adbbd180ac302c43e"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_teleop_monitor.py",
+      "bytes": 6611,
+      "sha256": "abc076abfa5f146058fa92c6918e1e995ad1636f40bb9663970e75f40fcf8299"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_tracking_wait.py",
+      "bytes": 9410,
+      "sha256": "fcde5ca656fae7c11abf335808c54630de25e2909fcc0cac93f948b7ae61a12e"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_g1_wrist_recovery.py",
+      "bytes": 322,
+      "sha256": "87fc621034a671cc08c5c43c694eaaa1998bd7e9332a82d2a939af6ee462534f"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_h02_render_startup_retry.py",
+      "bytes": 9078,
+      "sha256": "66f1de4068032f07530e337f550fd59fd70fa39c6ad54ab54ee52c4e7a307942"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_i10_cart_to_conveyor.py",
+      "bytes": 14928,
+      "sha256": "d898b359d053a60577cdc53497aae5b5cbcefb506f5cdb269654b961a61c02b4"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_i10_conveyor_surface.py",
+      "bytes": 3519,
+      "sha256": "c98d031ba05ae50146c3c0c934038a23249c8b4a2908e81741ec216f882740fb"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_i10_conveyor_to_pallet.py",
+      "bytes": 7517,
+      "sha256": "a0e651566274feab01d211a5e9a27115610a6968de59babefe07b7a42908c0b2"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_i10_quality_cycles.py",
+      "bytes": 6969,
+      "sha256": "d78d77568b24e03191896b8bb184c9f5c43100386c6d6741942b995e749921a9"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_photo_conference.py",
+      "bytes": 6827,
+      "sha256": "aba0b0109d996ac30246da042990d06565e9cadd8a94e2a11e3b631aed31b786"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_photo_conference_dynamics.py",
+      "bytes": 10297,
+      "sha256": "638c31e9a490bc3821ae6e64d0434629520f63aeac9d8e9ff5f9f793b6fe421f"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_reference_apartment_cloth_profile.py",
+      "bytes": 4382,
+      "sha256": "fc6160d709c6eb8295010e3cfa5094611641460131348f08924021de24fad5d9"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_reference_apartment_realtime.py",
+      "bytes": 17022,
+      "sha256": "47fe35dfed5550a306cb5a8d0fe4d36d7de8aec3297bd130d8fec680a7fd663b"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_reference_apartment_scene.py",
+      "bytes": 21277,
+      "sha256": "e9fc3f0fccc25983f81d0bace86d6fbf22fedf87cf6f515d660c7fda872de6de"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_reset_appearance.py",
+      "bytes": 5159,
+      "sha256": "de45732ccb84de542d05db6fb004a17144f4768f71fe32c243e867ed00545961"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/check_t001_scene.py",
+      "bytes": 10466,
+      "sha256": "88c4494dcefb8a0393ed8944cbdbd4bbe102e94dbdf40db3ba4e6c48e0db5c6a"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/curate_H01_clean.py",
+      "bytes": 8619,
+      "sha256": "7aa0c7862091ca51951b6fba11108e1c993ffb208d7f24d1e5146ea9b8117904"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/factory_scoring_20261123/__init__.py",
+      "bytes": 1024,
+      "sha256": "31c23707d6cde8b8dfed786ae283dc585a9a229d8d0db3b445f0f1090b994fe0"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/factory_scoring_20261123/g1_contact_visibility.py",
+      "bytes": 6132,
+      "sha256": "b3a108c61767af08451a8d6f025667aca823387e46fb6a72277fbf9b0613a6e0"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/factory_scoring_20261123/g1_motion_quality.py",
+      "bytes": 85804,
+      "sha256": "c6ff244f7a17cf9d28913cc963b9d45ea48afa84d5ea8eb6ea8006575673e18c"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/factory_scoring_20261123/g1_motion_quality_observer.py",
+      "bytes": 42304,
+      "sha256": "5e40a42ccdf9268890838b9fccc114fe7261f3e54242fcdc64c2c4b7ba4d1e53"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/factory_scoring_20261123/g1_recoverable_deviations.py",
+      "bytes": 22411,
+      "sha256": "1564569aa5c3292a52861b1f004988f434c559e7267db9cb079737faa18b1721"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/factory_scoring_20261123/g1_scoring_observer.py",
+      "bytes": 126228,
+      "sha256": "bb0bd1160916fa216d6940f93c300fc6e4acb1b79358a388121a0c197d1001ba"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/factory_scoring_20261123/g1_task_scoring.py",
+      "bytes": 106,
+      "sha256": "f45b6a228820036f693d9beda4497f9fb6e5871fcc255be035a8a26713056e4b"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_a05_benchmark.py",
+      "bytes": 16566,
+      "sha256": "a0eede3e57efa3a2a79f21a78715c00f82a27102eff1b60d6a0982e8397556cc"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_a05_measurements.py",
+      "bytes": 16716,
+      "sha256": "cd4ee0afc060d9ed1f30e4ab778d8e4f2b8fd73d6757607c41d0bc0475911c4a"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_a05_quality.py",
+      "bytes": 4427,
+      "sha256": "c2fb56fba7adb5bfafb18afd570bd1e3c1b4645015a4d9c079eee88e5df191c1"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_benchmark_results.py",
+      "bytes": 9069,
+      "sha256": "6b9f5b05b539901038849f6b64fc004282a7c36120929d5bb0941e8526fc2cb9"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_camera_client.py",
+      "bytes": 10082,
+      "sha256": "27c54db8c6a55286b59110280ecbe23b7caff47ad3073c857016a93396ca35f4"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_camera_preview.py",
+      "bytes": 12856,
+      "sha256": "8929755c9eca87625484cf220ef21b598b2fe0bcfa9733bb92dd0d7994954810"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_capture_quality.py",
+      "bytes": 1723,
+      "sha256": "651f9a694713324a18e31cd6ec67606c317aad66d35a7dd45c291c4c5cfbe967"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_capture_stream.py",
+      "bytes": 13413,
+      "sha256": "550c7d9baeb35912e9061edc0e66f07363cd44b53ef4b1fcb92bfca2fedb5429"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_checkpoint_benchmark.py",
+      "bytes": 18066,
+      "sha256": "027e1913435de5ce97428e1afdb83dca6cfc328eaec5addfd685706b232e597c"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_closeup_view.py",
+      "bytes": 14784,
+      "sha256": "975ae9351d13b13e2883247f930b2a341bfe5d4a27fee344b745a8c0924f2212"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_collect_pico_logs.py",
+      "bytes": 5352,
+      "sha256": "1aeb0d54c764818dbf2585e532e9af19ddeb80299e7edc8594abed97dc601221"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_collection_status.py",
+      "bytes": 10982,
+      "sha256": "aaab38696fe063ac5e0d2f444ecaf3d925d8b98c33fb1a7191f7f16e7550fcb9"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_contact_visibility.py",
+      "bytes": 6158,
+      "sha256": "db028039cfceb80bb60e42120f3de58cb9ba9a9b741ec29c130000bb715d0084"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_dataset_efficiency.py",
+      "bytes": 6008,
+      "sha256": "4064556c82e8b3057ed99cba585556b79dc5a94b03ec24426e7f8ab40c73e02e"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_dataset_reference.py",
+      "bytes": 17249,
+      "sha256": "5793a10ccb9ac6745278e376d928616110576a251e7d3946513ac7ea6d7660ec"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_dataset_subset_metadata.py",
+      "bytes": 19537,
+      "sha256": "1163f62b7df7fadb33c083d619e8ec97f3da38270e4cf1170dc6de021a760ed5"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_dataset_token_sender.py",
+      "bytes": 19204,
+      "sha256": "5fdc40a2eb81201a686eeb6eb7139c27e10fcebb0bf3dd9bf51af805f9b4e1e6"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_deferred_autorender.py",
+      "bytes": 11631,
+      "sha256": "c8709169b88b80de35b9134e0fd27ec8dc2dfe4e4354e6dcf31d4e6466d3483e"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_deferred_dataset.py",
+      "bytes": 27310,
+      "sha256": "933c87cbd8c9be1dd6e2758c493d051d6420c14b722c1193f7557b92b312bf49"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_deferred_episode.py",
+      "bytes": 20673,
+      "sha256": "acf5bfda85d491c3aaa334e8f23d165fadd30922df5a8e5544ab0c1f71c2b50e"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_deferred_episode_capture.py",
+      "bytes": 13337,
+      "sha256": "ca4166d7a8d54594d267e2e49b1747e08ea8f8f55079fb091bc59564c6ab3394"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_dex3_demo.py",
+      "bytes": 24854,
+      "sha256": "ef7be76b07e9a18b51ded3e20ac6dede20407acec6613e9e8348d938964447f6"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_dex3_tactile_dds.py",
+      "bytes": 2657,
+      "sha256": "2934109a8cafedda7f4fd110a6fb3773d88554b0db37dc0b1d331d587ec31f7e"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_equal_quality.py",
+      "bytes": 9205,
+      "sha256": "0cc8f361c236f14c190d9c42a13b3bc799bb4cdbc35ec906f4bdfb010386fd34"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_factory_parts_camera.py",
+      "bytes": 1427,
+      "sha256": "94eef2f5f0ea4313ab7fb0f3aa012523409906d3c097384b93db45e7009b0e95"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_factory_scoring_backend.py",
+      "bytes": 790,
+      "sha256": "e6402789d7a500ccbdfc01df6eb331ec9b007151dbf44dae8f7a18852721d220"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_filter_discarded.py",
+      "bytes": 16880,
+      "sha256": "829e3d990dc313b823ed2cc9bd2e7e2089b0db977f587d7cdb49aa15ac0dafd6"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_head_camera_view.py",
+      "bytes": 12164,
+      "sha256": "33bc9bcd59f38ac1cddc0a8ac6687ec1cf58a369e9c6830ed4e22ddbc84e5f52"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_humanoidbench_bridge.py",
+      "bytes": 15417,
+      "sha256": "6b4e2237006924938e3c1505bb6484d3403695979738ea90d77dc9e3146b79aa"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_humanoidbench_camera_mounts.py",
+      "bytes": 21479,
+      "sha256": "2eb3e61d04c1cf5e31bc68f3ee629bd9280b41c6c2582aea21b93f34c3e635e1"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_humanoidbench_cameras.py",
+      "bytes": 6070,
+      "sha256": "cf3f5a06e8530bbcfd1a9c4603c2203eb3f22c4dee6ffed36baef0ad2b0ed8fb"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_humanoidbench_chair_collision.py",
+      "bytes": 2865,
+      "sha256": "73683c270651eec70f8f6011903553f786586383b9cfd4dca28abbebe7942334"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_humanoidbench_display.py",
+      "bytes": 11497,
+      "sha256": "fef2bb0618d89bb3c01ad3ac99b82df623bc5a37a4df1c7cef016f8029a6bcf7"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_humanoidbench_door.py",
+      "bytes": 5109,
+      "sha256": "74de04a989bf916f3edd1d233c2e49530af3811021d9da2b1499f279f89154f6"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_humanoidbench_eval.py",
+      "bytes": 30017,
+      "sha256": "71255721a0da063362f73d1e0227b9bfcee2a8bfcf56d059fe00d1d0b55c44cf"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_humanoidbench_factory_cart.py",
+      "bytes": 9173,
+      "sha256": "599a91ad7b603dae7212a079cc18e56041607f4c61386096efbb41971515e901"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_humanoidbench_grasp_assist.py",
+      "bytes": 7726,
+      "sha256": "1f0051b46b3148c583de8393512e53aa602589e7c5d0a05930ff128765441b2e"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_humanoidbench_h07_washer.py",
+      "bytes": 4893,
+      "sha256": "39bf41361954ae3fc80a58817fc59bdfc09ab692fc00e5606b4f6bb7c22f30b8"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_humanoidbench_i10_box_contact.py",
+      "bytes": 9355,
+      "sha256": "dad11a315d053d3d505c93651e9344f3b30d6b4e68269a3e3bf3b96af093b49c"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_humanoidbench_inventory.py",
+      "bytes": 5611,
+      "sha256": "342b115790cdc9df1d67ae5edee2d060cdd6c9cb94e7bd1eb081ee13a85e184d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_humanoidbench_isaac.py",
+      "bytes": 41664,
+      "sha256": "b5a4fd931cdeb3228e8efbe787fee7137fb9ac602b87d90a4526e1a52151f154"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_humanoidbench_mujoco_cameras.py",
+      "bytes": 6039,
+      "sha256": "a8d8b7e6ac6c2970d254f88e7a73dac90f053184f9fc0ea34f1edd5ab92926f4"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_humanoidbench_part_contacts.py",
+      "bytes": 7271,
+      "sha256": "528bc8508d8e7d392c2b167d62699bf7a92547904ff20074107094091b3c1638"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_humanoidbench_perf.py",
+      "bytes": 3731,
+      "sha256": "bbd3d6d14f8b6af066d25005a3f24e0d87de440a0dacfa4dd7f6466ec36d17b3"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_humanoidbench_r05_shelf.py",
+      "bytes": 6587,
+      "sha256": "7ee0aef30722a83538a876d2c68c3684eda17fd3c43dc49853679fc49ba6c836"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_humanoidbench_r06_shelf.py",
+      "bytes": 5419,
+      "sha256": "5654ea15c83c21b47ee44dfa6c0a67e4e684bd46faad0f671d19cc395c586fe4"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_humanoidbench_r07_checkout.py",
+      "bytes": 9953,
+      "sha256": "9c0c63c66fa1efbd4f90ad1663dcb245d800b41944e2f806d395246d732c06b1"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_humanoidbench_r08_handle.py",
+      "bytes": 14123,
+      "sha256": "0e7884e9fa0343258c11485616efe74aa643711e1253bce4eddadb66906155e3"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_humanoidbench_r10_cart.py",
+      "bytes": 239,
+      "sha256": "1fec6a3dfa4141d9ca88ef217db0b9789432beeaf8b2412735df413f05bfd9f6"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_humanoidbench_realtime_cpu.py",
+      "bytes": 8143,
+      "sha256": "8c00754aff6eb1c2fd08190d092bfb93c5c58f6f8675863df6814b4841fa2683"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_humanoidbench_regions.py",
+      "bytes": 17940,
+      "sha256": "e2002ed5180bf89e66545b8273adc26f4cd7ace0876777bd5da7312a8bd86512"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_humanoidbench_scanner_usd.py",
+      "bytes": 4166,
+      "sha256": "43fde576c326fe36712948762962ef2af422a7eac9e6e47d7f2e2c5e3e21304e"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_humanoidbench_scanner_visual.py",
+      "bytes": 5108,
+      "sha256": "9c725a8a27aec6f36bb4a0c0a4f2817e867cbff5f5db87399b26c5fca3de17c6"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_humanoidbench_scene_overrides.py",
+      "bytes": 2754,
+      "sha256": "d5244455355a5e58f7fee23d2cff9a9b35c89585cde79bcd3d2c978e1288fa59"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_humanoidbench_stream.py",
+      "bytes": 12214,
+      "sha256": "57f0ddc139062a9ecf7a7884dfa39242272a2b455139376f8a3bedd8eef48444"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_humanoidbench_tasks.py",
+      "bytes": 29470,
+      "sha256": "be83ec68f9a6beb5ccc19eb7aa14c05f2946cc2ec359bcc5a8657b117df9fea2"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_humanoidbench_teleop.py",
+      "bytes": 59457,
+      "sha256": "bfb7c97764480c79bc11054967874c848f78cf8defd48de8c921fcc47f30398b"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_humanoidbench_viewer.py",
+      "bytes": 16534,
+      "sha256": "f6266652876e7adfaffc9b41472c83af6ec56ef8eae721b9e831ea3dc82428d8"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_humanoidbench_visibility.py",
+      "bytes": 2432,
+      "sha256": "ce0f3975d129ffecf00a812bcbc365882bd25b81aa9bd566fecb9bbbd51aae08"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_latency_annotations.py",
+      "bytes": 8878,
+      "sha256": "d2aca90f404c3f836ec3fc95236d2e55f8c0b9525d1e8991454a67d6079deb37"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_local_render.py",
+      "bytes": 12944,
+      "sha256": "85f323524bb67fcaf1c7f8480be5e8e63ab5d013f9c2b70bf7c856ff271b9ecf"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_local_render_compare.py",
+      "bytes": 20858,
+      "sha256": "37354e571c84920857aee21626ea6f3a77b8db6e1ca5e36e91ca5bdb2c7ce5f6"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_local_render_parallel.py",
+      "bytes": 26248,
+      "sha256": "5d7dba432a703095b408eba31029539a2b410137a1baa4ad57dc9988be69d658"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_locomotion/__init__.py",
+      "bytes": 62,
+      "sha256": "443ee29b6dca5a800c17a51b2da6a51380b37f683c8e351eceb29af7ce946e80"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_locomotion/controller.py",
+      "bytes": 8828,
+      "sha256": "08367b97a7376bf1f87b17e666fa5eb232615fb56ffb98a203a668ed9eec2e85"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_locomotion/run.py",
+      "bytes": 12822,
+      "sha256": "741ab32717fb90becafbf0a4d04cb4a6bb3502db868aac12df812a53a4043f98"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_locomotion/scene.py",
+      "bytes": 5131,
+      "sha256": "fc5712e52768378849dceebcf3cf0dbd02f21cb60bdfe8a943a4450fa9fb4468"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_motion_quality.py",
+      "bytes": 86075,
+      "sha256": "931f9a113cf3333be32738cef40e98d03fd3451cdcd9649f01e7d42bccb372d6"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_motion_quality_dataset.py",
+      "bytes": 13246,
+      "sha256": "9310f58d6540d7c394a1b0b3cfd3c5651a5b25b124a1c3c17af66a0d5da0b57a"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_motion_quality_io.py",
+      "bytes": 6367,
+      "sha256": "61e232c7b2bb449c087e9c7fc9ebe8791c84775a9b68a13e146fa6127a975632"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_motion_quality_observer.py",
+      "bytes": 44962,
+      "sha256": "afca1ebca1821f1408e3b66c2b5139e694c91271f3e5c8371749b5e13ae352c1"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_pico_pitch.py",
+      "bytes": 1442,
+      "sha256": "9af6dff9a9a8eaf42b058c17c66683db838b5b1f81e84fd1988a0f5d2f73c70d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_pico_scene_reset.py",
+      "bytes": 2167,
+      "sha256": "f6ceff7cedc46f3463dd9bb6f47b06ab8ed43d576eb0214dd601b048a8732ddb"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_pico_sdk_clients.py",
+      "bytes": 4025,
+      "sha256": "34f7f143aff7fd77ee7d8de9eec57e5ce04c9f9f5248da1616edd48a7f7082b8"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_pico_tracking_guard.py",
+      "bytes": 8898,
+      "sha256": "34dae315621553f8187bf4745f2e2bfc19b0e35c2633461f439ba5ee3e7c6624"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_policy_api.py",
+      "bytes": 6625,
+      "sha256": "add02339b137e29a311c16a2fdd5d856c28c68236aeef3b482953daa3dea4393"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_policy_camera_view.py",
+      "bytes": 5115,
+      "sha256": "6604e401e6b35a734a9a2fc13aead6c6173741c00f3852b4b5f9677754ebe148"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_policy_checkpoint_identity.py",
+      "bytes": 3627,
+      "sha256": "8e60351202cdbd0923af2014167efa4a7f7fad3c44bad4ea2ceaf65b07888b9c"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_policy_rtc.py",
+      "bytes": 9591,
+      "sha256": "cc31f052b7f8ccbb5a7138cae72b54279816fecdaa0cda43f7e00ccbbe7cf2a4"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_policy_stream.py",
+      "bytes": 14188,
+      "sha256": "aeafef97c05278592da9f1f62fc0193e2c0482ddeeeafb830cfe6ae15ab010ac"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_pose_alignment.py",
+      "bytes": 7109,
+      "sha256": "aa9660e761c50f504b6d05fb0abb0fd3a96d542e1007556917711b14846d6f36"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_pose_trace.py",
+      "bytes": 9144,
+      "sha256": "ee505ea62a2402336f657e140f5beca1c39d203f37d730c6d6561cfa77db8dea"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_r10_cart_scoring.py",
+      "bytes": 18749,
+      "sha256": "3912dcd10f02c1818cc1d72666bef9b8af4219906ab1f52011b6158b2345a0d1"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_realtime_gc.py",
+      "bytes": 3261,
+      "sha256": "d6437853febe57ec4c435fc664a1c91783ba80ea89b15d90efda6876460c9b82"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_recoverable_deviations.py",
+      "bytes": 22411,
+      "sha256": "1564569aa5c3292a52861b1f004988f434c559e7267db9cb079737faa18b1721"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_render_paths.py",
+      "bytes": 12881,
+      "sha256": "aee72d915c06c6ab254198039120b39702b14e77fdf72dab1815b983c791d2f9"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_scene_appearance.py",
+      "bytes": 7096,
+      "sha256": "b28084cdf29cbf67a15391e4cd8958da88cd19b6a8168d55004ffdb5f665b403"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_scene_appearance_mjcf.py",
+      "bytes": 4115,
+      "sha256": "9d8fa6b7d47464658c332f7cf3bb5c95d567f3c9dc1b99faa63256887ef54fc7"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_scene_appearance_usd.py",
+      "bytes": 10608,
+      "sha256": "7ac098675d879e29a538aeda589f6cac80a2d463a5e401adc61ef70184edc2df"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_scene_appearance_uv.py",
+      "bytes": 1395,
+      "sha256": "5047c9fa9d20ec2c783509f282d4bd4ba3c38e567c13e6f9f22028d4af83764d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_scene_appearance_uv_usd.py",
+      "bytes": 5120,
+      "sha256": "6284f84567e9d667778e560a39232b43c3c33f4e5d85e9b71fe5468842e50c88"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_scene_recording.py",
+      "bytes": 16702,
+      "sha256": "fbc40ddfec022513d658e175aa2fe1cd71769f777a6013a737a650b0f17d7633"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_scoring_copy.py",
+      "bytes": 999,
+      "sha256": "e266a4cfce967c8c2c6a90e8e732eb8c11beeba3f18dd96ea6f80f552c078858"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_scoring_observer.py",
+      "bytes": 139114,
+      "sha256": "7ee4411768266d1dbd350e6cc570223cba18a0769da908db6f1f4ba107fa2133"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_scoring_panel.py",
+      "bytes": 23429,
+      "sha256": "e943b906d7c6b31511a8399e79879efe6a56aec89a3b1ffd2f8808c1622456d0"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_scoring_runtime.py",
+      "bytes": 38574,
+      "sha256": "4f455f7f66fdbd264e0112db2e38705ad30cb4524e562514c23e909c7031c8cb"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_sim_pause.py",
+      "bytes": 4765,
+      "sha256": "e6433d5b9fe6506c8b8497f1fea8fc4d0d4483125a12fbcaff9831c15caef54d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_smoke_test.py",
+      "bytes": 5632,
+      "sha256": "4ce50c9956c50f6fcd135bbe03f7a9aa511ab617304d457faf0b756e32506420"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_sonic_collection.py",
+      "bytes": 7408,
+      "sha256": "41fa402de83c041655c512fe9ba843d8ab459a5a3227dadfe2611df17341a563"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_sonic_data_exporter.py",
+      "bytes": 68992,
+      "sha256": "87b3be22c351996a3023324d1d752d3d66ce46c15681dc71030e80fe1ecee5d2"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_sonic_dds_worker.py",
+      "bytes": 3798,
+      "sha256": "2e2b396040f3a2ac7e95aef8421c9502a1f8c77dd8b255c071a5f60ca3d0c25c"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_sonic_demo.py",
+      "bytes": 71721,
+      "sha256": "71ca7e430832113d438c9392a6c6b4e3021ec11968cf9a06362a18a235fcc50e"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_sonic_instances.py",
+      "bytes": 9503,
+      "sha256": "b080ea96a9c4199e91ca6d99fe725c311c30ca739db8e60cd0f8d8eff1475f5e"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_sonic_pico.py",
+      "bytes": 9479,
+      "sha256": "23b55b02897a1ff153ef609553e90ae8a06fbae6c75acb44add97be4b6c21403"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_sonic_policy_runner.py",
+      "bytes": 10754,
+      "sha256": "ec2436b3a5baacb213cce39636d2e7f3916cbdf8e4c20b4fbdb720e1aa0daf4e"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_spatial_case_io.py",
+      "bytes": 3344,
+      "sha256": "66ed898e3b94fbe139fe6d6111ecdc53935c35a3ecbdfb3ea18fbc52a4a90623"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_spatial_randomization.py",
+      "bytes": 26934,
+      "sha256": "ac0a773dc7e9626afc2ddfdbe605a86dbaaa5d21d404a7fbdc2aa6c8278f69b0"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_step_efficiency.py",
+      "bytes": 5339,
+      "sha256": "3acd18fab78b0d976317b996336b980691fd010e9ac1077779511029b4f38d5c"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_tactile.py",
+      "bytes": 22229,
+      "sha256": "f8698673144d9f3727812248b993bd5b63fec3ecc2172f2a7832083df1c79712"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_tactile_view.py",
+      "bytes": 8258,
+      "sha256": "36a024c76f8d1f680aa4ea0d4f4637ebe97bdb36f736f51530de7d00a3b335f7"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_task_scoring.py",
+      "bytes": 41850,
+      "sha256": "c7e1ff2e330eea8b2251845dee3d964b60cc100c44699420141e93ec2337cdb1"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_taxel_layout.py",
+      "bytes": 3822,
+      "sha256": "c9701e4be2a51d95bb5140180aa0d875b0c818b9329f72a3621bf713e9e3dd7f"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_teleop_monitor.py",
+      "bytes": 4170,
+      "sha256": "eacac7b6c4cd9b7915500033e04c96ea1ac2611145b3f9830a017b7f13e53b15"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_viewer.py",
+      "bytes": 12480,
+      "sha256": "41406838e71a26b8b55bdda08800bcdf6f7a00672c35831aeb760d0d49b548d3"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/g1_wrist_camera_mounts.py",
+      "bytes": 14077,
+      "sha256": "c2e48eb4da8ef5592b5a63f1f82ef2582734ebacd2a9f9cccd4cbce4c6ae9fec"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/h02_render_startup_retry.py",
+      "bytes": 11990,
+      "sha256": "a59c024377121b56d479d9e8789c15da84b12ec1e543538d2d3725783354fdec"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/import_reference_apartment_scene.py",
+      "bytes": 12701,
+      "sha256": "9aaf14ccceaa1a99b3dea2393d6621415a77e12cf59af52f782117abf5717278"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/import_t001_scene.py",
+      "bytes": 9369,
+      "sha256": "09a9db0178954836ef41ff5620090b3f85d5ee9f1ebabe56ec20187d2cc091a3"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/observe_g1_camera_stream.py",
+      "bytes": 5020,
+      "sha256": "c313cdf6f2ae2e16a23c395c9643ba2b3a5b9d1f88796ee6ce510d3588ab9056"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/play_g1_action_dataset.py",
+      "bytes": 18206,
+      "sha256": "cd94dab9ece86d5e32acdf36f69fca2a76f1f9ddaf7c08f32ccfcdb26c70541a"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/play_g1_scene_dataset.py",
+      "bytes": 13457,
+      "sha256": "39c88d1d2ab7c43039ee7911280ee8943cc11061c6754679b32aff57308024ef"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/policy_adapters/__init__.py",
+      "bytes": 59,
+      "sha256": "4545e27321693b9e8aeb0557403eaac34253ac53c5697248c43f5f3b3ac9a061"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/policy_adapters/groot_sonic.py",
+      "bytes": 4766,
+      "sha256": "917093018dbb961a64f058137bb5e738a7dba9e4e3ae043f1bfb38d338f902cc"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/prepare_H01_clean.py",
+      "bytes": 15246,
+      "sha256": "fb6d7aadbc8bccdb0ce9a0e1d3b5077444cb6a9b7f66de8012de373d8749b81d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/prepare_H02_clean.py",
+      "bytes": 26636,
+      "sha256": "d289d4facb7aea479324f1a949eedcd139a0323bbbf431f8e7c9b56276ba7c27"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/prepare_H02_training_view.py",
+      "bytes": 17376,
+      "sha256": "cd9f32d474c2c0a34bbe0649d3e340322320052f01f96915521a3c5e00bfc4f0"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/render_H01_clean_batches.py",
+      "bytes": 6042,
+      "sha256": "74475636b918b1bb649943746a79e520c760634f13b674d0397705d66dd94bf8"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/render_H02_clean_batches.py",
+      "bytes": 10351,
+      "sha256": "672c85acc9a0c854dddf5cad09f08e9a83f0817a7a2982e8061d9e290e916d50"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/render_g1_deferred_dataset.py",
+      "bytes": 30224,
+      "sha256": "1fd5cc61bcc6c6d0a8a24df3077af9a5a4366099ab556550e0551a124afa2329"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/replay_H01_continuity_20261106.py",
+      "bytes": 24915,
+      "sha256": "7f8f7a18b58b2478f7842e3c624c59829e8f52a597ca0799ccdb2528f6e82082"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/replay_H01_continuity_fast_20261106.py",
+      "bytes": 26931,
+      "sha256": "bf7189049c5b9352b61e5404bb2f74604eeccb6a23b950be5cf7e7e8b7e283ac"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/replay_g1_dataset.py",
+      "bytes": 10607,
+      "sha256": "08e2ad82211c404da48afefb4e790a7f05e542763103ef43071ca1d70d6bc22f"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/replay_g1_motion_quality.py",
+      "bytes": 2117,
+      "sha256": "e273c5d7b9544b5378b9c0d99d8c91d44b727b04f6eeb7eb281d544b11d93b2e"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/rescore_g1_policy_eval.py",
+      "bytes": 5326,
+      "sha256": "1a3ae7dbbdf2b2e71a45333a15edb5a05cd3f9601cfd804cbc08c8c291280954"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/reuse_H01_isaac_verified_20261106.py",
+      "bytes": 17598,
+      "sha256": "0aaf2414ce9fdb36a0e8766d76c30ddc2f633ea3cc56d4303c2259030f7b93c5"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/robocasa_download_assets.py",
+      "bytes": 15616,
+      "sha256": "68d2ed96278dd06d95e7c02b7fc29d8b9180aa484ce92962c14a2ea1bb4a7fbf"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/robocasa_range_download.py",
+      "bytes": 22454,
+      "sha256": "59efed0a8b531193357b49b7a20d95d87e73cc4feb4be559d7b140b5993fffab"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/robocasa_smoke_test.py",
+      "bytes": 6595,
+      "sha256": "e2b36df371b9d90857581e997f16dda3c9081676f9902f86768df33b8f1f3171"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/run_H02_head48_pipeline.py",
+      "bytes": 34492,
+      "sha256": "c580cbb69f87b13f1ddd9c9e6533c059da59205788752f0f4660b60971ed1a35"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/sonic_cpu_backend/__init__.py",
+      "bytes": 8517,
+      "sha256": "54005c83399f88c010942a504bfbe63d36b0bb0f599538d88ed37473d917fb83"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/sonic_cpu_backend/sim_pause_patch.py",
+      "bytes": 1950,
+      "sha256": "8de52b9ab65a5ce245d1ab40e9a7c33f738f2df9f20f5cbcbe48287a24489353"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/sonic_cpu_backend/test_sim_pause.py",
+      "bytes": 7699,
+      "sha256": "5a9344aaba13aac0c4e183b5378ff42c8a7a30400a278ccd3b8a65955c3daf19"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/test_factory_task_physics.py",
+      "bytes": 315,
+      "sha256": "5143be9e620e5282b8fc28e4deb15a2278ef3c0ef76ad7a01970340db196e122"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/test_g1_humanoidbench_perf.py",
+      "bytes": 1564,
+      "sha256": "758487bc600a14da4225c6300385daf3a1d049fce1f0b32fe5fd8f44ba71de60"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/test_g1_humanoidbench_timing.py",
+      "bytes": 5676,
+      "sha256": "45d7a8f4bc057ce36345427b8fd2e2e3793faaf01884b08e05efc67675482b79"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/test_g1_sim_pause.py",
+      "bytes": 29476,
+      "sha256": "3d6938a2f579bfced00ddc1762c286d477aedf332090027b6d812cd52b90fd2d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/test_operation_regions.py",
+      "bytes": 6262,
+      "sha256": "6abe9c2a59998c43f91c23d1da88e2d2d05308e9da79fc96928efc4a75bfc729"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/test_retail_task_physics.py",
+      "bytes": 313,
+      "sha256": "b009b8b0169d2711083588b7418a542cfc0d4ff08701f819bb6a29f73ef91f73"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/view_humanoidbench_task.py",
+      "bytes": 4640,
+      "sha256": "42b1555d6b7af6cd48c5739dbd349847288e7c549036edbe4beb146550410cc7"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/active/runtime_assets/tools/view_reference_apartment.py",
+      "bytes": 2247,
+      "sha256": "710a383b57d3b3e15375798c3040d176076f31bdedb99518e96ea03d120cb445"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/deployment/collect_entry.py",
+      "bytes": 5207,
+      "sha256": "2547e267c2984a5546d007fd7195d391452993ad039e32bc514ff9042d605e07"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/deployment/mujoco_replay.py",
+      "bytes": 4644,
+      "sha256": "b8e5e8124d3fd6e994c7bb881c189ef6bcb8f0be2c6a67dba906f883ae045f9e"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/deployment/office_xr_builder.py",
+      "bytes": 36697,
+      "sha256": "fcb84e397da937fb1ac27519f5af94e7d931eac7491019175e5770b9792f2a66"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/deployment/policy_server.py",
+      "bytes": 4748,
+      "sha256": "d6db7f94b339b4fdbfbdebc7bf91e3a31a6ad243a3a780d950d1ad30f974a3bd"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-741/deployment/preflight.py",
+      "bytes": 2534,
+      "sha256": "7c0873e60d200fe4cb13274eac2e05168cd351075cfcd1a764488753ae3344ac"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/h01_data.py",
+      "bytes": 9132,
+      "sha256": "ea9c44b9c97a5eb48cfeee30680c9c285191ec21c5510496541cab2d095ad49a"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/LICENSE",
+      "bytes": 695,
+      "sha256": "abafad282966e08882d2210a7696dfd34f38a422b87d642d05b5e13ff2b4679d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/README.md",
+      "bytes": 9005,
+      "sha256": "dac23979216f8009385b610037319dff0b0c81bc225803d2d36c085bac682f24"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/data/train_robot_script.py",
+      "bytes": 5459,
+      "sha256": "b54983b34bd5d17eefba21556beafd0457e984110c95709add796a5dbf55c562"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/deploy/real_robot/root_path.py",
+      "bytes": 227,
+      "sha256": "530a1ba4506bcf7e67bae9298c10cf4b8537f40f5a14964c2568f09adb0da3bd"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/deploy/real_robot/xr1_deploy.py",
+      "bytes": 9258,
+      "sha256": "6c1a19932d1831d7aa9fa89bb85b444ff4bee7ef72a33c02dab28747b006118c"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/deploy/real_robot/xr1_inference.py",
+      "bytes": 1300,
+      "sha256": "03339490f1f0ae3758288568dc9f88ad95ac232042748015960e5888a1e27cb9"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/examples/xr1_cross_dataset_and_embodiment_dataloader.py",
+      "bytes": 1597,
+      "sha256": "2fcc88db363e912938d4e3f7a086c7f72558ef9cb6e50a45ec56f5f6df6b9f60"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/__init__.py",
+      "bytes": 7564,
+      "sha256": "76783a1a95526920dbbbb350076f6e36e67bbc2d04a51b08969ddacfb4a50140"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/__version__.py",
+      "bytes": 834,
+      "sha256": "beb2aa5d785c7e7ccbcb910ec4688e2868423458e2a1aac7fd76c1e1a182a470"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/constants.py",
+      "bytes": 1625,
+      "sha256": "e76383969fa50b9b4b0deeafef11a049bcdcbbbc744ac1de32522b3f81c1b3a9"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/datasets/Humanoid_lerobot_dataset.py",
+      "bytes": 40465,
+      "sha256": "00fe97ce2b9e0900a84c55215753bfaca71daef64b6ad040ea84b735f6427cf6"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/datasets/backward_compatibility.py",
+      "bytes": 3021,
+      "sha256": "cfe568207eed7c2eb656de952aeee8362bebec4334f61ccc32b0bcb5b657e01d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/datasets/card_template.md",
+      "bytes": 780,
+      "sha256": "0a60fe690d5c06d817fe6b968f71f7d50e3f5411d6e95372403347249d2e9072"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/datasets/compute_stats.py",
+      "bytes": 9246,
+      "sha256": "cac4bcb3979fa4dadf38a15daaf5cfecb1cc76b2c8ed3862730b389a24d86388"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/datasets/ego4d_dataset.py",
+      "bytes": 6573,
+      "sha256": "5992a68cdd044f622deffa3eb154b5f98579489f0fd9d21b3f69e1de363f74a2"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/datasets/factory.py",
+      "bytes": 11365,
+      "sha256": "2fef761e7a66282fdcb2a4e78324a41ca7c3c1eebe7e7d4c99f02780af1dd907"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/datasets/image_writer.py",
+      "bytes": 6285,
+      "sha256": "9ef3600e6906e5c9ab2a200cd72c8a2c58cd901bdbd50594f67dd5face440760"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/datasets/lerobot_dataset.py",
+      "bytes": 51341,
+      "sha256": "490d2c4a673793845575df1e89026c906cd5b3f9314b24d678906543b32441e9"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/datasets/online_buffer.py",
+      "bytes": 17708,
+      "sha256": "d249b0d221418e7538bba8e20b4f46b44f6c144c84463b3c15921eda70903a19"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/datasets/push_dataset_to_hub/utils.py",
+      "bytes": 5022,
+      "sha256": "4aa7b52060ffde829bc736a0c5525f0dc6d6edfff4ec64616934b396acb7d66f"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/datasets/sampler.py",
+      "bytes": 2377,
+      "sha256": "a093a78002b5e5a5d460566e060e2acbc9aa5e9f2e283dac128985c499679397"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/datasets/transforms.py",
+      "bytes": 9686,
+      "sha256": "00353641da718d009eebf5282baf8369247874101fd140f0507d37fca0572cea"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/datasets/utils.py",
+      "bytes": 34750,
+      "sha256": "9cefb10b2e34276bb5d4b38b0ad35c470271c2dba008615d4743a5ea53782f02"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/datasets/v2/batch_convert_dataset_v1_to_v2.py",
+      "bytes": 43024,
+      "sha256": "c142827674743599d3e9a5a5d6818dbdc085eabfeb50c6324e55047aa3ef689d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/datasets/v2/convert_dataset_v1_to_v2.py",
+      "bytes": 24969,
+      "sha256": "0413fe2c349bdaccb2379be2272be561241c4d586b39e220a9f47475e13b3cbc"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/datasets/v21/_remove_language_instruction.py",
+      "bytes": 3225,
+      "sha256": "41929fa6389b493ec15beaea83acc39c2c74e34fe8210c767eea70e4526ccdce"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/datasets/v21/batch_convert_dataset_v20_to_v21.py",
+      "bytes": 1833,
+      "sha256": "faef9ce957a1ef43326b579c3f33236bbe8c9e369cdd8c826d6256c0f5f3e1c6"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/datasets/v21/convert_dataset_v20_to_v21.py",
+      "bytes": 3745,
+      "sha256": "e4cf74c3bc5439fabfe1f3bb2edca868410254559850c7979feab8a0f5c02f04"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/datasets/v21/convert_stats.py",
+      "bytes": 4570,
+      "sha256": "9a8d9f381a2e06288e8bee48d36f42fbb29a962976580fa9aca4759758e06d38"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/datasets/video_utils.py",
+      "bytes": 15707,
+      "sha256": "6b44e0cbe298438af99308354b903f0d6da011a8ba65ad80bf4740d18bcd7f90"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/envs/__init__.py",
+      "bytes": 74,
+      "sha256": "2db2c3e5ef3e533616b2a7be52a1be20273032ecf9bb9b13eacbe36579e3fe26"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/envs/configs.py",
+      "bytes": 4625,
+      "sha256": "162d67f531130196439859d4d48b22d4f42c6c5951056b57c17aedc18a430862"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/envs/factory.py",
+      "bytes": 2457,
+      "sha256": "69cd5c4c52aa33ef253a069372d8996bf378c936b6734be3e8914c6fb8ebe58b"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/envs/utils.py",
+      "bytes": 3687,
+      "sha256": "c0804e04cde222ef2d57544d8b4fec07622fc7ec7cbbe9fed27c8883d6b955c9"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/optim/__init__.py",
+      "bytes": 59,
+      "sha256": "e87df7cce173a514b6dd9cb13cf43f29bfd9aef2c1cd640fcb4c35529c7df9d4"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/optim/factory.py",
+      "bytes": 1659,
+      "sha256": "02bd16a99e9daf896b4a0ef2857852ffdd6729099c253475558708ad9c5e448c"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/optim/optimizers.py",
+      "bytes": 3700,
+      "sha256": "a0f4aa72b3f455bf23e22f50f60c14d15908cf1937a264a0dc28f3e38ea0cc21"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/optim/schedulers.py",
+      "bytes": 4490,
+      "sha256": "8fb1d655106e00dda643a3e75798715a3e3a0d89c5682dfd9a277bc26400173e"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/policies/__init__.py",
+      "bytes": 212,
+      "sha256": "67f0d1846415c3daf09a56b2c4009283c17b27eeb4c5e57033075741082ac623"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/policies/factory.py",
+      "bytes": 9883,
+      "sha256": "5e7d53dfc9f67ff5eac0a7a9eb0df15ecd127928c62ef33a116d9427e940e6f7"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/policies/normalize.py",
+      "bytes": 12578,
+      "sha256": "b266de275633ae8b636b59cb563b55b36a50d48ad8637e686a82fed72cffed56"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/policies/pi0/configuration_pi0.py",
+      "bytes": 5088,
+      "sha256": "3692966bb8d579f4b6875fd9a32f1dda81418421e3beb7020d6c2a9ccbfeb6ce"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/policies/pi0/conversion_scripts/benchmark.py",
+      "bytes": 1898,
+      "sha256": "aae4fabfe5c0d86ea2388aa601667260b0cdf2484a7b3d603efbf05403102c4d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/policies/pi0/conversion_scripts/compare_with_jax.py",
+      "bytes": 3972,
+      "sha256": "580c8d57a1cfdd32eaefa938b99e327ed3f6ddcf72ec101b13feafb38c6b2030"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/policies/pi0/conversion_scripts/conversion_utils.py",
+      "bytes": 2048,
+      "sha256": "c8ac034986385f7ea7c35c05e818a9a18498572b33d562830f1e039c60b30e5c"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/policies/pi0/conversion_scripts/convert_pi0_to_hf_lerobot.py",
+      "bytes": 21213,
+      "sha256": "990274a0a43fe301babb4b1ac4817509290ecc8ae4d04abcf7a46849e28d85f1"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/policies/pi0/flex_attention.py",
+      "bytes": 4195,
+      "sha256": "46fca3e56f987c1062039265544d172f910369d422b17ada3f7b2657afa402f9"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/policies/pi0/modeling_pi0.py",
+      "bytes": 51274,
+      "sha256": "5a57ab29e956207989aa055cd81d5e6192f901203d0dfb0260eaf91764e9073d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/policies/pi0/paligemma_with_expert.py",
+      "bytes": 17661,
+      "sha256": "765186224b2d1e09a126918fef52399f12d4cfbb91f067b0a494e34b790b33d0"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/policies/pretrained.py",
+      "bytes": 8361,
+      "sha256": "07a78b03e13dfcfe3b6ca602786395f3fb620ee5d9101b4dc23c654dc3bec7c6"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/policies/utils.py",
+      "bytes": 2354,
+      "sha256": "8c917a23d6b19c43de623b47e6d080b00e7d86b683661e95ca240e9e7df53e95"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/policies/xr1/configuration_xr1_stage1.py",
+      "bytes": 4725,
+      "sha256": "c946a650985885ce08e0e818d1837cae246e7256a2f935347e46488d7240efa2"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/policies/xr1/configuration_xr1_stage2.py",
+      "bytes": 6323,
+      "sha256": "22294a28fa58a5111165df5a6b23bc5811c4a9048821f3c2a6a43ce973a0045a"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/policies/xr1/cross_stage_function/common_func.py",
+      "bytes": 7487,
+      "sha256": "22e07586fe0eec980b9808cdbe1939569cabd1f04fd775755614cf42d8c49c84"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/policies/xr1/cross_stage_function/cross_stage.py",
+      "bytes": 33011,
+      "sha256": "038fd82c71b1f5a9772ea21ee6d1ea35a6cdd2ea40d48f5cc373b9822618004d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/policies/xr1/cross_stage_function/cross_stage_module.py",
+      "bytes": 31427,
+      "sha256": "668118bba6171724fdcd359fe755031f4c8f63f26d22c954bfb3247d73f33d5c"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/policies/xr1/modeling_xr1_stage1.py",
+      "bytes": 66243,
+      "sha256": "4d3b65c0ba0749cfbaef05f731ef6d509ddc98f1cd98818d88345dc5baa39be0"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/policies/xr1/modeling_xr1_stage2.py",
+      "bytes": 60186,
+      "sha256": "7674ca443a002958c597b3916b444fbf00003f0ca09d4836ef1928c5e8561895"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/policies/xr1/paligemma_with_expert.py",
+      "bytes": 16608,
+      "sha256": "26fddbd14f9f0292f220dd79920feaa87485fbdc04bbeb12e6aa504edb9683fd"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/robot_devices/cameras/configs.py",
+      "bytes": 3321,
+      "sha256": "9bc374218cfbf987396566af1d00be0fb8d21e22078645f8009ea8c1a53cd981"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/robot_devices/cameras/intelrealsense.py",
+      "bytes": 19190,
+      "sha256": "883fe241a38b2284cc519977b6cce25338baa8d4487431fd6334a391e3d197f1"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/robot_devices/cameras/opencv.py",
+      "bytes": 18520,
+      "sha256": "96f401a2422384eaf55f67ea395c70fa330ffbcb563efada26f25138ee6b96ce"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/robot_devices/cameras/utils.py",
+      "bytes": 1590,
+      "sha256": "272e3ddfcb40f7aefd26fda1bf056370686aba58f8a5d24985672ba013394043"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/robot_devices/control_configs.py",
+      "bytes": 6669,
+      "sha256": "ee249c729d9d424da690b168edc75a251cb12f7c9cb3efa2aed24ceaf725bc65"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/robot_devices/control_utils.py",
+      "bytes": 11069,
+      "sha256": "0100be6333ae2654cb823ec07edff359b0dda70dda1a1b1b51b9bd4d5321b95e"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/robot_devices/motors/configs.py",
+      "bytes": 591,
+      "sha256": "ccb4533d5f3af89f8989d075ee1e0e0466deef6faa21813e3f58b931fd3c501e"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/robot_devices/motors/dynamixel.py",
+      "bytes": 35651,
+      "sha256": "148fcec75e2dc16afc7359e08843f17d86aab738047cac885bf526e7fa687723"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/robot_devices/motors/feetech.py",
+      "bytes": 36337,
+      "sha256": "ddd6ca16829b92518fc218d66c921dde7e9570892be921e0dc652427232752de"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/robot_devices/motors/utils.py",
+      "bytes": 1605,
+      "sha256": "9b0765acd550baf69db0ce90677326fb1fd86201048b17435a1c380c4aad255c"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/robot_devices/robots/configs.py",
+      "bytes": 19574,
+      "sha256": "e2c87089c3e7f23bc8a4782dbd0e5e9c1ad54c57c1e9ec25554dfa5db281af9a"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/robot_devices/robots/dynamixel_calibration.py",
+      "bytes": 6708,
+      "sha256": "6f449edf350cd87f6456e9a91770305e6e03ce5162952e8b385d69583a9ccf14"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/robot_devices/robots/feetech_calibration.py",
+      "bytes": 20301,
+      "sha256": "80e406d3a54a083d3a7c11985c6f5d6a9aa7aa580d9ddbbe363070ff0ff6af72"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/robot_devices/robots/manipulator.py",
+      "bytes": 27046,
+      "sha256": "87b2b3ef093803e7d0fea131c324be01498155e116bc7897fdc728126b2cfc76"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/robot_devices/robots/stretch.py",
+      "bytes": 7561,
+      "sha256": "0544c9c0a9c34f39b03d74f518641eb43205c65cf422fcc8dc26d831f031944d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/robot_devices/robots/utils.py",
+      "bytes": 2034,
+      "sha256": "86b7d9ba624ea977bf45197a90db30d63f8be9634a9fb2dcce3cc6baa071dcc0"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/robot_devices/utils.py",
+      "bytes": 1604,
+      "sha256": "76ab162a6aac3ee08c48837e29686410f94d39b1056ef9fc33c96ca9b6ea59ba"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/utils/benchmark.py",
+      "bytes": 2732,
+      "sha256": "cf57a55c92a84e393d273f6665876b24d9db5341f178614e9e9c1186a2dbc065"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/utils/hub.py",
+      "bytes": 8401,
+      "sha256": "2dd536777c0b0cddd52ad3d1bd1566be3c1ccd150f3e8992c6d6e92ea7edba95"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/utils/import_utils.py",
+      "bytes": 2648,
+      "sha256": "30bb90a03feefe1dc350e1c4853e3d98efd1fb39c58021a54dd38f8a924dc352"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/utils/io_utils.py",
+      "bytes": 4418,
+      "sha256": "1b8a281519769e3ab57683f735848682454e14d6df699d5ef642d8461608b223"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/utils/logging_utils.py",
+      "bytes": 5241,
+      "sha256": "d97ab5202bd20300869b0950b5460ab3a37ccfb1712522df317d377593bad67d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/utils/random_utils.py",
+      "bytes": 7097,
+      "sha256": "ff80dbacd959631924d21d129a1fe9b4435ddbe02b94fc1d26d05be420ef1fe1"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/utils/train_utils.py",
+      "bytes": 6211,
+      "sha256": "f1ffb366ba4691f74bd073c324ab70e948d219b2f6ec23e3f4d54c5ba0317a2a"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/utils/utils.py",
+      "bytes": 6868,
+      "sha256": "fdc243a488e106037a9ee84415dfcb9f48beb530261fb1150ba90617bd3c7c38"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/common/utils/wandb_utils.py",
+      "bytes": 4732,
+      "sha256": "660bd34f185a9da9cf7c930b8f30f9b644267869e73bfb08a82f08608abd8f0d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/configs/default.py",
+      "bytes": 2878,
+      "sha256": "a3b6d5a9f9f84d212e951bb91f352858a1c8e334f64c853411712c882518e69e"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/configs/eval.py",
+      "bytes": 3827,
+      "sha256": "3645c42960e63b914505e1f29da2442724f97b57da3bfaa118d0bc4f1eb8668a"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/configs/parser.py",
+      "bytes": 4737,
+      "sha256": "f245a66ab45ebfc0cef324b678bba2d34f9bf7d21e53a9872e63f3815d0342df"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/configs/policies.py",
+      "bytes": 5326,
+      "sha256": "552f1049a0af707b6dabfea0136e1bc4aaca7c2a574215bd4eb8831f50a95f8d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/configs/train.py",
+      "bytes": 7868,
+      "sha256": "4356db81627e1fec296ddd81ada60e8e844a903794d306f5f8f7bb35c9683557"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/configs/types.py",
+      "bytes": 611,
+      "sha256": "5d81436ce4004da261a9dbedd5803056b79221e73a82c2205b03e505a0c8dc80"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/scripts/configure_motor.py",
+      "bytes": 6636,
+      "sha256": "b0588b9c658a8a18295ee560b09ab8233ec3f584ca29fcf56a108a4eb4655d69"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/scripts/control_robot.py",
+      "bytes": 12284,
+      "sha256": "fdc1fe1b33d244319b89eca515ca4352fd8895b9365f4d7b992178496156c1eb"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/scripts/control_sim_robot.py",
+      "bytes": 18977,
+      "sha256": "7d5c7aa91788e3d96c162c1f2f0a6166a870a2ceb0e0f1b276bc7e927ca6aa4b"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/scripts/display_sys_info.py",
+      "bytes": 2772,
+      "sha256": "2489004a336847fccedaae560a241041fec964ad9042590b3b7e1d4d97795b66"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/scripts/eval.py",
+      "bytes": 19739,
+      "sha256": "cd4ce79d1e05733828b9b8fd1cad566e7af1cfe85ee26d7d83d3ce9fbca5ace0"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/scripts/find_motors_bus_port.py",
+      "bytes": 1421,
+      "sha256": "7ec50332b6c19dd612a357b1ea701f343f179e160c5da41c55794e49feff84ac"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/scripts/push_dataset_to_hub.py",
+      "bytes": 13351,
+      "sha256": "bac767d5ea4b156ebb4f560ceac2ab0781c6b151d33cd694a4035f1f05f88254"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/scripts/push_pretrained.py",
+      "bytes": 1885,
+      "sha256": "ed8bb24b2df7c0dc8aae7c864aa3171321572f6652285c0378dc0090a58830f3"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/scripts/train.py",
+      "bytes": 10640,
+      "sha256": "18fc82fbdbc17eaac09a758c201c56aecd33da610b162e585234c5412bf78b57"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/scripts/train_humanoid_multigpu.py",
+      "bytes": 12862,
+      "sha256": "bdca9303a1de5518d18522967030633f23155c1ef6790deab5bd91ced2ca4c5d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/scripts/visualize_dataset.py",
+      "bytes": 10473,
+      "sha256": "c879c9dd38ba93c0535760793b000c369980cf4dc4674cbf421b4a850b798e13"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/scripts/visualize_dataset_html.py",
+      "bytes": 16529,
+      "sha256": "05577d4fa7489f4d973bccf5b30b61852ef39e98b2585c56079c64d740a4d72d"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/lerobot/scripts/visualize_image_transforms.py",
+      "bytes": 4997,
+      "sha256": "4fa252c30c99f0d0cdd2378b5e9ef5d841648ddb5c9d5f9bfe6eb3acbc14fe61"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/pyproject.toml",
+      "bytes": 4490,
+      "sha256": "0b05530cef0b25e014fe66f39f5330ff668caeae986533a40694dccea5ea61b8"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/scripts/hf_download.sh",
+      "bytes": 331,
+      "sha256": "80f114f205751841e1b26981d96ddbaacee4d3de3f895ff80aa59a489a8770f4"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/scripts/hf_xr1_dataset_sample_download.sh",
+      "bytes": 650,
+      "sha256": "d83282b74686d9957c050f71a5df2e57826e584df66f1bb2bb7b06546c8b87b6"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/scripts/hf_xr1_pretrain_model_download.sh",
+      "bytes": 322,
+      "sha256": "c976110a66221196d7220e974a3f61913b5c489944fb2c43e4eb0f188c1769fa"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/scripts/modelscope_xr1_dataset_sample_download.sh",
+      "bytes": 130,
+      "sha256": "07549963bbe92305bbeba03ff5315a2a5c950dcef387cac63b8433eb69ca3cbe"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/scripts/modelscope_xr1_pretrain_model_download.sh",
+      "bytes": 229,
+      "sha256": "bf087e8e40efae7273f805856d610059111191d5ad34dce6094af1d73c49dde9"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/scripts/xr1_stage1_finetune.sh",
+      "bytes": 856,
+      "sha256": "aeee99b6acc0a1bcb05ae3874ee1402de33c86bd2c53f67fa96feeab4ef9d8fe"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/scripts/xr1_stage1_pretrain.sh",
+      "bytes": 787,
+      "sha256": "cb659f972bc97082c0d52e9ad7697a0a2980d44adf46beb33c119f2a7c465988"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/scripts/xr1_stage2_finetune.sh",
+      "bytes": 1017,
+      "sha256": "bdc9e6f6ff2f16ae18c9de22df8408770e9a4c377bbf54d7b6b24fc7ca87e235"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/scripts/xr1_stage2_pretrain.sh",
+      "bytes": 913,
+      "sha256": "744512f122a3979574588d4866b40872a4cf169122842a62cca4bdd8d962afc2"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/scripts/xr1_stage3_finetune.sh",
+      "bytes": 2315,
+      "sha256": "6175920e0bf07ed016146656373178ac60537f316e69afb09ad853063de3d2e1"
+    },
+    {
+      "path": "portable/xr1_h01/sim-requirements.txt",
+      "bytes": 277,
+      "sha256": "f643c452cc7efbd3fc6ad15a784956e1b30b317c839affc4261134b59f0f4dd2"
+    },
+    {
+      "path": "portable/xr1_h01/source-provenance.json",
+      "bytes": 282805,
+      "sha256": "a7ccbbab0a05da47d48562575def008a7bbd9fa35e9e2846e241596195aa882e"
+    },
+    {
+      "path": "portable/xr1_h01/validation.json",
+      "bytes": 3086,
+      "sha256": "f10ea6a3540efd8829afae160533813c0cd6d2669077c72be0cb3c5d6c698243"
+    },
+    {
       "path": "pyproject.toml",
       "bytes": 417,
       "sha256": "58f5ab54448ca82c8055d913ddc386320ac984932ca43f9ef6a51a8f7d8969d1"
@@ -14004,8 +17114,8 @@
     },
     {
       "path": "resources/model-status.json",
-      "bytes": 4718,
-      "sha256": "d2873abfcb03c79aed656168da5f92971ae4959d45ba38a77e7ef985e3b38df5"
+      "bytes": 5050,
+      "sha256": "8ab5a4d3f9c5123bb937807bbce56a7320da67c830c6bf26f6690543ec8d49ca"
     },
     {
       "path": "resources/office-chair-external-dependency.json",
@@ -14024,8 +17134,8 @@
     },
     {
       "path": "resources/publication-scope.json",
-      "bytes": 1103,
-      "sha256": "d673770e188a199d2fbc7866c621178836f77ea41850abdfc16a761095b9c119"
+      "bytes": 1519,
+      "sha256": "0e5b7978bc3615c8fff239ddfae25bfef077754b021bbd344f5003c4bc11f5ff"
     },
     {
       "path": "resources/redistribution-status.json",
@@ -14034,8 +17144,8 @@
     },
     {
       "path": "resources/scene-downloads.json",
-      "bytes": 1547,
-      "sha256": "df2b6e0d1bbf4ec63d0e302160ddcfb1a478f077c7d90163d981e18d007d185f"
+      "bytes": 2175,
+      "sha256": "95d199e271b34e6a9e201ff143cce325fd645b64fa21661048648469d8211b44"
     },
     {
       "path": "resources/weight-exclusions.json",
@@ -14789,8 +17899,8 @@
     },
     {
       "path": "tools/scenes.py",
-      "bytes": 3212,
-      "sha256": "47cad7089622b0be4a0f948e359b83b439158cb601abb646f69651ed5e2a41b7"
+      "bytes": 3230,
+      "sha256": "945ece5a2507390f1773443d726e3e558aabbaa4a85ad5fbe724339941538b59"
     },
     {
       "path": "tools/seal_candidate.py",
@@ -15207,5 +18317,7 @@
       "bytes": 310,
       "sha256": "b189b42538714e73790a05894a53769466c0ac49fa3cfabaf40e8b555e1e7a27"
     }
-  ]
+  ],
+  "file_count": 3663,
+  "bytes": 65170447
 }

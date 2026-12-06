@@ -46,7 +46,7 @@ def main():
   with target.open('rb') as f:
    while block:=f.read(8<<20):h.update(block);size+=len(block)
   if size!=r['bytes'] or h.hexdigest()!=r['sha256']:raise ValueError('File identity differs')
- receipt=dict(status='passed',resource_id=r['id'],revision=catalog['revision'],bytes=size,sha256=h.hexdigest(),operation=a.action,full_payload_verified=True,extracted=False)
+ receipt=dict(status='passed',resource_id=r['id'],revision=r.get('revision',catalog['revision']),bytes=size,sha256=h.hexdigest(),operation=a.action,full_payload_verified=True,extracted=False)
  (out/(r['id']+'-'+a.action+'.json')).write_text(json.dumps(receipt,indent=2)+'\n');print(json.dumps(receipt))
 if __name__=='__main__':
  try:main()

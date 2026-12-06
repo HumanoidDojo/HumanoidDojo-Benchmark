@@ -42,3 +42,7 @@ Limestone 1 的历史标准 CC0 依据已补强，保留高分辨率文件历史
 ## 办公椅外部依赖方案
 
 已选择厂商自行获取方案；[获取说明](docs/asset-license-review/OFFICE-CHAIR-ACQUISITION.md)和[策略](resources/office-chair-external-dependency.json)记录当前状态。旧 full40 归档已在候选下载入口禁用，现有远端载荷尚未拆除；本地装配流程尚未验收。该变更不表示厂商已授权，也不表示旧历史归档可直接公开。
+
+## 741 H01/01 复现入口
+
+`portable/xr1_h01/`保存741验证快照的运行代码、配置及移植启动器；`source-provenance.json`记录搬迁前的文件身份，原许可证和文件头保留。XR-1、robosuite、HumanoidBench、SONIC等第三方代码仍适用各自原许可。Hugging Face场景资产和外部权重不因本入口而被重新授权为MIT。Isaac Sim由使用者按NVIDIA条款另行安装，Docker镜像仅提供构建配方。

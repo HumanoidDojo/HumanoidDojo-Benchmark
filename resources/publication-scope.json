@@ -19,5 +19,13 @@
   "training_reproduction_caveat": "Training may require user-acquired base weights. Unknown historical base revisions remain documented limitations; no latest-version substitution.",
   "original_data_modified": false,
   "sealed_candidates_modified": false,
-  "published": false
+  "published": false,
+  "xr1_h01_extension": {
+    "code": "portable/xr1_h01",
+    "scene": "xr1-h01-741-v1",
+    "scene_contains_weights": false,
+    "controller_acquisition": "private versioned mirror of two original nvidia/GEAR-SONIC ONNX files, explicitly authorized by owner",
+    "trained_checkpoint": "User explicitly excluded XR-1 checkpoint upload; local files required and SHA256 verified",
+    "visibility_changed": false
+  }
 }

@@ -1,0 +1,56 @@
+{
+  "id": "xr1-h01-741-v1",
+  "repository": "HumanoidLab/HumanoidDojo-Scenes",
+  "revision": "78ced7bb611b1d70d75141c0224032ae711cb7ae",
+  "scene": {
+    "hub_path": "reproductions/xr1-h01-741-v1/xr1-h01-741-v1.tar.gz",
+    "filename": "xr1-h01-741-v1.tar.gz",
+    "bytes": 691093677,
+    "sha256": "65ccd33bacb79a01b2cb4f86fb207f6b2d7dbbdb283fc6f0509fe86cdd295ea6"
+  },
+  "checkpoint": {
+    "step": 40000,
+    "files": [
+      {
+        "path": "data_features.json",
+        "bytes": 7522,
+        "sha256": "986554415d9aee4c5a3eb1168d2ac7ce3509f3ffddcd35c3e0e2006c1e74ea61"
+      },
+      {
+        "path": "pretrained_model/config.json",
+        "bytes": 2408,
+        "sha256": "af8216e7c31b3fe1e9c84e69e8441a6370be52ad51ba8f7521dd933ab14d20a8"
+      },
+      {
+        "path": "pretrained_model/model.safetensors",
+        "bytes": 8283537508,
+        "sha256": "156ebc648f7eab90ac0dc45d3b0e0a0a0f79fa0b7daf2c37a24069cff8b79d55"
+      }
+    ],
+    "distribution": "user-provided",
+    "source": "XR-1 apartment_v3_20261130/H01_H10/train40k_batch128_8gpu_q-cd86ab130c104ada-a1_di-20261104190854-nzbn5/checkpoint-40000"
+  },
+  "validation_scope": "one frozen H01/01 case; independent success rate not measured",
+  "controllers": [
+    {
+      "path": "runtime/h01-eval/assets/sonic/gear_sonic_deploy/policy/release/model_decoder.onnx",
+      "bytes": 40900688,
+      "sha256": "c7241a123eaa36b5d64bad19540efde93cac1ad443bd4572fd12ca99898118ed",
+      "filename": "model_decoder.onnx",
+      "repository": "nvidia/GEAR-SONIC",
+      "revision": "6733128a3d8a523b1418b06bca3cdf61c8b0987f",
+      "source_url": "https://huggingface.co/nvidia/GEAR-SONIC/resolve/6733128a3d8a523b1418b06bca3cdf61c8b0987f/model_decoder.onnx",
+      "hub_path": "reproductions/xr1-h01-741-v1/controllers/model_decoder.onnx"
+    },
+    {
+      "path": "runtime/h01-eval/assets/sonic/gear_sonic_deploy/policy/release/model_encoder.onnx",
+      "bytes": 50100513,
+      "sha256": "013ab0287236aa2721e13f1e936d699db982302d0de0bfcdae76d5c3245362d3",
+      "filename": "model_encoder.onnx",
+      "repository": "nvidia/GEAR-SONIC",
+      "revision": "6733128a3d8a523b1418b06bca3cdf61c8b0987f",
+      "source_url": "https://huggingface.co/nvidia/GEAR-SONIC/resolve/6733128a3d8a523b1418b06bca3cdf61c8b0987f/model_encoder.onnx",
+      "hub_path": "reproductions/xr1-h01-741-v1/controllers/model_encoder.onnx"
+    }
+  ]
+}

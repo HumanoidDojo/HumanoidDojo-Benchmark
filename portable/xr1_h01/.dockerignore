@@ -1,0 +1,5 @@
+*
+!Dockerfile.sim
+!Dockerfile.policy
+!sim-requirements.txt
+!policy-requirements.txt

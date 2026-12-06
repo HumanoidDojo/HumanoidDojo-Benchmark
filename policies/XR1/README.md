@@ -11,3 +11,7 @@
 此结论仅覆盖 H01 诊断训练方法。40000 步配方尚未完整执行，其他任务、五指手和 XR-1 闭环未完成验收，不列为正式 baseline。
 
 原始 `source-files.json`、`environment-record.json`、`recipe-index.json` 保留历史身份；旧 V3 配方未改名成 V4。新环境版本及兼容性补丁单独冻结。按原始哈希补齐的 20 个 datasets 工具源码保存在 portable/xr1/source-supplement 中，不修改原归档。
+
+## H01/01 正式权重闭环复现
+
+使用正式 checkpoint-40000、741场景及Isaac Sim渲染的单轮入口见 [复现指南](../../portable/xr1_h01/README.md)。此入口的权重和范围独立于上述50步训练诊断，结果仅代表冻结H01/01样例。

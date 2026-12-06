@@ -1,3 +1,9 @@
+# 741 H01/01 增量更新
+
+所有者已授权将 741 验证场景和渲染流程集成到 GuoErXing/HumanoidDojo-New，并更新 HumanoidLab/HumanoidDojo-Scenes。新增资源位于 `reproductions/xr1-h01-741-v1/`，GitHub 入口为 `portable/xr1_h01/`，固定版本见其 release.json。既有资源不覆盖，私有仓库不转公开，旧 full40 禁用状态不变。
+
+本次与下方历史候选的“仅本地封存”约定分开；旧资源许可暂缓项继续有效。新增包的授权下载和单例复现不代表匿名访问或全部任务验收。
+
 # 手动发布与暂缓事项
 
 本轮候选为 HumanoidDojo-runtime-rc7-20261206；与旧 rc6 分开封存。先运行 `python3 -I -B tools/check_candidate.py` 检查包内文件完整性，再按 README 安装 CLI。候选外的封存收据给出归档 SHA256。

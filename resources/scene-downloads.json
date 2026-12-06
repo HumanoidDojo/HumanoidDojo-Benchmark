@@ -1,5 +1,5 @@
 {
-  "repository": "FOrElysias/HumanoidDojo-Scenes",
+  "repository": "HumanoidLab/HumanoidDojo-Scenes",
   "revision": "ba730e1c225575a87115750410f9f1b967721f04",
   "private": true,
   "resources": [
@@ -23,6 +23,17 @@
       "url": "https://huggingface.co/datasets/FOrElysias/HumanoidDojo-Scenes/resolve/ba730e1c225575a87115750410f9f1b967721f04/scenes/20261206/fivefinger-cpu-without-weights-20261206.tar.gz",
       "bytes": 1115785055,
       "sha256": "3fd645ff9d64e2f8ac4a6cf7a4ac3bc4891c61136a434e11b9cf2dd27cd273bf"
+    },
+    {
+      "id": "xr1-h01-741-v1",
+      "revision": "78ced7bb611b1d70d75141c0224032ae711cb7ae",
+      "url": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes/resolve/78ced7bb611b1d70d75141c0224032ae711cb7ae/reproductions/xr1-h01-741-v1/xr1-h01-741-v1.tar.gz",
+      "bytes": 691093677,
+      "sha256": "65ccd33bacb79a01b2cb4f86fb207f6b2d7dbbdb283fc6f0509fe86cdd295ea6",
+      "download_enabled": true,
+      "contains_model_weights": false,
+      "guide": "portable/xr1_h01/README.md",
+      "scope": "H01 / frozen initial 01; SONIC controllers downloaded separately; XR-1 checkpoint is user-provided"
     }
   ]
 }
