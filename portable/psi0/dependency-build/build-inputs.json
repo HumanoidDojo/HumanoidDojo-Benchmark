@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "scope": "derived build v1, does not replace historical GPU lock",
+  "builder_image": "python@sha256:6336fe3c7208be86d29f1fda369fd348790ecf7bdc7359f9b1cdb4eea53052a7",
+  "builder_platform": "linux/amd64",
+  "source_date_epoch": "1704067200",
+  "inputs": [
+    {
+      "path": "sources/antlr4_python3_runtime.tar.gz",
+      "url": "https://files.pythonhosted.org/packages/3e/38/7859ff46355f76f8d19459005ca000b6e7012f2f1ca597746cbcd1fbfe5e/antlr4-python3-runtime-4.9.3.tar.gz",
+      "sha256": "f224469b4168294902bb1efa80a8bf7855f24c99aef99cbefc1bcd3cce77881b",
+      "bytes": 117034
+    },
+    {
+      "path": "sources/evdev.tar.gz",
+      "url": "https://files.pythonhosted.org/packages/05/50/629b011a7f61cb2fca754ea8631575784bf8605a1ec4d6970a010bc54e2b/evdev-1.6.1.tar.gz",
+      "sha256": "299db8628cc73b237fc1cc57d3c2948faa0756e2a58b6194b5bf81dc2081f1e3",
+      "bytes": 26146
+    },
+    {
+      "path": "sources/lerobot.tar.gz",
+      "url": "https://codeload.github.com/songlin/lerobot/tar.gz/09929d8057b044b53aecaf5c6d7eb71f99e8beb9",
+      "sha256": "5e86d8090e079ca1290ed33c742e7e4777270ed0d6b8f30efe6aa365b2b98e51",
+      "bytes": 5697527
+    },
+    {
+      "path": "build-tools/setuptools-79.0.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/0d/6d/b4752b044bf94cb802d88a888dc7d288baaf77d7910b7dedda74b5ceea0c/setuptools-79.0.1-py3-none-any.whl",
+      "sha256": "e147c0549f27767ba362f9da434eab9c5dc0045d5304feb602a0af001089fc51",
+      "bytes": 1256281
+    },
+    {
+      "path": "build-tools/setuptools-80.9.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/a3/dc/17031897dae0efacfea57dfd3a82fdd2a2aeb58e0ff71b77b87e44edc772/setuptools-80.9.0-py3-none-any.whl",
+      "sha256": "062d34222ad13e0cc312a4c02d73f059e86a4acbfbdea8f8f76b28c99f306922",
+      "bytes": 1201486
+    },
+    {
+      "path": "build-tools/wheel-0.45.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/0b/2c/87f3254fd8ffd29e4c02732eee68a83a1d3c346ae39bc6822dcbcb697f2b/wheel-0.45.1-py3-none-any.whl",
+      "sha256": "708e7481cc80179af0e556bbf0cc00b8444c7321e2700b8d8580231d13017248",
+      "bytes": 72494
+    },
+    {
+      "path": "build-tools/packaging-25.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/20/12/38679034af332785aac8774540895e234f4d07f7545804097de4b666afd8/packaging-25.0-py3-none-any.whl",
+      "sha256": "29572ef2b1f17581046b3a2227d5c611fb25ec70ca1ba8554b24b0e69331a484",
+      "bytes": 66469
+    },
+    {
+      "path": "sources/ANTLR4-LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/antlr/antlr4/4.9.3/LICENSE.txt",
+      "sha256": "b1b379fcaf3219593a4c433feb1b35c780bed23fafaae440b1ae2771a9521e3a",
+      "bytes": 2699
+    }
+  ],
+  "packages": [
+    {
+      "archive": "antlr4_python3_runtime.tar.gz",
+      "name": "antlr4-python3-runtime",
+      "version": "4.9.3",
+      "expected_filename": "antlr4_python3_runtime-4.9.3-py3-none-any.whl",
+      "setuptools": "79.0.1",
+      "historical_sha256": "3c281352b4b5970fbd7c86d574761c09c467a33850799f1b726371b5ac862d13"
+    },
+    {
+      "archive": "evdev.tar.gz",
+      "name": "evdev",
+      "version": "1.6.1",
+      "expected_filename": "evdev-1.6.1-cp311-cp311-linux_x86_64.whl",
+      "setuptools": "79.0.1",
+      "historical_sha256": "36aee604591204aea8f87624c6e55b5a9013596dae276e80d00683934ec68afe"
+    },
+    {
+      "archive": "lerobot.tar.gz",
+      "name": "lerobot",
+      "version": "0.3.3",
+      "expected_filename": "lerobot-0.3.3-py3-none-any.whl",
+      "setuptools": "80.9.0",
+      "historical_sha256": "74cdaea832ad7a83c0493d35b0527ca0527978fb00b94182c203849538896d27"
+    }
+  ]
+}

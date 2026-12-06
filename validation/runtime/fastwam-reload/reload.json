@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "strict_load": true,
+  "predictions": [
+    {
+      "frame": 100,
+      "shape": [
+        32,
+        78
+      ],
+      "finite": true
+    },
+    {
+      "frame": 200,
+      "shape": [
+        32,
+        78
+      ],
+      "finite": true
+    }
+  ],
+  "elapsed_seconds": 114.97633528709412,
+  "closed_loop": "not_run"
+}

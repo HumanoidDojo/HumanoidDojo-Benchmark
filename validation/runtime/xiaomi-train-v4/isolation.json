@@ -1,0 +1,12 @@
+{
+  "network": "none",
+  "inputs_readonly": true,
+  "source": "/source",
+  "package_paths": [
+    "/source",
+    "/packages",
+    "/packages-base",
+    "/python/lib/python3.11/site-packages"
+  ],
+  "editable_hooks_disabled": true
+}

@@ -1,0 +1,69 @@
+{
+  "candidate_id": "HumanoidDojo-runtime-rc7-20261206",
+  "enabled": [
+    "doctor",
+    "tasks",
+    "models",
+    "dependencies",
+    "check",
+    "data",
+    "conversion-deps",
+    "convert",
+    "training-source",
+    "training-deps",
+    "training-wheelhouse",
+    "training-preflight",
+    "train",
+    "infer",
+    "scenes"
+  ],
+  "disabled_groups": {
+    "scoring_runtime": {
+      "commands": [
+        "score",
+        "score-suite"
+      ],
+      "reason": "Scoring vendor code and offline binary dependencies are absent.",
+      "required": [
+        "extensions/scoring/vendor",
+        "extensions/scoring/runtime",
+        "extensions/scoring/native/libphysics_snapshot.so"
+      ],
+      "acquisition": "Scoring methods and source identities remain archived; no complete public dependency download recipe has been accepted.",
+      "available": false,
+      "missing_in_subset": [
+        "extensions/scoring/vendor",
+        "extensions/scoring/runtime",
+        "extensions/scoring/native/libphysics_snapshot.so"
+      ]
+    },
+    "scenes": {
+      "commands": [
+        "eval",
+        "scene-verify",
+        "scene-prepare",
+        "scene-dependencies",
+        "accept-cpu"
+      ],
+      "reason": "Physics scenes/initial states, renderer/control bundles and parts of the runtime are not included.",
+      "required": [
+        "benchmark/resources/scenes/full40.tar.zst",
+        "benchmark/runtime"
+      ],
+      "acquisition": "Three fixed-revision scene download URLs are integrated. Scene downloads do not provide the complete scoring/closed-loop dependency combination.",
+      "available": false,
+      "missing_in_subset": [
+        "benchmark/resources/scenes/full40.tar.zst",
+        "benchmark/runtime"
+      ]
+    }
+  },
+  "note": "Disabled commands cannot be enabled merely by copying folders into this sealed candidate; a new reviewed and validated candidate is required.",
+  "supported_conversion": {
+    "model": "psi0",
+    "frequency_hz": 30,
+    "environment": "fixed CPython 3.12 Linux x86_64 CPU container",
+    "dependencies": "portable/psi0/cpu/dependencies.json",
+    "host_fallback": false
+  }
+}

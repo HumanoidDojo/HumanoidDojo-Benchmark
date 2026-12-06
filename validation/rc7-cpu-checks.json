@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "test": "tools/test_dataset_v4.py",
+      "exit_code": 0,
+      "output_tail": "_credential_retained\",\n    \"http_downgrade_rejected\",\n    \"verified_bytes_accepted\",\n    \"truncated_transfer_retried_with_full_hash\",\n    \"persistent_corruption_rejected_after_bounded_retries\",\n    \"access_denial_not_retried\",\n    \"retry_preserves_existing_destination\",\n    \"truncated_rejected\",\n    \"corrupt_rejected\",\n    \"oversized_rejected\",\n    \"extra_file_rejected\",\n    \"existing_output_rejected\",\n    \"original_dataset_tree_protected\"\n  ],\n  \"scope\": \"synthetic downloader boundary tests\"\n}\n"
+    },
+    {
+      "test": "tests/test_methods_cli.py",
+      "exit_code": 0,
+      "output_tail": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.370s\n\nOK\n"
+    },
+    {
+      "test": "tests/test_conversion_boundaries.py",
+      "exit_code": 0,
+      "output_tail": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.016s\n\nOK\n"
+    },
+    {
+      "test": "tests/test_source_reconstruction.py --source <previously-downloaded-frozen-source>",
+      "exit_code": 0,
+      "tests": 4,
+      "initial_invocation_note": "First invocation omitted required source argument and exited 2; corrected invocation passed all four checks."
+    }
+  ],
+  "unchanged_conversion_semantics": "Prior acceptance retained; semantic converter was not modified in rc7"
+}

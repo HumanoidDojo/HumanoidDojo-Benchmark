@@ -1,0 +1,258 @@
+{
+  "rewritten_missing_links": [
+    {
+      "document": "THIRD_PARTY.md",
+      "unavailable_reference": "portable/psi0/gpu/vendor/ANTLR4-LICENSE.txt"
+    },
+    {
+      "document": "policies/XiaomiXR1/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/Xiaomi-Robotics-1/sonic/setup.py"
+    },
+    {
+      "document": "policies/FastWAM/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/FastWAM/pyproject.toml"
+    },
+    {
+      "document": "policies/StarVLA/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/starvla/source/examples/LIBERO-plus/eval_files/libero_plus_requirements.txt"
+    },
+    {
+      "document": "policies/StarVLA/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/starvla/source/examples/Robotwin/eval_files/requirements.txt"
+    },
+    {
+      "document": "policies/StarVLA/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/starvla/source/pyproject.toml"
+    },
+    {
+      "document": "policies/StarVLA/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/starvla/source/requirements.txt"
+    },
+    {
+      "document": "policies/OpenWAM/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/OpenWAM/pyproject.toml"
+    },
+    {
+      "document": "policies/OpenWAM/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/OpenWAM/requirements-runtime.txt"
+    },
+    {
+      "document": "policies/OpenWAM/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/OpenWAM/vendor/OpenWAM/benchmarks/libero/environment.yml"
+    },
+    {
+      "document": "policies/OpenWAM/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/OpenWAM/vendor/OpenWAM/benchmarks/libero/requirements-labtasker.txt"
+    },
+    {
+      "document": "policies/OpenWAM/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/OpenWAM/vendor/OpenWAM/benchmarks/libero-plus/environment.yml"
+    },
+    {
+      "document": "policies/OpenWAM/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/OpenWAM/vendor/OpenWAM/benchmarks/robocasa365/environment.yml"
+    },
+    {
+      "document": "policies/OpenWAM/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/OpenWAM/vendor/OpenWAM/benchmarks/robotwin/requirements-labtasker.txt"
+    },
+    {
+      "document": "policies/OpenWAM/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/OpenWAM/vendor/OpenWAM/docker/requirements-cu128.txt"
+    },
+    {
+      "document": "policies/Psi0/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/Psi0/baselines/dp/requirements-dp.txt"
+    },
+    {
+      "document": "policies/Psi0/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/Psi0/baselines/dreamzero/requirements-dreamzero.txt"
+    },
+    {
+      "document": "policies/Psi0/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/Psi0/baselines/pi05/requirements-openpi.txt"
+    },
+    {
+      "document": "policies/Psi0/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/Psi0/pyproject.toml"
+    },
+    {
+      "document": "policies/Psi0/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/Psi0/real/pyproject.toml"
+    },
+    {
+      "document": "policies/Psi0/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/Psi0/src/InternVLA-M1/pyproject.toml"
+    },
+    {
+      "document": "policies/Psi0/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/Psi0/src/egovla/VILA/pyproject.toml"
+    },
+    {
+      "document": "policies/Psi0/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/Psi0/src/egovla/pyproject.toml"
+    },
+    {
+      "document": "policies/GR00T/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/Isaac-GR00T/examples/rebot-arm-dm/pyproject.toml"
+    },
+    {
+      "document": "policies/GR00T/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/Isaac-GR00T/gr00t/eval/real_robot/SO100/pyproject.toml"
+    },
+    {
+      "document": "policies/GR00T/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/Isaac-GR00T/gr00t/model/gr00t_n1d7/setup.py"
+    },
+    {
+      "document": "policies/GR00T/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/Isaac-GR00T/pyproject.toml"
+    },
+    {
+      "document": "policies/GR00T/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/Isaac-GR00T/scripts/deployment/jetson/pyproject.toml"
+    },
+    {
+      "document": "policies/GR00T/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/Isaac-GR00T/scripts/deployment/spark/pyproject.toml"
+    },
+    {
+      "document": "policies/GR00T/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/Isaac-GR00T/scripts/lerobot_conversion/pyproject.toml"
+    },
+    {
+      "document": "policies/XR1/README.md",
+      "unavailable_reference": "../../validation/release-xr1-training.json"
+    },
+    {
+      "document": "policies/pi05/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/pi05/external/lerobot/pyproject.toml"
+    },
+    {
+      "document": "policies/pi05/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/pi05/external/openpi/examples/aloha_real/requirements.in"
+    },
+    {
+      "document": "policies/pi05/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/pi05/external/openpi/examples/aloha_real/requirements.txt"
+    },
+    {
+      "document": "policies/pi05/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/pi05/external/openpi/examples/aloha_sim/requirements.in"
+    },
+    {
+      "document": "policies/pi05/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/pi05/external/openpi/examples/aloha_sim/requirements.txt"
+    },
+    {
+      "document": "policies/pi05/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/pi05/external/openpi/examples/libero/requirements.in"
+    },
+    {
+      "document": "policies/pi05/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/pi05/external/openpi/examples/libero/requirements.txt"
+    },
+    {
+      "document": "policies/pi05/README.md",
+      "unavailable_reference": "../../benchmark/sources/models/pi05/external/openpi/examples/simple_client/requirements.in"
+    },
+    {
+      "document": "portable/psi0/README.md",
+      "unavailable_reference": "validation/gpu/README.md"
+    },
+    {
+      "document": "portable/psi0/gpu/README.md",
+      "unavailable_reference": "../validation/gpu/README.md"
+    },
+    {
+      "document": "portable/psi0/weights/README.md",
+      "unavailable_reference": "validation/acceptance.json"
+    },
+    {
+      "document": "docs/PSI0-DOWNLOAD-ACCEPTANCE.md",
+      "unavailable_reference": "../validation/psi0-download/"
+    },
+    {
+      "document": "docs/LICENSE-REVIEW.md",
+      "unavailable_reference": "../portable/psi0/gpu/vendor/LICENSE-SOURCES.json"
+    },
+    {
+      "document": "docs/ASSET-REVIEW-STATUS.md",
+      "unavailable_reference": "../validation/asset-review-integration.json"
+    },
+    {
+      "document": "docs/CANDIDATE-SCOPE.md",
+      "unavailable_reference": "../release/STATUS.json"
+    },
+    {
+      "document": "docs/SUPPORT.md",
+      "unavailable_reference": "../release/STATUS.json"
+    },
+    {
+      "document": "docs/SUPPORT.md",
+      "unavailable_reference": "../validation/release-dataset-full.json"
+    },
+    {
+      "document": "docs/SUPPORT.md",
+      "unavailable_reference": "../validation/release-psi0-training.json"
+    },
+    {
+      "document": "docs/SUPPORT.md",
+      "unavailable_reference": "../validation/release-historical-replay.json"
+    },
+    {
+      "document": "docs/SUPPORT.md",
+      "unavailable_reference": "../validation/release-fivefinger-scoring.json"
+    },
+    {
+      "document": "docs/SUPPORT.md",
+      "unavailable_reference": "../validation/release-cli-install.json"
+    },
+    {
+      "document": "docs/SUPPORT.md",
+      "unavailable_reference": "../validation/release-independent-cpu.json"
+    },
+    {
+      "document": "docs/SUPPORT.md",
+      "unavailable_reference": "../validation/release-xr1-training.json"
+    },
+    {
+      "document": "docs/LOCAL-CLOSED-LOOP-ACCEPTANCE.md",
+      "unavailable_reference": "../validation/release-local-closed-loop.json"
+    },
+    {
+      "document": "benchmark/docs/training.md",
+      "unavailable_reference": "../sources/training/apartment_v3_7models_20261130/plan.json"
+    },
+    {
+      "document": "benchmark/docs/training.md",
+      "unavailable_reference": "../sources/training/dex_fivefinger_newS01_20261203/plan.json"
+    },
+    {
+      "document": "benchmark/docs/training.md",
+      "unavailable_reference": "../sources/training/fixed_lane_profiles_20261202/plan.json"
+    },
+    {
+      "document": "benchmark/docs/training.md",
+      "unavailable_reference": "../sources/training/gripper_fourmodel_smoke_20261202/plan.json"
+    },
+    {
+      "document": "benchmark/docs/training.md",
+      "unavailable_reference": "../sources/training/industry_v3_7models_20261201/plan.json"
+    },
+    {
+      "document": "benchmark/docs/training.md",
+      "unavailable_reference": "../sources/training/office_v3_7models_20261201/plan.json"
+    },
+    {
+      "document": "benchmark/docs/training.md",
+      "unavailable_reference": "../sources/training/realrobot_v3_maching_20261202/plan.json"
+    },
+    {
+      "document": "benchmark/docs/training.md",
+      "unavailable_reference": "../sources/training/retail_v3_6models_20261202/plan.json"
+    }
+  ],
+  "scope": "Missing Markdown file links only; archived code/config paths are provenance, not current runtime inputs",
+  "archival_scope": "Inherited earlier export audit; rc6 additions and source exclusions are described in release/CHANGES.json and release/RC6-SOURCE-CHANGES.json. Current file inventory is release/FILES.json."
+}

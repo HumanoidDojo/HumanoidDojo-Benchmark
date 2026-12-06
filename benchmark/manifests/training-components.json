@@ -1,0 +1,668 @@
+{
+  "converters": [
+    {
+      "path": "sources/training/apartment_v3_7models_20261130/assets/fastwam/H01_H10/dataset_stats.json",
+      "sha256": "e8a5ebcfd404599330d83a2ac630225a301b01e1f5cb0f97a71ea498d87ca8cd"
+    },
+    {
+      "path": "sources/training/apartment_v3_7models_20261130/assets/starvla/H01_H10/dataset_statistics.json",
+      "sha256": "7e0c93516cb8e9b44ff529225efe17bf8f3dd81d9d4475c4b32134f4cfa85a23"
+    },
+    {
+      "path": "sources/training/apartment_v3_7models_20261130/prepare_data.py",
+      "sha256": "d2a0a37108ff011fb7d42d18b1e8dd6e7ad1de3c625604d858f4c4bc1516bed6"
+    },
+    {
+      "path": "sources/training/apartment_v3_7models_20261130/prepare_psi0_30hz.py",
+      "sha256": "4740efc80846db82164599a5721787b3af71535e4c8c366cf4fef24f90ed131f"
+    },
+    {
+      "path": "sources/training/dex_fivefinger_newS01_20261203/dataset_sha256.json",
+      "sha256": "811a99d5381cb60cb678e8f22df5606f8fcb16972b2ab60755e5b367ca9a7baf"
+    },
+    {
+      "path": "sources/training/dex_fivefinger_newS01_20261203/prepare_data_release.py",
+      "sha256": "b4a1baf72996e10eb845af00def608b419ffb0d5764b4e8f6d8512f3547c712a"
+    },
+    {
+      "path": "sources/training/dex_fivefinger_newS01_20261203/psi/code/psi/deploy/upload_dataset_ms.py",
+      "sha256": "c13f8348babd65587ee65c5aec811d5cf1ac5aa31beb69b0bcb3bb547eb0aed1"
+    },
+    {
+      "path": "sources/training/dex_fivefinger_newS01_20261203/xr1/source/lerobot/common/policies/pi0/conversion_scripts/convert_pi0_to_hf_lerobot.py",
+      "sha256": "990274a0a43fe301babb4b1ac4817509290ecc8ae4d04abcf7a46849e28d85f1"
+    },
+    {
+      "path": "sources/training/dex_fivefinger_newS01_20261203/xr1/source/lerobot/scripts/push_dataset_to_hub.py",
+      "sha256": "bac767d5ea4b156ebb4f560ceac2ab0781c6b151d33cd694a4035f1f05f88254"
+    },
+    {
+      "path": "sources/training/dex_fivefinger_newS01_20261203/xr1/source/lerobot/scripts/visualize_dataset.py",
+      "sha256": "c879c9dd38ba93c0535760793b000c369980cf4dc4674cbf421b4a850b798e13"
+    },
+    {
+      "path": "sources/training/dex_fivefinger_newS01_20261203/xr1/source/lerobot/scripts/visualize_dataset_html.py",
+      "sha256": "05577d4fa7489f4d973bccf5b30b61852ef39e98b2585c56079c64d740a4d72d"
+    },
+    {
+      "path": "sources/training/gripper_fourmodel_smoke_20261202/dataset_sha256.json",
+      "sha256": "65f84d5e42a36bef81006c98b777e8458bc73dc0a124562abd449898cc684b16"
+    },
+    {
+      "path": "sources/training/gripper_fourmodel_smoke_20261202/psi/code/psi/deploy/upload_dataset_ms.py",
+      "sha256": "c13f8348babd65587ee65c5aec811d5cf1ac5aa31beb69b0bcb3bb547eb0aed1"
+    },
+    {
+      "path": "sources/training/gripper_fourmodel_smoke_20261202/task_ids_20261203T072824Z_podt2hri/Dataset.v3/dex/gripper/30hz/merge_manifest.json",
+      "sha256": "dd2c3c9eae7b24d5ade0cafc8e5f6a0f4c04d708e2ce9014a5f388206e40c9c6"
+    },
+    {
+      "path": "sources/training/gripper_fourmodel_smoke_20261202/task_ids_20261203T072824Z_podt2hri/Dataset.v3/dex/gripper/30hz/meta/dataset_identity.json",
+      "sha256": "04ed975ff1a54754ca4830c827086f1e56256cb01279873acfdef01381b31fbf"
+    },
+    {
+      "path": "sources/training/gripper_fourmodel_smoke_20261202/task_ids_20261203T072824Z_podt2hri/Dataset.v3/dex/gripper/50hz/merge_manifest.json",
+      "sha256": "7e7036c24111280c391a98baeb905317c102c8aee7a583c4ad4e9be78b868156"
+    },
+    {
+      "path": "sources/training/gripper_fourmodel_smoke_20261202/task_ids_20261203T072824Z_podt2hri/Dataset.v3/dex/gripper/50hz/meta/dataset_identity.json",
+      "sha256": "eba7ef3f9c159c1dfc8bb89dfb6eccafc31b9b84257c38634ee7560946db0052"
+    },
+    {
+      "path": "sources/training/gripper_fourmodel_smoke_20261202/task_ids_20261203T072824Z_podt2hri/Dataset.v3/dex/gripper/README.txt",
+      "sha256": "eac922712c2986262ad3d8dfbb1f35a954deeefb2e132ea696b872330ec2d795"
+    },
+    {
+      "path": "sources/training/gripper_fourmodel_smoke_20261202/task_ids_20261203T072824Z_podt2hri/jobs/gripper_fourmodel_smoke_20261202/dataset_sha256.json",
+      "sha256": "3488fd2dcea58f82f30a5f9505e53f4c9cbedf0bad9bd76314bd357577130e1e"
+    },
+    {
+      "path": "sources/training/gripper_fourmodel_smoke_20261202/xr1/source/lerobot/common/policies/pi0/conversion_scripts/convert_pi0_to_hf_lerobot.py",
+      "sha256": "990274a0a43fe301babb4b1ac4817509290ecc8ae4d04abcf7a46849e28d85f1"
+    },
+    {
+      "path": "sources/training/gripper_fourmodel_smoke_20261202/xr1/source/lerobot/scripts/push_dataset_to_hub.py",
+      "sha256": "bac767d5ea4b156ebb4f560ceac2ab0781c6b151d33cd694a4035f1f05f88254"
+    },
+    {
+      "path": "sources/training/gripper_fourmodel_smoke_20261202/xr1/source/lerobot/scripts/visualize_dataset.py",
+      "sha256": "c879c9dd38ba93c0535760793b000c369980cf4dc4674cbf421b4a850b798e13"
+    },
+    {
+      "path": "sources/training/gripper_fourmodel_smoke_20261202/xr1/source/lerobot/scripts/visualize_dataset_html.py",
+      "sha256": "05577d4fa7489f4d973bccf5b30b61852ef39e98b2585c56079c64d740a4d72d"
+    },
+    {
+      "path": "sources/training/industry_v3_7models_20261201/assets/fastwam/I01_I10/dataset_stats.json",
+      "sha256": "3cef6c3503399aa087edab6b5d7fa73065b9d4e7e6332fbe3f4d8c7d4a51963a"
+    },
+    {
+      "path": "sources/training/industry_v3_7models_20261201/prepare_data.py",
+      "sha256": "d2a0a37108ff011fb7d42d18b1e8dd6e7ad1de3c625604d858f4c4bc1516bed6"
+    },
+    {
+      "path": "sources/training/industry_v3_7models_20261201/prepare_psi0_30hz.py",
+      "sha256": "a24689abad68d3871283cccc2487ce257fb744e066fb42c18defc7a34c67a36f"
+    },
+    {
+      "path": "sources/training/office_v3_7models_20261201/assets/fastwam/O01_O10/dataset_stats.json",
+      "sha256": "0bf30bcd4d274225d9e6f42289c76bd428f78051ebc50f76dbd6205c0c8be8e5"
+    },
+    {
+      "path": "sources/training/office_v3_7models_20261201/prepare_data.py",
+      "sha256": "d2a0a37108ff011fb7d42d18b1e8dd6e7ad1de3c625604d858f4c4bc1516bed6"
+    },
+    {
+      "path": "sources/training/office_v3_7models_20261201/prepare_psi0_30hz.py",
+      "sha256": "99b8a3fd7b979ff26a539632b3f6a81b2c377496719ea08da4691027b102d729"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/psi/code/psi/deploy/upload_dataset_ms.py",
+      "sha256": "c13f8348babd65587ee65c5aec811d5cf1ac5aa31beb69b0bcb3bb547eb0aed1"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/xr1/source/lerobot/common/policies/pi0/conversion_scripts/convert_pi0_to_hf_lerobot.py",
+      "sha256": "990274a0a43fe301babb4b1ac4817509290ecc8ae4d04abcf7a46849e28d85f1"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/xr1/source/lerobot/scripts/push_dataset_to_hub.py",
+      "sha256": "bac767d5ea4b156ebb4f560ceac2ab0781c6b151d33cd694a4035f1f05f88254"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/xr1/source/lerobot/scripts/visualize_dataset.py",
+      "sha256": "c879c9dd38ba93c0535760793b000c369980cf4dc4674cbf421b4a850b798e13"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/xr1/source/lerobot/scripts/visualize_dataset_html.py",
+      "sha256": "05577d4fa7489f4d973bccf5b30b61852ef39e98b2585c56079c64d740a4d72d"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/psi0_tactile/datasets_cache/_gaozt-test1_guoerxin_guobench_jobs_psi0_xr1_bench2dex_smoke_20261204_psi0_tactile_datasets_cache_parquet_default-06be1cc954dec314_0.0.0_9c460aabd2aa27d1496e5e38d2060760561f0ac2cd6a110134eefa5b3f153b8d.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/psi0_tactile/datasets_cache/parquet/default-06be1cc954dec314/0.0.0/9c460aabd2aa27d1496e5e38d2060760561f0ac2cd6a110134eefa5b3f153b8d/dataset_info.json",
+      "sha256": "9e16146eb06b3b98b17ab9efef70dcea18f110bed6635758e152783abc7fa555"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/psi0_tactile/datasets_cache/parquet/default-06be1cc954dec314/0.0.0/9c460aabd2aa27d1496e5e38d2060760561f0ac2cd6a110134eefa5b3f153b8d.incomplete_info.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/psi0_tactile/datasets_cache/parquet/default-06be1cc954dec314/0.0.0/9c460aabd2aa27d1496e5e38d2060760561f0ac2cd6a110134eefa5b3f153b8d_builder.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "sources/training/realrobot_v3_maching_20261202/dataset_sha256.json",
+      "sha256": "d6efa89bda6d397085fcd33b51c1e4733efd6d94e1c845760195c93989b2843b"
+    },
+    {
+      "path": "sources/training/realrobot_v3_maching_20261202/prepare_data.py",
+      "sha256": "d56fde76fdff3d40e583a6704e870c80c4eab5b2b9c8aff84e49911deb212b44"
+    },
+    {
+      "path": "sources/training/retail_v3_6models_20261202/assets/fastwam/R01_R10/dataset_stats.json",
+      "sha256": "bcdbbc03a313a1e650e96d414b69b0c24f34eb1d0127e66928236db32ecd101e"
+    },
+    {
+      "path": "sources/training/retail_v3_6models_20261202/prepare_data.py",
+      "sha256": "d2a0a37108ff011fb7d42d18b1e8dd6e7ad1de3c625604d858f4c4bc1516bed6"
+    },
+    {
+      "path": "sources/training/retail_v3_6models_20261202/prepare_psi0_30hz.py",
+      "sha256": "d4fcbfa9b30583fd3d1032c22d12e25695999549f90e852aecda5968645fa14b"
+    }
+  ],
+  "adapters": [
+    {
+      "path": "sources/training/apartment_v3_7models_20261130/fastwam_entry.py",
+      "sha256": "81df23d670542029d0007e4d9d56e5b38ed6f4f748b23079c9c02a064b99f54f"
+    },
+    {
+      "path": "sources/training/apartment_v3_7models_20261130/groot_entry.py",
+      "sha256": "95f3810f87e929b68cfd06f647bf59a6c03b42c796ef319b833d45f8ec49493a"
+    },
+    {
+      "path": "sources/training/apartment_v3_7models_20261130/h01_training.py",
+      "sha256": "f94756134c5b4d0a158cb067e75ae4f7e9f7e640deceb6748b971f9e1000db3b"
+    },
+    {
+      "path": "sources/training/apartment_v3_7models_20261130/joint_train.py",
+      "sha256": "e90e7e2163b1ea30f6017d3d876f1ba70926a1fad2441e5f04717593b17ef0e5"
+    },
+    {
+      "path": "sources/training/apartment_v3_7models_20261130/openwam_entry.py",
+      "sha256": "9e1956657cf8e522a4b3c1b3d4900c7e76948476e8d06df5be3b4b5f37dd8ef7"
+    },
+    {
+      "path": "sources/training/apartment_v3_7models_20261130/pi05_entry.py",
+      "sha256": "2a646c53b7b6caf3d88fdf6659f4978e63f4810ed8eda20871f1f77aa19875ed"
+    },
+    {
+      "path": "sources/training/apartment_v3_7models_20261130/starvla_entry.py",
+      "sha256": "3f0792bf50beb1142be560b4bc2eda7e628e96a15362ca8a6002c934db93b6fc"
+    },
+    {
+      "path": "sources/training/apartment_v3_7models_20261130/train_entry.py",
+      "sha256": "670b972849d6f7185b368f98731dcc756dd56d3c36407a3fef5e71ecf462bc6a"
+    },
+    {
+      "path": "sources/training/apartment_v3_7models_20261130/xiaomi_entry.py",
+      "sha256": "a4d90231671245311a84d50201b1d883f308454111359ce50a11c0d149cb4493"
+    },
+    {
+      "path": "sources/training/dex_fivefinger_newS01_20261203/psi/dex_entry.py",
+      "sha256": "855fe6a6d15a9ba0be874552f6fc1891c6f3d4c004d980cc5b5ce4aec99c3545"
+    },
+    {
+      "path": "sources/training/dex_fivefinger_newS01_20261203/xr1/dex_entry.py",
+      "sha256": "3ded4ae8c78d4a0c7b8cab8a385316608c4be95a417bfd596d1f2cb39f626998"
+    },
+    {
+      "path": "sources/training/dex_fivefinger_newS01_20261203/xr1/h01_training.py",
+      "sha256": "f94756134c5b4d0a158cb067e75ae4f7e9f7e640deceb6748b971f9e1000db3b"
+    },
+    {
+      "path": "sources/training/gripper_fourmodel_smoke_20261202/psi/dex_entry.py",
+      "sha256": "9888c7b5151c1db28d139f9af6ed8f3d288b076074094123a20e620559b28e10"
+    },
+    {
+      "path": "sources/training/gripper_fourmodel_smoke_20261202/xr1/dex_entry.py",
+      "sha256": "4214a28d8d8386e32170003f997713a4498c1f2103c263c125e803823a135c98"
+    },
+    {
+      "path": "sources/training/gripper_fourmodel_smoke_20261202/xr1/h01_training.py",
+      "sha256": "f94756134c5b4d0a158cb067e75ae4f7e9f7e640deceb6748b971f9e1000db3b"
+    },
+    {
+      "path": "sources/training/industry_v3_7models_20261201/fastwam_entry.py",
+      "sha256": "81df23d670542029d0007e4d9d56e5b38ed6f4f748b23079c9c02a064b99f54f"
+    },
+    {
+      "path": "sources/training/industry_v3_7models_20261201/groot_entry.py",
+      "sha256": "95f3810f87e929b68cfd06f647bf59a6c03b42c796ef319b833d45f8ec49493a"
+    },
+    {
+      "path": "sources/training/industry_v3_7models_20261201/h01_training.py",
+      "sha256": "f94756134c5b4d0a158cb067e75ae4f7e9f7e640deceb6748b971f9e1000db3b"
+    },
+    {
+      "path": "sources/training/industry_v3_7models_20261201/joint_train.py",
+      "sha256": "e90e7e2163b1ea30f6017d3d876f1ba70926a1fad2441e5f04717593b17ef0e5"
+    },
+    {
+      "path": "sources/training/industry_v3_7models_20261201/openwam_entry.py",
+      "sha256": "9e1956657cf8e522a4b3c1b3d4900c7e76948476e8d06df5be3b4b5f37dd8ef7"
+    },
+    {
+      "path": "sources/training/industry_v3_7models_20261201/pi05_entry.py",
+      "sha256": "2a646c53b7b6caf3d88fdf6659f4978e63f4810ed8eda20871f1f77aa19875ed"
+    },
+    {
+      "path": "sources/training/industry_v3_7models_20261201/starvla_entry.py",
+      "sha256": "3f0792bf50beb1142be560b4bc2eda7e628e96a15362ca8a6002c934db93b6fc"
+    },
+    {
+      "path": "sources/training/industry_v3_7models_20261201/train_entry.py",
+      "sha256": "670b972849d6f7185b368f98731dcc756dd56d3c36407a3fef5e71ecf462bc6a"
+    },
+    {
+      "path": "sources/training/industry_v3_7models_20261201/xiaomi_entry.py",
+      "sha256": "1a0cb258f0f0168606c9f44375ce4bfee081c495a79471138c01c15194afd274"
+    },
+    {
+      "path": "sources/training/office_v3_7models_20261201/fastwam_entry.py",
+      "sha256": "81df23d670542029d0007e4d9d56e5b38ed6f4f748b23079c9c02a064b99f54f"
+    },
+    {
+      "path": "sources/training/office_v3_7models_20261201/groot_entry.py",
+      "sha256": "95f3810f87e929b68cfd06f647bf59a6c03b42c796ef319b833d45f8ec49493a"
+    },
+    {
+      "path": "sources/training/office_v3_7models_20261201/h01_training.py",
+      "sha256": "f94756134c5b4d0a158cb067e75ae4f7e9f7e640deceb6748b971f9e1000db3b"
+    },
+    {
+      "path": "sources/training/office_v3_7models_20261201/joint_train.py",
+      "sha256": "e90e7e2163b1ea30f6017d3d876f1ba70926a1fad2441e5f04717593b17ef0e5"
+    },
+    {
+      "path": "sources/training/office_v3_7models_20261201/openwam_entry.py",
+      "sha256": "9e1956657cf8e522a4b3c1b3d4900c7e76948476e8d06df5be3b4b5f37dd8ef7"
+    },
+    {
+      "path": "sources/training/office_v3_7models_20261201/pi05_entry.py",
+      "sha256": "2a646c53b7b6caf3d88fdf6659f4978e63f4810ed8eda20871f1f77aa19875ed"
+    },
+    {
+      "path": "sources/training/office_v3_7models_20261201/starvla_entry.py",
+      "sha256": "3f0792bf50beb1142be560b4bc2eda7e628e96a15362ca8a6002c934db93b6fc"
+    },
+    {
+      "path": "sources/training/office_v3_7models_20261201/train_entry.py",
+      "sha256": "670b972849d6f7185b368f98731dcc756dd56d3c36407a3fef5e71ecf462bc6a"
+    },
+    {
+      "path": "sources/training/office_v3_7models_20261201/xiaomi_entry.py",
+      "sha256": "1a0cb258f0f0168606c9f44375ce4bfee081c495a79471138c01c15194afd274"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/formal_entry.py",
+      "sha256": "7af1bbce82efa8db109f774fe3e84868c57e157911cf16a668757d366fc558bc"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/psi/dex_entry.py",
+      "sha256": "855fe6a6d15a9ba0be874552f6fc1891c6f3d4c004d980cc5b5ce4aec99c3545"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/xr1/dex_entry.py",
+      "sha256": "3ded4ae8c78d4a0c7b8cab8a385316608c4be95a417bfd596d1f2cb39f626998"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/xr1/h01_training.py",
+      "sha256": "f94756134c5b4d0a158cb067e75ae4f7e9f7e640deceb6748b971f9e1000db3b"
+    },
+    {
+      "path": "sources/training/realrobot_v3_maching_20261202/groot_entry.py",
+      "sha256": "95f3810f87e929b68cfd06f647bf59a6c03b42c796ef319b833d45f8ec49493a"
+    },
+    {
+      "path": "sources/training/realrobot_v3_maching_20261202/joint_train.py",
+      "sha256": "e90e7e2163b1ea30f6017d3d876f1ba70926a1fad2441e5f04717593b17ef0e5"
+    },
+    {
+      "path": "sources/training/realrobot_v3_maching_20261202/train_entry.py",
+      "sha256": "670b972849d6f7185b368f98731dcc756dd56d3c36407a3fef5e71ecf462bc6a"
+    },
+    {
+      "path": "sources/training/retail_v3_6models_20261202/fastwam_entry.py",
+      "sha256": "81df23d670542029d0007e4d9d56e5b38ed6f4f748b23079c9c02a064b99f54f"
+    },
+    {
+      "path": "sources/training/retail_v3_6models_20261202/groot_entry.py",
+      "sha256": "95f3810f87e929b68cfd06f647bf59a6c03b42c796ef319b833d45f8ec49493a"
+    },
+    {
+      "path": "sources/training/retail_v3_6models_20261202/h01_training.py",
+      "sha256": "2e7b7287bd0fb86731a158327d190dd5ee5e4b93c783e59a201702cb9f4f8659"
+    },
+    {
+      "path": "sources/training/retail_v3_6models_20261202/joint_train.py",
+      "sha256": "e90e7e2163b1ea30f6017d3d876f1ba70926a1fad2441e5f04717593b17ef0e5"
+    },
+    {
+      "path": "sources/training/retail_v3_6models_20261202/openwam_entry.py",
+      "sha256": "9e1956657cf8e522a4b3c1b3d4900c7e76948476e8d06df5be3b4b5f37dd8ef7"
+    },
+    {
+      "path": "sources/training/retail_v3_6models_20261202/pi05_entry.py",
+      "sha256": "2a646c53b7b6caf3d88fdf6659f4978e63f4810ed8eda20871f1f77aa19875ed"
+    },
+    {
+      "path": "sources/training/retail_v3_6models_20261202/starvla_entry.py",
+      "sha256": "3f0792bf50beb1142be560b4bc2eda7e628e96a15362ca8a6002c934db93b6fc"
+    },
+    {
+      "path": "sources/training/retail_v3_6models_20261202/train_entry.py",
+      "sha256": "670b972849d6f7185b368f98731dcc756dd56d3c36407a3fef5e71ecf462bc6a"
+    },
+    {
+      "path": "sources/training/retail_v3_6models_20261202/xiaomi_entry.py",
+      "sha256": "1a0cb258f0f0168606c9f44375ce4bfee081c495a79471138c01c15194afd274"
+    }
+  ],
+  "specialized_configs": [
+    {
+      "path": "sources/training/apartment_v3_7models_20261130/assets/fastwam/H01_H10/config.yaml",
+      "sha256": "e0b5bdf23b72518895622bbb2ad8e6293dffee3ff867fba8dc6276fd4ecbff72"
+    },
+    {
+      "path": "sources/training/apartment_v3_7models_20261130/assets/gr00t/H01_H10/initial_model/processor_config.json",
+      "sha256": "a3ecbf4d62329bac6135c1bd1a36c55a5993e824eb7499ddeff33c28701fe05b"
+    },
+    {
+      "path": "sources/training/apartment_v3_7models_20261130/assets/openwam/H01_H10/config.json",
+      "sha256": "b4a36ff13b00c628bdd72450dc3f2ce6fe03ac0ff723a058df696cdd005939dc"
+    },
+    {
+      "path": "sources/training/apartment_v3_7models_20261130/assets/starvla/H01_H10/config.yaml",
+      "sha256": "e0bdafecb9b66bf11c85062c97f587d64e0a14e4fdd76e63b9064b24cce53cc2"
+    },
+    {
+      "path": "sources/training/dex_fivefinger_newS01_20261203/configs/psi0_no_tactile_30hz.json",
+      "sha256": "a1576f8b89d57c85c65139d344ff94be0850bf7b1a78b1536dc932d0c1aa8103"
+    },
+    {
+      "path": "sources/training/dex_fivefinger_newS01_20261203/configs/psi0_tactile_30hz.json",
+      "sha256": "fe578319df3416914e25d07c41c9fd5822560cf5131d53af3707d9dede77dcbb"
+    },
+    {
+      "path": "sources/training/dex_fivefinger_newS01_20261203/configs/xr1_no_tactile_50hz.json",
+      "sha256": "e6920d5b1bc96faa9fb0cbc057c758a9767d6d9afe1f5d47cecaf886c4221429"
+    },
+    {
+      "path": "sources/training/dex_fivefinger_newS01_20261203/configs/xr1_tactile_50hz.json",
+      "sha256": "1ce2429f7c806fdafe1ac36adba3e24230b2c8a228435ed6bb8dd2d35ecfd2cc"
+    },
+    {
+      "path": "sources/training/dex_fivefinger_newS01_20261203/deployment/generated/psi0_no_tactile_30hz/r03.json",
+      "sha256": "1fe6b78ae6dd2080c643f67680da5960c3833738b2ece12a5f1ef59a8e623955"
+    },
+    {
+      "path": "sources/training/dex_fivefinger_newS01_20261203/deployment/generated/psi0_tactile_30hz/r03.json",
+      "sha256": "b0d09349600e37bc9536ef2f17bc3b611961eb82e9111b389acbc4ffa7df3a38"
+    },
+    {
+      "path": "sources/training/dex_fivefinger_newS01_20261203/deployment/generated/xr1_no_tactile_50hz/r03.json",
+      "sha256": "c1b5eaf4ad1da13082ad4c0de2108b2e3ff739391675bb2d7e370f7c6f205fad"
+    },
+    {
+      "path": "sources/training/dex_fivefinger_newS01_20261203/deployment/generated/xr1_tactile_50hz/r03.json",
+      "sha256": "301a3f708da38e510c81a62111feb94efe0fb3006924b3e2ed333fe3c42fa8a8"
+    },
+    {
+      "path": "sources/training/dex_fivefinger_newS01_20261203/xr1/source/lerobot/configs/default.py",
+      "sha256": "a3b6d5a9f9f84d212e951bb91f352858a1c8e334f64c853411712c882518e69e"
+    },
+    {
+      "path": "sources/training/dex_fivefinger_newS01_20261203/xr1/source/lerobot/configs/eval.py",
+      "sha256": "3645c42960e63b914505e1f29da2442724f97b57da3bfaa118d0bc4f1eb8668a"
+    },
+    {
+      "path": "sources/training/dex_fivefinger_newS01_20261203/xr1/source/lerobot/configs/parser.py",
+      "sha256": "f245a66ab45ebfc0cef324b678bba2d34f9bf7d21e53a9872e63f3815d0342df"
+    },
+    {
+      "path": "sources/training/dex_fivefinger_newS01_20261203/xr1/source/lerobot/configs/policies.py",
+      "sha256": "552f1049a0af707b6dabfea0136e1bc4aaca7c2a574215bd4eb8831f50a95f8d"
+    },
+    {
+      "path": "sources/training/dex_fivefinger_newS01_20261203/xr1/source/lerobot/configs/train.py",
+      "sha256": "4356db81627e1fec296ddd81ada60e8e844a903794d306f5f8f7bb35c9683557"
+    },
+    {
+      "path": "sources/training/dex_fivefinger_newS01_20261203/xr1/source/lerobot/configs/types.py",
+      "sha256": "5d81436ce4004da261a9dbedd5803056b79221e73a82c2205b03e505a0c8dc80"
+    },
+    {
+      "path": "sources/training/gripper_fourmodel_smoke_20261202/configs/psi0_no_tactile_30hz.json",
+      "sha256": "21b96872ac04834f01a452556a7808875be48ebf75e43409273d6fa3a3f90b97"
+    },
+    {
+      "path": "sources/training/gripper_fourmodel_smoke_20261202/configs/psi0_tactile_30hz.json",
+      "sha256": "9c50f7637f84e373fc10bd641572e9ccaa11c305dfc0dd4cb443154832259332"
+    },
+    {
+      "path": "sources/training/gripper_fourmodel_smoke_20261202/configs/xr1_no_tactile_50hz.json",
+      "sha256": "fe4b86a940e922291d1522620474e558d4d89bde342a8e1cc5620265989b03e8"
+    },
+    {
+      "path": "sources/training/gripper_fourmodel_smoke_20261202/configs/xr1_tactile_50hz.json",
+      "sha256": "b98e8851e882100eb93e8dc6844d305c67b9811b308ac9fa18a27a86a569eb19"
+    },
+    {
+      "path": "sources/training/gripper_fourmodel_smoke_20261202/deployment/generated/psi0_no_tactile_30hz/r01.json",
+      "sha256": "405c15b86853c99cc836bf1c091dbb2ccdb87ce8667c55e2ce5e11f8d6550518"
+    },
+    {
+      "path": "sources/training/gripper_fourmodel_smoke_20261202/deployment/generated/psi0_tactile_30hz/r01.json",
+      "sha256": "81ac71b80b67d7d39ab4e66c1ef7013da627fd09773b255014492e87aaeab467"
+    },
+    {
+      "path": "sources/training/gripper_fourmodel_smoke_20261202/deployment/generated/xr1_no_tactile_50hz/r01.json",
+      "sha256": "08dc319549f2e19860d195e091177626648b231e37216d18115b98a62d63538f"
+    },
+    {
+      "path": "sources/training/gripper_fourmodel_smoke_20261202/deployment/generated/xr1_tactile_50hz/r01.json",
+      "sha256": "ebd527adff7c8d7de3451fb469dad199f5a9d4628cb4e82ae2eeb1ba194a3627"
+    },
+    {
+      "path": "sources/training/gripper_fourmodel_smoke_20261202/xr1/source/lerobot/configs/default.py",
+      "sha256": "a3b6d5a9f9f84d212e951bb91f352858a1c8e334f64c853411712c882518e69e"
+    },
+    {
+      "path": "sources/training/gripper_fourmodel_smoke_20261202/xr1/source/lerobot/configs/eval.py",
+      "sha256": "3645c42960e63b914505e1f29da2442724f97b57da3bfaa118d0bc4f1eb8668a"
+    },
+    {
+      "path": "sources/training/gripper_fourmodel_smoke_20261202/xr1/source/lerobot/configs/parser.py",
+      "sha256": "f245a66ab45ebfc0cef324b678bba2d34f9bf7d21e53a9872e63f3815d0342df"
+    },
+    {
+      "path": "sources/training/gripper_fourmodel_smoke_20261202/xr1/source/lerobot/configs/policies.py",
+      "sha256": "552f1049a0af707b6dabfea0136e1bc4aaca7c2a574215bd4eb8831f50a95f8d"
+    },
+    {
+      "path": "sources/training/gripper_fourmodel_smoke_20261202/xr1/source/lerobot/configs/train.py",
+      "sha256": "4356db81627e1fec296ddd81ada60e8e844a903794d306f5f8f7bb35c9683557"
+    },
+    {
+      "path": "sources/training/gripper_fourmodel_smoke_20261202/xr1/source/lerobot/configs/types.py",
+      "sha256": "5d81436ce4004da261a9dbedd5803056b79221e73a82c2205b03e505a0c8dc80"
+    },
+    {
+      "path": "sources/training/industry_v3_7models_20261201/assets/fastwam/I01_I10/config.yaml",
+      "sha256": "07ef9b206d70c0307b0ea05615db5c3ef57ca456897198cae050fb0c1b3125cc"
+    },
+    {
+      "path": "sources/training/industry_v3_7models_20261201/assets/gr00t/I01_I10/initial_model/processor_config.json",
+      "sha256": "a3ecbf4d62329bac6135c1bd1a36c55a5993e824eb7499ddeff33c28701fe05b"
+    },
+    {
+      "path": "sources/training/industry_v3_7models_20261201/assets/openwam/I01_I10/config.json",
+      "sha256": "1ea4845398fe7121c766bc40e1d54dab3d25a39cad96707e117ba23fd2ccc8f2"
+    },
+    {
+      "path": "sources/training/office_v3_7models_20261201/assets/fastwam/O01_O10/config.yaml",
+      "sha256": "72572045ae437c9ede6bc5c95f763cb6fc0ba1d4b7a62324a8a769c3cec9f51c"
+    },
+    {
+      "path": "sources/training/office_v3_7models_20261201/assets/gr00t/O01_O10/initial_model/processor_config.json",
+      "sha256": "a3ecbf4d62329bac6135c1bd1a36c55a5993e824eb7499ddeff33c28701fe05b"
+    },
+    {
+      "path": "sources/training/office_v3_7models_20261201/assets/openwam/O01_O10/config.json",
+      "sha256": "1f1e506235b3874e52f1a64fca1fe110ebc4b681bf7999f0ea2af557f782f1fc"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/formal_runs/psi0_20261203_174116_1708345/config.json",
+      "sha256": "c4f369135bea0c4299cff4b320ba372dec7dc51c912548c96959b5f7910727af"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/formal_runs/psi0_20261203_174116_1708345/launch_manifest.json",
+      "sha256": "700ae19df0d97b527ed3f788d2304d6dc3e693cdb0d9e5e8835c70eff0c0166b"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/formal_runs/psi0_20261203_181927_2840687/config.json",
+      "sha256": "ed73e19a2c19fa3e998c160bcf5582427611a4f2198a0f41e3b1e5b8b01d7eab"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/formal_runs/psi0_20261203_181927_2840687/launch_manifest.json",
+      "sha256": "0c94610673413dcbbe7b2c75644ae2f6f5288f015f8d8660ecc05e1761cc3acc"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/formal_runs/psi0_20261203_182124_2841090/config.json",
+      "sha256": "97cbdcec5cb60beed485c098a3e20d12c18fb5212b784b8f5113a0ad4c6f901b"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/formal_runs/psi0_20261203_182124_2841090/launch_manifest.json",
+      "sha256": "a689dde25389f46b2fcc5d5a262ae181d376a9a14101a5e78212f9db15e9acd6"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/formal_runs/psi0_20261203_182422_2863145/config.json",
+      "sha256": "20234b4ea100e7e404e9be68c14fa881cd25740ebdcd14e2aa58c17d80320513"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/formal_runs/psi0_20261203_182422_2863145/launch_manifest.json",
+      "sha256": "2dabcb052dc9459c5a3f4084776ac0dd4bde5b467c033cbb283770c373b3b55d"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/formal_runs/psi0_20261203_182744_2887327/config.json",
+      "sha256": "b6452385d1cbcc2bc1036db997d3ccc8ff7a29d1ef2cea0ac242356000ad13ca"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/formal_runs/psi0_20261203_182744_2887327/launch_manifest.json",
+      "sha256": "f014c8df68d1d20a1098162180681c09f708c491d4d7a5677af1a26508dbe033"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/formal_runs/xr1_20261203_174116_1708356/config.json",
+      "sha256": "ff959b5f444a2b53dc70e25fe5be7e4b5aa4b4b253df6615a8f58ee9bb7319fd"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/formal_runs/xr1_20261203_174116_1708356/launch_manifest.json",
+      "sha256": "a226151ddfbffc1a32140ddc9575f649f3dbc14a00179175e5c5d9034fe8f077"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/formal_runs/xr1_20261203_175211_1644473/config.json",
+      "sha256": "0a9aa24ba3e99d124b45e2c9fa1ce9f6f03640264eec254a64ea74cb3bd596b6"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/formal_runs/xr1_20261203_175211_1644473/launch_manifest.json",
+      "sha256": "ad99d9c6be802306f6f70acc05947b0ca5bbc1752bc7dc3fb4de7ad101196ea8"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/formal_runs/xr1_20261203_175519_1644892/config.json",
+      "sha256": "0b8827454045b260ebba94b982f85d0c8ce54045855159cb615e969eb42073d9"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/formal_runs/xr1_20261203_175519_1644892/launch_manifest.json",
+      "sha256": "f7b4954d02aa4b4cf22194d7dc78c9b0a3abb7ea480568af7c32bdd16614e636"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/formal_runs/xr1_20261203_175519_1644892/train/config.json",
+      "sha256": "faaa789888648bf4eb049f788ba567f01ffc0b93550db1d4240dcf4a0d87b597"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/formal_runs/xr1_20261203_180035_1646229/config.json",
+      "sha256": "abd94953840bf8719a560a348b0251c7a8c12a9a9bd12760dec2f725ad2511d5"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/formal_runs/xr1_20261203_180035_1646229/launch_manifest.json",
+      "sha256": "cd3e9a4ca3190736f07b6bdfad9c09b92310b9498773f1512b42cb906cdcbbf6"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/formal_runs/xr1_20261203_180035_1646229/train/config.json",
+      "sha256": "18382b82867c3d2e23958578497ca1b8c58997bc6b1044340d0be1d84d926798"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/configs/psi0_no_tactile_30hz.json",
+      "sha256": "a1576f8b89d57c85c65139d344ff94be0850bf7b1a78b1536dc932d0c1aa8103"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/configs/psi0_tactile_30hz.json",
+      "sha256": "fe578319df3416914e25d07c41c9fd5822560cf5131d53af3707d9dede77dcbb"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/configs/xr1_no_tactile_50hz.json",
+      "sha256": "e6920d5b1bc96faa9fb0cbc057c758a9767d6d9afe1f5d47cecaf886c4221429"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/configs/xr1_tactile_50hz.json",
+      "sha256": "1ce2429f7c806fdafe1ac36adba3e24230b2c8a228435ed6bb8dd2d35ecfd2cc"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/xr1/source/lerobot/configs/default.py",
+      "sha256": "a3b6d5a9f9f84d212e951bb91f352858a1c8e334f64c853411712c882518e69e"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/xr1/source/lerobot/configs/eval.py",
+      "sha256": "3645c42960e63b914505e1f29da2442724f97b57da3bfaa118d0bc4f1eb8668a"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/xr1/source/lerobot/configs/parser.py",
+      "sha256": "f245a66ab45ebfc0cef324b678bba2d34f9bf7d21e53a9872e63f3815d0342df"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/xr1/source/lerobot/configs/policies.py",
+      "sha256": "552f1049a0af707b6dabfea0136e1bc4aaca7c2a574215bd4eb8831f50a95f8d"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/xr1/source/lerobot/configs/train.py",
+      "sha256": "4356db81627e1fec296ddd81ada60e8e844a903794d306f5f8f7bb35c9683557"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/xr1/source/lerobot/configs/types.py",
+      "sha256": "5d81436ce4004da261a9dbedd5803056b79221e73a82c2205b03e505a0c8dc80"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/psi0_tactile/config.json",
+      "sha256": "540dd4d3c67d17222c89c2a7597c70001962a54b06bea01d62ae4b5134f98aa8"
+    },
+    {
+      "path": "sources/training/psi0_xr1_bench2dex_smoke_20261204/xr1_tactile/config.json",
+      "sha256": "997776d6db8693901a8f3fbb535234f1b97020645401cb4cd7a13b3b82f15709"
+    },
+    {
+      "path": "sources/training/realrobot_v3_maching_20261202/assets/gr00t/real_robot/initial_model/processor_config.json",
+      "sha256": "a3ecbf4d62329bac6135c1bd1a36c55a5993e824eb7499ddeff33c28701fe05b"
+    },
+    {
+      "path": "sources/training/retail_v3_6models_20261202/assets/fastwam/R01_R10/config.yaml",
+      "sha256": "b2673d81890ad3e1d4c1213aba32de3bb32970976308d24ec09e5c3cbbe344f3"
+    },
+    {
+      "path": "sources/training/retail_v3_6models_20261202/assets/gr00t/R01_R10/initial_model/processor_config.json",
+      "sha256": "a3ecbf4d62329bac6135c1bd1a36c55a5993e824eb7499ddeff33c28701fe05b"
+    }
+  ]
+}

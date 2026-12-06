@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "workers": [
+    {
+      "model": "GR00T",
+      "worker": "groot.py",
+      "sha256": "5fdfe698bf5111ab59fc444062f98a799ee6730c72c73afeb2822d130bf2536c",
+      "matches_executed_reload": true,
+      "training_receipt": "groot-train-v4"
+    },
+    {
+      "model": "FastWAM",
+      "worker": "fastwam.py",
+      "sha256": "77937c1b2fa6a52e5d545c9897ef9b97794e7ece537038eba9e65fd0f390c323",
+      "matches_executed_reload": true,
+      "training_receipt": "fastwam-train-v3"
+    },
+    {
+      "model": "XiaomiXR1",
+      "worker": "xiaomi.py",
+      "sha256": "c8a5e7d75a136da2e03748bfc712495f9ba477f3ab8b25c78953229c5bf28ca3",
+      "matches_executed_reload": true,
+      "training_receipt": "xiaomi-train-v4"
+    }
+  ],
+  "scope": "Final workers equal tested code; public configurable launchers require separate routing checks"
+}

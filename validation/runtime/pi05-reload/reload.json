@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "samples": [
+    {
+      "index": 0,
+      "shape": [
+        16,
+        78
+      ],
+      "finite": true
+    },
+    {
+      "index": 34321,
+      "shape": [
+        16,
+        78
+      ],
+      "finite": true
+    }
+  ],
+  "checkpoint_integrity_sha256": "cc8a8b5d772b338e67cd2b2cbf91615413c181a14324150c0699c766027e5d46",
+  "closed_loop": "not_run"
+}

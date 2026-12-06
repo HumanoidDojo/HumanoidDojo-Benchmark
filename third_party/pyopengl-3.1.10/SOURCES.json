@@ -1,0 +1,27 @@
+{
+  "api": "https://pypi.org/pypi/PyOpenGL/3.1.10/json",
+  "url": "https://files.pythonhosted.org/packages/6f/16/912b7225d56284859cd9a672827f18be43f8012f8b7b932bc4bd959a298e/pyopengl-3.1.10.tar.gz",
+  "sha256": "c4a02d6866b54eb119c8e9b3fb04fa835a95ab802dd96607ab4cdb0012df8335",
+  "files": [
+    {
+      "source_member": "pyopengl-3.1.10/OpenGL/DLLS/freeglut_COPYING.txt",
+      "path": "third_party/pyopengl-3.1.10/freeglut_COPYING.txt",
+      "sha256": "d4ff2334437455513889b16f1ba94165e4d32287841e6e1ee856442a155d9e99"
+    },
+    {
+      "source_member": "pyopengl-3.1.10/OpenGL/DLLS/gle_COPYING",
+      "path": "third_party/pyopengl-3.1.10/gle_COPYING",
+      "sha256": "8846082ee877f8399cd3072ed5a22215c54728005da6d13d71fa922021c3937b"
+    },
+    {
+      "source_member": "pyopengl-3.1.10/OpenGL/DLLS/gle_COPYING.src",
+      "path": "third_party/pyopengl-3.1.10/gle_COPYING.src",
+      "sha256": "17c3504e92fa17b916f2ae09e9c192263a68bd8f1429e18de8a809bba46cf82d"
+    },
+    {
+      "source_member": "pyopengl-3.1.10/license.txt",
+      "path": "third_party/pyopengl-3.1.10/license.txt",
+      "sha256": "d37ec6e00a4f88bf80ec0b7b3b9dbea88534c1c66c2f529dc64c7c02e07a6a1b"
+    }
+  ]
+}

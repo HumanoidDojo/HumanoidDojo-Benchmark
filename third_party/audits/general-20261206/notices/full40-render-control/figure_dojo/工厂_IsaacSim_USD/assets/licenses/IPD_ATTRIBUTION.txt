@@ -1,0 +1,8 @@
+Industrial Plenoptic Dataset (IPD)
+Kalra, Stoppi, Marin, Taamazyan, Shandilya, Agarwal, Boykov, Chong, Stark.
+Towards Co-Evaluation of Cameras, HDR, and Algorithms for Industrial-Grade 6DoF Pose Estimation. CVPR 2024, pp. 22691–22701.
+Source: https://github.com/intrinsic-ai/ipd
+Models: https://huggingface.co/datasets/bop-benchmark/ipd
+License: Creative Commons Attribution 4.0 (CC-BY-4.0), as declared by the current official dataset distribution.
+https://creativecommons.org/licenses/by/4.0/
+Changes in this benchmark: millimeters converted to meters, rigid rotations into stable flat poses, chain sprocket uniformly enlarged 1.4 times; original mesh shapes, holes, slots and teeth preserved. Separate compound convex collision approximations are derived using CoACD.

@@ -1,0 +1,71 @@
+{
+  "status": "passed",
+  "optimizer_updates": 1,
+  "parameter_max_delta": 9.999995381804183e-05,
+  "trainable_parameters": 3144016000,
+  "loss_history": [
+    {
+      "loss": 1.4048,
+      "grad_norm": 1.3618372678756714,
+      "learning_rate": 0.0001,
+      "step": 1
+    },
+    {
+      "train_runtime": 3.7601,
+      "train_samples_per_second": 0.266,
+      "train_steps_per_second": 0.266,
+      "total_flos": 0.0,
+      "train_loss": 1.4048198461532593,
+      "step": 1
+    }
+  ],
+  "checkpoint_files": [
+    {
+      "path": "config.json",
+      "bytes": 2219,
+      "sha256": "3ebc01cc1e687309c63ae2c0ac2aa1e460a210a03e491a02ed46a0703822ecc6"
+    },
+    {
+      "path": "embodiment_id.json",
+      "bytes": 2226,
+      "sha256": "5e8611697dc90b7b7a92cf2a8da926275c16f5966c5eb109e0216c3c51af15a1"
+    },
+    {
+      "path": "model-00001-of-00003.safetensors",
+      "bytes": 4986649584,
+      "sha256": "d08919a2485ea5a11d8e8e1d1c179a6362cade2f24ba20b7927948c5f0e5bddb"
+    },
+    {
+      "path": "model-00002-of-00003.safetensors",
+      "bytes": 4970792616,
+      "sha256": "6249099a50ec8e723f7b4bc2956649fba19f00dd5e3c005f3c49da6e6495cd62"
+    },
+    {
+      "path": "model-00003-of-00003.safetensors",
+      "bytes": 2618758696,
+      "sha256": "172d5317132d9c86fb052c06d7e49956c50eb04fa43a6c3ebdbe60ee9c662ef9"
+    },
+    {
+      "path": "model.safetensors.index.json",
+      "bytes": 104913,
+      "sha256": "12117379d91d029c5979a585d07ba794001730c9516d6de5512e3dedfee30730"
+    },
+    {
+      "path": "processor_config.json",
+      "bytes": 27312,
+      "sha256": "332d0533fdd5f83cef5e91f5246e7c617deeb20217c728012e39cbe39bbd7e7a"
+    },
+    {
+      "path": "statistics.json",
+      "bytes": 4314170,
+      "sha256": "4330d9696cecc1c1c122086f4936e80de35b18ad086c63f4e66a2db15cd7bf68"
+    },
+    {
+      "path": "training_args.bin",
+      "bytes": 5777,
+      "sha256": "ae57cf9a5b239a0dea0a7b07ed07f4b6c1eebe6e7c6f2df2833d2a403b30df3c"
+    }
+  ],
+  "elapsed_seconds": 116.50641083717346,
+  "formal_baseline": false
+}

@@ -1,0 +1,1142 @@
+[
+  {
+    "path": "benchmark/sources/models/starvla/configs/H01_H08_80k.yaml",
+    "bytes": 3474,
+    "sha256": "817497bd5561259b34bda67fa580c6e6dccb55546700933635163d9222e60006"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/configs/H09_H10_80k.yaml",
+    "bytes": 3474,
+    "sha256": "a6266fe19f08f70f1de45bf508a33d3075e04728ad1262f3a6bee30b0eac302e"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/guobench_train.py",
+    "bytes": 1063,
+    "sha256": "ebfdb7ab2d9c0d8d7cb8f04928dcf2708cb0e5e9d309f4e0d01212ea0549eb17"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/latest_smoke_validation.json",
+    "bytes": 2137,
+    "sha256": "fdb72f452183eb067a1a3f505448f89508a73e1989166b133270a158288d8535"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/launch_80k.py",
+    "bytes": 6454,
+    "sha256": "5528ff0978b96e4b12f90665f5af88aa27c922dad28b15001f204608f194f464"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/provenance.json",
+    "bytes": 650,
+    "sha256": "86229089584444c58892cdf5197860e7f10224d6dc8f423d5ee077cadaa1a627"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/LICENSE",
+    "bytes": 1387,
+    "sha256": "6ca01970c4e66d2d5bebd0a00b55de5b4081017e0f0c97ddb415cda28e3e8ffa"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/Makefile",
+    "bytes": 661,
+    "sha256": "44c7746dac4e183af969f6495a474c027b7b55152ce00997ad05cf9e61d25c84"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/README.md",
+    "bytes": 23939,
+    "sha256": "a89d4a78220d9bce72b567662e553e91006afbeaab6f8cc173f334036bff63f7"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/deployment/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/deployment/model_server/README.md",
+    "bytes": 428,
+    "sha256": "85662206d8f9ba1948ccc2c588b241fe9f45e0ee43e77ce825a2247f195cb3a6"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/deployment/model_server/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/deployment/model_server/run_starvla_server.py",
+    "bytes": 20310,
+    "sha256": "d0f21b3bdb1d5b9df142bb511caa106e53aaef9ac3c9af738718d2764f934137"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/deployment/model_server/server_policy.py",
+    "bytes": 2283,
+    "sha256": "f9f954841662f176645173d1f30f87adea4e755690054eaadd1d9c86c0f34419"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/deployment/model_server/tools/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/deployment/model_server/tools/debug_server_policy.py",
+    "bytes": 3710,
+    "sha256": "04a10d327fae5fe1b18642e2247a5afd514d10ae2d551aac90dee19c3f800815"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/deployment/model_server/tools/image_tools.py",
+    "bytes": 4790,
+    "sha256": "e0f87ef8fff5af55b5098c88abd86e4702daddc1e74870a702e43b8c9588c13b"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/deployment/model_server/tools/msgpack_numpy.py",
+    "bytes": 1944,
+    "sha256": "c04568948fcee52b691e3be4b6cffb759f7e79ad67530fcd5d23095a0d13c057"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/deployment/model_server/tools/websocket_policy_client.py",
+    "bytes": 2784,
+    "sha256": "f7d2524eb195c607bf860421be13d53184af7cc874261d9ac82d71a41ade594c"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/deployment/model_server/tools/websocket_policy_server.py",
+    "bytes": 5891,
+    "sha256": "28ee35caf8bf72918216c6496c66f4663bf91ca05b974879c2cd88ad289dc356"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/deployment/readme-deployment.md",
+    "bytes": 214,
+    "sha256": "817315e695b41a317de06591f6b1e59407923b2e6566119fa80dbde6ccb410a8"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/deployment/upload/push_model_to_hf.py",
+    "bytes": 425,
+    "sha256": "ddc5cbcb40b7fd8bc18dd6243b68db3be4b9e49448c2211bfcd44010d9e9e39a"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Behavior/README.md",
+    "bytes": 4847,
+    "sha256": "288a82ef5a61ccf7b723c651f3284e2f373cf90db8be373e3095b11736503bac"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Behavior/adaptive_ensemble.py",
+    "bytes": 3703,
+    "sha256": "b893dbf8db4eceaa9213cd61eb72055cdca42661a7320a45424390906e713764"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Behavior/custom_argparse.py",
+    "bytes": 2544,
+    "sha256": "4ca3b2cd3f5dbf815e52644f8d8f9c05602ca2fcc5cad0fada7ee90a7e0ef65d"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Behavior/model2behavior_interface.py",
+    "bytes": 16250,
+    "sha256": "f0c61c27e137c4eaf8b4b96c70731def1192f7d7e05ea20859f7d472a841af02"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Behavior/port_utils.sh",
+    "bytes": 2286,
+    "sha256": "c3ce5e3fdb3ee5ddc42b32c79c22e62d8d7c0a0e4df2e0068f07d102d8d0476a"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Behavior/start_behavior_env.py",
+    "bytes": 8248,
+    "sha256": "c1825564b35232d84767522eafdd21addc61de024bc44a66f8d9ab6dbdec22c1"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Behavior/start_behavior_env.sh",
+    "bytes": 1967,
+    "sha256": "824b3447301439dedaa3be77b4e1033643a6f6ba1a9c94c905b8ce6ea8197437"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Behavior/start_client.sh",
+    "bytes": 1555,
+    "sha256": "102b0f6ce66e0a20df83fac70a24b9cfce58b6d9672682f2a34a6fb614a33ca9"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Behavior/start_parallel_eval.sh",
+    "bytes": 4727,
+    "sha256": "9d8a997b1482d5cfd6ac904f9e8802495b4a221bc27b3342e943bd839f53e4b9"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Behavior/start_parallel_eval_per_task.sh",
+    "bytes": 11067,
+    "sha256": "37542bc6ed5c8c2a45a72aacf6275aa5c266d3605624ae18d74c9d5492cfc795"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Behavior/start_policy_server.sh",
+    "bytes": 1576,
+    "sha256": "12cdb5634f63f084c57c9a22de8ed8a43b06dc20a96cd94ff9ee3c91de59af38"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Behavior/start_server.sh",
+    "bytes": 1203,
+    "sha256": "144abc2ccbd7fa1d8f9ebf5a9b1bbeb6ff0d16573cfee8b1e50197c327b9e777"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Behavior/starvla_cotrain_behavior.yaml",
+    "bytes": 3410,
+    "sha256": "281ca2c40eb41689aa6dbe79e9b845c8e093e1e646880b96e386d55719e311bf"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/CoTrainVLM/README.md",
+    "bytes": 2966,
+    "sha256": "fb981ac15c6e51b36166e0c8b8ce53979bbdb61b379f444b938ef2998a36877e"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/CoTrainVLM/train_files/run_libero_cotrain.sh",
+    "bytes": 2579,
+    "sha256": "73f71d1164057ca1071aaa4add293f4b55ed4f86ee78c1e831eb81b936886dee"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/CoTrainVLM/train_files/run_train_starvlm.sh",
+    "bytes": 2354,
+    "sha256": "514d5ad4b19132dcc56e5dae2bebfc7bf7c1d81722fd97ff3741778f2a0a593e"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/CoTrainVLM/train_files/starvla_cotrain_libero.yaml",
+    "bytes": 2853,
+    "sha256": "bb01a2e5ecc47431552a0234b701d6ee654bad3c4ea7e49b58e1220eac289bf5"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Franka/README.md",
+    "bytes": 12503,
+    "sha256": "9d51d90f0516bb4884bd8761f5e9d0fae3f0f56e83c1eaa2e101bada6f203768"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Franka/eval_files/inference_dual_example.py",
+    "bytes": 14447,
+    "sha256": "045052622b9fe63c364d37536c070048f5dd418bb86bf48475ee13dfe35e3119"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Franka/eval_files/inference_single_example.py",
+    "bytes": 13031,
+    "sha256": "aaa2af12d3dcf366dd6442147318f3fe3ddea9bcc705fc39d37e8f8ed534d1b1"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Franka/eval_files/run_policy_server.sh",
+    "bytes": 581,
+    "sha256": "c0a942b894f054a9a04d0ccfa5a305700d5ee4f08d845bb7e8985fa2d4dc967e"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Franka/franka2lerobot/README.md",
+    "bytes": 9009,
+    "sha256": "761c19f32aadcd70b898c607fc22011a2f41002251298e18ec3ad29917c267cc"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Franka/train_files/modality.json",
+    "bytes": 1452,
+    "sha256": "dd9a145a63709ed08900be84b024656c3e52a27ccd1c182f72af35df30c04f54"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Franka/train_files/run_franka_train_dual.sh",
+    "bytes": 2283,
+    "sha256": "44deb59dacf82dc2647ddf6c126433b9a2d505511f3e325e78f9d981fb7d080f"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Franka/train_files/run_franka_train_single.sh",
+    "bytes": 2285,
+    "sha256": "e41dfc499782696590d5cce4ff18f9125dc40b42c482ec2d79da567e417baf89"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Franka/train_files/starvla_cotrain_franka_dual.yaml",
+    "bytes": 3069,
+    "sha256": "096cc424312f9830991de8af80852432770761070c4725fc43285fc2eadb8e00"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Franka/train_files/starvla_cotrain_franka_single.yaml",
+    "bytes": 3063,
+    "sha256": "9dd432eec1b7728f4744240262a6709ad49ed18b16159c0481eaf4d1dc8fedfc"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/LIBERO/README.md",
+    "bytes": 4757,
+    "sha256": "d5a39268715f046f62f080a1cef43d250ebacfa5b4838549915afc586a238dcc"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/LIBERO/data_preparation.sh",
+    "bytes": 1795,
+    "sha256": "e5947fcd15500280b6f485882d7fc780f4aeedc8a63b08cf4c3a54acee3ebf71"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/LIBERO/eval_files/auto_eval_scripts/REAMDE.md",
+    "bytes": 375,
+    "sha256": "0271aca10925090e12356535fb3aef1dc851439a38554752440e62f06fad9e99"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/LIBERO/eval_files/auto_eval_scripts/auto_eval_libero.sh",
+    "bytes": 1338,
+    "sha256": "755b5335708e63db807546901d34ab0fe6896a8112fb914207e92b75afb2a07f"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/LIBERO/eval_files/auto_eval_scripts/eval_libero_parall.sh",
+    "bytes": 2682,
+    "sha256": "88d01d151b718def515f0bdcd032c1390ca1b8f1bf1eb5aac462dbef9c49d4f2"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/LIBERO/eval_files/auto_eval_scripts/readme.md",
+    "bytes": 333,
+    "sha256": "d85ae8a3ccf2aa1a1afa35a0f9b5170a50093fb9a7938adca679d7723878a850"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/LIBERO/eval_files/auto_eval_scripts/rm_video.sh",
+    "bytes": 1385,
+    "sha256": "645d7f439dcf09a494d3ba7551e010d3f0786d9464b8a26c04dacc8d364e4340"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/LIBERO/eval_files/auto_eval_scripts/see_sr_auto.sh",
+    "bytes": 666,
+    "sha256": "2503eccb74c786806e306ba22eb9395b80d9ecca4ebebdcee052efefdbe76512"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/LIBERO/eval_files/eval_libero.py",
+    "bytes": 11486,
+    "sha256": "859b3225a67dd4dad8ec840155ef1dcc05da8217d39ce773d1209f78325b80de"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/LIBERO/eval_files/eval_libero.sh",
+    "bytes": 1507,
+    "sha256": "d8cf948e39f015641f95e93576c3bd300c2cdc195aca9a4155abfb7715019c27"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/LIBERO/eval_files/model2libero_interface.py",
+    "bytes": 8683,
+    "sha256": "4874018f2693fb1f11f7f924ba2aee1e615bad6afef3ec9fcf6dcfd63488c75d"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/LIBERO/eval_files/run_policy_server.sh",
+    "bytes": 591,
+    "sha256": "cc821c1bce3cee736f03afdf69bd2f6003ac7d829664ec6802c6f09cb278a294"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/LIBERO/train_files/modality.json",
+    "bytes": 1452,
+    "sha256": "89a88c62ed7746d7769d69b4bfde2d64bb5b7572b0657d15ca796dd4e99d5649"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/LIBERO/train_files/run_libero_train.sh",
+    "bytes": 2540,
+    "sha256": "67e8c79269cfa8bfa98ceca86dacfb8e68f4a1b9748dc2ae3ed0ba4f757fb8d4"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/LIBERO/train_files/starvla_cotrain_libero.yaml",
+    "bytes": 2888,
+    "sha256": "680683b2567e9a915f5cdeb50053a347d56d49d36a7c5081fcc20d538ff289e2"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/LIBERO-plus/README.md",
+    "bytes": 3526,
+    "sha256": "a168ed21c37a16fec70aa5e071e15231aebdd716a63f548a9b2511ed1bb733ee"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/LIBERO-plus/eval_files/aggregate_results.py",
+    "bytes": 1101,
+    "sha256": "4b1c14c9796af24d808f0313a18418c76190cec66b53a185a4161a9b58aa56e1"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/LIBERO-plus/eval_files/eval_libero.py",
+    "bytes": 12469,
+    "sha256": "09f27c324d88b3741b4d5fda518f25fb7ea40426fe03cf0d288de13442968e7c"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/LIBERO-plus/eval_files/eval_libero.sh",
+    "bytes": 3782,
+    "sha256": "790e855cacc17e59c22c6202a02decf745df6e1b05d5069bd88fe3cbb1e57999"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/LIBERO-plus/eval_files/libero_plus_requirements.txt",
+    "bytes": 206,
+    "sha256": "33716ea3db261563e8e0892cc3885edde77649ff845a056ef700f03cf8a5d2f7"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/LIBERO-plus/eval_files/model2libero_interface.py",
+    "bytes": 10138,
+    "sha256": "adbc657d81a4ba9b5f7020e95b606e6df6d31498bdc3b3888082f6b22427f2a4"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/LIBERO-plus/eval_files/parallel_eval/aggregate_results.py",
+    "bytes": 1411,
+    "sha256": "fa3f11d8c0a4c7a43776cf8c75b82aabe4256c3d3daad7a03707cf5e66133ce5"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/LIBERO-plus/eval_files/parallel_eval/eval_libero_in_one.sh",
+    "bytes": 2289,
+    "sha256": "0e966132113946ac3d853d89a27dfefd4d3fbcd93de447d376db779882da7d35"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/LIBERO-plus/eval_files/parallel_eval/eval_libero_model.py",
+    "bytes": 24364,
+    "sha256": "9c6ed42e6243c2cb98761cd1b561f7feaa04da34a7a3447640d3e04222ce00eb"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/LIBERO-plus/eval_files/parallel_eval/run_nebula_libero_plus.sh",
+    "bytes": 1525,
+    "sha256": "5b0038b54bd406f31705d4cb39a051a8222abe9a56cad0c9e45ac078c9d0ed60"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/LIBERO-plus/eval_files/run_policy_server.sh",
+    "bytes": 266,
+    "sha256": "8d7a0e00f0fb614751ff66368da3a4d0eb8d8ac7f0ba10fd92f50faa892fd7d1"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Robocasa_tabletop/README.md",
+    "bytes": 5707,
+    "sha256": "7cc5515a25d9196e892044b9f845dba8a504dc7469bfc03a3975754e180e7eb2"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Robocasa_tabletop/eval_files/adaptive_ensemble.py",
+    "bytes": 1617,
+    "sha256": "50ff24b1bb33d5bc53fe0cb8d79f3cf4e9cedd039f25d5fd0adf8902bf7d9609"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Robocasa_tabletop/eval_files/base_config.py",
+    "bytes": 1051,
+    "sha256": "7ee710b98c5053b9be6aff74d713f44f3e48024d5543e5a7fe372114178f93a9"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Robocasa_tabletop/eval_files/batch_eval_args.sh",
+    "bytes": 7165,
+    "sha256": "0efed6683f2cafb17a017763179a71b3a6c35b6bdb8c80a6a2da762d0fc08993"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Robocasa_tabletop/eval_files/model2robocasa_interface.py",
+    "bytes": 10646,
+    "sha256": "e3c1e62ecdfb86c7da76be734c8e0094e34c564a172baea5d4f9950a98911e48"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Robocasa_tabletop/eval_files/simulation_env.py",
+    "bytes": 12637,
+    "sha256": "c886e26457cb423a008d76c07fb30511f8b8be1ede8ca0b991cf3ffc8268c985"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Robocasa_tabletop/eval_files/wrappers/multistep_wrapper.py",
+    "bytes": 11822,
+    "sha256": "18d583355cc3580930b0436987469767863d10b0d95903454de1be3baa6d02d1"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Robocasa_tabletop/eval_files/wrappers/obs_index_selection_wrapper.py",
+    "bytes": 5208,
+    "sha256": "397c79a037072b2468f7f09ad7cb7fa9a0a92f813b044d8fb53157586735372c"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Robocasa_tabletop/eval_files/wrappers/video_recording_wrapper.py",
+    "bytes": 7559,
+    "sha256": "709e8835ddae395f9f969e5baeb32eebc2d7e15ce43f1e36bf68a5606947af51"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Robocasa_tabletop/train_files/download_gr00t_ft_data.py",
+    "bytes": 5090,
+    "sha256": "c29995c74f2aba2c7baa2b5f50a245348eb00aedc2fb0ede58498e2e7fb78ce1"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Robocasa_tabletop/train_files/run_robocasa.sh",
+    "bytes": 1691,
+    "sha256": "ed8a4ceb0d318a985b2f1f0106c3a10709b29c771effd585f553af563fdd2cbd"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Robocasa_tabletop/train_files/starvla_cotrain_robocasa_gr1.yaml",
+    "bytes": 3451,
+    "sha256": "856714627c0fe6a8b98a286470935cc7597a2f42616ba4724367f4b706f67bf7"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Robocasa_tabletop/train_files/submit_robocasa_training.sh",
+    "bytes": 3829,
+    "sha256": "26d851dc58abf27b2b321539eda08800516aed3c886be6c5fb6cb26dfa7112ce"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Robotwin/README.md",
+    "bytes": 10506,
+    "sha256": "df48d125ec705883116657b85ccd12a69405b0107cb6f8332112e0c6bb8b9436"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Robotwin/eval_files/deploy_policy.yml",
+    "bytes": 414,
+    "sha256": "ecdd33346195d8fc538cfa67ee6e68d8689659812a18a9667e1acdbe7558d6f6"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Robotwin/eval_files/eval.sh",
+    "bytes": 881,
+    "sha256": "429079ac2219bac8aec22b100a045577af540a37b84579d70920390af0703774"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Robotwin/eval_files/model2robotwin_interface.py",
+    "bytes": 14651,
+    "sha256": "1e261f964e663acb74298df3eb4c6b48cbde25b30ead7e87d045959c07982ce4"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Robotwin/eval_files/requirements.txt",
+    "bytes": 99,
+    "sha256": "f9ddf2d66e153ef30dedc6ec651a6f6e9c2559e66b233e910614f047be962b6f"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Robotwin/eval_files/run_policy_server.sh",
+    "bytes": 559,
+    "sha256": "aa0bf7ed3fc7fb66d4fb726420bae4a4ad85d3759de033b8908f2babf24b52db"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Robotwin/train_files/modality.json",
+    "bytes": 1496,
+    "sha256": "9242ef91ef27f096a95e7d5dbe381de1540aecacaef7cd6446386366f940a896"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Robotwin/train_files/run_robotwin_train.sh",
+    "bytes": 2359,
+    "sha256": "ef876652e3a07430d691379a6987142ffb67c107c90801917825df0d91d8edb7"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Robotwin/train_files/run_robotwin_train_batch.sh",
+    "bytes": 2761,
+    "sha256": "d842462063f4a1967c4038656d8db25906cc36180d262776de8d911013d94791"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Robotwin/train_files/starvla_cotrain_robotwin.yaml",
+    "bytes": 3204,
+    "sha256": "67ac6afec0dd774133951f06aae830095246661c9f0cec1c27040e73521f7aa5"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Robotwin/train_files/starvla_cotrain_robotwin_abs.yaml",
+    "bytes": 3242,
+    "sha256": "3d914e237054f3c9ddd01f937e41fb92b6ec8067b73500b24343193b6e3ddd79"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/Robotwin/train_files/starvla_train_arx.yaml",
+    "bytes": 3167,
+    "sha256": "3aa25bcb4df4a872ed85ec2943a09580a4cc2955645c6dd592882223403ba979"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/SimplerEnv/README.md",
+    "bytes": 5285,
+    "sha256": "905a690671a11a67bd639c53dbbe5cef420b5737172fa21ff3e545fa6a082fe5"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/SimplerEnv/eval_files/adaptive_ensemble.py",
+    "bytes": 1617,
+    "sha256": "50ff24b1bb33d5bc53fe0cb8d79f3cf4e9cedd039f25d5fd0adf8902bf7d9609"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/SimplerEnv/eval_files/auto_eval_scripts/README.md",
+    "bytes": 375,
+    "sha256": "0271aca10925090e12356535fb3aef1dc851439a38554752440e62f06fad9e99"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/SimplerEnv/eval_files/auto_eval_scripts/calc_metrics_evaluation_videos.py",
+    "bytes": 49733,
+    "sha256": "14fcb3cf7160772cf35818b8fb6bae993fd7a2e28e1ad9e4faa940281645465c"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/SimplerEnv/eval_files/auto_eval_scripts/check_ports_range.sh",
+    "bytes": 468,
+    "sha256": "4b4be7a1bee66365cb800051ccd70112ede0204a7b7e4f6d388a093f794a7248"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/SimplerEnv/eval_files/auto_eval_scripts/star_bridge.sh",
+    "bytes": 7065,
+    "sha256": "b1e703b9332de4265da12fdcd4ea767ece1ccb74271cd036f3046b2ef7e6e5a0"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/SimplerEnv/eval_files/auto_eval_scripts/star_drawer_variant_agg.sh",
+    "bytes": 6429,
+    "sha256": "26ff4bf2a8d57dce80d7bcd88cc56fd52e7ec120218d6d8e5b96c751fd54f8b7"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/SimplerEnv/eval_files/auto_eval_scripts/star_drawer_visual_matching.sh",
+    "bytes": 9935,
+    "sha256": "44a49b7b31de4f4297c65297526e0037e245418706de6daa94117d8be5f3d0ed"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/SimplerEnv/eval_files/auto_eval_scripts/star_move_near_variant_agg.sh",
+    "bytes": 9576,
+    "sha256": "98b8bf4a80e70cc9b9c76178f00630ec157216dce95d9ce089467217e391c2e0"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/SimplerEnv/eval_files/auto_eval_scripts/star_move_near_visual_matching.sh",
+    "bytes": 4149,
+    "sha256": "449a36a24b35887f4f8c2b38a752299957b8beca03fc68190f9d07d82912eb09"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/SimplerEnv/eval_files/auto_eval_scripts/star_pick_coke_can_variant_agg.sh",
+    "bytes": 11757,
+    "sha256": "b804e658d9e8f0a80b78360a36a1b5005aedd7c0f95a90518778a7f85bfeea69"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/SimplerEnv/eval_files/auto_eval_scripts/star_pick_coke_can_visual_matching.sh",
+    "bytes": 4495,
+    "sha256": "193bea67b2f0fe955fd0ad4dfcd5e00110f20c70ab2de13fd509c97c5fd4ed3d"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/SimplerEnv/eval_files/auto_eval_scripts/star_put_in_drawer_variant_agg.sh",
+    "bytes": 5741,
+    "sha256": "8bad6030ebe0d2af48b81beb87e68e932df989565f994bf9f39c10bbc4aec78c"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/SimplerEnv/eval_files/auto_eval_scripts/star_put_in_drawer_visual_matching.sh",
+    "bytes": 5718,
+    "sha256": "082028642dff306d88c2dd7141ac59739c6078632c6f666a61533866bcd08287"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/SimplerEnv/eval_files/custom_argparse.py",
+    "bytes": 5287,
+    "sha256": "6a660e0d65c11a69c0878cfe3dba716e3a6beaed4ed37432a471514af5a134ae"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/SimplerEnv/eval_files/model2simpler_interface.py",
+    "bytes": 11592,
+    "sha256": "8e5d57161e71fabab74acedf919cf6dd27225e02ff2f0cc5dcbfcbd82854d8dc"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/SimplerEnv/eval_files/run_policy_server.sh",
+    "bytes": 801,
+    "sha256": "09ad4c3df64d507481fdea7a862ad1c446975334643a9419f8c2429894bd18d5"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/SimplerEnv/eval_files/start_simpler_env.py",
+    "bytes": 1385,
+    "sha256": "e1b4f370103f2ad73f5be787b9662f272524ae9e118262a295d6957ca29d0a3c"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/SimplerEnv/eval_files/start_simpler_env.sh",
+    "bytes": 3737,
+    "sha256": "385b00513bce2e79d7258c78d029b4c40cfe2bd15bf366185d3a2b3df9c07be3"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/SimplerEnv/eval_files/test_your_simplerEnv.py",
+    "bytes": 1210,
+    "sha256": "5f4cbc92f48e690e8abb52688273cfdf9bb50d089d393009c2ad546efbad7279"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/SimplerEnv/train_files/fractal_modality.json",
+    "bytes": 1340,
+    "sha256": "cac6a7d918d81f71a891357ad270ea74d43aa393535437d192e4d9b03be6ff7a"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/SimplerEnv/train_files/modality.json",
+    "bytes": 1351,
+    "sha256": "b99c00b20d90e7140cc02cb8a81777d7e25a5f4f1297b3c5b60b41cf4709328d"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/SimplerEnv/train_files/run_oxe_train.sh",
+    "bytes": 2456,
+    "sha256": "ef697fe742e6fa48e485de223b2e01c156eb5fde85438ad3d23630a4d92f1599"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/SimplerEnv/train_files/starvla_cotrain_oxe.yaml",
+    "bytes": 3088,
+    "sha256": "efd4d2ea5f9383aa25c287e391304d1823a7716907c0aee469a6fd1cc7330635"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/calvin/README.md",
+    "bytes": 4746,
+    "sha256": "0d4d05aa60609d91cdb8fa8f7a80167a3f3721874b3d4cb5a61d1f9600ab7e4d"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/calvin/eval_files/eval_calvin.py",
+    "bytes": 14285,
+    "sha256": "123dc6c0a52ea19d70eb92c99452040887583ab671b24ee091b190ef407fa6b7"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/calvin/eval_files/eval_calvin.sh",
+    "bytes": 1063,
+    "sha256": "b8037d779428f9f412284c4d8a6e2502972bbe492319c058d566d5b37e275210"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/calvin/eval_files/eval_sequences.json",
+    "bytes": 486692,
+    "sha256": "c3689911565037d399d779c655e9e943cbd5bfbfbf44045e2b3b1daa8b1a2317"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/calvin/eval_files/run_policy_server.sh",
+    "bytes": 574,
+    "sha256": "00fa3f8fdaf62ddd593d912add162614db25868422ef8e0d89e5e2c4a1258ea8"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/calvin/train_files/modality.json",
+    "bytes": 2053,
+    "sha256": "4e88eb73e1674bd7c8c21252b06716ae25aa37bdf34b57e1100a3e1b25b40e2e"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/calvin/train_files/run_calvin_train.sh",
+    "bytes": 2691,
+    "sha256": "b4b34a9b6eb99b0e4d789b6aa655095eee22a8ea0338e8ac114f8d4e8332e798"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/calvin/train_files/starvla_train_calvin.yaml",
+    "bytes": 2923,
+    "sha256": "699de19548aa59b64c72adc18dc9f0d463675ada316ab4afed827594e1313e31"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/eval_protocol.md",
+    "bytes": 3465,
+    "sha256": "d4a6a05d10295791e8910c88d9e17eeae365e4df282ccb26ada201899967941d"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/modelExtensions/NeuralVLA/NeuroVLA_cotrain_custom.yaml",
+    "bytes": 3624,
+    "sha256": "51804be59fd7b27c3668731b8990538959fb2e389b9072b8b5d70248b26c9e37"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/modelExtensions/NeuralVLA/data_config.py",
+    "bytes": 29370,
+    "sha256": "55ce12c3f762349b441e78c7b0beaefca6c7e560d44ec43e404c82f761e788fe"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/modelExtensions/NeuralVLA/eval_libero.py",
+    "bytes": 12356,
+    "sha256": "946fb65239f582da3bb8f5d7e49fd77a44fac4930f0bc602e6de75609dfe96ee"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/modelExtensions/NeuralVLA/readme.md",
+    "bytes": 3291,
+    "sha256": "b9a3d3cf877b6b7ce28ba76aa9d21df44145b429cdae6be3b54fdbfc99001c53"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/examples/modelExtensions/NeuralVLA/run_libero_train_yibu.sh",
+    "bytes": 1939,
+    "sha256": "3218b6518df91f69c476c0a4e279922f9cbbe002d69b4cfbe006a75a5ca2c99a"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/pyproject.toml",
+    "bytes": 2255,
+    "sha256": "17d01326b0fa38590a8869ee9430cd2aa1d9a3b87c905a2caa30408242a52485"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/pyrightconfig.json",
+    "bytes": 419,
+    "sha256": "6f50d37a3cd01c294d4d97ccb7868b327a487b68acc6b40d80cea3a91f2341f0"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/requirements.txt",
+    "bytes": 463,
+    "sha256": "e3c9080f0b8abe752301d6e11f3853412df8427a5dce3e3c64c7ce529d23f5ea"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/scripts/run_scripts/Robocasa/run_lerobot_datasets_qwenGR00T.sh",
+    "bytes": 2092,
+    "sha256": "26a1599479112f042af7fee65adc21639b4eca68f7e294fa7a5038502345f436"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/scripts/run_scripts/run_lerobot_datasets_qwenGR00T.sh",
+    "bytes": 2443,
+    "sha256": "656f8d2879eb23c595afb639e80f069c2333131459ca1e2ecdb0a2c8c31febd3"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/scripts/run_scripts/run_lerobot_datasets_qwenfast.sh",
+    "bytes": 2429,
+    "sha256": "c3783d3f7d5a55d1531d788a81c28c2c93fc43b8e27c467a01f4532c157e4191"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/scripts/run_scripts/run_lerobot_datasets_qwenoft.sh",
+    "bytes": 2597,
+    "sha256": "d66f3c1fc46dd7a4a19f2e043eb8f21210fcb8c87e34f9b3c8a0c7979b87328b"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/scripts/run_scripts/run_lerobot_datasets_qwenpi.sh",
+    "bytes": 2359,
+    "sha256": "0cb0b33a7697d2806f54c8ad52f32a39f9f2ebc951744b664f782909fc100e08"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/config/deepseeds/deepspeed_zero2.yaml",
+    "bytes": 261,
+    "sha256": "9aad473ff27645aeb51ea843f3c8415cf9fd689dc14c7690e1fe3f14c320ec8f"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/config/deepseeds/deepspeed_zero3.yaml",
+    "bytes": 224,
+    "sha256": "e8cb7eb0e4a2cf01c0ea94f1b23f4791ab819abb5d5baa4549a5c801ed54d099"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/config/deepseeds/ds_config.yaml",
+    "bytes": 560,
+    "sha256": "7d451caa1468936b800576850a5d878da5a8768f32c58d3d58c63ed4ce3334c5"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/config/deepseeds/zero2.yaml",
+    "bytes": 467,
+    "sha256": "b13cd6fba7badcb43c913fd966c004cfb2f0b815320bf22be65fc696fae57ccf"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/config/deepseeds/zero3.yaml",
+    "bytes": 792,
+    "sha256": "ca982c60de7ee920f1218cfb128a0b176b4eb4f9ccf2f48683b700f8efaf8f60"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/config/training/starvla_cotrain_libero.yaml",
+    "bytes": 3200,
+    "sha256": "5e66b998eac6ab3551f08df39237c0ae9d74d35030c7c6be6569155b8001eee7"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/config/training/starvla_cotrain_oxe.yaml",
+    "bytes": 3384,
+    "sha256": "0f96eae6b93fc2fc7a939478f2d11ae5938840044dc6910515ffad862cb1c685"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/config/training/starvla_train_adapter.yaml",
+    "bytes": 2513,
+    "sha256": "4ad40342a731213a9aa9ea5c0c29fa87893b9222664caefc29432d797c817434"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/dataloader/__init__.py",
+    "bytes": 2505,
+    "sha256": "60c266c35b5a07bd63a473bff086f95e21fc7594a457beb1bea0f0fa0b74e253"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/dataloader/gr00t_lerobot/README.md",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/dataloader/gr00t_lerobot/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/dataloader/gr00t_lerobot/data_config.py",
+    "bytes": 40999,
+    "sha256": "c4f48527579ed9ff87e6b179e604c5a835d0dee5b1704b9015a6defea59fff46"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/dataloader/gr00t_lerobot/datasets.py",
+    "bytes": 122106,
+    "sha256": "a7239997208fa7231d25f57d6453cabeb2b6df14a60030010a49a6b7262458ee"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/dataloader/gr00t_lerobot/embodiment_tags.py",
+    "bytes": 2598,
+    "sha256": "d5eac7358e58ca49a2937a5bac1e38e7c1a1b701defa63d404aa4687218fb8e9"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/dataloader/gr00t_lerobot/mixtures.py",
+    "bytes": 19984,
+    "sha256": "4289f124fa5addcef2903acb97d672cba97a0d7eff67209a4e70a4b926244cae"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/dataloader/gr00t_lerobot/schema.py",
+    "bytes": 8590,
+    "sha256": "8c819ca93f273714f78f46c7478fdfa749c198dfc5e56def1061e765ea9dc3e9"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/dataloader/gr00t_lerobot/transform/__init__.py",
+    "bytes": 1261,
+    "sha256": "60481fd6279cfa54aaec2bce78505c344486b203c2299051ef3bdaa3c5bb0efc"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/dataloader/gr00t_lerobot/transform/base.py",
+    "bytes": 5154,
+    "sha256": "d201caaebd2730f07f4f86235d5e87396e60eb092a3e1f2bf449899a188f12ef"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/dataloader/gr00t_lerobot/transform/concat.py",
+    "bytes": 9371,
+    "sha256": "915a04860ae67aefd6cc1551f15cc6a19a9b0e33cc92f88533f7175a0242d168"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/dataloader/gr00t_lerobot/transform/state_action.py",
+    "bytes": 27177,
+    "sha256": "73d4420eeebb836e8d403c051f71733ef3b245ea301d182306ae792e463e3336"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/dataloader/gr00t_lerobot/transform/video.py",
+    "bytes": 24512,
+    "sha256": "405e9df6219b69dcc0b3324f4a6d81afb49dd057578eb202cb3fa64d458da5fe"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/dataloader/gr00t_lerobot/video.py",
+    "bytes": 14043,
+    "sha256": "f31168b7f00cf3e424c22d755079c9eeb08a0b3afe395e5b1d015f0674ddb58f"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/dataloader/lerobot_datasets.py",
+    "bytes": 5670,
+    "sha256": "bd94b81f0ab1dccd64adc9716a2625fe63ab225a6182b5c5974b42501eeaed61"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/dataloader/qwenvl_llavajson/qwen_data_config.py",
+    "bytes": 1379,
+    "sha256": "33e897cb4db02565feef28e99c2f538a5a08d5b9dc8b9911f3d60f88ac2c27ab"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/dataloader/qwenvl_llavajson/rope2d.py",
+    "bytes": 17730,
+    "sha256": "eeb58b9e0f7e3b2d8b1c4b60c80642f8729459e26d724141a49372cfd631c58a"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/dataloader/vlm_datasets.py",
+    "bytes": 26595,
+    "sha256": "af6f6d7c9197815b39f739612530575118ed0f84409856447f9e9374d4dd1d4c"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/framework/ABot_M0.py",
+    "bytes": 11774,
+    "sha256": "8a051d3b09e75ca1b1195cb571ffccb592b8ae3168b9232600f54971e2737775"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/framework/LangForce.py",
+    "bytes": 27456,
+    "sha256": "6a676f55ae2f9400e1d6481264c17365dc39a6a9d0fa79a622203878011952d3"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/framework/M1.py",
+    "bytes": 17237,
+    "sha256": "9713e0e7613cc1cf02497ed06fb01da17d58aa2f3092bd60f20d613e6a882948"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/framework/NeuroVLA.py",
+    "bytes": 11838,
+    "sha256": "5baf84f84f3a93dce73ea0f6f7c9c09fbb82200071338db1c7cd2ed5f146d987"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/framework/QwenAdapter.py",
+    "bytes": 26061,
+    "sha256": "ecc52a101aa911da369fb008bdbdfc17ca7bd6ff92042a2f774902479d0c5b34"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/framework/QwenDual.py",
+    "bytes": 12560,
+    "sha256": "fffc7f74b2898639869669b4a7d496774a7d0aeb5d3f750e73644e9244a3c8a6"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/framework/QwenFast.py",
+    "bytes": 12410,
+    "sha256": "c422bc09e947db4c5ec246fa49a4b751ab9267abbabbf1eb906277e50a82eed7"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/framework/QwenGR00T.py",
+    "bytes": 10850,
+    "sha256": "6a1e9d5b842093de9eced8d943cab95ddf1ba6683aefadc4999ece9e5dcbe2a2"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/framework/QwenOFT.py",
+    "bytes": 14168,
+    "sha256": "a1e16e7d9095e0b1ecf499f89feb3c7496b23bba8727c6ae5f5de23d34b719da"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/framework/QwenPI.py",
+    "bytes": 11316,
+    "sha256": "da73797c226083b13acafba55efa0ebde52b99132e964f72dd78b82960695299"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/framework/__init__.py",
+    "bytes": 2279,
+    "sha256": "633013815072079c22e7a550946cf1b0d635d3790e1db4ba038bb7f034702c0b"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/framework/base_framework.py",
+    "bytes": 9150,
+    "sha256": "b06c420d5e9135939366490384cecc6860b483adc33e4037392f3b543114879d"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/framework/share_tools.py",
+    "bytes": 9679,
+    "sha256": "9027ff3e41194e742867a88e744c2c843691242e325ae17dd129154bd9d30d63"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/modules/action_model/AML_ActionHeader.py",
+    "bytes": 20429,
+    "sha256": "ca8081c1e62cd5879aaddc4a91fde9cfdabc7687acb7609893bed92e0d055582"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/modules/action_model/DiTActionHeader.py",
+    "bytes": 7023,
+    "sha256": "eac91334b427b052ce126025cbd484cc56c0b5d25d4ece0bcdb90a7d5fa1beeb"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/modules/action_model/DiT_modules/diffusion_utils.py",
+    "bytes": 3121,
+    "sha256": "e43fc9aa2ddb52d553b56306bfa389595b9755bc6508bc09f70b51b81efd72dc"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/modules/action_model/DiT_modules/gaussian_diffusion.py",
+    "bytes": 34291,
+    "sha256": "91afcc8002300c36f58c16f6c24a15852945313b0ef5f6c561d738e9f7dcdd82"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/modules/action_model/DiT_modules/models.py",
+    "bytes": 21809,
+    "sha256": "65f18a9f4b20dc3f87639b7c575b29ee88648afa16322067ae991f133f12cbf3"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/modules/action_model/DiT_modules/respace.py",
+    "bytes": 5443,
+    "sha256": "1a1df0ae517bd467585449bc79c2c8df330f3a9b3883a25c45d2fb4cf25e19e4"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/modules/action_model/DiT_modules/timestep_sampler.py",
+    "bytes": 5933,
+    "sha256": "147beb460d77d5c0c926b080ef68251567ce4d1185c57d92f47701ff7dc37b46"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/modules/action_model/GR00T_ActionHeader.py",
+    "bytes": 15862,
+    "sha256": "47fcc87df6f3f13692945b25b2d49e9e8ddfb8a0bb4f4e71718dde85ae168fc8"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/modules/action_model/LayerwiseFM_ActionHeader.py",
+    "bytes": 16677,
+    "sha256": "5381d38e2dac1cad78619cc8df4e83d227047aebe5238e2e850bbf0f82a198c5"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/modules/action_model/MLP_ActionHeader.py",
+    "bytes": 4184,
+    "sha256": "fa8fda79a8454e309139f2c2bad6fc892126a69d3fac7340dceecc1888bf0300"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/modules/action_model/VLA_AdapterHeader.py",
+    "bytes": 13782,
+    "sha256": "9943593336cb1fe260dc40c80454ec30a73827e6f2549c4a3dfea1525b2eca57"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/modules/action_model/__init__.py",
+    "bytes": 1562,
+    "sha256": "579e88c5ae47b8ad98ce663ea5d5845b0314b2097a2f9f74feaebc89633cd6bb"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/modules/action_model/fast_ActionHeader.py",
+    "bytes": 4152,
+    "sha256": "fa1d79ca464dc3cb06e6715e0c8798fac1115cd4892d0929c368dcc826c8b571"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/modules/action_model/flow_matching_head/__init__.py",
+    "bytes": 679,
+    "sha256": "dd7d5f5e544e1d2923bf4f1aa548504255938f58a6e74a119356573e6ce9e36e"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/modules/action_model/flow_matching_head/action_encoder.py",
+    "bytes": 3461,
+    "sha256": "c5ec2088a521e6c3a477bfdcbf191ffc470a3edc8787ebf0ac25d2da4f380cc4"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/modules/action_model/flow_matching_head/cross_attention_dit.py",
+    "bytes": 14682,
+    "sha256": "269736047a0e143d54059385ebd7ece638cc7de7a66300f33d9d13705b5e58a0"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/modules/action_model/spike_action_model_multitimestep.py",
+    "bytes": 17250,
+    "sha256": "a2de6c118e1813ee135d5d5930af5700bafb8a4309ef255af236649768025b45"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/modules/dino_model/dino.py",
+    "bytes": 4788,
+    "sha256": "6f02fa05938ae9d151138d30db69cc40c1687d80b62ceac2937039116fd6d46a"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/modules/dino_model/dino_transforms.py",
+    "bytes": 3056,
+    "sha256": "725823be317c6a549810740c6566a2a448ba1eba85eea87769c10b986dda2e5b"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/modules/projector/QFormer.py",
+    "bytes": 8286,
+    "sha256": "6185382a3db689348b94db75de9b65746e427c7fa00bbe0272015f19cd9da2ab"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/modules/projector/__init__.py",
+    "bytes": 2,
+    "sha256": "75a11da44c802486bc6f65640aa48a730f0f684c5c07a42ba3cd1735eb3fb070"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/modules/vlm/CosmosReason2.py",
+    "bytes": 4661,
+    "sha256": "b24b71f0dbe3c8b78faac74c2a3e8e080f3827aca4a7109014b9ce1429924073"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/modules/vlm/Florence2.py",
+    "bytes": 7734,
+    "sha256": "00e83ad44fc0154b7d7af57c475fcf6131be9be63bc00db9d1085782976ef7af"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/modules/vlm/QWen2_5.py",
+    "bytes": 14470,
+    "sha256": "77892309e0f27404bb98ff6631cbb684d1251221ab7b8a6c2d5f8004fc4120d8"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/modules/vlm/QWen3.py",
+    "bytes": 7301,
+    "sha256": "a2a50653e98e4366b06759112b1f6ec989799641273e3b4a11416cd62b8f0ce6"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/modules/vlm/QWen3_5.py",
+    "bytes": 7664,
+    "sha256": "67c5b704e7406a42e0f0b67a62d9f437e2c84760a2ae2d0749630c620b0726b7"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/modules/vlm/__init__.py",
+    "bytes": 903,
+    "sha256": "d7f32cd29f3d3490c3d745918abf85c53e382af36f01d1d60f63871ea6ce6cf4"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/modules/vlm/tools/add_qwen_special_tokens/README.md",
+    "bytes": 1578,
+    "sha256": "07b3ed3eec3456d5157d43f3274ea998bbfbbe990bf12ee23552150f3af9b22c"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/modules/vlm/tools/add_qwen_special_tokens/add_special_tokens_to_qwen.py",
+    "bytes": 9350,
+    "sha256": "3e93c2c62e94788ac430383dc6be019679033d61f3e19d39431f7fe8792726fd"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/modules/vlm/tools/add_qwen_special_tokens/fast_tokens.txt",
+    "bytes": 39849,
+    "sha256": "f5a35612d4adb9c7e9103532e1fabf263113ee8cea471394bfae5764b6d0c059"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/model/tools.py",
+    "bytes": 15191,
+    "sha256": "d844a6350b09b846579f723de29937d3c27d5c1aee129b40baa2513e0aa08a38"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/training/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/training/train_starvla.py",
+    "bytes": 17697,
+    "sha256": "201945175f559b1f5a9f157f7744a479f529474a0318180f20f5fd42daaa0673"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/training/train_starvla_cotrain.py",
+    "bytes": 16998,
+    "sha256": "678917f3fe8fc6174f9373f53fc0b86de9e8b105ec3cf7a950af611c0ed8020f"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/training/train_starvlm.py",
+    "bytes": 14585,
+    "sha256": "97da3c21d9228c81bda5dbc01b291df0dc763e5d32520a4d39a7655a5f8edc18"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/training/trainer_utils/__init__.py",
+    "bytes": 44,
+    "sha256": "bd036db0376e394f189a420f798d0fa0b93637b72004419ccaaf316b8b5e757d"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/training/trainer_utils/config_tracker.py",
+    "bytes": 21344,
+    "sha256": "18b0e7ffc016e75e5b863893241225b649ed99def9265aa26e1a355b296f3dde"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/training/trainer_utils/overwatch.py",
+    "bytes": 4941,
+    "sha256": "26490d610d638c975b1f60ade0d94125d09f86e1773ce8ad0fb65d81e6bf057f"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/source/starVLA/training/trainer_utils/trainer_tools.py",
+    "bytes": 19670,
+    "sha256": "34280f8a872f71a62025e058674c335101b323a4d2b9d8ccc3d2eff01253b63b"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/star_worker_inputs.py",
+    "bytes": 3814,
+    "sha256": "bafbc9558b1265ed89a4acfabf392547ba60b92ef0608c27e07c0ac254b15ca0"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/train_80k.sh",
+    "bytes": 291,
+    "sha256": "2b9589df21a0638eb9c66c489faf71bf2f70f68ec1a8776b17eb73513639dbd2"
+  },
+  {
+    "path": "benchmark/sources/models/starvla/train_entry.py",
+    "bytes": 5484,
+    "sha256": "20445df2f9467e6fa349741629bdfa51c5c2fbd063c1dd2a568aaa8e48edda7a"
+  }
+]

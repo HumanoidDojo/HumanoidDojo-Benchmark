@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "credential_pattern_hits": 0,
+  "symlinks": 0,
+  "model_weight_filename_hits": 0,
+  "scope": "Credential-pattern and file inventory checks, not complete security or license audit"
+}

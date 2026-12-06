@@ -1,0 +1,276 @@
+{
+    "dataset": {
+        "select_dataset": "Robomind_HumanoidStation_Oxe_Ego4d",
+        "repo_ids": null,
+        "roots": null,
+        "repo_id": null,
+        "root": null,
+        "episodes": null,
+        "image_transforms": {
+            "enable": false,
+            "max_num_transforms": 3,
+            "random_order": false,
+            "tfs": {
+                "brightness": {
+                    "weight": 1.0,
+                    "type": "ColorJitter",
+                    "kwargs": {
+                        "brightness": [
+                            0.8,
+                            1.2
+                        ]
+                    }
+                },
+                "contrast": {
+                    "weight": 1.0,
+                    "type": "ColorJitter",
+                    "kwargs": {
+                        "contrast": [
+                            0.8,
+                            1.2
+                        ]
+                    }
+                },
+                "saturation": {
+                    "weight": 1.0,
+                    "type": "ColorJitter",
+                    "kwargs": {
+                        "saturation": [
+                            0.5,
+                            1.5
+                        ]
+                    }
+                },
+                "hue": {
+                    "weight": 1.0,
+                    "type": "ColorJitter",
+                    "kwargs": {
+                        "hue": [
+                            -0.05,
+                            0.05
+                        ]
+                    }
+                },
+                "sharpness": {
+                    "weight": 1.0,
+                    "type": "SharpnessJitter",
+                    "kwargs": {
+                        "sharpness": [
+                            0.5,
+                            1.5
+                        ]
+                    }
+                }
+            }
+        },
+        "local_files_only": false,
+        "use_imagenet_stats": true,
+        "video_backend": "pyav"
+    },
+    "env": null,
+    "policy": {
+        "type": "crossvla_stage1",
+        "n_obs_steps": 2,
+        "action_sample_factor": 1,
+        "normalization_mapping": {
+            "VISUAL": "IDENTITY",
+            "STATE": "MEAN_STD",
+            "ACTION": "MEAN_STD"
+        },
+        "input_features": {
+            "observation.state": {
+                "type": "STATE",
+                "shape": [
+                    32
+                ]
+            },
+            "observation.images.image_0": {
+                "type": "VISUAL",
+                "shape": [
+                    224,
+                    3,
+                    224
+                ]
+            },
+            "observation.images.image_1": {
+                "type": "VISUAL",
+                "shape": [
+                    224,
+                    3,
+                    224
+                ]
+            },
+            "observation.images.image_2": {
+                "type": "VISUAL",
+                "shape": [
+                    224,
+                    3,
+                    224
+                ]
+            },
+            "observation.images.image_3": {
+                "type": "VISUAL",
+                "shape": [
+                    224,
+                    3,
+                    224
+                ]
+            },
+            "observation.images.image_wrist_0": {
+                "type": "VISUAL",
+                "shape": [
+                    224,
+                    3,
+                    224
+                ]
+            },
+            "observation.images.image_wrist_1": {
+                "type": "VISUAL",
+                "shape": [
+                    224,
+                    3,
+                    224
+                ]
+            },
+            "observation.state_is_pad": {
+                "type": "STATE",
+                "shape": [
+                    2
+                ]
+            },
+            "observation.images.image_0_is_pad": {
+                "type": "STATE",
+                "shape": [
+                    2
+                ]
+            },
+            "observation.images.image_1_is_pad": {
+                "type": "STATE",
+                "shape": [
+                    2
+                ]
+            },
+            "observation.images.image_2_is_pad": {
+                "type": "STATE",
+                "shape": [
+                    2
+                ]
+            },
+            "observation.images.image_3_is_pad": {
+                "type": "STATE",
+                "shape": [
+                    2
+                ]
+            },
+            "observation.images.image_wrist_0_is_pad": {
+                "type": "STATE",
+                "shape": [
+                    2
+                ]
+            },
+            "observation.images.image_wrist_1_is_pad": {
+                "type": "STATE",
+                "shape": [
+                    2
+                ]
+            }
+        },
+        "output_features": {
+            "action": {
+                "type": "ACTION",
+                "shape": [
+                    32
+                ]
+            },
+            "action_is_pad": {
+                "type": "ACTION",
+                "shape": [
+                    50
+                ]
+            }
+        },
+        "stage1_pretrained_path": "None",
+        "dataset_stats_generate": false,
+        "heterogeneous": true,
+        "split_dataset": true,
+        "small_sample": false,
+        "small_sample_rate": 20,
+        "freeze_vision_encoder": false,
+        "image_interval_steps": 50,
+        "mformer_hidden_size": 768,
+        "decoder_hidden_size": 768,
+        "codebook_embed_dim": 256,
+        "codebook_k_size": 256,
+        "chunk_size": 50,
+        "action_chunk_size": 50,
+        "n_action_steps": 50,
+        "n_vqvae_training_steps": 20000,
+        "vqvae_n_embed": 16,
+        "vqvae_embedding_dim": 256,
+        "vqvae_enc_hidden_dim": 128,
+        "max_state_dim": 32,
+        "max_action_dim": 32,
+        "resize_imgs_with_padding": [
+            224,
+            224
+        ],
+        "tokenizer_max_length": 48,
+        "proj_width": 1024,
+        "num_steps": 10,
+        "optimizer_lr": 0.0001,
+        "optimizer_betas": [
+            0.9,
+            0.95
+        ],
+        "optimizer_eps": 1e-08,
+        "optimizer_weight_decay": 1e-10,
+        "scheduler_warmup_steps": 5000,
+        "scheduler_decay_steps": 300000,
+        "scheduler_decay_lr": 1e-06
+    },
+    "output_dir": "/media/jushen/bamboo-fan/Save/crossvla/stage1_4dataset_10_8_bs12_kl_cb256_0528_stat",
+    "job_name": "stage1_4dataset_10_8_bs12_kl_cb256_0528_stat",
+    "resume": true,
+    "device": "cuda",
+    "use_amp": false,
+    "seed": 1000,
+    "num_workers": 4,
+    "batch_size": 12,
+    "gradient_accumulation_steps": 1,
+    "steps": 300000,
+    "eval_freq": 20000,
+    "log_freq": 200,
+    "save_checkpoint": true,
+    "save_freq": 5000,
+    "use_policy_training_preset": true,
+    "optimizer": {
+        "type": "adamw",
+        "lr": 0.0001,
+        "weight_decay": 1e-10,
+        "grad_clip_norm": 10.0,
+        "betas": [
+            0.9,
+            0.95
+        ],
+        "eps": 1e-08
+    },
+    "scheduler": {
+        "type": "cosine_decay_with_warmup",
+        "num_warmup_steps": 5000,
+        "num_decay_steps": 300000,
+        "peak_lr": 0.0001,
+        "decay_lr": 1e-06
+    },
+    "eval": {
+        "n_episodes": 50,
+        "batch_size": 50,
+        "use_async_envs": false
+    },
+    "wandb": {
+        "enable": true,
+        "disable_artifact": true,
+        "project": "crossvla",
+        "entity": null,
+        "notes": null
+    }
+}

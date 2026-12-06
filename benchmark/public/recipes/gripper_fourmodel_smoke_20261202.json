@@ -1,0 +1,46 @@
+{
+  "numbering_version": "user-reordered-20261128-v2",
+  "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+  "source_recipe": "recipes/gripper_fourmodel_smoke_20261202.json",
+  "source_recipe_sha256": "554703f6a65866dabe9674732f3d1ca57ac85538f8cdc897091016701f0b70d5",
+  "status": "archived_recipe_not_portable_training",
+  "groups": {
+    "gripper_tactile": {
+      "runtime_group_id": "gripper_tactile",
+      "runtime_task_order": [
+        "I01",
+        "H04",
+        "O02",
+        "R05"
+      ],
+      "public_task_order": [
+        "I01",
+        "H05",
+        "O03",
+        "R06"
+      ],
+      "ordering": "preserved source sequence; never reassign model numeric task_index",
+      "fps": null,
+      "source_observed_episode_count": 196
+    },
+    "gripper_no_tactile": {
+      "runtime_group_id": "gripper_no_tactile",
+      "runtime_task_order": [
+        "I01",
+        "H04",
+        "O02",
+        "R05"
+      ],
+      "public_task_order": [
+        "I01",
+        "H05",
+        "O03",
+        "R06"
+      ],
+      "ordering": "preserved source sequence; never reassign model numeric task_index",
+      "fps": null,
+      "source_observed_episode_count": 196
+    }
+  },
+  "scope": "public task labels mapped; original training parameters retained"
+}

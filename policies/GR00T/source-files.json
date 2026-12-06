@@ -1,0 +1,1577 @@
+[
+  {
+    "path": "benchmark/sources/models/GR00T-N1.7-3B/EXPLAINABILITY.md",
+    "bytes": 2540,
+    "sha256": "cf1b2ce282d29ffd8b3032eef62d726e34a52694e463aba69131e8fe09a6838c"
+  },
+  {
+    "path": "benchmark/sources/models/GR00T-N1.7-3B/LICENSE",
+    "bytes": 4063,
+    "sha256": "fdc54058d8b52bbb3b06c924326ff95a15687b08b15f92bc63adabc291638c89"
+  },
+  {
+    "path": "benchmark/sources/models/GR00T-N1.7-3B/PRIVACY.md",
+    "bytes": 551,
+    "sha256": "9a3823d0918e1aa138484801baecc692327a4b8463e0a05b67d322f966bf7b5b"
+  },
+  {
+    "path": "benchmark/sources/models/GR00T-N1.7-3B/README.md",
+    "bytes": 13111,
+    "sha256": "7d0a4423a5a5bc7ac35f9ab4c1f64eb3f74f7592418a8dc5c80702b48455c788"
+  },
+  {
+    "path": "benchmark/sources/models/GR00T-N1.7-3B/README_APARTMENT.md",
+    "bytes": 4828,
+    "sha256": "3a1bc67aa98d6cf0338f4cbd7fa9a6d1ffc0c0f40a715ca8d0d759ee212117ba"
+  },
+  {
+    "path": "benchmark/sources/models/GR00T-N1.7-3B/SAFETY_and_SECURITY.md",
+    "bytes": 1102,
+    "sha256": "d6600e811941051e0cb9909d6ca2749eb803783190deb302929a4fb78e353005"
+  },
+  {
+    "path": "benchmark/sources/models/GR00T-N1.7-3B/apartment_training.py",
+    "bytes": 22885,
+    "sha256": "3eac96318edaceba2e9688fad502793e52d3bd659aa69dad8da78c76829b9374"
+  },
+  {
+    "path": "benchmark/sources/models/GR00T-N1.7-3B/config.json",
+    "bytes": 2071,
+    "sha256": "54c0367060cd310d0b3343fe72a589860a8b6e8173810164a4ffd6253f52e689"
+  },
+  {
+    "path": "benchmark/sources/models/GR00T-N1.7-3B/download_manifest.json",
+    "bytes": 458,
+    "sha256": "819be70f85dbdee3e82f9446ef0818fcad5193a856ee9192acf82a4bf2b3b514"
+  },
+  {
+    "path": "benchmark/sources/models/GR00T-N1.7-3B/embodiment_id.json",
+    "bytes": 2145,
+    "sha256": "abc4a749389837416a102d9455a8c089336f2e417afb18565703b9944974bc35"
+  },
+  {
+    "path": "benchmark/sources/models/GR00T-N1.7-3B/experiment_cfg/conf.yaml",
+    "bytes": 31159,
+    "sha256": "a14e067a352ea453060cc0128e146a36f49f1a40e736285897672fc60d7056b5"
+  },
+  {
+    "path": "benchmark/sources/models/GR00T-N1.7-3B/experiment_cfg/config.yaml",
+    "bytes": 34988,
+    "sha256": "6b1f4cbe5df4dbf23e5bccba02d4986e52d7ff43a84ea370bf2d6e30001cb8cd"
+  },
+  {
+    "path": "benchmark/sources/models/GR00T-N1.7-3B/experiment_cfg/dataset_statistics.json",
+    "bytes": 4293095,
+    "sha256": "c3316e2e4adb98a7068047405541096983a5414215d71bdf27573f6afc88d150"
+  },
+  {
+    "path": "benchmark/sources/models/GR00T-N1.7-3B/experiment_cfg/final_model_config.json",
+    "bytes": 1523,
+    "sha256": "eff2c474e71e86810b8532202cfa3eed23876af652acb7df0a0d24a721ec0976"
+  },
+  {
+    "path": "benchmark/sources/models/GR00T-N1.7-3B/experiment_cfg/final_processor_config.json",
+    "bytes": 43389,
+    "sha256": "042302b825045f52175253121872ce46437a45b59a61bfae07ea21a568590a0a"
+  },
+  {
+    "path": "benchmark/sources/models/GR00T-N1.7-3B/model.safetensors.index.json",
+    "bytes": 104985,
+    "sha256": "407804ea5a62f4f8823f48811ae0edbb82fac101e9cf4d7273e6e2f692bb4d59"
+  },
+  {
+    "path": "benchmark/sources/models/GR00T-N1.7-3B/processor_config.json",
+    "bytes": 21137,
+    "sha256": "85c1b4690ae090559e79a45193e598b65d6146eedf14750884da65e6d31032be"
+  },
+  {
+    "path": "benchmark/sources/models/GR00T-N1.7-3B/statistics.json",
+    "bytes": 4293096,
+    "sha256": "c97b1b07a82a8a8858771d56d278732d97dd8eae506032c146c77eb53828afc9"
+  },
+  {
+    "path": "benchmark/sources/models/GR00T-N1.7-3B/train_apartment.sh",
+    "bytes": 2305,
+    "sha256": "ca8ee8c2bb6452756a81e5e082727c0e8629d9ea1366a514fffe2d7f89742dbf"
+  },
+  {
+    "path": "benchmark/sources/models/GR00T-N1.7-3B/train_continue40k.sh",
+    "bytes": 906,
+    "sha256": "621436437ca9d57131659348c6da5fee42d7520cdf9171e5e3b39d5b4e26e2ab"
+  },
+  {
+    "path": "benchmark/sources/models/GR00T-N1.7-3B/train_native_clock_trial.sh",
+    "bytes": 582,
+    "sha256": "501aea8e7cd0922d41893c70214f311f18e6ce8582888f90c789053a13c448f4"
+  },
+  {
+    "path": "benchmark/sources/models/GR00T-N1.7-3B/train_office.sh",
+    "bytes": 2307,
+    "sha256": "f17b1b95dfda0dc9dd7bf093673f3a79d8e21d1c22b3c85a8f3469b0f851abd1"
+  },
+  {
+    "path": "benchmark/sources/models/GR00T-N1.7-3B/train_selected.sh",
+    "bytes": 902,
+    "sha256": "aa789bbaab8deb2f24ab0ef227d16ebb886bf699056aa22ddee5ffb7ff4d5d37"
+  },
+  {
+    "path": "benchmark/sources/models/GR00T-N1.7-3B/trainer_state.json",
+    "bytes": 3228995,
+    "sha256": "81effe8b866d8ce0971a75f201ae3f56421ab6fc9fb79097d0e5549eb96c684e"
+  },
+  {
+    "path": "benchmark/sources/models/GR00T-N1.7-3B/validation_apartment.json",
+    "bytes": 11007,
+    "sha256": "5a59b46542440e0e3581f107af311f9d5e9683f2ebc40f5edf50a667defbe992"
+  },
+  {
+    "path": "benchmark/sources/models/GR00T-N1.7-3B/view_simulation.sh",
+    "bytes": 592,
+    "sha256": "09213628f1415ffa20ca23eb59db7d3d66f0cd13dabe22e98f093ba2545b82ae"
+  },
+  {
+    "path": "benchmark/sources/models/GR00T-N1.7-3B/wandb_config.json",
+    "bytes": 200,
+    "sha256": "477dbe1fef39a622c1724f3d7b271f90e3891799e9e0949f934da1f1a4165f59"
+  },
+  {
+    "path": "benchmark/sources/models/GR00T-N1.7-3B/zero_to_fp32.py",
+    "bytes": 33270,
+    "sha256": "e8a2553b434ac043ec63b022db1e768277acf8d4e70f10a2842db6d238977135"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/.github/ISSUE_TEMPLATE/bug_report.yml",
+    "bytes": 2003,
+    "sha256": "c95a1592339282455e2c85079e8e1c58f2d582579ac2ee8aa47573431cdb9680"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/.github/ISSUE_TEMPLATE/documentation.yml",
+    "bytes": 602,
+    "sha256": "e135c532c0815d09eb5ede41283271bc0ecce29a4072cb8ae481ef87c4ffdcf5"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/.github/ISSUE_TEMPLATE/feature_request.yml",
+    "bytes": 935,
+    "sha256": "173f9d2bfaa69e1031a0e2b9a0665183ae5b1b1e311a35ee39ba68bf47c0526c"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/.github/actions/setup-venv/action.yml",
+    "bytes": 1624,
+    "sha256": "53fb0a1e7ac8f5fae4258ddee02968e195dc6cb4d1b733b8c5a8b5b008dce1bb"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/.github/pull_request_template.md",
+    "bytes": 864,
+    "sha256": "3bd59875171c68cd89fc00b709a959d9998fb6ba5894cba42c043b729f1130ff"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/.github/workflows/main.yml",
+    "bytes": 1047,
+    "sha256": "38ee07a7647460c5576460bef5fe2a0ca26feb980f71d556f4b886325c641704"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/.pre-commit-config.yaml",
+    "bytes": 1129,
+    "sha256": "89a877eabbdc6e2a7b1d494ba34cb05715c57a66572020f4588baaa0a8f189fa"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/ATTRIBUTIONS.md",
+    "bytes": 1026722,
+    "sha256": "07eb4f4f033fd1bcdbf55e29883276bdf11f58ab9103b4ebd5b68b3a2ca6f4d5"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/CLAUDE.md",
+    "bytes": 3354,
+    "sha256": "787c5b707f5786cb1d76920dfbedaf4d6c95df3e235a4f600cb231e493fbeeed"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/CONTRIBUTING.md",
+    "bytes": 479,
+    "sha256": "18f24b0ccf08dfca7ec1bcf016f3251cf448f80ad7f4a917b84155a2654549ba"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/FAQ.md",
+    "bytes": 6824,
+    "sha256": "5da4ced535d5afb35b6a64919f720a4f87c45141cde42d74c0d2dd13b19fdf2b"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/LICENSE",
+    "bytes": 10808,
+    "sha256": "93363510f62ce25ad1a47605b0b06ab335edd82f1a444531c58dd30b6e5a5a0c"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/README.md",
+    "bytes": 37775,
+    "sha256": "eaf44fef44fe63e02403d1d81aab8175debbcc4a8e7f36bbd574475e836eaeac"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/demo_data/cube_to_bowl_5/meta/info.json",
+    "bytes": 3222,
+    "sha256": "c30352da29d9d3410447c75440fa83cb3a9109cd4a582e8437c2bffbbf0c6a08"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/demo_data/cube_to_bowl_5/meta/modality.json",
+    "bytes": 664,
+    "sha256": "cc0229b172325386ce5056a81b6de7e3bc3c9028c1468f876bc0b8f7a4cfced0"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/demo_data/cube_to_bowl_5/meta/relative_stats.json",
+    "bytes": 20165,
+    "sha256": "ed6118c67e353f7bd791f199b938d1de518126be792dfabc3e39b6cbda9dc0d9"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/demo_data/cube_to_bowl_5/meta/stats.json",
+    "bytes": 2965,
+    "sha256": "8dc23f46da0c9c2140430938025569ebf7208cf200547c4e7056be5d17ca2f75"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/demo_data/cube_to_bowl_5_with_mask/meta/info.json",
+    "bytes": 3320,
+    "sha256": "ff332b5237ac9bcc5190bfb6dea57fec07d5adb55bd9c307694756e4e5f603c6"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/demo_data/cube_to_bowl_5_with_mask/meta/modality.json",
+    "bytes": 854,
+    "sha256": "caa1e6c8b0efda0a4094dcdda345875092f8969d6e88bf5955bccd725852c0f9"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/demo_data/cube_to_bowl_5_with_mask/meta/relative_stats.json",
+    "bytes": 20165,
+    "sha256": "ed6118c67e353f7bd791f199b938d1de518126be792dfabc3e39b6cbda9dc0d9"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/demo_data/cube_to_bowl_5_with_mask/meta/stats.json",
+    "bytes": 2965,
+    "sha256": "8dc23f46da0c9c2140430938025569ebf7208cf200547c4e7056be5d17ca2f75"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/demo_data/droid_sample/meta/info.json",
+    "bytes": 912,
+    "sha256": "9cfaf37856f202f9cbd8f883639597974b04bc0c6d6a87ded33efb283cd2e569"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/demo_data/droid_sample/meta/modality.json",
+    "bytes": 707,
+    "sha256": "9ccdf1c25a2422b62dfd23abc511010809d3d72595580914507c9013a9736861"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/demo_data/droid_sample/meta/relative_stats.json",
+    "bytes": 154068,
+    "sha256": "1cf115da516709b1ef6fb4a120a9b23ffe87dcd42b763a8ee14c2ae7730aaf38"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/demo_data/droid_sample/meta/stats.json",
+    "bytes": 7158,
+    "sha256": "662c334b3edccd94abccc6303acd521bb9422d0b76ca2bbf08a9d504866c4b2a"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/demo_data/libero_demo/meta/info.json",
+    "bytes": 3342,
+    "sha256": "bed28e0687b6c4e32b10340a65beee744a130a9d31f428f7cffcaa63027b8783"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/demo_data/libero_demo/meta/modality.json",
+    "bytes": 1394,
+    "sha256": "ecb86712195689112f8328c7952523e558d1b495dcbc3be7e2d4cd5a16a0cf6d"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/demo_data/libero_demo/meta/stats.json",
+    "bytes": 3870,
+    "sha256": "8283e003742e41f0a55cce468daee0c388e7d203e72b6a51d53c04765fb68110"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/demo_data/simplerenv_bridge_sample/meta/info.json",
+    "bytes": 1501,
+    "sha256": "791f2fbbe4e1cf90509738e185ca64decef725da4052b8dc714ad495b636295f"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/demo_data/simplerenv_bridge_sample/meta/modality.json",
+    "bytes": 1404,
+    "sha256": "996fcef36b11ec0920ace799a77c7bf7dec5c103556ebdf408d5ec6472d35a79"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/demo_data/simplerenv_bridge_sample/meta/stats.json",
+    "bytes": 2719,
+    "sha256": "d68f5cbadc3dc7606eaf563724468eade153a9539289cdaca97107912f76bcb2"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/demo_data/simplerenv_fractal_sample/meta/info.json",
+    "bytes": 1498,
+    "sha256": "fb153415b8faa8c5c69f6ae1dac1f749b5d5e5ab691345c6466961a8e4b56393"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/demo_data/simplerenv_fractal_sample/meta/modality.json",
+    "bytes": 1392,
+    "sha256": "b2cea76cf61f163b1d39fde0f13b558ea4552f0105e09b37ec067f962a69aaec"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/demo_data/simplerenv_fractal_sample/meta/stats.json",
+    "bytes": 3549,
+    "sha256": "b2fb466ae86671515a19c5441dbabac4f58a96079f0f1af503c682f31ee58dfa"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/docker/Dockerfile",
+    "bytes": 7150,
+    "sha256": "6c2088e1128ce69e1bfe13f94c62222f117ae485e00aa860891d0feb3ec44b46"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/docker/README.md",
+    "bytes": 4967,
+    "sha256": "1a623bc4d400de6df1a798fc90701ec0826f68f7267eb87c132166b838836780"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/docker/build.sh",
+    "bytes": 1605,
+    "sha256": "716ce8da6371200490980872e1accc35bc06373135f9e786ecd85ee974372284"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/examples/DROID/README.md",
+    "bytes": 4456,
+    "sha256": "e59c44bfb5a77c117abcf9ff83958589b730222b64796e42b0edce65f23fae16"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/examples/DROID/main_gr00t.py",
+    "bytes": 20719,
+    "sha256": "f95920a6198387c693bbf3db604bd9eae6b155abe7a07e87c953fa3ea3602c3b"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/examples/DROID/server_client.py",
+    "bytes": 13924,
+    "sha256": "8129825d94d47a2358646a2f4aa308fa9b1c3ba31e9cdcea18380b3f4e88fdcd"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/examples/DROID/utils.py",
+    "bytes": 3245,
+    "sha256": "3faee5dad738ebc59e7c4e0f898bc92bacc4b68022e704ea0f58a0cf55055a9b"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/examples/GR00TWholeBodyControl/README.md",
+    "bytes": 11494,
+    "sha256": "f998d0a52ee99183fb9e9fba130ad77b402eeb6ba231643a7717236f49fa7617"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/examples/LIBERO/README.md",
+    "bytes": 9101,
+    "sha256": "3967f78d2706f1a85cfdd88060feb3c551cd0deb6bc96f31ee8598b6f8450b78"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/examples/LIBERO/modality.json",
+    "bytes": 1394,
+    "sha256": "ecb86712195689112f8328c7952523e558d1b495dcbc3be7e2d4cd5a16a0cf6d"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/examples/RoboLab/README.md",
+    "bytes": 12946,
+    "sha256": "6451c001a9e94391591203ccf4a429030418a663cdc5d613c11b9107b3855adb"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/examples/SO100/README.md",
+    "bytes": 4694,
+    "sha256": "9ea8053ca83602f21ee7bb58ed16bc759d6ba4a01befc2bf502edd5aafe75aa5"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/examples/SO100/modality.json",
+    "bytes": 664,
+    "sha256": "cc0229b172325386ce5056a81b6de7e3bc3c9028c1468f876bc0b8f7a4cfced0"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/examples/SO100/so100_config.py",
+    "bytes": 2631,
+    "sha256": "5257ac7980856565ea9d822e99c1ec7d5e57b34763b3b86658ff9f831237effb"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/examples/SimplerEnv/README.md",
+    "bytes": 6642,
+    "sha256": "8c7cc8784b8a1eeb4491434c6b35b4daa456fa59e5c1f7374fde9ec5df9032d1"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/examples/SimplerEnv/bridge_modality.json",
+    "bytes": 1404,
+    "sha256": "996fcef36b11ec0920ace799a77c7bf7dec5c103556ebdf408d5ec6472d35a79"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/examples/SimplerEnv/convert_av1_to_h264.py",
+    "bytes": 3212,
+    "sha256": "19b6749d81c3619b6045c5e3ba30f7bcda0999c75e72b428400964fa2a2ad882"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/examples/SimplerEnv/fractal_modality.json",
+    "bytes": 1392,
+    "sha256": "b2cea76cf61f163b1d39fde0f13b558ea4552f0105e09b37ec067f962a69aaec"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/examples/finetune.sh",
+    "bytes": 6041,
+    "sha256": "b743968c44664b4bdc15e134ec1c19d03f3deedd534db9b2f58d4655e0260afb"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/examples/mask-guided-background-suppression/README.md",
+    "bytes": 8399,
+    "sha256": "709a5368177977090c6294176024c25bd8ec2bb9495c29b7cb4fa255f39af3b2"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/examples/mask-guided-background-suppression/so101_config.py",
+    "bytes": 2010,
+    "sha256": "ac6dc952bd53bb85a32066b8e3479b25cc645ef059e27f08ee75b62d3533f666"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/examples/mask-guided-background-suppression/test_extra_augmentation.py",
+    "bytes": 7373,
+    "sha256": "0046ca7076b26f085429cb6d2fc7ca74dc4760300b551b7a6774384683fbdbbf"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/examples/rebot-arm-dm/README.md",
+    "bytes": 3429,
+    "sha256": "ceb752656e764e58f8c1da35d2a08a6022c2ae2c87747129e6b330cadfa1c523"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/examples/rebot-arm-dm/eval_rebot_arm_dm.py",
+    "bytes": 8653,
+    "sha256": "5baee6c727e9ba049255fa2236e063166a2a1bfc4b6298204343ab0543fa40fc"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/examples/rebot-arm-dm/modality.json",
+    "bytes": 662,
+    "sha256": "bb14858ee59a86447e5c1e06666183ab78dbb0149e73316b010fd2ef928dad2b"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/examples/rebot-arm-dm/pyproject.toml",
+    "bytes": 664,
+    "sha256": "a18cac2e6337214d3652dd91a60e16f58468aea73c890387893c3c1090f1c3c0"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/examples/rebot-arm-dm/rebot_config.py",
+    "bytes": 2629,
+    "sha256": "aee538ce6664b88a4748b24db5f9aad192a08ad339f2db55ca8a53cac7173350"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/examples/robocasa/README.md",
+    "bytes": 6432,
+    "sha256": "dd79d22d2e9089206d8f640a47964042d98e445afa450b3edbef69062108dc15"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/examples/robocasa-gr1-tabletop-tasks/README.md",
+    "bytes": 4984,
+    "sha256": "2e73f1d7e479c5cc4ed7e12d6f87653e4cae204224c55dbae6ed1f3dd6bc656b"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/getting_started/data_config.md",
+    "bytes": 12108,
+    "sha256": "e8567b303d844bfe174ac8ee0c75f38e86486e01f6017920c8ddf581d3fc9150"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/getting_started/data_preparation.md",
+    "bytes": 10182,
+    "sha256": "6771ae919f841898371822b9d2cd4ffeea5c6c9c6f84c1b2d6725acc661b8f9d"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/getting_started/finetune_new_embodiment.md",
+    "bytes": 10317,
+    "sha256": "0866df58044a77b4581590c44f05bad3fb3e8947a1e6cd16e1b62e4030f97c26"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/getting_started/hardware_recommendation.md",
+    "bytes": 5337,
+    "sha256": "2b92de088a3c1c7d0094d703d8a07dd9cafe91eab9dedb8e8dc13197385ed52a"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/getting_started/policy.md",
+    "bytes": 24865,
+    "sha256": "f5ec4c9aa37714837c1d0758597b1f07e0dd7a3def8715be26660368828fec04"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/getting_started/real_world_deployment.md",
+    "bytes": 22315,
+    "sha256": "a11002f2955fc16d65118a3bd15fa6647afdf405e89abfc78f25f2e5fdfe2fb0"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/__init__.py",
+    "bytes": 13930,
+    "sha256": "1f5bc8699a273afc0df1601cf9b7ac40e2587bf65907961f6714d6f4f18df185"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/configs/__init__.py",
+    "bytes": 679,
+    "sha256": "c4dc0cf54a15db963e684ed996a7ceb38a3737390327929f05930ac903f33514"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/configs/base_config.py",
+    "bytes": 9444,
+    "sha256": "0c96499b44b699edf39f6e4bbc33633f379ed9c62cd7da48c5427e4c4932f759"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/configs/data/__init__.py",
+    "bytes": 679,
+    "sha256": "c4dc0cf54a15db963e684ed996a7ceb38a3737390327929f05930ac903f33514"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/configs/data/data_config.py",
+    "bytes": 3983,
+    "sha256": "ebc85b3d0569932a630956ab888fed0d7c1a5425b0269534bbd4aed54b5b6e56"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/configs/data/embodiment_configs.py",
+    "bytes": 12231,
+    "sha256": "4c7626426cfd184034df772bca9f1ab5c2014c139c388f833012ca98ac6f948a"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/configs/deepspeed/zero2_config.json",
+    "bytes": 828,
+    "sha256": "8b0cd28759c69f399c559e906c2f3337db52450a6da61c763e02009a687d42dd"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/configs/deepspeed/zero3_config.json",
+    "bytes": 848,
+    "sha256": "1e197fb4e8712cb8d726198f980877bf674688b3bade41af3779b3135e311fa9"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/configs/finetune_config.py",
+    "bytes": 9115,
+    "sha256": "34f63f2386a386e0a0206c2e97d5f4cbf5d98b2ff23aad1f159c632c45c01339"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/configs/model/__init__.py",
+    "bytes": 1913,
+    "sha256": "deae89080944174185f64f4e9b65654de221b5c827b4849ec9f37a1017645506"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/configs/model/gr00t_n1d7.py",
+    "bytes": 7222,
+    "sha256": "e446ac99eb6ea60d45b1d20b0f06d8cfb1c4c4cfdc663d4fd1b2b9f81c91b5d5"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/configs/training/__init__.py",
+    "bytes": 679,
+    "sha256": "c4dc0cf54a15db963e684ed996a7ceb38a3737390327929f05930ac903f33514"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/configs/training/training_config.py",
+    "bytes": 6404,
+    "sha256": "53b7a9a5169b418065ed1f5d0116f3cf890bfce4533b0ab4b029fb6d8ec4d0cc"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/data/__init__.py",
+    "bytes": 679,
+    "sha256": "c4dc0cf54a15db963e684ed996a7ceb38a3737390327929f05930ac903f33514"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/data/collator/__init__.py",
+    "bytes": 721,
+    "sha256": "fc7caf6412180d0bc12ca41be082e0cdd141daa90ba12d958628bbdf57f80002"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/data/collator/collators.py",
+    "bytes": 1013,
+    "sha256": "2fb50c5a808d023aa759043f4ddaf54a313efc04ff036a3c16b2c126b808c516"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/data/dataset/__init__.py",
+    "bytes": 679,
+    "sha256": "c4dc0cf54a15db963e684ed996a7ceb38a3737390327929f05930ac903f33514"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/data/dataset/factory.py",
+    "bytes": 4490,
+    "sha256": "ed5fb989d2ef66b9e21b0471d47959277e9aef6b6b16bffcbe5f7c7238dcc389"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/data/dataset/lerobot_episode_loader.py",
+    "bytes": 27305,
+    "sha256": "10eb986f35d298fc3e099f8891532a907978b34e0a2f88a9c62620c554d9726d"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/data/dataset/sharded_mixture_dataset.py",
+    "bytes": 24709,
+    "sha256": "f452072c1191249adef45d98bf75239c792e019f4a088bc8dc09f10f7a7441a3"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/data/dataset/sharded_single_step_dataset.py",
+    "bytes": 12906,
+    "sha256": "8d4cfeb4beee92a0d4b4a042b953ebbd1fb5e1e862a38c77f366ce5e37effb80"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/data/embodiment_tags.py",
+    "bytes": 7809,
+    "sha256": "eadc1a395175209cc0d57afa21541cc64be7d848300602209de81fe42713ca47"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/data/interfaces.py",
+    "bytes": 5257,
+    "sha256": "daa4c6c41e785abc549181153d870fd8d6cca70e3a5ebc43e51bc6b492fad864"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/data/state_action/action_chunking.py",
+    "bytes": 26398,
+    "sha256": "0b8379b903a87ec35e1671afa15f8bb4af8d948ee239b5e0eb1c90c8b4dd6b78"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/data/state_action/droid_frame.py",
+    "bytes": 2856,
+    "sha256": "ecbeabdffb6e1e7429319b86bd2f77368b423c72a7cb9989148483f7330bfe23"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/data/state_action/pose.py",
+    "bytes": 24020,
+    "sha256": "4a09d0f1da9fe80bd8c3b0788e04c06979666f5dd636a91799a21e7d92c5f808"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/data/state_action/state_action_processor.py",
+    "bytes": 29757,
+    "sha256": "e5d1938dd347458f3a92d54303fcd9bb95db83d6fca035e89801f3d6d87e1e3d"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/data/stats.py",
+    "bytes": 21227,
+    "sha256": "54fffdaa0a2bcf5356926e4d73b10dbbb9c848e0a56582427e4252f054938c74"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/data/types.py",
+    "bytes": 4970,
+    "sha256": "329acd11ca7a92c3894bbe44fe3fed2677b9c9f83bee6adcb4aeab8b1e846a1a"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/data/utils.py",
+    "bytes": 13206,
+    "sha256": "1bc052f2cf4aed7a055993d13add847aeed950c6bc4ebf813e35e569111c06f5"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/deployment/__init__.py",
+    "bytes": 895,
+    "sha256": "b670d11e09c3c14fc86a49a28c6f59acae4fe3529e4485bbf7c49dcd9147288c"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/deployment/action_padding.py",
+    "bytes": 2392,
+    "sha256": "68f8802f07f93506d73feddfd2d55127c1f542b3adb85644abb530968bdf73d5"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/deployment/modes.py",
+    "bytes": 6698,
+    "sha256": "bfd11e6603c051346a7bce43d5a17707feb3f7e485ac180930ff9dc75748bf63"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/eval/_horizon_contract.py",
+    "bytes": 8219,
+    "sha256": "8ac5b52a4133d5957ce0fae28edc71d23ab8f05c8466936c11d873fd59e0d43a"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/eval/open_loop_eval.py",
+    "bytes": 13752,
+    "sha256": "e15706fac4cd8caff3229a1538eb0288b487919b28c0e26ecf30c32d0f61245f"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/eval/real_robot/SO100/eval_so100.py",
+    "bytes": 10189,
+    "sha256": "c8ec1535e586ebd8544fb671b162f8d63a04a74e173ac6902bdf2e0d0843342f"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/eval/real_robot/SO100/pyproject.toml",
+    "bytes": 518,
+    "sha256": "f362b444ab1cbc11548b7a1a60833fdb1d75c25e60a54bbc8be497e6dfab5129"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/eval/rollout_policy.py",
+    "bytes": 27089,
+    "sha256": "e0833d57826f26e5b05e46e202f56eeae53fbb0e22b1c8b7c6b2271320e66132"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/eval/run_gr00t_server.py",
+    "bytes": 6882,
+    "sha256": "b94d8f879bc83b97120cfcf3e3c9d7a506d93f633a036474c7f60db81792705d"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/eval/sim/LIBERO/libero_env.py",
+    "bytes": 9682,
+    "sha256": "49a8017517f1f21b7c21bf5f599244189720c83785763e4ab05a3cd0292cf5b1"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/eval/sim/LIBERO/setup_libero.sh",
+    "bytes": 3225,
+    "sha256": "11fabf6b1f14d72c53beefbced70c03d7a331068415d8f2b04fc70ec5156b7ea"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/eval/sim/SimplerEnv/setup_SimplerEnv.sh",
+    "bytes": 2456,
+    "sha256": "f5e279c596bcec39ef92ae993908577c78322659cdf8799f48b6e3b0d4850ab3"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/eval/sim/SimplerEnv/simpler_env.py",
+    "bytes": 11908,
+    "sha256": "e7f9a9129bfeb4b5e16410b699a960af742abb28b119608d90c13516cafe0840"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/eval/sim/__init__.py",
+    "bytes": 679,
+    "sha256": "c4dc0cf54a15db963e684ed996a7ceb38a3737390327929f05930ac903f33514"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/eval/sim/env_utils.py",
+    "bytes": 3314,
+    "sha256": "990a4b1dcc00c18b26c83837578bcd042ddef1893dccdd396a55654c77a9d7dc"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/eval/sim/robocasa/setup_RoboCasa.sh",
+    "bytes": 6518,
+    "sha256": "faa8806b8fcb70128b6cb5c9fd75cce72a3ba02945a529921b5de5124893badb"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/eval/sim/robocasa-gr1-tabletop-tasks/setup_RoboCasaGR1TabletopTasks.sh",
+    "bytes": 4802,
+    "sha256": "4bbbbc5513e6de6fe3ccd4f33fd02cbf23c2684ae3296ee836c1f1c294ecd147"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/eval/sim/robocasa365/__init__.py",
+    "bytes": 739,
+    "sha256": "e16b2f10b93f6665c6984b00e67c5201f48250e2a90b6de85ef8a032fef2ab31"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/eval/sim/robocasa365/gymnasium_groot.py",
+    "bytes": 12645,
+    "sha256": "531b3523cea11ea68eeb4c85ad1ad82da86519e9d988df9f7b0bfbb962e9070d"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/eval/sim/robocasa365/setup_RoboCasa365.sh",
+    "bytes": 876,
+    "sha256": "59affbab180a42df744e751c82e0ae34dd2e5bd6e2ca059bcea1873d021bcfed"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/eval/sim/wrapper/multistep_wrapper.py",
+    "bytes": 17183,
+    "sha256": "8b2e7b8dea5399c1e1b51e9d9419aa32309aa9b46aaad88223d8dae6b3e56237"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/eval/sim/wrapper/video_recording_wrapper.py",
+    "bytes": 24016,
+    "sha256": "f0c94b0a4fe38ac3626e60affa8a4310b1e01e07a0060f41ad8e8e715e585071"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/experiment/__init__.py",
+    "bytes": 679,
+    "sha256": "c4dc0cf54a15db963e684ed996a7ceb38a3737390327929f05930ac903f33514"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/experiment/experiment.py",
+    "bytes": 15481,
+    "sha256": "d57c43642cd3ea366b53c5e2904562466ce640d553b77df14c75bbd2a273a99c"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/experiment/launch_finetune.py",
+    "bytes": 5733,
+    "sha256": "7dd97d6d201388543ad2fe420b139224bbd6246147eeab8082db2b310e2ca9bb"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/experiment/launch_train.py",
+    "bytes": 1678,
+    "sha256": "e1e86e694459b661b4ce53424acb44aeb3ebccee63de0accde9637ad244a0c7f"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/experiment/trainer.py",
+    "bytes": 12956,
+    "sha256": "10701c09cb0aacae75f8d9a764d0e83bdddef5b06c8126152cad8b6d7b4a1616"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/experiment/utils.py",
+    "bytes": 8296,
+    "sha256": "b6fdbd2e3c2d457b69eb41cf215f807c0a2db458137d3b4f1cd48baaa69b646a"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/model/__init__.py",
+    "bytes": 765,
+    "sha256": "c8285a55bed73f760502b37034f59eba80610555d2ec5a49b027bd78fdb64e97"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/model/base/model_pipeline.py",
+    "bytes": 4540,
+    "sha256": "abf668111e5da7f96b4d6ed8a76b97494dd996333c5f7e7411fb30481f10560f"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/model/gr00t_n1d7/__init__.py",
+    "bytes": 679,
+    "sha256": "c4dc0cf54a15db963e684ed996a7ceb38a3737390327929f05930ac903f33514"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/model/gr00t_n1d7/gr00t_n1d7.py",
+    "bytes": 31195,
+    "sha256": "5ef93623240c41f1b0575eb8076c17a9fd222a20b7c24be78af2afab286d4381"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/model/gr00t_n1d7/image_augmentations.py",
+    "bytes": 22922,
+    "sha256": "3281353907fb2590e39cbb79f644797942c34262a9beb2ec1bb8b73a2e209b54"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/model/gr00t_n1d7/processing_gr00t_n1d7.py",
+    "bytes": 39974,
+    "sha256": "4f03b59a9907d35bafa06b679d54231f72459d33ff9ea764c66a033613c56ff1"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/model/gr00t_n1d7/setup.py",
+    "bytes": 12822,
+    "sha256": "765fc4fa1c4375e99cf3d3bc7e25ae8f5187eeddd550d51e090e2066a218a8e8"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/model/modules/__init__.py",
+    "bytes": 724,
+    "sha256": "8d39b2b127a2f9b08581fb05a0f3099e1490d3cb83a25e7140a768d416e7aaf7"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/model/modules/dit.py",
+    "bytes": 20503,
+    "sha256": "90fc553f7336531fa3068f53de6e1bf1873a60ffb7f3630a1d7616149c2d9966"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/model/modules/embodiment_conditioned_mlp.py",
+    "bytes": 8961,
+    "sha256": "d8c60775642016262e3df742e7ed10da38007d7a6bc6aa94fcb427f2ff9e1752"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/model/modules/qwen3_backbone.py",
+    "bytes": 16095,
+    "sha256": "e3902c8385d586fb9f079abf58d37795cbcefc55f2f506f761c4b78a5afbaf52"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/model/registry.py",
+    "bytes": 918,
+    "sha256": "665a57055e9351eae8084bebfb8a32835fbe5231395c047a6f1520853d20fd4e"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/policy/__init__.py",
+    "bytes": 838,
+    "sha256": "34a63218deecd2a4318af43ce5606c231b4b8629df434381012d1b9ddfe1e1fe"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/policy/gr00t_policy.py",
+    "bytes": 34453,
+    "sha256": "0d7c7c82513db4f891fcd5d6fb49d270c2a52f00d9baf8956e0f68a821035448"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/policy/policy.py",
+    "bytes": 4735,
+    "sha256": "b53326aee0c26ea34201d70510ad92608a96929d7f39039f578c3d865446de23"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/policy/replay_policy.py",
+    "bytes": 18428,
+    "sha256": "3e4772a79b8acc5ac7d8e2714e32bc885ff41cb423142abe1dec00e2892193d1"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/policy/server_client.py",
+    "bytes": 15585,
+    "sha256": "d29d2e68e97ceae1762243315f23f22e696538da60fecd87d9a1391d20f7f1b9"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/utils/determinism.py",
+    "bytes": 3333,
+    "sha256": "b73f26b24dca042e44ab549f2c47714f6a062644493006567e93edd285356986"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/utils/dist_utils.py",
+    "bytes": 4231,
+    "sha256": "7b6060fce01055898e9544f08dc471af1704242c8a1c0b811dc1a5b96d60f912"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/utils/initial_actions.py",
+    "bytes": 7756,
+    "sha256": "ad647821471efcf907dd9393a18381d396451a9e8bce419b0da2fb30b7d467de"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/gr00t/utils/video_utils.py",
+    "bytes": 6482,
+    "sha256": "5fb6e2e401a4315e75d0614436db22426d5c6c3da8ec74b4bb89196443095465"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/pyproject.toml",
+    "bytes": 5898,
+    "sha256": "a451af4cf723cc58b710a2f6f3a12a8d7f03850a39cc5ba420a18fcc20e2a3d0"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/activate_jetpack72.sh",
+    "bytes": 2550,
+    "sha256": "0d05a6086875175f557ca0910b82c3a1f787a0003654b6a774273c1d8158f450"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/activate_spark.sh",
+    "bytes": 2149,
+    "sha256": "7799445f2e20864614e4786fd3c7f4fe9fc4775587c29cf93f9bb03bb6adf72e"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/deployment/README.md",
+    "bytes": 25240,
+    "sha256": "a2657a360c8752e71896686fb0873721330b555dbed24a023971ca7732605751"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/deployment/__init__.py",
+    "bytes": 679,
+    "sha256": "c4dc0cf54a15db963e684ed996a7ceb38a3737390327929f05930ac903f33514"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/deployment/benchmark_inference.py",
+    "bytes": 32125,
+    "sha256": "7487f8d5b85a4a4a35a2dc46521c28a3fc0516638b77851c0137c925c5924173"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/deployment/build_flash_attn.sh",
+    "bytes": 5710,
+    "sha256": "d1d4c15d5e26fa107bf547a660d86669ef3dd5b4605ad5e10fdd5e854fb68ed2"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/deployment/build_trt_pipeline.py",
+    "bytes": 21885,
+    "sha256": "d00e27f0251efb9fd26d20e4d54f62740871017675956081ea53f7a84f03e008"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/deployment/dgpu/bootstrap_wheels.sh",
+    "bytes": 8119,
+    "sha256": "bd7b30659621b14b2a16ef722a3ef199eaec1dcf79e954374c0d98b735493962"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/deployment/dgpu/install_deps.sh",
+    "bytes": 3812,
+    "sha256": "9a4e6f72e3d789f9f7508ba411e703348133535a85758192c047b3af1c5ac54d"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/deployment/jetson/Dockerfile",
+    "bytes": 1419,
+    "sha256": "3f48373000e8d55f77093335f95aba86e7eb3a99f017392fdfd4a3aab1937ed9"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/deployment/jetson/install_deps.sh",
+    "bytes": 6502,
+    "sha256": "fc56cfa6b3babed2ff61ade43dae8f316cd02b5f8e768d42042232ad926fd4b0"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/deployment/jetson/pyproject.toml",
+    "bytes": 3215,
+    "sha256": "89c3ef170f9385817c7b52f82c0029559a479218e95dcc4e648e6d5465f8b6d7"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/deployment/jetson/uv.lock",
+    "bytes": 288962,
+    "sha256": "f6bf12fa596f3db6c199e18292e92451760e05b8d0f537f9f02c1482b99d84c0"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/deployment/spark/Dockerfile",
+    "bytes": 1401,
+    "sha256": "b5c8e620d9fc7f06fc6b4a166b22116874e30b9e048eb6e6447f7d4ae72f9bf9"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/deployment/spark/install_deps.sh",
+    "bytes": 8238,
+    "sha256": "7d06d8cde8879dc3c1c0b544b8ab986df07612d4acf20a08b13f7e0eef6c2508"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/deployment/spark/pyproject.toml",
+    "bytes": 2163,
+    "sha256": "62d2311f02969d476079b4455caf2e5181da56f28ea2745973db393732614bd2"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/deployment/spark/uv.lock",
+    "bytes": 239729,
+    "sha256": "8335fc03f64c1f19556224eaf10d22e2d78accfd00c6d92d0d145beec69276d9"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/deployment/standalone_inference_script.py",
+    "bytes": 32994,
+    "sha256": "d921ef6db1906e58d235a69bd102a53178d5b456eb004ca21a20d145fd80e937"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/deployment/trt/__init__.py",
+    "bytes": 759,
+    "sha256": "787d64713508fd7bd9ccdd4152e72d30feb5fe1a8b0266cf48018c2114556011"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/deployment/trt/_trt_contract.py",
+    "bytes": 15345,
+    "sha256": "bd2f1765fb07d7b9e93d92abf0b3548afea535347b02266ae7e7d0b1f9f3947d"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/deployment/trt/build_tensorrt_engine.py",
+    "bytes": 28265,
+    "sha256": "fc0ffc9722973265097a37b83ee11ffa878bb43d4b2e8fbfd7f6205094ca657f"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/deployment/trt/export_onnx_n1d7.py",
+    "bytes": 93695,
+    "sha256": "7d83f264d01cee1641a14b8f6b2de2670ff8fe8a9da99b051e405d2b28255c4c"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/deployment/trt/n1d7_calibration.py",
+    "bytes": 22696,
+    "sha256": "af9ad88e22f4def4ca3813f56bc87723725649c653686a56c267019001097e57"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/deployment/trt/n1d7_optimization_config.py",
+    "bytes": 5370,
+    "sha256": "0fabd5f6a9cafbbc2d0342a21c7b252c89a31466f4331ca090e726bbf0ce73fa"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/deployment/trt/trt_model_forward.py",
+    "bytes": 71505,
+    "sha256": "12446419fa5d9d06f4a4a495da1c1a7d6228252e22914d7e56468cf92b45d077"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/deployment/trt/trt_torch.py",
+    "bytes": 9030,
+    "sha256": "4493556646645ee07ad9e457d152c0caec16e835751a10bf04bc830e2c89fbee"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/deployment/trt/verify_n1d7_trt.py",
+    "bytes": 10332,
+    "sha256": "14b1c24eac303daf636d7b9f5e264f45bbd3d5a84a1860393f6abf637e80921b"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/download_droid_sample.py",
+    "bytes": 14908,
+    "sha256": "153193aefdd128fe5db98155dd8e0dc860c09498041cbc6c22b815d0d207fbc3"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/download_simplerenv_sample.py",
+    "bytes": 10006,
+    "sha256": "f9ac05a80b4f8ee34ef663496dbf4cd2da8d48729288838f9de8011cee585cf5"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/eval/check_sim_eval_ready.py",
+    "bytes": 7949,
+    "sha256": "d8ce9fd4f4e866b06819faf4f5986b7cae1f273d4c44c0bcfac8f828f2e8d328"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/lerobot_conversion/README.md",
+    "bytes": 745,
+    "sha256": "fdf40dec89c2ebda0f7694e21c1571fc311c0100be35097acac77168a2f451ad"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/lerobot_conversion/convert_v3_to_v2.py",
+    "bytes": 19988,
+    "sha256": "94bc600b613be43133aabcddde64ca3188048a09cd84e293afe4d5a79614e24c"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/lerobot_conversion/pyproject.toml",
+    "bytes": 389,
+    "sha256": "d29e094221de036d662c10ef9cebd7afdfefa8cee38b5a43c5fb579ec513a00a"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/patch_triton_cuda13.sh",
+    "bytes": 2425,
+    "sha256": "6a0e614fc6206bd6ae9131d1f1ba1d16b26a7300a532d592593819329dc4ae43"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/repair_lerobot_metadata.py",
+    "bytes": 11202,
+    "sha256": "709f47425bb9ac2f21d63509b7f752207897f5fab4be061ad3c27f4cdea7537e"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/validate_hf_config_alignment.py",
+    "bytes": 39019,
+    "sha256": "569813bb95b1d64860ff09845a2baba8258cc077484181cba43094d916d408d6"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/scripts/verify_droid_rotation_correction.py",
+    "bytes": 7067,
+    "sha256": "afdef575680c130a2b4814c5d3eb16714eeaaf6b37d212baceadcab81aaf2bc9"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/__init__.py",
+    "bytes": 679,
+    "sha256": "c4dc0cf54a15db963e684ed996a7ceb38a3737390327929f05930ac903f33514"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/conftest.py",
+    "bytes": 6293,
+    "sha256": "ae62d83e6293039000e3ce116333bdbf8d58153ad9eaac306d186b45fda7ca83"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/examples/__init__.py",
+    "bytes": 732,
+    "sha256": "c08e21098a50911dd2756a920d93b2a7dde69f341251b71461b2748ac7553d82"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/examples/test_droid.py",
+    "bytes": 6501,
+    "sha256": "e7eade7e3537770a7956e4c9f340cab2062db2a2f26fefd0f18bea742b3f7e45"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/examples/test_libero.py",
+    "bytes": 16548,
+    "sha256": "e4233dd14b64db42d800f7d24273492fca1ce6066bc9b5bbf077e73cdd6dce32"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/examples/test_robocasa.py",
+    "bytes": 16641,
+    "sha256": "6349932633cadf969610bf82151033440e15982947df49903c283ae613516e2c"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/examples/test_robocasa_gr1_tabletop.py",
+    "bytes": 15849,
+    "sha256": "2384cebbb0e9cdabe3b04121cb9a2553a9b33e51f56cd1fc90556138257def12"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/examples/test_simplerenv.py",
+    "bytes": 6089,
+    "sha256": "cd07766a913b9192287389717a550dc835399dcb9b107b48534eb3debdb3d9ce"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/examples/test_so100.py",
+    "bytes": 6693,
+    "sha256": "e19e85a85020c33ab9bf422f048524332cb7c5ca299c30940fa89c1a466b3f5d"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/fixtures/README.md",
+    "bytes": 869,
+    "sha256": "f701c00fb850683a6d76c076f2aa3c933209ecdb7f18ea64db4bbba1fa0213cd"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/fixtures/processor_config/embodiment_id.json",
+    "bytes": 22,
+    "sha256": "20d9c40df4fa3adac1d24fc976fa1814680c3f7fbf64c11fdb2646870084807c"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/fixtures/processor_config/processor_config.json",
+    "bytes": 3717,
+    "sha256": "9ce0afb8937fcf1d262e7984f226057f65daceded981329110ab7af53788d145"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/fixtures/processor_config/statistics.json",
+    "bytes": 5317,
+    "sha256": "f52d67d82b8b461cb1c189edc9b1ba67b9314fd5a6c4dddce9516b7da21e0fbf"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/getting_started/test_data_config_md.py",
+    "bytes": 2024,
+    "sha256": "6f649991241d8ce68b03a97c7db8484a29d9ec1ba154f5fa3fb76823914c1015"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/getting_started/test_finetune_new_embodiment_md.py",
+    "bytes": 3795,
+    "sha256": "7010d9f89d04b758d6caae88f2f5af9967ffe7d0d3abdb237a4e6090e2e08f2d"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/getting_started/test_policy_md.py",
+    "bytes": 8261,
+    "sha256": "c45463a8d1c41b6b4a36e3130ba37a17422bc75e16d54a625023702d4806e935"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/getting_started/test_real_world_deployment_md.py",
+    "bytes": 1970,
+    "sha256": "04baae8df76808bd7d7c6ee906bcf552666cecad8e7df73410043ecd896831b2"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/configs/test_base_config_safe_yaml.py",
+    "bytes": 8001,
+    "sha256": "6413d84e546894a619720ac428b83083df7280fc0aa278cfe53a8582d1c1e734"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/configs/test_batch_size_invariant.py",
+    "bytes": 1753,
+    "sha256": "be799e36f193e5bf89d49c0bc6fcad71a40f8803ecfc75ffa62ad59e28f12734"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/data/state_action/test_eef_action_format.py",
+    "bytes": 8222,
+    "sha256": "ebd5b71165c098f95c6666f40ca377387a5f89791d70c32202894563a7f2738f"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/data/state_action/test_state_action_processor.py",
+    "bytes": 13277,
+    "sha256": "8801aedc0ec30fdd6a75ada47ed39c4efb98e8ddaaf45ef1e69c3813fb154689"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/data/test_data_preparation.py",
+    "bytes": 6362,
+    "sha256": "140b75a251436af9a10279a1450ef7ee7da7c4e54f837b10e3e6b3dd5f1d7f9c"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/data/test_dataset_factory.py",
+    "bytes": 4510,
+    "sha256": "fdf5e53cbd47d4277e75e295a99e25f889e2cb1f62e86df1ee7f62088d458d8d"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/data/test_demo_dataset_stats.py",
+    "bytes": 3482,
+    "sha256": "44c93b87f6b1265b25edd0abde4d29c831afdc27d1b835b568036d9c469aafe4"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/data/test_embodiment_tags.py",
+    "bytes": 11136,
+    "sha256": "cd457e357e484b7dd754c2ef023fc3a0bb5c13a3d298290ebe9cfbbb004ecd1e"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/data/test_generate_stats_cache_fingerprint.py",
+    "bytes": 16640,
+    "sha256": "2022928834bbba291a4fad6061d605175b93fd8b1e5494511522384e9d8beb2f"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/data/test_sharded_datasets.py",
+    "bytes": 23046,
+    "sha256": "ae7cecaeb3ac22d75e1f574be58dec4f4922e822f465daedba21e73d5cc48541"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/data/test_stats_cache_fingerprint.py",
+    "bytes": 11013,
+    "sha256": "d01502c0f7c8f2ee2d1702f4ea7d75adb0557ed31defcfdf6508d71c2f8b3a74"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/data/test_stats_corrupt_cache.py",
+    "bytes": 5813,
+    "sha256": "9d34625ce88689a53c58fb43246d2706c60f9b08b29b158869e22f69bcd6dd3f"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/data/test_stats_embodiment_guard.py",
+    "bytes": 1735,
+    "sha256": "56d00acda318f26a341cf782c2447773b85597b5e56cced01c0d3fe6c71b969e"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/data/test_stats_pipeline.py",
+    "bytes": 10039,
+    "sha256": "554fad11f347c0fc3fac9137ddd23946ea3b1b13c75d8857643edec5bd335e1b"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/eval/sim/test_env_utils.py",
+    "bytes": 9629,
+    "sha256": "56f14d0e77dd562da838a3b6af4229d1b9e181a5746310998f2601ba924a8f09"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/eval/sim/test_robocasa365_gymnasium_groot.py",
+    "bytes": 4372,
+    "sha256": "3e668916189be7f0fba4602715c91a076d4b246839d866a990b7d452363eb998"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/eval/sim/test_simpler_env_success.py",
+    "bytes": 5897,
+    "sha256": "162b408d9e9e560fb7aea6a9ed112315f1ada77722473597b5d59e430895e36b"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/eval/sim/test_video_recording_wrapper.py",
+    "bytes": 4704,
+    "sha256": "2bdaa57de29725d17566a28c2109b314ff544dc0db93813c1832a2586c73423e"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/eval/sim/wrapper/test_multistep_aggregate.py",
+    "bytes": 7498,
+    "sha256": "1857e69715f9ecf16aed2f581edcf0e78667eab48e6b0d58f1e8b9eabb390f8f"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/eval/sim/wrapper/test_video_recorder_cleanup.py",
+    "bytes": 3847,
+    "sha256": "88f13e29bcaede1711396b202b3244bf2a1a3349a1913ce2434579009bf65c25"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/eval/test_horizon_contract.py",
+    "bytes": 5917,
+    "sha256": "5c5fcdc1d598186fb2f0beef2c45283b30690dd817a6dd6e349a0846a5566574"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/eval/test_robocasa365_rollout_policy.py",
+    "bytes": 1841,
+    "sha256": "6d9f2cb5e7820c3a3bff58f823c4b7084591eb2c6c9ccc8bdfb193a2746918bf"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/eval/test_rollout_episode_length.py",
+    "bytes": 3590,
+    "sha256": "07f2f081096bd97cee7110cec2673cfc642ee130bb383e8f01eb152aafc60562"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/eval/test_rollout_max_episode_steps.py",
+    "bytes": 3929,
+    "sha256": "e659cd4199557159e5b5f38015651ff083ee9545800db65bb742b1e1f8c57ec9"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/eval/test_server_modality_json.py",
+    "bytes": 1750,
+    "sha256": "51d72a9423527c9170c596138c898abb0107d3dffbf22c14956264d9a9fca83d"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/eval/test_so100_action_steps.py",
+    "bytes": 1749,
+    "sha256": "145f2b5245bcfeebbabd1467de6b46cd57a6a66e3dca60f9da71d04bd3a39efb"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/experiment/_run_best_metric_fsdp_save.py",
+    "bytes": 8855,
+    "sha256": "e4ba87b0d0779cd5d40419a43d86e479cb4ba12683c1cf2d8ceb6ee5285cd663"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/experiment/_run_distributed_experiment.py",
+    "bytes": 4638,
+    "sha256": "95cc45955a3dc4dd25672891ce455edf938d8a1c9c9b9be8075e2c2991109e33"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/experiment/test_best_metric_callback_save.py",
+    "bytes": 17349,
+    "sha256": "24de3889821ecdf178019c223754faa3f6fc3148e493826e1344014bb3f7853d"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/experiment/test_distributed_init.py",
+    "bytes": 3884,
+    "sha256": "ce35be66829a32964852149f94abc36e4a0bd8dab1e723a5cc776b613ae68e68"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/experiment/test_experiment_run.py",
+    "bytes": 10866,
+    "sha256": "90b1887e68dc3a6e6c6bfd754a1dcff93caa49f75adf3ceeb9be0e2bb383c29a"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/experiment/test_resume_compatibility.py",
+    "bytes": 1875,
+    "sha256": "6cc91b8ecd925b38b74eb386510db92adff07e28e7205e8a082b8fb93a4ca529"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/experiment/test_trainer_resume_strictness.py",
+    "bytes": 3979,
+    "sha256": "ac41ece2c806291525f4485f1375ff05d76a81a72c69814d5ab0704943aa0311"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/experiment/test_warn_configs.py",
+    "bytes": 2936,
+    "sha256": "f039ab79c6d29f3b313e40430d29bb351e50d851fc7a0b760cf348c4bb9b3c33"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/model/test_action_head.py",
+    "bytes": 19276,
+    "sha256": "b188bec326af0f7c698f0dc6cd0742abb7e7130d4dbc245b7b29327b11a871f5"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/model/test_action_horizon_validation.py",
+    "bytes": 2155,
+    "sha256": "5f05edec680a8aa34d89b4d70ea9f3451ef69eedd0b65d86eb81d30b594fbb0b"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/model/test_dit_padding_mask.py",
+    "bytes": 4313,
+    "sha256": "d45ac58687c3783c413cc14a949bbf9e01f26c6fb47c39f490602965a18160d4"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/model/test_gated_backbone_error.py",
+    "bytes": 2547,
+    "sha256": "9b345d1b2df2d1205a35e10d4cde4210b66f65b00ccd925ef4218b705db9185b"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/model/test_gr00t_processor.py",
+    "bytes": 14978,
+    "sha256": "b9cef3621f708c3c46eefc3f4ab6b37ff507256763bffd01e4e8b50507276614"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/model/test_model_forward.py",
+    "bytes": 7887,
+    "sha256": "5b15b3429e03c2641e9d6c62ebb9c34bc60c7047feb86d46cc8ce4056581e238"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/model/test_qwen3_rope.py",
+    "bytes": 16106,
+    "sha256": "f29228476ce700b9048a6ea277112ed155aa206e06d78ae932e9d84987051cb4"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/model/test_variable_image_size.py",
+    "bytes": 13717,
+    "sha256": "948719c73361e84b21f2de9b8d39eb12a8a8ef0e906872c49ab98c9d15dfd1ca"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/model/test_vlm_image_input_parity.py",
+    "bytes": 4805,
+    "sha256": "27e94ca2854401e8965d03da4c70c398bff8793554decbbe86fbb6d461e1b086"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/policy/conftest.py",
+    "bytes": 1918,
+    "sha256": "06e2993a28a0db1a98a43b4cc12c168cec63d2a4f651ca56139d9488fea7391a"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/policy/test_gr00t_policy.py",
+    "bytes": 8052,
+    "sha256": "dbede8e8c90ab06c05b6af3c3bd65069ee9c6e6c74eefc3ed1bd838cedf39777"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/policy/test_gr00t_policy_gpu.py",
+    "bytes": 7380,
+    "sha256": "e62ad6f679f60a473412b54c22b5e16e333e87ccc775f1f939e6a4bf88dcdbb7"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/policy/test_policy_service.py",
+    "bytes": 17031,
+    "sha256": "3b84cf2f3bbedf236a4ca606ed0552f4beeabfab65ef94d7c3dc844794eadc48"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/test_hf_local_first.py",
+    "bytes": 9019,
+    "sha256": "281797f04b67021aaca41340bfa2d740b92c5234975bc3e5e484d6d84e301a37"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/test_no_weight_load.py",
+    "bytes": 2681,
+    "sha256": "8f4d2fec55bfc70d9810a6719ccf5e68ea51257de08cc50e2c941507357efd32"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/utils/test_dataset_video_backend.py",
+    "bytes": 13062,
+    "sha256": "0980ad225bd74af66d9d8bb558642861b93d26f20afaaf4358cf56e20d35cf14"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/utils/test_determinism.py",
+    "bytes": 2981,
+    "sha256": "66cfe727f6b98a28397965f40e5a7b4e6508e19f3f493bcd4a1b94c1c00521fc"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/utils/test_initial_actions_safety.py",
+    "bytes": 6358,
+    "sha256": "2b4fd2eb8fe4b0de76d83538e682ed5f9f56350450e82fa5aaef9b72763e4f31"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/utils/test_run_or_wait_on_rank0.py",
+    "bytes": 15239,
+    "sha256": "fd0e8d13f1d95db46cf43ffa4d95bf80ae5c0713418ea8742afa7a95e9b0cfa6"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/utils/test_torchcodec_import.py",
+    "bytes": 911,
+    "sha256": "496fefe6ff4c3c35cd0af1f280224ed88e2351cab32f25460b4c956d75d9caeb"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/utils/test_video_backend.py",
+    "bytes": 6503,
+    "sha256": "67e66d9e04da8097dd83071ed3a3760a0609f7e14003f55fe1c44791636fe2b5"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/gr00t/utils/test_video_decoder_error.py",
+    "bytes": 2097,
+    "sha256": "3827a435380ad02c2ae0a8ad9a04be99d5ab03e629714b3cd2233d53cea10800"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/scripts/deployment/test_backbone_trt_dtype.py",
+    "bytes": 4506,
+    "sha256": "15be31a24dae8b636cce7963a87d031a6acd588cdb07a721b3063fe7ab60f24c"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/scripts/deployment/test_benchmark_inference.py",
+    "bytes": 3993,
+    "sha256": "155f20ccc07a1fc7b25422f07664075277972b5f98ff23aa2b5c145b5cd8eda6"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/scripts/deployment/test_build_tensorrt_engine.py",
+    "bytes": 16321,
+    "sha256": "3a7dfbdc2e572320787069f3e4b5aee81c5a084ca8d94bc35a069d4b7c905ae8"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/scripts/deployment/test_dit_only_forward_signature.py",
+    "bytes": 2944,
+    "sha256": "78c2b527594e71a612e3757b5ac24de070460324826284aed6ce009b3f734de3"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/scripts/deployment/test_export_onnx_legacy_exporter.py",
+    "bytes": 3680,
+    "sha256": "da7b2a3679e3a9c01683b53cbba52193441863aa94ba907054c7d71e570682fa"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/scripts/deployment/test_export_vit_rotary.py",
+    "bytes": 5282,
+    "sha256": "795c398f87cd68eb62b9c0a71db37bbc3b524953862fe6dda5d91eed94c29464"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/scripts/deployment/test_install_deps_cleanup_trap.py",
+    "bytes": 5575,
+    "sha256": "054210a2789be218acca9eeca91df68047f09fb17439da884bbe94872329722d"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/scripts/deployment/test_n1d7_optimization.py",
+    "bytes": 10713,
+    "sha256": "33eb6cdac401048f507f0f4812d53c3cb142dc54da6da8ebe4f9bf5c91e50d9d"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/scripts/deployment/test_pipeline_modes_consistency.py",
+    "bytes": 4706,
+    "sha256": "bbb77bd1acb30a813beac8347a26d817cd94c8e2d5a6317340838cffbae19155"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/scripts/deployment/test_resolve_vit_engine_path.py",
+    "bytes": 5094,
+    "sha256": "11d77dc176d9e6fd513113e356c78220c445c8b24cd1dc0902f512549297e190"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/scripts/deployment/test_standalone_inference.py",
+    "bytes": 9693,
+    "sha256": "372caeeec312475500867f003c457e94b20aaabf4294a339a34a75d1b3c9e99c"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/scripts/deployment/test_strict_action_padding_mask_guard.py",
+    "bytes": 3548,
+    "sha256": "ea6b27a261d3a003ea59ed99cedd8174713057326d0558868d68997b614cb57f"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/scripts/deployment/test_trt_contract.py",
+    "bytes": 10525,
+    "sha256": "5ba6871ca08cc1c0a4cf311c64dff53a7d3722547a71dd9a575875b93e1a7e64"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/scripts/deployment/test_trt_pipeline.py",
+    "bytes": 11910,
+    "sha256": "a6bdda7d309f25ab6c15c71646125cf9c0ce326adfc4f8a1b4603e22de8fb6da"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/scripts/deployment/test_trt_pipeline_modes.py",
+    "bytes": 6511,
+    "sha256": "d0efe2abd2fed5736680631e3f9322ecbab28d24c28cd7ea429a7030bd2e0674"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/scripts/deployment/test_trt_torch_engine_lifecycle.py",
+    "bytes": 5492,
+    "sha256": "84a5ea2e55f06c9d0daf87283e05092dbb2f735d79d6648c04d46147dcc56937"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/scripts/deployment/test_video_backend_consistency.py",
+    "bytes": 3618,
+    "sha256": "0c023692f08c3b56aa7d28c4a84a6eee3d34456d5f9df0db884f7db740c8d456"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/scripts/test_repair_lerobot_metadata.py",
+    "bytes": 5233,
+    "sha256": "460511db8b84261e34ad04ff0cf52a8b5c22933806140fc1db97c2de2cb39fce"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/test_support/__init__.py",
+    "bytes": 720,
+    "sha256": "91052451d4ffce9a9223e4818d3cfebaf29fce3b1916200e69d631dd0b089d51"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/test_support/compass.py",
+    "bytes": 10528,
+    "sha256": "aed55fc03334e3ee34b6aefd6df5fcac8bfc09894629826f573749d7594815c6"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/test_support/readme.py",
+    "bytes": 6150,
+    "sha256": "68a2bf2fe796ada5d8b436d5546a7a5a51351a480ae1b25bcecae9b477438b5f"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/test_support/runtime.py",
+    "bytes": 28416,
+    "sha256": "7b53b3e828c91e0068da598ff20135969cfcb1d17749cd7da96833f012ae7512"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/test_support/sync.py",
+    "bytes": 1496,
+    "sha256": "5e5a4434e5e50b45dc49a82411c80e71c21e49cb53fc968127bd712b847fbec9"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/test_support/test_fast_copy_tree.py",
+    "bytes": 6741,
+    "sha256": "af545a9b22df9e6c62f3fda6b456b929411bc3687bb2f2900e1d4ffdbb08278a"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tests/tools/test_manifest_alignment.py",
+    "bytes": 9673,
+    "sha256": "05d47fa342e06313e89e6781ccc9571c553b54299480fac02a6cbdab9a24019c"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tools/check_manifest_alignment.py",
+    "bytes": 11267,
+    "sha256": "f0836139cf6eaccd9ec0911c5ca701be4b4551fffec0c7e62d0cb0fe5957f703"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/tools/manifest_alignment.toml",
+    "bytes": 1737,
+    "sha256": "2a8483fd7911e6bfbef198a288b854a12ede299526c8236c37dd1c322b0a43c8"
+  },
+  {
+    "path": "benchmark/sources/models/Isaac-GR00T/uv.lock",
+    "bytes": 291035,
+    "sha256": "0d67d3b0dd41b28375bbc2351eefc9e064cbad2d1c40682a52b97fc625a60f19"
+  }
+]

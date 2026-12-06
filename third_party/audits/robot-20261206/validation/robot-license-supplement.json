@@ -1,0 +1,46 @@
+{
+  "status": "fixed_version_license_materials_and_selected_file_bindings_verified",
+  "repositories": 6,
+  "distinct_delivered_files_checked": 99,
+  "exact_upstream_files": 97,
+  "documented_modified_xml": 2,
+  "component_counts_overlapping": [
+    {
+      "component": "unitree_ros",
+      "delivered_file_entries": 27,
+      "exact_upstream_entries": 27
+    },
+    {
+      "component": "amo",
+      "delivered_file_entries": 1,
+      "exact_upstream_entries": 1
+    },
+    {
+      "component": "unitree_mujoco",
+      "delivered_file_entries": 58,
+      "exact_upstream_entries": 58
+    },
+    {
+      "component": "robosuite_models",
+      "delivered_file_entries": 3,
+      "exact_upstream_entries": 3
+    },
+    {
+      "component": "dextag",
+      "delivered_file_entries": 8,
+      "exact_upstream_entries": 8
+    },
+    {
+      "component": "wuji",
+      "delivered_file_entries": 2,
+      "exact_upstream_entries": 0
+    }
+  ],
+  "all_fetched_files_git_blob_verified": true,
+  "candidate_manifest_unchanged": true,
+  "weights_downloaded": false,
+  "full_robot_geometry_lineage_complete": false,
+  "global_redistribution_review_complete": false,
+  "published": false,
+  "integrated_into_candidate": false
+}

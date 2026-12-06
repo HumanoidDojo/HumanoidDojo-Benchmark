@@ -1,0 +1,18 @@
+{
+  "status": "local_evidence_supplement_complete",
+  "simready_asset_licenses_verified": 18,
+  "simready_file_entries_verified": 83,
+  "by_bundle": {
+    "full40-render-control": 13,
+    "fivefinger-render-control": 70
+  },
+  "original_bake_maps_verified": 12,
+  "override_bake_maps_verified": 9,
+  "unique_archive_file_entries_rehashed": 104,
+  "source_to_bake_chain_complete": false,
+  "full_usd_geometry_comparison_complete": false,
+  "sharetextures_license_clarified": false,
+  "candidate_manifest_unchanged": true,
+  "published": false,
+  "integrated_into_candidate": false
+}

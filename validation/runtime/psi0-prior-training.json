@@ -1,0 +1,174 @@
+{
+  "status": "passed_for_train_reload_scope",
+  "project": "HumanoidDojo",
+  "scope": "new candidate; fresh pinned V4 H01 all50 conversion, isolated 8-GPU 50-step training, export and independent reload",
+  "data_revision": "40ac5eceae431d9e6c55fd044b380a146c682b39",
+  "data": {
+    "episodes": 50,
+    "frames": 20605,
+    "contract": "dataset-v4-main-30hz-psi0-v1",
+    "source_episode_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+    ],
+    "held_out_validation": false,
+    "view_manifest_sha256": "f4812881f821cfe9b0a754e139a11834f182f0978a9b092c0ee244ac500931e5"
+  },
+  "checkpoint_kind": "diagnostic-smoke-not-formal-baseline",
+  "steps": 50,
+  "tensor_roundtrip": "exact",
+  "tensor_count": 962,
+  "checkpoint_identity": {
+    "bytes": 7587754280,
+    "sha256": "cb6f88cf4e59ea1ea0152e183729a68fe1ec3ffe357487041da67a3736b14331"
+  },
+  "weight_payload_distributed": false,
+  "image": "sha256:e58293f55579039b4890182774bcdccf8a5797df3438a2a4b69e2fb75d17f459",
+  "mounts": {
+    "/": [
+      "ro",
+      "noatime"
+    ],
+    "/repo": [
+      "ro",
+      "nosuid",
+      "nodev",
+      "relatime"
+    ],
+    "/data": [
+      "ro",
+      "nosuid",
+      "nodev",
+      "relatime"
+    ],
+    "/weights": [
+      "ro",
+      "nosuid",
+      "nodev",
+      "relatime"
+    ],
+    "/clip": [
+      "ro",
+      "nosuid",
+      "nodev",
+      "relatime"
+    ],
+    "/output": [
+      "rw",
+      "nosuid",
+      "nodev",
+      "relatime"
+    ]
+  },
+  "network_interfaces": [
+    "lo"
+  ],
+  "training_implementation_sha256": {
+    "run.py": "179f266c7d67dc2c838a9be46e7ec10f97e171f5ccbb4ac2e1b367801064b0fe",
+    "bootstrap.py": "51bd51f7801a232f016eab1c30104015d839e731a5078788f5886903e1652d8d",
+    "common.py": "269d53a7828ad696a7d9872d150bf62de855f7711e20ffab6af33380d3aaa04e",
+    "train_entry.py": "14cbcd10f3238b1b2fa2e3bd8460dabf5215563b6ff624bdd82717d9fd18bcb6",
+    "train.sh": "19c5ec942243ab2cca8fade278d21e21b19e559db204d210f646aaeea36e8943",
+    "worker.sh": "13000c55294830e47d9d19ee765131681496e69bc59caa0867fed407cb8b10bb",
+    "convert.py": "2707a890809efffdfc64f36ef32914c20692f788a1421d6835aedf92574c99a8",
+    "contract.json": "ed9bd5c95eb8daa1d9fe184a0ab86457395221c5cce76042dda58d84c594e5d8",
+    "source-lock.json": "1e0c5ab47f47922e5e6cdf682fcf8012e4d2cfab4539b616e0e138b106df848b",
+    "gpu/audit.py": "0cb86aa8bb1ffeef328aeb21e5ae0df8caa12be052bad7dc0cd0487b6f006fcc",
+    "smoke_export.py": "558dde5a66af228f56939fc723f4334cc9cde8bb9eeccce58d411811b8f73f6d",
+    "cluster_isolation.py": "80f16a154d784620bb29d1c483878e0bae4c72040708b99bc3557548a16a337b",
+    "driver_bundle.py": "cdb1d31aa0e734243b93ad775ee9a3e62b89ae58f62d4c050dcd20609d24c4b8"
+  },
+  "inference_implementation_sha256": {
+    "policy.py": "6f1ed55630e514e4cfec46161864ffdeda5c882c0aec75e3cef5e28b7bca2979",
+    "run_inference.py": "fd6ff2156655b9890773388421c429aee3ca6035c1153cdc54ac63abe56a172c",
+    "inference_check.py": "86bb6bf413cad74c36bdc707b1beb3b4f72eaf5ebdbe4f0ab57913659d6659b3",
+    "smoke_export.py": "558dde5a66af228f56939fc723f4334cc9cde8bb9eeccce58d411811b8f73f6d",
+    "checkpoint_binding.py": "fcce5dbede0b35977dcbe354a0a2a665ebda7e8ca08c81d443b7ff64f15bc083",
+    "source-lock.json": "1e0c5ab47f47922e5e6cdf682fcf8012e4d2cfab4539b616e0e138b106df848b"
+  },
+  "predictions": [
+    {
+      "episode": 0,
+      "shape": [
+        30,
+        78
+      ],
+      "finite": true,
+      "sha256": "960914d47504a4178e2504d9aa91ec40ad6b81dce153c54d83210a38583ef75b",
+      "seed": 292285
+    },
+    {
+      "episode": 25,
+      "shape": [
+        30,
+        78
+      ],
+      "finite": true,
+      "sha256": "a15dea7ef3b052bf95a16b6f2901f025822d174a20c24cb6ba5b060d0a498328",
+      "seed": 292310
+    },
+    {
+      "episode": 49,
+      "shape": [
+        30,
+        78
+      ],
+      "finite": true,
+      "sha256": "48eeb8687ce5a73068dc37a162f4e7c53c580fdbb27ea79a7131702016f6cd09",
+      "seed": 292334
+    }
+  ],
+  "new_local_gpu_closed_loop": "passed_diagnostic_scope",
+  "formal_denominator": 0,
+  "training_receipt_sha256": "26f02cb5d23e769894051047e8f879aaf049b4bfc3c427d4a4fedfa1f5fdf3ef",
+  "inference_receipt_sha256": "594dbf18e62722e88539edc057712244d2a7a792c2890b19da811b9df1f7502c",
+  "new_local_evidence": "validation/release-local-closed-loop.json"
+}

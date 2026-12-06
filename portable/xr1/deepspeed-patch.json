@@ -1,0 +1,7 @@
+{
+  "version": "0.17.6",
+  "path": "deepspeed/git_version_info.py",
+  "before_sha256": "21994f770dc83b92e248943910240154d9c88fd4cbddecf3f841187d2479e1a8",
+  "after_sha256": "4dd8c666371cbe613746f6094b9e062e1767913574115e323c7fa9b46f7aad9c",
+  "effect": "Missing CUDA toolkit -> optional compiled op unavailable; supplied AdamW/ZeRO-2 recipe only"
+}

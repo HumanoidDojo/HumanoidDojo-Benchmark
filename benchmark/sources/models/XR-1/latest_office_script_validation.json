@@ -1,0 +1,19 @@
+{
+  "job_dir": "/gaozt-test1/guoerxin/guobench/jobs/XR-1/office_script_validation_20261124_015135",
+  "apartment_weights": [
+    {
+      "path": "/gaozt-test1/guoerxin/guobench/alt/XR-1/H01_H08/train80k_from40000_batch64_20261123_233610_di-20261106194026-7mt8j/checkpoint-50000/pretrained_model/model.safetensors",
+      "size": 8283537508,
+      "mtime_ns": 1795452169880119394,
+      "inode": 137318426
+    },
+    {
+      "path": "/gaozt-test1/guoerxin/guobench/alt/XR-1/H09_H10/train40k_batch64_20261123_051329_di-20261106194026-7mt8j/checkpoint-40000/pretrained_model/model.safetensors",
+      "size": 8283537508,
+      "mtime_ns": 1795426578037429387,
+      "inode": 132860473
+    }
+  ],
+  "status": "passed",
+  "summary": "/gaozt-test1/guoerxin/guobench/jobs/XR-1/office_script_validation_20261124_015135/validation_summary.json"
+}

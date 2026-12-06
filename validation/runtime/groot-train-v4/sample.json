@@ -1,0 +1,42 @@
+{
+  "shapes": {
+    "action": [
+      1,
+      64,
+      132
+    ],
+    "embodiment_id": [
+      1
+    ],
+    "input_ids": [
+      1,
+      103
+    ],
+    "attention_mask": [
+      1,
+      103
+    ],
+    "pixel_values": [
+      352,
+      1536
+    ],
+    "image_grid_thw": [
+      1,
+      3
+    ],
+    "action_mask": [
+      1,
+      64,
+      132
+    ],
+    "state": [
+      1,
+      1,
+      132
+    ]
+  },
+  "dataset": "Dataset.v4",
+  "task": "H01",
+  "episodes": 50,
+  "fps": 50
+}

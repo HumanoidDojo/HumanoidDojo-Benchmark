@@ -1,0 +1,366 @@
+{
+  "dataset": "Dataset.v4",
+  "task": "H01",
+  "episodes": 50,
+  "frames": 20605,
+  "fps": 30,
+  "state_source_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42
+  ],
+  "state_order": [
+    "left_leg",
+    "right_leg",
+    "waist",
+    "left_arm",
+    "left_hand",
+    "right_arm",
+    "right_hand"
+  ],
+  "state_dim": 43,
+  "action_dim": 78,
+  "original_modified": false,
+  "files": [
+    {
+      "path": "data/chunk-000/episode_000000.parquet",
+      "frames": 702,
+      "source_sha256": "733008f0505acc81518a8f6ff11a0aadff1945a8b64d50530ee8c04d807b69b5",
+      "output_sha256": "6dd4b61236157ee4ab1b128ae22faf8fb7249ad028de48a9d6ffc3fac5b55587"
+    },
+    {
+      "path": "data/chunk-000/episode_000001.parquet",
+      "frames": 645,
+      "source_sha256": "eda7c93c703e9360551c094815bfc3824b29c7548d448cca91853af36becaaee",
+      "output_sha256": "aaf9179877b465b8be04266441fe88d07c63cd620fe0d41d2d19595df3802360"
+    },
+    {
+      "path": "data/chunk-000/episode_000002.parquet",
+      "frames": 465,
+      "source_sha256": "c5afc9bfe5f86a2f75fee630f09ff1c68c972f2d5034c97c62bcb4713ff1c2ae",
+      "output_sha256": "02452c5846368d773e684a54cb970fe1451e3b74b256173c2d9e80abaca3205b"
+    },
+    {
+      "path": "data/chunk-000/episode_000003.parquet",
+      "frames": 346,
+      "source_sha256": "2408602d2a974175cc8f0fc4eed4532d5dc9832092d0ff06237605cabf288f12",
+      "output_sha256": "f9d494d150ea967f775608dc12055eb83567d75efae1452d20edb4c15beffc87"
+    },
+    {
+      "path": "data/chunk-000/episode_000004.parquet",
+      "frames": 487,
+      "source_sha256": "dccfc496101806c1a9e78019e1191447fb22a17891999bb2bd6395c96b8a156a",
+      "output_sha256": "1b6e490a4e4dfb13612a99b4c7b137a85c2132e484914323f7072a9756282beb"
+    },
+    {
+      "path": "data/chunk-000/episode_000005.parquet",
+      "frames": 313,
+      "source_sha256": "51cc27f12e12d6c5b22f489675b325b1ee934bb1a90fa897461febc3f5def156",
+      "output_sha256": "4fe4a0ca8ae459629b8e3cb31b8706b9f3d429996da61ed51dfcdee3bf9fd411"
+    },
+    {
+      "path": "data/chunk-000/episode_000006.parquet",
+      "frames": 373,
+      "source_sha256": "6e3b80cb2a70e69b0ab65a27cc300cda9f480ab22ff4117283c3c7d7590ec006",
+      "output_sha256": "b92b45d70343f269da605451393d0e6f023d3d51f375f1f6ea9a808a2eb72b4b"
+    },
+    {
+      "path": "data/chunk-000/episode_000007.parquet",
+      "frames": 262,
+      "source_sha256": "0f9cbaa2357f3b04645a0e99be675f6121f29bcdfcd37815178f1e4e92e6c0b1",
+      "output_sha256": "53955c87e8d7bf219213bfab8831c99626f57358e88178ce09f44fe95e215ee5"
+    },
+    {
+      "path": "data/chunk-000/episode_000008.parquet",
+      "frames": 412,
+      "source_sha256": "1a58fd21d74ad2ec843d225da1c4d06a53e5599556b59aa63814db764dd7ae3e",
+      "output_sha256": "1334c92fbbd9cc65328758cfd5843039255219c13d8e179a3869dd5c60e0e78a"
+    },
+    {
+      "path": "data/chunk-000/episode_000009.parquet",
+      "frames": 451,
+      "source_sha256": "52bbf219863cf3df97650a032a2744495e216f7183710007b722b5b5a6025ceb",
+      "output_sha256": "b7bee208a9a9a4361d6036ff812a1c67486169e87f121b56b0b540e375c4ee8b"
+    },
+    {
+      "path": "data/chunk-000/episode_000010.parquet",
+      "frames": 399,
+      "source_sha256": "3d9b3a30aab60017e237e38c247594eda807e1c44313c588726812834dcd3c47",
+      "output_sha256": "e9bfd81c8be546c4e8ffa7b929b58f0ba50ab7d4594a8f698ec50711c4e78bfe"
+    },
+    {
+      "path": "data/chunk-000/episode_000011.parquet",
+      "frames": 314,
+      "source_sha256": "4d9d6d05ab4101c9d93f17e6bc458aa10307216099ac406aa81dfc1a3d06664e",
+      "output_sha256": "405c0a7b17c580313a26ba818e45753b1d044ca1d12c4a4ad182428d98295ff2"
+    },
+    {
+      "path": "data/chunk-000/episode_000012.parquet",
+      "frames": 321,
+      "source_sha256": "5e8b9579247154c90a01baaa008711ef48578ce6254a1409016075e32b610230",
+      "output_sha256": "facf4a1ffdcf412bda9e0cdbd1d9e99aec853025fbfa38173208841462202e48"
+    },
+    {
+      "path": "data/chunk-000/episode_000013.parquet",
+      "frames": 421,
+      "source_sha256": "0db2591261f90f92bbdfcf162f5bf37db77c6622365c797518262371cc58bfd6",
+      "output_sha256": "1dc9b77f3d74e29aba170f653441c9ebd9fd897c96f1694b8c19edcae28072eb"
+    },
+    {
+      "path": "data/chunk-000/episode_000014.parquet",
+      "frames": 309,
+      "source_sha256": "d7113d13432760b0abcc280556f44366a8c98a02809a16d03fdd4c88394647fb",
+      "output_sha256": "76f39beda8d1bc4d1bf79eefb3afb906d4fe55be3ce1f9d897d69819ab17a766"
+    },
+    {
+      "path": "data/chunk-000/episode_000015.parquet",
+      "frames": 379,
+      "source_sha256": "56aabcf37a656f90680645d485f58f2764d39275b5b7235da9384d7ba5e04950",
+      "output_sha256": "4016896c073bc7a5e2991862a78d971fbaa9d4a4b8d175653b86a11c2e6235dc"
+    },
+    {
+      "path": "data/chunk-000/episode_000016.parquet",
+      "frames": 289,
+      "source_sha256": "d570a43dac56e7dd445f5e2934641ba79eb581da280919dbdfe70fc35cfec73e",
+      "output_sha256": "255b8a98d3b93768db4a056c032cb7873baa3c3b88c3d471004befa2714b8383"
+    },
+    {
+      "path": "data/chunk-000/episode_000017.parquet",
+      "frames": 359,
+      "source_sha256": "8722825397601b728a56bc25a34822b6fb22a42dfcc159b78c86736170f650ae",
+      "output_sha256": "728e974eb2fe2171b6d2c0fa81779af4b8431536cd36ec96f68412e5fa1cf70e"
+    },
+    {
+      "path": "data/chunk-000/episode_000018.parquet",
+      "frames": 276,
+      "source_sha256": "fa1d7860271f0c007768ad5ac6e11653b9dab994690025bbe7832923360ee9f5",
+      "output_sha256": "bbc95608d14792e55ea0383b608bc9b5e9f54bfdcf704c56f212c6c689aae7bd"
+    },
+    {
+      "path": "data/chunk-000/episode_000019.parquet",
+      "frames": 312,
+      "source_sha256": "4d9113731ce3d11379c38d8e396ed0c1c879519aae2170f3d53aa1c481fcfb98",
+      "output_sha256": "1930ce91fcb638d4d06f0964f88b188fff09c75a4920cd70efa06f0a9dce39bd"
+    },
+    {
+      "path": "data/chunk-000/episode_000020.parquet",
+      "frames": 283,
+      "source_sha256": "8c3331ec7ab3235a871ddaf15d915e2c309e963b818af6db55f71f58101db818",
+      "output_sha256": "6c9369827af7ea75bfbd791cb50ef3a3fae3276dac41d7320e7ccf5a5b3ac8cf"
+    },
+    {
+      "path": "data/chunk-000/episode_000021.parquet",
+      "frames": 343,
+      "source_sha256": "629466cd32fe18810a49eef3675723c4a0b2b79f4d5c40df1effdf49c31bc78c",
+      "output_sha256": "1df3885c858a2e356ffd7d7e5e0c0e570e1574f42596725988e32b7c3a5662e9"
+    },
+    {
+      "path": "data/chunk-000/episode_000022.parquet",
+      "frames": 296,
+      "source_sha256": "43b16019b3e2b316a7611b918f8869be44db19f9d946202be8c093f4044f0ab7",
+      "output_sha256": "8cd7129ade8d61bf9ce2d33e2d6fe923c639908039e7a8e1c74fb19a5e649866"
+    },
+    {
+      "path": "data/chunk-000/episode_000023.parquet",
+      "frames": 354,
+      "source_sha256": "03cb8b745d37a76f4f8edb7e9be3417ebc53aad2eebd1b609e418d96bf0c3dc7",
+      "output_sha256": "560430d38ed33eda6c27c1d7f21174daaff2f10e0442e3cab6c191dd5ce77302"
+    },
+    {
+      "path": "data/chunk-000/episode_000024.parquet",
+      "frames": 318,
+      "source_sha256": "81d8e74bf5f3ed083fd8a66be9dee07c92edd6ea298c56ee206d6a69a84a9377",
+      "output_sha256": "675f3f83de3277ad9480ec85a248e87acdc3424604aac03bdfe3be5b55f2d290"
+    },
+    {
+      "path": "data/chunk-000/episode_000025.parquet",
+      "frames": 439,
+      "source_sha256": "8ae9d4a99df6082e3799c8f0fef49cd596d16417da3ff3678de6511690740018",
+      "output_sha256": "ce3726bc6a7472607c76c1bfad1a1ecba4155fa70cbc4c207a4aca803cbc8fb4"
+    },
+    {
+      "path": "data/chunk-000/episode_000026.parquet",
+      "frames": 333,
+      "source_sha256": "dbc8e48da5452e1ca72ad7eb4b85d1e451368c044838ab7d4d836914faf28b57",
+      "output_sha256": "01d7887867c2c192e53b9e344e863387c1d4b12f4d0705cc90aff29ecc69721b"
+    },
+    {
+      "path": "data/chunk-000/episode_000027.parquet",
+      "frames": 366,
+      "source_sha256": "93247920a07d505cb698a7423ee484c7c69ba317a7d24f1e599b5c60635f9e34",
+      "output_sha256": "3055a1ac56e1bd28e4291a721d08c4b34411bdac078546c978d4f3289c74d4ce"
+    },
+    {
+      "path": "data/chunk-000/episode_000028.parquet",
+      "frames": 394,
+      "source_sha256": "1c716aac2d24e8bb608f42a4727663b49033520cc4746a656176243495546351",
+      "output_sha256": "22a029be2d3aecc64baa8e32f46ce743dc28860c68469f141cda0ff8bdecbfb6"
+    },
+    {
+      "path": "data/chunk-000/episode_000029.parquet",
+      "frames": 375,
+      "source_sha256": "c5f2547e875255b4d243ff8165f18c9878a24a8789470145ee2cff0a137562f4",
+      "output_sha256": "e1d98c560d7e67e26ff6e2f4df33e8693f714cce5d435148db0ee9b9958ede45"
+    },
+    {
+      "path": "data/chunk-000/episode_000030.parquet",
+      "frames": 375,
+      "source_sha256": "cda5883a5badcf624bfc4a391156df392ead1e3b158988991c69ce3539ad54e1",
+      "output_sha256": "03fda353a31548b2e4e657277647f963137c33c97936ca42f0e2b454db79cb08"
+    },
+    {
+      "path": "data/chunk-000/episode_000031.parquet",
+      "frames": 420,
+      "source_sha256": "81ff96e13be9fdee01b23293e8786c9e77baaa2b54f6680baf0dd451e8efaf48",
+      "output_sha256": "0eb70338018e54ec5b59b6d7d8ccde8b15d24ee90d5cb9b3e92ffc70c4088048"
+    },
+    {
+      "path": "data/chunk-000/episode_000032.parquet",
+      "frames": 345,
+      "source_sha256": "43d9b993f132a8e8332623097cd1b862f9d894dbdbe3467cbf58dfc4553f8974",
+      "output_sha256": "f1b0da3f42776e032e0aaaa986553f3b05066faa247fc24c8952b1a3487d6d50"
+    },
+    {
+      "path": "data/chunk-000/episode_000033.parquet",
+      "frames": 544,
+      "source_sha256": "e490364a183ce1e3857875f67538181312771be9913f12beef9261df5cf36cf8",
+      "output_sha256": "8367225d24a16a59392cca4b8001f4d11ac6946b84acfea4e2c8d6561e77247b"
+    },
+    {
+      "path": "data/chunk-000/episode_000034.parquet",
+      "frames": 293,
+      "source_sha256": "d9a2309f28a8d0584d79425307b8bf98d0a213b7a3ee71cc7b57d3aa5cbf8deb",
+      "output_sha256": "3cdb383a8b29b41a57326c239e03f7518d0e31376406900bdb35c2ba1306804b"
+    },
+    {
+      "path": "data/chunk-000/episode_000035.parquet",
+      "frames": 333,
+      "source_sha256": "ecbf18539f2001a42153bac4afef5bca745dba5be4d6a335b5752d139def0c13",
+      "output_sha256": "c779f31834bcf7ed4c50a76d4bdb4f2788626749b968d252b104f1347c28b6f0"
+    },
+    {
+      "path": "data/chunk-000/episode_000036.parquet",
+      "frames": 409,
+      "source_sha256": "a341d8d061da2af12f1d2685ae80c3f93fe77652ee4aabf802750185e09037a7",
+      "output_sha256": "acd94663ce43b42f5cf3e0a64e0b2327336442316915a8a00728923bff92f34d"
+    },
+    {
+      "path": "data/chunk-000/episode_000037.parquet",
+      "frames": 383,
+      "source_sha256": "2185b39add892343f7649fdec305e9825475e9117414ed18a531dbf8ee276808",
+      "output_sha256": "c4e974c558816c60d42093ec4219caf89637a3b8bee8fbbe497e8c73c2140033"
+    },
+    {
+      "path": "data/chunk-000/episode_000038.parquet",
+      "frames": 528,
+      "source_sha256": "95d8586063c7a3e332fde4a62679ff4a9451ba13bd4d9c912e40864e6cb9507c",
+      "output_sha256": "ca9e305967dd3430a42859dd4ef7db0557262af564ce420d759071827f2a46b6"
+    },
+    {
+      "path": "data/chunk-000/episode_000039.parquet",
+      "frames": 460,
+      "source_sha256": "504214e4e715a2cb455ff408bf079395d05511cb6a0735bb21d0dd0be84c9374",
+      "output_sha256": "4ec3c1f1674be223ee411e966842ef4c361013d17e0a232f79e4b81635afac04"
+    },
+    {
+      "path": "data/chunk-000/episode_000040.parquet",
+      "frames": 307,
+      "source_sha256": "3569bcc591926c29fede03515acc63e7c066be3e1a7d27a192f0c30e24b8eeed",
+      "output_sha256": "840b5be310cc7a08148ed876aea82619372236d7fc567b18fea8a39266d1a7c9"
+    },
+    {
+      "path": "data/chunk-000/episode_000041.parquet",
+      "frames": 443,
+      "source_sha256": "c7dbb6f55b9749e207b3a5158b1244381944b9cfc67f2c45753311968ab51096",
+      "output_sha256": "bde3ef44784660ccea45af28a087ba14c5240710e99e3231f8d3ac981bf91b78"
+    },
+    {
+      "path": "data/chunk-000/episode_000042.parquet",
+      "frames": 516,
+      "source_sha256": "4674e6cea281562e82cea80d57dddbf072e577c55fc8ebe94409995f329c8ee4",
+      "output_sha256": "3d040373b7d2e8dfd6bdf103aa5232d87354a80d46dfc9c25577a732989b913f"
+    },
+    {
+      "path": "data/chunk-000/episode_000043.parquet",
+      "frames": 578,
+      "source_sha256": "734dbb0e88d91ebce49d8d6de7f7c02e1228c2fccd3ca7fd473c2bc7af627b5b",
+      "output_sha256": "ee516107ae23c4d495fb38220f1334a83d91151d8042c19619e5766ef273f3f4"
+    },
+    {
+      "path": "data/chunk-000/episode_000044.parquet",
+      "frames": 557,
+      "source_sha256": "3fd614384eb893e730c3402bde69d68152b4383f51c0f9155de287cef293f6fd",
+      "output_sha256": "d880d286a4fdad02cdf90f1e53056c346984b0b079155d1ecfc0e377752e7613"
+    },
+    {
+      "path": "data/chunk-000/episode_000045.parquet",
+      "frames": 561,
+      "source_sha256": "d444b67f0c866057bc446efb48b95c5181b7289943316a05b05fe70306d4631e",
+      "output_sha256": "e37ce6209bc06ee56baa30de1ec1052905d750bf845159c82f5134dddf091e7a"
+    },
+    {
+      "path": "data/chunk-000/episode_000046.parquet",
+      "frames": 571,
+      "source_sha256": "82889a15f02a70e7c83f2e49aa5058cdb156bdf09fb6298460efe46f29b2a232",
+      "output_sha256": "4aa91b34a0d6a09565c6c0fec9799afc164adb7a12cd00d24109b0a3cde20201"
+    },
+    {
+      "path": "data/chunk-000/episode_000047.parquet",
+      "frames": 466,
+      "source_sha256": "ea2ec1706aee194d99d451dce465173d34d89c9f0f9039b411a6d887f7693de2",
+      "output_sha256": "18462876201db107e647436728564bb9d2536b4ee61e912f0f1fd73437f4853a"
+    },
+    {
+      "path": "data/chunk-000/episode_000048.parquet",
+      "frames": 546,
+      "source_sha256": "5d108edcd1adb7ffde82277bd7903494a4ab2cd35a859c80fa8d030d59c95f22",
+      "output_sha256": "84c79c4f1a6cad6c42f1b4b4bd386066bd4c8e643462042078ed7fc0dc12b1f5"
+    },
+    {
+      "path": "data/chunk-000/episode_000049.parquet",
+      "frames": 634,
+      "source_sha256": "19f0e6fbc178d93d59668e1be10d2b7ebcbbe80848192735f2701026fbaec190",
+      "output_sha256": "193e7dd6afba996d32c8981a0055fb93c82becb2551fe54684a03c56134ec276"
+    }
+  ]
+}

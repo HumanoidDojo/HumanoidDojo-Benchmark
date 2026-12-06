@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "model": "groot",
+      "mode": "train",
+      "status": "passed",
+      "scope": "CPU source identity and final launcher dry-run; no GPU/backend launched"
+    },
+    {
+      "model": "groot",
+      "mode": "reload",
+      "status": "passed",
+      "scope": "CPU source identity and final launcher dry-run; no GPU/backend launched"
+    },
+    {
+      "model": "fastwam",
+      "mode": "train",
+      "status": "passed",
+      "scope": "CPU source identity and final launcher dry-run; no GPU/backend launched"
+    },
+    {
+      "model": "fastwam",
+      "mode": "reload",
+      "status": "passed",
+      "scope": "CPU source identity and final launcher dry-run; no GPU/backend launched"
+    },
+    {
+      "model": "xiaomi",
+      "mode": "train",
+      "status": "passed",
+      "scope": "CPU source identity and final launcher dry-run; no GPU/backend launched"
+    },
+    {
+      "model": "xiaomi",
+      "mode": "reload",
+      "status": "passed",
+      "scope": "CPU source identity and final launcher dry-run; no GPU/backend launched"
+    },
+    {
+      "check": "chair-containing archive download blocked before output creation",
+      "status": "passed"
+    },
+    {
+      "check": "credential header removed on cross-origin redirect",
+      "status": "passed"
+    }
+  ]
+}

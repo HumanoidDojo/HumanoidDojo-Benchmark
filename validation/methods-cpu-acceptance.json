@@ -1,0 +1,45 @@
+{
+  "status": "passed",
+  "scope": "Inherited same-source checks from first methods build; final metadata and installed-wheel data verification checked separately",
+  "checks": [
+    {
+      "name": "offline-wheel-build",
+      "exit_code": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "methods-cli",
+      "exit_code": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "downloader-boundaries",
+      "exit_code": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "resource-bindings",
+      "exit_code": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "candidate-integrity",
+      "exit_code": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "sealed-offline-install",
+      "exit_code": 0,
+      "expected": 0,
+      "passed": true
+    }
+  ],
+  "same_wheel_sha256": "be588bcda3efa453ac111d175b890d286e9049330bb3580d640526508e3f8bb2",
+  "gpu_used": false,
+  "training_conversion_scoring_available": false
+}

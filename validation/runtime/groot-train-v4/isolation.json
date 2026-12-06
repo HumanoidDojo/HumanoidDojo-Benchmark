@@ -1,0 +1,10 @@
+{
+  "network": "none",
+  "inputs_readonly": true,
+  "source": "/source",
+  "package_paths": [
+    "/source",
+    "/packages"
+  ],
+  "editable_hooks_disabled": true
+}

@@ -1,0 +1,140 @@
+{
+  "url": "https://www.wilkhahn.com/fileadmin/products/at/cad/Wilkhahn-187-AT-task-chair-3DS.zip",
+  "expected_sha256": "319267a5588d15ba30a6a8a1b75ae1af94675a8336ef7e5ddad3b906154d1262",
+  "status": 200,
+  "final_url": "https://www.wilkhahn.com/fileadmin/products/at/cad/Wilkhahn-187-AT-task-chair-3DS.zip",
+  "bytes": 29604676,
+  "sha256": "319267a5588d15ba30a6a8a1b75ae1af94675a8336ef7e5ddad3b906154d1262",
+  "members": [
+    {
+      "path": "Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018701-AT-fabric-3ds-metric.3ds",
+      "bytes": 1788580
+    },
+    {
+      "path": "Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018701-AT-leather-3ds-metric.3ds",
+      "bytes": 1886340
+    },
+    {
+      "path": "Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018701-AT-seat-depth-adjust-fabric-3ds-metric.3ds",
+      "bytes": 1861030
+    },
+    {
+      "path": "Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018701-AT-seat-depth-adjust-leather-3ds-metric.3ds",
+      "bytes": 1958790
+    },
+    {
+      "path": "Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018707-AT-fabric-3ds-metric.3ds",
+      "bytes": 1676126
+    },
+    {
+      "path": "Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018707-AT-leather-3ds-metric.3ds",
+      "bytes": 1773888
+    },
+    {
+      "path": "Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018707-AT-seat-depth-adjust-fabric-3ds-metric.3ds",
+      "bytes": 1748576
+    },
+    {
+      "path": "Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018707-AT-seat-depth-adjust-leather-3ds-metric.3ds",
+      "bytes": 1846338
+    },
+    {
+      "path": "Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018708-AT-fabric-3ds-metric.3ds",
+      "bytes": 1965017
+    },
+    {
+      "path": "Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018708-AT-leather-3ds-metric.3ds",
+      "bytes": 1914423
+    },
+    {
+      "path": "Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018708-AT-seat-depth-adjust-fabric-3ds-metric.3ds",
+      "bytes": 2024295
+    },
+    {
+      "path": "Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018708-AT-seat-depth-adjust-leather-3ds-metric.3ds",
+      "bytes": 1973701
+    },
+    {
+      "path": "Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018709-AT-fabric-3ds-metric.3ds",
+      "bytes": 2043087
+    },
+    {
+      "path": "Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018709-AT-leather-3ds-metric.3ds",
+      "bytes": 1976745
+    },
+    {
+      "path": "Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018709-AT-seat-depth-adjust-fabric-3ds-metric.3ds",
+      "bytes": 2115537
+    },
+    {
+      "path": "Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018709-AT-seat-depth-adjust-leather-3ds-metric.3ds",
+      "bytes": 2049195
+    },
+    {
+      "path": "Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018711-AT-fabric-3ds-metric.3ds",
+      "bytes": 2309018
+    },
+    {
+      "path": "Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018711-AT-leather-3ds-metric.3ds",
+      "bytes": 2364739
+    },
+    {
+      "path": "Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018711-AT-seat-depth-adjust-fabric-3ds-metric.3ds",
+      "bytes": 2381464
+    },
+    {
+      "path": "Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018711-AT-seat-depth-adjust-leather-3ds-metric.3ds",
+      "bytes": 2437187
+    },
+    {
+      "path": "Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018771-AT-fabric-3ds-metric.3ds",
+      "bytes": 2196564
+    },
+    {
+      "path": "Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018771-AT-leather-3ds-metric.3ds",
+      "bytes": 2252287
+    },
+    {
+      "path": "Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018771-AT-seat-depth-adjust-fabric-3ds-metric.3ds",
+      "bytes": 2269018
+    },
+    {
+      "path": "Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018771-AT-seat-depth-adjust-leather-3ds-metric.3ds",
+      "bytes": 2324739
+    },
+    {
+      "path": "Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018772-AT-fabric-3ds-metric.3ds",
+      "bytes": 1676126
+    },
+    {
+      "path": "Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018772-AT-leather-3ds-metric.3ds",
+      "bytes": 1773888
+    },
+    {
+      "path": "Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018772-AT-seat-depth-adjust-fabric-3ds-metric.3ds",
+      "bytes": 1748576
+    },
+    {
+      "path": "Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018772-AT-seat-depth-adjust-leather-3ds-metric.3ds",
+      "bytes": 1846338
+    },
+    {
+      "path": "Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018773-AT-fabric-3ds-metric.3ds",
+      "bytes": 2196564
+    },
+    {
+      "path": "Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018773-AT-leather-3ds-metric.3ds",
+      "bytes": 2252287
+    },
+    {
+      "path": "Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018773-AT-seat-depth-adjust-fabric-3ds-metric.3ds",
+      "bytes": 2269018
+    },
+    {
+      "path": "Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018773-AT-seat-depth-adjust-leather-3ds-metric.3ds",
+      "bytes": 2324739
+    }
+  ],
+  "sha256_matches": true,
+  "possible_terms": []
+}

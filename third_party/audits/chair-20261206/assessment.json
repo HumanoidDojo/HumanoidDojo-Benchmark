@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-06",
+  "status": "source_identity_confirmed_redistribution_not_established",
+  "source_record_sha256": "c5a90bbe688f7147f328f7bfff904bdd82e922c76e176d8460af69aae8725e6f",
+  "cad_sha256": "319267a5588d15ba30a6a8a1b75ae1af94675a8336ef7e5ddad3b906154d1262",
+  "cad_members": 32,
+  "standalone_license_member_found": false,
+  "official_sources": [
+    {
+      "url": "https://www.wilkhahn.com/en-us/products/task-chairs-office-chairs/at/",
+      "finding": "AT / range 187 product page lists the 3DS CAD download."
+    },
+    {
+      "url": "https://www.wilkhahn.com/en-us/service/service-for-architects/",
+      "finding": "Describes CAD models for planning programs and conversion; no open redistribution grant found in reviewed page."
+    },
+    {
+      "url": "https://www.wilkhahn.com/en/about/imprint/",
+      "finding": "Website copyright notice describes private non-commercial downloads/copies and prior written consent for uses beyond statutory scope; no separate CAD benchmark redistribution permission found."
+    },
+    {
+      "url": "https://www.wilkhahn.com/en/service/terms-and-conditions/",
+      "finding": "Delivery/payment sales terms index; not treated as CAD-specific open license."
+    }
+  ],
+  "interpretation": "Do not mark the asset cleared based on public availability. Seek CAD-specific written permission covering raw and derived meshes; this review is not a determination of all statutory exceptions.",
+  "direct_task_references": [
+    {
+      "task_id": "O07",
+      "runtime_task_id": "O06",
+      "name": "推动靠窗工位的轮式人体工学椅到另一办公桌",
+      "objects": [
+        "S02",
+        "S01",
+        "O02"
+      ],
+      "scene": "office"
+    }
+  ],
+  "shared_scene": "office",
+  "scene_dependency_scope": "Shared office render/physics can retain the chair even in tasks without direct manipulation; exact transitive embedded geometry audit not yet performed.",
+  "input_hashes": {
+    "assets_manifest": "e3f8dea72a6ba4677f1e4bd46c7dff86f705b8b25b922ad79184cb30b1bc2dc4",
+    "task_numbering": "bc96b3429ddd2d65b7344699998536e6eb167132107bb583eb821caf877c3aee"
+  },
+  "replacement_or_removal_performed": false,
+  "messages_sent": false,
+  "published": false
+}

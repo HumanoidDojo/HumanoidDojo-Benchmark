@@ -1,0 +1,22 @@
+{
+  "checked_date": "2026-12-06",
+  "natural_walnut_veneer": {
+    "source": "https://polyhaven.com/a/natural_walnut_veneer",
+    "author": "Jenelle van Heerden",
+    "license_page": "https://polyhaven.com/license",
+    "observed_license": "CC0",
+    "scope": "official asset page and license page; historical source bytes not refetched"
+  },
+  "limestone_1": {
+    "source": "https://www.sharetextures.com/textures/floor/limestone_1",
+    "author": "M.Tolga Arslan",
+    "asset_page_claim": "CC0",
+    "license_page": "https://www.sharetextures.com/p/license",
+    "license_page_finding": "Custom CC0 wording plus redistribution restrictions",
+    "terms_page": "https://www.sharetextures.com/p/terms",
+    "terms_page_finding": "CC0 distribution statement plus platform, API and direct-download restrictions",
+    "status": "conflicting_site_statements_require_clarification_or_historical_applicable_terms",
+    "no_conclusion_that_prior_valid_CC0_is_revoked": true,
+    "download_automation_added": false
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "path": "g1_29dof.xml",
+  "sha256": "dc461e32b41fa278c415ec9ed8dd0758cfb179cc898f55e7804730fc85eaee3c",
+  "base": "AMO g1.xml",
+  "changes": [
+    "Restore six wrist joints from Unitree g1_29dof.xml, retaining AMO inertia and collision geometry.",
+    "Set wrist damping=0.5, frictionloss=0.1, armature=0.003; add six torque motors limited to +/-5 Nm.",
+    "Expand the home keyframe for six wrist joints at zero angle."
+  ]
+}

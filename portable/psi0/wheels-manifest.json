@@ -1,0 +1,26 @@
+[
+  {
+    "name": "numpy",
+    "path": "benchmark/runtime/wheels/numpy-2.2.5-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "bytes": 16135742,
+    "sha256": "3a801fef99668f309b88640e28d261991bfad9617c27beda4a3aec4f217ea073",
+    "source": "existing frozen benchmark CPU wheel",
+    "scope": "CPU conversion only; not a GPU training dependency lock"
+  },
+  {
+    "name": "pyarrow",
+    "path": "benchmark/runtime/wheels/pyarrow-25.0.1-cp312-cp312-manylinux_2_28_x86_64.whl",
+    "bytes": 50102437,
+    "sha256": "5389cdf79447ed1515c9e31620e6e1e2302249564d603f2ad727d4f6d313e4c3",
+    "source": "existing frozen benchmark CPU wheel",
+    "scope": "CPU conversion only; not a GPU training dependency lock"
+  },
+  {
+    "name": "av",
+    "path": "portable/psi0/wheels/av-16.0.1-cp312-cp312-manylinux_2_28_x86_64.whl",
+    "bytes": 40549383,
+    "sha256": "daecc2072b82b6a942acbdaa9a2e00c05234c61fef976b22713983c020b07992",
+    "source": "PyPI av 16.0.1 binary wheel",
+    "scope": "CPU conversion only; not a GPU training dependency lock"
+  }
+]

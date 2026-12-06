@@ -1,0 +1,60 @@
+{
+  "steps": 40000,
+  "groups": {
+    "psi0_no_tactile_30hz": {
+      "tasks": [
+        "S02",
+        "S03",
+        "COFFEE",
+        "ODEN"
+      ],
+      "fps": 30,
+      "display_label": "五指·无触觉"
+    },
+    "psi0_tactile_30hz": {
+      "tasks": [
+        "S02",
+        "S03",
+        "COFFEE",
+        "ODEN"
+      ],
+      "fps": 30,
+      "display_label": "五指·有触觉"
+    },
+    "xr1_no_tactile_50hz": {
+      "tasks": [
+        "S02",
+        "S03",
+        "COFFEE",
+        "ODEN"
+      ],
+      "fps": 50,
+      "display_label": "五指·无触觉"
+    },
+    "xr1_tactile_50hz": {
+      "tasks": [
+        "S02",
+        "S03",
+        "COFFEE",
+        "ODEN"
+      ],
+      "fps": 50,
+      "display_label": "五指·有触觉"
+    }
+  },
+  "models": {
+    "Psi0": {
+      "global_batch": 128,
+      "source_fps": 30
+    },
+    "XR1": {
+      "global_batch": 128,
+      "source_fps": 50
+    }
+  },
+  "id": "fixed_lane_profiles_20261202",
+  "source": "sources/training/fixed_lane_profiles_20261202/plan.json",
+  "source_sha256": "fe9f3d2b7e1ce994adfb9df392694b7aff7bb8d2f7a5645679ddb809474bb7d1",
+  "status": "archived_recipe_not_portable_training",
+  "dataset": "Dataset.v3/"
+}

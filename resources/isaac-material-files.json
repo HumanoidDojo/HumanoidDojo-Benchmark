@@ -1,0 +1,787 @@
+[
+  {
+    "path": ".dockerignore",
+    "bytes": 8,
+    "sha256": "70e8b80bc21ab483ab3cff0f92917f569534275901a3de4907006c50d9b8ff84"
+  },
+  {
+    "path": "Dockerfile",
+    "bytes": 267,
+    "sha256": "e0d886447dfc2e4c13bac3759d9a20ff4f46471d3e9257f64023282deefbdd0e"
+  },
+  {
+    "path": "README.md",
+    "bytes": 1631,
+    "sha256": "443675611e1ae7de35fe0ba3efd805d9ab97ac9058464e8a609553990dd00adb"
+  },
+  {
+    "path": "check_environment.py",
+    "bytes": 1177,
+    "sha256": "65357b34b96c017fe552a6b771ea457ecb9f2d94ae9f0bcac928cb1fdef0cbc5"
+  },
+  {
+    "path": "debs/libglu1-mesa_9.0.2-1.1+b3_amd64.deb",
+    "bytes": 184500,
+    "sha256": "a834280c698c17ddaf5ad69ed699dd47e337f034a97a6a08285025d85743306b"
+  },
+  {
+    "path": "debs/libopengl0_1.7.0-1+b2_amd64.deb",
+    "bytes": 30940,
+    "sha256": "50ea65a1141cbf6b02e41492963656ad0ba71d257cc4066ee9756bca7a6c1ac3"
+  },
+  {
+    "path": "install_target.py",
+    "bytes": 614,
+    "sha256": "60564b1d4594866f47987d4d27580f771ce8e904c4fd83922a2c1388c130b208"
+  },
+  {
+    "path": "requirements.lock",
+    "bytes": 14437,
+    "sha256": "81c7b36fd8dfd9443569c71d7b5ef5bc57339c42a2bee9f270b6ff528c2c15b3"
+  },
+  {
+    "path": "wheels/MarkupSafe-2.1.3-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "bytes": 28096,
+    "sha256": "bfce63a9e7834b12b87c64d6b155fdd9b3b96191b6bd334bf37db7ff1fe457f2"
+  },
+  {
+    "path": "wheels/Pint-0.20.1-py3-none-any.whl",
+    "bytes": 269457,
+    "sha256": "68afe65665542ee3ec99f69f043b1d39bfe7c6d61b786940157138fd08b838fb"
+  },
+  {
+    "path": "wheels/PyYAML-6.0.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "bytes": 762952,
+    "sha256": "3ad2a3decf9aaba3d29c8f537ac4b243e36bef957511b4766cb0057d32b0be85"
+  },
+  {
+    "path": "wheels/Rtree-1.3.0-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "bytes": 543195,
+    "sha256": "ec2ed6d1635753dab966e68f592a9c4896f3f4ec6ad2b09b776d592eacd883a9"
+  },
+  {
+    "path": "wheels/absl_py-2.5.1-py3-none-any.whl",
+    "bytes": 137673,
+    "sha256": "721200f2f0e9960f2ca9dc3a2a706b201f5f75d812c158f059cbbe29eeafbdb8"
+  },
+  {
+    "path": "wheels/aioboto3-15.1.0-py3-none-any.whl",
+    "bytes": 35791,
+    "sha256": "66006142a2ccc7d6d07aa260ba291c4922b6767d270ba42f95c59e85d8b3e645"
+  },
+  {
+    "path": "wheels/aiobotocore-2.24.0-py3-none-any.whl",
+    "bytes": 84971,
+    "sha256": "72bb1f8eb1b962779a95e1bcc9cf35bc33196ad763b622a40ae7fa9d2e95c87c"
+  },
+  {
+    "path": "wheels/aiodns-3.1.1-py3-none-any.whl",
+    "bytes": 5392,
+    "sha256": "a387b63da4ced6aad35b1dda2d09620ad608a1c7c0fb71efa07ebb4cd511928d"
+  },
+  {
+    "path": "wheels/aiofiles-23.2.1-py3-none-any.whl",
+    "bytes": 15727,
+    "sha256": "19297512c647d4b27a2cf7c34caa7e405c0d60b5560618a29a9fe027b18b0107"
+  },
+  {
+    "path": "wheels/aiohappyeyeballs-2.4.4-py3-none-any.whl",
+    "bytes": 14756,
+    "sha256": "a980909d50efcd44795c4afeca523296716d50cd756ddca6af8c65b996e27de8"
+  },
+  {
+    "path": "wheels/aiohttp-3.11.11-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "bytes": 1675145,
+    "sha256": "249cc6912405917344192b9f9ea5cd5b139d49e0d2f5c7f70bdfaf6b4dbf3a2e"
+  },
+  {
+    "path": "wheels/aioitertools-0.11.0-py3-none-any.whl",
+    "bytes": 23683,
+    "sha256": "04b95e3dab25b449def24d7df809411c10e62aab0cbe31a50ca4e68748c43394"
+  },
+  {
+    "path": "wheels/aiosignal-1.3.2-py2.py3-none-any.whl",
+    "bytes": 7597,
+    "sha256": "45cde58e409a301715980c2b01d0c28bdde3770d8290b5eb2173759d9acb31a5"
+  },
+  {
+    "path": "wheels/annotated_types-0.8.0-py3-none-any.whl",
+    "bytes": 13427,
+    "sha256": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0"
+  },
+  {
+    "path": "wheels/anyio-4.14.2-py3-none-any.whl",
+    "bytes": 125813,
+    "sha256": "9f505dda5ac9f0c8309b5e8bd445a8c2bf7246f3ce950121e45ea15bc41d1494"
+  },
+  {
+    "path": "wheels/asteval-1.0.6-py3-none-any.whl",
+    "bytes": 22406,
+    "sha256": "5e119ed306e39199fd99c881cea0e306b3f3807f050c9be79829fe274c6378dc"
+  },
+  {
+    "path": "wheels/async_timeout-5.0.1-py3-none-any.whl",
+    "bytes": 6233,
+    "sha256": "39e3809566ff85354557ec2398b55e096c8364bacac9405a7a1fa429e77fe76c"
+  },
+  {
+    "path": "wheels/attrs-25.1.0-py3-none-any.whl",
+    "bytes": 63152,
+    "sha256": "c75a69e28a550a7e93789579c22aa26b0f5b83b75dc4e08fe092980051e1090a"
+  },
+  {
+    "path": "wheels/awscrt-0.23.8-cp311-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "bytes": 8732091,
+    "sha256": "5a2bb5786bcce5bb568a53b89d7a8e87f847b2c939e587377344603a62314a04"
+  },
+  {
+    "path": "wheels/azure_core-1.28.0-py3-none-any.whl",
+    "bytes": 185416,
+    "sha256": "dec36dfc8eb0b052a853f30c07437effec2f9e3e1fc8f703d9bdaa5cfc0043d9"
+  },
+  {
+    "path": "wheels/azure_identity-1.13.0-py3-none-any.whl",
+    "bytes": 151586,
+    "sha256": "bd700cebb80cd9862098587c29d8677e819beca33c62568ced6d5a8e5e332b82"
+  },
+  {
+    "path": "wheels/azure_storage_blob-12.17.0-py3-none-any.whl",
+    "bytes": 388030,
+    "sha256": "0016e0c549a80282d7b4920c03f2f4ba35c53e6e3c7dbcd2a4a8c8eb3882c1e7"
+  },
+  {
+    "path": "wheels/boto3-1.39.11-py3-none-any.whl",
+    "bytes": 139900,
+    "sha256": "af8f1dad35eceff7658fab43b39b0f55892b6e3dd12308733521cc24dd2c9a02"
+  },
+  {
+    "path": "wheels/botocore-1.39.11-py3-none-any.whl",
+    "bytes": 13876276,
+    "sha256": "1545352931a8a186f3e977b1e1a4542d7d434796e274c3c62efd0210b5ea76dc"
+  },
+  {
+    "path": "wheels/certifi-2026.11.20-py3-none-any.whl",
+    "bytes": 127913,
+    "sha256": "7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f"
+  },
+  {
+    "path": "wheels/cffi-2.1.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "bytes": 217807,
+    "sha256": "34e261f78cb6ceaaa36f42f2613f4380d94d9c759a9c73c769ee6e0247364632"
+  },
+  {
+    "path": "wheels/charset_normalizer-3.3.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "bytes": 140273,
+    "sha256": "753f10e867343b4511128c6ed8c82f7bec3bd026875576dfd88483c5c73b2fd8"
+  },
+  {
+    "path": "wheels/click-8.1.7-py3-none-any.whl",
+    "bytes": 97941,
+    "sha256": "ae74fb96c20a0277a1d615f1e4d73c8414f5a98db8b799a7931d1582f3390c28"
+  },
+  {
+    "path": "wheels/contourpy-1.3.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "bytes": 326184,
+    "sha256": "3a04ecd68acbd77fa2d39723ceca4c3197cb2969633836ced1bea14e219d077c"
+  },
+  {
+    "path": "wheels/coverage-7.4.4-cp311-cp311-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "bytes": 237314,
+    "sha256": "8a2b2b78c78293782fd3767d53e6474582f62443d0504b1554370bde86cc8227"
+  },
+  {
+    "path": "wheels/cryptography-44.0.0-cp39-abi3-manylinux_2_28_x86_64.whl",
+    "bytes": 4155160,
+    "sha256": "f53c2c87e0fb4b0c00fa9571082a057e37690a8f12233306161c8f4b819960b7"
+  },
+  {
+    "path": "wheels/cycler-0.11.0-py3-none-any.whl",
+    "bytes": 6389,
+    "sha256": "3a27e95f763a428a739d2add979fa7494c912a32c17c4c38c4d5f082cad165a3"
+  },
+  {
+    "path": "wheels/etils-1.15.0-py3-none-any.whl",
+    "bytes": 177402,
+    "sha256": "b9e7f3d7ab980c564245cd54e2b928e6abcb0521d6042ad3fdb13eea725309f0"
+  },
+  {
+    "path": "wheels/fastapi-0.115.7-py3-none-any.whl",
+    "bytes": 94777,
+    "sha256": "eb6a8c8bf7f26009e8147111ff15b5177a0e19bb4a45bc3486ab14804539d21e"
+  },
+  {
+    "path": "wheels/filelock-3.13.1-py3-none-any.whl",
+    "bytes": 11740,
+    "sha256": "57dbda9b35157b05fb3e58ee91448612eb674172fab98ee235ccb0b5bee19a1c"
+  },
+  {
+    "path": "wheels/fonttools-4.55.3-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "bytes": 4906304,
+    "sha256": "da9da6d65cd7aa6b0f806556f4985bcbf603bf0c5c590e61b43aa3e5a0f822d0"
+  },
+  {
+    "path": "wheels/frozenlist-1.5.0-cp311-cp311-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "bytes": 274877,
+    "sha256": "9c2623347b933fcb9095841f1cc5d4ff0b278addd743e0e966cb3d460278840d"
+  },
+  {
+    "path": "wheels/fsspec-2024.6.1-py3-none-any.whl",
+    "bytes": 177561,
+    "sha256": "3cb443f8bcd2efb31295a5b9fdb02aee81d8452c80d28f97a6d0959e6cee101e"
+  },
+  {
+    "path": "wheels/glfw-2.11.0-py2.py3-none-manylinux_2_28_x86_64.whl",
+    "bytes": 248539,
+    "sha256": "76484fae4a4ef0f778a05e02422ecbe6960ae23039087fe2e0ad9742ab8c7bbe"
+  },
+  {
+    "path": "wheels/gunicorn-23.0.0-py3-none-any.whl",
+    "bytes": 85029,
+    "sha256": "ec400d38950de4dfd418cff8328b2c8faed0edb0d517d3394e457c317908ca4d"
+  },
+  {
+    "path": "wheels/h11-0.16.0-py3-none-any.whl",
+    "bytes": 37515,
+    "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86"
+  },
+  {
+    "path": "wheels/httptools-0.6.1-cp311-cp311-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "bytes": 318547,
+    "sha256": "7d9ceb2c957320def533671fc9c715a80c47025139c8d1f3797477decbc6edd2"
+  },
+  {
+    "path": "wheels/idna-3.10-py3-none-any.whl",
+    "bytes": 70442,
+    "sha256": "946d195a0d259cbba61165e88e65941f16e9b36ea6ddb97f00452bae8b1287d3"
+  },
+  {
+    "path": "wheels/idna_ssl-1.1.0-py3-none-any.whl",
+    "bytes": 3233,
+    "sha256": "f870ba464ab8e53735ec5ed8232ec16d4da08c9c0e8b09eaf3deca778c999807"
+  },
+  {
+    "path": "wheels/imageio-2.37.0-py3-none-any.whl",
+    "bytes": 315796,
+    "sha256": "11efa15b87bc7871b61590326b2d635439acc321cf7f8ce996f812543ce10eed"
+  },
+  {
+    "path": "wheels/isaacsim-5.1.0.0-cp311-none-manylinux_2_35_x86_64.whl",
+    "bytes": 33997,
+    "sha256": "ad2c027831ed5d4a62552735bb799dea4e4604530d2ab9b526ddb6cd19a98c11"
+  },
+  {
+    "path": "wheels/isaacsim_app-5.1.0.0-cp311-none-manylinux_2_35_x86_64.whl",
+    "bytes": 4842292,
+    "sha256": "88d0ad9d56439aacd670490dab7cf55c72cece72894e3932a9a0493b12fa60a2"
+  },
+  {
+    "path": "wheels/isaacsim_asset-5.1.0.0-cp311-none-manylinux_2_35_x86_64.whl",
+    "bytes": 31220188,
+    "sha256": "260bb3486e263488fd406c28da37ef79d73da7fd9f9ea6c7a36b111a8a6f8361"
+  },
+  {
+    "path": "wheels/isaacsim_benchmark-5.1.0.0-cp311-none-manylinux_2_35_x86_64.whl",
+    "bytes": 1257889,
+    "sha256": "8353d696c1231524ac263b5700f79fe5f9b8c9dd0ef003580fec5d9c166bc5b3"
+  },
+  {
+    "path": "wheels/isaacsim_code_editor-5.1.0.0-cp311-none-manylinux_2_35_x86_64.whl",
+    "bytes": 1293450,
+    "sha256": "4dbc1833765987aa614e78f4166ef1dcddd5282fe4f395ffc5e3b6ebee653b10"
+  },
+  {
+    "path": "wheels/isaacsim_core-5.1.0.0-cp311-none-manylinux_2_35_x86_64.whl",
+    "bytes": 12811643,
+    "sha256": "cfdd5d82ce455d654c68d37ff4fdd062190e3414289beb6f9b876a10a851b92d"
+  },
+  {
+    "path": "wheels/isaacsim_cortex-5.1.0.0-cp311-none-manylinux_2_35_x86_64.whl",
+    "bytes": 1291601,
+    "sha256": "b2f9b7f2f4aa8b856bb7a5f7808aec90f633b2ee409e709099a0d071c57a6296"
+  },
+  {
+    "path": "wheels/isaacsim_example-5.1.0.0-cp311-none-manylinux_2_35_x86_64.whl",
+    "bytes": 2700873,
+    "sha256": "a537336402f631921da4bee742ad846949824d48c84dacfbc7e8fd97b2d23c04"
+  },
+  {
+    "path": "wheels/isaacsim_extscache_kit-5.1.0.0-cp311-none-manylinux_2_35_x86_64.whl",
+    "bytes": 3021340845,
+    "sha256": "82c0c43a4a8a62a37c82a6c32a489be6ac2fb52baf17041dcccb80295d94721f"
+  },
+  {
+    "path": "wheels/isaacsim_extscache_kit_sdk-5.1.0.0-cp311-none-manylinux_2_35_x86_64.whl",
+    "bytes": 1345115764,
+    "sha256": "be8cb4520eb9c97c4ddd46e1c92885bb9e5dbc581e407930f186a3808eafc038"
+  },
+  {
+    "path": "wheels/isaacsim_extscache_physics-5.1.0.0-cp311-none-manylinux_2_35_x86_64.whl",
+    "bytes": 17414,
+    "sha256": "a4b450c7b33d2ada42e1736ac48e002103aac0b93e4f618d9fa4c212762dc74b"
+  },
+  {
+    "path": "wheels/isaacsim_gui-5.1.0.0-cp311-none-manylinux_2_35_x86_64.whl",
+    "bytes": 17333795,
+    "sha256": "af0a3e2eb9ecd6c5a6088fcd50a480736c391f72bd38a854cc69a1c13861800b"
+  },
+  {
+    "path": "wheels/isaacsim_kernel-5.1.0.0-cp311-none-manylinux_2_35_x86_64.whl",
+    "bytes": 64280521,
+    "sha256": "f981290a70ad89f169fb9c47bd55833665677879ebc46ed3992756c617ac02fc"
+  },
+  {
+    "path": "wheels/isaacsim_replicator-5.1.0.0-cp311-none-manylinux_2_35_x86_64.whl",
+    "bytes": 20653321,
+    "sha256": "8fe63ec5adf9fbe12aef82b4634a9662f8ad933d8f8428c64f11dc71406e4948"
+  },
+  {
+    "path": "wheels/isaacsim_rl-5.1.0.0-cp311-none-manylinux_2_35_x86_64.whl",
+    "bytes": 17268,
+    "sha256": "d1fdc4f2046a205ba34a3a69c96f5a51744783f74cd824e047f43bc1ee66c7b9"
+  },
+  {
+    "path": "wheels/isaacsim_robot-5.1.0.0-cp311-none-manylinux_2_35_x86_64.whl",
+    "bytes": 11151268,
+    "sha256": "3d7529f76b390210fd3dad66101958f4292f7306c9182b06cf532763341087e2"
+  },
+  {
+    "path": "wheels/isaacsim_robot_motion-5.1.0.0-cp311-none-manylinux_2_35_x86_64.whl",
+    "bytes": 6192974,
+    "sha256": "0163f3d3243f0641502527f066febe22c93e651eb54e911442f88bc3fb37db9c"
+  },
+  {
+    "path": "wheels/isaacsim_robot_setup-5.1.0.0-cp311-none-manylinux_2_35_x86_64.whl",
+    "bytes": 5145193,
+    "sha256": "9d48262259e89cb1d02c325d69cca6ece24919d4736f8a5ac3db861ddb962de0"
+  },
+  {
+    "path": "wheels/isaacsim_ros1-5.1.0.0-cp311-none-manylinux_2_35_x86_64.whl",
+    "bytes": 17287,
+    "sha256": "a0b541c266c409b7e48388f2f2bfce8a0417735b4fb238dd0b1dbf9f1a9df06e"
+  },
+  {
+    "path": "wheels/isaacsim_ros2-5.1.0.0-cp311-none-manylinux_2_35_x86_64.whl",
+    "bytes": 105415376,
+    "sha256": "0b9ee70c64a54a8ee416de2a785b71270832c15b901f86adf6bd18153dc66662"
+  },
+  {
+    "path": "wheels/isaacsim_sensor-5.1.0.0-cp311-none-manylinux_2_35_x86_64.whl",
+    "bytes": 15154973,
+    "sha256": "3c52d04aa11a213103031a3a53f2a74866a27dc47fd88bbd3eb6c52c65f163f1"
+  },
+  {
+    "path": "wheels/isaacsim_storage-5.1.0.0-cp311-none-manylinux_2_35_x86_64.whl",
+    "bytes": 1193493,
+    "sha256": "57d90579ef9ce8e89e39bd38f30f81577a051c19e5950e8d4a67c3af894fd625"
+  },
+  {
+    "path": "wheels/isaacsim_template-5.1.0.0-cp311-none-manylinux_2_35_x86_64.whl",
+    "bytes": 331083,
+    "sha256": "76e19875380d9e5432a01b3b14d2d640d1d092069518e36c597eb79ff1a06474"
+  },
+  {
+    "path": "wheels/isaacsim_test-5.1.0.0-cp311-none-manylinux_2_35_x86_64.whl",
+    "bytes": 6239853,
+    "sha256": "b3a1b647d6bec16b649b5d6f4199b0dd8aa3d70fcc5cc9603fef8e6e9bf986dc"
+  },
+  {
+    "path": "wheels/isaacsim_utils-5.1.0.0-cp311-none-manylinux_2_35_x86_64.whl",
+    "bytes": 2177133,
+    "sha256": "becd39be3fc0d3b5abe332febf50c2af518aa99db5582344b53cba6076385116"
+  },
+  {
+    "path": "wheels/isodate-0.6.1-py2.py3-none-any.whl",
+    "bytes": 41722,
+    "sha256": "0751eece944162659049d35f4f549ed815792b38793f07cf73381c1c87cbed96"
+  },
+  {
+    "path": "wheels/jinja2-3.1.6-py3-none-any.whl",
+    "bytes": 134899,
+    "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67"
+  },
+  {
+    "path": "wheels/jmespath-1.0.1-py3-none-any.whl",
+    "bytes": 20256,
+    "sha256": "02e2e4cc71b5bcab88332eebf907519190dd9e6e82107fa7f83b1003a6252980"
+  },
+  {
+    "path": "wheels/kiwisolver-1.4.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "bytes": 1424584,
+    "sha256": "78d6601aed50c74e0ef02f4204da1816147a6d3fbdc8b3872d263338a9052c51"
+  },
+  {
+    "path": "wheels/llvmlite-0.42.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "bytes": 43802727,
+    "sha256": "c5bece0cdf77f22379f19b1959ccd7aee518afa4afbd3656c6365865f84903f9"
+  },
+  {
+    "path": "wheels/matplotlib-3.10.3-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "bytes": 8606464,
+    "sha256": "fdfa07c0ec58035242bc8b2c8aae37037c9a886370eef6850703d7583e19964b"
+  },
+  {
+    "path": "wheels/mpmath-1.3.0-py3-none-any.whl",
+    "bytes": 536198,
+    "sha256": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c"
+  },
+  {
+    "path": "wheels/msal-1.27.0-py2.py3-none-any.whl",
+    "bytes": 101545,
+    "sha256": "572d07149b83e7343a85a3bcef8e581167b4ac76befcbbb6eef0c0e19643cdc0"
+  },
+  {
+    "path": "wheels/msal_extensions-1.0.0-py2.py3-none-any.whl",
+    "bytes": 19181,
+    "sha256": "91e3db9620b822d0ed2b4d1850056a0f133cba04455e62f11612e40f5502f2ee"
+  },
+  {
+    "path": "wheels/mujoco-3.3.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "bytes": 6609570,
+    "sha256": "1100f9c2f490392c5f31dcfe6f45ca52e6d517f7397117e5401108860416d086"
+  },
+  {
+    "path": "wheels/multidict-6.1.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "bytes": 129004,
+    "sha256": "ec2abea24d98246b94913b76a125e855eb5c434f7c46546046372fe60f666351"
+  },
+  {
+    "path": "wheels/nest_asyncio-1.5.6-py3-none-any.whl",
+    "bytes": 5215,
+    "sha256": "b9a953fb40dceaa587d109609098db21900182b16440652454a146cffb06e8b8"
+  },
+  {
+    "path": "wheels/networkx-3.3-py3-none-any.whl",
+    "bytes": 1702396,
+    "sha256": "28575580c6ebdaf4505b22c6256a2b9de86b316dc63ba9e93abde3d78dfdbcf2"
+  },
+  {
+    "path": "wheels/numba-0.59.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "bytes": 3669279,
+    "sha256": "dd2842fac03be4e5324ebbbd4d2d0c8c0fc6e0df75c09477dd45b288a0777389"
+  },
+  {
+    "path": "wheels/numpy-1.26.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "bytes": 18178118,
+    "sha256": "e062aa24638bb5018b7841977c360d2f5917268d125c833a686b7cbabbec496c"
+  },
+  {
+    "path": "wheels/nvidia_cublas_cu12-12.6.4.1-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "bytes": 393138322,
+    "sha256": "08ed2686e9875d01b58e3cb379c6896df8e76c75e0d4a7f7dace3d7b6d9ef8eb"
+  },
+  {
+    "path": "wheels/nvidia_cuda_cupti_cu12-12.6.80-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "bytes": 8917980,
+    "sha256": "6768bad6cab4f19e8292125e5f1ac8aa7d1718704012a0e3272a6f61c4bce132"
+  },
+  {
+    "path": "wheels/nvidia_cuda_nvrtc_cu12-12.6.77-py3-none-manylinux2014_x86_64.whl",
+    "bytes": 23650380,
+    "sha256": "35b0cc6ee3a9636d5409133e79273ce1f3fd087abb0532d2d2e8fff1fe9efc53"
+  },
+  {
+    "path": "wheels/nvidia_cuda_runtime_cu12-12.6.77-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "bytes": 897690,
+    "sha256": "ba3b56a4f896141e25e19ab287cd71e52a6a0f4b29d0d31609f60e3b4d5219b7"
+  },
+  {
+    "path": "wheels/nvidia_cudnn_cu12-9.5.1.17-py3-none-manylinux_2_28_x86_64.whl",
+    "bytes": 570988386,
+    "sha256": "30ac3869f6db17d170e0e556dd6cc5eee02647abc31ca856634d5a40f82c15b2"
+  },
+  {
+    "path": "wheels/nvidia_cufft_cu12-11.3.0.4-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "bytes": 200221632,
+    "sha256": "ccba62eb9cef5559abd5e0d54ceed2d9934030f51163df018532142a8ec533e5"
+  },
+  {
+    "path": "wheels/nvidia_cufile_cu12-1.11.1.6-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "bytes": 1142103,
+    "sha256": "cc23469d1c7e52ce6c1d55253273d32c565dd22068647f3aa59b3c6b005bf159"
+  },
+  {
+    "path": "wheels/nvidia_curand_cu12-10.3.7.77-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "bytes": 56279010,
+    "sha256": "a42cd1344297f70b9e39a1e4f467a4e1c10f1da54ff7a85c12197f6c652c8bdf"
+  },
+  {
+    "path": "wheels/nvidia_cusolver_cu12-11.7.1.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "bytes": 158229790,
+    "sha256": "e9e49843a7707e42022babb9bcfa33c29857a93b88020c4e4434656a655b698c"
+  },
+  {
+    "path": "wheels/nvidia_cusparse_cu12-12.5.4.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "bytes": 216561367,
+    "sha256": "7556d9eca156e18184b94947ade0fba5bb47d69cec46bf8660fd2c71a4b48b73"
+  },
+  {
+    "path": "wheels/nvidia_cusparselt_cu12-0.6.3-py3-none-manylinux2014_x86_64.whl",
+    "bytes": 156785796,
+    "sha256": "e5c8a26c36445dd2e6812f1177978a24e2d37cacce7e090f297a688d1ec44f46"
+  },
+  {
+    "path": "wheels/nvidia_nccl_cu12-2.26.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "bytes": 201319755,
+    "sha256": "694cf3879a206553cc9d7dbda76b13efaf610fdb70a50cba303de1b0d1530ac6"
+  },
+  {
+    "path": "wheels/nvidia_nvjitlink_cu12-12.6.85-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl",
+    "bytes": 19744971,
+    "sha256": "eedc36df9e88b682efe4309aa16b5b4e78c2407eac59e8c10a6a47535164369a"
+  },
+  {
+    "path": "wheels/nvidia_nvtx_cu12-12.6.77-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "bytes": 89276,
+    "sha256": "b90bed3df379fa79afbd21be8e04a0314336b8ae16768b58f2d34cb1d04cd7d2"
+  },
+  {
+    "path": "wheels/oauthlib-3.2.2-py3-none-any.whl",
+    "bytes": 151688,
+    "sha256": "8139f29aac13e25d502680e9e19963e83f16838d48a0d71c287fe40e7067fbca"
+  },
+  {
+    "path": "wheels/opencv_python_headless-4.11.0.86-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "bytes": 49969856,
+    "sha256": "0e0a27c19dd1f40ddff94976cfe43066fbbe9dfbb2ec1907d66c19caef42a57b"
+  },
+  {
+    "path": "wheels/osqp-0.6.7.post3-cp311-cp311-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "bytes": 298312,
+    "sha256": "fdfefa07740e9fb1c574cdc836e5afe2600b73c0c12089955d4ae6587c55f0eb"
+  },
+  {
+    "path": "wheels/packaging-23.0-py3-none-any.whl",
+    "bytes": 42678,
+    "sha256": "714ac14496c3e68c99c29b00845f7a2b85f3bb6f1078fd9f72fd20f0570002b2"
+  },
+  {
+    "path": "wheels/pillow-11.3.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "bytes": 6640273,
+    "sha256": "106064daa23a745510dabce1d84f29137a37224831d88eb4ce94bb187b1d7e5f"
+  },
+  {
+    "path": "wheels/portalocker-2.7.0-py2.py3-none-any.whl",
+    "bytes": 15502,
+    "sha256": "a07c5b4f3985c3cf4798369631fb7011adb498e2a46d8440efc75a8f29a0f983"
+  },
+  {
+    "path": "wheels/propcache-0.2.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "bytes": 231063,
+    "sha256": "cf6c4150f8c0e32d241436526f3c3f9cbd34429492abddbada2ffcff506c51af"
+  },
+  {
+    "path": "wheels/psutil-5.9.8-cp36-abi3-manylinux_2_12_x86_64.manylinux2010_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "bytes": 288191,
+    "sha256": "d06016f7f8625a1825ba3732081d77c94589dca78b7a3fc072194851e88461a4"
+  },
+  {
+    "path": "wheels/pycares-4.8.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "bytes": 626177,
+    "sha256": "63511af7a3f9663f562fbb6bfa3591a259505d976e2aba1fa2da13dde43c6ca7"
+  },
+  {
+    "path": "wheels/pycparser-3.12-py3-none-any.whl",
+    "bytes": 62600,
+    "sha256": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e"
+  },
+  {
+    "path": "wheels/pydantic-2.11.10-py3-none-any.whl",
+    "bytes": 444823,
+    "sha256": "802a655709d49bd004c31e865ef37da30b540786a46bfce02333e0e24b5fe29a"
+  },
+  {
+    "path": "wheels/pydantic_core-2.33.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "bytes": 2003200,
+    "sha256": "881b21b5549499972441da4758d662aeea93f1923f953e9cbaff14b8b9565aef"
+  },
+  {
+    "path": "wheels/pyjwt-2.15.1-py3-none-any.whl",
+    "bytes": 33860,
+    "sha256": "42d59d631f7768a1028a64c7ff581a9bf7519804daf91fc5b6c56e30eec5e193"
+  },
+  {
+    "path": "wheels/pyopengl-3.1.10-py3-none-any.whl",
+    "bytes": 3194996,
+    "sha256": "794a943daced39300879e4e47bd94525280685f42dbb5a998d336cfff151d74f"
+  },
+  {
+    "path": "wheels/pyparsing-3.0.9-py3-none-any.whl",
+    "bytes": 98338,
+    "sha256": "5026bae9a10eeaefb61dab2f09052b9f4307d44aee4eda64b309723d8d206bbc"
+  },
+  {
+    "path": "wheels/pyperclip-1.8.0-py3-none-any.whl",
+    "bytes": 8725,
+    "sha256": "b81be04dee5ee62075244d1c61b1e88f02962e29cd0f1effb015494999deee4c"
+  },
+  {
+    "path": "wheels/pypng-0.20220715.0-py3-none-any.whl",
+    "bytes": 58057,
+    "sha256": "4a43e969b8f5aaafb2a415536c1a8ec7e341cd6a3f957fd5b5f32a4cfeed902c"
+  },
+  {
+    "path": "wheels/python_dateutil-2.9.0.post0-py2.py3-none-any.whl",
+    "bytes": 229892,
+    "sha256": "a8b2bc7bffae282281c8140a97d3aa9c14da0b136dfe83f850eea9a5f7470427"
+  },
+  {
+    "path": "wheels/python_multipart-0.0.20-py3-none-any.whl",
+    "bytes": 24546,
+    "sha256": "8a62d3a8335e06589fe01f2a3e178cdcc632f3fbe0d492ad9ee0ec35aab1f104"
+  },
+  {
+    "path": "wheels/pytz-2024.1-py2.py3-none-any.whl",
+    "bytes": 505474,
+    "sha256": "328171f4e3623139da4983451950b28e95ac706e13f3f2630a879749e7a8b319"
+  },
+  {
+    "path": "wheels/qdldl-0.1.7.post5-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "bytes": 1193311,
+    "sha256": "c34872867c2bcac60279034594eac8dee042b9dedd4c45948e55884b8c5c9cd0"
+  },
+  {
+    "path": "wheels/qrcode-7.4.2-py3-none-any.whl",
+    "bytes": 46197,
+    "sha256": "581dca7a029bcb2deef5d01068e39093e80ef00b4a61098a2182eac59d01643a"
+  },
+  {
+    "path": "wheels/requests-2.32.3-py3-none-any.whl",
+    "bytes": 64928,
+    "sha256": "70761cfe03c773ceb22aa2f671b4757976145175cdfca038c02654d061d6dcc6"
+  },
+  {
+    "path": "wheels/requests_oauthlib-1.3.1-py2.py3-none-any.whl",
+    "bytes": 23892,
+    "sha256": "2577c501a2fb8d05a304c09d090d6e47c306fef15809d102b327cf8364bddab5"
+  },
+  {
+    "path": "wheels/s3transfer-0.13.1-py3-none-any.whl",
+    "bytes": 85308,
+    "sha256": "a981aa7429be23fe6dfc13e80e4020057cbab622b08c0315288758d67cabc724"
+  },
+  {
+    "path": "wheels/scipy-1.15.3-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "bytes": 37652622,
+    "sha256": "39cb9c62e471b1bb3750066ecc3a3f3052b37751c7c3dfd0fd7e48900ed52982"
+  },
+  {
+    "path": "wheels/sentry_sdk-2.29.1-py2.py3-none-any.whl",
+    "bytes": 341553,
+    "sha256": "90862fe0616ded4572da6c9dadb363121a1ae49a49e21c418f0634e9d10b4c19"
+  },
+  {
+    "path": "wheels/setuptools-84.2.1-py3-none-any.whl",
+    "bytes": 876263,
+    "sha256": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2"
+  },
+  {
+    "path": "wheels/six-1.17.0-py2.py3-none-any.whl",
+    "bytes": 11050,
+    "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274"
+  },
+  {
+    "path": "wheels/sources/idna-ssl-1.1.0.tar.gz",
+    "bytes": 3377,
+    "sha256": "a933e3bb13da54383f9e8f35dc4f9cb9eb9b3b78c6b36f311254d6d0d92c6c7c"
+  },
+  {
+    "path": "wheels/sources/pyperclip-1.8.0.tar.gz",
+    "bytes": 16529,
+    "sha256": "b75b975160428d84608c26edba2dec146e7799566aea42c1fe1b32e72b6028f2"
+  },
+  {
+    "path": "wheels/starlette-0.45.3-py3-none-any.whl",
+    "bytes": 71507,
+    "sha256": "dfb6d332576f136ec740296c7e8bb8c8a7125044e7c6da30744718880cdd059d"
+  },
+  {
+    "path": "wheels/sympy-1.13.3-py3-none-any.whl",
+    "bytes": 6189483,
+    "sha256": "54612cf55a62755ee71824ce692986f23c88ffa77207b30c1368eda4a7060f73"
+  },
+  {
+    "path": "wheels/toml-0.10.2-py2.py3-none-any.whl",
+    "bytes": 16588,
+    "sha256": "806143ae5bfb6a3c6e736a764057db0e6a0e05e338b5630894a5f779cabb4f9b"
+  },
+  {
+    "path": "wheels/torch-2.7.0-cp311-cp311-manylinux_2_28_x86_64.whl",
+    "bytes": 865183681,
+    "sha256": "fd5cfbb4c3bbadd57ad1b27d56a28008f8d8753733411a140fcfb84d7f933a25"
+  },
+  {
+    "path": "wheels/torchaudio-2.7.0-cp311-cp311-manylinux_2_28_x86_64.whl",
+    "bytes": 3455781,
+    "sha256": "c37b77dd528ad18a036466e856f53d8bd5912b757a775309354b4a977a069379"
+  },
+  {
+    "path": "wheels/torchvision-0.22.0-cp311-cp311-manylinux_2_28_x86_64.whl",
+    "bytes": 7447546,
+    "sha256": "ce292701c77c64dd3935e3e31c722c3b8b176a75f76dc09b804342efc1db5494"
+  },
+  {
+    "path": "wheels/tornado-6.5.1-cp39-abi3-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "bytes": 443252,
+    "sha256": "308473f4cc5a76227157cdf904de33ac268af770b2c5f05ca6c1161d82fdd95e"
+  },
+  {
+    "path": "wheels/trimesh-4.5.1-py3-none-any.whl",
+    "bytes": 703652,
+    "sha256": "fe2ddcf5b091e4d93bb7b689b947b84ad7a62ca862225f2c70cef1caaac4bd32"
+  },
+  {
+    "path": "wheels/triton-3.3.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "bytes": 156528461,
+    "sha256": "3161a2bf073d6b22c4e2f33f951f3e5e3001462b2570e6df9cd57565bdec2984"
+  },
+  {
+    "path": "wheels/typing_extensions-4.12.2-py3-none-any.whl",
+    "bytes": 37438,
+    "sha256": "04e5ca0351e0f3f85c6853954072df659d0d13fac324d0072316b67d7794700d"
+  },
+  {
+    "path": "wheels/typing_inspection-0.4.2-py3-none-any.whl",
+    "bytes": 14611,
+    "sha256": "4ed1cacbdc298c220f1bd249ed5287caa16f34d44ef4e9c3d0cbad5b521545e7"
+  },
+  {
+    "path": "wheels/urllib3-2.8.0-py3-none-any.whl",
+    "bytes": 135717,
+    "sha256": "0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3"
+  },
+  {
+    "path": "wheels/uvicorn-0.29.0-py3-none-any.whl",
+    "bytes": 60813,
+    "sha256": "2c2aac7ff4f4365c206fd773a39bf4ebd1047c238f8b8268ad996829323473de"
+  },
+  {
+    "path": "wheels/watchdog-4.0.0-py3-none-manylinux2014_x86_64.whl",
+    "bytes": 82950,
+    "sha256": "6a80d5cae8c265842c7419c560b9961561556c4361b297b4c431903f8c33b269"
+  },
+  {
+    "path": "wheels/websockets-12.0-cp311-cp311-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "bytes": 130872,
+    "sha256": "6e9e7db18b4539a29cc5ad8c8b252738a30e2b13f033c2d6e9d0549b45841c04"
+  },
+  {
+    "path": "wheels/wrapt-1.16.0-cp311-cp311-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "bytes": 80746,
+    "sha256": "72554a23c78a8e7aa02abbd699d129eead8b147a23c56e08d08dfc29cfdddca1"
+  },
+  {
+    "path": "wheels/yarl-1.18.3-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "bytes": 344145,
+    "sha256": "75674776d96d7b851b6498f17824ba17849d790a44d282929c42dbb77d4f17ae"
+  },
+  {
+    "path": "wheels/zipp-4.1.2-py3-none-any.whl",
+    "bytes": 10581,
+    "sha256": "b30cb6cd253122169c47de245ca24a86bac2a5d3802ba15bf7ba6414eb9e144d"
+  },
+  {
+    "path": "wheels.json",
+    "bytes": 34091,
+    "sha256": "de4852f1186ddfae1ee4eef58822fb80ec353104cfc7ae0f7b37ea2d048a686b"
+  }
+]

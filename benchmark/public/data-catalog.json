@@ -1,0 +1,686 @@
+{
+  "numbering_version": "user-reordered-20261128-v2",
+  "scope": "40 task bindings from archived Dataset.v3 audit snapshots; not a new dataset release or a train/val/test definition",
+  "tasks": [
+    {
+      "task_id": "H01",
+      "runtime_task_id": "H01",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/apartment_v3_7models_20261130/audit_report.json",
+      "source_audit_sha256": "b8d9048c0f66549fd5fda7f1ccdc8ae3e0750381e313a557c17442f211813ffd",
+      "source_dataset_manifest_sha256": "395266c9ae512b9a5f0a1917bbd8539dabac97cf7389410b00035b9e87359c97",
+      "source_audit_checked_at": "2026-11-30T14:53:21+08:00",
+      "observed_counts_original": [
+        50,
+        34322
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "H02",
+      "runtime_task_id": "H02",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/apartment_v3_7models_20261130/audit_report.json",
+      "source_audit_sha256": "b8d9048c0f66549fd5fda7f1ccdc8ae3e0750381e313a557c17442f211813ffd",
+      "source_dataset_manifest_sha256": "395266c9ae512b9a5f0a1917bbd8539dabac97cf7389410b00035b9e87359c97",
+      "source_audit_checked_at": "2026-11-30T14:53:21+08:00",
+      "observed_counts_original": [
+        50,
+        56901
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "H03",
+      "runtime_task_id": "H03",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/apartment_v3_7models_20261130/audit_report.json",
+      "source_audit_sha256": "b8d9048c0f66549fd5fda7f1ccdc8ae3e0750381e313a557c17442f211813ffd",
+      "source_dataset_manifest_sha256": "395266c9ae512b9a5f0a1917bbd8539dabac97cf7389410b00035b9e87359c97",
+      "source_audit_checked_at": "2026-11-30T14:53:21+08:00",
+      "observed_counts_original": [
+        50,
+        63697
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "H04",
+      "runtime_task_id": "H07",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/apartment_v3_7models_20261130/audit_report.json",
+      "source_audit_sha256": "b8d9048c0f66549fd5fda7f1ccdc8ae3e0750381e313a557c17442f211813ffd",
+      "source_dataset_manifest_sha256": "395266c9ae512b9a5f0a1917bbd8539dabac97cf7389410b00035b9e87359c97",
+      "source_audit_checked_at": "2026-11-30T14:53:21+08:00",
+      "observed_counts_original": [
+        50,
+        27639
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "H05",
+      "runtime_task_id": "H04",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/apartment_v3_7models_20261130/audit_report.json",
+      "source_audit_sha256": "b8d9048c0f66549fd5fda7f1ccdc8ae3e0750381e313a557c17442f211813ffd",
+      "source_dataset_manifest_sha256": "395266c9ae512b9a5f0a1917bbd8539dabac97cf7389410b00035b9e87359c97",
+      "source_audit_checked_at": "2026-11-30T14:53:21+08:00",
+      "observed_counts_original": [
+        50,
+        65423
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "H06",
+      "runtime_task_id": "H05",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/apartment_v3_7models_20261130/audit_report.json",
+      "source_audit_sha256": "b8d9048c0f66549fd5fda7f1ccdc8ae3e0750381e313a557c17442f211813ffd",
+      "source_dataset_manifest_sha256": "395266c9ae512b9a5f0a1917bbd8539dabac97cf7389410b00035b9e87359c97",
+      "source_audit_checked_at": "2026-11-30T14:53:21+08:00",
+      "observed_counts_original": [
+        47,
+        49814
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "H07",
+      "runtime_task_id": "H06",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/apartment_v3_7models_20261130/audit_report.json",
+      "source_audit_sha256": "b8d9048c0f66549fd5fda7f1ccdc8ae3e0750381e313a557c17442f211813ffd",
+      "source_dataset_manifest_sha256": "395266c9ae512b9a5f0a1917bbd8539dabac97cf7389410b00035b9e87359c97",
+      "source_audit_checked_at": "2026-11-30T14:53:21+08:00",
+      "observed_counts_original": [
+        45,
+        75857
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "H08",
+      "runtime_task_id": "H08",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/apartment_v3_7models_20261130/audit_report.json",
+      "source_audit_sha256": "b8d9048c0f66549fd5fda7f1ccdc8ae3e0750381e313a557c17442f211813ffd",
+      "source_dataset_manifest_sha256": "395266c9ae512b9a5f0a1917bbd8539dabac97cf7389410b00035b9e87359c97",
+      "source_audit_checked_at": "2026-11-30T14:53:21+08:00",
+      "observed_counts_original": [
+        45,
+        107402
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "H09",
+      "runtime_task_id": "H10",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/apartment_v3_7models_20261130/audit_report.json",
+      "source_audit_sha256": "b8d9048c0f66549fd5fda7f1ccdc8ae3e0750381e313a557c17442f211813ffd",
+      "source_dataset_manifest_sha256": "395266c9ae512b9a5f0a1917bbd8539dabac97cf7389410b00035b9e87359c97",
+      "source_audit_checked_at": "2026-11-30T14:53:21+08:00",
+      "observed_counts_original": [
+        50,
+        93595
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "H10",
+      "runtime_task_id": "H09",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/apartment_v3_7models_20261130/audit_report.json",
+      "source_audit_sha256": "b8d9048c0f66549fd5fda7f1ccdc8ae3e0750381e313a557c17442f211813ffd",
+      "source_dataset_manifest_sha256": "395266c9ae512b9a5f0a1917bbd8539dabac97cf7389410b00035b9e87359c97",
+      "source_audit_checked_at": "2026-11-30T14:53:21+08:00",
+      "observed_counts_original": [
+        40,
+        136900
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "I01",
+      "runtime_task_id": "I01",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/industry_v3_7models_20261201/audit_report.json",
+      "source_audit_sha256": "031edc1dfec86d0d7ab705c48cbacf0e83398a06f9bc35c68d8eff48b37b2b7b",
+      "source_dataset_manifest_sha256": "b7fdabb05934da9c51527bbeca32ebe2357a3d9f82fba937357212842e4d2962",
+      "source_audit_checked_at": "2026-12-01T00:23:06+08:00",
+      "observed_counts_original": [
+        46,
+        64304
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "I02",
+      "runtime_task_id": "I02",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/industry_v3_7models_20261201/audit_report.json",
+      "source_audit_sha256": "031edc1dfec86d0d7ab705c48cbacf0e83398a06f9bc35c68d8eff48b37b2b7b",
+      "source_dataset_manifest_sha256": "b7fdabb05934da9c51527bbeca32ebe2357a3d9f82fba937357212842e4d2962",
+      "source_audit_checked_at": "2026-12-01T00:23:06+08:00",
+      "observed_counts_original": [
+        49,
+        60029
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "I03",
+      "runtime_task_id": "I03",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/industry_v3_7models_20261201/audit_report.json",
+      "source_audit_sha256": "031edc1dfec86d0d7ab705c48cbacf0e83398a06f9bc35c68d8eff48b37b2b7b",
+      "source_dataset_manifest_sha256": "b7fdabb05934da9c51527bbeca32ebe2357a3d9f82fba937357212842e4d2962",
+      "source_audit_checked_at": "2026-12-01T00:23:06+08:00",
+      "observed_counts_original": [
+        49,
+        54467
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "I04",
+      "runtime_task_id": "I06",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/industry_v3_7models_20261201/audit_report.json",
+      "source_audit_sha256": "031edc1dfec86d0d7ab705c48cbacf0e83398a06f9bc35c68d8eff48b37b2b7b",
+      "source_dataset_manifest_sha256": "b7fdabb05934da9c51527bbeca32ebe2357a3d9f82fba937357212842e4d2962",
+      "source_audit_checked_at": "2026-12-01T00:23:06+08:00",
+      "observed_counts_original": [
+        46,
+        37320
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "I05",
+      "runtime_task_id": "I04",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/industry_v3_7models_20261201/audit_report.json",
+      "source_audit_sha256": "031edc1dfec86d0d7ab705c48cbacf0e83398a06f9bc35c68d8eff48b37b2b7b",
+      "source_dataset_manifest_sha256": "b7fdabb05934da9c51527bbeca32ebe2357a3d9f82fba937357212842e4d2962",
+      "source_audit_checked_at": "2026-12-01T00:23:06+08:00",
+      "observed_counts_original": [
+        50,
+        60387
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "I06",
+      "runtime_task_id": "I05",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/industry_v3_7models_20261201/audit_report.json",
+      "source_audit_sha256": "031edc1dfec86d0d7ab705c48cbacf0e83398a06f9bc35c68d8eff48b37b2b7b",
+      "source_dataset_manifest_sha256": "b7fdabb05934da9c51527bbeca32ebe2357a3d9f82fba937357212842e4d2962",
+      "source_audit_checked_at": "2026-12-01T00:23:06+08:00",
+      "observed_counts_original": [
+        49,
+        86272
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "I07",
+      "runtime_task_id": "I07",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/industry_v3_7models_20261201/audit_report.json",
+      "source_audit_sha256": "031edc1dfec86d0d7ab705c48cbacf0e83398a06f9bc35c68d8eff48b37b2b7b",
+      "source_dataset_manifest_sha256": "b7fdabb05934da9c51527bbeca32ebe2357a3d9f82fba937357212842e4d2962",
+      "source_audit_checked_at": "2026-12-01T00:23:06+08:00",
+      "observed_counts_original": [
+        50,
+        54315
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "I08",
+      "runtime_task_id": "I08",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/industry_v3_7models_20261201/audit_report.json",
+      "source_audit_sha256": "031edc1dfec86d0d7ab705c48cbacf0e83398a06f9bc35c68d8eff48b37b2b7b",
+      "source_dataset_manifest_sha256": "b7fdabb05934da9c51527bbeca32ebe2357a3d9f82fba937357212842e4d2962",
+      "source_audit_checked_at": "2026-12-01T00:23:06+08:00",
+      "observed_counts_original": [
+        50,
+        63535
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "I09",
+      "runtime_task_id": "I09",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/industry_v3_7models_20261201/audit_report.json",
+      "source_audit_sha256": "031edc1dfec86d0d7ab705c48cbacf0e83398a06f9bc35c68d8eff48b37b2b7b",
+      "source_dataset_manifest_sha256": "b7fdabb05934da9c51527bbeca32ebe2357a3d9f82fba937357212842e4d2962",
+      "source_audit_checked_at": "2026-12-01T00:23:06+08:00",
+      "observed_counts_original": [
+        46,
+        294159
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "I10",
+      "runtime_task_id": "I10",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/industry_v3_7models_20261201/audit_report.json",
+      "source_audit_sha256": "031edc1dfec86d0d7ab705c48cbacf0e83398a06f9bc35c68d8eff48b37b2b7b",
+      "source_dataset_manifest_sha256": "b7fdabb05934da9c51527bbeca32ebe2357a3d9f82fba937357212842e4d2962",
+      "source_audit_checked_at": "2026-12-01T00:23:06+08:00",
+      "observed_counts_original": [
+        50,
+        78570
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "O01",
+      "runtime_task_id": "O03",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/office_v3_7models_20261201/audit_report.json",
+      "source_audit_sha256": "dae8b7b61e011f296d84c84eed735b09218d0981c90387c1c749d8884dd477fe",
+      "source_dataset_manifest_sha256": "59c8ca2604c1e72890025ebbf504bff5e3487ffe0a2950b41cd3554ee0b637db",
+      "source_audit_checked_at": "2026-12-01T14:52:19+08:00",
+      "observed_counts_original": [
+        46,
+        35470
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "O02",
+      "runtime_task_id": "O01",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/office_v3_7models_20261201/audit_report.json",
+      "source_audit_sha256": "dae8b7b61e011f296d84c84eed735b09218d0981c90387c1c749d8884dd477fe",
+      "source_dataset_manifest_sha256": "59c8ca2604c1e72890025ebbf504bff5e3487ffe0a2950b41cd3554ee0b637db",
+      "source_audit_checked_at": "2026-12-01T14:52:19+08:00",
+      "observed_counts_original": [
+        47,
+        47023
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "O03",
+      "runtime_task_id": "O02",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/office_v3_7models_20261201/audit_report.json",
+      "source_audit_sha256": "dae8b7b61e011f296d84c84eed735b09218d0981c90387c1c749d8884dd477fe",
+      "source_dataset_manifest_sha256": "59c8ca2604c1e72890025ebbf504bff5e3487ffe0a2950b41cd3554ee0b637db",
+      "source_audit_checked_at": "2026-12-01T14:52:19+08:00",
+      "observed_counts_original": [
+        50,
+        34543
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "O04",
+      "runtime_task_id": "O04",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/office_v3_7models_20261201/audit_report.json",
+      "source_audit_sha256": "dae8b7b61e011f296d84c84eed735b09218d0981c90387c1c749d8884dd477fe",
+      "source_dataset_manifest_sha256": "59c8ca2604c1e72890025ebbf504bff5e3487ffe0a2950b41cd3554ee0b637db",
+      "source_audit_checked_at": "2026-12-01T14:52:19+08:00",
+      "observed_counts_original": [
+        50,
+        51729
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "O05",
+      "runtime_task_id": "O05",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/office_v3_7models_20261201/audit_report.json",
+      "source_audit_sha256": "dae8b7b61e011f296d84c84eed735b09218d0981c90387c1c749d8884dd477fe",
+      "source_dataset_manifest_sha256": "59c8ca2604c1e72890025ebbf504bff5e3487ffe0a2950b41cd3554ee0b637db",
+      "source_audit_checked_at": "2026-12-01T14:52:19+08:00",
+      "observed_counts_original": [
+        48,
+        114597
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "O06",
+      "runtime_task_id": "O08",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/office_v3_7models_20261201/audit_report.json",
+      "source_audit_sha256": "dae8b7b61e011f296d84c84eed735b09218d0981c90387c1c749d8884dd477fe",
+      "source_dataset_manifest_sha256": "59c8ca2604c1e72890025ebbf504bff5e3487ffe0a2950b41cd3554ee0b637db",
+      "source_audit_checked_at": "2026-12-01T14:52:19+08:00",
+      "observed_counts_original": [
+        49,
+        77937
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "O07",
+      "runtime_task_id": "O06",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/office_v3_7models_20261201/audit_report.json",
+      "source_audit_sha256": "dae8b7b61e011f296d84c84eed735b09218d0981c90387c1c749d8884dd477fe",
+      "source_dataset_manifest_sha256": "59c8ca2604c1e72890025ebbf504bff5e3487ffe0a2950b41cd3554ee0b637db",
+      "source_audit_checked_at": "2026-12-01T14:52:19+08:00",
+      "observed_counts_original": [
+        50,
+        79632
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "O08",
+      "runtime_task_id": "O07",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/office_v3_7models_20261201/audit_report.json",
+      "source_audit_sha256": "dae8b7b61e011f296d84c84eed735b09218d0981c90387c1c749d8884dd477fe",
+      "source_dataset_manifest_sha256": "59c8ca2604c1e72890025ebbf504bff5e3487ffe0a2950b41cd3554ee0b637db",
+      "source_audit_checked_at": "2026-12-01T14:52:19+08:00",
+      "observed_counts_original": [
+        46,
+        84159
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "O09",
+      "runtime_task_id": "O10",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/office_v3_7models_20261201/audit_report.json",
+      "source_audit_sha256": "dae8b7b61e011f296d84c84eed735b09218d0981c90387c1c749d8884dd477fe",
+      "source_dataset_manifest_sha256": "59c8ca2604c1e72890025ebbf504bff5e3487ffe0a2950b41cd3554ee0b637db",
+      "source_audit_checked_at": "2026-12-01T14:52:19+08:00",
+      "observed_counts_original": [
+        47,
+        64849
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "O10",
+      "runtime_task_id": "O09",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/office_v3_7models_20261201/audit_report.json",
+      "source_audit_sha256": "dae8b7b61e011f296d84c84eed735b09218d0981c90387c1c749d8884dd477fe",
+      "source_dataset_manifest_sha256": "59c8ca2604c1e72890025ebbf504bff5e3487ffe0a2950b41cd3554ee0b637db",
+      "source_audit_checked_at": "2026-12-01T14:52:19+08:00",
+      "observed_counts_original": [
+        46,
+        80454
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "R01",
+      "runtime_task_id": "R08",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/retail_v3_6models_20261202/audit_report.json",
+      "source_audit_sha256": "982f9a3b377dd9d14f051f3d20e1fcd3fc7b8539e4fe288d131efb6b8e4afda9",
+      "source_dataset_manifest_sha256": "17c55714d1eabdb86e0c6d4323649961b3aff11c64b2e2b2227e7d0c0c4e7004",
+      "source_audit_checked_at": "2026-12-02T05:20:45+08:00",
+      "observed_counts_original": [
+        50,
+        23279
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "R02",
+      "runtime_task_id": "R03",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/retail_v3_6models_20261202/audit_report.json",
+      "source_audit_sha256": "982f9a3b377dd9d14f051f3d20e1fcd3fc7b8539e4fe288d131efb6b8e4afda9",
+      "source_dataset_manifest_sha256": "17c55714d1eabdb86e0c6d4323649961b3aff11c64b2e2b2227e7d0c0c4e7004",
+      "source_audit_checked_at": "2026-12-02T05:20:45+08:00",
+      "observed_counts_original": [
+        42,
+        34850
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "R03",
+      "runtime_task_id": "R01",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/retail_v3_6models_20261202/audit_report.json",
+      "source_audit_sha256": "982f9a3b377dd9d14f051f3d20e1fcd3fc7b8539e4fe288d131efb6b8e4afda9",
+      "source_dataset_manifest_sha256": "17c55714d1eabdb86e0c6d4323649961b3aff11c64b2e2b2227e7d0c0c4e7004",
+      "source_audit_checked_at": "2026-12-02T05:20:45+08:00",
+      "observed_counts_original": [
+        47,
+        59999
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "R04",
+      "runtime_task_id": "R02",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/retail_v3_6models_20261202/audit_report.json",
+      "source_audit_sha256": "982f9a3b377dd9d14f051f3d20e1fcd3fc7b8539e4fe288d131efb6b8e4afda9",
+      "source_dataset_manifest_sha256": "17c55714d1eabdb86e0c6d4323649961b3aff11c64b2e2b2227e7d0c0c4e7004",
+      "source_audit_checked_at": "2026-12-02T05:20:45+08:00",
+      "observed_counts_original": [
+        46,
+        45721
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "R05",
+      "runtime_task_id": "R04",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/retail_v3_6models_20261202/audit_report.json",
+      "source_audit_sha256": "982f9a3b377dd9d14f051f3d20e1fcd3fc7b8539e4fe288d131efb6b8e4afda9",
+      "source_dataset_manifest_sha256": "17c55714d1eabdb86e0c6d4323649961b3aff11c64b2e2b2227e7d0c0c4e7004",
+      "source_audit_checked_at": "2026-12-02T05:20:45+08:00",
+      "observed_counts_original": [
+        48,
+        43733
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "R06",
+      "runtime_task_id": "R05",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/retail_v3_6models_20261202/audit_report.json",
+      "source_audit_sha256": "982f9a3b377dd9d14f051f3d20e1fcd3fc7b8539e4fe288d131efb6b8e4afda9",
+      "source_dataset_manifest_sha256": "17c55714d1eabdb86e0c6d4323649961b3aff11c64b2e2b2227e7d0c0c4e7004",
+      "source_audit_checked_at": "2026-12-02T05:20:45+08:00",
+      "observed_counts_original": [
+        50,
+        69228
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "R07",
+      "runtime_task_id": "R06",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/retail_v3_6models_20261202/audit_report.json",
+      "source_audit_sha256": "982f9a3b377dd9d14f051f3d20e1fcd3fc7b8539e4fe288d131efb6b8e4afda9",
+      "source_dataset_manifest_sha256": "17c55714d1eabdb86e0c6d4323649961b3aff11c64b2e2b2227e7d0c0c4e7004",
+      "source_audit_checked_at": "2026-12-02T05:20:45+08:00",
+      "observed_counts_original": [
+        45,
+        84135
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "R08",
+      "runtime_task_id": "R07",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/retail_v3_6models_20261202/audit_report.json",
+      "source_audit_sha256": "982f9a3b377dd9d14f051f3d20e1fcd3fc7b8539e4fe288d131efb6b8e4afda9",
+      "source_dataset_manifest_sha256": "17c55714d1eabdb86e0c6d4323649961b3aff11c64b2e2b2227e7d0c0c4e7004",
+      "source_audit_checked_at": "2026-12-02T05:20:45+08:00",
+      "observed_counts_original": [
+        48,
+        127816
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "R09",
+      "runtime_task_id": "R09",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/retail_v3_6models_20261202/audit_report.json",
+      "source_audit_sha256": "982f9a3b377dd9d14f051f3d20e1fcd3fc7b8539e4fe288d131efb6b8e4afda9",
+      "source_dataset_manifest_sha256": "17c55714d1eabdb86e0c6d4323649961b3aff11c64b2e2b2227e7d0c0c4e7004",
+      "source_audit_checked_at": "2026-12-02T05:20:45+08:00",
+      "observed_counts_original": [
+        47,
+        79731
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    },
+    {
+      "task_id": "R10",
+      "runtime_task_id": "R10",
+      "numbering_version": "user-reordered-20261128-v2",
+      "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+      "source_dataset_version": "Dataset.v3",
+      "source_audit": "sources/training/retail_v3_6models_20261202/audit_report.json",
+      "source_audit_sha256": "982f9a3b377dd9d14f051f3d20e1fcd3fc7b8539e4fe288d131efb6b8e4afda9",
+      "source_dataset_manifest_sha256": "17c55714d1eabdb86e0c6d4323649961b3aff11c64b2e2b2227e7d0c0c4e7004",
+      "source_audit_checked_at": "2026-12-02T05:20:45+08:00",
+      "observed_counts_original": [
+        47,
+        164865
+      ],
+      "split": "not_defined_in_this_candidate",
+      "data_payload_in_bundle": false
+    }
+  ]
+}

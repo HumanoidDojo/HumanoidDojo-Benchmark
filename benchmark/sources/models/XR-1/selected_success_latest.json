@@ -1,0 +1,8 @@
+{
+  "output": "/gaozt-test1/guoerxin/guobench/alt/XR-1/H01_H08/selected_from40000_plus1000_20261123_210156",
+  "data_root": "/gaozt-test1/guoerxin/guobench/Dataset.v1/selected",
+  "initial_checkpoint": "/gaozt-test1/guoerxin/guobench/alt/XR-1/H01_H08/train40k_batch64_20261123_031410_di-20261106194026-7mt8j/checkpoint-40000/pretrained_model",
+  "base_step": 40000,
+  "additional_steps": 1000,
+  "cumulative_steps": 41000
+}

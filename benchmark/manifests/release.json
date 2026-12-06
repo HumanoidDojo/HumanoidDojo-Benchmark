@@ -1,0 +1,90 @@
+{
+  "id": "humanoiddojo-public-candidate-20261204",
+  "status": "public_repository_candidate",
+  "publication": "github_main_explicitly_authorized_by_owner",
+  "input_document_sha256": "093b53866aa4d13c4ff36d3fb85ccfcad0b319c18664e8760f453926df720550",
+  "reference_repository": "https://github.com/Gamma-Robot/LocoManiLab",
+  "runtime_image": "python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+  "scoring_version": "phase-completion-v1-20261203",
+  "model_families": 8,
+  "model_source_directories": 9,
+  "task_count": 40,
+  "initial_state_count": 800,
+  "exports": [
+    {
+      "manifest": "provenance/evaluation-export.json",
+      "files": 4723,
+      "bytes": 36008249,
+      "excluded_entries": 177,
+      "missing_roots": []
+    },
+    {
+      "manifest": "provenance/initial-states-export.json",
+      "files": 1640,
+      "bytes": 35223709,
+      "excluded_entries": 40,
+      "missing_roots": []
+    },
+    {
+      "manifest": "provenance/model-additions.json",
+      "files": 839,
+      "bytes": 9338868,
+      "excluded_entries": 59,
+      "missing_roots": []
+    },
+    {
+      "manifest": "provenance/postdit-formal-configs.json",
+      "files": 27,
+      "bytes": 88390,
+      "excluded_entries": 22,
+      "missing_roots": []
+    },
+    {
+      "manifest": "provenance/recipe-complements.json",
+      "files": 266,
+      "bytes": 28896853,
+      "excluded_entries": 522,
+      "missing_roots": [
+        "private-provenance:sha256:3c0689cedcb43816a5cd6db233a8b4a2abbab65d27d9b3e92c1e53f6722d4ea7"
+      ]
+    },
+    {
+      "manifest": "provenance/scoring-export.json",
+      "files": 327,
+      "bytes": 39295741,
+      "excluded_entries": 3,
+      "missing_roots": []
+    },
+    {
+      "manifest": "provenance/simulation-sources.json",
+      "files": 1575,
+      "bytes": 88018612,
+      "excluded_entries": 5,
+      "missing_roots": []
+    },
+    {
+      "manifest": "provenance/training-export.json",
+      "files": 3920,
+      "bytes": 58921191,
+      "excluded_entries": 291,
+      "missing_roots": []
+    }
+  ],
+  "known_missing_assets_root": "post-DiT job has no standalone assets directory; inspect overlay/configs and dex source stats",
+  "excluded_scope": [
+    "base model weight payloads",
+    "full Dataset.v3",
+    "original venvs/site-packages",
+    "GPU runtime wheel closure",
+    "complete Isaac rendering/controller asset closure"
+  ],
+  "validation_reports": "../validation/",
+  "source_integrity": "sanitized export; original physics, initial states, scoring and recipes preserved; see public-export.json",
+  "numbering_version": "user-reordered-20261128-v2",
+  "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+  "previous_package_manifest_sha256": "c6be779155beae55c0cc0831f0eb5a29e083c87ac27482f3d37a822fc80f0a71",
+  "mapping_sha256": "bc96b3429ddd2d65b7344699998536e6eb167132107bb583eb821caf877c3aee",
+  "public_catalog": "public/tasks.json",
+  "public_display": "public/index.html",
+  "migration_scope": "public task/phase labels and boundary adapters; original source/model/physics/training payloads unchanged"
+}

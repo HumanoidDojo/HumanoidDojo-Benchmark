@@ -1,0 +1,125 @@
+{
+  "status": "upstream_notices_preserved; redistribution_decisions_pending",
+  "files": [
+    {
+      "path": "sources/simulation/retail_8/native/robosuite/LICENSE",
+      "sha256": "177978cbece0a4c454c2aaec5b3f145b39270814874c43109da9e829c39d9cba"
+    },
+    {
+      "path": "sources/evaluation/service/gripper4_runtime_20261203/xr1/LICENSE.XR-1",
+      "sha256": "abafad282966e08882d2210a7696dfd34f38a422b87d642d05b5e13ff2b4679d"
+    },
+    {
+      "path": "sources/evaluation/service/gripper4_runtime_20261203/xr1/LICENSE.encoder",
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    {
+      "path": "sources/evaluation/service/gripper4_runtime_20261203/psi/LICENSE.Psi0",
+      "sha256": "ecd08146e38bea71633224053365eb27cd999a49e77f9ced002fb16b4c921c9c"
+    },
+    {
+      "path": "sources/evaluation/service/gripper4_runtime_20261203/psi/LICENSE.encoder",
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    {
+      "path": "sources/training/gripper_fourmodel_smoke_20261202/xr1/LICENSE.XR-1",
+      "sha256": "abafad282966e08882d2210a7696dfd34f38a422b87d642d05b5e13ff2b4679d"
+    },
+    {
+      "path": "sources/training/gripper_fourmodel_smoke_20261202/xr1/LICENSE.encoder",
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    {
+      "path": "sources/training/gripper_fourmodel_smoke_20261202/psi/LICENSE.Psi0",
+      "sha256": "ecd08146e38bea71633224053365eb27cd999a49e77f9ced002fb16b4c921c9c"
+    },
+    {
+      "path": "sources/training/gripper_fourmodel_smoke_20261202/psi/LICENSE.encoder",
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    {
+      "path": "sources/training/gripper_fourmodel_smoke_20261202/psi/LICENSE.Bench2Dex",
+      "sha256": "2909c5ed75daa3258c88c626b992d95b2d1a572e87eb82c93bc6da3dc51bdef1"
+    },
+    {
+      "path": "sources/models/Isaac-GR00T/LICENSE",
+      "sha256": "93363510f62ce25ad1a47605b0b06ab335edd82f1a444531c58dd30b6e5a5a0c"
+    },
+    {
+      "path": "sources/models/FastWAM/LICENSE",
+      "sha256": "8379dddfbbb1154ad9cc57f008f1f8d4a8d26c3de99bd6b36aa4d8067888aa92"
+    },
+    {
+      "path": "sources/models/OpenWAM/vendor/OpenWAM/LICENSE",
+      "sha256": "ac4ff0270f722d840125fa9d9e53f4c916d7a54adae913820518e6d277a7b167"
+    },
+    {
+      "path": "sources/models/OpenWAM/vendor/OpenWAM/openwam/model/video_backbone/wan/license/NOTICE",
+      "sha256": "767efa46cd22375fe831ad5faf73e124748ca804b762ed2bc0f86f1c24bd5386"
+    },
+    {
+      "path": "sources/models/OpenWAM/vendor/OpenWAM/openwam/model/video_backbone/wan/license/LICENSE",
+      "sha256": "d43b96112d60d83595395649e61c6bc215f568052a979320489556c6c1262eb1"
+    },
+    {
+      "path": "sources/models/OpenWAM/.benchmark_deps/deepspeed/ninja-1.13.2.dist-info/licenses/LICENSE_Apache_20",
+      "sha256": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68"
+    },
+    {
+      "path": "sources/models/OpenWAM/.benchmark_deps/deepspeed/py_cpuinfo-9.0.0.dist-info/LICENSE",
+      "sha256": "ddbaf76396bf5c7aa45975a21eafe2e22eecb7da5aa0db7cb0e6152faafef34d"
+    },
+    {
+      "path": "sources/models/OpenWAM/.benchmark_deps/deepspeed/deepspeed-0.18.8.dist-info/licenses/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "sources/models/OpenWAM/.benchmark_deps/deepspeed/hjson-3.1.0.dist-info/LICENSE.txt",
+      "sha256": "591c51f49c6833bce1a5d53e63785a0467add6745a5a880e4d10f4e64cc44c4c"
+    },
+    {
+      "path": "sources/models/Psi0/LICENSE",
+      "sha256": "ecd08146e38bea71633224053365eb27cd999a49e77f9ced002fb16b4c921c9c"
+    },
+    {
+      "path": "sources/models/Psi0/real/LICENSE",
+      "sha256": "c9c1d218bef6fa109218245e628fc7b15b0a11c2b2baee40a91626fdf661bc55"
+    },
+    {
+      "path": "sources/models/Psi0/real/teleop/robot_control/dex_retargeting/LICENSE",
+      "sha256": "9fe9a2d1a06b91db137b5f50ee4e3914b0b8c1df523b81bdd0a9d930e1ce6106"
+    },
+    {
+      "path": "sources/models/Psi0/src/openpi/LICENSE",
+      "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1"
+    },
+    {
+      "path": "sources/models/Psi0/src/h_rdt/LICENSE",
+      "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04"
+    },
+    {
+      "path": "sources/models/starvla/source/LICENSE",
+      "sha256": "6ca01970c4e66d2d5bebd0a00b55de5b4081017e0f0c97ddb415cda28e3e8ffa"
+    },
+    {
+      "path": "sources/models/GR00T-N1.7-3B/LICENSE",
+      "sha256": "fdc54058d8b52bbb3b06c924326ff95a15687b08b15f92bc63adabc291638c89"
+    },
+    {
+      "path": "sources/models/XR-1/source/LICENSE",
+      "sha256": "abafad282966e08882d2210a7696dfd34f38a422b87d642d05b5e13ff2b4679d"
+    },
+    {
+      "path": "sources/models/pi05/external/openpi/LICENSE_GEMMA.txt",
+      "sha256": "3e2c24001f9ef57bf7ec959a3658fbb49cdad113cdf394c264da9d16f9bdd132"
+    },
+    {
+      "path": "sources/models/pi05/external/openpi/LICENSE",
+      "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1"
+    },
+    {
+      "path": "sources/models/pi05/external/lerobot/LICENSE",
+      "sha256": "0583375a0ec642ec79c447781f34322b0cfa66baff31258214d040f1f6d86d7c"
+    }
+  ]
+}

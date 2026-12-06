@@ -1,0 +1,20 @@
+[
+  {
+    "file": "antlr4_python3_runtime-4.9.3-py3-none-any.whl",
+    "sha256": "ab1a40b0432f14957dab8a694ca5f799e9d74112497202bcd53f6d0beafb13ac",
+    "bytes": 144590,
+    "matches_historical_wheel": false
+  },
+  {
+    "file": "evdev-1.6.1-cp311-cp311-linux_x86_64.whl",
+    "sha256": "4f6c2b79d89ce00fcd04f231dd29496df9c1c10e455823493847c639a77d0b94",
+    "bytes": 45649,
+    "matches_historical_wheel": false
+  },
+  {
+    "file": "lerobot-0.3.3-py3-none-any.whl",
+    "sha256": "0796dd7bdd5e7427186a28dc1cb0c798aa2a2fcf064d613e390fa1c0f65ffa6b",
+    "bytes": 597688,
+    "matches_historical_wheel": false
+  }
+]

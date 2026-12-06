@@ -1,0 +1,10 @@
+{
+  "old_source_lock_sha256": "1e0c5ab47f47922e5e6cdf682fcf8012e4d2cfab4539b616e0e138b106df848b",
+  "new_source_lock_sha256": "eca912ee2b094e6ca496712c28a2dc9039c0c093498932bc25444127618f95d9",
+  "old_files": 1067,
+  "new_files": 1044,
+  "omitted": 23,
+  "modified": 1,
+  "scope": "new public source subset, not byte-identical historical runtime",
+  "details": "portable/psi0/source-reconstruction/source-manifest.json"
+}

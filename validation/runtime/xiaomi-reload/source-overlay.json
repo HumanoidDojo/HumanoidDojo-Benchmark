@@ -1,0 +1,13 @@
+{
+  "patches": "explicit local Qwen model configuration/tokenizer",
+  "files": [
+    {
+      "path": "mibot/models/VLA/XR1.py",
+      "sha256": "e7a2e18758bedc980fe88c9e2ab18779bd29b864c94ba15e851d4079fd56c937"
+    },
+    {
+      "path": "mibot/data/collate/custom_collate.py",
+      "sha256": "fe13f5cb1e96943d718b66f4cb321fc4b7ff75cb22f2d2e2be7d1774d194fc83"
+    }
+  ]
+}

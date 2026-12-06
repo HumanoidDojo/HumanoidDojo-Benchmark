@@ -1,0 +1,70 @@
+{
+  "components": [
+    {
+      "component": "unitree_ros",
+      "repository": "https://github.com/unitreerobotics/unitree_ros",
+      "revision": "7d6075f7f58588b189b940130e3edab3c839b2df",
+      "upstream_license_url": "https://raw.githubusercontent.com/unitreerobotics/unitree_ros/7d6075f7f58588b189b940130e3edab3c839b2df/LICENSE",
+      "license_id": "BSD-3-Clause",
+      "license_sha256": "84aac59fd3246e3ddc49d1387644e8fcf43b0def4f0b9fe687f372e90446df2d",
+      "supplement_path": "third_party/robot-notices/unitree_ros/LICENSE",
+      "scope": "fixed repository license; applies only to evidenced component, not all scene assets"
+    },
+    {
+      "component": "amo",
+      "repository": "https://github.com/OpenTeleVision/AMO",
+      "revision": "34caaf943660e6f9420e35f64e86dd56fb51dd0e",
+      "upstream_license_url": "https://raw.githubusercontent.com/OpenTeleVision/AMO/34caaf943660e6f9420e35f64e86dd56fb51dd0e/LICENSE",
+      "license_id": "Apache-2.0",
+      "license_sha256": "b3d7e79e8ddb68ce86e077bf41ae6d4d2660d98d4854de6eae0c1d9110f4084b",
+      "supplement_path": "third_party/robot-notices/amo/LICENSE",
+      "scope": "fixed repository license; applies only to evidenced component, not all scene assets"
+    },
+    {
+      "component": "unitree_mujoco",
+      "repository": "https://github.com/unitreerobotics/unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_license_url": "https://raw.githubusercontent.com/unitreerobotics/unitree_mujoco/4134cb5dc7ff1ba7f484deda48b5274b58694519/LICENSE",
+      "license_id": "BSD-3-Clause",
+      "license_sha256": "a5d73fc4aca9074e3e6fe0b1a0ba763cf9514b2249b7390ed20fe8d53630bf25",
+      "supplement_path": "third_party/robot-notices/unitree_mujoco/LICENSE",
+      "scope": "fixed repository license; applies only to evidenced component, not all scene assets"
+    },
+    {
+      "component": "robosuite_models",
+      "repository": "https://github.com/ARISE-Initiative/robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_license_url": "https://raw.githubusercontent.com/ARISE-Initiative/robosuite_models/2d63a6b4319bda772420daf10594ce0de5bd793d/LICENSE",
+      "license_id": "MIT with additional upstream notice",
+      "license_sha256": "b9ea06504ab608a9dbc14fe5a512dbdea0d269518ab812b027bf2a0ac6248e09",
+      "supplement_path": "third_party/robot-notices/robosuite_models/LICENSE",
+      "scope": "fixed repository license; applies only to evidenced component, not all scene assets"
+    },
+    {
+      "component": "dextag",
+      "repository": "https://github.com/UMass-Embodied-AGI/DexTaG",
+      "revision": "b4f5fd0f443969c02c1d6cde86de09c487d163b2",
+      "upstream_license_url": "https://raw.githubusercontent.com/UMass-Embodied-AGI/DexTaG/b4f5fd0f443969c02c1d6cde86de09c487d163b2/LICENSE",
+      "license_id": "MIT",
+      "license_sha256": "c7e120676bda1f197f8091f3414763793433b937d3401ab5df731fb9b48a0851",
+      "supplement_path": "third_party/robot-notices/dextag/LICENSE",
+      "scope": "fixed repository license; applies only to evidenced component, not all scene assets"
+    },
+    {
+      "component": "wuji",
+      "repository": "https://github.com/wuji-technology/wuji-description",
+      "revision": "ffeb47f18545e135abba4386ff745c940cb8ce28",
+      "upstream_license_url": "https://raw.githubusercontent.com/wuji-technology/wuji-description/ffeb47f18545e135abba4386ff745c940cb8ce28/LICENSE",
+      "license_id": "MIT",
+      "license_sha256": "38b27e3155e0c1c8d6f3e909e7a00359a302085dfd9ae963b52a91cbbe25afa3",
+      "supplement_path": "third_party/robot-notices/wuji/LICENSE",
+      "scope": "fixed repository license; applies only to evidenced component, not all scene assets"
+    }
+  ],
+  "apache_fulltext": {
+    "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "bytes": 11358
+  },
+  "all_asset_licenses_cleared": false
+}

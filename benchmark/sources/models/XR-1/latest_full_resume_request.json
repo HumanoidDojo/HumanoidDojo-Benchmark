@@ -1,0 +1,8 @@
+{
+  "output_dir": "/gaozt-test1/guoerxin/guobench/alt/XR-1/H01_H08/train80k_from40000_batch64_20261123_233610_di-20261106194026-7mt8j",
+  "job_dir": "/gaozt-test1/guoerxin/guobench/jobs/XR-1/train80k_from40000_batch64_20261123_233610_di-20261106194026-7mt8j",
+  "source_checkpoint": "/gaozt-test1/guoerxin/guobench/alt/XR-1/H01_H08/train40k_batch64_20261123_031410_di-20261106194026-7mt8j/checkpoint-40000",
+  "target_steps": 80000,
+  "dataset": "h01-h08",
+  "launcher": "/gaozt-test1/guoerxin/guobench/models/XR-1/train_h01_h08_80k.sh"
+}

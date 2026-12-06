@@ -1,0 +1,15 @@
+[
+  {
+    "name": "lerobot source",
+    "url": "https://codeload.github.com/songlin/lerobot/tar.gz/09929d8057b044b53aecaf5c6d7eb71f99e8beb9",
+    "sha256": "5e86d8090e079ca1290ed33c742e7e4777270ed0d6b8f30efe6aa365b2b98e51",
+    "commit": "09929d8057b044b53aecaf5c6d7eb71f99e8beb9"
+  },
+  {
+    "name": "flash-attn wheel",
+    "file": "flash_attn-2.7.4.post1+cu12torch2.7cxx11abiTRUE-cp311-cp311-linux_x86_64.whl",
+    "url": "https://github.com/Dao-AILab/flash-attention/releases/download/v2.7.4.post1/flash_attn-2.7.4.post1+cu12torch2.7cxx11abiTRUE-cp311-cp311-linux_x86_64.whl",
+    "bytes": 414500830,
+    "sha256": "22013b8c74a63fc70e69be1e10ff02e4ad8fec84a43600bdca67b434ed417113"
+  }
+]

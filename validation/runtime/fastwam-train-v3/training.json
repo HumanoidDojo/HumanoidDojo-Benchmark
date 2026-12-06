@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "optimizer_updates": 1,
+  "parameter_max_delta": 0.0001220703125,
+  "probe": "head.bias",
+  "steps": [
+    {
+      "train/loss": 1.7822723388671875,
+      "train/grad_norm": 6.865305423736572,
+      "train/lr": 1.0000000000000002e-06,
+      "performance/steps_per_sec": 0.43157556201538577,
+      "performance/samples_per_sec": 2.1578778100769287,
+      "train/loss_video": 0.6062450408935547,
+      "train/loss_action": 1.1760274171829224
+    }
+  ],
+  "world_size": 5,
+  "checkpoint": "checkpoints/weights/step_000001.pt",
+  "elapsed_seconds": 288.2032105922699,
+  "formal_baseline": false
+}

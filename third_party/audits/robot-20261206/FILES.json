@@ -1,0 +1,80 @@
+{
+  "self_excluded": true,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 3925,
+      "sha256": "35d726cd32aef56629789ac8427a8f409835052c0e1d0ee8353f3f6723d3a55d"
+    },
+    {
+      "path": "docs/robot-modifications/wuji-left.diff",
+      "bytes": 17922,
+      "sha256": "6dff6a4c5ae5e6a3c78df077f95409fa870a7cbeae12cc44f15bc2d18b22541f"
+    },
+    {
+      "path": "docs/robot-modifications/wuji-right.diff",
+      "bytes": 18059,
+      "sha256": "be90ec140b82847c1a69fcf06223ca8415aab8e4a386e8767a1320ad5c1390fe"
+    },
+    {
+      "path": "resources/amo-recorded-modifications.json",
+      "bytes": 431,
+      "sha256": "ca49c0b4055273aa69ae6f91787e0bbe5f75de42821cc78024c031719c94cbd6"
+    },
+    {
+      "path": "resources/robot-file-bindings.json",
+      "bytes": 99739,
+      "sha256": "920a0a92a262b6c1e733c0fc3bb4ac3063045d9509ecf02e7a73b54e6ae0b280"
+    },
+    {
+      "path": "resources/robot-license-sources.json",
+      "bytes": 3996,
+      "sha256": "6aeb1c316aa44ada345b6539e02b494041aaa5b672c89b820619ddb8c84b5390"
+    },
+    {
+      "path": "resources/wuji-modifications.json",
+      "bytes": 50053,
+      "sha256": "c757e76976b4f91d6fdf06c9f5f4a65e56eec8d3e398883241e0ea39f2abd123"
+    },
+    {
+      "path": "third_party/robot-notices/Apache-2.0.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "third_party/robot-notices/amo/LICENSE",
+      "bytes": 598,
+      "sha256": "b3d7e79e8ddb68ce86e077bf41ae6d4d2660d98d4854de6eae0c1d9110f4084b"
+    },
+    {
+      "path": "third_party/robot-notices/dextag/LICENSE",
+      "bytes": 1087,
+      "sha256": "c7e120676bda1f197f8091f3414763793433b937d3401ab5df731fb9b48a0851"
+    },
+    {
+      "path": "third_party/robot-notices/robosuite_models/LICENSE",
+      "bytes": 1436,
+      "sha256": "b9ea06504ab608a9dbc14fe5a512dbdea0d269518ab812b027bf2a0ac6248e09"
+    },
+    {
+      "path": "third_party/robot-notices/unitree_mujoco/LICENSE",
+      "bytes": 1559,
+      "sha256": "a5d73fc4aca9074e3e6fe0b1a0ba763cf9514b2249b7390ed20fe8d53630bf25"
+    },
+    {
+      "path": "third_party/robot-notices/unitree_ros/LICENSE",
+      "bytes": 1558,
+      "sha256": "84aac59fd3246e3ddc49d1387644e8fcf43b0def4f0b9fe687f372e90446df2d"
+    },
+    {
+      "path": "third_party/robot-notices/wuji/LICENSE",
+      "bytes": 1072,
+      "sha256": "38b27e3155e0c1c8d6f3e909e7a00359a302085dfd9ae963b52a91cbbe25afa3"
+    },
+    {
+      "path": "validation/robot-license-supplement.json",
+      "bytes": 1216,
+      "sha256": "52a5f4574be1010bc2f013c0b59b072924cd3e8b5cbff86ddadca14b14b7d804"
+    }
+  ]
+}

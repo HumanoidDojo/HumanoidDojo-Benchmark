@@ -1,0 +1,151 @@
+{
+  "job_dir": "/gaozt-test1/guoerxin/guobench/jobs/XR-1/apartment_resume_to80000_20261124_155626_di-20261106194026-7mt8j",
+  "request_file": "/gaozt-test1/guoerxin/guobench/jobs/XR-1/apartment_resume_to80000_20261124_155626_di-20261106194026-7mt8j/request.json",
+  "controller_pid": 3534304,
+  "status": "running",
+  "ready": true,
+  "created_at": "2026-11-24T15:58:23+08:00",
+  "handoff_step": 50000,
+  "groups": [
+    {
+      "name": "H01_H08",
+      "dataset": "h01-h08",
+      "initial_step": 50000,
+      "steps": 80000,
+      "gpus": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "master_port": 29671,
+      "effective_batch_size": 64,
+      "per_gpu_batch_size": 16,
+      "source_checkpoint": "/gaozt-test1/guoerxin/guobench/alt/XR-1/H01_H08/train80k_from40000_batch64_20261123_233610_di-20261106194026-7mt8j/checkpoint-50000",
+      "resume_checkpoint": "/gaozt-test1/guoerxin/guobench/alt/XR-1/H01_H08/resharded4_from50000_20261124_001806/checkpoint-50000",
+      "output_dir": "/gaozt-test1/guoerxin/guobench/alt/XR-1/H01_H08/train80k_resume50000_full_batch64_4gpu_20261124_155626_di-20261106194026-7mt8j",
+      "launcher_pid": 3534318,
+      "command": [
+        "bash",
+        "/gaozt-test1/guoerxin/guobench/models/XR-1/train_h01.sh",
+        "--dataset",
+        "h01-h08",
+        "--gpus",
+        "0,1,2,3",
+        "--master-port",
+        "29671",
+        "--global-batch-size",
+        "64",
+        "--per-gpu-batch-size",
+        "16",
+        "--steps",
+        "80000",
+        "--resume-from-checkpoint",
+        "/gaozt-test1/guoerxin/guobench/alt/XR-1/H01_H08/resharded4_from50000_20261124_001806/checkpoint-50000",
+        "--output-dir",
+        "/gaozt-test1/guoerxin/guobench/alt/XR-1/H01_H08/train80k_resume50000_full_batch64_4gpu_20261124_155626_di-20261106194026-7mt8j"
+      ],
+      "launcher_log": "/gaozt-test1/guoerxin/guobench/jobs/XR-1/apartment_resume_to80000_20261124_155626_di-20261106194026-7mt8j/H01_H08.launcher.log"
+    },
+    {
+      "name": "H09_H10",
+      "dataset": "h09-h10",
+      "initial_step": 70000,
+      "steps": 80000,
+      "gpus": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "master_port": 29672,
+      "effective_batch_size": 64,
+      "per_gpu_batch_size": 8,
+      "source_checkpoint": "/gaozt-test1/guoerxin/guobench/alt/XR-1/H09_H10/train80k_resume40000_full_batch64_4gpu_20261124_155626_di-20261106194026-7mt8j/checkpoint-70000",
+      "resume_checkpoint": "/gaozt-test1/guoerxin/guobench/alt/XR-1/H09_H10/resharded8_support_2026-11-24_171740/checkpoint-70000",
+      "output_dir": "/gaozt-test1/guoerxin/guobench/alt/XR-1/H09_H10/train80k_8gpu_support_from70000_batch64_2026-11-24_171740",
+      "launcher_pid": 3538731,
+      "command": [
+        "bash",
+        "/gaozt-test1/guoerxin/guobench/models/XR-1/train_h01.sh",
+        "--dataset",
+        "h09-h10",
+        "--gpus",
+        "0,1,2,3,4,5,6,7",
+        "--master-port",
+        "29672",
+        "--global-batch-size",
+        "64",
+        "--per-gpu-batch-size",
+        "8",
+        "--steps",
+        "80000",
+        "--resume-from-checkpoint",
+        "/gaozt-test1/guoerxin/guobench/alt/XR-1/H09_H10/resharded8_support_2026-11-24_171740/checkpoint-70000",
+        "--output-dir",
+        "/gaozt-test1/guoerxin/guobench/alt/XR-1/H09_H10/train80k_8gpu_support_from70000_batch64_2026-11-24_171740"
+      ],
+      "launcher_log": "/gaozt-test1/guoerxin/guobench/jobs/XR-1/apartment_resume_to80000_20261124_155626_di-20261106194026-7mt8j/H09_H10.eight_gpu.launcher.log",
+      "previous_stages": [
+        {
+          "name": "H09_H10",
+          "dataset": "h09-h10",
+          "initial_step": 40000,
+          "steps": 80000,
+          "gpus": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "master_port": 29672,
+          "effective_batch_size": 64,
+          "per_gpu_batch_size": 16,
+          "source_checkpoint": "/gaozt-test1/guoerxin/guobench/alt/XR-1/H09_H10/train40k_batch64_20261123_051329_di-20261106194026-7mt8j/checkpoint-40000",
+          "resume_checkpoint": "/gaozt-test1/guoerxin/guobench/alt/XR-1/H09_H10/resharded4_from40000_20261124_001806/checkpoint-40000",
+          "output_dir": "/gaozt-test1/guoerxin/guobench/alt/XR-1/H09_H10/train80k_resume40000_full_batch64_4gpu_20261124_155626_di-20261106194026-7mt8j",
+          "launcher_pid": 3534314,
+          "command": [
+            "bash",
+            "/gaozt-test1/guoerxin/guobench/models/XR-1/train_h01.sh",
+            "--dataset",
+            "h09-h10",
+            "--gpus",
+            "4,5,6,7",
+            "--master-port",
+            "29672",
+            "--global-batch-size",
+            "64",
+            "--per-gpu-batch-size",
+            "16",
+            "--steps",
+            "80000",
+            "--resume-from-checkpoint",
+            "/gaozt-test1/guoerxin/guobench/alt/XR-1/H09_H10/resharded4_from40000_20261124_001806/checkpoint-40000",
+            "--output-dir",
+            "/gaozt-test1/guoerxin/guobench/alt/XR-1/H09_H10/train80k_resume40000_full_batch64_4gpu_20261124_155626_di-20261106194026-7mt8j"
+          ],
+          "launcher_log": "/gaozt-test1/guoerxin/guobench/jobs/XR-1/apartment_resume_to80000_20261124_155626_di-20261106194026-7mt8j/H09_H10.launcher.log",
+          "previous_stages": []
+        }
+      ]
+    }
+  ],
+  "watch_command": "bash /gaozt-test1/guoerxin/guobench/models/XR-1/train_split_h01_h10.sh --watch",
+  "watch_terminal_session": "90126",
+  "startup_validation": "/gaozt-test1/guoerxin/guobench/jobs/XR-1/apartment_resume_to80000_20261124_155626_di-20261106194026-7mt8j/startup_and_speed_validation.json",
+  "gpu_support": {
+    "request_file": "/gaozt-test1/guoerxin/guobench/jobs/XR-1/apartment_resume_to80000_20261124_155626_di-20261106194026-7mt8j/gpu_support_request.json",
+    "controller": {
+      "pid": 3536032,
+      "start_ticks": 172291458,
+      "pgid": 3536032,
+      "state": "R"
+    },
+    "status": "scheduled"
+  }
+}

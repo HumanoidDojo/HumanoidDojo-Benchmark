@@ -1,0 +1,152 @@
+[
+  {
+    "model": "Psi0",
+    "url": "https://huggingface.co/USC-PSI-Lab/psi-model",
+    "subpath": "psi0/postpre.sonic1.0.unifolm.2609092156.40k",
+    "revision": null,
+    "evidence": "sources/models/Psi0/README.md",
+    "downloaded_in_this_bundle": false
+  },
+  {
+    "model": "XR-1",
+    "url": "https://modelscope.cn/models/X-Humanoid/XR-1-Stage2",
+    "evidence": "sources/models/XR-1/download_manifest.json",
+    "files": [
+      {
+        "CommitMessage": "Upload to X-Humanoid/XR-1-Stage2 on ModelScope hub (batch 1/1)",
+        "CommittedDate": 1766544294,
+        "CommitterName": "bambooCV",
+        "InCheck": false,
+        "IsLFS": false,
+        "Mode": "33188",
+        "Name": ".gitattributes",
+        "Path": ".gitattributes",
+        "Revision": "59bdcb709820fe0ae0b5538391a9327a710fea5c",
+        "Sha256": "443fb2103bfe0e71ff8121f1ab97b139a48be4122ea048c0ca36030f95fcf82d",
+        "Size": 2082,
+        "Type": "blob"
+      },
+      {
+        "CommitMessage": "Update README.md",
+        "CommittedDate": 1769955441,
+        "CommitterName": "jydong01",
+        "InCheck": false,
+        "IsLFS": false,
+        "Mode": "33188",
+        "Name": "README.md",
+        "Path": "README.md",
+        "Revision": "7ba0049bb3ef2ab6564eeef25da9ac7154685687",
+        "Sha256": "99011b9eed639dda19ca878602e395fc124608b2d3b591e795d612fc2577d1b1",
+        "Size": 2646,
+        "Type": "blob"
+      },
+      {
+        "CommitMessage": "Upload to X-Humanoid/XR-1-Stage2 on ModelScope hub (batch 1/1)",
+        "CommittedDate": 1766544294,
+        "CommitterName": "bambooCV",
+        "InCheck": false,
+        "IsLFS": false,
+        "Mode": "33188",
+        "Name": "config.json",
+        "Path": "config.json",
+        "Revision": "59bdcb709820fe0ae0b5538391a9327a710fea5c",
+        "Sha256": "115ebe7505cf80c1a1a31687a5bad49ced2683756574dbaaad4e7fa3ec3097b0",
+        "Size": 4290,
+        "Type": "blob"
+      },
+      {
+        "CommitMessage": "Upload to X-Humanoid/XR-1-Stage2 on ModelScope hub (batch 1/1)",
+        "CommittedDate": 1766544294,
+        "CommitterName": "bambooCV",
+        "InCheck": false,
+        "IsLFS": true,
+        "Mode": "33188",
+        "Name": "model.safetensors",
+        "Path": "model.safetensors",
+        "Revision": "59bdcb709820fe0ae0b5538391a9327a710fea5c",
+        "Sha256": "9ad846e3601d2449bfd9038e88a779c3b9e72947f69e956e761c74f58a3c95ce",
+        "Size": 16423335872,
+        "Type": "blob"
+      },
+      {
+        "CommitMessage": "Upload to X-Humanoid/XR-1-Stage2 on ModelScope hub (batch 1/1)",
+        "CommittedDate": 1766544294,
+        "CommitterName": "bambooCV",
+        "InCheck": false,
+        "IsLFS": false,
+        "Mode": "33188",
+        "Name": "train_config.json",
+        "Path": "train_config.json",
+        "Revision": "59bdcb709820fe0ae0b5538391a9327a710fea5c",
+        "Sha256": "60ee8060312875d2b0e11ebf5b809aae6808ed58f85a0a591ed511478160a002",
+        "Size": 8225,
+        "Type": "blob"
+      }
+    ],
+    "downloaded_in_this_bundle": false
+  },
+  {
+    "model": "pi05",
+    "url": "gs://openpi-assets/checkpoints/pi05_base/params",
+    "revision": null,
+    "evidence": "sources/models/pi05/external/openpi/README.md",
+    "downloaded_in_this_bundle": false
+  },
+  {
+    "model": "GR00T",
+    "url": "https://huggingface.co/nvidia/GR00T-N1.7-3B",
+    "evidence": "sources/models/GR00T-N1.7-3B/download_manifest.json",
+    "repo_id": "nvidia/GR00T-N1.7-3B",
+    "revision": "2fc962b973bccdd5d8ce4f67cc63b264d6886495",
+    "files": [
+      {
+        "name": "model-00001-of-00002.safetensors",
+        "size": 4990519232,
+        "sha256": "8a1a1d8a33c99103c7c80c136073c5bb8bfe9ca8f7a970c93c033ea89742906d"
+      },
+      {
+        "name": "model-00002-of-00002.safetensors",
+        "size": 1919980184,
+        "sha256": "c3f61940deb2007ba1ad7743013b57f0f8462356151db9655175d7aca2d40661"
+      }
+    ],
+    "downloaded_in_this_bundle": false
+  },
+  {
+    "model": "FastWAM",
+    "url": "https://huggingface.co/yuanty/fastwam",
+    "subpath": "ActionDiT_linear_interp_Wan22_alphascale_1024hdim.pt",
+    "foundation": "Wan2.2-TI2V-5B",
+    "revision": null,
+    "evidence": "sources/models/FastWAM/README.md",
+    "downloaded_in_this_bundle": false
+  },
+  {
+    "model": "Xiaomi-Robotics-1",
+    "url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-1-5B",
+    "evidence": "evidence/xiaomi-installation/weights.json",
+    "model_id": "XiaomiRobotics/Xiaomi-Robotics-1-5B",
+    "upstream_revision": "ee21d524b5c52ac961d941e1bc7d6d92836c3d5e",
+    "official_sha256": "94d55a79122050a654b379664b644e874ff90d64ccd30a6a633f816555bcecf7",
+    "widened_sha256": "94374422631f36c1fa6167d6f3733a6bdd46072d85e25d31f3338e7eb6783982",
+    "tensors": 1135,
+    "original_dim": 60,
+    "adapter_dim": 80,
+    "downloaded_in_this_bundle": false
+  },
+  {
+    "model": "StarVLA",
+    "url": null,
+    "revision": null,
+    "status": "upstream_weight_identity_unresolved",
+    "evidence": "sources/models/starvla/provenance.json",
+    "downloaded_in_this_bundle": false
+  },
+  {
+    "model": "OpenWAM",
+    "url": "https://huggingface.co/OpenWAM/OpenWAM-Alpha-Pretrain-Foundation-Model",
+    "revision": "52df4e66c82c5c8b480adcc8d01f4db7415dfb56",
+    "evidence": "sources/models/OpenWAM/README.md",
+    "downloaded_in_this_bundle": false
+  }
+]

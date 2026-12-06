@@ -1,0 +1,1442 @@
+[
+  {
+    "path": "benchmark/sources/models/pi05/compute_sonic_norms.py",
+    "bytes": 5470,
+    "sha256": "d3804234e27acac02b0f215907dd20000419f5fca09a083ec5e3c859aefb90be"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/env.local.yaml",
+    "bytes": 262,
+    "sha256": "4ff9ef50d6a6c5ffd39f886f0d157c29fe42e9aee95b6dc6e487d17d9dc0197a"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/.github/ISSUE_TEMPLATE/bug-report.yml",
+    "bytes": 2695,
+    "sha256": "a3129f37efbbec702e4c43a3314a587e320751afe56f7bd081681a4d771114d9"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/.github/PULL_REQUEST_TEMPLATE.md",
+    "bytes": 1300,
+    "sha256": "510cd18571b8dc9b774f3ce324c519a786371368bfc51e789157ffff1e0a0eb1"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/.github/workflows/build-docker-images.yml",
+    "bytes": 3605,
+    "sha256": "490620440d02bc59731a1e40aeb38e9251abd31842deaa67765a95c3b480a917"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/.github/workflows/build_documentation.yml",
+    "bytes": 559,
+    "sha256": "a4ff48326fc34251ba8d66740e5360fff9062f9554959532e43381f8a6148929"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/.github/workflows/build_pr_documentation.yml",
+    "bytes": 559,
+    "sha256": "48f5c570fbc0ac33f1c0f93919f88c3b5d5e2c789910fcab6ec477f1a4b6a818"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/.github/workflows/nightly-tests.yml",
+    "bytes": 2629,
+    "sha256": "ac477c6ee8bd262c8ab9156d224ca192083a50a9d1714f8a841cfbcec8db0aee"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/.github/workflows/quality.yml",
+    "bytes": 1971,
+    "sha256": "7ec43fcb22102ac289df9428a3cac272b9dbc25dad75ad04dd7584d8819052e4"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/.github/workflows/test-docker-build.yml",
+    "bytes": 2487,
+    "sha256": "123e11ec8a5f6160e2f5461ee28dfa1454eb2bdb936fe94028df08eb46873f6a"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/.github/workflows/test.yml",
+    "bytes": 4162,
+    "sha256": "a271abb3ae1f2050230824d3571fe163f48736b8ffb7a19d328218ef6e896034"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/.github/workflows/trufflehog.yml",
+    "bytes": 969,
+    "sha256": "b2b85dd7bcdc5ee5abba4623cc095bb53e8c980f4199188c529c780213ec2cac"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/.github/workflows/upload_pr_documentation.yml",
+    "bytes": 551,
+    "sha256": "e63574740f126d1ad1ff1c0f42def962e13bbe781c1e6e7e9851d4d0224ea72a"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/.pre-commit-config.yaml",
+    "bytes": 1949,
+    "sha256": "ddaf8195fb8a45dc501f5cd09b49664b635c8db32159c7e7fa02b1b14a34630b"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/CODE_OF_CONDUCT.md",
+    "bytes": 5522,
+    "sha256": "dcb0ce2969a16955e7c31cd3a8e456b85e1d851158c6f6c0596f98da16d213f0"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/CONTRIBUTING.md",
+    "bytes": 11527,
+    "sha256": "e3e32a2dd086afa8259579fca7664b278ca7f2a8e847da927d0a7da2c5777555"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/LICENSE",
+    "bytes": 27627,
+    "sha256": "0583375a0ec642ec79c447781f34322b0cfa66baff31258214d040f1f6d86d7c"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/Makefile",
+    "bytes": 4100,
+    "sha256": "e17e3fee5878d9e33437a4dd5e2d2268d59a4b3819e54d6f6336abfc6b9bb136"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/README.md",
+    "bytes": 23736,
+    "sha256": "04cb0f18066c8d591b81b88a8bc403c76f0493473a2eb5952aa822b37e1de4c5"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/benchmarks/video/README.md",
+    "bytes": 16515,
+    "sha256": "9ead629b35664bbfff6e3e5d30e925ed3c7d974061961aad1f6ff5dcd5292e26"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/benchmarks/video/capture_camera_feed.py",
+    "bytes": 3176,
+    "sha256": "be48e4f690703f68d6be90585d7940649d40c039c184ca15582e1b467e2e3359"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/benchmarks/video/run_video_benchmark.py",
+    "bytes": 17328,
+    "sha256": "984bda3a043a61332860a06f1a8d1fc9f6cd4b89ddf5c7c192ee1a4f16df12ca"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/docker/lerobot-cpu/Dockerfile",
+    "bytes": 1048,
+    "sha256": "9d8a55169720ff45f48ccfa2042dd02722201680163d45200ddfc09f75274aab"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/docker/lerobot-gpu/Dockerfile",
+    "bytes": 953,
+    "sha256": "c751b28d586b7d814c1f8aa4c6fd44378e092a5ebeb5f016d1f42cee9e5b5358"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/docker/lerobot-gpu-dev/Dockerfile",
+    "bytes": 2443,
+    "sha256": "175e17e61edf4df9d4fff7ea7887fdcfdc31380f99246698adc8fb404eee31af"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/docs/README.md",
+    "bytes": 5502,
+    "sha256": "0a5e536e1b304feec5c54d41f54bc5260ca26398ceaea92f8c838852bc6326d7"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/docs/source/_toctree.yml",
+    "bytes": 297,
+    "sha256": "016c5fea48cf73c3f2aa2e220e97fc322729d5fef9d79228d14c7541de64f09f"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/examples/10_use_so100.md",
+    "bytes": 27060,
+    "sha256": "2e1e81bf195661bec4da8d31bfd3a1bbb3b6eb47bd1d667508e8c383dec5ae4f"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/examples/11_use_lekiwi.md",
+    "bytes": 27287,
+    "sha256": "ca81a7529f2ccfdeba6b96ea315774f78b5c41cb95f9b0a3351a4e979cc5240a"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/examples/11_use_moss.md",
+    "bytes": 17218,
+    "sha256": "b117662b563041408c65e5889d25cf7f3228547e2c3751dee932d64049c3cb01"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/examples/12_use_so101.md",
+    "bytes": 36597,
+    "sha256": "ba0eb90aeb147612171a2dce69435bdabfac746a9130bd8535b2106273805c80"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/examples/1_load_lerobot_dataset.py",
+    "bytes": 6513,
+    "sha256": "36d7a1ab121f556088d9467c53e228eff138e9623d691e54d357b186af055ac4"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/examples/2_evaluate_pretrained_policy.py",
+    "bytes": 4736,
+    "sha256": "193b18d57bee7abdea72777f851dffcb4bdefbf490868b88ed9034d996d0b0d6"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/examples/3_train_policy.py",
+    "bytes": 5161,
+    "sha256": "7792ce6f15fac27f33087235bd3aaa96b85f6d18b56908e75a02659f20dc9f4f"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/examples/4_train_policy_with_script.md",
+    "bytes": 15886,
+    "sha256": "2e2e0f3c9b287c5a4150679ddb15fed070853b6eb2bf5de3d8a303aefddad794"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/examples/7_get_started_with_real_robot.md",
+    "bytes": 53198,
+    "sha256": "1eb6e1a6f66ee6f6b965982944eedb8ae796e14a17e7277d9e2d4e73f0282e33"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/examples/8_use_stretch.md",
+    "bytes": 6577,
+    "sha256": "41b7e6113b97c009ce429ef73ff4e8043d8f3aceb4e15066937d82526030a08a"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/examples/9_use_aloha.md",
+    "bytes": 8646,
+    "sha256": "dcf6b0917aeaf69023dc6cd9ba36f4fd7b197d0b7cd2de9a2bfe192219790725"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/examples/advanced/1_add_image_transforms.py",
+    "bytes": 2626,
+    "sha256": "3921303d6465d457a3200505471646a9676c4d83a6d53e4aa859bbebd0044131"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/examples/advanced/2_calculate_validation_loss.py",
+    "bytes": 4358,
+    "sha256": "246c94f34aad19151cadbdd24f30f0da2c7fc0b6f363347bc8850643db982025"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/__init__.py",
+    "bytes": 7577,
+    "sha256": "9746c22f7a9cdcf885408cbf8c8e94cafa9b80ed1d5a0d9d9538710cf3139b21"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/__version__.py",
+    "bytes": 834,
+    "sha256": "beb2aa5d785c7e7ccbcb910ec4688e2868423458e2a1aac7fd76c1e1a182a470"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/constants.py",
+    "bytes": 1625,
+    "sha256": "e76383969fa50b9b4b0deeafef11a049bcdcbbbc744ac1de32522b3f81c1b3a9"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/envs/__init__.py",
+    "bytes": 686,
+    "sha256": "4109273a32977e5edd453b67dfd40b5feaafdc452d60347bff7fdf3edae0a983"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/envs/configs.py",
+    "bytes": 5237,
+    "sha256": "c6f67dc5fb17b41e09ab14e899363d270170f2033130d128d9e127447403ba25"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/envs/factory.py",
+    "bytes": 2459,
+    "sha256": "fdec0adfc28e13b19e61a365645bb17b33e4271ef02558de87d07a883862ccf6"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/envs/utils.py",
+    "bytes": 5385,
+    "sha256": "033eec2ec5114065f3826cdfa0f7e86a04ca32e61a5ea9765da82fd4fa7aaa63"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/optim/__init__.py",
+    "bytes": 671,
+    "sha256": "4f485904e4eca422d708f5507810d51ae99a614dd41aac98127ed6019b9b3cc5"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/optim/factory.py",
+    "bytes": 1659,
+    "sha256": "02bd16a99e9daf896b4a0ef2857852ffdd6729099c253475558708ad9c5e448c"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/optim/optimizers.py",
+    "bytes": 3700,
+    "sha256": "a0f4aa72b3f455bf23e22f50f60c14d15908cf1937a264a0dc28f3e38ea0cc21"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/optim/schedulers.py",
+    "bytes": 4490,
+    "sha256": "8fb1d655106e00dda643a3e75798715a3e3a0d89c5682dfd9a277bc26400173e"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/policies/__init__.py",
+    "bytes": 942,
+    "sha256": "fb4a673dfe6fce2bea2ffbe902d1e7500a37e442026ddeea01ca40d949ee96ce"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/policies/act/configuration_act.py",
+    "bytes": 9558,
+    "sha256": "14b9059881f0b79d595147fc8596bc4ace21d028f1a933beab72bfe4bffb594d"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/policies/act/modeling_act.py",
+    "bytes": 35947,
+    "sha256": "b0464e05914c3fc4cff8ac89d4ae1d5e84c8355c968bf63062d1fc42f1320241"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/policies/diffusion/configuration_diffusion.py",
+    "bytes": 12326,
+    "sha256": "3de30b72c0539269a854518b780101908675e370f12f20fefe80e0fb021221da"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/policies/diffusion/modeling_diffusion.py",
+    "bytes": 33294,
+    "sha256": "badee75c1a1597e5664756c1e9dbbfe7b5599ac98b656a2fd14b42a36178f87a"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/policies/factory.py",
+    "bytes": 6788,
+    "sha256": "335585213af9269aa095b922dda0aad69ae263649ce570bbe599faf4f2dacb11"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/policies/normalize.py",
+    "bytes": 12578,
+    "sha256": "b266de275633ae8b636b59cb563b55b36a50d48ad8637e686a82fed72cffed56"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/policies/pi0/configuration_pi0.py",
+    "bytes": 5141,
+    "sha256": "ee04b129b452faffb2262d485e6754ab61f5fb93303e818ee082f0b52bb72b97"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/policies/pi0/conversion_scripts/benchmark.py",
+    "bytes": 2502,
+    "sha256": "c6d22a0a0213cfb085552b841518bad98cdfbc90fb5408869eac2a613a465681"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/policies/pi0/conversion_scripts/compare_with_jax.py",
+    "bytes": 4576,
+    "sha256": "6ccc1def64bd18de0454b97640cec7be582cfb6e1031589a41434101a13508e8"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/policies/pi0/conversion_scripts/conversion_utils.py",
+    "bytes": 2660,
+    "sha256": "5ae68dcea45c8542a986d1e4ce81ea59c089e5ad30f63c173c1016b19a8050ff"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/policies/pi0/conversion_scripts/convert_pi0_to_hf_lerobot.py",
+    "bytes": 21824,
+    "sha256": "c08f9e966cd7bda39be681a34262517dc49a4198b619a44702b0e0456d9fea3c"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/policies/pi0/flex_attention.py",
+    "bytes": 4807,
+    "sha256": "879be3dd236ff12734668f6abf01fed6c0a68dfa08c8b2b78cafdb45f8725de8"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/policies/pi0/modeling_pi0.py",
+    "bytes": 28551,
+    "sha256": "eb46b08bc3fee78a15cc6218d78cc187e25d60d247b2e433c630377a85378d3e"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/policies/pi0/paligemma_with_expert.py",
+    "bytes": 16937,
+    "sha256": "1aba460337aacf005fd1da9396a320febb22491b383e3ad76f3636f1f33ce8ae"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/policies/pi0fast/configuration_pi0fast.py",
+    "bytes": 4516,
+    "sha256": "5e30a88314fae75b303814092cd1d51148593e4f45f74b3805d2a2ef39448341"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/policies/pi0fast/modeling_pi0fast.py",
+    "bytes": 40204,
+    "sha256": "eee56837bf171e90b24cc881657027779ac92cb7114a39f5eb31a1a78cadd28c"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/policies/pretrained.py",
+    "bytes": 7940,
+    "sha256": "f39d72b37c12c7d206e73b2983c740663b5ef0ba51c7628248f26fb57f9cda45"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/policies/tdmpc/configuration_tdmpc.py",
+    "bytes": 11884,
+    "sha256": "93d0842b0525122113bf09d72b4a6a58e56a1fcad88a637f6ef4abd70be439b2"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/policies/tdmpc/modeling_tdmpc.py",
+    "bytes": 38120,
+    "sha256": "b4fdbbf7a77af837ee4dc8ac8881fd7cc195bde68354df8b431cdd58756bdd77"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/policies/utils.py",
+    "bytes": 2354,
+    "sha256": "8c917a23d6b19c43de623b47e6d080b00e7d86b683661e95ca240e9e7df53e95"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/policies/vqbet/configuration_vqbet.py",
+    "bytes": 9932,
+    "sha256": "1bc458d457d3a4de491ecfa156333fad651bd331a242bbfb2d8503b639cc8575"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/policies/vqbet/modeling_vqbet.py",
+    "bytes": 45498,
+    "sha256": "4cc82a91c34342343922b19a20b777d5afeb79c29c7b497a5a4e674601d8916a"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/policies/vqbet/vqbet_utils.py",
+    "bytes": 54106,
+    "sha256": "c240c24a79a64a0cb4d6abb7299755a59dd08b136fc8c15590c219c46b308ec1"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/robot_devices/cameras/configs.py",
+    "bytes": 3933,
+    "sha256": "082b3c37671abe297c99d543e4cf55bf5afcf60a89ddc4c556ca399d526131e2"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/robot_devices/cameras/intelrealsense.py",
+    "bytes": 20336,
+    "sha256": "7e8ad387721b45b20f65fd1580beb0f7c83552923d4269bcef0078b72cbcd4b4"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/robot_devices/cameras/opencv.py",
+    "bytes": 19890,
+    "sha256": "fe5c3c55e53ae4659210a59a6cf441259f302b87bb2ae9809cc4d3fac05daf84"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/robot_devices/cameras/utils.py",
+    "bytes": 2203,
+    "sha256": "960531ca13073268f2f52806aa54837cc5d4bcbc4f4a86ae89f8b9d12de6a78e"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/robot_devices/control_configs.py",
+    "bytes": 5429,
+    "sha256": "b6091e8d1d9c407beec1fc59407e88e657bcca8b6f4df703bab4a5126e8ad7c7"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/robot_devices/control_utils.py",
+    "bytes": 11948,
+    "sha256": "edaf60274fdb7e613847876625cbdcd3051ed7d78ed194657835ad5876a268ee"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/robot_devices/motors/configs.py",
+    "bytes": 1203,
+    "sha256": "ff68e57aeb494466306557aaf6cab84eab0647bdb517fb14499b21c1eda2802b"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/robot_devices/motors/dynamixel.py",
+    "bytes": 36303,
+    "sha256": "b458906d4bce9462c17dcdc2ef6a53c4227bde396364331c5f19047f5c7b1306"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/robot_devices/motors/feetech.py",
+    "bytes": 36990,
+    "sha256": "0c75f275693ff0e2f81d725db32057d7f649e95b703160af3d184f4d254681e2"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/robot_devices/motors/utils.py",
+    "bytes": 2217,
+    "sha256": "6741d163c145ae3374fd6af73ad0496a1f013bf44ec0433acde8e18c8493a6aa"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/robot_devices/robots/configs.py",
+    "bytes": 25078,
+    "sha256": "3ec2f2861dec4e5bc29dba04727cf8a044050dbc97cf1b8b7c6fa04ae40d7c94"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/robot_devices/robots/dynamixel_calibration.py",
+    "bytes": 7319,
+    "sha256": "d86b65846f03e95d51daa7cc7ddfc3639d592c9a7b0cdce74db1a63349b3cbe3"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/robot_devices/robots/feetech_calibration.py",
+    "bytes": 21176,
+    "sha256": "4991c7b68481ba380040d549a00f3fca7dead33722558bbd69e9ed092cc5273b"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/robot_devices/robots/lekiwi_remote.py",
+    "bytes": 8893,
+    "sha256": "79b12d2bb2666a44e7314b57043908026c125121ad7b81be225a619987545e00"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/robot_devices/robots/manipulator.py",
+    "bytes": 27715,
+    "sha256": "61166144b141f1ffd70fceb8acc6e54f9419428cb4a8b7de70ef32467a372c4e"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/robot_devices/robots/mobile_manipulator.py",
+    "bytes": 27269,
+    "sha256": "03ec409f872c6d390aa64974d55063f8a516de50b908b1d5b8365146e6fb3bcf"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/robot_devices/robots/stretch.py",
+    "bytes": 7559,
+    "sha256": "c795a10ca386f6974bffb7c45bcf358cfba342137dbf3ee9236c63c1a38019e8"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/robot_devices/robots/utils.py",
+    "bytes": 3024,
+    "sha256": "f202c12b4d57d591fe7d3ed102ce1e08c074abfa25cd04ffbdbd1c951052957d"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/robot_devices/utils.py",
+    "bytes": 2216,
+    "sha256": "285fafa465d53997b0a5ba21c06a323b6087f9f48508ba6dfad95355f392579d"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/utils/benchmark.py",
+    "bytes": 2732,
+    "sha256": "cf57a55c92a84e393d273f6665876b24d9db5341f178614e9e9c1186a2dbc065"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/utils/hub.py",
+    "bytes": 9013,
+    "sha256": "45c01ace4553748c11bf5870b6d48a0be4847695ff754e459be6f85e1b4a178f"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/utils/import_utils.py",
+    "bytes": 2648,
+    "sha256": "30bb90a03feefe1dc350e1c4853e3d98efd1fb39c58021a54dd38f8a924dc352"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/utils/io_utils.py",
+    "bytes": 4414,
+    "sha256": "3c04da95df2f211faefec3527603596bcf4231072919d6a8d4bcaa3436a14d5c"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/utils/logging_utils.py",
+    "bytes": 5237,
+    "sha256": "31077aa0d6881fcbd5a4339412e539a932bf8e9b39a09d0f8394de9518dab5cd"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/utils/random_utils.py",
+    "bytes": 7097,
+    "sha256": "ff80dbacd959631924d21d129a1fe9b4435ddbe02b94fc1d26d05be420ef1fe1"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/utils/train_utils.py",
+    "bytes": 6211,
+    "sha256": "f1ffb366ba4691f74bd073c324ab70e948d219b2f6ec23e3f4d54c5ba0317a2a"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/utils/utils.py",
+    "bytes": 7255,
+    "sha256": "6fefb94793c65cfacff464e2139398288cf87cd118758cd1ab37ab51a4cd3876"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/common/utils/wandb_utils.py",
+    "bytes": 4797,
+    "sha256": "9c28f4b1f94f479de87b3f4451882048680ae612f3edc0b2cf4842e63eebe876"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/configs/default.py",
+    "bytes": 3069,
+    "sha256": "6f1c007df428d1cb59b5c0d9cd9a4577748cc1f29d5e837435ffd15e8f45193c"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/configs/eval.py",
+    "bytes": 2637,
+    "sha256": "4cf992109d0219b402837a3052e94cbc7f7f903e1f9a12ec13360e1915e07a52"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/configs/parser.py",
+    "bytes": 9428,
+    "sha256": "6ebf70c974c366f0ee1d873f2fd40ef9bb259b95ec944dc6d37b50364908a823"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/configs/policies.py",
+    "bytes": 6836,
+    "sha256": "9c062f04140d214f81e245e537bc2b50d8f237ab65deaeab361ec2d0d31aaedc"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/configs/train.py",
+    "bytes": 7614,
+    "sha256": "d85129260d623ddecddfc2996a3a8519e804715761c3a2449a8793131a3b4794"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/configs/types.py",
+    "bytes": 1222,
+    "sha256": "dc105f31de06a06c5cf150dc0c40b623f2a0be7b9f0a5374e385bc3d7db18823"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/scripts/configure_motor.py",
+    "bytes": 7247,
+    "sha256": "0e186a531e349970a3266efccae8a6eac3b9c125d64cf7eeb4ea0bd267ed6694"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/scripts/control_robot.py",
+    "bytes": 15293,
+    "sha256": "7c96faf04fd1d7d50d3e88185928d042c75f68f8d2fe497bf5af9049f7bbe007"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/scripts/control_sim_robot.py",
+    "bytes": 19589,
+    "sha256": "2c368c396b481b512f81acd7c20749cd68a85f06070cda451a290d36597f030f"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/scripts/display_sys_info.py",
+    "bytes": 2772,
+    "sha256": "2489004a336847fccedaae560a241041fec964ad9042590b3b7e1d4d97795b66"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/scripts/eval.py",
+    "bytes": 19996,
+    "sha256": "db4fa8266d4640e06a6b9922117887d30c4d9b70ed4a0b8a7d958aa438a4d86f"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/scripts/find_motors_bus_port.py",
+    "bytes": 2032,
+    "sha256": "369ea515ca3e9259614d1872f2400e93bad05a1d29f07856f50e40654a5a9fd6"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/scripts/push_pretrained.py",
+    "bytes": 1885,
+    "sha256": "ed8bb24b2df7c0dc8aae7c864aa3171321572f6652285c0378dc0090a58830f3"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/scripts/train.py",
+    "bytes": 10752,
+    "sha256": "004433933b37ff7295614fc1e800eec8f4abbb4a6e284ff02caeb5b95efaf919"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/scripts/visualize_dataset.py",
+    "bytes": 9945,
+    "sha256": "dad5da1cc62458fc27f2434059b68db9dde4fdef7a6fda09b791ab018c94ad9c"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/scripts/visualize_dataset_html.py",
+    "bytes": 17159,
+    "sha256": "bd55140e6ab8d35ff74ba04a93f2715b87aeacfa56cbf6234599fdb7a010da17"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/lerobot/scripts/visualize_image_transforms.py",
+    "bytes": 4981,
+    "sha256": "356a89f9fa05281575e4056d58dc67c61a4398f5f704fdaccc08eea9bb69acc3"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/pyproject.toml",
+    "bytes": 5101,
+    "sha256": "05a2cb6966065f03e9e45556b8f205b647ce3dfa43496560422e905e71266dbf"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/tests/__init__.py",
+    "bytes": 611,
+    "sha256": "7c685e1896165e21778b442e0568c114ac33322d177aedc52c6134b329a09174"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/tests/cameras/mock_cv2.py",
+    "bytes": 2967,
+    "sha256": "19ae999919ea834480583dd298b3687dfb9a13494f416ef4f2f1d8ac9b237ac6"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/tests/cameras/mock_pyrealsense2.py",
+    "bytes": 3664,
+    "sha256": "ecfa090192138894c383566880168841c5c462c62a3316b95d2052b5ef0813bf"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/tests/cameras/test_cameras.py",
+    "bytes": 8757,
+    "sha256": "ff5b967342579f2ea8ce52bfb582d999e1a1f661f6d64b19b956af2ec031da80"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/tests/configs/test_plugin_loading.py",
+    "bytes": 2585,
+    "sha256": "09938e0b38a6c46f8edfa6ce5c6f77193861ed7c3fb4df6f401f888ae784b7d9"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/tests/conftest.py",
+    "bytes": 2731,
+    "sha256": "9a80502a2f5ddf9f70ecbc284d743a95d564064ba721f1e14c1ecb4e954ee03e"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/tests/envs/test_envs.py",
+    "bytes": 2098,
+    "sha256": "86b94d19e0c0910ba9a0de7b9a9644bfb17def36bb9e318db1cdb074e99ddb77"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/tests/examples/test_examples.py",
+    "bytes": 5201,
+    "sha256": "2c830b0fd546793070ccff921b4d27e34281525bae20c5edb79c8891a8eae555"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/tests/fixtures/constants.py",
+    "bytes": 1613,
+    "sha256": "38cedd68d710ceade0b1e0c2d5ee9c1ef18f79300ca81abb4019b1d0d8e6173f"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/tests/fixtures/dataset_factories.py",
+    "bytes": 16097,
+    "sha256": "f3aac38b4efb2ae444a720d92d018ae77f0d73989fd74f117d42fc07963a6e82"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/tests/fixtures/files.py",
+    "bytes": 5092,
+    "sha256": "c9f32271d429c358926b55161fe88b435aaf4dcca7b9616bac2bf254a88db804"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/tests/fixtures/hub.py",
+    "bytes": 4978,
+    "sha256": "35220eb391d6fdff2a37027cc912b8c8088172ce3bb1cc0758b97619ad64779a"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/tests/fixtures/optimizers.py",
+    "bytes": 1300,
+    "sha256": "a46916fabf4d4cb670306c3d954ffdfb40c1a30c054627d6cbc50f1dbd133fb2"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/tests/motors/mock_dynamixel_sdk.py",
+    "bytes": 3671,
+    "sha256": "77673071926374c00c9505b42bc18f5840d59bc06a376cff641321431c81ce96"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/tests/motors/mock_scservo_sdk.py",
+    "bytes": 4095,
+    "sha256": "a6fc5bf88728547b4b2bf91b867c62f421dea8028707d45e37697083db34337f"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/tests/motors/test_motors.py",
+    "bytes": 5490,
+    "sha256": "fe1d2190ec88fdd634bdcd3358458c5f29e4c121cebec8864e3e0cfdd877adbc"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/tests/optim/test_optimizers.py",
+    "bytes": 1854,
+    "sha256": "b4518bc313a39278dc1d1774fbc4184907eab974c416634f3f69ec2c0350f65a"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/tests/optim/test_schedulers.py",
+    "bytes": 3072,
+    "sha256": "50e0f301e27645e0bc56f19efe71d032eb55d99c99362ebe7604feeb4cf4de7c"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/tests/policies/test_policies.py",
+    "bytes": 20570,
+    "sha256": "72711ae938d4bc36269a375794538be53b8bdd9ab3a4aa0f9669a9c7de1b96c0"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/tests/robots/test_control_robot.py",
+    "bytes": 15800,
+    "sha256": "a2abbc5132af2320b1542881438c082e80e1f579b71120456822b4f5291841a9"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/tests/robots/test_robots.py",
+    "bytes": 5748,
+    "sha256": "ed8a82cf69a976144cd6828263e4663ccde5245e003ed4556f6b683944021b7c"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/tests/test_available.py",
+    "bytes": 2306,
+    "sha256": "09b19fcf7828464672801ec8c5ba0d8fe20b0ad24f94f9b1d67a4e606b6f631f"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/tests/utils/test_io_utils.py",
+    "bytes": 2754,
+    "sha256": "1da7428cb759b6b7f4b4ee45854b4c5c78fa21f127904e8916ca96e7952dce17"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/tests/utils/test_logging_utils.py",
+    "bytes": 4035,
+    "sha256": "cba66911c04e1b1d5e1954936f8b5241103e0244a17c81051692015f32293ea0"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/tests/utils/test_random_utils.py",
+    "bytes": 3778,
+    "sha256": "60ff63503c4aeb1f2de6424ff3222dc947e83306e04ed03a063380cb355a95bb"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/tests/utils/test_train_utils.py",
+    "bytes": 3392,
+    "sha256": "c79946e0dab9952298cf542ef8ef0b90502c2738135f1f209d199e3d854e59c4"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/lerobot/tests/utils.py",
+    "bytes": 11936,
+    "sha256": "d053826be4c58bbecbe5669229616189642bd303d7297f843614e406297a47d9"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/.github/workflows/pre-commit.yml",
+    "bytes": 308,
+    "sha256": "10d44f6bfb4a32403a5cb7a279e7d0ccf39b2e9978214fb04584bded9b8a4945"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/.github/workflows/test.yml",
+    "bytes": 669,
+    "sha256": "5ddee83abe84731df1896aad0bb931696b6b0f94ed5fa46251c4a42c6be2bbd5"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/.pre-commit-config.yaml",
+    "bytes": 336,
+    "sha256": "5cb58628e068c3a25facd810095cb0e8f80ae7558d0a67ba197c01d9513baec5"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/.vscode/settings.json",
+    "bytes": 264,
+    "sha256": "3d01cef7831f15a5f652fe6d1df850259b389224654cb35a952748cd41204f97"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/CONTRIBUTING.md",
+    "bytes": 3364,
+    "sha256": "8da333112457fd84815551065bd3a3f80160054bbe89cc5794f57bfba2d50a89"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/LICENSE",
+    "bytes": 11356,
+    "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/LICENSE_GEMMA.txt",
+    "bytes": 8431,
+    "sha256": "3e2c24001f9ef57bf7ec959a3658fbb49cdad113cdf394c264da9d16f9bdd132"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/README.md",
+    "bytes": 25336,
+    "sha256": "1d8281951bd863a0c555f72dc1af8b92f3e04bc703431de083fc08193157216e"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/deployment/run_openpi_server.py",
+    "bytes": 12882,
+    "sha256": "7baf1a5411681a220c26df33528f210b840cbad95cc7e5e2f74de9f0e593c264"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/docs/docker.md",
+    "bytes": 1989,
+    "sha256": "5f6180bf09f1eed5c3705cf7e08536b7fd5d4f75b3ba0d938b932eff73ce4053"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/docs/finetune_g1_sonic.md",
+    "bytes": 10417,
+    "sha256": "834aab813cf23187a728ab3cf119496c7c5f3638875bf2028919159740ae7d01"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/docs/norm_stats.md",
+    "bytes": 5245,
+    "sha256": "62e4a39ea7fcdae53b4466942db348c3e38fc016b7f7a5273cafed649ebe614b"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/docs/remote_inference.md",
+    "bytes": 3601,
+    "sha256": "5b62754525100f958a1bb5bcd0f5ea406c8d120e582c4785742072ccef79e24c"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/aloha_real/Dockerfile",
+    "bytes": 2650,
+    "sha256": "f863f70ad7c3359872602c7800abd210033f7ff480aee42279887e1a2ceb1ddf"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/aloha_real/README.md",
+    "bytes": 6440,
+    "sha256": "cd56d8224ee9500837fd83a00ffe7cc1c96008558a4a81fabaf96cdccf9a9a24"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/aloha_real/compose.yml",
+    "bytes": 1440,
+    "sha256": "94784b2314487217614f852fcc9bd74bbeb82d910e01faf72588415b7a4ff212"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/aloha_real/constants.py",
+    "bytes": 3296,
+    "sha256": "18cc0fd1ea80a32d970b637ae23aba255a06391d137afdc81664a78f87cb26e7"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/aloha_real/convert_aloha_data_to_lerobot.py",
+    "bytes": 7515,
+    "sha256": "5380876e2bd9e2b4294ebf818f7d18378090291cf4aae3481f08e0ed254a3284"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/aloha_real/env.py",
+    "bytes": 1741,
+    "sha256": "044494859ba6492cbe256c3f80bd1334734a98dc0181248a576777082934b107"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/aloha_real/main.py",
+    "bytes": 1408,
+    "sha256": "a6195287f804015d928793bcbfab427e21933745ce1d53224671c9e501182d14"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/aloha_real/real_env.py",
+    "bytes": 8650,
+    "sha256": "fd88593e5c6d924ed0060d5b03491fbf9db7a093e783eae217ede5c694f35e41"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/aloha_real/requirements.in",
+    "bytes": 183,
+    "sha256": "9a67592dc156f9d34b19459e8488c646112c5b2d72e6e095dd62bba3fda7bd29"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/aloha_real/requirements.txt",
+    "bytes": 3337,
+    "sha256": "f1f2f8c5ed31398f0fbecf8c707042747d887fe7e8a4999222a8fecb2e8c7550"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/aloha_real/robot_utils.py",
+    "bytes": 9867,
+    "sha256": "302608dc0f3c4e1c9338eaf3a5299eb91971a533575a3a9ccdd51f1b70e1c232"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/aloha_real/video_display.py",
+    "bytes": 958,
+    "sha256": "d988e685893cbfcacce25aed3cbedf312dd56dce939a720cd436025f6e97b626"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/aloha_sim/Dockerfile",
+    "bytes": 1488,
+    "sha256": "f61c9cc48db800726638b8ff3dd66650f09494d375064bf9064142156ecdc089"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/aloha_sim/README.md",
+    "bytes": 732,
+    "sha256": "3e25e00b1fb746176cfab0b74e8edad4a2c182f6fe1145f57d68bb67b38e5609"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/aloha_sim/compose.yml",
+    "bytes": 963,
+    "sha256": "17d39f772921047c62256b0771b019e69467457bccef557e954b6cd868e11c1b"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/aloha_sim/env.py",
+    "bytes": 1942,
+    "sha256": "e851d43c7ade89771ae5c8821a7e2dd7a9f1f14702e96f6f6f52afc95fc887d2"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/aloha_sim/main.py",
+    "bytes": 1370,
+    "sha256": "91b27ce04c741bb07355dcf650371caffa95e2d08fae2c089b3cbf899c8385f7"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/aloha_sim/requirements.in",
+    "bytes": 91,
+    "sha256": "7c9eb0a84ea9a2f015c2bdd59837bfc38884490a3fb9348cb476922b54ae7f18"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/aloha_sim/requirements.txt",
+    "bytes": 2629,
+    "sha256": "c655f18df0319eb5c0d0c4feff6029a103b24594967b556073d12acae0aca68c"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/aloha_sim/saver.py",
+    "bytes": 1270,
+    "sha256": "b8cb15e34610aa3f80ec1867826830843a554f8059cf963d1ec9465406b2d0ea"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/convert_jax_model_to_pytorch.py",
+    "bytes": 27520,
+    "sha256": "62980fda1a1b1a09167d413232a2a9295db8370e52b58a70cfba52ef5d88c440"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/droid/README.md",
+    "bytes": 6870,
+    "sha256": "6f64c246a78a5c203b4b032db9b6b6daea33e98d91ecdac1a3da30a9863290d0"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/droid/README_train.md",
+    "bytes": 7546,
+    "sha256": "8d0a1361941eeff8ac0bfe7d41148c25e87cb6aa254a8de023146688829fec47"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/droid/compute_droid_nonidle_ranges.py",
+    "bytes": 4872,
+    "sha256": "9746b4a0033fea8c00139a9887830129486cf69ab99fc8a705656b9603cd34fe"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/droid/convert_droid_data_to_lerobot.py",
+    "bytes": 17080,
+    "sha256": "35bc003998f1abd857f2f7e7585c57c53d1db14675fdcb5ef32178491d90eec9"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/droid/main.py",
+    "bytes": 9825,
+    "sha256": "4bdbdbdde068ebb30ba90d62bf8c51df156b4baae5c5ac5870c08f7b03d4afc2"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/libero/Dockerfile",
+    "bytes": 2615,
+    "sha256": "71bd6fcdfef3a059d417d9781dbdc3cdcbb1ddb2a557a626a2bf589777017173"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/libero/README.md",
+    "bytes": 2551,
+    "sha256": "a2caaf5459c4b01837b73aa93a6f69e8cdf10385b39c34eba36afa85f83fafe9"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/libero/compose.yml",
+    "bytes": 1349,
+    "sha256": "2a4e444b6fd0c351ad04138c9ca30673e4aea7183ee9fc7dd6a0b01ea3f0c93b"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/libero/convert_libero_data_to_lerobot.py",
+    "bytes": 3766,
+    "sha256": "199c309a601f23fa120e0c9ca3d8f7f2dba525924a60e79906fca4c6b9f03602"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/libero/main.py",
+    "bytes": 9194,
+    "sha256": "d53748c95804ada559e3ca867305b8f755d8651c4c7f4e2723ef80aea55a3943"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/libero/requirements.in",
+    "bytes": 177,
+    "sha256": "c663401736ee0fd80aa4e9a36415969c25db6e40283c370fb15544138c49452a"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/libero/requirements.txt",
+    "bytes": 2842,
+    "sha256": "821008c9804ec835bccee66ab93c177f47a62a845c010497b5aea06829331727"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/simple_client/Dockerfile",
+    "bytes": 1256,
+    "sha256": "fac5ee3a4b2ab753f3b2f0251e3c1a054b6cbf7edb7934b1e9eb3f5943722bcf"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/simple_client/README.md",
+    "bytes": 589,
+    "sha256": "226a47bce1b8ad74967552cbe42afb711076b48b18a6cc36555cc5f60627e3a6"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/simple_client/compose.yml",
+    "bytes": 968,
+    "sha256": "545424c7c0d6ded3179f16ccb680f88931e82c74c27add2a35aa4b5f83c655fa"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/simple_client/main.py",
+    "bytes": 6281,
+    "sha256": "3f4445762376cfa25ce0812ecaacc225f4ddc7d2ab66d219563d6150803c6767"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/simple_client/requirements.in",
+    "bytes": 42,
+    "sha256": "1dd6cf5d680303d89414c7d4dd091bb8b0362a497c779982b3f30e745b018e83"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/simple_client/requirements.txt",
+    "bytes": 810,
+    "sha256": "87be8497bb0b14a910f8430c9dd18921d0a75c950610fb4b9de0adbb67cf216b"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/examples/ur5/README.md",
+    "bytes": 5846,
+    "sha256": "fc5b84486abd83ba0a6116415c19859f73c64d7575936cec3b7188791b17f664"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/packages/openpi-client/pyproject.toml",
+    "bytes": 407,
+    "sha256": "a855b2b235b21d584c884fcaae6d39778c76b05c6600ee37ad7cbe1aac24f08d"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/packages/openpi-client/src/openpi_client/__init__.py",
+    "bytes": 22,
+    "sha256": "91447944015cec709e8aa7655f7e9d64e1e4508e7023a57fe3746911c0fc6fed"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/packages/openpi-client/src/openpi_client/action_chunk_broker.py",
+    "bytes": 1404,
+    "sha256": "019b9d69cb26cc681331a2f95dbe60a2cc7b02d6d309c5d15b6457ab39798234"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/packages/openpi-client/src/openpi_client/base_policy.py",
+    "bytes": 271,
+    "sha256": "88e98e0f06293f3c4767db675061664c4bba12f87242ba1e64377d1b8de8069e"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/packages/openpi-client/src/openpi_client/image_tools.py",
+    "bytes": 2426,
+    "sha256": "d48b4bd7f44e79fe6db8a8e07c9161144fa250be686e1245014a8b47e6171977"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/packages/openpi-client/src/openpi_client/image_tools_test.py",
+    "bytes": 1411,
+    "sha256": "4df4b0ba0b95ba5e47160039c3e837a64d50c802b419a588211dffbaa732589c"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/packages/openpi-client/src/openpi_client/msgpack_numpy.py",
+    "bytes": 1944,
+    "sha256": "c04568948fcee52b691e3be4b6cffb759f7e79ad67530fcd5d23095a0d13c057"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/packages/openpi-client/src/openpi_client/msgpack_numpy_test.py",
+    "bytes": 1643,
+    "sha256": "2c6dd236720dae716d7bdf842b7d506a165e9563bf9d4376c95289269adcb973"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/packages/openpi-client/src/openpi_client/runtime/agent.py",
+    "bytes": 465,
+    "sha256": "b559885afd9645a91b9b6ee12a28513295474f987d11b16610fc0479dbe6de5b"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/packages/openpi-client/src/openpi_client/runtime/agents/policy_agent.py",
+    "bytes": 509,
+    "sha256": "c4d63952d1954bd4b72a3122223df36794812fea74cf1c7023433b5a90473c1c"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/packages/openpi-client/src/openpi_client/runtime/environment.py",
+    "bytes": 1044,
+    "sha256": "1c12e5054b3401dec5f1f8b71eef0f625cb60e2b50784dcf19afa32c77107a7e"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/packages/openpi-client/src/openpi_client/runtime/runtime.py",
+    "bytes": 3049,
+    "sha256": "3daa242a9ce61ffb210789ef3ba6b1e3cade9de757fcd36af7b174c530345ea8"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/packages/openpi-client/src/openpi_client/runtime/subscriber.py",
+    "bytes": 500,
+    "sha256": "d269a2af8ec4056beb310e5c3c97d4468af01549c7ef80dd905652d8ac64f85b"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/packages/openpi-client/src/openpi_client/websocket_client_policy.py",
+    "bytes": 2131,
+    "sha256": "36557cb0b91ccf31cd4fb4b508306850d76ed0feb4028dac5182d0f5a5d88005"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/pyproject.toml",
+    "bytes": 3110,
+    "sha256": "e1f457bd81622a47a4c4de17b92815977ac5fcd40116bec92398eb400bf76483"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/scripts/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/scripts/compute_norm_stats.py",
+    "bytes": 4042,
+    "sha256": "8a64773495b714d6b18eded99d7cf87eb19d1bb3dd4a9fb47172b03de5d56a38"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/scripts/docker/compose.yml",
+    "bytes": 814,
+    "sha256": "43034f5049bfc4653cb6fbb99afc50a0478f333d158c37011102a7fbf465c550"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/scripts/docker/install_docker_ubuntu22.sh",
+    "bytes": 1529,
+    "sha256": "1e143d1165e3cff184a5161d6c1b0c7634a507068167bde6aa7397c3926f7f38"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/scripts/docker/install_nvidia_container_toolkit.sh",
+    "bytes": 986,
+    "sha256": "28ab1c1e3d572402e8f4aa11a48cc8f9df876360f8a58f8b10df723cda93531d"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/scripts/download_ckpt.sh",
+    "bytes": 5142,
+    "sha256": "3303f786a9db253cb031e2417ab95d77d18281ba096ab207b9c44c1e92cde870"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/scripts/serve_policy.py",
+    "bytes": 3687,
+    "sha256": "eccc0448b4873fd30a1fff3355c5de7a7c227138e6db04b7dcaa5bb38a6a5809"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/scripts/train.py",
+    "bytes": 10657,
+    "sha256": "eb6ec31695b8164a49a7551786243ff63d435c5ad26612ae84c9216bccc365af"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/scripts/train_pytorch.py",
+    "bytes": 25938,
+    "sha256": "baa66f1642e955d5cc2ec3f54d9495035df61d71b028b98ab4ebb1e240548311"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/scripts/train_test.py",
+    "bytes": 718,
+    "sha256": "48398805809df6a07ce613d9060ab7e4e64fab60d573f79d16a7ba59a48219f6"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/conftest.py",
+    "bytes": 339,
+    "sha256": "626672e385fb276396c119e2220421065c58f8ec602401e8bf2ae509f9fffaf3"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/models/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/models/gemma.py",
+    "bytes": 17146,
+    "sha256": "7e42ada4ae7e9995f0ef3e33a0c224758323c2015e2d9d72ec15726a8a001d2a"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/models/gemma_fast.py",
+    "bytes": 15643,
+    "sha256": "563c6e1ffd8afa31c406bcb8894a605e87df88f6c075d398d97a57af6bc3aefa"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/models/lora.py",
+    "bytes": 5342,
+    "sha256": "ced28716950c34d84a1a6d0b03b1d9550000732721df884818080b6e78cb3289"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/models/lora_test.py",
+    "bytes": 3138,
+    "sha256": "a0f10525de7773310402b3ffa636e88ffff7035f3179b140aacc6809c122f085"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/models/model.py",
+    "bytes": 12270,
+    "sha256": "0d74bc1d8f4623ac3d8e543710b8bf75f9b95e588a3ebf6127c659e001385cff"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/models/model_test.py",
+    "bytes": 2966,
+    "sha256": "f8e71f195045d4e3ef1ddfafb2337fa52e5aa2f89bce1fde62f5cbfb67121f21"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/models/pi0.py",
+    "bytes": 12887,
+    "sha256": "24b32d7c6ed5e409459afa8ca5af96a4dae09c2dcdf48e828907e411f4f12342"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/models/pi0_config.py",
+    "bytes": 4435,
+    "sha256": "d321858c30b398126035ea2b6da09e1c422eeeebb5ebf8df631daf9dc77647fa"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/models/pi0_fast.py",
+    "bytes": 13209,
+    "sha256": "627332a555046f2744ef144c45f8bd3361a9820cf68854a4528d0fdbba7e9aa3"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/models/pi0_test.py",
+    "bytes": 1631,
+    "sha256": "5082873014a7fc45fb8414f517909e1c24cdafea980a1fb612e0aea6058ed0fe"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/models/siglip.py",
+    "bytes": 12078,
+    "sha256": "14b4df0be280d5769fb0dc31a40cde27525dbb1980cc998c28475d62fa3cad32"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/models/tokenizer.py",
+    "bytes": 17517,
+    "sha256": "965be8b3c393a6811875bbc32da9e01a5d01cc2f87802de801cf7293e049748c"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/models/tokenizer_test.py",
+    "bytes": 807,
+    "sha256": "5abd179ce883420e39d4d18b33d0123290af752da243003aa48a3bc06dbb9517"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/models/utils/fsq_tokenizer.py",
+    "bytes": 15928,
+    "sha256": "88866638ee4775f46a222561a957bd35e20600fe38c5888b587016ad77b1065f"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/models/vit.py",
+    "bytes": 10266,
+    "sha256": "d285d057636c3cba2d1fd3b37693b18075ad4b9c3b47bbde807c34c6c376ac93"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/models_pytorch/gemma_pytorch.py",
+    "bytes": 13480,
+    "sha256": "225092e06509da0ae37bb9dca55c00d2804255bb1496f7c8700304b4c52a95eb"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/models_pytorch/pi0_pytorch.py",
+    "bytes": 19128,
+    "sha256": "dcd7b6f508808ce4b7170a1720a4c62c6da04edae3652d16c94a469dca924e16"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/models_pytorch/preprocessing_pytorch.py",
+    "bytes": 7264,
+    "sha256": "6a44e91be2d7a724c6140d2cc98ed0a631b8d38bbb29f63b380a0a19f903bbf6"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/models_pytorch/transformers_replace/models/gemma/configuration_gemma.py",
+    "bytes": 8958,
+    "sha256": "26fd0d0f52730ab32b6f337eb73ae9a26cb71ae0915bc49eced1d0e2ed8d0ec6"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/models_pytorch/transformers_replace/models/gemma/modeling_gemma.py",
+    "bytes": 36392,
+    "sha256": "17eeb54e277939e58cd6f8a92719a275e36baf0c9f463b2754227d42f87aedde"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/models_pytorch/transformers_replace/models/paligemma/modeling_paligemma.py",
+    "bytes": 27688,
+    "sha256": "c945d330b829264f927f3ee5339f977238631772de07a28e855e265bb85fd53c"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/models_pytorch/transformers_replace/models/siglip/check.py",
+    "bytes": 133,
+    "sha256": "466e8eb7887ac5ccc98118a3169298d6ab65a284d834bae74751e3854dbc4245"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/models_pytorch/transformers_replace/models/siglip/modeling_siglip.py",
+    "bytes": 50231,
+    "sha256": "ef2e99500f263fdd78db9d4d9a255e29d844eb92f53c25ad640f8056700ef84b"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/policies/aloha_policy.py",
+    "bytes": 7543,
+    "sha256": "50d7ad972d80142ecb0f03b0780dacfd3af212946f4c9aac31a204b02db4543d"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/policies/droid_policy.py",
+    "bytes": 3186,
+    "sha256": "7d0893555964d485e231f70084125084a99495705ddd74b29461229d524fff26"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/policies/g1_sonic_policy.py",
+    "bytes": 3709,
+    "sha256": "fce5407c2a31e40c6310e0a8a78f57be35ef94d3f8288532710c2ca8a6106105"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/policies/g1_wbc_policy.py",
+    "bytes": 8617,
+    "sha256": "c29e7f12c570e0e1f1a773366a0437803a8c13bd9c09c20b7de2d9371f4448f7"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/policies/libero_policy.py",
+    "bytes": 4320,
+    "sha256": "ad01e5be74516d9ec9aeb1f76294d5c9f7f7179a60f1f7fbbb35e7646534f81a"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/policies/policy.py",
+    "bytes": 5344,
+    "sha256": "a2ac5236e23b11d0f5a840d4a8fef148d89dba921d5452ec5dfcd5a6ffa46f20"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/policies/policy_config.py",
+    "bytes": 4107,
+    "sha256": "aaf42ab04a33b6c91d2447926211646c33ebd8ebfa427f026d7b6c4f7c45ec52"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/policies/policy_test.py",
+    "bytes": 1127,
+    "sha256": "9dbb20963600367a7e7abfc97d1e326916777c57a87b39b1bc4070ba64676683"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/serving/websocket_policy_server.py",
+    "bytes": 3051,
+    "sha256": "1370d345e6c3c5b8f15573050e485e60a5b423d1df33e24b237805e6b442b026"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/shared/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/shared/array_typing.py",
+    "bytes": 3402,
+    "sha256": "6524945566eab3eb97b75a6280ba4724617b4d028c55f05172b283c3de68a026"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/shared/download.py",
+    "bytes": 8862,
+    "sha256": "a12054a6ddaab4efa833c4ff49a1aba00c63759e4e88d6be21c1e0b3307fd9b2"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/shared/download_test.py",
+    "bytes": 1490,
+    "sha256": "234ee70ab2501a1421f6c44cbd83c1e16747597023319ae1446bed9d44f17072"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/shared/image_tools.py",
+    "bytes": 4665,
+    "sha256": "0f8fcb355288119e56acb56d550c1cc1f3a9edddceb0dc5b319f955943ef7767"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/shared/image_tools_test.py",
+    "bytes": 1418,
+    "sha256": "842374579dc9f4c2907da5e8bb555efe5a3f4902b659720c8e90115863dd59fe"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/shared/nnx_utils.py",
+    "bytes": 2844,
+    "sha256": "4da7111ba3011c4d1c381c9ed17257771df6a50ed89182647c3fb6f79208005e"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/shared/normalize.py",
+    "bytes": 5529,
+    "sha256": "6c2cea4946fb07e51801530400d2b2fd94730e195cd290d6b6960114eca9739d"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/shared/normalize_test.py",
+    "bytes": 1521,
+    "sha256": "fda27a21cf37f337b12bcab71229407c2a349c5965c33f278bdc468ed03f58af"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/training/checkpoints.py",
+    "bytes": 5763,
+    "sha256": "3cc32682ec3609e9075dabd991488edb9d7f6c045443f58963d733f99c468dbd"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/training/config.py",
+    "bytes": 58675,
+    "sha256": "d9aaa156b5625209f90b46c5a08fa41a677f33d1262b5c2f9bcd9788bb9e61ac"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/training/data_loader.py",
+    "bytes": 19977,
+    "sha256": "4d0b055ac28527c1ab1f0ba7496057722c7c748c88564a8de2ff4fac650e97c9"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/training/data_loader_test.py",
+    "bytes": 2487,
+    "sha256": "a0cf1bc293e8b0eb9bc5516bc05d30d9940da06c94fcfa1addca7267f8358815"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/training/droid_rlds_dataset.py",
+    "bytes": 10886,
+    "sha256": "1d3a057a040240218234d7dbc6680ee4fe8256f2058531a0f9fefd3f7ee995a4"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/training/misc/polaris_config.py",
+    "bytes": 9624,
+    "sha256": "c2ab92efb5e0d675118ad812113fd1c3cb3a62cdab5d79066014266e82df12d8"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/training/misc/roboarena_config.py",
+    "bytes": 4804,
+    "sha256": "914acdd74ccf90e6779c13a5093140595c7e4f687e9e0b167439446a81d74c01"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/training/optimizer.py",
+    "bytes": 3202,
+    "sha256": "cfb5d6f6aec61fbe961287b4015c652260628a0ed4682a0dbdc271b8e65431fa"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/training/sharding.py",
+    "bytes": 4099,
+    "sha256": "c67c4112a126ab097571c8a882fd1ee3f106b15b6e608e7205ac7f29b44ca985"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/training/utils.py",
+    "bytes": 1217,
+    "sha256": "b684e674343f86ef5e976f279a586d3fe2f885e901f396ac899ed136abc7eca6"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/training/weight_loaders.py",
+    "bytes": 6318,
+    "sha256": "8c0891e40506a20972e9801675bfb268667caa7d5420f59bf3ded73b45a31cb0"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/transforms.py",
+    "bytes": 15752,
+    "sha256": "a1b94e9e72849a18834778f229c6bb389a495eb7fbe0aa800edea728b9424ff4"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/src/openpi/transforms_test.py",
+    "bytes": 4111,
+    "sha256": "d76f3ee8c5d7dc1c6fb6cb3b36b45ef30dd1de1ab5bc054bcb03deb79dcc06a8"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/tests/test_locomanilab_g1_resources.py",
+    "bytes": 1177,
+    "sha256": "66d383346b5a3fe64ae252e693718886ccae001d3c31f9118240dc3d51f28f04"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/external/openpi/uv.lock",
+    "bytes": 797171,
+    "sha256": "348276435e99e44d02d5c94f8a71289745f825ca293336d3bdaecba26e497719"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/launch_train.sh",
+    "bytes": 3550,
+    "sha256": "d6e2bfbbd5b6ef2efec9bec60f816b39810cc2e7def13901811bf86f38413c77"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/prepare_datasets.py",
+    "bytes": 8706,
+    "sha256": "c8b377315fb58e0990021d78a8244d4b113e782aec8286ae731a65aed00ac277"
+  },
+  {
+    "path": "benchmark/sources/models/pi05/view_simulation.sh",
+    "bytes": 648,
+    "sha256": "2a6242b18ec87bb4fdd4ae72dab071308da779e066d19515e97e35ffcedda935"
+  }
+]

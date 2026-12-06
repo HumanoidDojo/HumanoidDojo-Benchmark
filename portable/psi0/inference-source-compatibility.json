@@ -1,0 +1,36 @@
+{
+  "kind": "explicit-source-compatibility-for-inference-only",
+  "previous_source_lock_sha256": "1e0c5ab47f47922e5e6cdf682fcf8012e4d2cfab4539b616e0e138b106df848b",
+  "current_source_lock_sha256": "eca912ee2b094e6ca496712c28a2dc9039c0c093498932bc25444127618f95d9",
+  "unchanged_files": 1043,
+  "changed_files": [
+    "benchmark/sources/training/apartment_v3_7models_20261130/common.py"
+  ],
+  "removed_files": [
+    "benchmark/sources/models/Psi0/README_GUOBENCH_MIGRATION.md",
+    "benchmark/sources/models/Psi0/activate_guobench.sh",
+    "benchmark/sources/models/Psi0/examples/psi0_for_sonic.md",
+    "benchmark/sources/models/Psi0/guobench_train.py",
+    "benchmark/sources/models/Psi0/migration_full_files_sha256.json",
+    "benchmark/sources/models/Psi0/migration_manifest.json",
+    "benchmark/sources/models/Psi0/migration_runtime_validation.json",
+    "benchmark/sources/models/Psi0/migration_validation.json",
+    "benchmark/sources/models/Psi0/scripts/train/psi0/finetune-i01-day40-scurve-a800-20261107.sh",
+    "benchmark/sources/models/Psi0/scripts/train/psi0/finetune-real-sonic-psi0-2.8B-sonic1.1-robust-pick-bottle.sh",
+    "benchmark/sources/models/Psi0/scripts/train/psi0/finetune-real-sonic-psi0-2.8B-sonic1.1-robust-throw-trash-long-dis-20261025-93.sh",
+    "benchmark/sources/models/Psi0/scripts/train/psi0/finetune-real-sonic-psi0-2.8B-sonic1.1-robust-throw-trash-long-dis-bodylegs20261028-83.sh",
+    "benchmark/sources/models/Psi0/scripts/train/psi0/finetune-real-sonic-psi0-2.8B-sonic1.1-robust-throw-trash-long-dis-reviewed20261027-83.sh",
+    "benchmark/sources/models/Psi0/scripts/train/psi0/finetune-real-sonic-psi0-2.8B-sonic1.1-robust-throw-trash-mixed20261029-103.sh",
+    "benchmark/sources/models/Psi0/scripts/train/psi0/finetune-real-sonic-psi0-2.8B-sonic1.1-robust-throw-trash-mixed20261030-103-w9p67.sh",
+    "benchmark/sources/models/Psi0/scripts/train/psi0/finetune-real-sonic-psi0-2.8B-sonic1.1-robust-throw-trash.sh",
+    "benchmark/sources/models/Psi0/scripts/train/psi0/finetune-real-sonic-psi0-2.8B-sonic1.1-robust.sh",
+    "benchmark/sources/models/Psi0/scripts/train/psi0/finetune-real-sonic-psi0-2.8B-sonic1.1-sat.sh",
+    "benchmark/sources/models/Psi0/scripts/train/psi0/finetune-real-sonic-psi0-2.8B.sh",
+    "benchmark/sources/models/Psi0/scripts/train/psi0/finetune-real-sonic-psi0-3B.sh",
+    "benchmark/sources/models/Psi0/scripts/train/psi0/finetune-real-sonic-psi0.sh",
+    "benchmark/sources/models/Psi0/train_guobench.sh",
+    "benchmark/sources/training/apartment_v3_7models_20261130/train_psi0.sh"
+  ],
+  "reason": "All retained model source files byte-identical; only training common.py path/interpreter bindings changed. Inference uses portable/psi0/common.py and does not execute the changed training common.py. Removed 23 internal launch/provenance artifacts are not imported by this inference path.",
+  "checkpoint_training_version_rewritten": false
+}

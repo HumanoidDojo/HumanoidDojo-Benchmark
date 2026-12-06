@@ -1,0 +1,10 @@
+{
+  "source_boundaries_passed": 4,
+  "cli_contracts_passed": 6,
+  "conversion_boundaries_passed": 6,
+  "installed_command_checks_passed": 9,
+  "fresh_source_files_verified": 1044,
+  "real_sample_frames_checked": 702,
+  "new_gpu_jobs": 0,
+  "scope": "CPU source/dependency preparation and isolated CLI installation"
+}

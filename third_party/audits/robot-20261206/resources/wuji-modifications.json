@@ -1,0 +1,1829 @@
+{
+  "source": [
+    {
+      "side": "left",
+      "element_counts": [
+        168,
+        168
+      ],
+      "changes": [
+        {
+          "index": 35,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "left_palm_link"
+          },
+          "after": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "left_palm_link"
+          }
+        },
+        {
+          "index": 36,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "left_palm_link",
+            "contype": "1",
+            "conaffinity": "1"
+          },
+          "after": {
+            "type": "mesh",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "left_palm_link",
+            "contype": "1",
+            "conaffinity": "1"
+          }
+        },
+        {
+          "index": 45,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.9 0.8 0.6 1",
+            "mesh": "left_finger1_link2"
+          },
+          "after": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.82 0.82 0.80 1",
+            "mesh": "left_finger1_link2"
+          }
+        },
+        {
+          "index": 46,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "rgba": "0.9 0.8 0.6 1",
+            "mesh": "left_finger1_link2",
+            "contype": "2",
+            "conaffinity": "2"
+          },
+          "after": {
+            "type": "mesh",
+            "rgba": "0.82 0.82 0.80 1",
+            "mesh": "left_finger1_link2",
+            "contype": "2",
+            "conaffinity": "2"
+          }
+        },
+        {
+          "index": 50,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "left_finger1_link3"
+          },
+          "after": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "left_finger1_link3"
+          }
+        },
+        {
+          "index": 51,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "left_finger1_link3",
+            "contype": "1",
+            "conaffinity": "1"
+          },
+          "after": {
+            "type": "mesh",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "left_finger1_link3",
+            "contype": "1",
+            "conaffinity": "1"
+          }
+        },
+        {
+          "index": 55,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "left_finger1_link4"
+          },
+          "after": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "left_finger1_link4"
+          }
+        },
+        {
+          "index": 56,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "left_finger1_link4",
+            "contype": "1",
+            "conaffinity": "1"
+          },
+          "after": {
+            "type": "mesh",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "left_finger1_link4",
+            "contype": "1",
+            "conaffinity": "1"
+          }
+        },
+        {
+          "index": 57,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "pos": "-0.00105 0.0002 0.0313",
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "left_finger1_tip_link"
+          },
+          "after": {
+            "pos": "-0.00105 0.0002 0.0313",
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "left_finger1_tip_link"
+          }
+        },
+        {
+          "index": 58,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "pos": "-0.00105 0.0002 0.0313",
+            "type": "mesh",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "left_finger1_tip_link",
+            "contype": "1",
+            "conaffinity": "1"
+          },
+          "after": {
+            "pos": "-0.00105 0.0002 0.0313",
+            "type": "mesh",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "left_finger1_tip_link",
+            "contype": "1",
+            "conaffinity": "1"
+          }
+        },
+        {
+          "index": 67,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.9 0.8 0.6 1",
+            "mesh": "left_finger2_link2"
+          },
+          "after": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.82 0.82 0.80 1",
+            "mesh": "left_finger2_link2"
+          }
+        },
+        {
+          "index": 68,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "rgba": "0.9 0.8 0.6 1",
+            "mesh": "left_finger2_link2",
+            "contype": "2",
+            "conaffinity": "2"
+          },
+          "after": {
+            "type": "mesh",
+            "rgba": "0.82 0.82 0.80 1",
+            "mesh": "left_finger2_link2",
+            "contype": "2",
+            "conaffinity": "2"
+          }
+        },
+        {
+          "index": 72,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "left_finger2_link3"
+          },
+          "after": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "left_finger2_link3"
+          }
+        },
+        {
+          "index": 73,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "left_finger2_link3",
+            "contype": "1",
+            "conaffinity": "1"
+          },
+          "after": {
+            "type": "mesh",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "left_finger2_link3",
+            "contype": "1",
+            "conaffinity": "1"
+          }
+        },
+        {
+          "index": 77,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "left_finger2_link4"
+          },
+          "after": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "left_finger2_link4"
+          }
+        },
+        {
+          "index": 78,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "left_finger2_link4",
+            "contype": "1",
+            "conaffinity": "1"
+          },
+          "after": {
+            "type": "mesh",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "left_finger2_link4",
+            "contype": "1",
+            "conaffinity": "1"
+          }
+        },
+        {
+          "index": 79,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "pos": "-0.0010521 0.000210869 0.0267",
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "left_finger2_tip_link"
+          },
+          "after": {
+            "pos": "-0.0010521 0.000210869 0.0267",
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "left_finger2_tip_link"
+          }
+        },
+        {
+          "index": 80,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "pos": "-0.0010521 0.000210869 0.0267",
+            "type": "mesh",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "left_finger2_tip_link",
+            "contype": "1",
+            "conaffinity": "1"
+          },
+          "after": {
+            "pos": "-0.0010521 0.000210869 0.0267",
+            "type": "mesh",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "left_finger2_tip_link",
+            "contype": "1",
+            "conaffinity": "1"
+          }
+        },
+        {
+          "index": 89,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.9 0.8 0.6 1",
+            "mesh": "left_finger3_link2"
+          },
+          "after": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.82 0.82 0.80 1",
+            "mesh": "left_finger3_link2"
+          }
+        },
+        {
+          "index": 90,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "rgba": "0.9 0.8 0.6 1",
+            "mesh": "left_finger3_link2",
+            "contype": "2",
+            "conaffinity": "2"
+          },
+          "after": {
+            "type": "mesh",
+            "rgba": "0.82 0.82 0.80 1",
+            "mesh": "left_finger3_link2",
+            "contype": "2",
+            "conaffinity": "2"
+          }
+        },
+        {
+          "index": 94,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "left_finger3_link3"
+          },
+          "after": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "left_finger3_link3"
+          }
+        },
+        {
+          "index": 95,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "left_finger3_link3",
+            "contype": "1",
+            "conaffinity": "1"
+          },
+          "after": {
+            "type": "mesh",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "left_finger3_link3",
+            "contype": "1",
+            "conaffinity": "1"
+          }
+        },
+        {
+          "index": 99,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "left_finger3_link4"
+          },
+          "after": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "left_finger3_link4"
+          }
+        },
+        {
+          "index": 100,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "left_finger3_link4",
+            "contype": "1",
+            "conaffinity": "1"
+          },
+          "after": {
+            "type": "mesh",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "left_finger3_link4",
+            "contype": "1",
+            "conaffinity": "1"
+          }
+        },
+        {
+          "index": 101,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "pos": "-0.0010504 0.000202672 0.0267",
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "left_finger3_tip_link"
+          },
+          "after": {
+            "pos": "-0.0010504 0.000202672 0.0267",
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "left_finger3_tip_link"
+          }
+        },
+        {
+          "index": 102,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "pos": "-0.0010504 0.000202672 0.0267",
+            "type": "mesh",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "left_finger3_tip_link",
+            "contype": "1",
+            "conaffinity": "1"
+          },
+          "after": {
+            "pos": "-0.0010504 0.000202672 0.0267",
+            "type": "mesh",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "left_finger3_tip_link",
+            "contype": "1",
+            "conaffinity": "1"
+          }
+        },
+        {
+          "index": 111,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.9 0.8 0.6 1",
+            "mesh": "left_finger4_link2"
+          },
+          "after": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.82 0.82 0.80 1",
+            "mesh": "left_finger4_link2"
+          }
+        },
+        {
+          "index": 112,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "rgba": "0.9 0.8 0.6 1",
+            "mesh": "left_finger4_link2",
+            "contype": "2",
+            "conaffinity": "2"
+          },
+          "after": {
+            "type": "mesh",
+            "rgba": "0.82 0.82 0.80 1",
+            "mesh": "left_finger4_link2",
+            "contype": "2",
+            "conaffinity": "2"
+          }
+        },
+        {
+          "index": 116,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "left_finger4_link3"
+          },
+          "after": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "left_finger4_link3"
+          }
+        },
+        {
+          "index": 117,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "left_finger4_link3",
+            "contype": "1",
+            "conaffinity": "1"
+          },
+          "after": {
+            "type": "mesh",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "left_finger4_link3",
+            "contype": "1",
+            "conaffinity": "1"
+          }
+        },
+        {
+          "index": 121,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "left_finger4_link4"
+          },
+          "after": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "left_finger4_link4"
+          }
+        },
+        {
+          "index": 122,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "left_finger4_link4",
+            "contype": "1",
+            "conaffinity": "1"
+          },
+          "after": {
+            "type": "mesh",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "left_finger4_link4",
+            "contype": "1",
+            "conaffinity": "1"
+          }
+        },
+        {
+          "index": 123,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "pos": "-0.00104998 0.000202557 0.0267",
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "left_finger4_tip_link"
+          },
+          "after": {
+            "pos": "-0.00104998 0.000202557 0.0267",
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "left_finger4_tip_link"
+          }
+        },
+        {
+          "index": 124,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "pos": "-0.00104998 0.000202557 0.0267",
+            "type": "mesh",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "left_finger4_tip_link",
+            "contype": "1",
+            "conaffinity": "1"
+          },
+          "after": {
+            "pos": "-0.00104998 0.000202557 0.0267",
+            "type": "mesh",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "left_finger4_tip_link",
+            "contype": "1",
+            "conaffinity": "1"
+          }
+        },
+        {
+          "index": 133,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.9 0.8 0.6 1",
+            "mesh": "left_finger5_link2"
+          },
+          "after": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.82 0.82 0.80 1",
+            "mesh": "left_finger5_link2"
+          }
+        },
+        {
+          "index": 134,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "rgba": "0.9 0.8 0.6 1",
+            "mesh": "left_finger5_link2",
+            "contype": "2",
+            "conaffinity": "2"
+          },
+          "after": {
+            "type": "mesh",
+            "rgba": "0.82 0.82 0.80 1",
+            "mesh": "left_finger5_link2",
+            "contype": "2",
+            "conaffinity": "2"
+          }
+        },
+        {
+          "index": 138,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "left_finger5_link3"
+          },
+          "after": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "left_finger5_link3"
+          }
+        },
+        {
+          "index": 139,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "left_finger5_link3",
+            "contype": "1",
+            "conaffinity": "1"
+          },
+          "after": {
+            "type": "mesh",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "left_finger5_link3",
+            "contype": "1",
+            "conaffinity": "1"
+          }
+        },
+        {
+          "index": 143,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "left_finger5_link4"
+          },
+          "after": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "left_finger5_link4"
+          }
+        },
+        {
+          "index": 144,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "left_finger5_link4",
+            "contype": "1",
+            "conaffinity": "1"
+          },
+          "after": {
+            "type": "mesh",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "left_finger5_link4",
+            "contype": "1",
+            "conaffinity": "1"
+          }
+        },
+        {
+          "index": 145,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "pos": "-0.00105041 0.000201047 0.0267",
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "left_finger5_tip_link"
+          },
+          "after": {
+            "pos": "-0.00105041 0.000201047 0.0267",
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "left_finger5_tip_link"
+          }
+        },
+        {
+          "index": 146,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "pos": "-0.00105041 0.000201047 0.0267",
+            "type": "mesh",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "left_finger5_tip_link",
+            "contype": "1",
+            "conaffinity": "1"
+          },
+          "after": {
+            "pos": "-0.00105041 0.000201047 0.0267",
+            "type": "mesh",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "left_finger5_tip_link",
+            "contype": "1",
+            "conaffinity": "1"
+          }
+        }
+      ],
+      "diff_lines": 158
+    },
+    {
+      "side": "right",
+      "element_counts": [
+        168,
+        168
+      ],
+      "changes": [
+        {
+          "index": 35,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "right_palm_link"
+          },
+          "after": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "right_palm_link"
+          }
+        },
+        {
+          "index": 36,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "right_palm_link",
+            "contype": "1",
+            "conaffinity": "1"
+          },
+          "after": {
+            "type": "mesh",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "right_palm_link",
+            "contype": "1",
+            "conaffinity": "1"
+          }
+        },
+        {
+          "index": 45,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.9 0.8 0.6 1",
+            "mesh": "right_finger1_link2"
+          },
+          "after": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.82 0.82 0.80 1",
+            "mesh": "right_finger1_link2"
+          }
+        },
+        {
+          "index": 46,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "rgba": "0.9 0.8 0.6 1",
+            "mesh": "right_finger1_link2",
+            "contype": "2",
+            "conaffinity": "2"
+          },
+          "after": {
+            "type": "mesh",
+            "rgba": "0.82 0.82 0.80 1",
+            "mesh": "right_finger1_link2",
+            "contype": "2",
+            "conaffinity": "2"
+          }
+        },
+        {
+          "index": 50,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "right_finger1_link3"
+          },
+          "after": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "right_finger1_link3"
+          }
+        },
+        {
+          "index": 51,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "right_finger1_link3",
+            "contype": "1",
+            "conaffinity": "1"
+          },
+          "after": {
+            "type": "mesh",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "right_finger1_link3",
+            "contype": "1",
+            "conaffinity": "1"
+          }
+        },
+        {
+          "index": 55,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "right_finger1_link4"
+          },
+          "after": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "right_finger1_link4"
+          }
+        },
+        {
+          "index": 56,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "right_finger1_link4",
+            "contype": "1",
+            "conaffinity": "1"
+          },
+          "after": {
+            "type": "mesh",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "right_finger1_link4",
+            "contype": "1",
+            "conaffinity": "1"
+          }
+        },
+        {
+          "index": 57,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "pos": "-0.00105 -0.0002 0.0313",
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "right_finger1_tip_link"
+          },
+          "after": {
+            "pos": "-0.00105 -0.0002 0.0313",
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "right_finger1_tip_link"
+          }
+        },
+        {
+          "index": 58,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "pos": "-0.00105 -0.0002 0.0313",
+            "type": "mesh",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "right_finger1_tip_link",
+            "contype": "1",
+            "conaffinity": "1"
+          },
+          "after": {
+            "pos": "-0.00105 -0.0002 0.0313",
+            "type": "mesh",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "right_finger1_tip_link",
+            "contype": "1",
+            "conaffinity": "1"
+          }
+        },
+        {
+          "index": 67,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.9 0.8 0.6 1",
+            "mesh": "right_finger2_link2"
+          },
+          "after": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.82 0.82 0.80 1",
+            "mesh": "right_finger2_link2"
+          }
+        },
+        {
+          "index": 68,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "rgba": "0.9 0.8 0.6 1",
+            "mesh": "right_finger2_link2",
+            "contype": "2",
+            "conaffinity": "2"
+          },
+          "after": {
+            "type": "mesh",
+            "rgba": "0.82 0.82 0.80 1",
+            "mesh": "right_finger2_link2",
+            "contype": "2",
+            "conaffinity": "2"
+          }
+        },
+        {
+          "index": 72,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "right_finger2_link3"
+          },
+          "after": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "right_finger2_link3"
+          }
+        },
+        {
+          "index": 73,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "right_finger2_link3",
+            "contype": "1",
+            "conaffinity": "1"
+          },
+          "after": {
+            "type": "mesh",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "right_finger2_link3",
+            "contype": "1",
+            "conaffinity": "1"
+          }
+        },
+        {
+          "index": 77,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "right_finger2_link4"
+          },
+          "after": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "right_finger2_link4"
+          }
+        },
+        {
+          "index": 78,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "right_finger2_link4",
+            "contype": "1",
+            "conaffinity": "1"
+          },
+          "after": {
+            "type": "mesh",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "right_finger2_link4",
+            "contype": "1",
+            "conaffinity": "1"
+          }
+        },
+        {
+          "index": 79,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "pos": "-0.00105 0.0002 0.0267",
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "right_finger2_tip_link"
+          },
+          "after": {
+            "pos": "-0.00105 0.0002 0.0267",
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "right_finger2_tip_link"
+          }
+        },
+        {
+          "index": 80,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "pos": "-0.00105 0.0002 0.0267",
+            "type": "mesh",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "right_finger2_tip_link",
+            "contype": "1",
+            "conaffinity": "1"
+          },
+          "after": {
+            "pos": "-0.00105 0.0002 0.0267",
+            "type": "mesh",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "right_finger2_tip_link",
+            "contype": "1",
+            "conaffinity": "1"
+          }
+        },
+        {
+          "index": 89,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.9 0.8 0.6 1",
+            "mesh": "right_finger3_link2"
+          },
+          "after": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.82 0.82 0.80 1",
+            "mesh": "right_finger3_link2"
+          }
+        },
+        {
+          "index": 90,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "rgba": "0.9 0.8 0.6 1",
+            "mesh": "right_finger3_link2",
+            "contype": "2",
+            "conaffinity": "2"
+          },
+          "after": {
+            "type": "mesh",
+            "rgba": "0.82 0.82 0.80 1",
+            "mesh": "right_finger3_link2",
+            "contype": "2",
+            "conaffinity": "2"
+          }
+        },
+        {
+          "index": 94,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "right_finger3_link3"
+          },
+          "after": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "right_finger3_link3"
+          }
+        },
+        {
+          "index": 95,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "right_finger3_link3",
+            "contype": "1",
+            "conaffinity": "1"
+          },
+          "after": {
+            "type": "mesh",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "right_finger3_link3",
+            "contype": "1",
+            "conaffinity": "1"
+          }
+        },
+        {
+          "index": 99,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "right_finger3_link4"
+          },
+          "after": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "right_finger3_link4"
+          }
+        },
+        {
+          "index": 100,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "right_finger3_link4",
+            "contype": "1",
+            "conaffinity": "1"
+          },
+          "after": {
+            "type": "mesh",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "right_finger3_link4",
+            "contype": "1",
+            "conaffinity": "1"
+          }
+        },
+        {
+          "index": 101,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "pos": "-0.00104909 0.00020104 0.0267",
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "right_finger3_tip_link"
+          },
+          "after": {
+            "pos": "-0.00104909 0.00020104 0.0267",
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "right_finger3_tip_link"
+          }
+        },
+        {
+          "index": 102,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "pos": "-0.00104909 0.00020104 0.0267",
+            "type": "mesh",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "right_finger3_tip_link",
+            "contype": "1",
+            "conaffinity": "1"
+          },
+          "after": {
+            "pos": "-0.00104909 0.00020104 0.0267",
+            "type": "mesh",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "right_finger3_tip_link",
+            "contype": "1",
+            "conaffinity": "1"
+          }
+        },
+        {
+          "index": 111,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.9 0.8 0.6 1",
+            "mesh": "right_finger4_link2"
+          },
+          "after": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.82 0.82 0.80 1",
+            "mesh": "right_finger4_link2"
+          }
+        },
+        {
+          "index": 112,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "rgba": "0.9 0.8 0.6 1",
+            "mesh": "right_finger4_link2",
+            "contype": "2",
+            "conaffinity": "2"
+          },
+          "after": {
+            "type": "mesh",
+            "rgba": "0.82 0.82 0.80 1",
+            "mesh": "right_finger4_link2",
+            "contype": "2",
+            "conaffinity": "2"
+          }
+        },
+        {
+          "index": 116,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "right_finger4_link3"
+          },
+          "after": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "right_finger4_link3"
+          }
+        },
+        {
+          "index": 117,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "right_finger4_link3",
+            "contype": "1",
+            "conaffinity": "1"
+          },
+          "after": {
+            "type": "mesh",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "right_finger4_link3",
+            "contype": "1",
+            "conaffinity": "1"
+          }
+        },
+        {
+          "index": 121,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "right_finger4_link4"
+          },
+          "after": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "right_finger4_link4"
+          }
+        },
+        {
+          "index": 122,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "right_finger4_link4",
+            "contype": "1",
+            "conaffinity": "1"
+          },
+          "after": {
+            "type": "mesh",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "right_finger4_link4",
+            "contype": "1",
+            "conaffinity": "1"
+          }
+        },
+        {
+          "index": 123,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "pos": "-0.00105961 0.000190451 0.0267",
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "right_finger4_tip_link"
+          },
+          "after": {
+            "pos": "-0.00105961 0.000190451 0.0267",
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "right_finger4_tip_link"
+          }
+        },
+        {
+          "index": 124,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "pos": "-0.00105961 0.000190451 0.0267",
+            "type": "mesh",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "right_finger4_tip_link",
+            "contype": "1",
+            "conaffinity": "1"
+          },
+          "after": {
+            "pos": "-0.00105961 0.000190451 0.0267",
+            "type": "mesh",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "right_finger4_tip_link",
+            "contype": "1",
+            "conaffinity": "1"
+          }
+        },
+        {
+          "index": 133,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.9 0.8 0.6 1",
+            "mesh": "right_finger5_link2"
+          },
+          "after": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.82 0.82 0.80 1",
+            "mesh": "right_finger5_link2"
+          }
+        },
+        {
+          "index": 134,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "rgba": "0.9 0.8 0.6 1",
+            "mesh": "right_finger5_link2",
+            "contype": "2",
+            "conaffinity": "2"
+          },
+          "after": {
+            "type": "mesh",
+            "rgba": "0.82 0.82 0.80 1",
+            "mesh": "right_finger5_link2",
+            "contype": "2",
+            "conaffinity": "2"
+          }
+        },
+        {
+          "index": 138,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "right_finger5_link3"
+          },
+          "after": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "right_finger5_link3"
+          }
+        },
+        {
+          "index": 139,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "right_finger5_link3",
+            "contype": "1",
+            "conaffinity": "1"
+          },
+          "after": {
+            "type": "mesh",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "right_finger5_link3",
+            "contype": "1",
+            "conaffinity": "1"
+          }
+        },
+        {
+          "index": 143,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "right_finger5_link4"
+          },
+          "after": {
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "right_finger5_link4"
+          }
+        },
+        {
+          "index": 144,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "type": "mesh",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "right_finger5_link4",
+            "contype": "1",
+            "conaffinity": "1"
+          },
+          "after": {
+            "type": "mesh",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "right_finger5_link4",
+            "contype": "1",
+            "conaffinity": "1"
+          }
+        },
+        {
+          "index": 145,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "pos": "-0.00104464 0.00021131 0.0267",
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "right_finger5_tip_link"
+          },
+          "after": {
+            "pos": "-0.00104464 0.00021131 0.0267",
+            "type": "mesh",
+            "contype": "0",
+            "conaffinity": "0",
+            "group": "1",
+            "density": "0",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "right_finger5_tip_link"
+          }
+        },
+        {
+          "index": 146,
+          "tag_before": "geom",
+          "tag_after": "geom",
+          "before": {
+            "pos": "-0.00104464 0.00021131 0.0267",
+            "type": "mesh",
+            "rgba": "0.6 0.8 0.9 1",
+            "mesh": "right_finger5_tip_link",
+            "contype": "1",
+            "conaffinity": "1"
+          },
+          "after": {
+            "pos": "-0.00104464 0.00021131 0.0267",
+            "type": "mesh",
+            "rgba": "0.92 0.92 0.90 1",
+            "mesh": "right_finger5_tip_link",
+            "contype": "1",
+            "conaffinity": "1"
+          }
+        }
+      ],
+      "diff_lines": 158
+    }
+  ],
+  "verification": "Parsed XML identical after removing rgba attributes and insignificant whitespace; no claim about other meshes or files."
+}

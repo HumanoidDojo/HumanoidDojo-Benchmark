@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools==80.9.0", "wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "humanoiddojo"
+version = "0.1.0rc7"
+description = "Explicit, isolated entry points for the HumanoidDojo benchmark candidate"
+requires-python = ">=3.10"
+dependencies = []
+license = "MIT"
+
+[project.scripts]
+humanoiddojo = "humanoiddojo.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

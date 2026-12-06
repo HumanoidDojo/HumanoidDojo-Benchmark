@@ -1,0 +1,19 @@
+{
+  "asset": "wilkhahn-at",
+  "distribution_mode": "user_acquired_external_dependency",
+  "permission_status": "pending_manufacturer_confirmation",
+  "official_product_page": "https://www.wilkhahn.com/en-us/products/task-chairs-office-chairs/at/",
+  "reference_archive_sha256": "319267a5588d15ba30a6a8a1b75ae1af94675a8336ef7e5ddad3b906154d1262",
+  "automatic_download": false,
+  "redistribute_original_or_derived_geometry": false,
+  "local_assembly_verified": false,
+  "payload_separation_complete": false,
+  "missing_dependency_behavior": "fail_before_evaluation_no_substitution",
+  "affected_task_direct": "O07",
+  "runtime_task": "O06",
+  "shared_office_dependency_audit": "pending",
+  "historical_remote_files_removed": false,
+  "remote_visibility_observed": "private",
+  "source_revision_observed": "ba730e1c225575a87115750410f9f1b967721f04",
+  "manual_publication_required": true
+}

@@ -1,0 +1,35 @@
+{
+  "platform": "Linux x86_64 / CPython 3.12",
+  "image": "python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+  "files": [
+    {
+      "name": "numpy",
+      "version": "2.2.5",
+      "filename": "numpy-2.2.5-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/b0/d9/7c338b923c53d431bc837b5b787052fef9ae68a56fe91e325aac0d48226e/numpy-2.2.5-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "bytes": 16135742,
+      "sha256": "3a801fef99668f309b88640e28d261991bfad9617c27beda4a3aec4f217ea073",
+      "source_metadata": "https://pypi.org/pypi/numpy/2.2.5/json"
+    },
+    {
+      "name": "pyarrow",
+      "version": "25.0.1",
+      "filename": "pyarrow-25.0.1-cp312-cp312-manylinux_2_28_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/60/c9/711ca85d79f1ec98f29a5eae2b051e25b4ecec5de3e3c0e2d5c5dcb15664/pyarrow-25.0.1-cp312-cp312-manylinux_2_28_x86_64.whl",
+      "bytes": 50102437,
+      "sha256": "5389cdf79447ed1515c9e31620e6e1e2302249564d603f2ad727d4f6d313e4c3",
+      "source_metadata": "https://pypi.org/pypi/pyarrow/25.0.1/json"
+    },
+    {
+      "name": "av",
+      "version": "16.0.1",
+      "filename": "av-16.0.1-cp312-cp312-manylinux_2_28_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/b2/7a/1305243ab47f724fdd99ddef7309a594e669af7f0e655e11bdd2c325dfae/av-16.0.1-cp312-cp312-manylinux_2_28_x86_64.whl",
+      "bytes": 40549383,
+      "sha256": "daecc2072b82b6a942acbdaa9a2e00c05234c61fef976b22713983c020b07992",
+      "source_metadata": "https://pypi.org/pypi/av/16.0.1/json"
+    }
+  ],
+  "redistribution": "External downloads directly from upstream; wheels are not included in the candidate",
+  "scope": "Psi0 CPU data conversion only"
+}

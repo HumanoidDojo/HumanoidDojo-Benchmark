@@ -1,0 +1,17 @@
+{
+  "candidate_id": "HumanoidDojo-training-preparation-rc6-20261206",
+  "parent": "HumanoidDojo-psi0-conversion-rc5-20261206",
+  "changes": [
+    "Four explicit training preparation commands added",
+    "Fixed-commit streamed source reconstruction, 1036 upstream files + 8 reviewed overlays",
+    "23 internal/historical artifacts omitted; one helper uses package-relative source root/current interpreter",
+    "Three reproducibly rebuilt dependency wheels use a new derived 138-package lock",
+    "Fresh offline install and input-preflight evidence added"
+  ],
+  "not_completed": [
+    "full derived GPU environment acceptance",
+    "training/inference/closed-loop scoring in rc6",
+    "deferred scene publication and distribution review"
+  ],
+  "published": false
+}

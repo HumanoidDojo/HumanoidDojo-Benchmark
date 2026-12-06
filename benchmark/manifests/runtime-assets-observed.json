@@ -1,0 +1,425 @@
+{
+  "scope": "regular asset files under original simulation runtime; excludes external absolute references",
+  "files": [
+    {
+      "path": "alt/Psi0/office_v2_12runs_20261128/O01_O10/train40k_batch128_8gpu_q-ff791d5fa4e64aa5-a4_di-20261104191315-f6rmm/clip_pooled_cache.pt",
+      "bytes": 20757,
+      "sha256": "c18a4ba6387127b25b78c375102e761846ae470f023ae7f1b48e2e4634c625a1"
+    },
+    {
+      "path": "alt/Psi0/office_v2_12runs_20261128/O01_O03/train40k_batch128_8gpu_q-eb6e8f85d0084d9b-a4_di-20261104191224-w76hl/clip_pooled_cache.pt",
+      "bytes": 7226,
+      "sha256": "40f4649a4540e5a6f26373996b8ce2ac50df8d53dc6b06833e31431ed8476583"
+    },
+    {
+      "path": "alt/Psi0/office_v2_12runs_20261128/O04_O08/train40k_batch128_8gpu_q-387e44629b154ddf-a4_di-20261106193805-4ntth/clip_pooled_cache.pt",
+      "bytes": 11284,
+      "sha256": "e561bfda3ef1d167b32686f2bf1301aec64fa5a3ce1de7ff562b92c65800c4e5"
+    },
+    {
+      "path": "alt/Psi0/office_v2_12runs_20261128/O09_O10/train40k_batch128_8gpu_q-cc4f211e13ce42fb-a4_di-20261104191711-zb2x8/clip_pooled_cache.pt",
+      "bytes": 5357,
+      "sha256": "738b7e15b29b74f1d16365320bf1018d047d25a038999264817b90c462caf1a4"
+    },
+    {
+      "path": "alt/Psi0/retail_v2_8runs_20261129/R01_R10/train40k_batch128_8gpu_q-3607030727684974-a1_di-20261104191711-zb2x8/clip_pooled_cache.pt",
+      "bytes": 20693,
+      "sha256": "6d7af08c00a1c09f76df2b7e4bc54f5988d2d41558adda923231a63dbfa55b2a"
+    },
+    {
+      "path": "alt/Psi0/retail_v2_8runs_20261129/R02_R04_R07/train40k_batch128_8gpu_q-3122b008c44947a8-a1_di-20261106194042-skcfq/clip_pooled_cache.pt",
+      "bytes": 11156,
+      "sha256": "d8266237fdd45f4bc5da04777255274f145d7e63a7f0701046af6c77135fcd4f"
+    },
+    {
+      "path": "alt/Psi0/retail_v2_8runs_20261129/R01_R03_R08/train40k_batch128_8gpu_q-8565842e77584ad7-a2_di-20261104191315-f6rmm/clip_pooled_cache.pt",
+      "bytes": 7226,
+      "sha256": "fbeb1092d54b572b28bc6c4ba0d3bd116f1c4d45bf84f248ffae63bd343962f8"
+    },
+    {
+      "path": "alt/Psi0/retail_v2_8runs_20261129/R09_R10/train40k_batch128_8gpu_q-cc76f6d653864218-a1_di-20261104191056-th5g7/clip_pooled_cache.pt",
+      "bytes": 5357,
+      "sha256": "fbeb36818cac2e86b2c09a4e3cc36bed3715d4cc4d739ed516dae2d551ec8dbc"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/base.xml",
+      "bytes": 476,
+      "sha256": "6b24417576ecc2300a52b1643da0c1e7edeac68d434fbdd4d11fc656dd302f9c"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/bases/rethink_mount.xml",
+      "bytes": 1546,
+      "sha256": "7a7b2593020c40c7c36e1794e131e9bb2cb824778aaf39ee9c32421ad6f85ab0"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/bases/floating_legged_base.xml",
+      "bytes": 1567,
+      "sha256": "2a6d71bdf3bbe57b91fda48ecc0564ca8b63a296a6b03d263b1317d8b0d665de"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/bases/null_base.xml",
+      "bytes": 226,
+      "sha256": "6633e27dd1f63b06e8931d4381331287519a924ab45af6baf9046d59f157f52b"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/bases/rethink_minimal_mount.xml",
+      "bytes": 792,
+      "sha256": "0d8d24110d71f4b95a7b0ca7673c4f5287d205b6c06274126f85e285035bc2a5"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/bases/no_actuation_base.xml",
+      "bytes": 653,
+      "sha256": "4eec3bdf598fea138c502f7ad5970526ec890dadb830694f755f0bfd0106ea75"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/bases/null_mobile_base.xml",
+      "bytes": 1398,
+      "sha256": "f4c8c40483be08ddffdd0c7318c4a5c8c74b58306af55a835947692460a26145"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/bases/omron_mobile_base.xml",
+      "bytes": 5630,
+      "sha256": "703d342e1959e20da635a0983055fe876f1b47951923b279d40a86943a386288"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/bases/null_mount.xml",
+      "bytes": 126,
+      "sha256": "7d77d0a1fae81041a976165ebceaf1a91145a7b1924264d5894ae57a0c45bedc"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/objects/bread-visual.xml",
+      "bytes": 603,
+      "sha256": "315a0b43317c50f70de811f2af8a6d7def4cc0810782d91591c083df055aada8"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/objects/milk.xml",
+      "bytes": 820,
+      "sha256": "b36bb019d5abac8a9d73b02dbe6728b77d3728ed9ba514d9084cd87e85e31c4f"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/objects/milk-visual.xml",
+      "bytes": 600,
+      "sha256": "3d3ecb7ac0c82a571ac65348a0aff470217b764350e90749d51827733c097e1f"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/objects/bottle.xml",
+      "bytes": 987,
+      "sha256": "aa724e4080db8bf0bfbf917d047fad952f8bcf50f205310d4bbf5eed66b06d70"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/objects/plate-with-hole.xml",
+      "bytes": 952,
+      "sha256": "d97427a22d67484779162eb46f4b465958bcb80afaa3bb99e311718c1a18ade0"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/objects/square-nut.xml",
+      "bytes": 1733,
+      "sha256": "d7310836fb05f1ba02f35c7915b7b3a4557fe1c2bd11e859c1559a80270d48dd"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/objects/cereal-visual.xml",
+      "bytes": 587,
+      "sha256": "e43e62cf232e642f363e2fddefb913a5513a4e3609af6a5763ed48465881b73d"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/objects/bread.xml",
+      "bytes": 814,
+      "sha256": "fb58c4d9a38baec0bc8046270e0d5f2756f283677dc4b8af3d3ae3a10bac50c8"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/objects/lemon.xml",
+      "bytes": 811,
+      "sha256": "1c377709b2e2efd185b9cf7cad5e410d255d73d545fc841aad16c363575da374"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/objects/door_lock.xml",
+      "bytes": 3259,
+      "sha256": "411d0acbc8aa4d331da4309021ca7a5fe5c59d6c22e66408101492e99c723679"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/objects/cereal.xml",
+      "bytes": 814,
+      "sha256": "a1fe1155ab3eccd824bda9b2f9bcea62fe461a8b92c2b6315b812921edeb8900"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/objects/door.xml",
+      "bytes": 2759,
+      "sha256": "a2ba3be6223732494ea5f1ae9c7b7d48da7be4b2e304a4240114bc32315c410a"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/objects/can.xml",
+      "bytes": 777,
+      "sha256": "c9401545f5e9b621d957e75432b0fc551ab94de96cd41833604080d0c16889a1"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/objects/can-visual.xml",
+      "bytes": 575,
+      "sha256": "f8d03dfa9a2f65b0591ef83531dc3080342c5681377f1f4defbd5e3f1161ed17"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/objects/round-nut.xml",
+      "bytes": 2634,
+      "sha256": "538b04d95899af7ff9fa0205711882fedffad8c9c03aa1a31493d67df42c8636"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/arenas/empty_arena.xml",
+      "bytes": 2593,
+      "sha256": "bf18901870dccedba2d7ec0f7771d545471b1a6306250007c906c076482e5acf"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/arenas/multi_table_arena.xml",
+      "bytes": 3534,
+      "sha256": "7f92c28f2fb6790217064e8cf86f883d7de6fe057caf653b2f7cca1f8ac05d72"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/arenas/pegs_arena.xml",
+      "bytes": 5320,
+      "sha256": "d734129237879d9dbfae44c46dd9952072a0d3eecba35196440ddd1d8b8af316"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/arenas/table_arena.xml",
+      "bytes": 4351,
+      "sha256": "855c2fbc0758c6b7cf3ff8b55a12032a9075ed0807e13ef463ccfbf1fb9d327e"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/arenas/bins_arena.xml",
+      "bytes": 7306,
+      "sha256": "f0e6231a5647ed90d691594a92887acf29a3b3a67d1c52fb598c5dbf344baf64"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/grippers/g1_three_finger_left_gripper.xml",
+      "bytes": 7593,
+      "sha256": "ffdaaaebd35722fc6a2963bee050516e685a24ce0a47e4ec41514ebfb9544011"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/grippers/panda_gripper.xml",
+      "bytes": 4546,
+      "sha256": "066fd7ae45afb11e1844869360e587646e9768210ba5389aa3cd35292cde29c1"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/grippers/wiping_gripper.xml",
+      "bytes": 9620,
+      "sha256": "c1b338bd5fb15deee9087f3deb4c3bf554cdae239d4bbc12211e9855fedea4f4"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/grippers/robotiq_gripper_s.xml",
+      "bytes": 15103,
+      "sha256": "08a7b85b0146839273ff07c419a013e12754ba45dd777089e59af746c12baf3e"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/grippers/bd_gripper.xml",
+      "bytes": 4972,
+      "sha256": "8199c9aaf99e9781543c55f5ea6a1ab433ba0953af25c0cede2c5e846ee8382f"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/grippers/null_gripper.xml",
+      "bytes": 1297,
+      "sha256": "3f89080fcc1011d1ffaac8aeaf0bda1f09a53291abefe4107bdebbf0662b882e"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/grippers/fourier_left_hand.xml",
+      "bytes": 14256,
+      "sha256": "01cf4dc513054358707f189b3eb4c12ef1bbedb2aae179622084a9875c91d32b"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/grippers/jaco_three_finger_gripper.xml",
+      "bytes": 9929,
+      "sha256": "2d3aa513efdf1a66c529bfc7b897e17b1d041ab3c05f946daf43a3097a188142"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/grippers/inspire_left_hand.xml",
+      "bytes": 17667,
+      "sha256": "1c2ba5a49a6f37713a462dd83b5703f0c1c62d13e6c961f0b8b6311f7ff06508"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/grippers/rethink_gripper.xml",
+      "bytes": 6317,
+      "sha256": "4cb6a716d879c26a9197d17865acee204c82f672d53c675f1b4a8efd169127db"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/grippers/dex3_1_right.xml",
+      "bytes": 15391,
+      "sha256": "cefcefc266ec844fb87655643a2764b02e6d1927002ab63a08a3948ebbe5b865"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/grippers/g1_three_finger_right_gripper.xml",
+      "bytes": 7582,
+      "sha256": "e4a6ccb1d6ff2e22d1afb2bff1536dd47688676c8975fb3d3f1374ec2940da2a"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/grippers/inspire_right_hand.xml",
+      "bytes": 17742,
+      "sha256": "0e7e90411507f930e6444563305d3692ad3f3ddce8fd9914f210f2cd5b814778"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/grippers/dex3_1_left.xml",
+      "bytes": 15310,
+      "sha256": "4cbab33493cd6d4f6cd2b0794a7ac13e175c51a20727dc6bd7e773d650ce9711"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/grippers/robotiq_gripper_140.xml",
+      "bytes": 10598,
+      "sha256": "4792761b61411052ced36116ee8a0553429c9756d095fddf3730bfedb67900f0"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/grippers/robotiq_gripper_85.xml",
+      "bytes": 10080,
+      "sha256": "5b2ebc1c36c71c3246fe2a9e95040cf2fa08d1f156a1ca6340efb10967d942a6"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/grippers/xarm7_gripper.xml",
+      "bytes": 7330,
+      "sha256": "17f64d3dbc7f0df574ecbe5d83b4d5e5efc6a159cfba499723d92f37139b942a"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/grippers/fourier_right_hand.xml",
+      "bytes": 15427,
+      "sha256": "0ac8b3a858a9f35a1347c20b880d8b21fee1e18bd69204e4dcf9728b8a03fc83"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/grippers/suction_gripper.xml",
+      "bytes": 3081,
+      "sha256": "681aba29b21c18b4f9d09f4c34d54ea63aa9f67c790e30d5d859ff6e370818f9"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/grippers/obj_meshes/rethink_gripper/connector_plate/connector_plate.xml",
+      "bytes": 635,
+      "sha256": "e910f4eb39de8c473d7f5ed813ea6ebc9991065178856924c726e0c283ac8143"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/bullet_data/sawyer_description/package.xml",
+      "bytes": 883,
+      "sha256": "b45f9a0cceb92ffa58b2af7621cf32005cf310fdde9bcdfffcaedcb3a3b33a12"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/bullet_data/panda_description/package.xml",
+      "bytes": 661,
+      "sha256": "9f51b350ec17fc46cef9e7e64d8c33b4f353f73cfe1bd07f73c151190f7d5331"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/bullet_data/baxter_description/urdf/baxter_arm.urdf",
+      "bytes": 51909,
+      "sha256": "454f85662857def7063fe5dd68458cbc2ed88f5e4273517056b57a213e062b7d"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/bullet_data/sawyer_description/urdf/sawyer_arm.urdf",
+      "bytes": 7865,
+      "sha256": "bb29c61750b71bfa6b5629b98d91685552a9c9e7c81742b4d34b4980b78c2928"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/bullet_data/panda_description/urdf/panda_arm.urdf",
+      "bytes": 7703,
+      "sha256": "0edb8bc03ec1a6360c2ddc5eca51454b8f75f81f88b4a7623ccf0800134d0b65"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/bullet_data/panda_description/urdf/panda_arm_hand.urdf",
+      "bytes": 10122,
+      "sha256": "69234a42d0846a0bf6f7ac11c9cb274cc01ef7fec1dfbaca34a4f62195be0dbd"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/bullet_data/panda_description/urdf/hand.urdf",
+      "bytes": 2730,
+      "sha256": "8cc47b523ee7ac2b79c1e512882900670bfc360b3a5f27c4e64618386e3dbf0e"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/robots/iiwa/robot.xml",
+      "bytes": 9818,
+      "sha256": "c53a30dfbd497eb3dda94e50ee0fc2fe89f1e98171558db3bac78406cecc3e9f"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/robots/sawyer/robot.xml",
+      "bytes": 21787,
+      "sha256": "dc8faaa097f04837af3d642a8779b28c4beb45ae835b9ed856e2a3089cc48ec7"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/robots/ur5e/robot.xml",
+      "bytes": 9277,
+      "sha256": "f39d815f476aac03574b06dcbddb787efd6a92e0eabf5404e68221999f3fe364"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/robots/kinova3/robot.xml",
+      "bytes": 7076,
+      "sha256": "1189a756907d204e5b34881887886e993fb59f0147284bdd5b2937602447737a"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/robots/baxter/robot.xml",
+      "bytes": 23500,
+      "sha256": "d503fb3f98df6510a574e6b08593756c5d09c66d0f177069fa425f1a6c62cb04"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/robots/tiago/robot.xml",
+      "bytes": 25094,
+      "sha256": "bc6215009a0eba4ae44a0360309aca899c74e2e9a0bb25c0b95002d14b62293e"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/robots/xarm7/robot.xml",
+      "bytes": 6085,
+      "sha256": "23baf73a2705e7ddad4953989610b16e7c980d6fe45de209cc2ea05e03d657ea"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/robots/panda/robot.xml",
+      "bytes": 21368,
+      "sha256": "67f62e98681d2ae0d5c50352105492b0041bcc9b9502e83fed02823195338c90"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/robots/gr1/robot.xml",
+      "bytes": 28345,
+      "sha256": "c2806641a8e41f10d1daba7b56e2409da37496720deb5a27420b6195bc8fc60d"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/robots/g1/robot.xml",
+      "bytes": 20689,
+      "sha256": "54bc50df758d0e1b3884a6841eb1c02951cd832c19031f320584700ff7c8ccc5"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/robots/jaco/robot.xml",
+      "bytes": 9128,
+      "sha256": "c8410966feb24642b2895170990bcd4786f4d69fa752d03b2235223f043252e1"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/robots/spot/robot.xml",
+      "bytes": 11406,
+      "sha256": "37ad5e0c3c6ac21d4237f79c33208c4962ccb38660c67b0f2173b7e4935ef292"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/robots/spot_arm/robot.xml",
+      "bytes": 6438,
+      "sha256": "82206fe0b542f3b102c1a30bd0924e4360b6ab3848263fac9e40a25ab689f7b7"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/robots/g1_dex3/g1_29dof.urdf",
+      "bytes": 35180,
+      "sha256": "e1dc89366bf96aa33ba4ef211884f6d81320ddd2ac6f8b1ad82986e64008be31"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/robots/g1_dex3/robot.xml",
+      "bytes": 41750,
+      "sha256": "8b867e0c37623c22da5154545f1b7b795085b0ef0296da17e7ebb22c78d68f26"
+    },
+    {
+      "path": "evalue/retail_8/native/robosuite/robosuite/models/assets/robots/g1_dex3/g1_29dof_with_hand.urdf",
+      "bytes": 50047,
+      "sha256": "553bf05fe09513d374d2133421ef3e122b41aba1a6a4781477c3926d88406fd7"
+    },
+    {
+      "path": "evalue/retail_8/native/humanoidbench/scenes/retail/scene.xml",
+      "bytes": 607378,
+      "sha256": "fc8f8e37960d954511ad87a140732434f2fcc5d6e84aa59d3044a57a1ac954b7"
+    },
+    {
+      "path": "evalue/retail_8/native/humanoidbench/scenes/retail/scene_g1.xml",
+      "bytes": 650016,
+      "sha256": "55c870138a3f2e24f9fd44bb797eb55e6f007c1a21e5f331bc651e9a3a6df0a9"
+    },
+    {
+      "path": "evalue/retail_8/native/robocasa-tools/g1_locomotion/assets/g1_29dof.xml",
+      "bytes": 26518,
+      "sha256": "dc461e32b41fa278c415ec9ed8dd0758cfb179cc898f55e7804730fc85eaee3c"
+    },
+    {
+      "path": "evalue/retail_8/native/robocasa-tools/g1_locomotion/assets/g1.xml",
+      "bytes": 27411,
+      "sha256": "76ea075f0cabf78f9dfb7bf371deb153a5b90ac81c0c7532a45e5f8188f6dd67"
+    }
+  ]
+}

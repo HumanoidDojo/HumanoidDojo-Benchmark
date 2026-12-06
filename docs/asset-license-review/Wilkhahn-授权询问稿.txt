@@ -1,0 +1,22 @@
+未发送；请填写团队与联系人。收件入口：info@wilkhahn.de（官网 Imprint）。
+Subject: Permission to redistribute AT chair CAD derivatives in HumanoidDojo robotics benchmark
+
+Dear Wilkhahn team,
+
+We are [team / institution], preparing HumanoidDojo, a robotics simulation and learning benchmark: https://github.com/GuoErXing/HumanoidDojo
+
+Our scene uses your AT chair model from:
+https://www.wilkhahn.com/fileadmin/products/at/cad/Wilkhahn-187-AT-task-chair-3DS.zip
+Selected file: Wilkhahn-0018701-AT-fabric-3ds-metric.3ds
+Selected-file SHA256: c46cee3241fdfa1cb16c52e5f4c86fb1c12f8d319c734bea14d7c60fa010dac0
+
+We imported the geometry, adjusted its scene placement/seat configuration and materials, converted it to simulation/rendering formats, and added collision and caster/contact representations. A task involves a robot moving the wheeled chair between desks.
+
+Could you confirm whether we may publicly redistribute the original selected CAD and these derivative assets within our downloadable benchmark scene packages, hosted on Hugging Face and linked from GitHub? Please also clarify whether downstream users may copy, modify and redistribute the assets for research and commercial robotics development, and whether generated training images, evaluation videos and publication illustrations may be distributed.
+
+If existing terms already grant these uses, please identify the applicable terms and version. Otherwise, would you grant written permission identifying the permitted uses, duration, territory, attribution requirements, and any restrictions? If only a subset is permitted, please distinguish original CAD, converted meshes/collision geometry, and rendered outputs. We will retain your required attribution and avoid suggesting endorsement. We will not apply our code license to your CAD unless expressly permitted.
+
+Please also confirm that the permission covers any third-party rights in the supplied CAD or identify any additional party we should contact.
+
+Thank you,
+[name / institution / email]

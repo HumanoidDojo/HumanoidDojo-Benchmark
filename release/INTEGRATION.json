@@ -1,0 +1,13 @@
+{
+  "candidate_id": "HumanoidDojo-runtime-rc7-20261206",
+  "new_source_profile": "portable/psi0/source-reconstruction/source-manifest.json",
+  "source_snapshot_changes": "release/RC6-SOURCE-CHANGES.json",
+  "derived_dependency_lock": "portable/psi0/gpu/requirements.lock",
+  "historical_source_versions": "benchmark/manifests/source-versions.json",
+  "historical_source_versions_describe_original_archive_only": true,
+  "large_payloads_included": false,
+  "parent_integration_candidate": "HumanoidDojo-training-preparation-rc6-20261206",
+  "runtime_evidence": "validation/runtime",
+  "scene_download_evidence": "validation/scene-downloads",
+  "public_launcher_validation": "validation/rc7-launcher-contracts.json"
+}

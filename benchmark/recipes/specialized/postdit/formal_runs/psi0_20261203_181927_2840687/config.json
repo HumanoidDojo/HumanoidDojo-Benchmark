@@ -1,0 +1,257 @@
+{
+  "source": "sources/training/psi0_xr1_bench2dex_smoke_20261204/formal_runs/psi0_20261203_181927_2840687/config.json",
+  "source_sha256": "ed73e19a2c19fa3e998c160bcf5582427611a4f2198a0f41e3b1e5b8b01d7eab",
+  "status": "archived_specialized_recipe_not_portable_training",
+  "config": {
+    "exp": "psi0_tactile_30hz",
+    "seed": 292285,
+    "auto_tag_run": false,
+    "eval": false,
+    "debug": false,
+    "timestamp": "prepared",
+    "log": {
+      "logging_dir": "logs",
+      "report_to": "wandb",
+      "log_freq": 100
+    },
+    "wandb": {
+      "project": "psi",
+      "entity": null,
+      "group": null,
+      "id": null,
+      "name": null,
+      "resume": "never"
+    },
+    "train": {
+      "num_workers": 4,
+      "overfit_single_batch": false,
+      "name": "finetune",
+      "run_tag": null,
+      "resume_from_checkpoint": null,
+      "skip_resumed_steps": false,
+      "hf_token": ".hf_token",
+      "lora": false,
+      "output_dir": "REQUIRES_BINDING:train",
+      "gradient_accumulation_steps": 1,
+      "mixed_precision": "bf16",
+      "max_grad_norm": 1.0,
+      "optimizer_foreach": null,
+      "train_batch_size": 16,
+      "val_batch_size": 16,
+      "val_num_batches": 20,
+      "checkpointing_steps": 5000,
+      "max_checkpoints_to_keep": 3,
+      "preserve_checkpoint_every": null,
+      "validation_steps": 0,
+      "learning_rate": 0.0001,
+      "lr_scheduler_type": "cosine",
+      "lr_scheduler_kwargs": {
+        "betas": [
+          0.95,
+          0.999
+        ],
+        "weight_decay": 1e-06,
+        "eps": 1e-08
+      },
+      "scheduler_specific_kwargs": {},
+      "data_parallel": "ddp",
+      "sharding_strategy": "full-shard",
+      "deepspeed_config": "REQUIRES_BINDING:zero3.json",
+      "enable_gradient_checkpointing": true,
+      "enable_mixed_precision_training": true,
+      "reduce_in_full_precision": true,
+      "max_training_steps": 40000,
+      "num_train_epochs": null,
+      "warmup_steps": 1000,
+      "warmup_ratio": null
+    },
+    "data": {
+      "transform": {
+        "repack": {
+          "dataset_name": "sonic",
+          "goal_sampling": false,
+          "goal_future_offsets": [
+            1.0,
+            2.0,
+            3.0,
+            4.0
+          ],
+          "goal_end_segment_prob": 0.5,
+          "use_paraphrases": false,
+          "image_keys": [
+            "observation.images.ego_view"
+          ],
+          "state_keys": [
+            "observation.state"
+          ],
+          "action_keys": [
+            "action"
+          ],
+          "instruction_key": "task",
+          "num_past_frames": 0,
+          "action_chunk_size": 64,
+          "state_temporal_jitter": 0,
+          "state_temporal_jitter_prob": 0.0,
+          "pad_action_dim": 104,
+          "pad_state_dim": 72,
+          "action_mask_key": null,
+          "tactile_contract_path": "REQUIRES_BINDING:tactile_contract.json"
+        },
+        "model": {
+          "resize": {
+            "size": [
+              240,
+              320
+            ]
+          },
+          "center_crop": {
+            "size": [
+              240,
+              320
+            ]
+          },
+          "color_jitter": {
+            "brightness": 0.2,
+            "contrast": [
+              0.8,
+              1.2
+            ],
+            "saturation": [
+              0.8,
+              1.2
+            ],
+            "hue": 0.05
+          },
+          "gaussian_noise": {
+            "mean": 0.0,
+            "std": 3.0,
+            "prob_skip": 0.1
+          },
+          "img_aug": true,
+          "view_aug": false,
+          "view_aug_min_scale": 0.85,
+          "view_aug_prob": 1.0,
+          "adaptive_resize": false,
+          "img_sizes": {
+            "egodex": [
+              270,
+              480
+            ],
+            "he": [
+              240,
+              320
+            ]
+          }
+        },
+        "field": {
+          "stat_path": "REQUIRES_BINDING:stats_psi0.json",
+          "action_norm_type": "bounds",
+          "stat_action_keys": [
+            "action"
+          ],
+          "stat_state_keys": [
+            "observation.state"
+          ],
+          "pad_action_dim": 104,
+          "pad_state_dim": 72,
+          "normalize_state": true,
+          "use_norm_mask": false,
+          "state_noise_std": 0.0
+        }
+      },
+      "root_dir": "REQUIRES_BINDING:five-finger",
+      "train_repo_ids": [
+        "S01/30hz",
+        "S02/30hz",
+        "S03/30hz",
+        "S04/30hz"
+      ],
+      "val_repo_ids": [
+        "S01/30hz",
+        "S02/30hz",
+        "S03/30hz",
+        "S04/30hz"
+      ],
+      "task_sample_weights": []
+    },
+    "model": {
+      "use_tactile": true,
+      "resnet_store_path": null,
+      "pretrained_action_header_path": "REQUIRES_BINDING:postpre.sonic1.0.unifolm.2609092156.40k",
+      "rtc": false,
+      "max_delay": 8,
+      "action_dim": 104,
+      "action_chunk_size": 64,
+      "action_exec_horizon": 64,
+      "observation_horizon": 1,
+      "img_chunk": 1,
+      "n_cams": 1,
+      "use_obs": "add_token",
+      "dropout": 0.0,
+      "noise_scheduler": "flow",
+      "train_diffusion_steps": 1000,
+      "eval_diffusion_steps": 8,
+      "share_cam_features": false,
+      "early_fusion": false,
+      "odim": 72,
+      "n_conditions": 0,
+      "token_fusion": "concat",
+      "loss_w": [
+        0.1,
+        0.2,
+        0.1
+      ],
+      "time_dim": 256,
+      "hidden_dim": 1536,
+      "num_blocks": 12,
+      "dim_feedforward": 2048,
+      "nhead": 24,
+      "activation": "gelu",
+      "view_feature_dim": 2048,
+      "use_film": false,
+      "combined_temb": true,
+      "pooled_text_encoder": "clip",
+      "pooled_text_encoder_path": "REQUIRES_BINDING:clip-vit-large-patch14",
+      "pooled_projection_dim": 768,
+      "pooled_cache_path": "REQUIRES_BINDING:clip.pt",
+      "final_layer_norm": true,
+      "qk_norm": "rms_norm",
+      "use_dit": false,
+      "vlm_layer_indices": [
+        3,
+        5,
+        8,
+        10,
+        12,
+        14,
+        17,
+        19,
+        21,
+        23,
+        26,
+        28
+      ],
+      "state_drop_prob": 0.0,
+      "state_as_action_token": true,
+      "state_null_token": true,
+      "state_feature_dropout": 0.0,
+      "weight_decay": 0.01,
+      "model_name_or_path": "REQUIRES_BINDING:postpre.sonic1.0.unifolm.2609092156.40k",
+      "vlm_ckpt_step": null,
+      "tune_vlm": false,
+      "tune_mm_llm": false,
+      "tune_mm_vision": false,
+      "tune_mm_mlp": false,
+      "gradient_checkpointing": false,
+      "lang_backbone_lr": 1e-06,
+      "mm_projector_lr": 0.0001,
+      "vision_tower_lr": 1e-05,
+      "optim": "adamw_torch",
+      "model_max_length": 4096,
+      "data_flatten": true,
+      "data_packing": true,
+      "max_pixels": 451584,
+      "min_pixels": 12544
+    }
+  }
+}

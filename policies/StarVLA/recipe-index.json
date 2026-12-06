@@ -1,0 +1,22 @@
+{
+  "scope": "archived recipe identity; V3 settings must not be silently relabeled as V4",
+  "recipes": [
+    {
+      "path": "benchmark/recipes/apartment_v3_7models_20261130.json",
+      "sha256": "53ce458871393f774052533a411736c7305e14d097f6df7c9080c2b592a51c1b",
+      "dataset": "Dataset.v3/Apartment",
+      "status": "archived_recipe_not_portable_training"
+    }
+  ],
+  "source_versions": [
+    {
+      "model": "starvla",
+      "files": 228,
+      "snapshot_sha256": "95d5f68600d687249910183d214b1ae553c84e8361d1dcc7d2704bbe39436025",
+      "digest_scheme": "sha256(json(sorted path/sha256 records),sort_keys=True,separators comma colon)",
+      "git_evidence": [],
+      "upstream_commit_status": "see_git_evidence_else_unknown",
+      "snapshot_scope": "original archived source snapshot; public export modifications/exclusions recorded in manifests/public-export.json"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "project": "HumanoidDojo",
+  "publication": "references only; weight payloads remain external",
+  "bundles": {
+    "full40-render-control": [
+      {
+        "path": "runtime/driver-data/nvoptix.bin",
+        "bytes": 96596180,
+        "sha256": "0176b00d7b27367a215a3837b05dd5453fe480f9ede2bb8032242c89e0104690",
+        "source": {
+          "url": "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/libnvidia-gl-570_570.211.01-0ubuntu1_amd64.deb",
+          "bytes": 162449846,
+          "sha256": "c8e311d4362a84009dd770a2be60c841d668178a4af907eeccd1c22204594fda",
+          "format": "deb",
+          "member": "./usr/share/nvidia/nvoptix.bin"
+        }
+      },
+      {
+        "path": "runtime_assets/humanoidbench/models/groot_wbc/GR00T-WholeBodyControl-Balance.onnx",
+        "bytes": 1886682,
+        "sha256": "f645da599d4ca3d29ed273c8f4712620bb680d34977469ca3aeabe5bb9631c18",
+        "source": {
+          "url": "https://media.githubusercontent.com/media/NVlabs/GR00T-WholeBodyControl/1e1ec4f5f27e6c3e03048f693bd7c60cce04afda/decoupled_wbc/sim2mujoco/resources/robots/g1/policy/GR00T-WholeBodyControl-Balance.onnx",
+          "bytes": 1886682,
+          "sha256": "f645da599d4ca3d29ed273c8f4712620bb680d34977469ca3aeabe5bb9631c18",
+          "format": "raw",
+          "repository": "NVlabs/GR00T-WholeBodyControl",
+          "revision": "1e1ec4f5f27e6c3e03048f693bd7c60cce04afda",
+          "metadata_verified": true
+        }
+      },
+      {
+        "path": "runtime_assets/humanoidbench/models/groot_wbc/GR00T-WholeBodyControl-Walk.onnx",
+        "bytes": 1886682,
+        "sha256": "7c82255b6905ffcc4468fa7f8ddcf7b70db168cf1042107ccab887cb6a8e5407",
+        "source": {
+          "url": "https://media.githubusercontent.com/media/NVlabs/GR00T-WholeBodyControl/1e1ec4f5f27e6c3e03048f693bd7c60cce04afda/decoupled_wbc/sim2mujoco/resources/robots/g1/policy/GR00T-WholeBodyControl-Walk.onnx",
+          "bytes": 1886682,
+          "sha256": "7c82255b6905ffcc4468fa7f8ddcf7b70db168cf1042107ccab887cb6a8e5407",
+          "format": "raw",
+          "repository": "NVlabs/GR00T-WholeBodyControl",
+          "revision": "1e1ec4f5f27e6c3e03048f693bd7c60cce04afda",
+          "metadata_verified": true
+        }
+      },
+      {
+        "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/robots/policy/adapter_jit.pt",
+        "bytes": 1661974,
+        "sha256": "159c5f691e55f68c68e2d98e287f4f87baa54e79759c04e06af3bdbc8f8edc98",
+        "source": {
+          "url": "https://media.githubusercontent.com/media/physical-superintelligence-lab/SIMPLE/5d6c6a8208468f6aa16bcc73e216e79efffd43ae/src/simple/robots/policy/adapter_jit.pt",
+          "bytes": 1661974,
+          "sha256": "159c5f691e55f68c68e2d98e287f4f87baa54e79759c04e06af3bdbc8f8edc98",
+          "format": "raw",
+          "repository": "physical-superintelligence-lab/SIMPLE",
+          "revision": "5d6c6a8208468f6aa16bcc73e216e79efffd43ae",
+          "metadata_verified": true
+        }
+      },
+      {
+        "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/robots/policy/adapter_norm_stats.pt",
+        "bytes": 1996,
+        "sha256": "5adc634a7c5928b7d0a4ede15dbed4371b665b6972d706f32416350028e1956a",
+        "source": {
+          "url": "https://media.githubusercontent.com/media/physical-superintelligence-lab/SIMPLE/5d6c6a8208468f6aa16bcc73e216e79efffd43ae/src/simple/robots/policy/adapter_norm_stats.pt",
+          "bytes": 1996,
+          "sha256": "5adc634a7c5928b7d0a4ede15dbed4371b665b6972d706f32416350028e1956a",
+          "format": "raw",
+          "repository": "physical-superintelligence-lab/SIMPLE",
+          "revision": "5d6c6a8208468f6aa16bcc73e216e79efffd43ae",
+          "metadata_verified": true
+        }
+      },
+      {
+        "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/robots/policy/amo_jit.pt",
+        "bytes": 17819339,
+        "sha256": "6d867ed2dd2261d0f02a5e81d2b7f92802be30f3d36570fb7c4b18707649ef3f",
+        "source": {
+          "url": "https://media.githubusercontent.com/media/physical-superintelligence-lab/SIMPLE/5d6c6a8208468f6aa16bcc73e216e79efffd43ae/src/simple/robots/policy/amo_jit.pt",
+          "bytes": 17819339,
+          "sha256": "6d867ed2dd2261d0f02a5e81d2b7f92802be30f3d36570fb7c4b18707649ef3f",
+          "format": "raw",
+          "repository": "physical-superintelligence-lab/SIMPLE",
+          "revision": "5d6c6a8208468f6aa16bcc73e216e79efffd43ae",
+          "metadata_verified": true
+        }
+      },
+      {
+        "path": "runtime_assets/sonic/gear_sonic_deploy/policy/release/model_decoder.onnx",
+        "bytes": 40900688,
+        "sha256": "c7241a123eaa36b5d64bad19540efde93cac1ad443bd4572fd12ca99898118ed",
+        "source": {
+          "url": "https://huggingface.co/nvidia/GEAR-SONIC/resolve/6733128a3d8a523b1418b06bca3cdf61c8b0987f/model_decoder.onnx",
+          "bytes": 40900688,
+          "sha256": "c7241a123eaa36b5d64bad19540efde93cac1ad443bd4572fd12ca99898118ed",
+          "format": "raw",
+          "repository": "nvidia/GEAR-SONIC",
+          "revision": "6733128a3d8a523b1418b06bca3cdf61c8b0987f",
+          "metadata_verified": true
+        }
+      },
+      {
+        "path": "runtime_assets/sonic/gear_sonic_deploy/policy/release/model_encoder.onnx",
+        "bytes": 50100513,
+        "sha256": "013ab0287236aa2721e13f1e936d699db982302d0de0bfcdae76d5c3245362d3",
+        "source": {
+          "url": "https://huggingface.co/nvidia/GEAR-SONIC/resolve/6733128a3d8a523b1418b06bca3cdf61c8b0987f/model_encoder.onnx",
+          "bytes": 50100513,
+          "sha256": "013ab0287236aa2721e13f1e936d699db982302d0de0bfcdae76d5c3245362d3",
+          "format": "raw",
+          "repository": "nvidia/GEAR-SONIC",
+          "revision": "6733128a3d8a523b1418b06bca3cdf61c8b0987f",
+          "metadata_verified": true
+        }
+      }
+    ],
+    "fivefinger-render-control": [
+      {
+        "path": "sonic/gear_sonic_deploy/policy/release/model_decoder.onnx",
+        "bytes": 40900688,
+        "sha256": "c7241a123eaa36b5d64bad19540efde93cac1ad443bd4572fd12ca99898118ed",
+        "source": {
+          "url": "https://huggingface.co/nvidia/GEAR-SONIC/resolve/6733128a3d8a523b1418b06bca3cdf61c8b0987f/model_decoder.onnx",
+          "bytes": 40900688,
+          "sha256": "c7241a123eaa36b5d64bad19540efde93cac1ad443bd4572fd12ca99898118ed",
+          "format": "raw",
+          "repository": "nvidia/GEAR-SONIC",
+          "revision": "6733128a3d8a523b1418b06bca3cdf61c8b0987f",
+          "metadata_verified": true
+        }
+      },
+      {
+        "path": "sonic/gear_sonic_deploy/policy/release/model_encoder.onnx",
+        "bytes": 50100513,
+        "sha256": "013ab0287236aa2721e13f1e936d699db982302d0de0bfcdae76d5c3245362d3",
+        "source": {
+          "url": "https://huggingface.co/nvidia/GEAR-SONIC/resolve/6733128a3d8a523b1418b06bca3cdf61c8b0987f/model_encoder.onnx",
+          "bytes": 50100513,
+          "sha256": "013ab0287236aa2721e13f1e936d699db982302d0de0bfcdae76d5c3245362d3",
+          "format": "raw",
+          "repository": "nvidia/GEAR-SONIC",
+          "revision": "6733128a3d8a523b1418b06bca3cdf61c8b0987f",
+          "metadata_verified": true
+        }
+      }
+    ],
+    "fivefinger-cpu": [
+      {
+        "path": "control/sonic/model_decoder.onnx",
+        "bytes": 40900688,
+        "sha256": "c7241a123eaa36b5d64bad19540efde93cac1ad443bd4572fd12ca99898118ed",
+        "source": {
+          "url": "https://huggingface.co/nvidia/GEAR-SONIC/resolve/6733128a3d8a523b1418b06bca3cdf61c8b0987f/model_decoder.onnx",
+          "bytes": 40900688,
+          "sha256": "c7241a123eaa36b5d64bad19540efde93cac1ad443bd4572fd12ca99898118ed",
+          "format": "raw",
+          "repository": "nvidia/GEAR-SONIC",
+          "revision": "6733128a3d8a523b1418b06bca3cdf61c8b0987f",
+          "metadata_verified": true
+        }
+      },
+      {
+        "path": "control/sonic/model_encoder.onnx",
+        "bytes": 50100513,
+        "sha256": "013ab0287236aa2721e13f1e936d699db982302d0de0bfcdae76d5c3245362d3",
+        "source": {
+          "url": "https://huggingface.co/nvidia/GEAR-SONIC/resolve/6733128a3d8a523b1418b06bca3cdf61c8b0987f/model_encoder.onnx",
+          "bytes": 50100513,
+          "sha256": "013ab0287236aa2721e13f1e936d699db982302d0de0bfcdae76d5c3245362d3",
+          "format": "raw",
+          "repository": "nvidia/GEAR-SONIC",
+          "revision": "6733128a3d8a523b1418b06bca3cdf61c8b0987f",
+          "metadata_verified": true
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,648 @@
+[
+  {
+    "asset": "food_beverage_can_d01",
+    "instances_in_packaged_replacement_report": 24,
+    "source_repository": "https://huggingface.co/datasets/nvidia/simready-assets",
+    "source_revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+    "license": "CC-BY-4.0",
+    "license_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_beverage_can_d01/.metadata/LICENSE.txt",
+    "license_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "notice_path": "third_party/simready-notices/food_beverage_can_d01/LICENSE.txt",
+    "matched_file_entries": [
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/4fd8bd13b3833fe4e14e.png",
+        "sha256": "4fd8bd13b3833fe4e14e78064a43a209167f0bee63a332bda021fe39a20453ee"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/5844977d56e2d41a0ccf.png",
+        "sha256": "5844977d56e2d41a0ccf14e87da6c2e0544f181c2812c94d8eb4c056a902b5f6"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/a0946168e1e4a7181633.png",
+        "sha256": "a0946168e1e4a7181633fb3e3f0a3c5bd9f0527c85e8f1619c25fae4dc33426f"
+      }
+    ],
+    "merged_geometry_verified": false
+  },
+  {
+    "asset": "food_beverage_can_b01",
+    "instances_in_packaged_replacement_report": 32,
+    "source_repository": "https://huggingface.co/datasets/nvidia/simready-assets",
+    "source_revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+    "license": "CC-BY-4.0",
+    "license_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_beverage_can_b01/.metadata/LICENSE.txt",
+    "license_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "notice_path": "third_party/simready-notices/food_beverage_can_b01/LICENSE.txt",
+    "matched_file_entries": [
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/309a93fe49f8de888f5e.png",
+        "sha256": "309a93fe49f8de888f5efca63908642ebcd09da07c64953b5fb27d5f1f35dbbf"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/3133b1c7df7b5f981344.png",
+        "sha256": "3133b1c7df7b5f981344d903eb4ab4a55183418554faa2307e914e655b888a70"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/3c366906cfdb52ee99f3.png",
+        "sha256": "3c366906cfdb52ee99f3428b119928f56f193687d1e2ff9357fe6af351ce4538"
+      }
+    ],
+    "merged_geometry_verified": false
+  },
+  {
+    "asset": "food_beverage_can_c01",
+    "instances_in_packaged_replacement_report": 20,
+    "source_repository": "https://huggingface.co/datasets/nvidia/simready-assets",
+    "source_revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+    "license": "CC-BY-4.0",
+    "license_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_beverage_can_c01/.metadata/LICENSE.txt",
+    "license_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "notice_path": "third_party/simready-notices/food_beverage_can_c01/LICENSE.txt",
+    "matched_file_entries": [
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/189a6087e0abf6182222.png",
+        "sha256": "189a6087e0abf6182222d00309ea221e61af85bc1466ef2874ae85d210f38f4b"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/42b621290ac70c8f16cf.png",
+        "sha256": "42b621290ac70c8f16cfdae0a068674b397c49e450993126a63f3ec55fb701bc"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/931e61efd33ac8551758.png",
+        "sha256": "931e61efd33ac85517588f5414a275b999fa2c0864e7490a492e725051cc952d"
+      }
+    ],
+    "merged_geometry_verified": false
+  },
+  {
+    "asset": "food_canned_fruit_a01",
+    "instances_in_packaged_replacement_report": 22,
+    "source_repository": "https://huggingface.co/datasets/nvidia/simready-assets",
+    "source_revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+    "license": "CC-BY-4.0",
+    "license_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_canned_fruit_a01/.metadata/LICENSE.txt",
+    "license_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "notice_path": "third_party/simready-notices/food_canned_fruit_a01/LICENSE.txt",
+    "matched_file_entries": [],
+    "merged_geometry_verified": false
+  },
+  {
+    "asset": "food_beverage_bottledDrink_a01",
+    "instances_in_packaged_replacement_report": 38,
+    "source_repository": "https://huggingface.co/datasets/nvidia/simready-assets",
+    "source_revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+    "license": "CC-BY-4.0",
+    "license_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_beverage_bottledDrink_a01/.metadata/LICENSE.txt",
+    "license_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "notice_path": "third_party/simready-notices/food_beverage_bottledDrink_a01/LICENSE.txt",
+    "matched_file_entries": [
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/1a0fab3792b32fb4d8c8.png",
+        "sha256": "1a0fab3792b32fb4d8c8d452bf80e6af25cc5d09b48cb781817b43cd074d8535"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/56ac2abe11402cb0574b.png",
+        "sha256": "56ac2abe11402cb0574b536b8f3c509d735db5af76a1bb482beafe18d93ab93d"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/e4ed3480c01060e02e92.png",
+        "sha256": "e4ed3480c01060e02e924dd06e6b39ab9ed170502e4ffe6ceeb711f5d5ca88f0"
+      }
+    ],
+    "merged_geometry_verified": false
+  },
+  {
+    "asset": "food_beverage_bottledWater_b01",
+    "instances_in_packaged_replacement_report": 43,
+    "source_repository": "https://huggingface.co/datasets/nvidia/simready-assets",
+    "source_revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+    "license": "CC-BY-4.0",
+    "license_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_beverage_bottledWater_b01/.metadata/LICENSE.txt",
+    "license_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "notice_path": "third_party/simready-notices/food_beverage_bottledWater_b01/LICENSE.txt",
+    "matched_file_entries": [
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/615d819b457c051f6a7b.png",
+        "sha256": "615d819b457c051f6a7ba57b9efab98953e0914eafb50ec535b90c548c48e1d6"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/7c766f1aa65c83888d2d.png",
+        "sha256": "7c766f1aa65c83888d2d2ea0a3e3cbcc5206a9ca499fc6cdac2467840466bb84"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/e329429d449792558b2a.png",
+        "sha256": "e329429d449792558b2aa1a876a8cf587c3cc2499f987184f22b4f0859a629ee"
+      }
+    ],
+    "merged_geometry_verified": false
+  },
+  {
+    "asset": "food_beverage_bottledDrink_b01",
+    "instances_in_packaged_replacement_report": 20,
+    "source_repository": "https://huggingface.co/datasets/nvidia/simready-assets",
+    "source_revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+    "license": "CC-BY-4.0",
+    "license_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_beverage_bottledDrink_b01/.metadata/LICENSE.txt",
+    "license_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "notice_path": "third_party/simready-notices/food_beverage_bottledDrink_b01/LICENSE.txt",
+    "matched_file_entries": [
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/089c6099c56fed58c8bb.png",
+        "sha256": "089c6099c56fed58c8bbed0a27ab71ce87f77fc708b34a0ae1dce8125a50d3dc"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/2423bf12de68612ab91a.png",
+        "sha256": "2423bf12de68612ab91a763c30f2ad0b65feb6d966f2c02a5410ebd42f680cc2"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/8972613e007232e410b4.png",
+        "sha256": "8972613e007232e410b4d0e661964267f123492c720426cfaf972f2226fa4f7b"
+      }
+    ],
+    "merged_geometry_verified": false
+  },
+  {
+    "asset": "food_beverage_beerBottle_a01",
+    "instances_in_packaged_replacement_report": 40,
+    "source_repository": "https://huggingface.co/datasets/nvidia/simready-assets",
+    "source_revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+    "license": "CC-BY-4.0",
+    "license_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_beverage_beerBottle_a01/.metadata/LICENSE.txt",
+    "license_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "notice_path": "third_party/simready-notices/food_beverage_beerBottle_a01/LICENSE.txt",
+    "matched_file_entries": [
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/4765c56c91107a041603.png",
+        "sha256": "4765c56c91107a041603a6214d5ab4b65b6c17f142ea18a5cbbe966bf637f151"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/6bc2df357e4a11be2419.png",
+        "sha256": "6bc2df357e4a11be2419deb79db754bab28b762b69bed40d13097edf6c7aa400"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/ba19b904ce7985507e2b.png",
+        "sha256": "ba19b904ce7985507e2b3895e27846e0bfa2930a38dc9ef91f286c4d4fc0b91e"
+      }
+    ],
+    "merged_geometry_verified": false
+  },
+  {
+    "asset": "dishware_cup_paper_stacked_a01",
+    "instances_in_packaged_replacement_report": 18,
+    "source_repository": "https://huggingface.co/datasets/nvidia/simready-assets",
+    "source_revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+    "license": "CC-BY-4.0",
+    "license_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/dishware_cup_paper_stacked_a01/.metadata/LICENSE.txt",
+    "license_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "notice_path": "third_party/simready-notices/dishware_cup_paper_stacked_a01/LICENSE.txt",
+    "matched_file_entries": [
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/20ca15e166d645bdfc36.png",
+        "sha256": "20ca15e166d645bdfc36fa3ad506c31a989cf5a6f4cffaf03bdba93156f63d34"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/7f1cbb912c4ab53e6f3e.png",
+        "sha256": "7f1cbb912c4ab53e6f3eb9f042377d010eb79f03b4cd537f863c4fe18498b420"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/b13ef6834fc20663e666.png",
+        "sha256": "b13ef6834fc20663e6668f9a971c6fe69ac8893cbd6f6182b32da7a388853ecc"
+      }
+    ],
+    "merged_geometry_verified": false
+  },
+  {
+    "asset": "computer_terminal_pos_c01",
+    "instances_in_packaged_replacement_report": 2,
+    "source_repository": "https://huggingface.co/datasets/nvidia/simready-assets",
+    "source_revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+    "license": "CC-BY-4.0",
+    "license_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/computer_terminal_pos_c01/.metadata/LICENSE.txt",
+    "license_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "notice_path": "third_party/simready-notices/computer_terminal_pos_c01/LICENSE.txt",
+    "matched_file_entries": [
+      {
+        "bundle": "full40-render-control",
+        "path": "figure_dojo/工厂_IsaacSim_USD/assets/textures/factory_source/0f3f8d8c7f3b877b2845b7758b37cc.png",
+        "sha256": "0f3f8d8c7f3b877b2845b7758b37cc321a7183ebf8e7277955541e6ddc722347"
+      },
+      {
+        "bundle": "full40-render-control",
+        "path": "figure_dojo/工厂_IsaacSim_USD/assets/textures/factory_source/c148f0ce7cf4db0dae561fdb305c82.png",
+        "sha256": "c148f0ce7cf4db0dae561fdb305c822b131a9b606f2f4dccefcc0505e43c8e1c"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/15a4e18b95c19bcccc35.png",
+        "sha256": "15a4e18b95c19bcccc358a4014aaad21230ee407f5a54d8359abfdbe1dcb4e3a"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/35ca07a29ddc32e53fa6.png",
+        "sha256": "35ca07a29ddc32e53fa6b7fdb96b142ed472a1bc88d2d420333d1909acceb2da"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/d8de833e98566106b33e.png",
+        "sha256": "d8de833e98566106b33efeb8c93ade735c234b3512fc1e028d918a0fad6263cd"
+      }
+    ],
+    "merged_geometry_verified": false
+  },
+  {
+    "asset": "computer_printer_barcode_a01",
+    "instances_in_packaged_replacement_report": 2,
+    "source_repository": "https://huggingface.co/datasets/nvidia/simready-assets",
+    "source_revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+    "license": "CC-BY-4.0",
+    "license_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/computer_printer_barcode_a01/.metadata/LICENSE.txt",
+    "license_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "notice_path": "third_party/simready-notices/computer_printer_barcode_a01/LICENSE.txt",
+    "matched_file_entries": [
+      {
+        "bundle": "full40-render-control",
+        "path": "figure_dojo/办公室_IsaacSim_USD/look/textures/T_Metal_Glossy_A_Albedo.png",
+        "sha256": "4e233488d3d42d94fc8889dde78ca8e546cd5fed08d51f5373384964c9b3a6e5"
+      },
+      {
+        "bundle": "full40-render-control",
+        "path": "figure_dojo/办公室_IsaacSim_USD/look/textures/T_Metal_Glossy_A_Normal.png",
+        "sha256": "e8254a2ca1b07a70fd151f752acb75b763bbcafb38681ddbb8a000f3452d2da3"
+      },
+      {
+        "bundle": "full40-render-control",
+        "path": "figure_dojo/办公室_IsaacSim_USD/look/textures/T_Metal_Glossy_A_ORM.png",
+        "sha256": "48f7f6d85358d271f393382ee013635e970bf1ff4d5d66d91537a2f423f1361c"
+      },
+      {
+        "bundle": "full40-render-control",
+        "path": "figure_dojo/办公室_IsaacSim_USD/look/textures/T_Plastic_Black_A_Albedo.png",
+        "sha256": "00ad88d4a87014911c9bbbf554544621595c44313197a5d2004a7df340f69cdd"
+      },
+      {
+        "bundle": "full40-render-control",
+        "path": "figure_dojo/办公室_IsaacSim_USD/look/textures/T_Plastic_Black_A_Normal.png",
+        "sha256": "531220b1e6d692b3f6f72a31f73c36cf9fe4a233a195e350156afaac81b5abf2"
+      },
+      {
+        "bundle": "full40-render-control",
+        "path": "figure_dojo/办公室_IsaacSim_USD/look/textures/T_Plastic_Black_A_ORM.png",
+        "sha256": "86a06701c6898c5d0026c92432c01a06ca43b34eb37f08376b9746f0ffa8b6b5"
+      },
+      {
+        "bundle": "full40-render-control",
+        "path": "figure_dojo/办公室_IsaacSim_USD/look/textures/T_Plastic_Glossy_Black_A_Albedo.png",
+        "sha256": "41b2ed241d07a23cda60ed5f7bca1b67cf49aaa195a9e7391f08d5c2c05de2f3"
+      },
+      {
+        "bundle": "full40-render-control",
+        "path": "figure_dojo/办公室_IsaacSim_USD/look/textures/T_Plastic_Glossy_Black_A_Normal.png",
+        "sha256": "9cabb2f91d006f9ecca17dd14e4e568505f5e29a231c39d886952943a08a3145"
+      },
+      {
+        "bundle": "full40-render-control",
+        "path": "figure_dojo/办公室_IsaacSim_USD/look/textures/T_Plastic_Glossy_Black_A_ORM.png",
+        "sha256": "230ac43de27e78878c2cb8f1cefc7fe5250a0b8f71fc6fdf83b0a48df4db72e5"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/00ad88d4a87014911c9b.png",
+        "sha256": "00ad88d4a87014911c9bbbf554544621595c44313197a5d2004a7df340f69cdd"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/13a6f8c04ba3102ad702.png",
+        "sha256": "13a6f8c04ba3102ad702bfd785d5c3045eaf55b23f6677a0b8ea8fdc7e16a26c"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/21a6d36dc7a3f23e72e2.png",
+        "sha256": "21a6d36dc7a3f23e72e2886bf39da39ba17a6ce4a8751d5a1a73ee0bac3d848f"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/230ac43de27e78878c2c.png",
+        "sha256": "230ac43de27e78878c2cb8f1cefc7fe5250a0b8f71fc6fdf83b0a48df4db72e5"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/24f1d4379e9e0eb06108.png",
+        "sha256": "24f1d4379e9e0eb0610853e0e3f8f2db8b912e42fea704528c0262882da2a7ed"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/2df68c99a98b062217be.png",
+        "sha256": "2df68c99a98b062217be75bd164dd3f40b11f0968869d752baa81f30d8e4f98f"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/2f7c2b5628e1229554e1.png",
+        "sha256": "2f7c2b5628e1229554e10b799291d57934bfb1314fd2c5a7ec0d5e44e0d82b5c"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/39b0ec860ba5e5f94578.png",
+        "sha256": "39b0ec860ba5e5f945787792c90f1d03382dba4188db3b6a2c4fbe0c46de89d3"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/41b2ed241d07a23cda60.png",
+        "sha256": "41b2ed241d07a23cda60ed5f7bca1b67cf49aaa195a9e7391f08d5c2c05de2f3"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/43822bd5794bdd3f88fd.png",
+        "sha256": "43822bd5794bdd3f88fd23b7bc51cb964fe790816ce42ec05894239f9850286e"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/48f7f6d85358d271f393.png",
+        "sha256": "48f7f6d85358d271f393382ee013635e970bf1ff4d5d66d91537a2f423f1361c"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/4afde307066d971a1535.png",
+        "sha256": "4afde307066d971a1535dce49b4605a9e58810bd11e591285ba834b9e58b4723"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/4e233488d3d42d94fc88.png",
+        "sha256": "4e233488d3d42d94fc8889dde78ca8e546cd5fed08d51f5373384964c9b3a6e5"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/4e601c396e1c6eedb42e.png",
+        "sha256": "4e601c396e1c6eedb42e6acab78a70074f43cca06c3fd2843c41a3670d6cc3ba"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/531220b1e6d692b3f6f7.png",
+        "sha256": "531220b1e6d692b3f6f72a31f73c36cf9fe4a233a195e350156afaac81b5abf2"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/59e069a0a014f9d6ef72.png",
+        "sha256": "59e069a0a014f9d6ef72f84064a530e3ef846b124d029c5827ae24500cc5f165"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/6451858b67102e846e09.png",
+        "sha256": "6451858b67102e846e097c88a049b14a867560e49aabe1d61d31b2ccb0ae7ea4"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/683c66c78efa77347178.png",
+        "sha256": "683c66c78efa77347178a6fa7c47242351e5ec59317eefd235525dc6dcaa5d1a"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/690895960b1ae26b2993.png",
+        "sha256": "690895960b1ae26b29933971bd3b1077bdee620f1ec031b50f29e632b498f86a"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/86a06701c6898c5d0026.png",
+        "sha256": "86a06701c6898c5d0026c92432c01a06ca43b34eb37f08376b9746f0ffa8b6b5"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/956abf8e162b955c8a64.png",
+        "sha256": "956abf8e162b955c8a642a09e7d9b7f3287c3aeea8673227e1def9a5ec88f52c"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/9b3f4d4be323528e6f23.png",
+        "sha256": "9b3f4d4be323528e6f23d3d8c9d510a6312bc7eb1df4b4c1e5bd36d535c8e2ca"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/9cabb2f91d006f9ecca1.png",
+        "sha256": "9cabb2f91d006f9ecca17dd14e4e568505f5e29a231c39d886952943a08a3145"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/b0e3182b3ba4892cd23a.png",
+        "sha256": "b0e3182b3ba4892cd23a359f7ce37c00612636c3dab824a000654be230c03614"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/bcfca209c1dfadea9397.png",
+        "sha256": "bcfca209c1dfadea93972b27a7d11d84366679f90e0e26bc6152f3e4abe281ac"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/e0719e8c3c19fb31c425.png",
+        "sha256": "e0719e8c3c19fb31c4254b93d671939be59ba9e0b55409608b502cea17d0c834"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/e77d827725cac762bc9e.png",
+        "sha256": "e77d827725cac762bc9e6d8c5b169c9dd5ca1ac7ea80ce3bb8849f0f2dcb2a7b"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/e8254a2ca1b07a70fd15.png",
+        "sha256": "e8254a2ca1b07a70fd151f752acb75b763bbcafb38681ddbb8a000f3452d2da3"
+      }
+    ],
+    "merged_geometry_verified": false
+  },
+  {
+    "asset": "computer_scanner_barcode_b01",
+    "instances_in_packaged_replacement_report": 2,
+    "source_repository": "https://huggingface.co/datasets/nvidia/simready-assets",
+    "source_revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+    "license": "CC-BY-4.0",
+    "license_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/computer_scanner_barcode_b01/.metadata/LICENSE.txt",
+    "license_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "notice_path": "third_party/simready-notices/computer_scanner_barcode_b01/LICENSE.txt",
+    "matched_file_entries": [
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/0c894b21dfd1c527376a.png",
+        "sha256": "0c894b21dfd1c527376aaaba92828ef33d5071e468f91ff7a90f6957343f8c3b"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/bdd74cf9b0794ad4ddaa.png",
+        "sha256": "bdd74cf9b0794ad4ddaaf21c515fb951352d7ac74cb905b2b6c8f9e3ff250a28"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/c634e876c20d49174875.png",
+        "sha256": "c634e876c20d49174875c45afe7fc0f1d0ad2c34ab4330d47e3780c266167014"
+      }
+    ],
+    "merged_geometry_verified": false
+  },
+  {
+    "asset": "facilityEquipment_beverageFridge_display_a01",
+    "instances_in_packaged_replacement_report": 1,
+    "source_repository": "https://huggingface.co/datasets/nvidia/simready-assets",
+    "source_revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+    "license": "CC-BY-4.0",
+    "license_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/facilityEquipment_beverageFridge_display_a01/.metadata/LICENSE.txt",
+    "license_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "notice_path": "third_party/simready-notices/facilityEquipment_beverageFridge_display_a01/LICENSE.txt",
+    "matched_file_entries": [
+      {
+        "bundle": "full40-render-control",
+        "path": "figure_dojo/工厂_IsaacSim_USD/assets/textures/factory_source/50c9be331ece773c992fddd42d2440.png",
+        "sha256": "50c9be331ece773c992fddd42d2440bcbc01b3bfcf1992f96b6ecf22bf9db6d2"
+      },
+      {
+        "bundle": "full40-render-control",
+        "path": "figure_dojo/工厂_IsaacSim_USD/assets/textures/factory_source/c840f18380e08ec52d43ebe660d0f1.png",
+        "sha256": "c840f18380e08ec52d43ebe660d0f1290122fec5ae7c43cf8a987b0163661da9"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/20fe51937828869ed01a.png",
+        "sha256": "20fe51937828869ed01a3fdd330de761802d080dbe052250f2a26720d1f73335"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/c6a0ba336a804cd04da8.png",
+        "sha256": "c6a0ba336a804cd04da8406859bd40323c3eee783ef879ee8cf1699de5d82f60"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/d46c66b0ab96a5739d71.png",
+        "sha256": "d46c66b0ab96a5739d711fca23b0352de29ca2b9c3f064e35485c6292e44ef3a"
+      }
+    ],
+    "merged_geometry_verified": false
+  },
+  {
+    "asset": "food_produce_apple_grannySmith_a01",
+    "instances_in_packaged_replacement_report": 18,
+    "source_repository": "https://huggingface.co/datasets/nvidia/simready-assets",
+    "source_revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+    "license": "CC-BY-4.0",
+    "license_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_apple_grannySmith_a01/.metadata/LICENSE.txt",
+    "license_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "notice_path": "third_party/simready-notices/food_produce_apple_grannySmith_a01/LICENSE.txt",
+    "matched_file_entries": [],
+    "merged_geometry_verified": false
+  },
+  {
+    "asset": "food_produce_lemon_a01",
+    "instances_in_packaged_replacement_report": 9,
+    "source_repository": "https://huggingface.co/datasets/nvidia/simready-assets",
+    "source_revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+    "license": "CC-BY-4.0",
+    "license_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_lemon_a01/.metadata/LICENSE.txt",
+    "license_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "notice_path": "third_party/simready-notices/food_produce_lemon_a01/LICENSE.txt",
+    "matched_file_entries": [
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/0201291bc1d16082671c.png",
+        "sha256": "0201291bc1d16082671c90986c92158127b9707efb6430556164cf5de1301234"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/137c64dba92dee701f06.png",
+        "sha256": "137c64dba92dee701f0608fe3fa84f78622624f7aac63145801476e1e071b249"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/8ce49c26d6d8384fe581.png",
+        "sha256": "8ce49c26d6d8384fe581db0c7686abd9506d9cc9b9519217a055eb3a06602a30"
+      }
+    ],
+    "merged_geometry_verified": false
+  },
+  {
+    "asset": "food_produce_apple_b01",
+    "instances_in_packaged_replacement_report": 9,
+    "source_repository": "https://huggingface.co/datasets/nvidia/simready-assets",
+    "source_revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+    "license": "CC-BY-4.0",
+    "license_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_apple_b01/.metadata/LICENSE.txt",
+    "license_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "notice_path": "third_party/simready-notices/food_produce_apple_b01/LICENSE.txt",
+    "matched_file_entries": [
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/c3060e34d5354f9c9b9e.png",
+        "sha256": "c3060e34d5354f9c9b9e70738c565917c3d94dd34d23f4a915b6bc9341c08cbb"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/d04e6e553351093e9018.png",
+        "sha256": "d04e6e553351093e901874e3230d18c5d920b8d5154ffb959e58425e4fe93369"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/f6125015a78e91c51511.png",
+        "sha256": "f6125015a78e91c5151145af61a6d0238d80f0c0b71c228d886a32c507b41128"
+      }
+    ],
+    "merged_geometry_verified": false
+  },
+  {
+    "asset": "food_produce_orange_a01",
+    "instances_in_packaged_replacement_report": 9,
+    "source_repository": "https://huggingface.co/datasets/nvidia/simready-assets",
+    "source_revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+    "license": "CC-BY-4.0",
+    "license_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_produce_orange_a01/.metadata/LICENSE.txt",
+    "license_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "notice_path": "third_party/simready-notices/food_produce_orange_a01/LICENSE.txt",
+    "matched_file_entries": [
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/12a9a167dd3cef70234c.png",
+        "sha256": "12a9a167dd3cef70234c50764d215143de442d5bbf2eba876a6f2f85c4707630"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/7b44c192122d65d08f07.png",
+        "sha256": "7b44c192122d65d08f07ce623f5d8926c8fdcd41aa40a4ca80b404d7f6616f3e"
+      },
+      {
+        "bundle": "fivefinger-render-control",
+        "path": "Right80_Portable/Store_Right80/textures/source/c1882eff32903d29b993.png",
+        "sha256": "c1882eff32903d29b9936114362bc4a1485ef0305799e14609bad89731a5e8f4"
+      }
+    ],
+    "merged_geometry_verified": false
+  },
+  {
+    "asset": "food_box_cracker_a01",
+    "instances_in_packaged_replacement_report": 72,
+    "source_repository": "https://huggingface.co/datasets/nvidia/simready-assets",
+    "source_revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+    "license": "CC-BY-4.0",
+    "license_url": "https://huggingface.co/datasets/nvidia/simready-assets/resolve/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/food_box_cracker_a01/.metadata/LICENSE.txt",
+    "license_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "notice_path": "third_party/simready-notices/food_box_cracker_a01/LICENSE.txt",
+    "matched_file_entries": [],
+    "merged_geometry_verified": false
+  }
+]

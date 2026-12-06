@@ -1,0 +1,49 @@
+{
+  "status": "H01_historical_reference_execution_and_replay_passed",
+  "task_success": false,
+  "stage_score": 0.0,
+  "termination": "timeout",
+  "physics_steps": 91000,
+  "scored_physics_steps": 90000,
+  "policy_calls": 900,
+  "formal_denominator": 0,
+  "release_ready": false,
+  "validation": "../validation/m3/historical_h01_40000.json",
+  "capture_core_sha256": {
+    "README.md": "e578024b4c1728a99810b7ba5fa12151d182729caeac65ad4acfa52c08ffea41",
+    "ipc.py": "f481d6ed977ee16464fcc6401d20f793d7c1428bafb050f614105dafc2de62e8",
+    "physics.py": "c08d09860c70f8deb901a52daa202996d65323ebc16d155be504a1e3ad017d52",
+    "policy_service.py": "2d1fbc0274c2a779f21cf0ae56a3469d797e1a768eb185d5253f444bda680edd",
+    "renderer-derivation.json": "93ac9ccee1c6d0a5661607c045d0b316b0ea7efba82a71b230cec03e188427e2",
+    "renderer_service.py": "76e2ff3c9c51a94744a42f2c0f6efa0039ab6e80bfc6bd7bd87f848d652a0cf5"
+  },
+  "current_core_sha256": {
+    "README.md": "e578024b4c1728a99810b7ba5fa12151d182729caeac65ad4acfa52c08ffea41",
+    "ipc.py": "f481d6ed977ee16464fcc6401d20f793d7c1428bafb050f614105dafc2de62e8",
+    "physics.py": "ac9d277871f15242e3cbedca947e02362d4054b653ddcb59f0b37017b37f8577",
+    "policy_service.py": "2d1fbc0274c2a779f21cf0ae56a3469d797e1a768eb185d5253f444bda680edd",
+    "renderer-derivation.json": "93ac9ccee1c6d0a5661607c045d0b316b0ea7efba82a71b230cec03e188427e2",
+    "renderer_service.py": "76e2ff3c9c51a94744a42f2c0f6efa0039ab6e80bfc6bd7bd87f848d652a0cf5"
+  },
+  "core_validation": "Policy and renderer validated in real capture; current physics entry also validated by full CPU replay after metadata-only episode-ID correction",
+  "host_wrapper_validation": "Public run and launch wrappers executed successfully from the frozen isolated checkout",
+  "previous_diagnostic": {
+    "status": "H01_diagnostic_execution_and_replay_passed",
+    "task_success": false,
+    "stage_score": 0.0,
+    "termination": "timeout",
+    "physics_steps": 91000,
+    "scored_physics_steps": 90000,
+    "policy_calls": 900,
+    "formal_denominator": 0,
+    "release_ready": false,
+    "validation": "../validation/m3/local_h01.json",
+    "core_source_sha256": {
+      "ipc.py": "f481d6ed977ee16464fcc6401d20f793d7c1428bafb050f614105dafc2de62e8",
+      "policy_service.py": "712013c39e902cdfcffcc962e5cb350fdc017cce54b527a0090b1d44596b0904",
+      "physics.py": "bf09c3148a94d3ef1a61f1309dfc271912d1cf6adf2e6731e236a0ba47289448",
+      "renderer_service.py": "76e2ff3c9c51a94744a42f2c0f6efa0039ab6e80bfc6bd7bd87f848d652a0cf5"
+    },
+    "host_wrapper_validation": "CLI parsing and existing-run refusal; orchestration derived from the executed task driver"
+  }
+}

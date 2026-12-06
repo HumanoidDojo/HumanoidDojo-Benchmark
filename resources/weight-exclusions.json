@@ -1,0 +1,102 @@
+{
+  "status": "manifest_inventory_only_not_a_repacked_or_runtime_validated_release",
+  "method": "Reviewed known controller file extensions and NVIDIA OptiX binary; not an exhaustive scan of embedded wheel payloads.",
+  "resources": [
+    {
+      "resource_id": "full40-render-control",
+      "source_manifest": "full40-render-files.json",
+      "source_manifest_sha256": "e78d24fc661c1aa7246791d9a3e04be9986a59373b430a7d03c434a9586802f5",
+      "exclude_from_public_archive": [
+        {
+          "path": "runtime/driver-data/nvoptix.bin",
+          "bytes": 96596180,
+          "sha256": "0176b00d7b27367a215a3837b05dd5453fe480f9ede2bb8032242c89e0104690"
+        },
+        {
+          "path": "runtime_assets/humanoidbench/models/groot_wbc/GR00T-WholeBodyControl-Balance.onnx",
+          "bytes": 1886682,
+          "sha256": "f645da599d4ca3d29ed273c8f4712620bb680d34977469ca3aeabe5bb9631c18"
+        },
+        {
+          "path": "runtime_assets/humanoidbench/models/groot_wbc/GR00T-WholeBodyControl-Walk.onnx",
+          "bytes": 1886682,
+          "sha256": "7c82255b6905ffcc4468fa7f8ddcf7b70db168cf1042107ccab887cb6a8e5407"
+        },
+        {
+          "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/robots/policy/adapter_jit.pt",
+          "bytes": 1661974,
+          "sha256": "159c5f691e55f68c68e2d98e287f4f87baa54e79759c04e06af3bdbc8f8edc98"
+        },
+        {
+          "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/robots/policy/adapter_norm_stats.pt",
+          "bytes": 1996,
+          "sha256": "5adc634a7c5928b7d0a4ede15dbed4371b665b6972d706f32416350028e1956a"
+        },
+        {
+          "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/robots/policy/amo_jit.pt",
+          "bytes": 17819339,
+          "sha256": "6d867ed2dd2261d0f02a5e81d2b7f92802be30f3d36570fb7c4b18707649ef3f"
+        },
+        {
+          "path": "runtime_assets/sonic/gear_sonic_deploy/policy/release/model_decoder.onnx",
+          "bytes": 40900688,
+          "sha256": "c7241a123eaa36b5d64bad19540efde93cac1ad443bd4572fd12ca99898118ed"
+        },
+        {
+          "path": "runtime_assets/sonic/gear_sonic_deploy/policy/release/model_encoder.onnx",
+          "bytes": 50100513,
+          "sha256": "013ab0287236aa2721e13f1e936d699db982302d0de0bfcdae76d5c3245362d3"
+        }
+      ],
+      "exclude_files": 8,
+      "exclude_bytes": 210854054,
+      "preserve_license_and_source_notices": true,
+      "replacement_dependency_instructions_status": "needs_explicit_acquisition_and_runtime_binding",
+      "weight_free_derivative_created": false
+    },
+    {
+      "resource_id": "fivefinger-render-control",
+      "source_manifest": "fivefinger-render-files.json",
+      "source_manifest_sha256": "47ab6f5c0beb9ddb44a2c5ac31bd719317d9faaad0f027f630efde72347c99df",
+      "exclude_from_public_archive": [
+        {
+          "path": "sonic/gear_sonic_deploy/policy/release/model_decoder.onnx",
+          "bytes": 40900688,
+          "sha256": "c7241a123eaa36b5d64bad19540efde93cac1ad443bd4572fd12ca99898118ed"
+        },
+        {
+          "path": "sonic/gear_sonic_deploy/policy/release/model_encoder.onnx",
+          "bytes": 50100513,
+          "sha256": "013ab0287236aa2721e13f1e936d699db982302d0de0bfcdae76d5c3245362d3"
+        }
+      ],
+      "exclude_files": 2,
+      "exclude_bytes": 91001201,
+      "preserve_license_and_source_notices": true,
+      "replacement_dependency_instructions_status": "needs_explicit_acquisition_and_runtime_binding",
+      "weight_free_derivative_created": false
+    },
+    {
+      "resource_id": "fivefinger-cpu",
+      "source_manifest": "fivefinger-cpu-files.json",
+      "source_manifest_sha256": "9db520aec5957a9dc36b268b3782129539fabb69ce669214020ef9bec2da8323",
+      "exclude_from_public_archive": [
+        {
+          "path": "control/sonic/model_decoder.onnx",
+          "bytes": 40900688,
+          "sha256": "c7241a123eaa36b5d64bad19540efde93cac1ad443bd4572fd12ca99898118ed"
+        },
+        {
+          "path": "control/sonic/model_encoder.onnx",
+          "bytes": 50100513,
+          "sha256": "013ab0287236aa2721e13f1e936d699db982302d0de0bfcdae76d5c3245362d3"
+        }
+      ],
+      "exclude_files": 2,
+      "exclude_bytes": 91001201,
+      "preserve_license_and_source_notices": true,
+      "replacement_dependency_instructions_status": "needs_explicit_acquisition_and_runtime_binding",
+      "weight_free_derivative_created": false
+    }
+  ]
+}

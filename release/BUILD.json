@@ -1,0 +1,11 @@
+{
+  "candidate_id": "HumanoidDojo-runtime-rc7-20261206",
+  "version": "0.1.0rc7",
+  "wheel": "dist/humanoiddojo-0.1.0rc7-py3-none-any.whl",
+  "bytes": 4475,
+  "sha256": "d9d4dab2e857c57dd0acb1a9f5c1fe4a10f5d2c8ad7abb34a303af0dc5c5362a",
+  "build_environment": "python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+  "offline_build": true,
+  "fresh_install_passed": true,
+  "published": false
+}

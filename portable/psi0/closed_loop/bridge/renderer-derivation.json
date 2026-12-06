@@ -1,0 +1,11 @@
+{
+  "source": "full40-render-control-bundle/python/check_isaac.py",
+  "source_sha256": "cbd599f37c0dc1cc428d1486ed86525bce69ab79d4eac019b3ad4ad0e4f56bef",
+  "derived_sha256": "76e2ff3c9c51a94744a42f2c0f6efa0039ab6e80bfc6bd7bd87f848d652a0cf5",
+  "changes": [
+    "Explicit read-only /bundle root and /opt/control dependency path",
+    "Replace static acceptance loop with task-private atomic packet service",
+    "Persist errors and renderer shutdown receipt"
+  ],
+  "unchanged": "SimulationApp settings, USD binding, camera transforms, render function; PhysX never steps"
+}

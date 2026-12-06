@@ -1,0 +1,65 @@
+{
+  "steps": 40000,
+  "groups": {
+    "psi0_no_tactile_30hz_newS01": {
+      "tasks": [
+        "S01",
+        "S02",
+        "S03",
+        "S04"
+      ],
+      "fps": 30,
+      "display_label": "五指新版·无触觉",
+      "episodes": 200
+    },
+    "psi0_tactile_30hz_newS01": {
+      "tasks": [
+        "S01",
+        "S02",
+        "S03",
+        "S04"
+      ],
+      "fps": 30,
+      "display_label": "五指新版·有触觉",
+      "episodes": 200
+    },
+    "xr1_no_tactile_50hz_newS01": {
+      "tasks": [
+        "S01",
+        "S02",
+        "S03",
+        "S04"
+      ],
+      "fps": 50,
+      "display_label": "五指新版·无触觉",
+      "episodes": 200
+    },
+    "xr1_tactile_50hz_newS01": {
+      "tasks": [
+        "S01",
+        "S02",
+        "S03",
+        "S04"
+      ],
+      "fps": 50,
+      "display_label": "五指新版·有触觉",
+      "episodes": 200
+    }
+  },
+  "models": {
+    "Psi0": {
+      "global_batch": 128,
+      "source_fps": 30
+    },
+    "XR1": {
+      "global_batch": 128,
+      "source_fps": 50
+    }
+  },
+  "source_manifest_sha256": "811a99d5381cb60cb678e8f22df5606f8fcb16972b2ab60755e5b367ca9a7baf",
+  "id": "dex_fivefinger_newS01_20261203",
+  "source": "sources/training/dex_fivefinger_newS01_20261203/plan.json",
+  "source_sha256": "f90bba12a9e73cc374d6e05a44057353a0f0b8006598ab6003b3839d052f8916",
+  "status": "archived_recipe_not_portable_training",
+  "dataset": "Dataset.v3/dex/five-finger"
+}

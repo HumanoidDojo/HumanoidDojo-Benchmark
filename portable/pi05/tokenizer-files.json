@@ -1,0 +1,12 @@
+{
+  "resource_id": "paligemma-tokenizer",
+  "files": [
+    {
+      "path": "paligemma_tokenizer.model",
+      "bytes": 4264023,
+      "sha256": "8986bb4f423f07f8c7f70d0dbe3526fb2316056c17bae71b1ea975e77a168fc6",
+      "url": "https://storage.googleapis.com/big_vision/paligemma_tokenizer.model?generation=1711547605575873",
+      "gcs_generation": "1711547605575873"
+    }
+  ]
+}

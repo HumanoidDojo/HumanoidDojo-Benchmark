@@ -1,0 +1,59 @@
+{
+  "scope": "archived recipe identity; V3 settings must not be silently relabeled as V4",
+  "recipes": [
+    {
+      "path": "benchmark/recipes/apartment_v3_7models_20261130.json",
+      "sha256": "53ce458871393f774052533a411736c7305e14d097f6df7c9080c2b592a51c1b",
+      "dataset": "Dataset.v3/Apartment",
+      "status": "archived_recipe_not_portable_training"
+    },
+    {
+      "path": "benchmark/recipes/dex_fivefinger_newS01_20261203.json",
+      "sha256": "d2101fdba6d39d75e9e552eac5338f5500bbf5e495dcd134793304ab5d2d9168",
+      "dataset": "Dataset.v3/dex/five-finger",
+      "status": "archived_recipe_not_portable_training"
+    },
+    {
+      "path": "benchmark/recipes/fixed_lane_profiles_20261202.json",
+      "sha256": "79ca21bf4424a81f5bbc89eda6fec528d29a33842129573928ecc408fb1fe7af",
+      "dataset": "Dataset.v3/",
+      "status": "archived_recipe_not_portable_training"
+    },
+    {
+      "path": "benchmark/recipes/gripper_fourmodel_smoke_20261202.json",
+      "sha256": "554703f6a65866dabe9674732f3d1ca57ac85538f8cdc897091016701f0b70d5",
+      "dataset": "Dataset.v3/dex/gripper",
+      "status": "archived_recipe_not_portable_training"
+    },
+    {
+      "path": "benchmark/recipes/industry_v3_7models_20261201.json",
+      "sha256": "46e2b81efc609d4b6acbd4e582a04aaf591cbfe0297a5d7bb910124acbd0b356",
+      "dataset": "Dataset.v3/Industry",
+      "status": "archived_recipe_not_portable_training"
+    },
+    {
+      "path": "benchmark/recipes/office_v3_7models_20261201.json",
+      "sha256": "453cff0c1be76736bfc154f8ce488361d03a534562e239a90df1ebc2158ecf35",
+      "dataset": "Dataset.v3/Office",
+      "status": "archived_recipe_not_portable_training"
+    },
+    {
+      "path": "benchmark/recipes/retail_v3_6models_20261202.json",
+      "sha256": "d3ec127d012e58be0b91374f4c8d0c4efded66656f54c6c1265ae21f8cfe454f",
+      "dataset": "Dataset.v3/Retail",
+      "status": "archived_recipe_not_portable_training"
+    }
+  ],
+  "source_versions": [
+    {
+      "model": "XR-1",
+      "files": 140,
+      "snapshot_sha256": "74049539a7f852fd668f4a89cfe29107c2f54e3de5bbf7bce82cda4d378df4a9",
+      "digest_scheme": "sha256(json(sorted path/sha256 records),sort_keys=True,separators comma colon)",
+      "git_evidence": [],
+      "upstream_commit_status": "see_git_evidence_else_unknown",
+      "snapshot_scope": "original archived source snapshot; public export modifications/exclusions recorded in manifests/public-export.json",
+      "additional_version_evidence": "sources/models/XR-1/source_provenance.json"
+    }
+  ]
+}

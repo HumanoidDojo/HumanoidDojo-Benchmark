@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "dataset": "Dataset.v4",
+  "task": "H01",
+  "episodes": 50,
+  "fps": 50,
+  "sample_shapes": {
+    "video": [
+      3,
+      9,
+      224,
+      224
+    ],
+    "action": [
+      32,
+      78
+    ],
+    "proprio": [
+      32,
+      43
+    ],
+    "context": [
+      128,
+      4096
+    ],
+    "context_mask": [
+      128
+    ],
+    "image_is_pad": [
+      9
+    ],
+    "action_is_pad": [
+      32
+    ],
+    "proprio_is_pad": [
+      33
+    ]
+  }
+}

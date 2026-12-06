@@ -1,0 +1,10 @@
+{
+  "candidate_id": "HumanoidDojo-training-preparation-rc6-20261206",
+  "scope": "Pure Python CLI package; source and dependency tools require an explicit checkout",
+  "build_requires": [
+    "setuptools==80.9.0",
+    "wheel==0.45.1"
+  ],
+  "runtime_dependencies": [],
+  "large_resources_outside_checkout": true
+}

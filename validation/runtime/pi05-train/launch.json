@@ -1,0 +1,18 @@
+{
+  "mode": "train",
+  "image": "sha256:23a57c9b543a655b7ca0cf872d857356e3b456fa2373e6bd7d7abe136ea8eaf7",
+  "gpus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "network": "none",
+  "inputs_readonly": true,
+  "host_python_packages": false,
+  "command_record": "Original execution command retained in local private receipt; public launchers use explicit user bindings."
+}

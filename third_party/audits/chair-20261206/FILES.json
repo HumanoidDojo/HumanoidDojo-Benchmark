@@ -1,0 +1,32 @@
+{
+  "files": [
+    {
+      "path": "acceptance.json",
+      "sha256": "7c862e6770b770b2bc3a15c5f269cb80cd500e3584e43eb43a861f0ec003752a",
+      "bytes": 236
+    },
+    {
+      "path": "assessment.json",
+      "sha256": "ac19a1f6dc4a57470d13fbb65e8071e9db3e81d129631ff4670c1de847230a81",
+      "bytes": 2239
+    },
+    {
+      "path": "official-cad-check.json",
+      "sha256": "6c98221efb8827e8e716ed795a7406fcc333fbae8259a8a83d4fa685b44949c5",
+      "bytes": 4689
+    },
+    {
+      "path": "授权询问草稿.txt",
+      "sha256": "795f5302b6b7e274c032201cda2951b8aedccd9adf96d633e71c55d18937e3a2",
+      "bytes": 2217
+    },
+    {
+      "path": "核查结论与处理方案.md",
+      "sha256": "77fe04077ed931d7a1e163175a5e52b8038741e8c9d6beabb02664a019234672",
+      "bytes": 3574
+    }
+  ],
+  "self_excluded": true,
+  "source_manifest_sha256": "e856165e38b38639ab2cec93b85ac21951f83e959cd7a647cf843bdc224ac4c8",
+  "selection": "Review documents only; local build script excluded"
+}

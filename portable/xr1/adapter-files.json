@@ -1,0 +1,52 @@
+[
+  {
+    "path": "entry.py",
+    "bytes": 10817,
+    "sha256": "93d7a74e36f22b2482cdd8bb0647d1dc6b8afbfe9db97041919e42108759692d"
+  },
+  {
+    "path": "fetch_environment.py",
+    "bytes": 4168,
+    "sha256": "2fb731ed6a0a9eac4484b03172a389b7b07a1f23390a2e6fc84710d79a315ee8"
+  },
+  {
+    "path": "fetch_inputs.py",
+    "bytes": 3062,
+    "sha256": "88a17636cf4fccab50ddf3c3cc2d57a3e33711b3a5a493eb3563eee928974f42"
+  },
+  {
+    "path": "gpu_probe.py",
+    "bytes": 1979,
+    "sha256": "b17ede17cf07a7fbd49e19bd7db0e98c483fc2a9922deec9e88bc69669068d56"
+  },
+  {
+    "path": "patch_deepspeed.py",
+    "bytes": 1483,
+    "sha256": "5096ce6fd1c992af07807cda43a7de51ed4d201ab02c23690a3dcd95edef2d42"
+  },
+  {
+    "path": "prepare.py",
+    "bytes": 5141,
+    "sha256": "2d28e20e96954277ad32fcd676dbe839a85c5cf17c384cb8e8df4b74576d7984"
+  },
+  {
+    "path": "run.py",
+    "bytes": 5592,
+    "sha256": "7fcfa88a1662356a1507fad521fda836ea5afd3677b1292fb9d1bf455c4813c4"
+  },
+  {
+    "path": "test_boundaries.py",
+    "bytes": 2173,
+    "sha256": "d060e7ff4b80d3981ccca3a195c7323ec3908e1f17f597a592abe75814da697a"
+  },
+  {
+    "path": "verify_artifacts.py",
+    "bytes": 1066,
+    "sha256": "a81630969d6c08deee9c7e8a61669c47e5e13a088a84ebd3026e8f3927285ce2"
+  },
+  {
+    "path": "worker.py",
+    "bytes": 307,
+    "sha256": "3fdeb591fcaeda20386813c5b4a41a46e87aa4ad5ba40401b726ec1123650f0e"
+  }
+]

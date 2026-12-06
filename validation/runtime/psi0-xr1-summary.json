@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "scope": "two models, three real-observation predictions each; runtime smoke only",
+  "training_steps_executed": 0,
+  "formal_evaluation_episodes": 0,
+  "predictions_total": 6,
+  "models": {
+    "Psi0": {
+      "host": "local RTX 4090",
+      "predictions": 3,
+      "shape": [
+        30,
+        78
+      ],
+      "strict_reload": true,
+      "source_files_verified": 1044,
+      "dependency_versions_checked": 138,
+      "new_wheels_installed": 3,
+      "environment_install_mode": "3 rebuilt wheels in tmpfs venv over pinned isolated image; 135 packages reused from that image, not a fresh full install"
+    },
+    "XR-1": {
+      "host": "remote A800",
+      "predictions": 3,
+      "shape": [
+        1,
+        50,
+        78
+      ],
+      "strict_reload": true,
+      "source_files_verified": 140,
+      "supplement_files_verified": 20,
+      "adapter_files_matched_to_checkpoint": 4,
+      "environment_install_mode": "unchanged pinned XR-1 image; existing isolated resources explicitly mounted and verified"
+    }
+  },
+  "isolation": {
+    "network": "none",
+    "inputs": "read-only",
+    "outputs": "separate new directories",
+    "host_packages_mounted": false
+  },
+  "limitations": [
+    "No backward pass or new training in this run",
+    "No closed-loop scoring or official benchmark success rate",
+    "Existing isolated image/weight/data artifacts reused explicitly, not a fresh public download acceptance",
+    "rc6 sealed package and top-level disabled CLI unchanged; runtime supplement requires subsequent candidate integration"
+  ],
+  "publication": false,
+  "weights_distributed": false,
+  "original_inputs_modified": false
+}

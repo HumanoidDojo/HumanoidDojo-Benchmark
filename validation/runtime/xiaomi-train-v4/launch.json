@@ -1,0 +1,17 @@
+{
+  "model": "xiaomi",
+  "mode": "train",
+  "image": "sha256:23a57c9b543a655b7ca0cf872d857356e3b456fa2373e6bd7d7abe136ea8eaf7",
+  "gpus": "2",
+  "network": "none",
+  "read_only_inputs": true,
+  "environment_reused": true,
+  "entry_files": {
+    "data_view.py": "0b4a25663cc80691f6f315d82ca7265ba29c1cf8fbdac77264ef17f46a221c0d",
+    "bootstrap.py": "a0cfd4f536ded6ef0f2d8d71c884b1e36269749aee53e5337e9b5c636f51d1fc",
+    "groot.py": "5fdfe698bf5111ab59fc444062f98a799ee6730c72c73afeb2822d130bf2536c",
+    "xiaomi.py": "c8a5e7d75a136da2e03748bfc712495f9ba477f3ab8b25c78953229c5bf28ca3",
+    "fastwam.py": "77937c1b2fa6a52e5d545c9897ef9b97794e7ece537038eba9e65fd0f390c323"
+  },
+  "command_record": "Original execution command retained in local private receipt; public launchers use explicit user bindings."
+}

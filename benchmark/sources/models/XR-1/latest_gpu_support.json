@@ -1,0 +1,10 @@
+{
+  "request_file": "/gaozt-test1/guoerxin/guobench/jobs/XR-1/apartment_resume_to80000_20261124_155626_di-20261106194026-7mt8j/gpu_support_request.json",
+  "controller": {
+    "pid": 3536032,
+    "start_ticks": 172291458,
+    "pgid": 3536032,
+    "state": "R"
+  },
+  "status": "scheduled"
+}

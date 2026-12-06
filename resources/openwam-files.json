@@ -1,0 +1,74 @@
+{
+  "resource_id": "openwam-upstream-snapshot",
+  "repository": "OpenWAM/OpenWAM-Alpha-Pretrain-Foundation-Model",
+  "revision": "52df4e66c82c5c8b480adcc8d01f4db7415dfb56",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 1596,
+      "sha256": "6c9b746263df936b5ec492d926ff8660b8dfa24b56c2a337ce16d22e42f81c22",
+      "git_blob_id": "73ac251c4c98e143afd15a34f24c0f03acf8960c",
+      "verification": "downloaded_bytes",
+      "url": "https://huggingface.co/OpenWAM/OpenWAM-Alpha-Pretrain-Foundation-Model/resolve/52df4e66c82c5c8b480adcc8d01f4db7415dfb56/.gitattributes"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1405,
+      "sha256": "98e6d86be7f5619baa35c4324ea70432ab66f2d87d783408cf621467a2d5a3f2",
+      "git_blob_id": "409f4b2598e33a4d8109a1c4467de590b8d0e61a",
+      "verification": "downloaded_bytes",
+      "url": "https://huggingface.co/OpenWAM/OpenWAM-Alpha-Pretrain-Foundation-Model/resolve/52df4e66c82c5c8b480adcc8d01f4db7415dfb56/README.md"
+    },
+    {
+      "path": "checkpoint_step_154000.safetensors",
+      "bytes": 24813767464,
+      "sha256": "180a02653118b0f96da28a9cae9ec7b4c1c1e6cd0e4608b56c7b4884f8001d3d",
+      "git_blob_id": "a17e33146f00ea991dd7ba8ac812ff383fe87ec1",
+      "verification": "upstream_lfs_metadata_only",
+      "url": "https://huggingface.co/OpenWAM/OpenWAM-Alpha-Pretrain-Foundation-Model/resolve/52df4e66c82c5c8b480adcc8d01f4db7415dfb56/checkpoint_step_154000.safetensors"
+    },
+    {
+      "path": "config.yaml",
+      "bytes": 5934,
+      "sha256": "dbe83600cb5ccd7e159260c2545d28041d5505c1cffee6cc6386d9d4ad5db8f2",
+      "git_blob_id": "a996c3b93b963cb34037ae5818ec0e257a6fce9e",
+      "verification": "downloaded_bytes",
+      "url": "https://huggingface.co/OpenWAM/OpenWAM-Alpha-Pretrain-Foundation-Model/resolve/52df4e66c82c5c8b480adcc8d01f4db7415dfb56/config.yaml"
+    },
+    {
+      "path": "tokenizer/google/umt5-xxl/special_tokens_map.json",
+      "bytes": 6623,
+      "sha256": "7b8a9f5040adb67b5805abdfd42c1f8d0f3d0e711f10726580eb3789cd0ad61d",
+      "git_blob_id": "14855e7052ffbb595057dfd791d293c1c940db2c",
+      "verification": "downloaded_bytes",
+      "url": "https://huggingface.co/OpenWAM/OpenWAM-Alpha-Pretrain-Foundation-Model/resolve/52df4e66c82c5c8b480adcc8d01f4db7415dfb56/tokenizer/google/umt5-xxl/special_tokens_map.json"
+    },
+    {
+      "path": "tokenizer/google/umt5-xxl/spiece.model",
+      "bytes": 4548313,
+      "sha256": "e3909a67b780650b35cf529ac782ad2b6b26e6d1f849d3fbb6a872905f452458",
+      "git_blob_id": "2fe5f347e9f9367585589ae89e997dfbd5cf802c",
+      "verification": "downloaded_bytes",
+      "url": "https://huggingface.co/OpenWAM/OpenWAM-Alpha-Pretrain-Foundation-Model/resolve/52df4e66c82c5c8b480adcc8d01f4db7415dfb56/tokenizer/google/umt5-xxl/spiece.model"
+    },
+    {
+      "path": "tokenizer/google/umt5-xxl/tokenizer.json",
+      "bytes": 16837417,
+      "sha256": "6e197b4d3dbd71da14b4eb255f4fa91c9c1f2068b20a2de2472967ca3d22602b",
+      "git_blob_id": "7bd4ee3cf5633e49c0e06a3aac2a621559e6222a",
+      "verification": "downloaded_bytes",
+      "url": "https://huggingface.co/OpenWAM/OpenWAM-Alpha-Pretrain-Foundation-Model/resolve/52df4e66c82c5c8b480adcc8d01f4db7415dfb56/tokenizer/google/umt5-xxl/tokenizer.json"
+    },
+    {
+      "path": "tokenizer/google/umt5-xxl/tokenizer_config.json",
+      "bytes": 61728,
+      "sha256": "ed9a3a8b0faa71a70a32847e0435fe036e6e112d4df4edb7bb48a921e344dc05",
+      "git_blob_id": "4e1cc1cd85599ce0b47fd0a746af188fe4043ff2",
+      "verification": "downloaded_bytes",
+      "url": "https://huggingface.co/OpenWAM/OpenWAM-Alpha-Pretrain-Foundation-Model/resolve/52df4e66c82c5c8b480adcc8d01f4db7415dfb56/tokenizer/google/umt5-xxl/tokenizer_config.json"
+    }
+  ],
+  "total_bytes": 24835230480,
+  "scope": "Entire pinned upstream repository file inventory; not proof of complete runtime dependencies or model compatibility",
+  "large_weights_downloaded": false
+}

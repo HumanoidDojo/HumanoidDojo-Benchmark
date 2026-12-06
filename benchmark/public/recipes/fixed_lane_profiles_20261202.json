@@ -1,0 +1,9 @@
+{
+  "numbering_version": "user-reordered-20261128-v2",
+  "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+  "source_recipe": "recipes/fixed_lane_profiles_20261202.json",
+  "source_recipe_sha256": "79ca21bf4424a81f5bbc89eda6fec528d29a33842129573928ecc408fb1fe7af",
+  "status": "archived_recipe_not_portable_training",
+  "groups": {},
+  "scope": "full40 public bindings only; specialized S/dex/gripper/realrobot tasks are outside this registry"
+}

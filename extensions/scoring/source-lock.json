@@ -1,0 +1,127 @@
+{
+  "schema": "humanoiddojo-scoring-source-lock-v1",
+  "files": [
+    {
+      "path": "vendor/fivefinger/g1_coffee_observer.py",
+      "bytes": 19536,
+      "sha256": "2c2cddbd004cb27b83ffefb3f67a2136cba00321ab4cb3f5c2eefd9e6bbf427e",
+      "source": "deployed-fivefinger-runtime"
+    },
+    {
+      "path": "vendor/fivefinger/g1_contact_queries.py",
+      "bytes": 3952,
+      "sha256": "3522e5d5fa7c9174b63d0a8ad50dafa7de2c97ad7feb33ca7f0b1ea701480ac4",
+      "source": "deployed-fivefinger-runtime"
+    },
+    {
+      "path": "vendor/fivefinger/g1_grill_observer.py",
+      "bytes": 23188,
+      "sha256": "6c44e7dc735dc0e7893a24d667c29e861ab815ac496e776b5a0483f5ed65d076",
+      "source": "deployed-fivefinger-runtime"
+    },
+    {
+      "path": "vendor/fivefinger/g1_oden_observer.py",
+      "bytes": 23342,
+      "sha256": "ab95f940726eb4aaf8e07c57a9be72774ea287b6786f51704016228ac0fc5aa8",
+      "source": "deployed-fivefinger-runtime"
+    },
+    {
+      "path": "vendor/fivefinger/g1_phase_completion.py",
+      "bytes": 3624,
+      "sha256": "5a58508db874ff646caa2ec1ae97fa9e908eafb6221dacacd602cd5ea20cd114",
+      "source": "deployed-fivefinger-runtime"
+    },
+    {
+      "path": "vendor/fivefinger/g1_stage_runtime.py",
+      "bytes": 6068,
+      "sha256": "6f292dc95e22c5beb65ea2937fd88727fbbc5e5fffc977bb8d877668e6c22feb",
+      "source": "deployed-fivefinger-runtime"
+    },
+    {
+      "path": "vendor/fivefinger/g1_sweep_observer.py",
+      "bytes": 20381,
+      "sha256": "a6f9d779e706e71f578cffba99582824c2763748d7bebf5bbb1f8344cae064a2",
+      "source": "deployed-fivefinger-runtime"
+    },
+    {
+      "path": "vendor/fivefinger/rubric.json",
+      "bytes": 2007,
+      "sha256": "df3711b7ebd280e0fe6ae5812914d7aaae298b9c71e3c6933d4d1320d6cbcc6a",
+      "source": "deployed-fivefinger-runtime"
+    },
+    {
+      "path": "vendor/fivefinger/stage_only_provenance.json",
+      "bytes": 1566,
+      "sha256": "27ad3f96d7cfaa111857c9b6f13382289c7beb12abe40cd4fd62047b69d6fe3c",
+      "source": "deployed-fivefinger-runtime"
+    },
+    {
+      "path": "vendor/full40/configs/g1_task_scoring_regrasp_policy.json",
+      "bytes": 926,
+      "sha256": "1217e0e44db1fddc3f8bc3876923de5685aeb94b7164f9e5314e36dae05c83e5",
+      "source": "existing-full40-delivery"
+    },
+    {
+      "path": "vendor/full40/configs/g1_task_scoring_rubric_20261203_industry_contact_settle.json",
+      "bytes": 100933,
+      "sha256": "9802333a14af17efffa3f15d6fa0a5869c708e1e98160381f5a15dfa13bf090a",
+      "source": "existing-full40-delivery"
+    },
+    {
+      "path": "vendor/full40/configs/g1_task_scoring_thresholds_20261201_unified_equal_weights.json",
+      "bytes": 6275,
+      "sha256": "f2bee6d989a299f14a06000f2cb612c8b8687771e37580d36deb430d80570054",
+      "source": "existing-full40-delivery"
+    },
+    {
+      "path": "vendor/full40/g1_equal_quality.py",
+      "bytes": 9205,
+      "sha256": "0cc8f361c236f14c190d9c42a13b3bc799bb4cdbc35ec906f4bdfb010386fd34",
+      "source": "existing-full40-delivery"
+    },
+    {
+      "path": "vendor/full40/g1_phase_completion.py",
+      "bytes": 3624,
+      "sha256": "5a58508db874ff646caa2ec1ae97fa9e908eafb6221dacacd602cd5ea20cd114",
+      "source": "existing-full40-delivery"
+    },
+    {
+      "path": "vendor/full40/g1_scoring_copy.py",
+      "bytes": 999,
+      "sha256": "e266a4cfce967c8c2c6a90e8e732eb8c11beeba3f18dd96ea6f80f552c078858",
+      "source": "existing-full40-delivery"
+    },
+    {
+      "path": "vendor/full40/g1_task_scoring.py",
+      "bytes": 39267,
+      "sha256": "9f51a89e3e1eea0afa1fefeec6c4240812ecc78c2e4a4803795f504a5e3b2993",
+      "source": "existing-full40-delivery"
+    },
+    {
+      "path": "vendor/full40/manifests/task-numbering.json",
+      "bytes": 8799,
+      "sha256": "bc96b3429ddd2d65b7344699998536e6eb167132107bb583eb821caf877c3aee",
+      "source": "existing-full40-delivery"
+    },
+    {
+      "path": "vendor/full40/public/scenes.json",
+      "bytes": 456329,
+      "sha256": "4656d7e5052334d95747815ffeadc1f4cc76d77b3ec8f68061537b2cfb6bd665",
+      "source": "existing-full40-delivery"
+    },
+    {
+      "path": "vendor/full40/public/tasks.json",
+      "bytes": 63410,
+      "sha256": "3ab6fcced15a1e0e01991720e70dd6155c34175108daa5471d2b0f6527d1dc20",
+      "source": "existing-full40-delivery"
+    },
+    {
+      "path": "vendor/full40/task_registry.py",
+      "bytes": 5528,
+      "sha256": "fe4eb4872a3703ddfb530ebb7fb0ad9c70eb0c3f79c65e59061ccba8fba8f1f5",
+      "source": "existing-full40-delivery"
+    }
+  ],
+  "upstream_commit_interpretation": "See THIRD_PARTY.md; deployment files pinned by SHA256",
+  "scene_tasks_sha256": "1cb0bc292fc2ad7352dc8fb3e852512ca544951dd2bf85e8ff5b3b9ac2a39ff8"
+}

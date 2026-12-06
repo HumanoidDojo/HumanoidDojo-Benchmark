@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "weight_loading": {
+    "matched_tensors": 815,
+    "expanded_projections": [],
+    "unused_stage1_and_latent_supervision_tensors": 0,
+    "stage1_supervised": false,
+    "state_dim": 46,
+    "action_dim": 78,
+    "total_parameters": 3614919486,
+    "trainable_parameters": 3614919486
+  },
+  "samples": [
+    {
+      "index": 0,
+      "shape": [
+        1,
+        50,
+        78
+      ],
+      "finite": true,
+      "denormalized_finite": true
+    },
+    {
+      "index": 17161,
+      "shape": [
+        1,
+        50,
+        78
+      ],
+      "finite": true,
+      "denormalized_finite": true
+    },
+    {
+      "index": 34321,
+      "shape": [
+        1,
+        50,
+        78
+      ],
+      "finite": true,
+      "denormalized_finite": true
+    }
+  ],
+  "checkpoint_integrity_sha256": "657412ee7cb2de54e92e0fc55a3423c3cc204dc261521b592752b9ea66816717",
+  "closed_loop": "not_run"
+}

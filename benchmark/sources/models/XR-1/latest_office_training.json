@@ -1,0 +1,8 @@
+{
+  "manifest": "/gaozt-test1/guoerxin/guobench/alt/XR-1/office/runs/20261124_015914_798870_di-20261106194026-7mt8j/run_manifest.json",
+  "benchmark": "/gaozt-test1/guoerxin/guobench/alt/XR-1/office/runs/20261124_015914_798870_di-20261106194026-7mt8j/benchmark_50_steps.json",
+  "status": "running",
+  "watch_terminal_session": "85995",
+  "target_steps": 80000,
+  "extension_validation": "/gaozt-test1/guoerxin/guobench/alt/XR-1/office/runs/20261124_015914_798870_di-20261106194026-7mt8j/target80000_validation.json"
+}

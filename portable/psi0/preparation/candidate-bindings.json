@@ -1,0 +1,14 @@
+[
+  {
+    "path": "portable/psi0/train_entry.py",
+    "sha256": "14cbcd10f3238b1b2fa2e3bd8460dabf5215563b6ff624bdd82717d9fd18bcb6"
+  },
+  {
+    "path": "portable/psi0/contract.json",
+    "sha256": "ed9bd5c95eb8daa1d9fe184a0ab86457395221c5cce76042dda58d84c594e5d8"
+  },
+  {
+    "path": "portable/psi0/convert.py",
+    "sha256": "2707a890809efffdfc64f36ef32914c20692f788a1421d6835aedf92574c99a8"
+  }
+]

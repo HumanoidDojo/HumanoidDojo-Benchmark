@@ -1,0 +1,202 @@
+{
+  "extracted_records": [
+    {
+      "path": "Right80_Portable/Store_Right80/ASSET_CREDITS.txt",
+      "bytes": 3334,
+      "sha256": "9dabd8e5d42fd4837ae69b3ad8111b28087960659b691762ff0f4629a659f407"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/README_打开方式.txt",
+      "bytes": 2552,
+      "sha256": "7730be48df3f644f6e42520e30d131f66a69441c76f7163f6d79fc814554e952"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/Store_Right80.usda",
+      "bytes": 1485,
+      "sha256": "c010cec86b808977521ab63a8763b76a26b76cce7b84b301308b94bb60d469c5"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/Store_Right80_Isaac_Compatible.usda",
+      "bytes": 920,
+      "sha256": "2e20707062dae200f94f2c3d5043229cefbbfc627cfd4a66e49a240763b36ccc"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/Store_Right80_Preview_5060.usda",
+      "bytes": 14994,
+      "sha256": "e2f7a0285dac5b71727ed7adf1bf27333e2ea73f905e3eee7e5e8dce8138c427"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/isaac_lighting.usda",
+      "bytes": 1532,
+      "sha256": "efa85adb256f2a6031deaf94455f29deb4b73ee5039cadbf75af579651c7476b"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/isaac_material_compat.usda",
+      "bytes": 152644,
+      "sha256": "32a61503b8dc0918050de4e51dda8894961d5b721cf3350700384f14964d700f"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/licenses/computer_printer_barcode_a01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/licenses/computer_scanner_barcode_b01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/licenses/computer_terminal_pos_c01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/licenses/dishware_cup_paper_stacked_a01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/licenses/facilityEquipment_beverageFridge_display_a01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/licenses/food_beverage_beerBottle_a01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/licenses/food_beverage_bottledDrink_a01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/licenses/food_beverage_bottledDrink_b01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/licenses/food_beverage_bottledWater_b01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/licenses/food_beverage_can_b01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/licenses/food_beverage_can_c01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/licenses/food_beverage_can_d01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/licenses/food_box_cracker_a01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/licenses/food_canned_fruit_a01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/licenses/food_packaged_bread_loaf_a01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/licenses/food_produce_apple_b01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/licenses/food_produce_apple_grannySmith_a01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/licenses/food_produce_lemon_a01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/licenses/food_produce_orange_a01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/pbr_uv_fix.usda",
+      "bytes": 842146,
+      "sha256": "aaf9126a979d564cc989f3f47127a545d15748021a2d05c0ec67b0173e6b1861"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/provenance/approved_cmf.json",
+      "bytes": 8647,
+      "sha256": "1f6eea1cb6f3e053348ccdd7351e7cbf831a8dba47209b842994a730a56968c7"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/provenance/export_report.json",
+      "bytes": 433,
+      "sha256": "9aa13adc9e17e71415cd577a468f4becf42565c0037f5501a80ee42f4d0f8033"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/provenance/final_validation.json",
+      "bytes": 10363,
+      "sha256": "938f18666888d605c79c781e866158faef1c79dab0bdd9079bb0f20ad066a0d0"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/provenance/isaac_fix_report.json",
+      "bytes": 62237,
+      "sha256": "227689edb71bf45759a3e3ab0021f73e6b466f4e66bd4746bd58a87a546d264d"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/provenance/original_task_files_sha256.json",
+      "bytes": 113299,
+      "sha256": "d49fb1800ff7825a7bf11e028a41e2bb43aa832a30f1cbe8ec95cec828aa6f7e"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/provenance/package_validation.json",
+      "bytes": 4398,
+      "sha256": "71e4132e1a27c57c14adfea54b0851a73e501fd312b774db3a7e7527957d9826"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/provenance/recording_smoke_report.json",
+      "bytes": 1477,
+      "sha256": "a232b13c98d04a3af0bc16e6ead66200b100d32caea62fe8b6048d1ae5bfc7be"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/provenance/replacement_report.json",
+      "bytes": 116739,
+      "sha256": "29fab35a845b4a4d14a881fec4a8f53292645c7e7fea50c80a435f95e0526627"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/provenance/usd_critical_bakes.json",
+      "bytes": 7589,
+      "sha256": "c9c0077eced0bc2bdcc24582ba57ca66a3dc67a0bfe7736acaa40e8ab8804bfa"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/recording_camera_settings.usda",
+      "bytes": 4018,
+      "sha256": "5b37790d2dd0582f96b5966d4fe9ea0ea80dabf046a73fc047d3632a1c608ab7"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/recording_profile.json",
+      "bytes": 2401,
+      "sha256": "2c7273dd7f4b57859ad9a8920085a7e9800e1bf8a32ff30694a179249b5add28"
+    },
+    {
+      "path": "Right80_Portable/Store_Right80/render_profiles.json",
+      "bytes": 836,
+      "sha256": "ac3ef67392c4e5c78352cf9c0086d5f7c6077bd11c829fd379c5ca1ade6a7147"
+    }
+  ],
+  "upstream_revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+  "upstream_metadata_sha256": "35ed7b7279f3e70a19f958c7dfdd81bd107ff6f751f55c83b12033c1b52f11e8",
+  "frozen_delivery_manifest_sha256": "03f508c5226e02c4ae8c2b618520fb685b6490594826fec06352a27958026a53"
+}

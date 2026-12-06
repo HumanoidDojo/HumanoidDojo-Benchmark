@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "strict_loading": true,
+  "predictions": [
+    {
+      "frame": 100,
+      "padded_shape": [
+        1,
+        30,
+        80
+      ],
+      "action_shape": [
+        1,
+        30,
+        78
+      ],
+      "finite": true
+    },
+    {
+      "frame": 200,
+      "padded_shape": [
+        1,
+        30,
+        80
+      ],
+      "action_shape": [
+        1,
+        30,
+        78
+      ],
+      "finite": true
+    }
+  ],
+  "elapsed_seconds": 218.90903759002686,
+  "closed_loop": "not_run"
+}

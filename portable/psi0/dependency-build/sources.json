@@ -1,0 +1,51 @@
+[
+  {
+    "file": "antlr4_python3_runtime-4.9.3-py3-none-any.whl",
+    "vendor": "vendor/antlr4_python3_runtime-4.9.3-py3-none-any.whl",
+    "source": {
+      "url": "https://files.pythonhosted.org/packages/3e/38/7859ff46355f76f8d19459005ca000b6e7012f2f1ca597746cbcd1fbfe5e/antlr4-python3-runtime-4.9.3.tar.gz",
+      "sha256": "f224469b4168294902bb1efa80a8bf7855f24c99aef99cbefc1bcd3cce77881b",
+      "note": "Locally built wheel; source archive identified from official PyPI version metadata"
+    },
+    "locked_wheel": {
+      "name": "antlr4-python3-runtime",
+      "version": "4.9.3",
+      "file": "antlr4_python3_runtime-4.9.3-py3-none-any.whl",
+      "bytes": 144590,
+      "sha256": "3c281352b4b5970fbd7c86d574761c09c467a33850799f1b726371b5ac862d13"
+    }
+  },
+  {
+    "file": "evdev-1.6.1-cp311-cp311-linux_x86_64.whl",
+    "vendor": "vendor/evdev-1.6.1-cp311-cp311-linux_x86_64.whl",
+    "source": {
+      "url": "https://files.pythonhosted.org/packages/05/50/629b011a7f61cb2fca754ea8631575784bf8605a1ec4d6970a010bc54e2b/evdev-1.6.1.tar.gz",
+      "sha256": "299db8628cc73b237fc1cc57d3c2948faa0756e2a58b6194b5bf81dc2081f1e3",
+      "note": "Locally built wheel; source archive identified from official PyPI version metadata"
+    },
+    "locked_wheel": {
+      "name": "evdev",
+      "version": "1.6.1",
+      "file": "evdev-1.6.1-cp311-cp311-linux_x86_64.whl",
+      "bytes": 81152,
+      "sha256": "36aee604591204aea8f87624c6e55b5a9013596dae276e80d00683934ec68afe"
+    }
+  },
+  {
+    "file": "lerobot-0.3.3-py3-none-any.whl",
+    "vendor": "vendor/lerobot-0.3.3-py3-none-any.whl",
+    "source": {
+      "name": "lerobot source",
+      "url": "https://codeload.github.com/songlin/lerobot/tar.gz/09929d8057b044b53aecaf5c6d7eb71f99e8beb9",
+      "sha256": "5e86d8090e079ca1290ed33c742e7e4777270ed0d6b8f30efe6aa365b2b98e51",
+      "commit": "09929d8057b044b53aecaf5c6d7eb71f99e8beb9"
+    },
+    "locked_wheel": {
+      "name": "lerobot",
+      "version": "0.3.3",
+      "file": "lerobot-0.3.3-py3-none-any.whl",
+      "bytes": 597688,
+      "sha256": "74cdaea832ad7a83c0493d35b0527ca0527978fb00b94182c203849538896d27"
+    }
+  }
+]

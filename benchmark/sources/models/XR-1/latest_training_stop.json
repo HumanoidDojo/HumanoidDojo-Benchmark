@@ -1,0 +1,36 @@
+{
+  "time": "2026-11-24T01:35:06+08:00",
+  "controllers_stopped": [],
+  "launchers_signalled": [
+    {
+      "pid": 3516979,
+      "run": "/gaozt-test1/guoerxin/guobench/alt/XR-1/H01_H08/train80k_4gpu_from50000_batch64_20261124_001806_di-20261106194026-7mt8j",
+      "start": 166355263
+    },
+    {
+      "pid": 3516628,
+      "run": "/gaozt-test1/guoerxin/guobench/alt/XR-1/H09_H10/train80k_4gpu_from40000_batch64_20261124_001806_di-20261106194026-7mt8j",
+      "start": 166322723
+    }
+  ],
+  "training_groups": [
+    {
+      "pid": 3516992,
+      "start": 166357082,
+      "run": "/gaozt-test1/guoerxin/guobench/alt/XR-1/H01_H08/train80k_4gpu_from50000_batch64_20261124_001806_di-20261106194026-7mt8j"
+    },
+    {
+      "pid": 3516659,
+      "start": 166323626,
+      "run": "/gaozt-test1/guoerxin/guobench/alt/XR-1/H09_H10/train80k_4gpu_from40000_batch64_20261124_001806_di-20261106194026-7mt8j"
+    }
+  ],
+  "runs": [
+    "/gaozt-test1/guoerxin/guobench/alt/XR-1/H01_H08/train80k_4gpu_from50000_batch64_20261124_001806_di-20261106194026-7mt8j",
+    "/gaozt-test1/guoerxin/guobench/alt/XR-1/H01_H08/train80k_from40000_batch64_20261123_233610_di-20261106194026-7mt8j",
+    "/gaozt-test1/guoerxin/guobench/alt/XR-1/H09_H10/train80k_4gpu_from40000_batch64_20261124_001806_di-20261106194026-7mt8j"
+  ],
+  "status": "stopped",
+  "remaining_training_pids": [],
+  "checked_at": "2026-11-24T01:35:39+08:00"
+}

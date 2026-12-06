@@ -1,0 +1,26 @@
+# DDP training scope; resolve once, then use the generated hashed wheel lock.
+torch==2.7.0
+torchvision==0.22.0
+numpy==1.26.4
+transformers==4.57.1
+accelerate==1.7.0
+peft==0.17.1
+diffusers==0.37.0
+tyro==0.9.32
+pydantic==2.10.6
+pydantic-yaml==1.6.0
+numpydantic==1.6.7
+datasets==3.6.0
+pyarrow==21.0.0
+av==16.0.1
+qwen-vl-utils==0.0.14
+sentencepiece==0.2.1
+einops==0.8.1
+einx==0.3.0
+omegaconf==2.3.0
+dm-tree==0.1.8
+h5py==3.14.0
+rich==14.1.0
+wandb==0.25.0
+psutil==7.1.0
+lerobot @ https://github.com/songlin/lerobot/archive/09929d8057b044b53aecaf5c6d7eb71f99e8beb9.tar.gz

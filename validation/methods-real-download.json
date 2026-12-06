@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "bundle": "h01-episode0",
+  "repository": "HumanoidLab/HumanoidDojo",
+  "revision": "40ac5eceae431d9e6c55fd044b380a146c682b39",
+  "snapshot_id": "HumanoidDojo-Dataset.v4-sha256-c7b231a194bce8e3",
+  "files_manifest_sha256": "0196c11924c95b1f53b1205722b2807807662f3601f94b3b49940f566cd7de81",
+  "download_manifest_sha256": "1e78f1c6fad347698226a283cd838817d0535108bbea0021fce69a8f6ce5dbc3",
+  "files": 6,
+  "bytes": 2192793,
+  "access_mode": "explicit_token",
+  "local_cache_used": false,
+  "storage_layout": "percent-escaped-components-v1",
+  "source_task_path": "Humanoid-Main%20/Apartment/H01/30hz",
+  "timestamp_utc": "2026-12-06T02:31:25.646223+00:00"
+}

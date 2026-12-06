@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "repository": "HumanoidLab/HumanoidDojo",
+  "repository_type": "dataset",
+  "revision": "40ac5eceae431d9e6c55fd044b380a146c682b39",
+  "snapshot_id": "HumanoidDojo-Dataset.v4-sha256-c7b231a194bce8e3",
+  "files_manifest_sha256": "0196c11924c95b1f53b1205722b2807807662f3601f94b3b49940f566cd7de81",
+  "full_file_count": 10618,
+  "full_bytes": 20251307179,
+  "bundles": {
+    "h01-episode0": {
+      "paths": [
+        "Humanoid-Main /Apartment/H01/30hz/meta/info.json",
+        "Humanoid-Main /Apartment/H01/30hz/meta/episodes.jsonl",
+        "Humanoid-Main /Apartment/H01/30hz/meta/tasks.jsonl",
+        "Humanoid-Main /Apartment/H01/30hz/meta/modality.json",
+        "Humanoid-Main /Apartment/H01/30hz/data/chunk-000/episode_000000.parquet",
+        "Humanoid-Main /Apartment/H01/30hz/videos/chunk-000/observation.images.ego_view/episode_000000.mp4"
+      ],
+      "task_id": "H01",
+      "numbering_version": "user-reordered-20261128-v2",
+      "source_task_path": "Humanoid-Main /Apartment/H01/30hz",
+      "episode_indices": [
+        0
+      ],
+      "scope": "Partial training sample; unchanged source metadata lists all 50 episodes, but only episode 0 payload is downloaded"
+    },
+    "full": {
+      "scope": "All frozen Dataset.v4 files; 30/50 Hz views are not independent demonstrations"
+    }
+  }
+}

@@ -1,0 +1,702 @@
+[
+  {
+    "path": "benchmark/sources/models/XR-1/README_H01.md",
+    "bytes": 4951,
+    "sha256": "64c90bb2d050b7dc4b3dfba41a065ba914806afdb39d0e132ecb0edd5536254b"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/XR-1-Stage1-UVMC/README.md",
+    "bytes": 2452,
+    "sha256": "29c691f3749784bd10fe60db370ad974f15a13844d9c693b2f124251c6300c13"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/XR-1-Stage1-UVMC/config.json",
+    "bytes": 3596,
+    "sha256": "b4a24b4a736a025412d98b12c6aecd2645a4f7ddfec2ec89655184e117ae7b40"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/XR-1-Stage1-UVMC/train_config.json",
+    "bytes": 7632,
+    "sha256": "e5fe87613c0ef2dd4a0fdccfd47c74a4f30e1f8d329f15710253bdf093a19fef"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/XR-1-Stage2/README.md",
+    "bytes": 2646,
+    "sha256": "99011b9eed639dda19ca878602e395fc124608b2d3b591e795d612fc2577d1b1"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/XR-1-Stage2/config.json",
+    "bytes": 4290,
+    "sha256": "115ebe7505cf80c1a1a31687a5bad49ced2683756574dbaaad4e7fa3ec3097b0"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/XR-1-Stage2/train_config.json",
+    "bytes": 8225,
+    "sha256": "60ee8060312875d2b0e11ebf5b809aae6808ed58f85a0a591ed511478160a002"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/download_manifest.json",
+    "bytes": 5841,
+    "sha256": "45682187e20f9f6c959697e982c7f0bd55432430393ad7a6160a62848520c3fb"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/environment_h01.json",
+    "bytes": 632,
+    "sha256": "9c80c370e5bb73828bf2e7d4826ccb172de1e7bc224762fd1c80aa28d6705b25"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/h01_data.py",
+    "bytes": 9132,
+    "sha256": "ea9c44b9c97a5eb48cfeee30680c9c285191ec21c5510496541cab2d095ad49a"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/h01_training.py",
+    "bytes": 37344,
+    "sha256": "25a8e10b3caf76c04f1bd0367cefce7bafc8cb5d27dd03007e74d391abf84c5d"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/h02_h07_trial.py",
+    "bytes": 4321,
+    "sha256": "183b997fc1e4c0b03733d4fe9a0c140d10b75a8dbadd83c2769252b72158953d"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/latest_apartment_resume_request.json",
+    "bytes": 265,
+    "sha256": "29d767e61874ee762fffc7001e8b261679a0e1b821665def367fb3b45afa2956"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/latest_apartment_training.json",
+    "bytes": 6018,
+    "sha256": "f6337d461fda9d64530deca76076783b876c831a01cbdd48695c30efe7b2898b"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/latest_full_resume.json",
+    "bytes": 1678,
+    "sha256": "30d3100b4b8889013301fe3a2b41107823397669fcd04d8a2518473c9011fd64"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/latest_full_resume_request.json",
+    "bytes": 539,
+    "sha256": "5ba39a4e4aeb399e5cd8728ae882f31821453bf1a011b622e11967ed63115d2b"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/latest_gpu_support.json",
+    "bytes": 291,
+    "sha256": "8aa942f5b31c6197f20777955f3ddf87a3afec5575e81cd3057f0c60e5b1f210"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/latest_office_script_validation.json",
+    "bytes": 838,
+    "sha256": "8d853ceda35ae62df9cdf74b162f0788718d09a23937bfec3e1e06708df23034"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/latest_office_training.json",
+    "bytes": 519,
+    "sha256": "96ca6464e958bde5ae5046e2a9e0cd8b68e4c7dd55eb6078a137d4dcf2eaca30"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/latest_split_training.json",
+    "bytes": 6018,
+    "sha256": "f6337d461fda9d64530deca76076783b876c831a01cbdd48695c30efe7b2898b"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/latest_training_stop.json",
+    "bytes": 1406,
+    "sha256": "d1a6eae5e73dd181cea4b638e269c474045262d86decf6519fb1ac237d5b5f1e"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/office_extension.py",
+    "bytes": 11040,
+    "sha256": "4706e5715859520a1a2156b9629866433e9833ddac6448a8e9d45a808bcd9c47"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/office_training.py",
+    "bytes": 24797,
+    "sha256": "0302ca7af6bb13707c6eab4ed79a814397ea9241f5836089e0504513bc8cda57"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/selected_success_finetune.py",
+    "bytes": 10119,
+    "sha256": "e78531f1794aa274e54a91ce3e57c4462508a3891f7e5fef8f22e36d5fb4da97"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/selected_success_latest.json",
+    "bytes": 424,
+    "sha256": "f7eee4d4a9418a31782f5da23fc1074b9dba09ddaece28714a6dc887c69c74b2"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/LICENSE",
+    "bytes": 695,
+    "sha256": "abafad282966e08882d2210a7696dfd34f38a422b87d642d05b5e13ff2b4679d"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/README.md",
+    "bytes": 9005,
+    "sha256": "dac23979216f8009385b610037319dff0b0c81bc225803d2d36c085bac682f24"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/data/train_robot_script.py",
+    "bytes": 5459,
+    "sha256": "b54983b34bd5d17eefba21556beafd0457e984110c95709add796a5dbf55c562"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/deploy/real_robot/root_path.py",
+    "bytes": 227,
+    "sha256": "530a1ba4506bcf7e67bae9298c10cf4b8537f40f5a14964c2568f09adb0da3bd"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/deploy/real_robot/xr1_deploy.py",
+    "bytes": 9258,
+    "sha256": "6c1a19932d1831d7aa9fa89bb85b444ff4bee7ef72a33c02dab28747b006118c"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/deploy/real_robot/xr1_inference.py",
+    "bytes": 1300,
+    "sha256": "03339490f1f0ae3758288568dc9f88ad95ac232042748015960e5888a1e27cb9"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/examples/xr1_cross_dataset_and_embodiment_dataloader.py",
+    "bytes": 1597,
+    "sha256": "2fcc88db363e912938d4e3f7a086c7f72558ef9cb6e50a45ec56f5f6df6b9f60"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/__init__.py",
+    "bytes": 7564,
+    "sha256": "76783a1a95526920dbbbb350076f6e36e67bbc2d04a51b08969ddacfb4a50140"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/__version__.py",
+    "bytes": 834,
+    "sha256": "beb2aa5d785c7e7ccbcb910ec4688e2868423458e2a1aac7fd76c1e1a182a470"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/constants.py",
+    "bytes": 1625,
+    "sha256": "e76383969fa50b9b4b0deeafef11a049bcdcbbbc744ac1de32522b3f81c1b3a9"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/envs/__init__.py",
+    "bytes": 74,
+    "sha256": "2db2c3e5ef3e533616b2a7be52a1be20273032ecf9bb9b13eacbe36579e3fe26"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/envs/configs.py",
+    "bytes": 4625,
+    "sha256": "162d67f531130196439859d4d48b22d4f42c6c5951056b57c17aedc18a430862"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/envs/factory.py",
+    "bytes": 2457,
+    "sha256": "69cd5c4c52aa33ef253a069372d8996bf378c936b6734be3e8914c6fb8ebe58b"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/envs/utils.py",
+    "bytes": 3687,
+    "sha256": "c0804e04cde222ef2d57544d8b4fec07622fc7ec7cbbe9fed27c8883d6b955c9"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/optim/__init__.py",
+    "bytes": 59,
+    "sha256": "e87df7cce173a514b6dd9cb13cf43f29bfd9aef2c1cd640fcb4c35529c7df9d4"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/optim/factory.py",
+    "bytes": 1659,
+    "sha256": "02bd16a99e9daf896b4a0ef2857852ffdd6729099c253475558708ad9c5e448c"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/optim/optimizers.py",
+    "bytes": 3700,
+    "sha256": "a0f4aa72b3f455bf23e22f50f60c14d15908cf1937a264a0dc28f3e38ea0cc21"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/optim/schedulers.py",
+    "bytes": 4490,
+    "sha256": "8fb1d655106e00dda643a3e75798715a3e3a0d89c5682dfd9a277bc26400173e"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/policies/__init__.py",
+    "bytes": 212,
+    "sha256": "67f0d1846415c3daf09a56b2c4009283c17b27eeb4c5e57033075741082ac623"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/policies/factory.py",
+    "bytes": 9883,
+    "sha256": "5e7d53dfc9f67ff5eac0a7a9eb0df15ecd127928c62ef33a116d9427e940e6f7"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/policies/normalize.py",
+    "bytes": 12578,
+    "sha256": "b266de275633ae8b636b59cb563b55b36a50d48ad8637e686a82fed72cffed56"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/policies/pi0/configuration_pi0.py",
+    "bytes": 5088,
+    "sha256": "3692966bb8d579f4b6875fd9a32f1dda81418421e3beb7020d6c2a9ccbfeb6ce"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/policies/pi0/conversion_scripts/benchmark.py",
+    "bytes": 1898,
+    "sha256": "aae4fabfe5c0d86ea2388aa601667260b0cdf2484a7b3d603efbf05403102c4d"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/policies/pi0/conversion_scripts/compare_with_jax.py",
+    "bytes": 3972,
+    "sha256": "580c8d57a1cfdd32eaefa938b99e327ed3f6ddcf72ec101b13feafb38c6b2030"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/policies/pi0/conversion_scripts/conversion_utils.py",
+    "bytes": 2048,
+    "sha256": "c8ac034986385f7ea7c35c05e818a9a18498572b33d562830f1e039c60b30e5c"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/policies/pi0/conversion_scripts/convert_pi0_to_hf_lerobot.py",
+    "bytes": 21213,
+    "sha256": "990274a0a43fe301babb4b1ac4817509290ecc8ae4d04abcf7a46849e28d85f1"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/policies/pi0/flex_attention.py",
+    "bytes": 4195,
+    "sha256": "46fca3e56f987c1062039265544d172f910369d422b17ada3f7b2657afa402f9"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/policies/pi0/modeling_pi0.py",
+    "bytes": 51274,
+    "sha256": "5a57ab29e956207989aa055cd81d5e6192f901203d0dfb0260eaf91764e9073d"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/policies/pi0/paligemma_with_expert.py",
+    "bytes": 17661,
+    "sha256": "765186224b2d1e09a126918fef52399f12d4cfbb91f067b0a494e34b790b33d0"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/policies/pretrained.py",
+    "bytes": 8361,
+    "sha256": "07a78b03e13dfcfe3b6ca602786395f3fb620ee5d9101b4dc23c654dc3bec7c6"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/policies/utils.py",
+    "bytes": 2354,
+    "sha256": "8c917a23d6b19c43de623b47e6d080b00e7d86b683661e95ca240e9e7df53e95"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/policies/xr1/configuration_xr1_stage1.py",
+    "bytes": 4725,
+    "sha256": "c946a650985885ce08e0e818d1837cae246e7256a2f935347e46488d7240efa2"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/policies/xr1/configuration_xr1_stage2.py",
+    "bytes": 6323,
+    "sha256": "22294a28fa58a5111165df5a6b23bc5811c4a9048821f3c2a6a43ce973a0045a"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/policies/xr1/cross_stage_function/common_func.py",
+    "bytes": 7487,
+    "sha256": "22e07586fe0eec980b9808cdbe1939569cabd1f04fd775755614cf42d8c49c84"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/policies/xr1/cross_stage_function/cross_stage.py",
+    "bytes": 33011,
+    "sha256": "038fd82c71b1f5a9772ea21ee6d1ea35a6cdd2ea40d48f5cc373b9822618004d"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/policies/xr1/cross_stage_function/cross_stage_module.py",
+    "bytes": 31427,
+    "sha256": "668118bba6171724fdcd359fe755031f4c8f63f26d22c954bfb3247d73f33d5c"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/policies/xr1/modeling_xr1_stage1.py",
+    "bytes": 66243,
+    "sha256": "4d3b65c0ba0749cfbaef05f731ef6d509ddc98f1cd98818d88345dc5baa39be0"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/policies/xr1/modeling_xr1_stage2.py",
+    "bytes": 60186,
+    "sha256": "7674ca443a002958c597b3916b444fbf00003f0ca09d4836ef1928c5e8561895"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/policies/xr1/paligemma_with_expert.py",
+    "bytes": 16608,
+    "sha256": "26fddbd14f9f0292f220dd79920feaa87485fbdc04bbeb12e6aa504edb9683fd"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/robot_devices/cameras/configs.py",
+    "bytes": 3321,
+    "sha256": "9bc374218cfbf987396566af1d00be0fb8d21e22078645f8009ea8c1a53cd981"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/robot_devices/cameras/intelrealsense.py",
+    "bytes": 19190,
+    "sha256": "883fe241a38b2284cc519977b6cce25338baa8d4487431fd6334a391e3d197f1"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/robot_devices/cameras/opencv.py",
+    "bytes": 18520,
+    "sha256": "96f401a2422384eaf55f67ea395c70fa330ffbcb563efada26f25138ee6b96ce"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/robot_devices/cameras/utils.py",
+    "bytes": 1590,
+    "sha256": "272e3ddfcb40f7aefd26fda1bf056370686aba58f8a5d24985672ba013394043"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/robot_devices/control_configs.py",
+    "bytes": 6669,
+    "sha256": "ee249c729d9d424da690b168edc75a251cb12f7c9cb3efa2aed24ceaf725bc65"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/robot_devices/control_utils.py",
+    "bytes": 11069,
+    "sha256": "0100be6333ae2654cb823ec07edff359b0dda70dda1a1b1b51b9bd4d5321b95e"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/robot_devices/motors/configs.py",
+    "bytes": 591,
+    "sha256": "ccb4533d5f3af89f8989d075ee1e0e0466deef6faa21813e3f58b931fd3c501e"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/robot_devices/motors/dynamixel.py",
+    "bytes": 35651,
+    "sha256": "148fcec75e2dc16afc7359e08843f17d86aab738047cac885bf526e7fa687723"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/robot_devices/motors/feetech.py",
+    "bytes": 36337,
+    "sha256": "ddd6ca16829b92518fc218d66c921dde7e9570892be921e0dc652427232752de"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/robot_devices/motors/utils.py",
+    "bytes": 1605,
+    "sha256": "9b0765acd550baf69db0ce90677326fb1fd86201048b17435a1c380c4aad255c"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/robot_devices/robots/configs.py",
+    "bytes": 19574,
+    "sha256": "e2c87089c3e7f23bc8a4782dbd0e5e9c1ad54c57c1e9ec25554dfa5db281af9a"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/robot_devices/robots/dynamixel_calibration.py",
+    "bytes": 6708,
+    "sha256": "6f449edf350cd87f6456e9a91770305e6e03ce5162952e8b385d69583a9ccf14"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/robot_devices/robots/feetech_calibration.py",
+    "bytes": 20301,
+    "sha256": "80e406d3a54a083d3a7c11985c6f5d6a9aa7aa580d9ddbbe363070ff0ff6af72"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/robot_devices/robots/manipulator.py",
+    "bytes": 27046,
+    "sha256": "87b2b3ef093803e7d0fea131c324be01498155e116bc7897fdc728126b2cfc76"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/robot_devices/robots/stretch.py",
+    "bytes": 7561,
+    "sha256": "0544c9c0a9c34f39b03d74f518641eb43205c65cf422fcc8dc26d831f031944d"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/robot_devices/robots/utils.py",
+    "bytes": 2034,
+    "sha256": "86b7d9ba624ea977bf45197a90db30d63f8be9634a9fb2dcce3cc6baa071dcc0"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/robot_devices/utils.py",
+    "bytes": 1604,
+    "sha256": "76ab162a6aac3ee08c48837e29686410f94d39b1056ef9fc33c96ca9b6ea59ba"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/utils/benchmark.py",
+    "bytes": 2732,
+    "sha256": "cf57a55c92a84e393d273f6665876b24d9db5341f178614e9e9c1186a2dbc065"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/utils/hub.py",
+    "bytes": 8401,
+    "sha256": "2dd536777c0b0cddd52ad3d1bd1566be3c1ccd150f3e8992c6d6e92ea7edba95"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/utils/import_utils.py",
+    "bytes": 2648,
+    "sha256": "30bb90a03feefe1dc350e1c4853e3d98efd1fb39c58021a54dd38f8a924dc352"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/utils/io_utils.py",
+    "bytes": 4418,
+    "sha256": "1b8a281519769e3ab57683f735848682454e14d6df699d5ef642d8461608b223"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/utils/logging_utils.py",
+    "bytes": 5241,
+    "sha256": "d97ab5202bd20300869b0950b5460ab3a37ccfb1712522df317d377593bad67d"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/utils/random_utils.py",
+    "bytes": 7097,
+    "sha256": "ff80dbacd959631924d21d129a1fe9b4435ddbe02b94fc1d26d05be420ef1fe1"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/utils/train_utils.py",
+    "bytes": 6211,
+    "sha256": "f1ffb366ba4691f74bd073c324ab70e948d219b2f6ec23e3f4d54c5ba0317a2a"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/utils/utils.py",
+    "bytes": 6868,
+    "sha256": "fdc243a488e106037a9ee84415dfcb9f48beb530261fb1150ba90617bd3c7c38"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/common/utils/wandb_utils.py",
+    "bytes": 4732,
+    "sha256": "660bd34f185a9da9cf7c930b8f30f9b644267869e73bfb08a82f08608abd8f0d"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/configs/default.py",
+    "bytes": 2878,
+    "sha256": "a3b6d5a9f9f84d212e951bb91f352858a1c8e334f64c853411712c882518e69e"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/configs/eval.py",
+    "bytes": 3827,
+    "sha256": "3645c42960e63b914505e1f29da2442724f97b57da3bfaa118d0bc4f1eb8668a"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/configs/parser.py",
+    "bytes": 4737,
+    "sha256": "f245a66ab45ebfc0cef324b678bba2d34f9bf7d21e53a9872e63f3815d0342df"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/configs/policies.py",
+    "bytes": 5326,
+    "sha256": "552f1049a0af707b6dabfea0136e1bc4aaca7c2a574215bd4eb8831f50a95f8d"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/configs/train.py",
+    "bytes": 7868,
+    "sha256": "4356db81627e1fec296ddd81ada60e8e844a903794d306f5f8f7bb35c9683557"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/configs/types.py",
+    "bytes": 611,
+    "sha256": "5d81436ce4004da261a9dbedd5803056b79221e73a82c2205b03e505a0c8dc80"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/scripts/configure_motor.py",
+    "bytes": 6636,
+    "sha256": "b0588b9c658a8a18295ee560b09ab8233ec3f584ca29fcf56a108a4eb4655d69"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/scripts/control_robot.py",
+    "bytes": 12284,
+    "sha256": "fdc1fe1b33d244319b89eca515ca4352fd8895b9365f4d7b992178496156c1eb"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/scripts/control_sim_robot.py",
+    "bytes": 18977,
+    "sha256": "7d5c7aa91788e3d96c162c1f2f0a6166a870a2ceb0e0f1b276bc7e927ca6aa4b"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/scripts/display_sys_info.py",
+    "bytes": 2772,
+    "sha256": "2489004a336847fccedaae560a241041fec964ad9042590b3b7e1d4d97795b66"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/scripts/eval.py",
+    "bytes": 19739,
+    "sha256": "cd4ce79d1e05733828b9b8fd1cad566e7af1cfe85ee26d7d83d3ce9fbca5ace0"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/scripts/find_motors_bus_port.py",
+    "bytes": 1421,
+    "sha256": "7ec50332b6c19dd612a357b1ea701f343f179e160c5da41c55794e49feff84ac"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/scripts/push_dataset_to_hub.py",
+    "bytes": 13351,
+    "sha256": "bac767d5ea4b156ebb4f560ceac2ab0781c6b151d33cd694a4035f1f05f88254"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/scripts/push_pretrained.py",
+    "bytes": 1885,
+    "sha256": "ed8bb24b2df7c0dc8aae7c864aa3171321572f6652285c0378dc0090a58830f3"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/scripts/train.py",
+    "bytes": 10640,
+    "sha256": "18fc82fbdbc17eaac09a758c201c56aecd33da610b162e585234c5412bf78b57"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/scripts/train_humanoid_multigpu.py",
+    "bytes": 12862,
+    "sha256": "bdca9303a1de5518d18522967030633f23155c1ef6790deab5bd91ced2ca4c5d"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/scripts/visualize_dataset.py",
+    "bytes": 10473,
+    "sha256": "c879c9dd38ba93c0535760793b000c369980cf4dc4674cbf421b4a850b798e13"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/scripts/visualize_dataset_html.py",
+    "bytes": 16529,
+    "sha256": "05577d4fa7489f4d973bccf5b30b61852ef39e98b2585c56079c64d740a4d72d"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/lerobot/scripts/visualize_image_transforms.py",
+    "bytes": 4997,
+    "sha256": "4fa252c30c99f0d0cdd2378b5e9ef5d841648ddb5c9d5f9bfe6eb3acbc14fe61"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/poetry.lock",
+    "bytes": 641749,
+    "sha256": "389763ff8988f99502c3096e9028453e624ecdc986310cd5f0e8984b483b79f6"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/pyproject.toml",
+    "bytes": 4490,
+    "sha256": "0b05530cef0b25e014fe66f39f5330ff668caeae986533a40694dccea5ea61b8"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/scripts/hf_download.sh",
+    "bytes": 331,
+    "sha256": "80f114f205751841e1b26981d96ddbaacee4d3de3f895ff80aa59a489a8770f4"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/scripts/hf_xr1_dataset_sample_download.sh",
+    "bytes": 650,
+    "sha256": "d83282b74686d9957c050f71a5df2e57826e584df66f1bb2bb7b06546c8b87b6"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/scripts/hf_xr1_pretrain_model_download.sh",
+    "bytes": 322,
+    "sha256": "c976110a66221196d7220e974a3f61913b5c489944fb2c43e4eb0f188c1769fa"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/scripts/modelscope_xr1_dataset_sample_download.sh",
+    "bytes": 130,
+    "sha256": "07549963bbe92305bbeba03ff5315a2a5c950dcef387cac63b8433eb69ca3cbe"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/scripts/modelscope_xr1_pretrain_model_download.sh",
+    "bytes": 229,
+    "sha256": "bf087e8e40efae7273f805856d610059111191d5ad34dce6094af1d73c49dde9"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/scripts/xr1_stage1_finetune.sh",
+    "bytes": 856,
+    "sha256": "aeee99b6acc0a1bcb05ae3874ee1402de33c86bd2c53f67fa96feeab4ef9d8fe"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/scripts/xr1_stage1_pretrain.sh",
+    "bytes": 787,
+    "sha256": "cb659f972bc97082c0d52e9ad7697a0a2980d44adf46beb33c119f2a7c465988"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/scripts/xr1_stage2_finetune.sh",
+    "bytes": 1017,
+    "sha256": "bdc9e6f6ff2f16ae18c9de22df8408770e9a4c377bbf54d7b6b24fc7ca87e235"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/scripts/xr1_stage2_pretrain.sh",
+    "bytes": 913,
+    "sha256": "744512f122a3979574588d4866b40872a4cf169122842a62cca4bdd8d962afc2"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source/scripts/xr1_stage3_finetune.sh",
+    "bytes": 2315,
+    "sha256": "6175920e0bf07ed016146656373178ac60537f316e69afb09ad853063de3d2e1"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/source_provenance.json",
+    "bytes": 14046,
+    "sha256": "d07278975b8687fd266f6bf28fef3121237ed98be85f070ca550452a8c4a8a27"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/tests/test_office_training.py",
+    "bytes": 15012,
+    "sha256": "386f6ca6e2def618fdced4d5d7d44db371d53d7e2a48d479875244444fe43912"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/tests/test_xr1_gpu_support.py",
+    "bytes": 4070,
+    "sha256": "1ba4bb67e8e7a8f63bbb37aa119b95ba69e9ecd41696b2e0e68f92a373441fb5"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/tests/test_xr1_reshard_checkpoint.py",
+    "bytes": 7944,
+    "sha256": "26290e61d7c2064639cd02a9537196d6e920db924f97fafc38d182f3c3341dce"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/train_apartment_gpu_support.sh",
+    "bytes": 226,
+    "sha256": "d24c76386481e49a6725b5a13db28415c9682e957a5d940881d3f307346fb634"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/train_h01.sh",
+    "bytes": 1024,
+    "sha256": "9e0f47912f16682206c7d3c64ad81af0a9fb7244c121aeefc0f456cecb312a4f"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/train_h01_h08.sh",
+    "bytes": 205,
+    "sha256": "8087e655b84e293cdfd2b5ca3d1f979b9c3757e409b97a0a9008530a8c61bc1f"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/train_h01_h08_80k.sh",
+    "bytes": 477,
+    "sha256": "b99ebb0dc096e2c75b61b9cc3546285eb6fbcebe8cc655c92c2b8207c8460274"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/train_h02_h07_trial.sh",
+    "bytes": 897,
+    "sha256": "b61a591dea5acd7c0774be74e7e81f076efd3a77d11ecc882410d9aed39d4b47"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/train_h09_h10.sh",
+    "bytes": 205,
+    "sha256": "c3b8e18377fa8e1b9568b6941ba75c17d96cb68f2f9e334e42625c029aac3722"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/train_office_split.sh",
+    "bytes": 226,
+    "sha256": "c0aca909690109c24fa00e18be1c39901976af8ddffb9f69187cb57e30481bd9"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/train_selected_success.sh",
+    "bytes": 931,
+    "sha256": "b8ae04e8d304b970f6c651da7858c1e6e183b1f34e0d1d624fda56bc80b0466b"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/train_split_h01_h10.sh",
+    "bytes": 177,
+    "sha256": "4aadf288a7e812ae925f6e27b79ab8b726c4ee1bb4644af2ce315a5b8c07e675"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/validation_h01.json",
+    "bytes": 11266,
+    "sha256": "38d428dbd420f9d2938a976ceca9f2230c9a29f3c41106d3f205cd8271aaa3a9"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/xr1_checkpoint_gate.py",
+    "bytes": 3757,
+    "sha256": "3dfdeb90ad0661ae2d269726829984c02aa3dd325d6349291384552313b3dd4d"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/xr1_gpu_support.py",
+    "bytes": 12747,
+    "sha256": "1ed936f65f4c8f7c192ebe1ffa8580592aa44760b2235c5a534df1b3843b1f72"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/xr1_progress.py",
+    "bytes": 3601,
+    "sha256": "732004787b15a5768f3e0312d9455e609e1acb95a302ab8985716b20d798bc00"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/xr1_reshard_checkpoint.py",
+    "bytes": 13293,
+    "sha256": "65055b6ed62ba14e20a6124436a191b94f702837e00acda51dff233eae267492"
+  },
+  {
+    "path": "benchmark/sources/models/XR-1/xr1_split_training.py",
+    "bytes": 13689,
+    "sha256": "997a83b33834846d80ab51e5892a1d043a9cbb272fe518c079abb0350a459b6a"
+  }
+]

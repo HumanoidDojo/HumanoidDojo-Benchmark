@@ -1,0 +1,1 @@
+{"status": "passed", "scope": "minimal CPU imports, ANTLR stream and synthetic evdev event; no hardware, GPU or LeRobot training", "versions": {"antlr4-python3-runtime": "4.9.3", "evdev": "1.6.1", "lerobot": "0.3.3"}}

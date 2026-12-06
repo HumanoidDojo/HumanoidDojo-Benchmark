@@ -1,0 +1,26 @@
+{
+  "id": "dependency-build-v1-20261206",
+  "dependencies_completed": 3,
+  "dependencies_total": 3,
+  "source_inputs_verified": 8,
+  "independent_builds": 2,
+  "all_rebuild_hashes_match": true,
+  "minimal_cpu_smoke": "passed",
+  "boundary_tests_passed": 4,
+  "changed_gpu_lock_records": [
+    "antlr4_python3_runtime-4.9.3-py3-none-any.whl",
+    "evdev-1.6.1-cp311-cp311-linux_x86_64.whl",
+    "lerobot-0.3.3-py3-none-any.whl"
+  ],
+  "unchanged_gpu_lock_records": 135,
+  "old_rc5_file_records_unchanged": 431,
+  "full_138_package_download_executed": false,
+  "gpu_environment_accepted": false,
+  "gpu_jobs_started": 0,
+  "published": false,
+  "pending": [
+    "Integrate reviewed Psi0 source reconstruction into a new candidate",
+    "Integrate derived dependency workflow and perform full isolated runtime compatibility acceptance"
+  ],
+  "builder_image_bytes": 379525236
+}

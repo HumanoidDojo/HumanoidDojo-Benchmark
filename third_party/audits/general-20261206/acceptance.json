@@ -1,0 +1,18 @@
+{
+  "status": "local_crosswalk_review_complete",
+  "checks": {
+    "all_delivered_files_exactly_once": true,
+    "counts_reconcile": true,
+    "all_source_references_resolve": true,
+    "notice_bytes_preserved": true,
+    "no_weight_payload_in_inventory": true,
+    "candidate_manifest_unchanged": true,
+    "no_redistribution_grants_inferred": true,
+    "retail_18_notices_present": true,
+    "input_manifests_unchanged": true,
+    "new_metadata_no_known_host_paths": true
+  },
+  "published": false,
+  "full_license_review_complete": false,
+  "candidate_modified": false
+}

@@ -1,0 +1,20 @@
+{
+  "source_sha256": "f5649a733ae8d1b96ef0d18ccc333b0369c3f90e6752d5a13a590dea41c2db64",
+  "binary_sha256": "2900bb1563bf7108a663314b9a69971d5ac031c28e930154bb5b961e2a29557c",
+  "command": [
+    "g++",
+    "-std=c++17",
+    "-O3",
+    "-fPIC",
+    "-shared",
+    "-static-libstdc++",
+    "-static-libgcc",
+    "outputs/fivefinger_scoring_20261204/bundle/native/physics_snapshot.cc",
+    "-Ioutputs/fivefinger_scoring_20261204/build/native-deps/mujoco/include",
+    "-Loutputs/fivefinger_scoring_20261204/build/native-deps/mujoco",
+    "-l:libmujoco.so.3.3.1",
+    "-o",
+    "outputs/fivefinger_scoring_20261204/bundle/native/libphysics_snapshot.so"
+  ],
+  "compiler": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0"
+}

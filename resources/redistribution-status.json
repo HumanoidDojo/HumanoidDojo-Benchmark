@@ -1,0 +1,56 @@
+{
+  "project": "HumanoidDojo",
+  "notice_inventory": "asset-notices.json",
+  "approved_by_owner": false,
+  "items": [
+    {
+      "id": "dataset-v4",
+      "status": "download_and_training_confirmed_by_owner",
+      "basis": {
+        "type": "owner_statement_in_conversation",
+        "date": "2026-12-06",
+        "repository": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo",
+        "permitted_uses": [
+          "download",
+          "training"
+        ],
+        "not_confirmed": [
+          "modification",
+          "redistribution",
+          "license_identifier"
+        ]
+      }
+    },
+    {
+      "id": "main40-physics",
+      "status": "unconfirmed",
+      "basis": null
+    },
+    {
+      "id": "full40-render-control",
+      "status": "unconfirmed",
+      "basis": null
+    },
+    {
+      "id": "fivefinger-render-control",
+      "status": "unconfirmed",
+      "basis": null
+    },
+    {
+      "id": "fivefinger-cpu",
+      "status": "unconfirmed",
+      "basis": null
+    },
+    {
+      "id": "third-party-source-and-binary-notices",
+      "status": "unconfirmed",
+      "basis": null
+    }
+  ],
+  "note": "Presence of a license file does not establish which assets it covers. This records missing provenance, not a legal conclusion.",
+  "supplementary_evidence": {
+    "index": "docs/ASSET-REVIEW-STATUS.md",
+    "integration": "validation/asset-review-integration.json",
+    "scope": "Partial component provenance; original unconfirmed statuses intentionally retained"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "name": "conversion-semantics",
+      "exit_code": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "conversion-boundaries",
+      "exit_code": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "cli-contracts",
+      "exit_code": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "downloader-boundaries",
+      "exit_code": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "offline-build",
+      "exit_code": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "resource-bindings",
+      "exit_code": 2,
+      "expected": 2,
+      "passed": true
+    }
+  ],
+  "semantic_cases": 8,
+  "path_dependency_cases": 6,
+  "cli_cases": 6,
+  "downloader_cases": 16,
+  "converter_algorithm_unchanged_from_parent": true,
+  "gpu_used": false,
+  "training_or_scoring_verified": false
+}

@@ -1,0 +1,23 @@
+{
+  "project": "HumanoidDojo",
+  "user_decision": "Publish model training methods; do not distribute model weights",
+  "include": [
+    "training source and source versions",
+    "converters and adapters",
+    "training recipes and environment installation",
+    "base model source/version/acquisition instructions",
+    "data and scenes subject to their separate distribution review",
+    "evaluation code and protocol"
+  ],
+  "exclude": [
+    "trained policy checkpoint payloads",
+    "base model weight payloads"
+  ],
+  "third_party_runtime_policy": "Controller and renderer weights are external dependencies. Existing mixed archives are internal verification evidence, not directly publishable weight-free artifacts.",
+  "private_weight_paths_required": false,
+  "weight_distribution_is_acceptance_requirement": false,
+  "training_reproduction_caveat": "Training may require user-acquired base weights. Unknown historical base revisions remain documented limitations; no latest-version substitution.",
+  "original_data_modified": false,
+  "sealed_candidates_modified": false,
+  "published": false
+}

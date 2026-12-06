@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "resource_id": "full40-render-control",
+  "revision": "ba730e1c225575a87115750410f9f1b967721f04",
+  "bytes": 3477760138,
+  "sha256": "b3868ae16381ad9319d829e0b4a740719bafdfaf81627ea2bb2aa64f8453db45",
+  "operation": "download",
+  "full_payload_verified": true,
+  "extracted": false
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "asset": "food_beverage_can_d01",
+    "instances": 24,
+    "group": "retail-simready",
+    "notice_path": "Right80_Portable/Store_Right80/licenses/food_beverage_can_d01_LICENSE.txt",
+    "notice_present": true,
+    "byte_mapping_complete": false
+  },
+  {
+    "asset": "food_beverage_can_b01",
+    "instances": 32,
+    "group": "retail-simready",
+    "notice_path": "Right80_Portable/Store_Right80/licenses/food_beverage_can_b01_LICENSE.txt",
+    "notice_present": true,
+    "byte_mapping_complete": false
+  },
+  {
+    "asset": "food_beverage_can_c01",
+    "instances": 20,
+    "group": "retail-simready",
+    "notice_path": "Right80_Portable/Store_Right80/licenses/food_beverage_can_c01_LICENSE.txt",
+    "notice_present": true,
+    "byte_mapping_complete": false
+  },
+  {
+    "asset": "food_canned_fruit_a01",
+    "instances": 22,
+    "group": "retail-simready",
+    "notice_path": "Right80_Portable/Store_Right80/licenses/food_canned_fruit_a01_LICENSE.txt",
+    "notice_present": true,
+    "byte_mapping_complete": false
+  },
+  {
+    "asset": "food_beverage_bottledDrink_a01",
+    "instances": 38,
+    "group": "retail-simready",
+    "notice_path": "Right80_Portable/Store_Right80/licenses/food_beverage_bottledDrink_a01_LICENSE.txt",
+    "notice_present": true,
+    "byte_mapping_complete": false
+  },
+  {
+    "asset": "food_beverage_bottledWater_b01",
+    "instances": 43,
+    "group": "retail-simready",
+    "notice_path": "Right80_Portable/Store_Right80/licenses/food_beverage_bottledWater_b01_LICENSE.txt",
+    "notice_present": true,
+    "byte_mapping_complete": false
+  },
+  {
+    "asset": "food_beverage_bottledDrink_b01",
+    "instances": 20,
+    "group": "retail-simready",
+    "notice_path": "Right80_Portable/Store_Right80/licenses/food_beverage_bottledDrink_b01_LICENSE.txt",
+    "notice_present": true,
+    "byte_mapping_complete": false
+  },
+  {
+    "asset": "food_beverage_beerBottle_a01",
+    "instances": 40,
+    "group": "retail-simready",
+    "notice_path": "Right80_Portable/Store_Right80/licenses/food_beverage_beerBottle_a01_LICENSE.txt",
+    "notice_present": true,
+    "byte_mapping_complete": false
+  },
+  {
+    "asset": "dishware_cup_paper_stacked_a01",
+    "instances": 18,
+    "group": "retail-simready",
+    "notice_path": "Right80_Portable/Store_Right80/licenses/dishware_cup_paper_stacked_a01_LICENSE.txt",
+    "notice_present": true,
+    "byte_mapping_complete": false
+  },
+  {
+    "asset": "computer_terminal_pos_c01",
+    "instances": 2,
+    "group": "retail-simready",
+    "notice_path": "Right80_Portable/Store_Right80/licenses/computer_terminal_pos_c01_LICENSE.txt",
+    "notice_present": true,
+    "byte_mapping_complete": false
+  },
+  {
+    "asset": "computer_printer_barcode_a01",
+    "instances": 2,
+    "group": "retail-simready",
+    "notice_path": "Right80_Portable/Store_Right80/licenses/computer_printer_barcode_a01_LICENSE.txt",
+    "notice_present": true,
+    "byte_mapping_complete": false
+  },
+  {
+    "asset": "computer_scanner_barcode_b01",
+    "instances": 2,
+    "group": "retail-simready",
+    "notice_path": "Right80_Portable/Store_Right80/licenses/computer_scanner_barcode_b01_LICENSE.txt",
+    "notice_present": true,
+    "byte_mapping_complete": false
+  },
+  {
+    "asset": "facilityEquipment_beverageFridge_display_a01",
+    "instances": 1,
+    "group": "retail-simready",
+    "notice_path": "Right80_Portable/Store_Right80/licenses/facilityEquipment_beverageFridge_display_a01_LICENSE.txt",
+    "notice_present": true,
+    "byte_mapping_complete": false
+  },
+  {
+    "asset": "food_produce_apple_grannySmith_a01",
+    "instances": 18,
+    "group": "retail-simready",
+    "notice_path": "Right80_Portable/Store_Right80/licenses/food_produce_apple_grannySmith_a01_LICENSE.txt",
+    "notice_present": true,
+    "byte_mapping_complete": false
+  },
+  {
+    "asset": "food_produce_lemon_a01",
+    "instances": 9,
+    "group": "retail-simready",
+    "notice_path": "Right80_Portable/Store_Right80/licenses/food_produce_lemon_a01_LICENSE.txt",
+    "notice_present": true,
+    "byte_mapping_complete": false
+  },
+  {
+    "asset": "food_produce_apple_b01",
+    "instances": 9,
+    "group": "retail-simready",
+    "notice_path": "Right80_Portable/Store_Right80/licenses/food_produce_apple_b01_LICENSE.txt",
+    "notice_present": true,
+    "byte_mapping_complete": false
+  },
+  {
+    "asset": "food_produce_orange_a01",
+    "instances": 9,
+    "group": "retail-simready",
+    "notice_path": "Right80_Portable/Store_Right80/licenses/food_produce_orange_a01_LICENSE.txt",
+    "notice_present": true,
+    "byte_mapping_complete": false
+  },
+  {
+    "asset": "food_box_cracker_a01",
+    "instances": 72,
+    "group": "retail-simready",
+    "notice_path": "Right80_Portable/Store_Right80/licenses/food_box_cracker_a01_LICENSE.txt",
+    "notice_present": true,
+    "byte_mapping_complete": false
+  }
+]

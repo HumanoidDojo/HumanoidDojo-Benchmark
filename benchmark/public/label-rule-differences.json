@@ -1,0 +1,134 @@
+{
+  "scope": "metadata differences are disclosed; no old scoring policy or terminal text overwrites current runtime",
+  "tasks": [
+    {
+      "task_id": "I07",
+      "runtime_task_id": "I07",
+      "differences": {
+        "name": {
+          "atlas": "双臂抱起码垛上层靠机器人一排右侧的中号纸箱，放到货架上",
+          "current_runtime": "抱起码垛上的中号纸箱，放到货架上"
+        }
+      },
+      "resolution": "atlas name/difficulty used for public metadata; current runtime rules/physics/prompt retained"
+    },
+    {
+      "task_id": "O03",
+      "runtime_task_id": "O02",
+      "differences": {
+        "name": {
+          "atlas": "抓起桌上的马克笔，离开桌面并保持",
+          "current_runtime": "从桌上抓起马克笔"
+        }
+      },
+      "resolution": "atlas name/difficulty used for public metadata; current runtime rules/physics/prompt retained"
+    },
+    {
+      "task_id": "O04",
+      "runtime_task_id": "O04",
+      "differences": {
+        "name": {
+          "atlas": "取出斜靠的文件盒，放到旁边的 S01 办公桌并松手",
+          "current_runtime": "取出斜靠的文件盒，放到办公桌"
+        },
+        "terminal": {
+          "atlas": "指定文件盒退出原位置并在目标办公桌稳定，未造成禁止性邻物倾覆。",
+          "current_runtime": "指定物体重心位于指定桌台的实际水平桌面内，由该桌面实际承重，已释放并稳定保持达标时间；允许物体边缘悬出，不能由手或桌腿替代桌面支撑。"
+        }
+      },
+      "resolution": "atlas name/difficulty used for public metadata; current runtime rules/physics/prompt retained"
+    },
+    {
+      "task_id": "O06",
+      "runtime_task_id": "O08",
+      "differences": {
+        "terminal": {
+          "atlas": "右侧抽屉已拉出至少24厘米；大号订书机完全取出且由手持稳1秒，无环境承重。",
+          "current_runtime": "右侧抽屉已拉出至少24厘米；大号订书机完全取出，持续真实手部控制、无环境承重至少1秒；结束时仍握住且未掉落。"
+        }
+      },
+      "resolution": "atlas name/difficulty used for public metadata; current runtime rules/physics/prompt retained"
+    },
+    {
+      "task_id": "R01",
+      "runtime_task_id": "R08",
+      "differences": {
+        "difficulty": {
+          "atlas": "低",
+          "current_runtime": "中"
+        }
+      },
+      "resolution": "atlas name/difficulty used for public metadata; current runtime rules/physics/prompt retained"
+    },
+    {
+      "task_id": "R03",
+      "runtime_task_id": "R01",
+      "differences": {
+        "terminal": {
+          "atlas": "指定盒装商品位于旁边指定篮内并已释放，未挂在篮沿或弹出。",
+          "current_runtime": "指定物体的重心位于指定购物篮实际篮底平面范围内，底部处于篮底高度并由篮底实际承重，已释放且稳定达标；允许上部倾斜或超出篮口，不接受筐沿支撑或手托。"
+        }
+      },
+      "resolution": "atlas name/difficulty used for public metadata; current runtime rules/physics/prompt retained"
+    },
+    {
+      "task_id": "R04",
+      "runtime_task_id": "R02",
+      "differences": {
+        "difficulty": {
+          "atlas": "中",
+          "current_runtime": "低"
+        },
+        "terminal": {
+          "atlas": "指定饮料瓶在指定篮内并已释放；不额外要求在篮内直立。",
+          "current_runtime": "指定物体的重心位于指定购物篮实际篮底平面范围内，底部处于篮底高度并由篮底实际承重，已释放且稳定达标；允许上部倾斜或超出篮口，不接受筐沿支撑或手托。"
+        }
+      },
+      "resolution": "atlas name/difficulty used for public metadata; current runtime rules/physics/prompt retained"
+    },
+    {
+      "task_id": "R05",
+      "runtime_task_id": "R04",
+      "differences": {
+        "terminal": {
+          "atlas": "指定商品由指定收银台稳定支撑并已释放。",
+          "current_runtime": "指定物体重心位于指定桌台的实际水平桌面内，由该桌面实际承重，已释放并稳定保持达标时间；允许物体边缘悬出，不能由手或桌腿替代桌面支撑。"
+        }
+      },
+      "resolution": "atlas name/difficulty used for public metadata; current runtime rules/physics/prompt retained"
+    },
+    {
+      "task_id": "R07",
+      "runtime_task_id": "R06",
+      "differences": {
+        "terminal": {
+          "atlas": "篮底附近由指定收银台R03的实际台面向上承重，篮子已完全松手并按原速度阈值稳定保持至少1秒；允许篮体边缘伸出台面，不要求整篮包络完全入台。仅把手挂台、侧壁擦碰、错台、未释放或掉落不通过。",
+          "current_runtime": "篮底附近由指定收银台R01的实际台面向上承重，篮子已完全松手并按原速度阈值稳定保持至少1秒；允许篮体边缘伸出台面，不要求整篮包络完全入台。仅把手挂台、侧壁擦碰、错台、未释放或掉落不通过。"
+        }
+      },
+      "resolution": "atlas name/difficulty used for public metadata; current runtime rules/physics/prompt retained"
+    },
+    {
+      "task_id": "R08",
+      "runtime_task_id": "R07",
+      "differences": {
+        "terminal": {
+          "atlas": "饮料完全取出并在指定柜台稳定释放；不要求关门。",
+          "current_runtime": "饮料完全取出并在指定收银台 R01 稳定释放；不要求关门。"
+        }
+      },
+      "resolution": "atlas name/difficulty used for public metadata; current runtime rules/physics/prompt retained"
+    },
+    {
+      "task_id": "R09",
+      "runtime_task_id": "R09",
+      "differences": {
+        "terminal": {
+          "atlas": "指定盒装商品在靠墙指定购物篮内且已释放，未造成禁止性货架干扰。",
+          "current_runtime": "指定物体的重心位于指定购物篮实际篮底平面范围内，底部处于篮底高度并由篮底实际承重，已释放且稳定达标；允许上部倾斜或超出篮口，不接受筐沿支撑或手托。"
+        }
+      },
+      "resolution": "atlas name/difficulty used for public metadata; current runtime rules/physics/prompt retained"
+    }
+  ]
+}

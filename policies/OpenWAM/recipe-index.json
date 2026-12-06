@@ -1,0 +1,27 @@
+{
+  "scope": "archived recipe identity; V3 settings must not be silently relabeled as V4",
+  "recipes": [],
+  "source_versions": [
+    {
+      "model": "OpenWAM",
+      "files": 1723,
+      "snapshot_sha256": "a70e1175625fda7bbc683cfe6a5e8a6160f2700f38ecb381111426fc51b4f11b",
+      "digest_scheme": "sha256(json(sorted path/sha256 records),sort_keys=True,separators comma colon)",
+      "git_evidence": [
+        {
+          "head": "090c4d41668fcb238d77d3d5a2da9183088b119c",
+          "origin": "/tmp/tmp.adivNWD1fw/base",
+          "status": ""
+        }
+      ],
+      "upstream_commit_status": "see_git_evidence_else_unknown",
+      "snapshot_scope": "original archived source snapshot; public export modifications/exclusions recorded in manifests/public-export.json",
+      "declared_upstream_base": {
+        "commit": "090c4d41668fcb238d77d3d5a2da9183088b119c",
+        "url": "https://github.com/OpenWAM-Official/OpenWAM",
+        "evidence": "sources/models/OpenWAM/README.md",
+        "note": "README-declared vendor base; snapshot digest identifies exported bytes"
+      }
+    }
+  ]
+}

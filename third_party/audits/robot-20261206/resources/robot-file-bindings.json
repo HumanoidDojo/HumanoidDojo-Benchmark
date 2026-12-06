@@ -1,0 +1,2084 @@
+{
+  "interpretation": "Git blob IDs obtained from fixed upstream trees and recomputed from actual delivered archive members; SHA256 also compared to frozen delivery inventories. Absent references are not automatically required files.",
+  "files": [
+    {
+      "repository": "unitree_ros",
+      "revision": "7d6075f7f58588b189b940130e3edab3c839b2df",
+      "upstream_path": "robots/dexterous_hand_description/dex3_1/meshes/left_hand_middle_0_link.STL",
+      "upstream_git_blob_sha1": "8069369afd690192ef592cbe502082ebb889fd38",
+      "recorded_sha256": "6b35f2f77211d5a366f0b9a4e47c4ee35e536731266f1a34e9efa12db579b892",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/6b35f2f77211d5a366f0b9a4e47c4ee35e536731266f1a34e9efa12db579b892.stl",
+          "sha256": "6b35f2f77211d5a366f0b9a4e47c4ee35e536731266f1a34e9efa12db579b892",
+          "bytes": 475984,
+          "delivered_git_blob_sha1": "8069369afd690192ef592cbe502082ebb889fd38",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/6b35f2f77211d5a366f0b9a4e47c4ee35e536731266f1a34e9efa12db579b892.stl",
+          "sha256": "6b35f2f77211d5a366f0b9a4e47c4ee35e536731266f1a34e9efa12db579b892",
+          "bytes": 475984,
+          "delivered_git_blob_sha1": "8069369afd690192ef592cbe502082ebb889fd38",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_ros/LICENSE"
+    },
+    {
+      "repository": "unitree_ros",
+      "revision": "7d6075f7f58588b189b940130e3edab3c839b2df",
+      "upstream_path": "robots/dexterous_hand_description/dex3_1/meshes/left_hand_index_0_link.STL",
+      "upstream_git_blob_sha1": "8069369afd690192ef592cbe502082ebb889fd38",
+      "recorded_sha256": "6b35f2f77211d5a366f0b9a4e47c4ee35e536731266f1a34e9efa12db579b892",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/6b35f2f77211d5a366f0b9a4e47c4ee35e536731266f1a34e9efa12db579b892.stl",
+          "sha256": "6b35f2f77211d5a366f0b9a4e47c4ee35e536731266f1a34e9efa12db579b892",
+          "bytes": 475984,
+          "delivered_git_blob_sha1": "8069369afd690192ef592cbe502082ebb889fd38",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/6b35f2f77211d5a366f0b9a4e47c4ee35e536731266f1a34e9efa12db579b892.stl",
+          "sha256": "6b35f2f77211d5a366f0b9a4e47c4ee35e536731266f1a34e9efa12db579b892",
+          "bytes": 475984,
+          "delivered_git_blob_sha1": "8069369afd690192ef592cbe502082ebb889fd38",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_ros/LICENSE"
+    },
+    {
+      "repository": "unitree_ros",
+      "revision": "7d6075f7f58588b189b940130e3edab3c839b2df",
+      "upstream_path": "robots/dexterous_hand_description/dex3_1/meshes/left_hand_thumb_0_link.STL",
+      "upstream_git_blob_sha1": "3028bb4d6e1ae3d30d2504259c08e4106bbacf63",
+      "recorded_sha256": "a90c721661c0622685488a3c74d1e122c7da89242d3a1daef75edb83422d05e0",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/a90c721661c0622685488a3c74d1e122c7da89242d3a1daef75edb83422d05e0.stl",
+          "sha256": "a90c721661c0622685488a3c74d1e122c7da89242d3a1daef75edb83422d05e0",
+          "bytes": 8884,
+          "delivered_git_blob_sha1": "3028bb4d6e1ae3d30d2504259c08e4106bbacf63",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/a90c721661c0622685488a3c74d1e122c7da89242d3a1daef75edb83422d05e0.stl",
+          "sha256": "a90c721661c0622685488a3c74d1e122c7da89242d3a1daef75edb83422d05e0",
+          "bytes": 8884,
+          "delivered_git_blob_sha1": "3028bb4d6e1ae3d30d2504259c08e4106bbacf63",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_ros/LICENSE"
+    },
+    {
+      "repository": "unitree_ros",
+      "revision": "7d6075f7f58588b189b940130e3edab3c839b2df",
+      "upstream_path": "robots/dexterous_hand_description/dex3_1/meshes/left_hand_middle_1_link.STL",
+      "upstream_git_blob_sha1": "89d231d7e896a8ca5955a692980aa7d4a83d8905",
+      "recorded_sha256": "9e315ebc8a7a0cb98e033985b586b20d81cf8aa761181ae61ce56fcb14077a06",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/9e315ebc8a7a0cb98e033985b586b20d81cf8aa761181ae61ce56fcb14077a06.stl",
+          "sha256": "9e315ebc8a7a0cb98e033985b586b20d81cf8aa761181ae61ce56fcb14077a06",
+          "bytes": 1521784,
+          "delivered_git_blob_sha1": "89d231d7e896a8ca5955a692980aa7d4a83d8905",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/9e315ebc8a7a0cb98e033985b586b20d81cf8aa761181ae61ce56fcb14077a06.stl",
+          "sha256": "9e315ebc8a7a0cb98e033985b586b20d81cf8aa761181ae61ce56fcb14077a06",
+          "bytes": 1521784,
+          "delivered_git_blob_sha1": "89d231d7e896a8ca5955a692980aa7d4a83d8905",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_ros/LICENSE"
+    },
+    {
+      "repository": "unitree_ros",
+      "revision": "7d6075f7f58588b189b940130e3edab3c839b2df",
+      "upstream_path": "robots/dexterous_hand_description/dex3_1/meshes/left_hand_thumb_1_link.STL",
+      "upstream_git_blob_sha1": "d1c080c86e1d11fb0c8e7e58afc57863acc78280",
+      "recorded_sha256": "445c54a45bc13ce36001556f66bc0f49c83cb40321205ae4d676bb2874325684",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/445c54a45bc13ce36001556f66bc0f49c83cb40321205ae4d676bb2874325684.stl",
+          "sha256": "445c54a45bc13ce36001556f66bc0f49c83cb40321205ae4d676bb2874325684",
+          "bytes": 475984,
+          "delivered_git_blob_sha1": "d1c080c86e1d11fb0c8e7e58afc57863acc78280",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/445c54a45bc13ce36001556f66bc0f49c83cb40321205ae4d676bb2874325684.stl",
+          "sha256": "445c54a45bc13ce36001556f66bc0f49c83cb40321205ae4d676bb2874325684",
+          "bytes": 475984,
+          "delivered_git_blob_sha1": "d1c080c86e1d11fb0c8e7e58afc57863acc78280",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_ros/LICENSE"
+    },
+    {
+      "repository": "unitree_ros",
+      "revision": "7d6075f7f58588b189b940130e3edab3c839b2df",
+      "upstream_path": "robots/dexterous_hand_description/dex3_1/meshes/left_hand_palm_link.STL",
+      "upstream_git_blob_sha1": "7d595ed8fb2f20363c4b20eeb9e5b8f564c52191",
+      "recorded_sha256": "23a486b75bd78a9bf03cec25d84d87f97f3dae038cf21a743b6d469b337e4004",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/23a486b75bd78a9bf03cec25d84d87f97f3dae038cf21a743b6d469b337e4004.stl",
+          "sha256": "23a486b75bd78a9bf03cec25d84d87f97f3dae038cf21a743b6d469b337e4004",
+          "bytes": 2140184,
+          "delivered_git_blob_sha1": "7d595ed8fb2f20363c4b20eeb9e5b8f564c52191",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/23a486b75bd78a9bf03cec25d84d87f97f3dae038cf21a743b6d469b337e4004.stl",
+          "sha256": "23a486b75bd78a9bf03cec25d84d87f97f3dae038cf21a743b6d469b337e4004",
+          "bytes": 2140184,
+          "delivered_git_blob_sha1": "7d595ed8fb2f20363c4b20eeb9e5b8f564c52191",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_ros/LICENSE"
+    },
+    {
+      "repository": "unitree_ros",
+      "revision": "7d6075f7f58588b189b940130e3edab3c839b2df",
+      "upstream_path": "robots/dexterous_hand_description/dex3_1/meshes/left_hand_thumb_2_link.STL",
+      "upstream_git_blob_sha1": "8b32e966348f646fe4e39fe929a10c6d2c766579",
+      "recorded_sha256": "3d8dbe5085acfc213d21aa8b0782e89cd79084e9678f3a85fc7b04a86b029db5",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/3d8dbe5085acfc213d21aa8b0782e89cd79084e9678f3a85fc7b04a86b029db5.stl",
+          "sha256": "3d8dbe5085acfc213d21aa8b0782e89cd79084e9678f3a85fc7b04a86b029db5",
+          "bytes": 1521784,
+          "delivered_git_blob_sha1": "8b32e966348f646fe4e39fe929a10c6d2c766579",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/3d8dbe5085acfc213d21aa8b0782e89cd79084e9678f3a85fc7b04a86b029db5.stl",
+          "sha256": "3d8dbe5085acfc213d21aa8b0782e89cd79084e9678f3a85fc7b04a86b029db5",
+          "bytes": 1521784,
+          "delivered_git_blob_sha1": "8b32e966348f646fe4e39fe929a10c6d2c766579",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_ros/LICENSE"
+    },
+    {
+      "repository": "unitree_ros",
+      "revision": "7d6075f7f58588b189b940130e3edab3c839b2df",
+      "upstream_path": "robots/dexterous_hand_description/dex3_1/meshes/left_hand_index_1_link.STL",
+      "upstream_git_blob_sha1": "89d231d7e896a8ca5955a692980aa7d4a83d8905",
+      "recorded_sha256": "9e315ebc8a7a0cb98e033985b586b20d81cf8aa761181ae61ce56fcb14077a06",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/9e315ebc8a7a0cb98e033985b586b20d81cf8aa761181ae61ce56fcb14077a06.stl",
+          "sha256": "9e315ebc8a7a0cb98e033985b586b20d81cf8aa761181ae61ce56fcb14077a06",
+          "bytes": 1521784,
+          "delivered_git_blob_sha1": "89d231d7e896a8ca5955a692980aa7d4a83d8905",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/9e315ebc8a7a0cb98e033985b586b20d81cf8aa761181ae61ce56fcb14077a06.stl",
+          "sha256": "9e315ebc8a7a0cb98e033985b586b20d81cf8aa761181ae61ce56fcb14077a06",
+          "bytes": 1521784,
+          "delivered_git_blob_sha1": "89d231d7e896a8ca5955a692980aa7d4a83d8905",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_ros/LICENSE"
+    },
+    {
+      "repository": "unitree_ros",
+      "revision": "7d6075f7f58588b189b940130e3edab3c839b2df",
+      "upstream_path": "robots/dexterous_hand_description/dex3_1/dex3_1_l.urdf",
+      "upstream_git_blob_sha1": "0bd2b85522f7d2bb695d5f5e27ae578628c51936",
+      "recorded_sha256": "c55f54d6d27b16a62b78a3dbebe85a85a6a4a4b8851dceb5e42339605f9aff30",
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "unitree_ros",
+      "revision": "7d6075f7f58588b189b940130e3edab3c839b2df",
+      "upstream_path": "robots/dexterous_hand_description/dex3_1/meshes/right_hand_middle_1_link.STL",
+      "upstream_git_blob_sha1": "6dea51ad93c8a64ec9951f4914fa16f749ea176c",
+      "recorded_sha256": "c9c34efce4563cacdcfd29fc838a982976d40f5442c71219811dcbbf3923a33d",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/c9c34efce4563cacdcfd29fc838a982976d40f5442c71219811dcbbf3923a33d.stl",
+          "sha256": "c9c34efce4563cacdcfd29fc838a982976d40f5442c71219811dcbbf3923a33d",
+          "bytes": 1521784,
+          "delivered_git_blob_sha1": "6dea51ad93c8a64ec9951f4914fa16f749ea176c",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/c9c34efce4563cacdcfd29fc838a982976d40f5442c71219811dcbbf3923a33d.stl",
+          "sha256": "c9c34efce4563cacdcfd29fc838a982976d40f5442c71219811dcbbf3923a33d",
+          "bytes": 1521784,
+          "delivered_git_blob_sha1": "6dea51ad93c8a64ec9951f4914fa16f749ea176c",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_ros/LICENSE"
+    },
+    {
+      "repository": "unitree_ros",
+      "revision": "7d6075f7f58588b189b940130e3edab3c839b2df",
+      "upstream_path": "robots/dexterous_hand_description/dex3_1/meshes/right_hand_thumb_0_link.STL",
+      "upstream_git_blob_sha1": "1cae7f18e16605cb9d6b1d1a0cf6e5c5c360a344",
+      "recorded_sha256": "544298d0ea1088f5b276a10cc6a6a9e533efdd91594955fdc956c46211d07f83",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/544298d0ea1088f5b276a10cc6a6a9e533efdd91594955fdc956c46211d07f83.stl",
+          "sha256": "544298d0ea1088f5b276a10cc6a6a9e533efdd91594955fdc956c46211d07f83",
+          "bytes": 8884,
+          "delivered_git_blob_sha1": "1cae7f18e16605cb9d6b1d1a0cf6e5c5c360a344",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/544298d0ea1088f5b276a10cc6a6a9e533efdd91594955fdc956c46211d07f83.stl",
+          "sha256": "544298d0ea1088f5b276a10cc6a6a9e533efdd91594955fdc956c46211d07f83",
+          "bytes": 8884,
+          "delivered_git_blob_sha1": "1cae7f18e16605cb9d6b1d1a0cf6e5c5c360a344",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_ros/LICENSE"
+    },
+    {
+      "repository": "unitree_ros",
+      "revision": "7d6075f7f58588b189b940130e3edab3c839b2df",
+      "upstream_path": "robots/dexterous_hand_description/dex3_1/meshes/right_hand_palm_link.STL",
+      "upstream_git_blob_sha1": "5ae00a783df3e5744ebce98ab13f9f3591848e7a",
+      "recorded_sha256": "86c0b231cc44477d64a6493e5a427ba16617a00738112dd187c652675b086fb9",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/86c0b231cc44477d64a6493e5a427ba16617a00738112dd187c652675b086fb9.stl",
+          "sha256": "86c0b231cc44477d64a6493e5a427ba16617a00738112dd187c652675b086fb9",
+          "bytes": 2140184,
+          "delivered_git_blob_sha1": "5ae00a783df3e5744ebce98ab13f9f3591848e7a",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/86c0b231cc44477d64a6493e5a427ba16617a00738112dd187c652675b086fb9.stl",
+          "sha256": "86c0b231cc44477d64a6493e5a427ba16617a00738112dd187c652675b086fb9",
+          "bytes": 2140184,
+          "delivered_git_blob_sha1": "5ae00a783df3e5744ebce98ab13f9f3591848e7a",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_ros/LICENSE"
+    },
+    {
+      "repository": "unitree_ros",
+      "revision": "7d6075f7f58588b189b940130e3edab3c839b2df",
+      "upstream_path": "robots/dexterous_hand_description/dex3_1/meshes/right_hand_index_1_link.STL",
+      "upstream_git_blob_sha1": "6dea51ad93c8a64ec9951f4914fa16f749ea176c",
+      "recorded_sha256": "c9c34efce4563cacdcfd29fc838a982976d40f5442c71219811dcbbf3923a33d",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/c9c34efce4563cacdcfd29fc838a982976d40f5442c71219811dcbbf3923a33d.stl",
+          "sha256": "c9c34efce4563cacdcfd29fc838a982976d40f5442c71219811dcbbf3923a33d",
+          "bytes": 1521784,
+          "delivered_git_blob_sha1": "6dea51ad93c8a64ec9951f4914fa16f749ea176c",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/c9c34efce4563cacdcfd29fc838a982976d40f5442c71219811dcbbf3923a33d.stl",
+          "sha256": "c9c34efce4563cacdcfd29fc838a982976d40f5442c71219811dcbbf3923a33d",
+          "bytes": 1521784,
+          "delivered_git_blob_sha1": "6dea51ad93c8a64ec9951f4914fa16f749ea176c",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_ros/LICENSE"
+    },
+    {
+      "repository": "unitree_ros",
+      "revision": "7d6075f7f58588b189b940130e3edab3c839b2df",
+      "upstream_path": "robots/dexterous_hand_description/dex3_1/meshes/right_hand_index_0_link.STL",
+      "upstream_git_blob_sha1": "f87ad3212b5d52b40d8017e5cf7fc3caf78e51e4",
+      "recorded_sha256": "12ab4300c95e437e834f9aef772b3b431c671bf34338930b52ad11aef73bbd0d",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/12ab4300c95e437e834f9aef772b3b431c671bf34338930b52ad11aef73bbd0d.stl",
+          "sha256": "12ab4300c95e437e834f9aef772b3b431c671bf34338930b52ad11aef73bbd0d",
+          "bytes": 475984,
+          "delivered_git_blob_sha1": "f87ad3212b5d52b40d8017e5cf7fc3caf78e51e4",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/12ab4300c95e437e834f9aef772b3b431c671bf34338930b52ad11aef73bbd0d.stl",
+          "sha256": "12ab4300c95e437e834f9aef772b3b431c671bf34338930b52ad11aef73bbd0d",
+          "bytes": 475984,
+          "delivered_git_blob_sha1": "f87ad3212b5d52b40d8017e5cf7fc3caf78e51e4",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_ros/LICENSE"
+    },
+    {
+      "repository": "unitree_ros",
+      "revision": "7d6075f7f58588b189b940130e3edab3c839b2df",
+      "upstream_path": "robots/dexterous_hand_description/dex3_1/meshes/right_hand_thumb_1_link.STL",
+      "upstream_git_blob_sha1": "c141fbf5a61744444b4a6b70d5b8fe947ff167ae",
+      "recorded_sha256": "0a9a820da8dd10f298778b714f1364216e8a5976f4fd3a05689ea26327d44bf6",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/0a9a820da8dd10f298778b714f1364216e8a5976f4fd3a05689ea26327d44bf6.stl",
+          "sha256": "0a9a820da8dd10f298778b714f1364216e8a5976f4fd3a05689ea26327d44bf6",
+          "bytes": 475984,
+          "delivered_git_blob_sha1": "c141fbf5a61744444b4a6b70d5b8fe947ff167ae",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/0a9a820da8dd10f298778b714f1364216e8a5976f4fd3a05689ea26327d44bf6.stl",
+          "sha256": "0a9a820da8dd10f298778b714f1364216e8a5976f4fd3a05689ea26327d44bf6",
+          "bytes": 475984,
+          "delivered_git_blob_sha1": "c141fbf5a61744444b4a6b70d5b8fe947ff167ae",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_ros/LICENSE"
+    },
+    {
+      "repository": "unitree_ros",
+      "revision": "7d6075f7f58588b189b940130e3edab3c839b2df",
+      "upstream_path": "robots/dexterous_hand_description/dex3_1/meshes/right_hand_middle_0_link.STL",
+      "upstream_git_blob_sha1": "f87ad3212b5d52b40d8017e5cf7fc3caf78e51e4",
+      "recorded_sha256": "12ab4300c95e437e834f9aef772b3b431c671bf34338930b52ad11aef73bbd0d",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/12ab4300c95e437e834f9aef772b3b431c671bf34338930b52ad11aef73bbd0d.stl",
+          "sha256": "12ab4300c95e437e834f9aef772b3b431c671bf34338930b52ad11aef73bbd0d",
+          "bytes": 475984,
+          "delivered_git_blob_sha1": "f87ad3212b5d52b40d8017e5cf7fc3caf78e51e4",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/12ab4300c95e437e834f9aef772b3b431c671bf34338930b52ad11aef73bbd0d.stl",
+          "sha256": "12ab4300c95e437e834f9aef772b3b431c671bf34338930b52ad11aef73bbd0d",
+          "bytes": 475984,
+          "delivered_git_blob_sha1": "f87ad3212b5d52b40d8017e5cf7fc3caf78e51e4",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_ros/LICENSE"
+    },
+    {
+      "repository": "unitree_ros",
+      "revision": "7d6075f7f58588b189b940130e3edab3c839b2df",
+      "upstream_path": "robots/dexterous_hand_description/dex3_1/meshes/right_hand_thumb_2_link.STL",
+      "upstream_git_blob_sha1": "e942923c50993a56cfeb29040066b1da1f9d5770",
+      "recorded_sha256": "3f1bfb37668e8f61801c8d25f171fa1949e08666be86c67acad7e0079937cc45",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/3f1bfb37668e8f61801c8d25f171fa1949e08666be86c67acad7e0079937cc45.stl",
+          "sha256": "3f1bfb37668e8f61801c8d25f171fa1949e08666be86c67acad7e0079937cc45",
+          "bytes": 1521784,
+          "delivered_git_blob_sha1": "e942923c50993a56cfeb29040066b1da1f9d5770",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/3f1bfb37668e8f61801c8d25f171fa1949e08666be86c67acad7e0079937cc45.stl",
+          "sha256": "3f1bfb37668e8f61801c8d25f171fa1949e08666be86c67acad7e0079937cc45",
+          "bytes": 1521784,
+          "delivered_git_blob_sha1": "e942923c50993a56cfeb29040066b1da1f9d5770",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_ros/LICENSE"
+    },
+    {
+      "repository": "unitree_ros",
+      "revision": "7d6075f7f58588b189b940130e3edab3c839b2df",
+      "upstream_path": "robots/dexterous_hand_description/dex3_1/dex3_1_r.urdf",
+      "upstream_git_blob_sha1": "c344ee65307de484e64e1e1b10480c57f8358c06",
+      "recorded_sha256": "a388e69058ec6b84306ff05a7b2b613548c833c3f8455127ab3488324553da57",
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "unitree_ros",
+      "revision": "7d6075f7f58588b189b940130e3edab3c839b2df",
+      "upstream_path": "robots/g1_description/g1_29dof.urdf",
+      "upstream_git_blob_sha1": "49aeacd82072a6cb9847fac05ba59d9c35b0664e",
+      "recorded_sha256": "e1dc89366bf96aa33ba4ef211884f6d81320ddd2ac6f8b1ad82986e64008be31",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/g1_29dof.urdf",
+          "sha256": "e1dc89366bf96aa33ba4ef211884f6d81320ddd2ac6f8b1ad82986e64008be31",
+          "bytes": 35180,
+          "delivered_git_blob_sha1": "49aeacd82072a6cb9847fac05ba59d9c35b0664e",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_ros/LICENSE"
+    },
+    {
+      "repository": "unitree_ros",
+      "revision": "7d6075f7f58588b189b940130e3edab3c839b2df",
+      "upstream_path": "robots/g1_description/g1_29dof_with_hand.urdf",
+      "upstream_git_blob_sha1": "19b770a9cc3cc1c92b093bacba75b9691c5dc1ae",
+      "recorded_sha256": "553bf05fe09513d374d2133421ef3e122b41aba1a6a4781477c3926d88406fd7",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/g1_29dof_with_hand.urdf",
+          "sha256": "553bf05fe09513d374d2133421ef3e122b41aba1a6a4781477c3926d88406fd7",
+          "bytes": 50047,
+          "delivered_git_blob_sha1": "19b770a9cc3cc1c92b093bacba75b9691c5dc1ae",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_ros/LICENSE"
+    },
+    {
+      "repository": "unitree_ros",
+      "revision": "7d6075f7f58588b189b940130e3edab3c839b2df",
+      "upstream_path": "LICENSE",
+      "upstream_git_blob_sha1": "6dfdadaa90baa4f7bea7400d3c4e8b9c784ae37f",
+      "recorded_sha256": "84aac59fd3246e3ddc49d1387644e8fcf43b0def4f0b9fe687f372e90446df2d",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/licenses/Unitree_LICENSE.txt",
+          "sha256": "84aac59fd3246e3ddc49d1387644e8fcf43b0def4f0b9fe687f372e90446df2d",
+          "bytes": 1558,
+          "delivered_git_blob_sha1": "6dfdadaa90baa4f7bea7400d3c4e8b9c784ae37f",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_ros/LICENSE"
+    },
+    {
+      "repository": "amo",
+      "revision": "34caaf943660e6f9420e35f64e86dd56fb51dd0e",
+      "upstream_path": "g1.xml",
+      "upstream_git_blob_sha1": "c66a181c0e3eebf095c475f6375671867d1295a8",
+      "recorded_sha256": "76ea075f0cabf78f9dfb7bf371deb153a5b90ac81c0c7532a45e5f8188f6dd67",
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "amo",
+      "revision": "34caaf943660e6f9420e35f64e86dd56fb51dd0e",
+      "upstream_path": "play_amo.py",
+      "upstream_git_blob_sha1": "ed52330eb95084d42d2746b40aec31cfed50d39f",
+      "recorded_sha256": "5a7b33e72c53b8db291cb8672b1da8397910ae395c1c0c2986fdfcab142c25be",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/upstream_play_amo.py.txt",
+          "sha256": "5a7b33e72c53b8db291cb8672b1da8397910ae395c1c0c2986fdfcab142c25be",
+          "bytes": 14769,
+          "delivered_git_blob_sha1": "ed52330eb95084d42d2746b40aec31cfed50d39f",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/amo/LICENSE"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/head_link.STL",
+      "upstream_git_blob_sha1": "3c41c585a280ca10e6d92bdfe078594726559184",
+      "recorded_sha256": "d297328b3569fc85074355e76cba6c889d19de5361224bcd3c5b8ce82e13b9b6",
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/left_ankle_pitch_link.STL",
+      "upstream_git_blob_sha1": "69de8490184afc698f633e34bb74e65351bd4689",
+      "recorded_sha256": "d49e3abc6f5b12e532062cd575b87b5ef40cd2a3fc18f54a1ca5bba4f773d51d",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/d49e3abc6f5b12e532062cd575b87b5ef40cd2a3fc18f54a1ca5bba4f773d51d.stl",
+          "sha256": "d49e3abc6f5b12e532062cd575b87b5ef40cd2a3fc18f54a1ca5bba4f773d51d",
+          "bytes": 71184,
+          "delivered_git_blob_sha1": "69de8490184afc698f633e34bb74e65351bd4689",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/d49e3abc6f5b12e532062cd575b87b5ef40cd2a3fc18f54a1ca5bba4f773d51d.stl",
+          "sha256": "d49e3abc6f5b12e532062cd575b87b5ef40cd2a3fc18f54a1ca5bba4f773d51d",
+          "bytes": 71184,
+          "delivered_git_blob_sha1": "69de8490184afc698f633e34bb74e65351bd4689",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_mujoco/LICENSE"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/left_ankle_roll_link.STL",
+      "upstream_git_blob_sha1": "8864e9f98103190883d1ba027aba5469925f2bca",
+      "recorded_sha256": "c4092af943141d4d9f74232f3cfa345afc6565f46a077793b8ae0e68b39dc33f",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/c4092af943141d4d9f74232f3cfa345afc6565f46a077793b8ae0e68b39dc33f.stl",
+          "sha256": "c4092af943141d4d9f74232f3cfa345afc6565f46a077793b8ae0e68b39dc33f",
+          "bytes": 653384,
+          "delivered_git_blob_sha1": "8864e9f98103190883d1ba027aba5469925f2bca",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/c4092af943141d4d9f74232f3cfa345afc6565f46a077793b8ae0e68b39dc33f.stl",
+          "sha256": "c4092af943141d4d9f74232f3cfa345afc6565f46a077793b8ae0e68b39dc33f",
+          "bytes": 653384,
+          "delivered_git_blob_sha1": "8864e9f98103190883d1ba027aba5469925f2bca",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_mujoco/LICENSE"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/left_elbow_link.STL",
+      "upstream_git_blob_sha1": "1a96d99ba469960173129084ab6dd3bf8a732a71",
+      "recorded_sha256": "fa752198accd104d5c4c3a01382e45165b944fbbc5acce085059223324e5bed3",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/fa752198accd104d5c4c3a01382e45165b944fbbc5acce085059223324e5bed3.stl",
+          "sha256": "fa752198accd104d5c4c3a01382e45165b944fbbc5acce085059223324e5bed3",
+          "bytes": 88784,
+          "delivered_git_blob_sha1": "1a96d99ba469960173129084ab6dd3bf8a732a71",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/fa752198accd104d5c4c3a01382e45165b944fbbc5acce085059223324e5bed3.stl",
+          "sha256": "fa752198accd104d5c4c3a01382e45165b944fbbc5acce085059223324e5bed3",
+          "bytes": 88784,
+          "delivered_git_blob_sha1": "1a96d99ba469960173129084ab6dd3bf8a732a71",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_mujoco/LICENSE"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/left_hip_pitch_link.STL",
+      "upstream_git_blob_sha1": "5b751c767ecf03b29c707b19f1faf5367e8d33d2",
+      "recorded_sha256": "4725168105ee768ee31638ef22b53f6be2d7641bfd7cfefe803488d884776fa4",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/4725168105ee768ee31638ef22b53f6be2d7641bfd7cfefe803488d884776fa4.stl",
+          "sha256": "4725168105ee768ee31638ef22b53f6be2d7641bfd7cfefe803488d884776fa4",
+          "bytes": 181684,
+          "delivered_git_blob_sha1": "5b751c767ecf03b29c707b19f1faf5367e8d33d2",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/4725168105ee768ee31638ef22b53f6be2d7641bfd7cfefe803488d884776fa4.stl",
+          "sha256": "4725168105ee768ee31638ef22b53f6be2d7641bfd7cfefe803488d884776fa4",
+          "bytes": 181684,
+          "delivered_git_blob_sha1": "5b751c767ecf03b29c707b19f1faf5367e8d33d2",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_mujoco/LICENSE"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/left_hip_roll_link.STL",
+      "upstream_git_blob_sha1": "778437ffe61731915fa4cb7cf2390e9cbe738c43",
+      "recorded_sha256": "91f25922ee8a7c3152790051bebad17b4d9cd243569c38fe340285ff93a97acf",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/91f25922ee8a7c3152790051bebad17b4d9cd243569c38fe340285ff93a97acf.stl",
+          "sha256": "91f25922ee8a7c3152790051bebad17b4d9cd243569c38fe340285ff93a97acf",
+          "bytes": 192184,
+          "delivered_git_blob_sha1": "778437ffe61731915fa4cb7cf2390e9cbe738c43",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/91f25922ee8a7c3152790051bebad17b4d9cd243569c38fe340285ff93a97acf.stl",
+          "sha256": "91f25922ee8a7c3152790051bebad17b4d9cd243569c38fe340285ff93a97acf",
+          "bytes": 192184,
+          "delivered_git_blob_sha1": "778437ffe61731915fa4cb7cf2390e9cbe738c43",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_mujoco/LICENSE"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/left_hip_yaw_link.STL",
+      "upstream_git_blob_sha1": "383093ab96ed3a099ab79f5d6ed144fc0b7067a9",
+      "recorded_sha256": "a16d88aa6ddac8083aa7ad55ed317bea44b1fa003d314fba88965b7ed0f3b55b",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/a16d88aa6ddac8083aa7ad55ed317bea44b1fa003d314fba88965b7ed0f3b55b.stl",
+          "sha256": "a16d88aa6ddac8083aa7ad55ed317bea44b1fa003d314fba88965b7ed0f3b55b",
+          "bytes": 296284,
+          "delivered_git_blob_sha1": "383093ab96ed3a099ab79f5d6ed144fc0b7067a9",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/a16d88aa6ddac8083aa7ad55ed317bea44b1fa003d314fba88965b7ed0f3b55b.stl",
+          "sha256": "a16d88aa6ddac8083aa7ad55ed317bea44b1fa003d314fba88965b7ed0f3b55b",
+          "bytes": 296284,
+          "delivered_git_blob_sha1": "383093ab96ed3a099ab79f5d6ed144fc0b7067a9",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_mujoco/LICENSE"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/left_knee_link.STL",
+      "upstream_git_blob_sha1": "f2e98e54e8f1980eb62ad25c7a838044c23bbadf",
+      "recorded_sha256": "8d92b9e3d3a636761150bb8025e32514c4602b91c7028d523ee42b3e632de477",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/8d92b9e3d3a636761150bb8025e32514c4602b91c7028d523ee42b3e632de477.stl",
+          "sha256": "8d92b9e3d3a636761150bb8025e32514c4602b91c7028d523ee42b3e632de477",
+          "bytes": 854884,
+          "delivered_git_blob_sha1": "f2e98e54e8f1980eb62ad25c7a838044c23bbadf",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/8d92b9e3d3a636761150bb8025e32514c4602b91c7028d523ee42b3e632de477.stl",
+          "sha256": "8d92b9e3d3a636761150bb8025e32514c4602b91c7028d523ee42b3e632de477",
+          "bytes": 854884,
+          "delivered_git_blob_sha1": "f2e98e54e8f1980eb62ad25c7a838044c23bbadf",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_mujoco/LICENSE"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/left_rubber_hand.STL",
+      "upstream_git_blob_sha1": "c44830f1fd519ee28750cad04d7d0adb209c265f",
+      "recorded_sha256": "cff2221a690fa69303f61fce68f2d155c1517b52efb6ca9262dd56e0bc6e70fe",
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/left_shoulder_pitch_link.STL",
+      "upstream_git_blob_sha1": "e698311fb12d3f22f018b668c40dab667c39b8d3",
+      "recorded_sha256": "f0d1cfd02fcf0d42f95e678eeca33da3afbcc366ffba5c052847773ec4f31d52",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/f0d1cfd02fcf0d42f95e678eeca33da3afbcc366ffba5c052847773ec4f31d52.stl",
+          "sha256": "f0d1cfd02fcf0d42f95e678eeca33da3afbcc366ffba5c052847773ec4f31d52",
+          "bytes": 176784,
+          "delivered_git_blob_sha1": "e698311fb12d3f22f018b668c40dab667c39b8d3",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/f0d1cfd02fcf0d42f95e678eeca33da3afbcc366ffba5c052847773ec4f31d52.stl",
+          "sha256": "f0d1cfd02fcf0d42f95e678eeca33da3afbcc366ffba5c052847773ec4f31d52",
+          "bytes": 176784,
+          "delivered_git_blob_sha1": "e698311fb12d3f22f018b668c40dab667c39b8d3",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_mujoco/LICENSE"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/left_shoulder_roll_link.STL",
+      "upstream_git_blob_sha1": "80bca84aca41137f8270fb35e263dcc5d9658e43",
+      "recorded_sha256": "fb9df21687773522598dc384f1a2945c7519f11cbc8bd372a49170316d6eee88",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/fb9df21687773522598dc384f1a2945c7519f11cbc8bd372a49170316d6eee88.stl",
+          "sha256": "fb9df21687773522598dc384f1a2945c7519f11cbc8bd372a49170316d6eee88",
+          "bytes": 400284,
+          "delivered_git_blob_sha1": "80bca84aca41137f8270fb35e263dcc5d9658e43",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/fb9df21687773522598dc384f1a2945c7519f11cbc8bd372a49170316d6eee88.stl",
+          "sha256": "fb9df21687773522598dc384f1a2945c7519f11cbc8bd372a49170316d6eee88",
+          "bytes": 400284,
+          "delivered_git_blob_sha1": "80bca84aca41137f8270fb35e263dcc5d9658e43",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_mujoco/LICENSE"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/left_shoulder_yaw_link.STL",
+      "upstream_git_blob_sha1": "281e699055ffafe094f52a440547eb4b64f83bfa",
+      "recorded_sha256": "1aa97e9748e924336567992181f78c7cd0652fd52a4afcca3df6b2ef6f9e712e",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/1aa97e9748e924336567992181f78c7cd0652fd52a4afcca3df6b2ef6f9e712e.stl",
+          "sha256": "1aa97e9748e924336567992181f78c7cd0652fd52a4afcca3df6b2ef6f9e712e",
+          "bytes": 249184,
+          "delivered_git_blob_sha1": "281e699055ffafe094f52a440547eb4b64f83bfa",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/1aa97e9748e924336567992181f78c7cd0652fd52a4afcca3df6b2ef6f9e712e.stl",
+          "sha256": "1aa97e9748e924336567992181f78c7cd0652fd52a4afcca3df6b2ef6f9e712e",
+          "bytes": 249184,
+          "delivered_git_blob_sha1": "281e699055ffafe094f52a440547eb4b64f83bfa",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_mujoco/LICENSE"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/left_wrist_pitch_link.STL",
+      "upstream_git_blob_sha1": "82cc224a8e41251d879502f9809e31d0988ec7f9",
+      "recorded_sha256": "b251d8e05047f695d0f536cd78c11973cfa4e78d08cfe82759336cc3471de3a9",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/b251d8e05047f695d0f536cd78c11973cfa4e78d08cfe82759336cc3471de3a9.stl",
+          "sha256": "b251d8e05047f695d0f536cd78c11973cfa4e78d08cfe82759336cc3471de3a9",
+          "bytes": 85984,
+          "delivered_git_blob_sha1": "82cc224a8e41251d879502f9809e31d0988ec7f9",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/b251d8e05047f695d0f536cd78c11973cfa4e78d08cfe82759336cc3471de3a9.stl",
+          "sha256": "b251d8e05047f695d0f536cd78c11973cfa4e78d08cfe82759336cc3471de3a9",
+          "bytes": 85984,
+          "delivered_git_blob_sha1": "82cc224a8e41251d879502f9809e31d0988ec7f9",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_mujoco/LICENSE"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/left_wrist_roll_link.STL",
+      "upstream_git_blob_sha1": "f3c263a7ab3fc1e902bf2513064d4bc666c6b59f",
+      "recorded_sha256": "edc387c9a0ba8c2237e9b296d32531426fabeb6f53e58df45c76106bca74148c",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/edc387c9a0ba8c2237e9b296d32531426fabeb6f53e58df45c76106bca74148c.stl",
+          "sha256": "edc387c9a0ba8c2237e9b296d32531426fabeb6f53e58df45c76106bca74148c",
+          "bytes": 356184,
+          "delivered_git_blob_sha1": "f3c263a7ab3fc1e902bf2513064d4bc666c6b59f",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/edc387c9a0ba8c2237e9b296d32531426fabeb6f53e58df45c76106bca74148c.stl",
+          "sha256": "edc387c9a0ba8c2237e9b296d32531426fabeb6f53e58df45c76106bca74148c",
+          "bytes": 356184,
+          "delivered_git_blob_sha1": "f3c263a7ab3fc1e902bf2513064d4bc666c6b59f",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_mujoco/LICENSE"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/left_wrist_yaw_link.STL",
+      "upstream_git_blob_sha1": "31be4fd45fa18987b35b3386fdce2ce98c798774",
+      "recorded_sha256": "83f8fb3a726bf9613d65dd14f0f447cb918c3c95b3938042a0c9c09749267d3b",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/83f8fb3a726bf9613d65dd14f0f447cb918c3c95b3938042a0c9c09749267d3b.stl",
+          "sha256": "83f8fb3a726bf9613d65dd14f0f447cb918c3c95b3938042a0c9c09749267d3b",
+          "bytes": 318684,
+          "delivered_git_blob_sha1": "31be4fd45fa18987b35b3386fdce2ce98c798774",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/83f8fb3a726bf9613d65dd14f0f447cb918c3c95b3938042a0c9c09749267d3b.stl",
+          "sha256": "83f8fb3a726bf9613d65dd14f0f447cb918c3c95b3938042a0c9c09749267d3b",
+          "bytes": 318684,
+          "delivered_git_blob_sha1": "31be4fd45fa18987b35b3386fdce2ce98c798774",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_mujoco/LICENSE"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/logo_link.STL",
+      "upstream_git_blob_sha1": "e9792098504b64b359fbffa983373e5e6fa1b50a",
+      "recorded_sha256": "8571a0a19bc4916fa55f91449f51d5fdefd751000054865a842449429d5f155b",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/8571a0a19bc4916fa55f91449f51d5fdefd751000054865a842449429d5f155b.stl",
+          "sha256": "8571a0a19bc4916fa55f91449f51d5fdefd751000054865a842449429d5f155b",
+          "bytes": 243384,
+          "delivered_git_blob_sha1": "e9792098504b64b359fbffa983373e5e6fa1b50a",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/8571a0a19bc4916fa55f91449f51d5fdefd751000054865a842449429d5f155b.stl",
+          "sha256": "8571a0a19bc4916fa55f91449f51d5fdefd751000054865a842449429d5f155b",
+          "bytes": 243384,
+          "delivered_git_blob_sha1": "e9792098504b64b359fbffa983373e5e6fa1b50a",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_mujoco/LICENSE"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/pelvis.STL",
+      "upstream_git_blob_sha1": "691a779b9c9f4c97f48eaa9edf9eb336ca3b4411",
+      "recorded_sha256": "5ba6bbc888e630550140d3c26763f10206da8c8bd30ed886b8ede41c61f57a31",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/5ba6bbc888e630550140d3c26763f10206da8c8bd30ed886b8ede41c61f57a31.stl",
+          "sha256": "5ba6bbc888e630550140d3c26763f10206da8c8bd30ed886b8ede41c61f57a31",
+          "bytes": 1060884,
+          "delivered_git_blob_sha1": "691a779b9c9f4c97f48eaa9edf9eb336ca3b4411",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/5ba6bbc888e630550140d3c26763f10206da8c8bd30ed886b8ede41c61f57a31.stl",
+          "sha256": "5ba6bbc888e630550140d3c26763f10206da8c8bd30ed886b8ede41c61f57a31",
+          "bytes": 1060884,
+          "delivered_git_blob_sha1": "691a779b9c9f4c97f48eaa9edf9eb336ca3b4411",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_mujoco/LICENSE"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/pelvis_contour_link.STL",
+      "upstream_git_blob_sha1": "42434339abf5a0a3816f890389e3e61af3b1e03c",
+      "recorded_sha256": "5cc5c2c7a312329e3feeb2b03d3fc09fc29705bd01864f6767e51be959662420",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/5cc5c2c7a312329e3feeb2b03d3fc09fc29705bd01864f6767e51be959662420.stl",
+          "sha256": "5cc5c2c7a312329e3feeb2b03d3fc09fc29705bd01864f6767e51be959662420",
+          "bytes": 1805184,
+          "delivered_git_blob_sha1": "42434339abf5a0a3816f890389e3e61af3b1e03c",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/5cc5c2c7a312329e3feeb2b03d3fc09fc29705bd01864f6767e51be959662420.stl",
+          "sha256": "5cc5c2c7a312329e3feeb2b03d3fc09fc29705bd01864f6767e51be959662420",
+          "bytes": 1805184,
+          "delivered_git_blob_sha1": "42434339abf5a0a3816f890389e3e61af3b1e03c",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_mujoco/LICENSE"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/right_ankle_pitch_link.STL",
+      "upstream_git_blob_sha1": "e77d8a2fe1e5d56fac049833d254d6ffa4f6b350",
+      "recorded_sha256": "15be426539ec1be70246d4d82a168806db64a41301af8b35c197a33348c787a9",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/15be426539ec1be70246d4d82a168806db64a41301af8b35c197a33348c787a9.stl",
+          "sha256": "15be426539ec1be70246d4d82a168806db64a41301af8b35c197a33348c787a9",
+          "bytes": 71184,
+          "delivered_git_blob_sha1": "e77d8a2fe1e5d56fac049833d254d6ffa4f6b350",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/15be426539ec1be70246d4d82a168806db64a41301af8b35c197a33348c787a9.stl",
+          "sha256": "15be426539ec1be70246d4d82a168806db64a41301af8b35c197a33348c787a9",
+          "bytes": 71184,
+          "delivered_git_blob_sha1": "e77d8a2fe1e5d56fac049833d254d6ffa4f6b350",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_mujoco/LICENSE"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/right_ankle_roll_link.STL",
+      "upstream_git_blob_sha1": "d4261dd7ccf39dd9c54cad37c1982f1d50e6fccc",
+      "recorded_sha256": "4b66222ea56653e627711b56d0a8949b4920da5df091da0ceb343f54e884e3a5",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/4b66222ea56653e627711b56d0a8949b4920da5df091da0ceb343f54e884e3a5.stl",
+          "sha256": "4b66222ea56653e627711b56d0a8949b4920da5df091da0ceb343f54e884e3a5",
+          "bytes": 653784,
+          "delivered_git_blob_sha1": "d4261dd7ccf39dd9c54cad37c1982f1d50e6fccc",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/4b66222ea56653e627711b56d0a8949b4920da5df091da0ceb343f54e884e3a5.stl",
+          "sha256": "4b66222ea56653e627711b56d0a8949b4920da5df091da0ceb343f54e884e3a5",
+          "bytes": 653784,
+          "delivered_git_blob_sha1": "d4261dd7ccf39dd9c54cad37c1982f1d50e6fccc",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_mujoco/LICENSE"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/right_elbow_link.STL",
+      "upstream_git_blob_sha1": "f259e3812efb9985d6463c04d3e8a4b53793a699",
+      "recorded_sha256": "1be925d7aa268bb8fddf5362b9173066890c7d32092c05638608126e59d1e2ab",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/1be925d7aa268bb8fddf5362b9173066890c7d32092c05638608126e59d1e2ab.stl",
+          "sha256": "1be925d7aa268bb8fddf5362b9173066890c7d32092c05638608126e59d1e2ab",
+          "bytes": 88784,
+          "delivered_git_blob_sha1": "f259e3812efb9985d6463c04d3e8a4b53793a699",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/1be925d7aa268bb8fddf5362b9173066890c7d32092c05638608126e59d1e2ab.stl",
+          "sha256": "1be925d7aa268bb8fddf5362b9173066890c7d32092c05638608126e59d1e2ab",
+          "bytes": 88784,
+          "delivered_git_blob_sha1": "f259e3812efb9985d6463c04d3e8a4b53793a699",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_mujoco/LICENSE"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/right_hip_pitch_link.STL",
+      "upstream_git_blob_sha1": "998a0a0f5c248b217cf82c5088d6d365d9654ecd",
+      "recorded_sha256": "e4f3c99d7f4a7d34eadbef9461fc66e3486cb5442db1ec50c86317d459f1a9c6",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/e4f3c99d7f4a7d34eadbef9461fc66e3486cb5442db1ec50c86317d459f1a9c6.stl",
+          "sha256": "e4f3c99d7f4a7d34eadbef9461fc66e3486cb5442db1ec50c86317d459f1a9c6",
+          "bytes": 181284,
+          "delivered_git_blob_sha1": "998a0a0f5c248b217cf82c5088d6d365d9654ecd",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/e4f3c99d7f4a7d34eadbef9461fc66e3486cb5442db1ec50c86317d459f1a9c6.stl",
+          "sha256": "e4f3c99d7f4a7d34eadbef9461fc66e3486cb5442db1ec50c86317d459f1a9c6",
+          "bytes": 181284,
+          "delivered_git_blob_sha1": "998a0a0f5c248b217cf82c5088d6d365d9654ecd",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_mujoco/LICENSE"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/right_hip_roll_link.STL",
+      "upstream_git_blob_sha1": "47b2eebdd36c7289679eebb9583c65a15514e194",
+      "recorded_sha256": "4c254ef66a356f492947f360dd931965477b631e3fcc841f91ccc46d945d54f6",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/4c254ef66a356f492947f360dd931965477b631e3fcc841f91ccc46d945d54f6.stl",
+          "sha256": "4c254ef66a356f492947f360dd931965477b631e3fcc841f91ccc46d945d54f6",
+          "bytes": 192684,
+          "delivered_git_blob_sha1": "47b2eebdd36c7289679eebb9583c65a15514e194",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/4c254ef66a356f492947f360dd931965477b631e3fcc841f91ccc46d945d54f6.stl",
+          "sha256": "4c254ef66a356f492947f360dd931965477b631e3fcc841f91ccc46d945d54f6",
+          "bytes": 192684,
+          "delivered_git_blob_sha1": "47b2eebdd36c7289679eebb9583c65a15514e194",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_mujoco/LICENSE"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/right_hip_yaw_link.STL",
+      "upstream_git_blob_sha1": "371856427c7cc31ae7463c83f00ef6652c72d672",
+      "recorded_sha256": "e479c2936ca2057e9eb2f7dff6c189b7419d7b8484dea0b298cbb36a2a6aa668",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/e479c2936ca2057e9eb2f7dff6c189b7419d7b8484dea0b298cbb36a2a6aa668.stl",
+          "sha256": "e479c2936ca2057e9eb2f7dff6c189b7419d7b8484dea0b298cbb36a2a6aa668",
+          "bytes": 296284,
+          "delivered_git_blob_sha1": "371856427c7cc31ae7463c83f00ef6652c72d672",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/e479c2936ca2057e9eb2f7dff6c189b7419d7b8484dea0b298cbb36a2a6aa668.stl",
+          "sha256": "e479c2936ca2057e9eb2f7dff6c189b7419d7b8484dea0b298cbb36a2a6aa668",
+          "bytes": 296284,
+          "delivered_git_blob_sha1": "371856427c7cc31ae7463c83f00ef6652c72d672",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_mujoco/LICENSE"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/right_knee_link.STL",
+      "upstream_git_blob_sha1": "76d21a3d81e4e34520c5d6b3f28d7e43c1874364",
+      "recorded_sha256": "63c4008449c9bbe701a6e2b557b7a252e90cf3a5abcf54cee46862b9a69f8ec8",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/63c4008449c9bbe701a6e2b557b7a252e90cf3a5abcf54cee46862b9a69f8ec8.stl",
+          "sha256": "63c4008449c9bbe701a6e2b557b7a252e90cf3a5abcf54cee46862b9a69f8ec8",
+          "bytes": 852284,
+          "delivered_git_blob_sha1": "76d21a3d81e4e34520c5d6b3f28d7e43c1874364",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/63c4008449c9bbe701a6e2b557b7a252e90cf3a5abcf54cee46862b9a69f8ec8.stl",
+          "sha256": "63c4008449c9bbe701a6e2b557b7a252e90cf3a5abcf54cee46862b9a69f8ec8",
+          "bytes": 852284,
+          "delivered_git_blob_sha1": "76d21a3d81e4e34520c5d6b3f28d7e43c1874364",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_mujoco/LICENSE"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/right_rubber_hand.STL",
+      "upstream_git_blob_sha1": "0aacffbb8168f0bb588f8cba3f37f9e2c6e0421a",
+      "recorded_sha256": "99533b778bca6246144fa511bb9d4e555e075c641f2a0251e04372869cd99d67",
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/right_shoulder_pitch_link.STL",
+      "upstream_git_blob_sha1": "3f5b4ed47ade68e83f617ef3fd65cb810e9b0e07",
+      "recorded_sha256": "24cdb387e0128dfe602770a81c56cdce3a0181d34d039a11d1aaf8819b7b8c02",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/24cdb387e0128dfe602770a81c56cdce3a0181d34d039a11d1aaf8819b7b8c02.stl",
+          "sha256": "24cdb387e0128dfe602770a81c56cdce3a0181d34d039a11d1aaf8819b7b8c02",
+          "bytes": 176784,
+          "delivered_git_blob_sha1": "3f5b4ed47ade68e83f617ef3fd65cb810e9b0e07",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/24cdb387e0128dfe602770a81c56cdce3a0181d34d039a11d1aaf8819b7b8c02.stl",
+          "sha256": "24cdb387e0128dfe602770a81c56cdce3a0181d34d039a11d1aaf8819b7b8c02",
+          "bytes": 176784,
+          "delivered_git_blob_sha1": "3f5b4ed47ade68e83f617ef3fd65cb810e9b0e07",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_mujoco/LICENSE"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/right_shoulder_roll_link.STL",
+      "upstream_git_blob_sha1": "179d61753d48b3a55165b81ded2c14e84deb81c2",
+      "recorded_sha256": "962b97c48f9ce9e8399f45dd9522e0865d19aa9fd299406b2d475a8fc4a53e81",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/962b97c48f9ce9e8399f45dd9522e0865d19aa9fd299406b2d475a8fc4a53e81.stl",
+          "sha256": "962b97c48f9ce9e8399f45dd9522e0865d19aa9fd299406b2d475a8fc4a53e81",
+          "bytes": 401884,
+          "delivered_git_blob_sha1": "179d61753d48b3a55165b81ded2c14e84deb81c2",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/962b97c48f9ce9e8399f45dd9522e0865d19aa9fd299406b2d475a8fc4a53e81.stl",
+          "sha256": "962b97c48f9ce9e8399f45dd9522e0865d19aa9fd299406b2d475a8fc4a53e81",
+          "bytes": 401884,
+          "delivered_git_blob_sha1": "179d61753d48b3a55165b81ded2c14e84deb81c2",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_mujoco/LICENSE"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/right_shoulder_yaw_link.STL",
+      "upstream_git_blob_sha1": "2ba6076a8853edac5e3e17cffd2c256318e88d92",
+      "recorded_sha256": "a0b76489271da0c72461a344c9ffb0f0c6e64f019ea5014c1624886c442a2fe5",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/a0b76489271da0c72461a344c9ffb0f0c6e64f019ea5014c1624886c442a2fe5.stl",
+          "sha256": "a0b76489271da0c72461a344c9ffb0f0c6e64f019ea5014c1624886c442a2fe5",
+          "bytes": 249984,
+          "delivered_git_blob_sha1": "2ba6076a8853edac5e3e17cffd2c256318e88d92",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/a0b76489271da0c72461a344c9ffb0f0c6e64f019ea5014c1624886c442a2fe5.stl",
+          "sha256": "a0b76489271da0c72461a344c9ffb0f0c6e64f019ea5014c1624886c442a2fe5",
+          "bytes": 249984,
+          "delivered_git_blob_sha1": "2ba6076a8853edac5e3e17cffd2c256318e88d92",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_mujoco/LICENSE"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/right_wrist_pitch_link.STL",
+      "upstream_git_blob_sha1": "da194543c40df9d492abb0553c06cc614a78caae",
+      "recorded_sha256": "d22f8f3b3127f15a63e5be1ee273cd5075786c3142f1c3d9f76cbf43d2a26477",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/d22f8f3b3127f15a63e5be1ee273cd5075786c3142f1c3d9f76cbf43d2a26477.stl",
+          "sha256": "d22f8f3b3127f15a63e5be1ee273cd5075786c3142f1c3d9f76cbf43d2a26477",
+          "bytes": 79584,
+          "delivered_git_blob_sha1": "da194543c40df9d492abb0553c06cc614a78caae",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/d22f8f3b3127f15a63e5be1ee273cd5075786c3142f1c3d9f76cbf43d2a26477.stl",
+          "sha256": "d22f8f3b3127f15a63e5be1ee273cd5075786c3142f1c3d9f76cbf43d2a26477",
+          "bytes": 79584,
+          "delivered_git_blob_sha1": "da194543c40df9d492abb0553c06cc614a78caae",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_mujoco/LICENSE"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/right_wrist_roll_link.STL",
+      "upstream_git_blob_sha1": "26868d2282b7e38c2ba40e00968d2c92c421fbd2",
+      "recorded_sha256": "a7ee9212ff5b94d6cb7f52bb1bbf3f352194d5b598acff74f4c77d340c5b344f",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/a7ee9212ff5b94d6cb7f52bb1bbf3f352194d5b598acff74f4c77d340c5b344f.stl",
+          "sha256": "a7ee9212ff5b94d6cb7f52bb1bbf3f352194d5b598acff74f4c77d340c5b344f",
+          "bytes": 356084,
+          "delivered_git_blob_sha1": "26868d2282b7e38c2ba40e00968d2c92c421fbd2",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/a7ee9212ff5b94d6cb7f52bb1bbf3f352194d5b598acff74f4c77d340c5b344f.stl",
+          "sha256": "a7ee9212ff5b94d6cb7f52bb1bbf3f352194d5b598acff74f4c77d340c5b344f",
+          "bytes": 356084,
+          "delivered_git_blob_sha1": "26868d2282b7e38c2ba40e00968d2c92c421fbd2",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_mujoco/LICENSE"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/right_wrist_yaw_link.STL",
+      "upstream_git_blob_sha1": "d788902867014c5984e6029fce822508579f73dc",
+      "recorded_sha256": "bc9dece2d12509707e0057ba2e48df8f3d56db0c79410212963a25e8a50f61a6",
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/humanoidbench/shared_assets/bc9dece2d12509707e0057ba2e48df8f3d56db0c79410212963a25e8a50f61a6.stl",
+          "sha256": "bc9dece2d12509707e0057ba2e48df8f3d56db0c79410212963a25e8a50f61a6",
+          "bytes": 341484,
+          "delivered_git_blob_sha1": "d788902867014c5984e6029fce822508579f73dc",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "assets/bc9dece2d12509707e0057ba2e48df8f3d56db0c79410212963a25e8a50f61a6.stl",
+          "sha256": "bc9dece2d12509707e0057ba2e48df8f3d56db0c79410212963a25e8a50f61a6",
+          "bytes": 341484,
+          "delivered_git_blob_sha1": "d788902867014c5984e6029fce822508579f73dc",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/unitree_mujoco/LICENSE"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/torso_link.STL",
+      "upstream_git_blob_sha1": "17745af9ce8f5c09756821330a150466680d87b7",
+      "recorded_sha256": "e96d023f0368a4e3450b86ca5d4f10227d8141156a373e7da8cb3c93266523e0",
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/waist_roll_link.STL",
+      "upstream_git_blob_sha1": "65831abd2a64bc8c36e31016964413a3d2116725",
+      "recorded_sha256": "34f0aa73f41131230be4d25876c944fdf6c24d62553f199ff8b980c15e8913df",
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "unitree_mujoco",
+      "revision": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+      "upstream_path": "unitree_robots/g1/meshes/waist_yaw_link.STL",
+      "upstream_git_blob_sha1": "7d36b02cce7cf5bb554b928fb4790afeb8a40892",
+      "recorded_sha256": "2883f20e03f09b669b5b4ce10677ee6b5191c0934b584d7cbaef2d0662856ffb",
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "LICENSE",
+      "upstream_git_blob_sha1": "6023be96aa45e9d46ef176a68d3e43800007909e",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/grippers/g1_three_finger_left_gripper.xml",
+      "upstream_git_blob_sha1": "7d6b3ab9d36c905ad873ac0149950c6f7ccc6f91",
+      "recorded_sha256": null,
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/robosuite/robosuite/models/assets/grippers/g1_three_finger_left_gripper.xml",
+          "sha256": "ffdaaaebd35722fc6a2963bee050516e685a24ce0a47e4ec41514ebfb9544011",
+          "bytes": 7593,
+          "delivered_git_blob_sha1": "7d6b3ab9d36c905ad873ac0149950c6f7ccc6f91",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/robosuite_models/LICENSE"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/grippers/g1_three_finger_right_gripper.xml",
+      "upstream_git_blob_sha1": "cfe28950a4938be0aaae682e4878224d25ba2194",
+      "recorded_sha256": null,
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/robosuite/robosuite/models/assets/grippers/g1_three_finger_right_gripper.xml",
+          "sha256": "e4a6ccb1d6ff2e22d1afb2bff1536dd47688676c8975fb3d3f1374ec2940da2a",
+          "bytes": 7582,
+          "delivered_git_blob_sha1": "cfe28950a4938be0aaae682e4878224d25ba2194",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/robosuite_models/LICENSE"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/grippers/meshes/g1_three_finger_gripper/left_five_link.STL",
+      "upstream_git_blob_sha1": "cc35d512ba4b18fdf66a08047f1894bfcae1f082",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/grippers/meshes/g1_three_finger_gripper/left_four_link.STL",
+      "upstream_git_blob_sha1": "6392be7739ca1275edcf1d78ce91d13976844e28",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/grippers/meshes/g1_three_finger_gripper/left_one_link.STL",
+      "upstream_git_blob_sha1": "6ee97bd78bc2accc014499f4344f373d6c9740e7",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/grippers/meshes/g1_three_finger_gripper/left_palm_link.STL",
+      "upstream_git_blob_sha1": "524a0e21c8de1050d7555a8dd25f67af09212931",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/grippers/meshes/g1_three_finger_gripper/left_six_link.STL",
+      "upstream_git_blob_sha1": "2739846feb7efd21d99b1e5edc17276cd612be30",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/grippers/meshes/g1_three_finger_gripper/left_three_link.STL",
+      "upstream_git_blob_sha1": "cc35d512ba4b18fdf66a08047f1894bfcae1f082",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/grippers/meshes/g1_three_finger_gripper/left_two_link.STL",
+      "upstream_git_blob_sha1": "b85b6457553d2336f5174bc84fe8bef752297919",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/grippers/meshes/g1_three_finger_gripper/left_zero_link.STL",
+      "upstream_git_blob_sha1": "f50147ac89f6090d8544730d0b56792d8213ba5a",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/grippers/meshes/g1_three_finger_gripper/right_five_link.STL",
+      "upstream_git_blob_sha1": "37f9dc233fe4b6a68c9eedd5f01260b15a1c9ff6",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/grippers/meshes/g1_three_finger_gripper/right_four_link.STL",
+      "upstream_git_blob_sha1": "be81a79ced1b650fe7e79782a4be1fc63b8f76d4",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/grippers/meshes/g1_three_finger_gripper/right_one_link.STL",
+      "upstream_git_blob_sha1": "93e103a38dcc82654b2ef1a806d4675b8a938e4b",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/grippers/meshes/g1_three_finger_gripper/right_palm_link.STL",
+      "upstream_git_blob_sha1": "7cd39cdaaebae2602553867a61e468b423b8b96f",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/grippers/meshes/g1_three_finger_gripper/right_six_link.STL",
+      "upstream_git_blob_sha1": "be81a79ced1b650fe7e79782a4be1fc63b8f76d4",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/grippers/meshes/g1_three_finger_gripper/right_three_link.STL",
+      "upstream_git_blob_sha1": "37f9dc233fe4b6a68c9eedd5f01260b15a1c9ff6",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/grippers/meshes/g1_three_finger_gripper/right_two_link.STL",
+      "upstream_git_blob_sha1": "1af670c0da4372d6a443776fb52d15c9fa7f6395",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/grippers/meshes/g1_three_finger_gripper/right_zero_link.STL",
+      "upstream_git_blob_sha1": "4fd999bdbd23e0ca77364bd195430e1f1eb4631a",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/robots/g1/meshes/head_link.STL",
+      "upstream_git_blob_sha1": "455274f418250af556dc5ccf2824750f05848d83",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/robots/g1/meshes/left_ankle_pitch_link.STL",
+      "upstream_git_blob_sha1": "c291f607f5476a63412fad53dc622412b633cded",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/robots/g1/meshes/left_ankle_roll_link.STL",
+      "upstream_git_blob_sha1": "f2b6ae7f29708e039619128afdfa3360c2b9011b",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/robots/g1/meshes/left_elbow_pitch_link.STL",
+      "upstream_git_blob_sha1": "5ba2fdeb4b1c0c623f495fb3cebcc2b2a3a4f21e",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/robots/g1/meshes/left_elbow_roll_link.STL",
+      "upstream_git_blob_sha1": "9741ac03391a978a787cc4d9214f9c9e5741f706",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/robots/g1/meshes/left_hip_pitch_link.STL",
+      "upstream_git_blob_sha1": "1e56afc8616e9aad4fb10d8412dc83e747c5704e",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/robots/g1/meshes/left_hip_roll_link.STL",
+      "upstream_git_blob_sha1": "d1df2f433869e68dbce02bf7ade81b5eb5811055",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/robots/g1/meshes/left_hip_yaw_link.STL",
+      "upstream_git_blob_sha1": "deadd3c93aad69c31c3bd6e390878baa7574fb60",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/robots/g1/meshes/left_knee_link.STL",
+      "upstream_git_blob_sha1": "e0095a4724faea9347a9a8ba981c4ee0e8a2bb7c",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/robots/g1/meshes/left_shoulder_pitch_link.STL",
+      "upstream_git_blob_sha1": "e54d6567a4e704682fdfcc66b17823b7ed80f2d5",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/robots/g1/meshes/left_shoulder_roll_link.STL",
+      "upstream_git_blob_sha1": "75dc809bf899ee7b723a2f7f3f25132389dbc804",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/robots/g1/meshes/left_shoulder_yaw_link.STL",
+      "upstream_git_blob_sha1": "4e5a7c98052ed1c378a39057fdfdf62051ecb385",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/robots/g1/meshes/logo_link.STL",
+      "upstream_git_blob_sha1": "20f7bba0e0a1b604cbf575be403db1007fc5919c",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/robots/g1/meshes/pelvis.STL",
+      "upstream_git_blob_sha1": "5877dee1d09cd8bc7ad9db556e1cb2a944bddbf1",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/robots/g1/meshes/pelvis_contour_link.STL",
+      "upstream_git_blob_sha1": "72fa4ac8885edd02d7db3cf1f51b5402df1f10ba",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/robots/g1/meshes/right_ankle_pitch_link.STL",
+      "upstream_git_blob_sha1": "36e3a64aa65c4baa37fda12157d28774445845a5",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/robots/g1/meshes/right_ankle_roll_link.STL",
+      "upstream_git_blob_sha1": "d0a2657a0011c5069e26d80758b12195b130cac5",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/robots/g1/meshes/right_elbow_pitch_link.STL",
+      "upstream_git_blob_sha1": "a62a422085fdd5bb4813ae5a0e2aa49c0b3cd32a",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/robots/g1/meshes/right_elbow_roll_link.STL",
+      "upstream_git_blob_sha1": "6010e8b2fa506ec00abdd1ecde87efbeb958fb26",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/robots/g1/meshes/right_hip_pitch_link.STL",
+      "upstream_git_blob_sha1": "66b47ea29d60c0ba22f75272e43100be912b65a0",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/robots/g1/meshes/right_hip_roll_link.STL",
+      "upstream_git_blob_sha1": "021dd7fee46383d86267f60f5240aacb92628dfa",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/robots/g1/meshes/right_hip_yaw_link.STL",
+      "upstream_git_blob_sha1": "330e55a3b6bc04227a593aeddc5b93f46c5a0bee",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/robots/g1/meshes/right_knee_link.STL",
+      "upstream_git_blob_sha1": "7be6860aa57498fca3349ba1d3e88ac337b0f2ef",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/robots/g1/meshes/right_shoulder_pitch_link.STL",
+      "upstream_git_blob_sha1": "7e1d01da831587f7b9d9fff232c8886db7a2e1a7",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/robots/g1/meshes/right_shoulder_roll_link.STL",
+      "upstream_git_blob_sha1": "f653871e0c2eb39937e2b961a9d2454ad942eab6",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/robots/g1/meshes/right_shoulder_yaw_link.STL",
+      "upstream_git_blob_sha1": "01aa95ab97e07ed847684a7bc1ea6daa8f011140",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/robots/g1/meshes/torso_link.STL",
+      "upstream_git_blob_sha1": "b6a6d12bff84306fd9856bd18174aebc07cc1726",
+      "recorded_sha256": null,
+      "targets": [],
+      "status": "no_matching_delivered_content"
+    },
+    {
+      "repository": "robosuite_models",
+      "revision": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+      "upstream_path": "robosuite_models/assets/robots/g1/robot.xml",
+      "upstream_git_blob_sha1": "f332c025dd56a7635d952337453688cfbb5a80ba",
+      "recorded_sha256": null,
+      "targets": [
+        {
+          "bundle": "full40-render-control",
+          "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1/robot.xml",
+          "sha256": "54bc50df758d0e1b3884a6841eb1c02951cd832c19031f320584700ff7c8ccc5",
+          "bytes": 20689,
+          "delivered_git_blob_sha1": "f332c025dd56a7635d952337453688cfbb5a80ba",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/robosuite_models/LICENSE"
+    },
+    {
+      "repository": "dextag",
+      "revision": "b4f5fd0f443969c02c1d6cde86de09c487d163b2",
+      "upstream_path": "assets/robot/wujihand-urdf/full_hand_tactile_v5.json",
+      "upstream_git_blob_sha1": "cfbd400d2727189c4a0d8ab672bb34db074e0527",
+      "recorded_sha256": "6bce8411190b3e78224e7b9a6222f946c3688ffd77dd3b8f795a6e390b568b7a",
+      "targets": [
+        {
+          "bundle": "fivefinger-render-control",
+          "path": "python/g1_wuji/tactile_assets/full_hand_tactile_v5.json",
+          "sha256": "6bce8411190b3e78224e7b9a6222f946c3688ffd77dd3b8f795a6e390b568b7a",
+          "bytes": 76739,
+          "delivered_git_blob_sha1": "cfbd400d2727189c4a0d8ab672bb34db074e0527",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "python/g1_wuji/tactile_assets/full_hand_tactile_v5.json",
+          "sha256": "6bce8411190b3e78224e7b9a6222f946c3688ffd77dd3b8f795a6e390b568b7a",
+          "bytes": 76739,
+          "delivered_git_blob_sha1": "cfbd400d2727189c4a0d8ab672bb34db074e0527",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/dextag/LICENSE"
+    },
+    {
+      "repository": "dextag",
+      "revision": "b4f5fd0f443969c02c1d6cde86de09c487d163b2",
+      "upstream_path": "assets/robot/wujihand-urdf/tactile_pixel_mapping_v5.json",
+      "upstream_git_blob_sha1": "dce60ab9472eaa48174afbacc8620d1c21752432",
+      "recorded_sha256": "88174f9b081dc7085a221837029f5f11ca31bb0ab4c36ecf10383d934cd11108",
+      "targets": [
+        {
+          "bundle": "fivefinger-render-control",
+          "path": "python/g1_wuji/tactile_assets/tactile_pixel_mapping_v5.json",
+          "sha256": "88174f9b081dc7085a221837029f5f11ca31bb0ab4c36ecf10383d934cd11108",
+          "bytes": 192935,
+          "delivered_git_blob_sha1": "dce60ab9472eaa48174afbacc8620d1c21752432",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "python/g1_wuji/tactile_assets/tactile_pixel_mapping_v5.json",
+          "sha256": "88174f9b081dc7085a221837029f5f11ca31bb0ab4c36ecf10383d934cd11108",
+          "bytes": 192935,
+          "delivered_git_blob_sha1": "dce60ab9472eaa48174afbacc8620d1c21752432",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/dextag/LICENSE"
+    },
+    {
+      "repository": "dextag",
+      "revision": "b4f5fd0f443969c02c1d6cde86de09c487d163b2",
+      "upstream_path": "assets/robot/xarm/xarm7_with_wujihand_v5.urdf",
+      "upstream_git_blob_sha1": "3dc49a3b7fd5d203f609e0cdd377533261c70fa8",
+      "recorded_sha256": "6f041685a0fba7294a9a13476639141ef52f0a2a6d9f859fee57b19b7b7c0383",
+      "targets": [
+        {
+          "bundle": "fivefinger-render-control",
+          "path": "python/g1_wuji/tactile_assets/source_hand.urdf",
+          "sha256": "6f041685a0fba7294a9a13476639141ef52f0a2a6d9f859fee57b19b7b7c0383",
+          "bytes": 32473,
+          "delivered_git_blob_sha1": "3dc49a3b7fd5d203f609e0cdd377533261c70fa8",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "python/g1_wuji/tactile_assets/source_hand.urdf",
+          "sha256": "6f041685a0fba7294a9a13476639141ef52f0a2a6d9f859fee57b19b7b7c0383",
+          "bytes": 32473,
+          "delivered_git_blob_sha1": "3dc49a3b7fd5d203f609e0cdd377533261c70fa8",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/dextag/LICENSE"
+    },
+    {
+      "repository": "dextag",
+      "revision": "b4f5fd0f443969c02c1d6cde86de09c487d163b2",
+      "upstream_path": "LICENSE",
+      "upstream_git_blob_sha1": "885e697bab738d3f5d7573e70aaaa9eb087c952c",
+      "recorded_sha256": "c7e120676bda1f197f8091f3414763793433b937d3401ab5df731fb9b48a0851",
+      "targets": [
+        {
+          "bundle": "fivefinger-render-control",
+          "path": "python/g1_wuji/tactile_assets/LICENSE_DexTaG",
+          "sha256": "c7e120676bda1f197f8091f3414763793433b937d3401ab5df731fb9b48a0851",
+          "bytes": 1087,
+          "delivered_git_blob_sha1": "885e697bab738d3f5d7573e70aaaa9eb087c952c",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "python/g1_wuji/tactile_assets/LICENSE_DexTaG",
+          "sha256": "c7e120676bda1f197f8091f3414763793433b937d3401ab5df731fb9b48a0851",
+          "bytes": 1087,
+          "delivered_git_blob_sha1": "885e697bab738d3f5d7573e70aaaa9eb087c952c",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/dextag/LICENSE"
+    },
+    {
+      "repository": "dextag",
+      "revision": "b4f5fd0f443969c02c1d6cde86de09c487d163b2",
+      "upstream_path": "assets/robot/wujihand-urdf/full_hand_tactile_v5.json",
+      "upstream_git_blob_sha1": "cfbd400d2727189c4a0d8ab672bb34db074e0527",
+      "recorded_sha256": "6bce8411190b3e78224e7b9a6222f946c3688ffd77dd3b8f795a6e390b568b7a",
+      "targets": [
+        {
+          "bundle": "fivefinger-render-control",
+          "path": "python/g1_wuji/tactile_assets/full_hand_tactile_v5.json",
+          "sha256": "6bce8411190b3e78224e7b9a6222f946c3688ffd77dd3b8f795a6e390b568b7a",
+          "bytes": 76739,
+          "delivered_git_blob_sha1": "cfbd400d2727189c4a0d8ab672bb34db074e0527",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "python/g1_wuji/tactile_assets/full_hand_tactile_v5.json",
+          "sha256": "6bce8411190b3e78224e7b9a6222f946c3688ffd77dd3b8f795a6e390b568b7a",
+          "bytes": 76739,
+          "delivered_git_blob_sha1": "cfbd400d2727189c4a0d8ab672bb34db074e0527",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/dextag/LICENSE"
+    },
+    {
+      "repository": "dextag",
+      "revision": "b4f5fd0f443969c02c1d6cde86de09c487d163b2",
+      "upstream_path": "assets/robot/wujihand-urdf/tactile_pixel_mapping_v5.json",
+      "upstream_git_blob_sha1": "dce60ab9472eaa48174afbacc8620d1c21752432",
+      "recorded_sha256": "88174f9b081dc7085a221837029f5f11ca31bb0ab4c36ecf10383d934cd11108",
+      "targets": [
+        {
+          "bundle": "fivefinger-render-control",
+          "path": "python/g1_wuji/tactile_assets/tactile_pixel_mapping_v5.json",
+          "sha256": "88174f9b081dc7085a221837029f5f11ca31bb0ab4c36ecf10383d934cd11108",
+          "bytes": 192935,
+          "delivered_git_blob_sha1": "dce60ab9472eaa48174afbacc8620d1c21752432",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "python/g1_wuji/tactile_assets/tactile_pixel_mapping_v5.json",
+          "sha256": "88174f9b081dc7085a221837029f5f11ca31bb0ab4c36ecf10383d934cd11108",
+          "bytes": 192935,
+          "delivered_git_blob_sha1": "dce60ab9472eaa48174afbacc8620d1c21752432",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/dextag/LICENSE"
+    },
+    {
+      "repository": "dextag",
+      "revision": "b4f5fd0f443969c02c1d6cde86de09c487d163b2",
+      "upstream_path": "assets/robot/xarm/xarm7_with_wujihand_v5.urdf",
+      "upstream_git_blob_sha1": "3dc49a3b7fd5d203f609e0cdd377533261c70fa8",
+      "recorded_sha256": "6f041685a0fba7294a9a13476639141ef52f0a2a6d9f859fee57b19b7b7c0383",
+      "targets": [
+        {
+          "bundle": "fivefinger-render-control",
+          "path": "python/g1_wuji/tactile_assets/source_hand.urdf",
+          "sha256": "6f041685a0fba7294a9a13476639141ef52f0a2a6d9f859fee57b19b7b7c0383",
+          "bytes": 32473,
+          "delivered_git_blob_sha1": "3dc49a3b7fd5d203f609e0cdd377533261c70fa8",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "python/g1_wuji/tactile_assets/source_hand.urdf",
+          "sha256": "6f041685a0fba7294a9a13476639141ef52f0a2a6d9f859fee57b19b7b7c0383",
+          "bytes": 32473,
+          "delivered_git_blob_sha1": "3dc49a3b7fd5d203f609e0cdd377533261c70fa8",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/dextag/LICENSE"
+    },
+    {
+      "repository": "dextag",
+      "revision": "b4f5fd0f443969c02c1d6cde86de09c487d163b2",
+      "upstream_path": "LICENSE",
+      "upstream_git_blob_sha1": "885e697bab738d3f5d7573e70aaaa9eb087c952c",
+      "recorded_sha256": "c7e120676bda1f197f8091f3414763793433b937d3401ab5df731fb9b48a0851",
+      "targets": [
+        {
+          "bundle": "fivefinger-render-control",
+          "path": "python/g1_wuji/tactile_assets/LICENSE_DexTaG",
+          "sha256": "c7e120676bda1f197f8091f3414763793433b937d3401ab5df731fb9b48a0851",
+          "bytes": 1087,
+          "delivered_git_blob_sha1": "885e697bab738d3f5d7573e70aaaa9eb087c952c",
+          "matches_fixed_upstream_blob": true
+        },
+        {
+          "bundle": "fivefinger-cpu",
+          "path": "python/g1_wuji/tactile_assets/LICENSE_DexTaG",
+          "sha256": "c7e120676bda1f197f8091f3414763793433b937d3401ab5df731fb9b48a0851",
+          "bytes": 1087,
+          "delivered_git_blob_sha1": "885e697bab738d3f5d7573e70aaaa9eb087c952c",
+          "matches_fixed_upstream_blob": true
+        }
+      ],
+      "status": "fixed_upstream_blob_verified",
+      "license_reference": "third_party/robot-notices/dextag/LICENSE"
+    },
+    {
+      "repository": "wuji",
+      "revision": "ffeb47f18545e135abba4386ff745c940cb8ce28",
+      "upstream_path": "hand/body/mjcf/left.xml",
+      "upstream_git_blob_sha1": "2d35e28b53b8825ee4093244d7f8019330066212",
+      "recorded_sha256": null,
+      "targets": [
+        {
+          "bundle": "fivefinger-render-control",
+          "path": "python/g1_wuji/assets/body/mjcf/left.xml",
+          "sha256": "3f477838f019b948ec9985f732665228b1a378fc39a1d982e3611ca9a579c717",
+          "bytes": 21369,
+          "delivered_git_blob_sha1": "cc3eb75c59a5d46e3a461cd28003aba5cfe387c5",
+          "matches_fixed_upstream_blob": false
+        }
+      ],
+      "status": "delivered_bytes_differ_from_upstream",
+      "license_reference": "third_party/robot-notices/wuji/LICENSE"
+    },
+    {
+      "repository": "wuji",
+      "revision": "ffeb47f18545e135abba4386ff745c940cb8ce28",
+      "upstream_path": "hand/body/mjcf/right.xml",
+      "upstream_git_blob_sha1": "98eb75bbe7f2d10a861ea120a0d1cbf5dce1e45d",
+      "recorded_sha256": null,
+      "targets": [
+        {
+          "bundle": "fivefinger-render-control",
+          "path": "python/g1_wuji/assets/body/mjcf/right.xml",
+          "sha256": "e96dc600f478b63bd18807524b843189341d6cfdc9ab91e201eed224d4420985",
+          "bytes": 21581,
+          "delivered_git_blob_sha1": "13f3e02d3b68da80e43bab0a4973042369c20e96",
+          "matches_fixed_upstream_blob": false
+        }
+      ],
+      "status": "delivered_bytes_differ_from_upstream",
+      "license_reference": "third_party/robot-notices/wuji/LICENSE"
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "project": "HumanoidDojo",
+  "model": "XR-1",
+  "scope": "H01 Dataset.v4 training-method diagnostic acceptance; no formal model score",
+  "status": "passed",
+  "dataset": {
+    "version": "Dataset.v4",
+    "revision": "40ac5eceae431d9e6c55fd044b380a146c682b39",
+    "task": "H01",
+    "episodes": 50,
+    "frames": 34322,
+    "fps": 50,
+    "state_dim": 46,
+    "action_dim": 78,
+    "horizon": 50,
+    "decoded_video_frames": 100,
+    "split": "all_50_train",
+    "binding_sha256": "046520f191e3d33d71574e3eb0e97008359b51cef35837c5b8961f0ce2786552"
+  },
+  "environment": {
+    "image": "sha256:629602686465979d9fe88afa63dce1484fd1843b6b5a65e968883d3d5084f5c8",
+    "python": "3.11.14",
+    "torch": "2.7.0+cu126",
+    "transformers": "4.49.0",
+    "deepspeed": "0.17.6 with explicit optional-op compatibility patch",
+    "runtime_preflight": {
+      "status": "passed",
+      "scope": "tiny runtime preflight; not model training or benchmark success",
+      "torch": "2.7.0+cu126",
+      "deepspeed": "0.17.6",
+      "gpu": "NVIDIA A800-SXM4-80GB",
+      "supplied_optimizer": "torch.optim.AdamW",
+      "zero_stage": 2,
+      "finite_loss": 0.27740478515625,
+      "image": "sha256:629602686465979d9fe88afa63dce1484fd1843b6b5a65e968883d3d5084f5c8",
+      "network": [
+        "lo"
+      ]
+    },
+    "offline_install": true,
+    "python_artifacts": 17,
+    "system_packages": 158,
+    "host_environment_reused": false
+  },
+  "source": {
+    "archived_files": 140,
+    "supplemental_files": 20,
+    "source_manifest_sha256": "6c20d70de7cbde0df07c5dfbdb222b5ed3d79c34dd896aee400ce14bb5c2d7ea",
+    "supplement_manifest_sha256": "180d7a983da6c4a460054b82ae741a13471c36601eac0a26b255e7a689c910c5",
+    "archived_sources_modified": false
+  },
+  "training": {
+    "status": "passed",
+    "validation": {
+      "status": "passed",
+      "final_step": 50,
+      "checkpoints": [
+        {
+          "step": 50,
+          "model_bytes": 8283537508,
+          "exported_tensors": 815,
+          "rng_ranks": 8,
+          "optimizer_ranks": 8
+        }
+      ]
+    },
+    "changed_projection_tensors": [
+      "stage2_model.action_in_proj.weight",
+      "stage2_model.action_out_proj.bias",
+      "stage2_model.action_out_proj.weight",
+      "stage2_model.state_proj.weight"
+    ],
+    "elapsed_seconds": 262.3865803508088,
+    "formal_baseline": false,
+    "checkpoint_integrity_sha256": "657412ee7cb2de54e92e0fc55a3423c3cc204dc261521b592752b9ea66816717"
+  },
+  "reload": {
+    "status": "passed",
+    "weight_loading": {
+      "matched_tensors": 815,
+      "expanded_projections": [],
+      "unused_stage1_and_latent_supervision_tensors": 0,
+      "stage1_supervised": false,
+      "state_dim": 46,
+      "action_dim": 78,
+      "total_parameters": 3614919486,
+      "trainable_parameters": 3614919486
+    },
+    "samples": [
+      {
+        "index": 0,
+        "shape": [
+          1,
+          50,
+          78
+        ],
+        "finite": true,
+        "denormalized_finite": true
+      },
+      {
+        "index": 17161,
+        "shape": [
+          1,
+          50,
+          78
+        ],
+        "finite": true,
+        "denormalized_finite": true
+      },
+      {
+        "index": 34321,
+        "shape": [
+          1,
+          50,
+          78
+        ],
+        "finite": true,
+        "denormalized_finite": true
+      }
+    ],
+    "checkpoint_integrity_sha256": "657412ee7cb2de54e92e0fc55a3423c3cc204dc261521b592752b9ea66816717",
+    "closed_loop": "not_run"
+  },
+  "model_construction": {
+    "matched_tensors": 815,
+    "expanded_projections": [
+      {
+        "name": "stage2_model.state_proj.weight",
+        "pretrained_shape": [
+          1024,
+          32
+        ],
+        "training_shape": [
+          1024,
+          46
+        ]
+      },
+      {
+        "name": "stage2_model.action_in_proj.weight",
+        "pretrained_shape": [
+          1024,
+          32
+        ],
+        "training_shape": [
+          1024,
+          78
+        ]
+      },
+      {
+        "name": "stage2_model.action_out_proj.weight",
+        "pretrained_shape": [
+          32,
+          1024
+        ],
+        "training_shape": [
+          78,
+          1024
+        ]
+      },
+      {
+        "name": "stage2_model.action_out_proj.bias",
+        "pretrained_shape": [
+          32
+        ],
+        "training_shape": [
+          78
+        ]
+      }
+    ],
+    "unused_stage1_and_latent_supervision_tensors": 658,
+    "stage1_supervised": false,
+    "state_dim": 46,
+    "action_dim": 78,
+    "total_parameters": 3614919486,
+    "trainable_parameters": 3614919486,
+    "cpu_data_validation": "passed",
+    "actual_video_decode": "passed",
+    "episode_padding": "passed",
+    "tokenizer": "passed",
+    "checkpoint_tensor_shapes": "passed",
+    "gpu_training": "not_run"
+  },
+  "weights_distributed": false,
+  "published": false,
+  "original_dataset_modified": false,
+  "closed_loop": "not_run",
+  "formal_baseline": false,
+  "remaining": [
+    "Other tasks and specialized embodiments not accepted by this H01 test",
+    "XR-1 closed-loop evaluation not accepted",
+    "40000-step V4 recipe provided but not executed",
+    "Public image/resource hosting and redistribution review remain manual release gates"
+  ]
+}

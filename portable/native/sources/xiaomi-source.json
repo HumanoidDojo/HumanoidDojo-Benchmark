@@ -1,0 +1,225 @@
+{
+  "files": [
+    {
+      "path": "mibot/__init__.py",
+      "bytes": 41,
+      "sha256": "06842f92f268d5552854377e69b9694968c576197addb8a43d6949c9cc176faf"
+    },
+    {
+      "path": "mibot/data/__init__.py",
+      "bytes": 222,
+      "sha256": "1547a2d3d07038843cab683ad71bb79d80b4f93241cc6f2474046ca68b71dfec"
+    },
+    {
+      "path": "mibot/data/collate/__init__.py",
+      "bytes": 41,
+      "sha256": "06842f92f268d5552854377e69b9694968c576197addb8a43d6949c9cc176faf"
+    },
+    {
+      "path": "mibot/data/collate/custom_collate.py",
+      "bytes": 5267,
+      "sha256": "ed85a33fdb8297d0837a04f362ef26e3ad1b260b26f52d24e9b140597972fb44"
+    },
+    {
+      "path": "mibot/data/datamodule/__init__.py",
+      "bytes": 41,
+      "sha256": "06842f92f268d5552854377e69b9694968c576197addb8a43d6949c9cc176faf"
+    },
+    {
+      "path": "mibot/data/datamodule/base_datamodule.py",
+      "bytes": 1312,
+      "sha256": "1a54e8d6f16e2798502507bbcb798ca090933b62bdcd5aef201a98b35643a578"
+    },
+    {
+      "path": "mibot/data/datamodule/sonic_datamodule.py",
+      "bytes": 1578,
+      "sha256": "514234e3e6653f8af714fe1e8f35a16323d40b9197112721c88331338bd4c696"
+    },
+    {
+      "path": "mibot/data/datasets/__init__.py",
+      "bytes": 41,
+      "sha256": "06842f92f268d5552854377e69b9694968c576197addb8a43d6949c9cc176faf"
+    },
+    {
+      "path": "mibot/data/datasets/json_dataset.py",
+      "bytes": 10876,
+      "sha256": "c39e175661330a609676d2fe39e0b02371c64a059aa267461453fd56ed3bf602"
+    },
+    {
+      "path": "mibot/data/datasets/sonic_json_dataset.py",
+      "bytes": 3734,
+      "sha256": "1ee5551947ae41b928f1ff1b2429877ebdc8c28a8f386ee9848b70a0a60f8a74"
+    },
+    {
+      "path": "mibot/models/VLA/XR1.py",
+      "bytes": 21719,
+      "sha256": "c1ddb44748f1d1270a1bc8783ab6c448003aeff0b2bb851b9d14ff46e4bf49bf"
+    },
+    {
+      "path": "mibot/models/VLA/__init__.py",
+      "bytes": 41,
+      "sha256": "06842f92f268d5552854377e69b9694968c576197addb8a43d6949c9cc176faf"
+    },
+    {
+      "path": "mibot/models/VLM/__init__.py",
+      "bytes": 41,
+      "sha256": "06842f92f268d5552854377e69b9694968c576197addb8a43d6949c9cc176faf"
+    },
+    {
+      "path": "mibot/models/VLM/qwen3vl.py",
+      "bytes": 69985,
+      "sha256": "e440a69c3c79b84e7c3133787786de4d30045e379ace72487fb438928ef41fb5"
+    },
+    {
+      "path": "mibot/models/__init__.py",
+      "bytes": 228,
+      "sha256": "9a7827372f76711d551c01462c9642c12ecae2a377dd5f59e171d1e913b89dba"
+    },
+    {
+      "path": "mibot/models/runner/__init__.py",
+      "bytes": 41,
+      "sha256": "06842f92f268d5552854377e69b9694968c576197addb8a43d6949c9cc176faf"
+    },
+    {
+      "path": "mibot/models/runner/base_runner.py",
+      "bytes": 3756,
+      "sha256": "7124cfecddac867551f8a91d602daa17f26ac5c7916d05472e08d2f6586976f5"
+    },
+    {
+      "path": "mibot/server/__init__.py",
+      "bytes": 41,
+      "sha256": "06842f92f268d5552854377e69b9694968c576197addb8a43d6949c9cc176faf"
+    },
+    {
+      "path": "mibot/server/deploy.py",
+      "bytes": 2433,
+      "sha256": "04c10076a0c5b351df4d2a2cd3daf6a65c39b1ff23daa4441f611ccf96ffcc8f"
+    },
+    {
+      "path": "mibot/server/runtime/__init__.py",
+      "bytes": 41,
+      "sha256": "06842f92f268d5552854377e69b9694968c576197addb8a43d6949c9cc176faf"
+    },
+    {
+      "path": "mibot/server/runtime/client.py",
+      "bytes": 5148,
+      "sha256": "5cc24c6b4ebee738dfc91ab4439735decec4debe92ce6c27a518fe304f15c921"
+    },
+    {
+      "path": "mibot/server/runtime/server.py",
+      "bytes": 4662,
+      "sha256": "d017f218621841b421782b93146e9fe10b777ab2615f088d4e12e8ed1959fac4"
+    },
+    {
+      "path": "mibot/utils/__init__.py",
+      "bytes": 41,
+      "sha256": "06842f92f268d5552854377e69b9694968c576197addb8a43d6949c9cc176faf"
+    },
+    {
+      "path": "mibot/utils/cfg_utils.py",
+      "bytes": 1846,
+      "sha256": "cc44a36487c7feb27d43436004f642ba69d985f9d57631fbd4b29c09cf63d381"
+    },
+    {
+      "path": "mibot/utils/cosine_warmup.py",
+      "bytes": 1055,
+      "sha256": "4be0287f8c6ea25397952799581d3600a375cbb04d4a66034b2ae868c3a37d75"
+    },
+    {
+      "path": "mibot/utils/io.py",
+      "bytes": 9003,
+      "sha256": "a0e1a603343bc8bf01b60e29635d2050d767bb6e6837237e27ddc408b140852c"
+    },
+    {
+      "path": "mibot/utils/model_utils.py",
+      "bytes": 541,
+      "sha256": "abbbca1df157ad337ce96a92944fe39032e728bac9544a23de948ac5a3a738d3"
+    },
+    {
+      "path": "mibot/utils/sonic.py",
+      "bytes": 6816,
+      "sha256": "cb1127215a4c6b6519590eb164e6379e56271828c78de2f1e8010ae39b64fba6"
+    },
+    {
+      "path": "configs/__init__.py",
+      "bytes": 41,
+      "sha256": "06842f92f268d5552854377e69b9694968c576197addb8a43d6949c9cc176faf"
+    },
+    {
+      "path": "configs/config.yaml",
+      "bytes": 108,
+      "sha256": "8952b16c35c5d1d88a7bbffa09d949784fe394413d4eaeaedaf9919d63d701f0"
+    },
+    {
+      "path": "configs/data/load_washer.yaml",
+      "bytes": 22904,
+      "sha256": "22d26395e158d5036819d178b05034d8497f161b012e4fee1fb53fff58e9f8d4"
+    },
+    {
+      "path": "configs/model/posttrain.yaml",
+      "bytes": 238,
+      "sha256": "aed5821bfe4ed129d911f542b49c3356a255cc4fbefbc58febd05852eb19cb70"
+    },
+    {
+      "path": "configs/model/posttrain_sonic.yaml",
+      "bytes": 954,
+      "sha256": "8122fc1c875141542963031e1e4043d2f2eb74cd4e11b11d8e4ac7a531b7bb17"
+    },
+    {
+      "path": "configs/trainer/deepspeed.yaml",
+      "bytes": 867,
+      "sha256": "57ce63f21dd26ce56ecf62af7b832793c2400908267a887ff39143454b92a278"
+    },
+    {
+      "path": "scripts/data/compute_xr1_stats.py",
+      "bytes": 6366,
+      "sha256": "62afb51008406f033d7b5a7dc999455da6a897e42511f8afa0e0d85b436d9089"
+    },
+    {
+      "path": "scripts/data/locomanilab_sonic_to_xr1_json.py",
+      "bytes": 9421,
+      "sha256": "ded0b06215f06dc1d5d2005aa5e2230179c7259e3ed56ee408f538250ae95b72"
+    },
+    {
+      "path": "scripts/data/soma_sonic_to_xr1_json.py",
+      "bytes": 544,
+      "sha256": "e891385d1f28997b9999f9afec0f3a29780e0f76830179e7eb13b87f9875641e"
+    },
+    {
+      "path": "scripts/deploy.sh",
+      "bytes": 1201,
+      "sha256": "57bb902d1ea572880a320928af466bd3b663f22041eff18c2e1eeb502bb68605"
+    },
+    {
+      "path": "scripts/train.sh",
+      "bytes": 579,
+      "sha256": "e589ccfcb14c90fc6064cfeb6937003d69eb81a7fffdefa439b2b03198468e76"
+    },
+    {
+      "path": "tools/train.py",
+      "bytes": 1797,
+      "sha256": "54fe28d7cdccf7235192af95f656f32144ddbace1c8a32e092c86cb6c70432cd"
+    },
+    {
+      "path": "tools/weight_convert.py",
+      "bytes": 1077,
+      "sha256": "e98ee838201530a9016cc28b64334cee034e16002f0c006ee4852f2f7fc6ab0e"
+    },
+    {
+      "path": "tools/widen_action_dim.py",
+      "bytes": 6849,
+      "sha256": "1882ae004bc7b436c047d5a72e66542b7961b93a401683ac55b41d9790c0c725"
+    },
+    {
+      "path": "setup.py",
+      "bytes": 1550,
+      "sha256": "e9766b3149e32cdc5db03177515b0641baece84eb8f372e10e84fb2cfa5aa65d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3716,
+      "sha256": "3150cfc801d81a0953852d818c959082d61911a1a0c2575c60a9c366398170de"
+    }
+  ],
+  "identity": "sha256-per-file snapshot; original source preserved"
+}

@@ -1,0 +1,1828 @@
+[
+  {
+    "bundle": "full40-render-control",
+    "path": "figure_dojo/办公室_IsaacSim_USD/look/textures/T_Metal_Glossy_A_Albedo.png",
+    "bytes": 634053,
+    "sha256": "4e233488d3d42d94fc8889dde78ca8e546cd5fed08d51f5373384964c9b3a6e5",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_Metal_Glossy_A_Albedo_1.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 634053,
+        "sha256": "4e233488d3d42d94fc8889dde78ca8e546cd5fed08d51f5373384964c9b3a6e5"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_Metal_Glossy_A_Albedo_1.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 634053,
+        "sha256": "4e233488d3d42d94fc8889dde78ca8e546cd5fed08d51f5373384964c9b3a6e5"
+      }
+    ]
+  },
+  {
+    "bundle": "full40-render-control",
+    "path": "figure_dojo/办公室_IsaacSim_USD/look/textures/T_Metal_Glossy_A_Normal.png",
+    "bytes": 56586,
+    "sha256": "e8254a2ca1b07a70fd151f752acb75b763bbcafb38681ddbb8a000f3452d2da3",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_Metal_Glossy_A_Normal_1.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 56586,
+        "sha256": "e8254a2ca1b07a70fd151f752acb75b763bbcafb38681ddbb8a000f3452d2da3"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_Metal_Glossy_A_Normal_1.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 56586,
+        "sha256": "e8254a2ca1b07a70fd151f752acb75b763bbcafb38681ddbb8a000f3452d2da3"
+      }
+    ]
+  },
+  {
+    "bundle": "full40-render-control",
+    "path": "figure_dojo/办公室_IsaacSim_USD/look/textures/T_Metal_Glossy_A_ORM.png",
+    "bytes": 531802,
+    "sha256": "48f7f6d85358d271f393382ee013635e970bf1ff4d5d66d91537a2f423f1361c",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_Metal_Glossy_A_ORM_1.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 531802,
+        "sha256": "48f7f6d85358d271f393382ee013635e970bf1ff4d5d66d91537a2f423f1361c"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_Metal_Glossy_A_ORM_1.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 531802,
+        "sha256": "48f7f6d85358d271f393382ee013635e970bf1ff4d5d66d91537a2f423f1361c"
+      }
+    ]
+  },
+  {
+    "bundle": "full40-render-control",
+    "path": "figure_dojo/办公室_IsaacSim_USD/look/textures/T_Plastic_Black_A_Albedo.png",
+    "bytes": 839417,
+    "sha256": "00ad88d4a87014911c9bbbf554544621595c44313197a5d2004a7df340f69cdd",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_Plastic_Black_A_Albedo.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 839417,
+        "sha256": "00ad88d4a87014911c9bbbf554544621595c44313197a5d2004a7df340f69cdd"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_Plastic_Black_A_Albedo.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 839417,
+        "sha256": "00ad88d4a87014911c9bbbf554544621595c44313197a5d2004a7df340f69cdd"
+      }
+    ]
+  },
+  {
+    "bundle": "full40-render-control",
+    "path": "figure_dojo/办公室_IsaacSim_USD/look/textures/T_Plastic_Black_A_Normal.png",
+    "bytes": 750316,
+    "sha256": "531220b1e6d692b3f6f72a31f73c36cf9fe4a233a195e350156afaac81b5abf2",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_Plastic_Black_A_Normal.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 750316,
+        "sha256": "531220b1e6d692b3f6f72a31f73c36cf9fe4a233a195e350156afaac81b5abf2"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_Plastic_Black_A_Normal.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 750316,
+        "sha256": "531220b1e6d692b3f6f72a31f73c36cf9fe4a233a195e350156afaac81b5abf2"
+      }
+    ]
+  },
+  {
+    "bundle": "full40-render-control",
+    "path": "figure_dojo/办公室_IsaacSim_USD/look/textures/T_Plastic_Black_A_ORM.png",
+    "bytes": 844997,
+    "sha256": "86a06701c6898c5d0026c92432c01a06ca43b34eb37f08376b9746f0ffa8b6b5",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_Plastic_Black_A_ORM.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 844997,
+        "sha256": "86a06701c6898c5d0026c92432c01a06ca43b34eb37f08376b9746f0ffa8b6b5"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_Plastic_Black_A_ORM.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 844997,
+        "sha256": "86a06701c6898c5d0026c92432c01a06ca43b34eb37f08376b9746f0ffa8b6b5"
+      }
+    ]
+  },
+  {
+    "bundle": "full40-render-control",
+    "path": "figure_dojo/办公室_IsaacSim_USD/look/textures/T_Plastic_Glossy_Black_A_Albedo.png",
+    "bytes": 5335,
+    "sha256": "41b2ed241d07a23cda60ed5f7bca1b67cf49aaa195a9e7391f08d5c2c05de2f3",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_Plastic_Glossy_Black_A_Albedo.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 5335,
+        "sha256": "41b2ed241d07a23cda60ed5f7bca1b67cf49aaa195a9e7391f08d5c2c05de2f3"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_Plastic_Glossy_Black_A_Albedo.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 5335,
+        "sha256": "41b2ed241d07a23cda60ed5f7bca1b67cf49aaa195a9e7391f08d5c2c05de2f3"
+      }
+    ]
+  },
+  {
+    "bundle": "full40-render-control",
+    "path": "figure_dojo/办公室_IsaacSim_USD/look/textures/T_Plastic_Glossy_Black_A_Normal.png",
+    "bytes": 565686,
+    "sha256": "9cabb2f91d006f9ecca17dd14e4e568505f5e29a231c39d886952943a08a3145",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_Plastic_Glossy_Black_A_Normal.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 565686,
+        "sha256": "9cabb2f91d006f9ecca17dd14e4e568505f5e29a231c39d886952943a08a3145"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_Plastic_Glossy_Black_A_Normal.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 565686,
+        "sha256": "9cabb2f91d006f9ecca17dd14e4e568505f5e29a231c39d886952943a08a3145"
+      }
+    ]
+  },
+  {
+    "bundle": "full40-render-control",
+    "path": "figure_dojo/办公室_IsaacSim_USD/look/textures/T_Plastic_Glossy_Black_A_ORM.png",
+    "bytes": 598864,
+    "sha256": "230ac43de27e78878c2cb8f1cefc7fe5250a0b8f71fc6fdf83b0a48df4db72e5",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_Plastic_Glossy_Black_A_ORM.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 598864,
+        "sha256": "230ac43de27e78878c2cb8f1cefc7fe5250a0b8f71fc6fdf83b0a48df4db72e5"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_Plastic_Glossy_Black_A_ORM.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 598864,
+        "sha256": "230ac43de27e78878c2cb8f1cefc7fe5250a0b8f71fc6fdf83b0a48df4db72e5"
+      }
+    ]
+  },
+  {
+    "bundle": "full40-render-control",
+    "path": "figure_dojo/工厂_IsaacSim_USD/assets/textures/factory_source/0f3f8d8c7f3b877b2845b7758b37cc.png",
+    "bytes": 9798354,
+    "sha256": "0f3f8d8c7f3b877b2845b7758b37cc321a7183ebf8e7277955541e6ddc722347",
+    "upstream_matches": [
+      {
+        "asset": "computer_terminal_pos_c01",
+        "upstream_path": "computer_terminal_pos_c01/simready_usd/Textures/T_Plastic_Black_B_ORM.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 9798354,
+        "sha256": "0f3f8d8c7f3b877b2845b7758b37cc321a7183ebf8e7277955541e6ddc722347"
+      },
+      {
+        "asset": "computer_terminal_pos_c01",
+        "upstream_path": "computer_terminal_pos_c01/simready_usd/source_assets/T_Plastic_Black_B_ORM.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 9798354,
+        "sha256": "0f3f8d8c7f3b877b2845b7758b37cc321a7183ebf8e7277955541e6ddc722347"
+      }
+    ]
+  },
+  {
+    "bundle": "full40-render-control",
+    "path": "figure_dojo/工厂_IsaacSim_USD/assets/textures/factory_source/50c9be331ece773c992fddd42d2440.png",
+    "bytes": 21091456,
+    "sha256": "50c9be331ece773c992fddd42d2440bcbc01b3bfcf1992f96b6ecf22bf9db6d2",
+    "upstream_matches": [
+      {
+        "asset": "facilityEquipment_beverageFridge_display_a01",
+        "upstream_path": "facilityEquipment_beverageFridge_display_a01/simready_usd/Textures/t_plastic_black_a01_tile_nor.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 21091456,
+        "sha256": "50c9be331ece773c992fddd42d2440bcbc01b3bfcf1992f96b6ecf22bf9db6d2"
+      },
+      {
+        "asset": "facilityEquipment_beverageFridge_display_a01",
+        "upstream_path": "facilityEquipment_beverageFridge_display_a01/simready_usd/source_assets/t_plastic_black_a01_tile_nor.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 21091456,
+        "sha256": "50c9be331ece773c992fddd42d2440bcbc01b3bfcf1992f96b6ecf22bf9db6d2"
+      }
+    ]
+  },
+  {
+    "bundle": "full40-render-control",
+    "path": "figure_dojo/工厂_IsaacSim_USD/assets/textures/factory_source/c148f0ce7cf4db0dae561fdb305c82.png",
+    "bytes": 10249372,
+    "sha256": "c148f0ce7cf4db0dae561fdb305c822b131a9b606f2f4dccefcc0505e43c8e1c",
+    "upstream_matches": [
+      {
+        "asset": "computer_terminal_pos_c01",
+        "upstream_path": "computer_terminal_pos_c01/simready_usd/Textures/T_Plastic_Black_B_Normal.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 10249372,
+        "sha256": "c148f0ce7cf4db0dae561fdb305c822b131a9b606f2f4dccefcc0505e43c8e1c"
+      },
+      {
+        "asset": "computer_terminal_pos_c01",
+        "upstream_path": "computer_terminal_pos_c01/simready_usd/source_assets/T_Plastic_Black_B_Normal.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 10249372,
+        "sha256": "c148f0ce7cf4db0dae561fdb305c822b131a9b606f2f4dccefcc0505e43c8e1c"
+      }
+    ]
+  },
+  {
+    "bundle": "full40-render-control",
+    "path": "figure_dojo/工厂_IsaacSim_USD/assets/textures/factory_source/c840f18380e08ec52d43ebe660d0f1.png",
+    "bytes": 15783445,
+    "sha256": "c840f18380e08ec52d43ebe660d0f1290122fec5ae7c43cf8a987b0163661da9",
+    "upstream_matches": [
+      {
+        "asset": "facilityEquipment_beverageFridge_display_a01",
+        "upstream_path": "facilityEquipment_beverageFridge_display_a01/simready_usd/Textures/t_plastic_black_a01_tile_orm.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 15783445,
+        "sha256": "c840f18380e08ec52d43ebe660d0f1290122fec5ae7c43cf8a987b0163661da9"
+      },
+      {
+        "asset": "facilityEquipment_beverageFridge_display_a01",
+        "upstream_path": "facilityEquipment_beverageFridge_display_a01/simready_usd/source_assets/t_plastic_black_a01_tile_orm.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 15783445,
+        "sha256": "c840f18380e08ec52d43ebe660d0f1290122fec5ae7c43cf8a987b0163661da9"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/00ad88d4a87014911c9b.png",
+    "bytes": 839417,
+    "sha256": "00ad88d4a87014911c9bbbf554544621595c44313197a5d2004a7df340f69cdd",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_Plastic_Black_A_Albedo.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 839417,
+        "sha256": "00ad88d4a87014911c9bbbf554544621595c44313197a5d2004a7df340f69cdd"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_Plastic_Black_A_Albedo.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 839417,
+        "sha256": "00ad88d4a87014911c9bbbf554544621595c44313197a5d2004a7df340f69cdd"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/0201291bc1d16082671c.png",
+    "bytes": 3882989,
+    "sha256": "0201291bc1d16082671c90986c92158127b9707efb6430556164cf5de1301234",
+    "upstream_matches": [
+      {
+        "asset": "food_produce_lemon_a01",
+        "upstream_path": "food_produce_lemon_a01/simready_usd/Textures/t_lemon_yellow_a01_alb.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 3882989,
+        "sha256": "0201291bc1d16082671c90986c92158127b9707efb6430556164cf5de1301234"
+      },
+      {
+        "asset": "food_produce_lemon_a01",
+        "upstream_path": "food_produce_lemon_a01/simready_usd/source_assets/t_lemon_yellow_a01_alb.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 3882989,
+        "sha256": "0201291bc1d16082671c90986c92158127b9707efb6430556164cf5de1301234"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/089c6099c56fed58c8bb.png",
+    "bytes": 588144,
+    "sha256": "089c6099c56fed58c8bbed0a27ab71ce87f77fc708b34a0ae1dce8125a50d3dc",
+    "upstream_matches": [
+      {
+        "asset": "food_beverage_bottledDrink_b01",
+        "upstream_path": "food_beverage_bottledDrink_b01/simready_usd/Textures/t_bottledDrink_white_b01_nor.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 588144,
+        "sha256": "089c6099c56fed58c8bbed0a27ab71ce87f77fc708b34a0ae1dce8125a50d3dc"
+      },
+      {
+        "asset": "food_beverage_bottledDrink_b01",
+        "upstream_path": "food_beverage_bottledDrink_b01/simready_usd/source_assets/t_bottledDrink_white_b01_nor.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 588144,
+        "sha256": "089c6099c56fed58c8bbed0a27ab71ce87f77fc708b34a0ae1dce8125a50d3dc"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/0c894b21dfd1c527376a.png",
+    "bytes": 1169993,
+    "sha256": "0c894b21dfd1c527376aaaba92828ef33d5071e468f91ff7a90f6957343f8c3b",
+    "upstream_matches": [
+      {
+        "asset": "computer_scanner_barcode_b01",
+        "upstream_path": "computer_scanner_barcode_b01/simready_usd/Textures/T_BarCodeScanner_B01_ORM.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 1169993,
+        "sha256": "0c894b21dfd1c527376aaaba92828ef33d5071e468f91ff7a90f6957343f8c3b"
+      },
+      {
+        "asset": "computer_scanner_barcode_b01",
+        "upstream_path": "computer_scanner_barcode_b01/simready_usd/source_assets/T_BarCodeScanner_B01_ORM.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 1169993,
+        "sha256": "0c894b21dfd1c527376aaaba92828ef33d5071e468f91ff7a90f6957343f8c3b"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/12a9a167dd3cef70234c.png",
+    "bytes": 411476,
+    "sha256": "12a9a167dd3cef70234c50764d215143de442d5bbf2eba876a6f2f85c4707630",
+    "upstream_matches": [
+      {
+        "asset": "food_produce_orange_a01",
+        "upstream_path": "food_produce_orange_a01/simready_usd/Textures/t_orange_orange_a01_nor.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 411476,
+        "sha256": "12a9a167dd3cef70234c50764d215143de442d5bbf2eba876a6f2f85c4707630"
+      },
+      {
+        "asset": "food_produce_orange_a01",
+        "upstream_path": "food_produce_orange_a01/simready_usd/source_assets/t_orange_orange_a01_nor.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 411476,
+        "sha256": "12a9a167dd3cef70234c50764d215143de442d5bbf2eba876a6f2f85c4707630"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/137c64dba92dee701f06.png",
+    "bytes": 4119370,
+    "sha256": "137c64dba92dee701f0608fe3fa84f78622624f7aac63145801476e1e071b249",
+    "upstream_matches": [
+      {
+        "asset": "food_produce_lemon_a01",
+        "upstream_path": "food_produce_lemon_a01/simready_usd/Textures/t_lemon_yellow_a01_orm.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 4119370,
+        "sha256": "137c64dba92dee701f0608fe3fa84f78622624f7aac63145801476e1e071b249"
+      },
+      {
+        "asset": "food_produce_lemon_a01",
+        "upstream_path": "food_produce_lemon_a01/simready_usd/source_assets/t_lemon_yellow_a01_orm.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 4119370,
+        "sha256": "137c64dba92dee701f0608fe3fa84f78622624f7aac63145801476e1e071b249"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/13a6f8c04ba3102ad702.png",
+    "bytes": 787295,
+    "sha256": "13a6f8c04ba3102ad702bfd785d5c3045eaf55b23f6677a0b8ea8fdc7e16a26c",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_Metal_Chrome_A_ORM.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 787295,
+        "sha256": "13a6f8c04ba3102ad702bfd785d5c3045eaf55b23f6677a0b8ea8fdc7e16a26c"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_Metal_Chrome_A_ORM.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 787295,
+        "sha256": "13a6f8c04ba3102ad702bfd785d5c3045eaf55b23f6677a0b8ea8fdc7e16a26c"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/15a4e18b95c19bcccc35.png",
+    "bytes": 64748,
+    "sha256": "15a4e18b95c19bcccc358a4014aaad21230ee407f5a54d8359abfdbe1dcb4e3a",
+    "upstream_matches": [
+      {
+        "asset": "computer_terminal_pos_c01",
+        "upstream_path": "computer_terminal_pos_c01/simready_usd/Textures/T_Equipment_C01_Normal.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 64748,
+        "sha256": "15a4e18b95c19bcccc358a4014aaad21230ee407f5a54d8359abfdbe1dcb4e3a"
+      },
+      {
+        "asset": "computer_terminal_pos_c01",
+        "upstream_path": "computer_terminal_pos_c01/simready_usd/source_assets/T_Equipment_C01_Normal.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 64748,
+        "sha256": "15a4e18b95c19bcccc358a4014aaad21230ee407f5a54d8359abfdbe1dcb4e3a"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/189a6087e0abf6182222.png",
+    "bytes": 124411,
+    "sha256": "189a6087e0abf6182222d00309ea221e61af85bc1466ef2874ae85d210f38f4b",
+    "upstream_matches": [
+      {
+        "asset": "food_beverage_can_c01",
+        "upstream_path": "food_beverage_can_c01/simready_usd/Textures/t_can_blue_c01_nor.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 124411,
+        "sha256": "189a6087e0abf6182222d00309ea221e61af85bc1466ef2874ae85d210f38f4b"
+      },
+      {
+        "asset": "food_beverage_can_c01",
+        "upstream_path": "food_beverage_can_c01/simready_usd/source_assets/t_can_blue_c01_nor.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 124411,
+        "sha256": "189a6087e0abf6182222d00309ea221e61af85bc1466ef2874ae85d210f38f4b"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/1a0fab3792b32fb4d8c8.png",
+    "bytes": 37573,
+    "sha256": "1a0fab3792b32fb4d8c8d452bf80e6af25cc5d09b48cb781817b43cd074d8535",
+    "upstream_matches": [
+      {
+        "asset": "food_beverage_bottledDrink_a01",
+        "upstream_path": "food_beverage_bottledDrink_a01/simready_usd/Textures/t_bottledDrink_white_a01_alb.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 37573,
+        "sha256": "1a0fab3792b32fb4d8c8d452bf80e6af25cc5d09b48cb781817b43cd074d8535"
+      },
+      {
+        "asset": "food_beverage_bottledDrink_a01",
+        "upstream_path": "food_beverage_bottledDrink_a01/simready_usd/source_assets/t_bottledDrink_white_a01_alb.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 37573,
+        "sha256": "1a0fab3792b32fb4d8c8d452bf80e6af25cc5d09b48cb781817b43cd074d8535"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/20ca15e166d645bdfc36.png",
+    "bytes": 1005384,
+    "sha256": "20ca15e166d645bdfc36fa3ad506c31a989cf5a6f4cffaf03bdba93156f63d34",
+    "upstream_matches": [
+      {
+        "asset": "dishware_cup_paper_stacked_a01",
+        "upstream_path": "dishware_cup_paper_stacked_a01/simready_usd/Textures/t_papercupWhite_a01_nor.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 1005384,
+        "sha256": "20ca15e166d645bdfc36fa3ad506c31a989cf5a6f4cffaf03bdba93156f63d34"
+      },
+      {
+        "asset": "dishware_cup_paper_stacked_a01",
+        "upstream_path": "dishware_cup_paper_stacked_a01/simready_usd/source_assets/t_papercupWhite_a01_nor.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 1005384,
+        "sha256": "20ca15e166d645bdfc36fa3ad506c31a989cf5a6f4cffaf03bdba93156f63d34"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/20fe51937828869ed01a.png",
+    "bytes": 3254657,
+    "sha256": "20fe51937828869ed01a3fdd330de761802d080dbe052250f2a26720d1f73335",
+    "upstream_matches": [
+      {
+        "asset": "facilityEquipment_beverageFridge_display_a01",
+        "upstream_path": "facilityEquipment_beverageFridge_display_a01/simready_usd/Textures/t_metal_steel_a01_tile_orm.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 3254657,
+        "sha256": "20fe51937828869ed01a3fdd330de761802d080dbe052250f2a26720d1f73335"
+      },
+      {
+        "asset": "facilityEquipment_beverageFridge_display_a01",
+        "upstream_path": "facilityEquipment_beverageFridge_display_a01/simready_usd/source_assets/t_metal_steel_a01_tile_orm.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 3254657,
+        "sha256": "20fe51937828869ed01a3fdd330de761802d080dbe052250f2a26720d1f73335"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/21a6d36dc7a3f23e72e2.png",
+    "bytes": 492391,
+    "sha256": "21a6d36dc7a3f23e72e2886bf39da39ba17a6ce4a8751d5a1a73ee0bac3d848f",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_Rubber_Black_Glossy_A_Normal.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 492391,
+        "sha256": "21a6d36dc7a3f23e72e2886bf39da39ba17a6ce4a8751d5a1a73ee0bac3d848f"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_Rubber_Black_Glossy_A_Normal.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 492391,
+        "sha256": "21a6d36dc7a3f23e72e2886bf39da39ba17a6ce4a8751d5a1a73ee0bac3d848f"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/230ac43de27e78878c2c.png",
+    "bytes": 598864,
+    "sha256": "230ac43de27e78878c2cb8f1cefc7fe5250a0b8f71fc6fdf83b0a48df4db72e5",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_Plastic_Glossy_Black_A_ORM.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 598864,
+        "sha256": "230ac43de27e78878c2cb8f1cefc7fe5250a0b8f71fc6fdf83b0a48df4db72e5"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_Plastic_Glossy_Black_A_ORM.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 598864,
+        "sha256": "230ac43de27e78878c2cb8f1cefc7fe5250a0b8f71fc6fdf83b0a48df4db72e5"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/2423bf12de68612ab91a.png",
+    "bytes": 486026,
+    "sha256": "2423bf12de68612ab91a763c30f2ad0b65feb6d966f2c02a5410ebd42f680cc2",
+    "upstream_matches": [
+      {
+        "asset": "food_beverage_bottledDrink_b01",
+        "upstream_path": "food_beverage_bottledDrink_b01/simready_usd/Textures/t_bottledDrink_white_b01_orm.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 486026,
+        "sha256": "2423bf12de68612ab91a763c30f2ad0b65feb6d966f2c02a5410ebd42f680cc2"
+      },
+      {
+        "asset": "food_beverage_bottledDrink_b01",
+        "upstream_path": "food_beverage_bottledDrink_b01/simready_usd/source_assets/t_bottledDrink_white_b01_orm.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 486026,
+        "sha256": "2423bf12de68612ab91a763c30f2ad0b65feb6d966f2c02a5410ebd42f680cc2"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/24f1d4379e9e0eb06108.png",
+    "bytes": 1008403,
+    "sha256": "24f1d4379e9e0eb0610853e0e3f8f2db8b912e42fea704528c0262882da2a7ed",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_Metal_Chrome_A_Albedo.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 1008403,
+        "sha256": "24f1d4379e9e0eb0610853e0e3f8f2db8b912e42fea704528c0262882da2a7ed"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_Metal_Chrome_A_Albedo.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 1008403,
+        "sha256": "24f1d4379e9e0eb0610853e0e3f8f2db8b912e42fea704528c0262882da2a7ed"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/2df68c99a98b062217be.png",
+    "bytes": 616471,
+    "sha256": "2df68c99a98b062217be75bd164dd3f40b11f0968869d752baa81f30d8e4f98f",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_Rubber_Black_Glossy_A_Albedo_1.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 616471,
+        "sha256": "2df68c99a98b062217be75bd164dd3f40b11f0968869d752baa81f30d8e4f98f"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_Rubber_Black_Glossy_A_Albedo_1.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 616471,
+        "sha256": "2df68c99a98b062217be75bd164dd3f40b11f0968869d752baa81f30d8e4f98f"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/2f7c2b5628e1229554e1.png",
+    "bytes": 789178,
+    "sha256": "2f7c2b5628e1229554e10b799291d57934bfb1314fd2c5a7ec0d5e44e0d82b5c",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_Cardboard_White_Standard_A_Normal.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 789178,
+        "sha256": "2f7c2b5628e1229554e10b799291d57934bfb1314fd2c5a7ec0d5e44e0d82b5c"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_Cardboard_White_Standard_A_Normal.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 789178,
+        "sha256": "2f7c2b5628e1229554e10b799291d57934bfb1314fd2c5a7ec0d5e44e0d82b5c"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/309a93fe49f8de888f5e.png",
+    "bytes": 107127,
+    "sha256": "309a93fe49f8de888f5efca63908642ebcd09da07c64953b5fb27d5f1f35dbbf",
+    "upstream_matches": [
+      {
+        "asset": "food_beverage_can_b01",
+        "upstream_path": "food_beverage_can_b01/simready_usd/Textures/t_can_red_b01_alb.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 107127,
+        "sha256": "309a93fe49f8de888f5efca63908642ebcd09da07c64953b5fb27d5f1f35dbbf"
+      },
+      {
+        "asset": "food_beverage_can_b01",
+        "upstream_path": "food_beverage_can_b01/simready_usd/source_assets/t_can_red_b01_alb.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 107127,
+        "sha256": "309a93fe49f8de888f5efca63908642ebcd09da07c64953b5fb27d5f1f35dbbf"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/3133b1c7df7b5f981344.png",
+    "bytes": 126561,
+    "sha256": "3133b1c7df7b5f981344d903eb4ab4a55183418554faa2307e914e655b888a70",
+    "upstream_matches": [
+      {
+        "asset": "food_beverage_can_b01",
+        "upstream_path": "food_beverage_can_b01/simready_usd/Textures/t_can_red_b01_nor.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 126561,
+        "sha256": "3133b1c7df7b5f981344d903eb4ab4a55183418554faa2307e914e655b888a70"
+      },
+      {
+        "asset": "food_beverage_can_b01",
+        "upstream_path": "food_beverage_can_b01/simready_usd/source_assets/t_can_red_b01_nor.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 126561,
+        "sha256": "3133b1c7df7b5f981344d903eb4ab4a55183418554faa2307e914e655b888a70"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/35ca07a29ddc32e53fa6.png",
+    "bytes": 778748,
+    "sha256": "35ca07a29ddc32e53fa6b7fdb96b142ed472a1bc88d2d420333d1909acceb2da",
+    "upstream_matches": [
+      {
+        "asset": "computer_terminal_pos_c01",
+        "upstream_path": "computer_terminal_pos_c01/simready_usd/Textures/T_Equipment_C01_ORM.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 778748,
+        "sha256": "35ca07a29ddc32e53fa6b7fdb96b142ed472a1bc88d2d420333d1909acceb2da"
+      },
+      {
+        "asset": "computer_terminal_pos_c01",
+        "upstream_path": "computer_terminal_pos_c01/simready_usd/source_assets/T_Equipment_C01_ORM.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 778748,
+        "sha256": "35ca07a29ddc32e53fa6b7fdb96b142ed472a1bc88d2d420333d1909acceb2da"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/39b0ec860ba5e5f94578.png",
+    "bytes": 898809,
+    "sha256": "39b0ec860ba5e5f945787792c90f1d03382dba4188db3b6a2c4fbe0c46de89d3",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_Steel_A1_ORM.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 898809,
+        "sha256": "39b0ec860ba5e5f945787792c90f1d03382dba4188db3b6a2c4fbe0c46de89d3"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_Steel_A1_ORM.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 898809,
+        "sha256": "39b0ec860ba5e5f945787792c90f1d03382dba4188db3b6a2c4fbe0c46de89d3"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/3c366906cfdb52ee99f3.png",
+    "bytes": 111779,
+    "sha256": "3c366906cfdb52ee99f3428b119928f56f193687d1e2ff9357fe6af351ce4538",
+    "upstream_matches": [
+      {
+        "asset": "food_beverage_can_b01",
+        "upstream_path": "food_beverage_can_b01/simready_usd/Textures/t_can_red_b01_orm.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 111779,
+        "sha256": "3c366906cfdb52ee99f3428b119928f56f193687d1e2ff9357fe6af351ce4538"
+      },
+      {
+        "asset": "food_beverage_can_b01",
+        "upstream_path": "food_beverage_can_b01/simready_usd/source_assets/t_can_red_b01_orm.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 111779,
+        "sha256": "3c366906cfdb52ee99f3428b119928f56f193687d1e2ff9357fe6af351ce4538"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/41b2ed241d07a23cda60.png",
+    "bytes": 5335,
+    "sha256": "41b2ed241d07a23cda60ed5f7bca1b67cf49aaa195a9e7391f08d5c2c05de2f3",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_Plastic_Glossy_Black_A_Albedo.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 5335,
+        "sha256": "41b2ed241d07a23cda60ed5f7bca1b67cf49aaa195a9e7391f08d5c2c05de2f3"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_Plastic_Glossy_Black_A_Albedo.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 5335,
+        "sha256": "41b2ed241d07a23cda60ed5f7bca1b67cf49aaa195a9e7391f08d5c2c05de2f3"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/42b621290ac70c8f16cf.png",
+    "bytes": 201586,
+    "sha256": "42b621290ac70c8f16cfdae0a068674b397c49e450993126a63f3ec55fb701bc",
+    "upstream_matches": [
+      {
+        "asset": "food_beverage_can_c01",
+        "upstream_path": "food_beverage_can_c01/simready_usd/Textures/t_can_blue_c01_alb.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 201586,
+        "sha256": "42b621290ac70c8f16cfdae0a068674b397c49e450993126a63f3ec55fb701bc"
+      },
+      {
+        "asset": "food_beverage_can_c01",
+        "upstream_path": "food_beverage_can_c01/simready_usd/source_assets/t_can_blue_c01_alb.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 201586,
+        "sha256": "42b621290ac70c8f16cfdae0a068674b397c49e450993126a63f3ec55fb701bc"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/43822bd5794bdd3f88fd.png",
+    "bytes": 589251,
+    "sha256": "43822bd5794bdd3f88fd23b7bc51cb964fe790816ce42ec05894239f9850286e",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_Plastic_Glossy_White_A_Normal.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 589251,
+        "sha256": "43822bd5794bdd3f88fd23b7bc51cb964fe790816ce42ec05894239f9850286e"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_Plastic_Glossy_White_A_Normal.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 589251,
+        "sha256": "43822bd5794bdd3f88fd23b7bc51cb964fe790816ce42ec05894239f9850286e"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/4765c56c91107a041603.png",
+    "bytes": 581690,
+    "sha256": "4765c56c91107a041603a6214d5ab4b65b6c17f142ea18a5cbbe966bf637f151",
+    "upstream_matches": [
+      {
+        "asset": "food_beverage_beerBottle_a01",
+        "upstream_path": "food_beverage_beerBottle_a01/simready_usd/Textures/t_beerBottle_brown_a01_nor.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 581690,
+        "sha256": "4765c56c91107a041603a6214d5ab4b65b6c17f142ea18a5cbbe966bf637f151"
+      },
+      {
+        "asset": "food_beverage_beerBottle_a01",
+        "upstream_path": "food_beverage_beerBottle_a01/simready_usd/source_assets/t_beerBottle_brown_a01_nor.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 581690,
+        "sha256": "4765c56c91107a041603a6214d5ab4b65b6c17f142ea18a5cbbe966bf637f151"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/48f7f6d85358d271f393.png",
+    "bytes": 531802,
+    "sha256": "48f7f6d85358d271f393382ee013635e970bf1ff4d5d66d91537a2f423f1361c",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_Metal_Glossy_A_ORM_1.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 531802,
+        "sha256": "48f7f6d85358d271f393382ee013635e970bf1ff4d5d66d91537a2f423f1361c"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_Metal_Glossy_A_ORM_1.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 531802,
+        "sha256": "48f7f6d85358d271f393382ee013635e970bf1ff4d5d66d91537a2f423f1361c"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/4afde307066d971a1535.png",
+    "bytes": 548912,
+    "sha256": "4afde307066d971a1535dce49b4605a9e58810bd11e591285ba834b9e58b4723",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_MetalPainted_White_Glossy_A_Normal.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 548912,
+        "sha256": "4afde307066d971a1535dce49b4605a9e58810bd11e591285ba834b9e58b4723"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_MetalPainted_White_Glossy_A_Normal.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 548912,
+        "sha256": "4afde307066d971a1535dce49b4605a9e58810bd11e591285ba834b9e58b4723"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/4e233488d3d42d94fc88.png",
+    "bytes": 634053,
+    "sha256": "4e233488d3d42d94fc8889dde78ca8e546cd5fed08d51f5373384964c9b3a6e5",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_Metal_Glossy_A_Albedo_1.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 634053,
+        "sha256": "4e233488d3d42d94fc8889dde78ca8e546cd5fed08d51f5373384964c9b3a6e5"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_Metal_Glossy_A_Albedo_1.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 634053,
+        "sha256": "4e233488d3d42d94fc8889dde78ca8e546cd5fed08d51f5373384964c9b3a6e5"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/4e601c396e1c6eedb42e.png",
+    "bytes": 117946,
+    "sha256": "4e601c396e1c6eedb42e6acab78a70074f43cca06c3fd2843c41a3670d6cc3ba",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/t_barcoderrinter_a01_decal_albedo.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 117946,
+        "sha256": "4e601c396e1c6eedb42e6acab78a70074f43cca06c3fd2843c41a3670d6cc3ba"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/t_barcoderrinter_a01_decal_albedo.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 117946,
+        "sha256": "4e601c396e1c6eedb42e6acab78a70074f43cca06c3fd2843c41a3670d6cc3ba"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/4fd8bd13b3833fe4e14e.png",
+    "bytes": 12003,
+    "sha256": "4fd8bd13b3833fe4e14e78064a43a209167f0bee63a332bda021fe39a20453ee",
+    "upstream_matches": [
+      {
+        "asset": "food_beverage_can_d01",
+        "upstream_path": "food_beverage_can_d01/simready_usd/Textures/t_can_blue_d01_nor.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 12003,
+        "sha256": "4fd8bd13b3833fe4e14e78064a43a209167f0bee63a332bda021fe39a20453ee"
+      },
+      {
+        "asset": "food_beverage_can_d01",
+        "upstream_path": "food_beverage_can_d01/simready_usd/source_assets/t_can_blue_d01_nor.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 12003,
+        "sha256": "4fd8bd13b3833fe4e14e78064a43a209167f0bee63a332bda021fe39a20453ee"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/531220b1e6d692b3f6f7.png",
+    "bytes": 750316,
+    "sha256": "531220b1e6d692b3f6f72a31f73c36cf9fe4a233a195e350156afaac81b5abf2",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_Plastic_Black_A_Normal.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 750316,
+        "sha256": "531220b1e6d692b3f6f72a31f73c36cf9fe4a233a195e350156afaac81b5abf2"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_Plastic_Black_A_Normal.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 750316,
+        "sha256": "531220b1e6d692b3f6f72a31f73c36cf9fe4a233a195e350156afaac81b5abf2"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/56ac2abe11402cb0574b.png",
+    "bytes": 340230,
+    "sha256": "56ac2abe11402cb0574b536b8f3c509d735db5af76a1bb482beafe18d93ab93d",
+    "upstream_matches": [
+      {
+        "asset": "food_beverage_bottledDrink_a01",
+        "upstream_path": "food_beverage_bottledDrink_a01/simready_usd/Textures/t_bottledDrink_white_a01_nor.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 340230,
+        "sha256": "56ac2abe11402cb0574b536b8f3c509d735db5af76a1bb482beafe18d93ab93d"
+      },
+      {
+        "asset": "food_beverage_bottledDrink_a01",
+        "upstream_path": "food_beverage_bottledDrink_a01/simready_usd/source_assets/t_bottledDrink_white_a01_nor.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 340230,
+        "sha256": "56ac2abe11402cb0574b536b8f3c509d735db5af76a1bb482beafe18d93ab93d"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/5844977d56e2d41a0ccf.png",
+    "bytes": 8382,
+    "sha256": "5844977d56e2d41a0ccf14e87da6c2e0544f181c2812c94d8eb4c056a902b5f6",
+    "upstream_matches": [
+      {
+        "asset": "food_beverage_can_d01",
+        "upstream_path": "food_beverage_can_d01/simready_usd/Textures/t_can_blue_d01_orm.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 8382,
+        "sha256": "5844977d56e2d41a0ccf14e87da6c2e0544f181c2812c94d8eb4c056a902b5f6"
+      },
+      {
+        "asset": "food_beverage_can_d01",
+        "upstream_path": "food_beverage_can_d01/simready_usd/source_assets/t_can_blue_d01_orm.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 8382,
+        "sha256": "5844977d56e2d41a0ccf14e87da6c2e0544f181c2812c94d8eb4c056a902b5f6"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/59e069a0a014f9d6ef72.png",
+    "bytes": 250944,
+    "sha256": "59e069a0a014f9d6ef72f84064a530e3ef846b124d029c5827ae24500cc5f165",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_Plastic_Glossy_White_A_Albedo.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 250944,
+        "sha256": "59e069a0a014f9d6ef72f84064a530e3ef846b124d029c5827ae24500cc5f165"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_Plastic_Glossy_White_A_Albedo.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 250944,
+        "sha256": "59e069a0a014f9d6ef72f84064a530e3ef846b124d029c5827ae24500cc5f165"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/615d819b457c051f6a7b.png",
+    "bytes": 603196,
+    "sha256": "615d819b457c051f6a7ba57b9efab98953e0914eafb50ec535b90c548c48e1d6",
+    "upstream_matches": [
+      {
+        "asset": "food_beverage_bottledWater_b01",
+        "upstream_path": "food_beverage_bottledWater_b01/simready_usd/Textures/t_bottledWater_white_b01_orm.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 603196,
+        "sha256": "615d819b457c051f6a7ba57b9efab98953e0914eafb50ec535b90c548c48e1d6"
+      },
+      {
+        "asset": "food_beverage_bottledWater_b01",
+        "upstream_path": "food_beverage_bottledWater_b01/simready_usd/source_assets/t_bottledWater_white_b01_orm.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 603196,
+        "sha256": "615d819b457c051f6a7ba57b9efab98953e0914eafb50ec535b90c548c48e1d6"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/6451858b67102e846e09.png",
+    "bytes": 1119475,
+    "sha256": "6451858b67102e846e097c88a049b14a867560e49aabe1d61d31b2ccb0ae7ea4",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_Cardboard_White_Standard_A_Albedo.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 1119475,
+        "sha256": "6451858b67102e846e097c88a049b14a867560e49aabe1d61d31b2ccb0ae7ea4"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_Cardboard_White_Standard_A_Albedo.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 1119475,
+        "sha256": "6451858b67102e846e097c88a049b14a867560e49aabe1d61d31b2ccb0ae7ea4"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/683c66c78efa77347178.png",
+    "bytes": 854110,
+    "sha256": "683c66c78efa77347178a6fa7c47242351e5ec59317eefd235525dc6dcaa5d1a",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_Cardboard_White_Standard_A_ORM.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 854110,
+        "sha256": "683c66c78efa77347178a6fa7c47242351e5ec59317eefd235525dc6dcaa5d1a"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_Cardboard_White_Standard_A_ORM.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 854110,
+        "sha256": "683c66c78efa77347178a6fa7c47242351e5ec59317eefd235525dc6dcaa5d1a"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/690895960b1ae26b2993.png",
+    "bytes": 59239,
+    "sha256": "690895960b1ae26b29933971bd3b1077bdee620f1ec031b50f29e632b498f86a",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/t_barcodeprinter_a01_decal_orm.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 59239,
+        "sha256": "690895960b1ae26b29933971bd3b1077bdee620f1ec031b50f29e632b498f86a"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/t_barcodeprinter_a01_decal_orm.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 59239,
+        "sha256": "690895960b1ae26b29933971bd3b1077bdee620f1ec031b50f29e632b498f86a"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/6bc2df357e4a11be2419.png",
+    "bytes": 441937,
+    "sha256": "6bc2df357e4a11be2419deb79db754bab28b762b69bed40d13097edf6c7aa400",
+    "upstream_matches": [
+      {
+        "asset": "food_beverage_beerBottle_a01",
+        "upstream_path": "food_beverage_beerBottle_a01/simready_usd/Textures/t_beerBottle_brown_a01_alb.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 441937,
+        "sha256": "6bc2df357e4a11be2419deb79db754bab28b762b69bed40d13097edf6c7aa400"
+      },
+      {
+        "asset": "food_beverage_beerBottle_a01",
+        "upstream_path": "food_beverage_beerBottle_a01/simready_usd/source_assets/t_beerBottle_brown_a01_alb.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 441937,
+        "sha256": "6bc2df357e4a11be2419deb79db754bab28b762b69bed40d13097edf6c7aa400"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/7b44c192122d65d08f07.png",
+    "bytes": 99543,
+    "sha256": "7b44c192122d65d08f07ce623f5d8926c8fdcd41aa40a4ca80b404d7f6616f3e",
+    "upstream_matches": [
+      {
+        "asset": "food_produce_orange_a01",
+        "upstream_path": "food_produce_orange_a01/simready_usd/Textures/t_orange_orange_a01_orm.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 99543,
+        "sha256": "7b44c192122d65d08f07ce623f5d8926c8fdcd41aa40a4ca80b404d7f6616f3e"
+      },
+      {
+        "asset": "food_produce_orange_a01",
+        "upstream_path": "food_produce_orange_a01/simready_usd/source_assets/t_orange_orange_a01_orm.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 99543,
+        "sha256": "7b44c192122d65d08f07ce623f5d8926c8fdcd41aa40a4ca80b404d7f6616f3e"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/7c766f1aa65c83888d2d.png",
+    "bytes": 361172,
+    "sha256": "7c766f1aa65c83888d2d2ea0a3e3cbcc5206a9ca499fc6cdac2467840466bb84",
+    "upstream_matches": [
+      {
+        "asset": "food_beverage_bottledWater_b01",
+        "upstream_path": "food_beverage_bottledWater_b01/simready_usd/Textures/t_bottledWater_white_b01_alb.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 361172,
+        "sha256": "7c766f1aa65c83888d2d2ea0a3e3cbcc5206a9ca499fc6cdac2467840466bb84"
+      },
+      {
+        "asset": "food_beverage_bottledWater_b01",
+        "upstream_path": "food_beverage_bottledWater_b01/simready_usd/source_assets/t_bottledWater_white_b01_alb.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 361172,
+        "sha256": "7c766f1aa65c83888d2d2ea0a3e3cbcc5206a9ca499fc6cdac2467840466bb84"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/7f1cbb912c4ab53e6f3e.png",
+    "bytes": 319097,
+    "sha256": "7f1cbb912c4ab53e6f3eb9f042377d010eb79f03b4cd537f863c4fe18498b420",
+    "upstream_matches": [
+      {
+        "asset": "dishware_cup_paper_stacked_a01",
+        "upstream_path": "dishware_cup_paper_stacked_a01/simready_usd/Textures/t_papercupWhite_a01_orm.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 319097,
+        "sha256": "7f1cbb912c4ab53e6f3eb9f042377d010eb79f03b4cd537f863c4fe18498b420"
+      },
+      {
+        "asset": "dishware_cup_paper_stacked_a01",
+        "upstream_path": "dishware_cup_paper_stacked_a01/simready_usd/source_assets/t_papercupWhite_a01_orm.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 319097,
+        "sha256": "7f1cbb912c4ab53e6f3eb9f042377d010eb79f03b4cd537f863c4fe18498b420"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/86a06701c6898c5d0026.png",
+    "bytes": 844997,
+    "sha256": "86a06701c6898c5d0026c92432c01a06ca43b34eb37f08376b9746f0ffa8b6b5",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_Plastic_Black_A_ORM.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 844997,
+        "sha256": "86a06701c6898c5d0026c92432c01a06ca43b34eb37f08376b9746f0ffa8b6b5"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_Plastic_Black_A_ORM.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 844997,
+        "sha256": "86a06701c6898c5d0026c92432c01a06ca43b34eb37f08376b9746f0ffa8b6b5"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/8972613e007232e410b4.png",
+    "bytes": 254285,
+    "sha256": "8972613e007232e410b4d0e661964267f123492c720426cfaf972f2226fa4f7b",
+    "upstream_matches": [
+      {
+        "asset": "food_beverage_bottledDrink_b01",
+        "upstream_path": "food_beverage_bottledDrink_b01/simready_usd/Textures/t_bottledDrink_white_b01_alb.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 254285,
+        "sha256": "8972613e007232e410b4d0e661964267f123492c720426cfaf972f2226fa4f7b"
+      },
+      {
+        "asset": "food_beverage_bottledDrink_b01",
+        "upstream_path": "food_beverage_bottledDrink_b01/simready_usd/source_assets/t_bottledDrink_white_b01_alb.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 254285,
+        "sha256": "8972613e007232e410b4d0e661964267f123492c720426cfaf972f2226fa4f7b"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/8ce49c26d6d8384fe581.png",
+    "bytes": 5482326,
+    "sha256": "8ce49c26d6d8384fe581db0c7686abd9506d9cc9b9519217a055eb3a06602a30",
+    "upstream_matches": [
+      {
+        "asset": "food_produce_lemon_a01",
+        "upstream_path": "food_produce_lemon_a01/simready_usd/Textures/t_lemon_yellow_a01_nor.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 5482326,
+        "sha256": "8ce49c26d6d8384fe581db0c7686abd9506d9cc9b9519217a055eb3a06602a30"
+      },
+      {
+        "asset": "food_produce_lemon_a01",
+        "upstream_path": "food_produce_lemon_a01/simready_usd/source_assets/t_lemon_yellow_a01_nor.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 5482326,
+        "sha256": "8ce49c26d6d8384fe581db0c7686abd9506d9cc9b9519217a055eb3a06602a30"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/931e61efd33ac8551758.png",
+    "bytes": 61696,
+    "sha256": "931e61efd33ac85517588f5414a275b999fa2c0864e7490a492e725051cc952d",
+    "upstream_matches": [
+      {
+        "asset": "food_beverage_can_c01",
+        "upstream_path": "food_beverage_can_c01/simready_usd/Textures/t_can_blue_c01_orm.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 61696,
+        "sha256": "931e61efd33ac85517588f5414a275b999fa2c0864e7490a492e725051cc952d"
+      },
+      {
+        "asset": "food_beverage_can_c01",
+        "upstream_path": "food_beverage_can_c01/simready_usd/source_assets/t_can_blue_c01_orm.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 61696,
+        "sha256": "931e61efd33ac85517588f5414a275b999fa2c0864e7490a492e725051cc952d"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/956abf8e162b955c8a64.png",
+    "bytes": 867781,
+    "sha256": "956abf8e162b955c8a642a09e7d9b7f3287c3aeea8673227e1def9a5ec88f52c",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_Rubber_Black_Glossy_A_ORM.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 867781,
+        "sha256": "956abf8e162b955c8a642a09e7d9b7f3287c3aeea8673227e1def9a5ec88f52c"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_Rubber_Black_Glossy_A_ORM.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 867781,
+        "sha256": "956abf8e162b955c8a642a09e7d9b7f3287c3aeea8673227e1def9a5ec88f52c"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/9b3f4d4be323528e6f23.png",
+    "bytes": 235417,
+    "sha256": "9b3f4d4be323528e6f23d3d8c9d510a6312bc7eb1df4b4c1e5bd36d535c8e2ca",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_Metal_Chrome_A_Normal.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 235417,
+        "sha256": "9b3f4d4be323528e6f23d3d8c9d510a6312bc7eb1df4b4c1e5bd36d535c8e2ca"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_Metal_Chrome_A_Normal.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 235417,
+        "sha256": "9b3f4d4be323528e6f23d3d8c9d510a6312bc7eb1df4b4c1e5bd36d535c8e2ca"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/9cabb2f91d006f9ecca1.png",
+    "bytes": 565686,
+    "sha256": "9cabb2f91d006f9ecca17dd14e4e568505f5e29a231c39d886952943a08a3145",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_Plastic_Glossy_Black_A_Normal.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 565686,
+        "sha256": "9cabb2f91d006f9ecca17dd14e4e568505f5e29a231c39d886952943a08a3145"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_Plastic_Glossy_Black_A_Normal.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 565686,
+        "sha256": "9cabb2f91d006f9ecca17dd14e4e568505f5e29a231c39d886952943a08a3145"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/a0946168e1e4a7181633.png",
+    "bytes": 155197,
+    "sha256": "a0946168e1e4a7181633fb3e3f0a3c5bd9f0527c85e8f1619c25fae4dc33426f",
+    "upstream_matches": [
+      {
+        "asset": "food_beverage_can_d01",
+        "upstream_path": "food_beverage_can_d01/simready_usd/Textures/t_can_blue_d01_alb.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 155197,
+        "sha256": "a0946168e1e4a7181633fb3e3f0a3c5bd9f0527c85e8f1619c25fae4dc33426f"
+      },
+      {
+        "asset": "food_beverage_can_d01",
+        "upstream_path": "food_beverage_can_d01/simready_usd/source_assets/t_can_blue_d01_alb.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 155197,
+        "sha256": "a0946168e1e4a7181633fb3e3f0a3c5bd9f0527c85e8f1619c25fae4dc33426f"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/b0e3182b3ba4892cd23a.png",
+    "bytes": 440396,
+    "sha256": "b0e3182b3ba4892cd23a359f7ce37c00612636c3dab824a000654be230c03614",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_MetalPainted_White_Glossy_A_ORM.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 440396,
+        "sha256": "b0e3182b3ba4892cd23a359f7ce37c00612636c3dab824a000654be230c03614"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_MetalPainted_White_Glossy_A_ORM.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 440396,
+        "sha256": "b0e3182b3ba4892cd23a359f7ce37c00612636c3dab824a000654be230c03614"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/b13ef6834fc20663e666.png",
+    "bytes": 263124,
+    "sha256": "b13ef6834fc20663e6668f9a971c6fe69ac8893cbd6f6182b32da7a388853ecc",
+    "upstream_matches": [
+      {
+        "asset": "dishware_cup_paper_stacked_a01",
+        "upstream_path": "dishware_cup_paper_stacked_a01/simready_usd/Textures/t_papercupWhite_a01_alb.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 263124,
+        "sha256": "b13ef6834fc20663e6668f9a971c6fe69ac8893cbd6f6182b32da7a388853ecc"
+      },
+      {
+        "asset": "dishware_cup_paper_stacked_a01",
+        "upstream_path": "dishware_cup_paper_stacked_a01/simready_usd/source_assets/t_papercupWhite_a01_alb.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 263124,
+        "sha256": "b13ef6834fc20663e6668f9a971c6fe69ac8893cbd6f6182b32da7a388853ecc"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/ba19b904ce7985507e2b.png",
+    "bytes": 313045,
+    "sha256": "ba19b904ce7985507e2b3895e27846e0bfa2930a38dc9ef91f286c4d4fc0b91e",
+    "upstream_matches": [
+      {
+        "asset": "food_beverage_beerBottle_a01",
+        "upstream_path": "food_beverage_beerBottle_a01/simready_usd/Textures/t_beerBottle_brown_a01_orm.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 313045,
+        "sha256": "ba19b904ce7985507e2b3895e27846e0bfa2930a38dc9ef91f286c4d4fc0b91e"
+      },
+      {
+        "asset": "food_beverage_beerBottle_a01",
+        "upstream_path": "food_beverage_beerBottle_a01/simready_usd/source_assets/t_beerBottle_brown_a01_orm.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 313045,
+        "sha256": "ba19b904ce7985507e2b3895e27846e0bfa2930a38dc9ef91f286c4d4fc0b91e"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/bcfca209c1dfadea9397.png",
+    "bytes": 3063120,
+    "sha256": "bcfca209c1dfadea93972b27a7d11d84366679f90e0e26bc6152f3e4abe281ac",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_Plastic_Glossy_White_A_ORM.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 3063120,
+        "sha256": "bcfca209c1dfadea93972b27a7d11d84366679f90e0e26bc6152f3e4abe281ac"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_Plastic_Glossy_White_A_ORM.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 3063120,
+        "sha256": "bcfca209c1dfadea93972b27a7d11d84366679f90e0e26bc6152f3e4abe281ac"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/bdd74cf9b0794ad4ddaa.png",
+    "bytes": 1428255,
+    "sha256": "bdd74cf9b0794ad4ddaaf21c515fb951352d7ac74cb905b2b6c8f9e3ff250a28",
+    "upstream_matches": [
+      {
+        "asset": "computer_scanner_barcode_b01",
+        "upstream_path": "computer_scanner_barcode_b01/simready_usd/Textures/T_BarCodeScanner_B01_Normal.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 1428255,
+        "sha256": "bdd74cf9b0794ad4ddaaf21c515fb951352d7ac74cb905b2b6c8f9e3ff250a28"
+      },
+      {
+        "asset": "computer_scanner_barcode_b01",
+        "upstream_path": "computer_scanner_barcode_b01/simready_usd/source_assets/T_BarCodeScanner_B01_Normal.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 1428255,
+        "sha256": "bdd74cf9b0794ad4ddaaf21c515fb951352d7ac74cb905b2b6c8f9e3ff250a28"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/c1882eff32903d29b993.png",
+    "bytes": 248771,
+    "sha256": "c1882eff32903d29b9936114362bc4a1485ef0305799e14609bad89731a5e8f4",
+    "upstream_matches": [
+      {
+        "asset": "food_produce_orange_a01",
+        "upstream_path": "food_produce_orange_a01/simready_usd/Textures/t_orange_orange_a01_alb.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 248771,
+        "sha256": "c1882eff32903d29b9936114362bc4a1485ef0305799e14609bad89731a5e8f4"
+      },
+      {
+        "asset": "food_produce_orange_a01",
+        "upstream_path": "food_produce_orange_a01/simready_usd/source_assets/t_orange_orange_a01_alb.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 248771,
+        "sha256": "c1882eff32903d29b9936114362bc4a1485ef0305799e14609bad89731a5e8f4"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/c3060e34d5354f9c9b9e.png",
+    "bytes": 67657,
+    "sha256": "c3060e34d5354f9c9b9e70738c565917c3d94dd34d23f4a915b6bc9341c08cbb",
+    "upstream_matches": [
+      {
+        "asset": "food_produce_apple_b01",
+        "upstream_path": "food_produce_apple_b01/simready_usd/Textures/t_apple_red_b01_nor.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 67657,
+        "sha256": "c3060e34d5354f9c9b9e70738c565917c3d94dd34d23f4a915b6bc9341c08cbb"
+      },
+      {
+        "asset": "food_produce_apple_b01",
+        "upstream_path": "food_produce_apple_b01/simready_usd/source_assets/t_apple_red_b01_nor.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 67657,
+        "sha256": "c3060e34d5354f9c9b9e70738c565917c3d94dd34d23f4a915b6bc9341c08cbb"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/c634e876c20d49174875.png",
+    "bytes": 881533,
+    "sha256": "c634e876c20d49174875c45afe7fc0f1d0ad2c34ab4330d47e3780c266167014",
+    "upstream_matches": [
+      {
+        "asset": "computer_scanner_barcode_b01",
+        "upstream_path": "computer_scanner_barcode_b01/simready_usd/Textures/T_BarCodeScanner_B01_Albedo.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 881533,
+        "sha256": "c634e876c20d49174875c45afe7fc0f1d0ad2c34ab4330d47e3780c266167014"
+      },
+      {
+        "asset": "computer_scanner_barcode_b01",
+        "upstream_path": "computer_scanner_barcode_b01/simready_usd/source_assets/T_BarCodeScanner_B01_Albedo.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 881533,
+        "sha256": "c634e876c20d49174875c45afe7fc0f1d0ad2c34ab4330d47e3780c266167014"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/c6a0ba336a804cd04da8.png",
+    "bytes": 2279404,
+    "sha256": "c6a0ba336a804cd04da8406859bd40323c3eee783ef879ee8cf1699de5d82f60",
+    "upstream_matches": [
+      {
+        "asset": "facilityEquipment_beverageFridge_display_a01",
+        "upstream_path": "facilityEquipment_beverageFridge_display_a01/simready_usd/Textures/t_metal_steel_a01_tile_nor.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 2279404,
+        "sha256": "c6a0ba336a804cd04da8406859bd40323c3eee783ef879ee8cf1699de5d82f60"
+      },
+      {
+        "asset": "facilityEquipment_beverageFridge_display_a01",
+        "upstream_path": "facilityEquipment_beverageFridge_display_a01/simready_usd/source_assets/t_metal_steel_a01_tile_nor.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 2279404,
+        "sha256": "c6a0ba336a804cd04da8406859bd40323c3eee783ef879ee8cf1699de5d82f60"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/d04e6e553351093e9018.png",
+    "bytes": 332029,
+    "sha256": "d04e6e553351093e901874e3230d18c5d920b8d5154ffb959e58425e4fe93369",
+    "upstream_matches": [
+      {
+        "asset": "food_produce_apple_b01",
+        "upstream_path": "food_produce_apple_b01/simready_usd/Textures/t_apple_red_b01_alb.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 332029,
+        "sha256": "d04e6e553351093e901874e3230d18c5d920b8d5154ffb959e58425e4fe93369"
+      },
+      {
+        "asset": "food_produce_apple_b01",
+        "upstream_path": "food_produce_apple_b01/simready_usd/source_assets/t_apple_red_b01_alb.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 332029,
+        "sha256": "d04e6e553351093e901874e3230d18c5d920b8d5154ffb959e58425e4fe93369"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/d46c66b0ab96a5739d71.png",
+    "bytes": 6117293,
+    "sha256": "d46c66b0ab96a5739d711fca23b0352de29ca2b9c3f064e35485c6292e44ef3a",
+    "upstream_matches": [
+      {
+        "asset": "facilityEquipment_beverageFridge_display_a01",
+        "upstream_path": "facilityEquipment_beverageFridge_display_a01/simready_usd/Textures/t_metal_steel_a01_tile_alb.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 6117293,
+        "sha256": "d46c66b0ab96a5739d711fca23b0352de29ca2b9c3f064e35485c6292e44ef3a"
+      },
+      {
+        "asset": "facilityEquipment_beverageFridge_display_a01",
+        "upstream_path": "facilityEquipment_beverageFridge_display_a01/simready_usd/source_assets/t_metal_steel_a01_tile_alb.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 6117293,
+        "sha256": "d46c66b0ab96a5739d711fca23b0352de29ca2b9c3f064e35485c6292e44ef3a"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/d8de833e98566106b33e.png",
+    "bytes": 229402,
+    "sha256": "d8de833e98566106b33efeb8c93ade735c234b3512fc1e028d918a0fad6263cd",
+    "upstream_matches": [
+      {
+        "asset": "computer_terminal_pos_c01",
+        "upstream_path": "computer_terminal_pos_c01/simready_usd/Textures/T_Equipment_C01_Albedo.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 229402,
+        "sha256": "d8de833e98566106b33efeb8c93ade735c234b3512fc1e028d918a0fad6263cd"
+      },
+      {
+        "asset": "computer_terminal_pos_c01",
+        "upstream_path": "computer_terminal_pos_c01/simready_usd/source_assets/T_Equipment_C01_Albedo.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 229402,
+        "sha256": "d8de833e98566106b33efeb8c93ade735c234b3512fc1e028d918a0fad6263cd"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/e0719e8c3c19fb31c425.png",
+    "bytes": 1088183,
+    "sha256": "e0719e8c3c19fb31c4254b93d671939be59ba9e0b55409608b502cea17d0c834",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_Steel_A1_Albedo.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 1088183,
+        "sha256": "e0719e8c3c19fb31c4254b93d671939be59ba9e0b55409608b502cea17d0c834"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_Steel_A1_Albedo.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 1088183,
+        "sha256": "e0719e8c3c19fb31c4254b93d671939be59ba9e0b55409608b502cea17d0c834"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/e329429d449792558b2a.png",
+    "bytes": 770357,
+    "sha256": "e329429d449792558b2aa1a876a8cf587c3cc2499f987184f22b4f0859a629ee",
+    "upstream_matches": [
+      {
+        "asset": "food_beverage_bottledWater_b01",
+        "upstream_path": "food_beverage_bottledWater_b01/simready_usd/Textures/t_bottledWater_white_b01_nor.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 770357,
+        "sha256": "e329429d449792558b2aa1a876a8cf587c3cc2499f987184f22b4f0859a629ee"
+      },
+      {
+        "asset": "food_beverage_bottledWater_b01",
+        "upstream_path": "food_beverage_bottledWater_b01/simready_usd/source_assets/t_bottledWater_white_b01_nor.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 770357,
+        "sha256": "e329429d449792558b2aa1a876a8cf587c3cc2499f987184f22b4f0859a629ee"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/e4ed3480c01060e02e92.png",
+    "bytes": 354288,
+    "sha256": "e4ed3480c01060e02e924dd06e6b39ab9ed170502e4ffe6ceeb711f5d5ca88f0",
+    "upstream_matches": [
+      {
+        "asset": "food_beverage_bottledDrink_a01",
+        "upstream_path": "food_beverage_bottledDrink_a01/simready_usd/Textures/t_bottledDrink_white_a01_orm.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 354288,
+        "sha256": "e4ed3480c01060e02e924dd06e6b39ab9ed170502e4ffe6ceeb711f5d5ca88f0"
+      },
+      {
+        "asset": "food_beverage_bottledDrink_a01",
+        "upstream_path": "food_beverage_bottledDrink_a01/simready_usd/source_assets/t_bottledDrink_white_a01_orm.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 354288,
+        "sha256": "e4ed3480c01060e02e924dd06e6b39ab9ed170502e4ffe6ceeb711f5d5ca88f0"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/e77d827725cac762bc9e.png",
+    "bytes": 596312,
+    "sha256": "e77d827725cac762bc9e6d8c5b169c9dd5ca1ac7ea80ce3bb8849f0f2dcb2a7b",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_Steel_A1_Normal.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 596312,
+        "sha256": "e77d827725cac762bc9e6d8c5b169c9dd5ca1ac7ea80ce3bb8849f0f2dcb2a7b"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_Steel_A1_Normal.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 596312,
+        "sha256": "e77d827725cac762bc9e6d8c5b169c9dd5ca1ac7ea80ce3bb8849f0f2dcb2a7b"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/e8254a2ca1b07a70fd15.png",
+    "bytes": 56586,
+    "sha256": "e8254a2ca1b07a70fd151f752acb75b763bbcafb38681ddbb8a000f3452d2da3",
+    "upstream_matches": [
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/Textures/T_Metal_Glossy_A_Normal_1.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 56586,
+        "sha256": "e8254a2ca1b07a70fd151f752acb75b763bbcafb38681ddbb8a000f3452d2da3"
+      },
+      {
+        "asset": "computer_printer_barcode_a01",
+        "upstream_path": "computer_printer_barcode_a01/simready_usd/source_assets/T_Metal_Glossy_A_Normal_1.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 56586,
+        "sha256": "e8254a2ca1b07a70fd151f752acb75b763bbcafb38681ddbb8a000f3452d2da3"
+      }
+    ]
+  },
+  {
+    "bundle": "fivefinger-render-control",
+    "path": "Right80_Portable/Store_Right80/textures/source/f6125015a78e91c51511.png",
+    "bytes": 107881,
+    "sha256": "f6125015a78e91c5151145af61a6d0238d80f0c0b71c228d886a32c507b41128",
+    "upstream_matches": [
+      {
+        "asset": "food_produce_apple_b01",
+        "upstream_path": "food_produce_apple_b01/simready_usd/Textures/t_apple_red_b01_orm.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 107881,
+        "sha256": "f6125015a78e91c5151145af61a6d0238d80f0c0b71c228d886a32c507b41128"
+      },
+      {
+        "asset": "food_produce_apple_b01",
+        "upstream_path": "food_produce_apple_b01/simready_usd/source_assets/t_apple_red_b01_orm.png",
+        "revision": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+        "bytes": 107881,
+        "sha256": "f6125015a78e91c5151145af61a6d0238d80f0c0b71c228d886a32c507b41128"
+      }
+    ]
+  }
+]

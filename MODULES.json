@@ -1,0 +1,81 @@
+{
+  "candidate_id": "HumanoidDojo-runtime-rc7-20261206",
+  "modules": [
+    {
+      "path": ".github",
+      "files": 1,
+      "bytes": 729
+    },
+    {
+      "path": "benchmark",
+      "files": 1549,
+      "bytes": 34445344
+    },
+    {
+      "path": "datasets",
+      "files": 3,
+      "bytes": 2176074
+    },
+    {
+      "path": "dist",
+      "files": 1,
+      "bytes": 4475
+    },
+    {
+      "path": "docs",
+      "files": 28,
+      "bytes": 67959
+    },
+    {
+      "path": "extensions",
+      "files": 14,
+      "bytes": 115895
+    },
+    {
+      "path": "policies",
+      "files": 32,
+      "bytes": 1063002
+    },
+    {
+      "path": "portable",
+      "files": 1141,
+      "bytes": 5772004
+    },
+    {
+      "path": "release",
+      "files": 10,
+      "bytes": 2954086
+    },
+    {
+      "path": "resources",
+      "files": 23,
+      "bytes": 3814348
+    },
+    {
+      "path": "src",
+      "files": 2,
+      "bytes": 6492
+    },
+    {
+      "path": "tests",
+      "files": 4,
+      "bytes": 15405
+    },
+    {
+      "path": "third_party",
+      "files": 134,
+      "bytes": 6574054
+    },
+    {
+      "path": "tools",
+      "files": 10,
+      "bytes": 47747
+    },
+    {
+      "path": "validation",
+      "files": 81,
+      "bytes": 525845
+    }
+  ],
+  "scope": "Current candidate top-level directories; root files and release/FILES.json excluded"
+}

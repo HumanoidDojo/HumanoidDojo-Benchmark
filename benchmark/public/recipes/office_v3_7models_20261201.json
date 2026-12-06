@@ -1,0 +1,70 @@
+{
+  "numbering_version": "user-reordered-20261128-v2",
+  "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+  "source_recipe": "recipes/office_v3_7models_20261201.json",
+  "source_recipe_sha256": "453cff0c1be76736bfc154f8ce488361d03a534562e239a90df1ebc2158ecf35",
+  "status": "archived_recipe_not_portable_training",
+  "groups": {
+    "O01_O10": {
+      "runtime_group_id": "O01_O10",
+      "runtime_task_order": [
+        "O01",
+        "O02",
+        "O03",
+        "O04",
+        "O05",
+        "O06",
+        "O07",
+        "O08",
+        "O09",
+        "O10"
+      ],
+      "public_task_order": [
+        "O02",
+        "O03",
+        "O01",
+        "O04",
+        "O05",
+        "O07",
+        "O08",
+        "O06",
+        "O10",
+        "O09"
+      ],
+      "ordering": "preserved source sequence; never reassign model numeric task_index",
+      "fps": 50,
+      "source_observed_episode_count": 479
+    },
+    "O01_O10_30Hz": {
+      "runtime_group_id": "O01_O10_30Hz",
+      "runtime_task_order": [
+        "O01",
+        "O02",
+        "O03",
+        "O04",
+        "O05",
+        "O06",
+        "O07",
+        "O08",
+        "O09",
+        "O10"
+      ],
+      "public_task_order": [
+        "O02",
+        "O03",
+        "O01",
+        "O04",
+        "O05",
+        "O07",
+        "O08",
+        "O06",
+        "O10",
+        "O09"
+      ],
+      "ordering": "preserved source sequence; never reassign model numeric task_index",
+      "fps": 30,
+      "source_observed_episode_count": 479
+    }
+  },
+  "scope": "public task labels mapped; original training parameters retained"
+}

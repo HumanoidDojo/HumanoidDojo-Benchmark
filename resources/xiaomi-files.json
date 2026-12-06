@@ -1,0 +1,34 @@
+{
+  "resource_id": "xiaomi-upstream-snapshot",
+  "repository": "XiaomiRobotics/Xiaomi-Robotics-1-5B",
+  "revision": "ee21d524b5c52ac961d941e1bc7d6d92836c3d5e",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 1570,
+      "sha256": "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930",
+      "git_blob_id": "52373fe24473b1aa44333d318f578ae6bf04b49b",
+      "verification": "downloaded_bytes",
+      "url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-1-5B/resolve/ee21d524b5c52ac961d941e1bc7d6d92836c3d5e/.gitattributes"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2789,
+      "sha256": "bc2e3349be8530db3c2a6a1f2ca64b8759fee317556a0c25f6d9b573bfee89dc",
+      "git_blob_id": "2f47f673bea720022430d8bb77fdc5799f4ecd30",
+      "verification": "downloaded_bytes",
+      "url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-1-5B/resolve/ee21d524b5c52ac961d941e1bc7d6d92836c3d5e/README.md"
+    },
+    {
+      "path": "model_states.pt",
+      "bytes": 10226684862,
+      "sha256": "94d55a79122050a654b379664b644e874ff90d64ccd30a6a633f816555bcecf7",
+      "git_blob_id": "cc65901cab6c8a53d5ca59b01532e15ea594ffe8",
+      "verification": "upstream_lfs_metadata_only",
+      "url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-1-5B/resolve/ee21d524b5c52ac961d941e1bc7d6d92836c3d5e/model_states.pt"
+    }
+  ],
+  "total_bytes": 10226689221,
+  "scope": "Entire pinned upstream repository file inventory; not proof of complete runtime dependencies or model compatibility",
+  "large_weights_downloaded": false
+}

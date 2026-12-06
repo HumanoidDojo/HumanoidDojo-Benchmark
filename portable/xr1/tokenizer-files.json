@@ -1,0 +1,55 @@
+{
+  "repository": "google/paligemma-3b-pt-224",
+  "scope": "configuration and tokenizer only; no PaliGemma weights",
+  "files": [
+    {
+      "path": "added_tokens.json",
+      "bytes": 24,
+      "sha256": "7d0bad90030d638a4bf89a82e91206e25f1fbe0012f14bca21666a64b643bc49",
+      "revision": "8a8f89645574ccc2bb49b7c553c95e61006f5a5b",
+      "url": "https://modelscope.cn/api/v1/models/google/paligemma-3b-pt-224/repo?Revision=8a8f89645574ccc2bb49b7c553c95e61006f5a5b&FilePath=added_tokens.json"
+    },
+    {
+      "path": "config.json",
+      "bytes": 1027,
+      "sha256": "e00c72cdff16296bf1229c3267b99f5247d8c740cae84336866338d64fa7918f",
+      "revision": "8a8f89645574ccc2bb49b7c553c95e61006f5a5b",
+      "url": "https://modelscope.cn/api/v1/models/google/paligemma-3b-pt-224/repo?Revision=8a8f89645574ccc2bb49b7c553c95e61006f5a5b&FilePath=config.json"
+    },
+    {
+      "path": "preprocessor_config.json",
+      "bytes": 699,
+      "sha256": "ae5e5f748a642ae71344facf4012b1607852db13f080e42cd12b5db4e75ca7e8",
+      "revision": "8a8f89645574ccc2bb49b7c553c95e61006f5a5b",
+      "url": "https://modelscope.cn/api/v1/models/google/paligemma-3b-pt-224/repo?Revision=8a8f89645574ccc2bb49b7c553c95e61006f5a5b&FilePath=preprocessor_config.json"
+    },
+    {
+      "path": "special_tokens_map.json",
+      "bytes": 607,
+      "sha256": "5ef37093ae4236587b6e8266acb815b46e2db8ce656c66552bfa574d32880405",
+      "revision": "8a8f89645574ccc2bb49b7c553c95e61006f5a5b",
+      "url": "https://modelscope.cn/api/v1/models/google/paligemma-3b-pt-224/repo?Revision=8a8f89645574ccc2bb49b7c553c95e61006f5a5b&FilePath=special_tokens_map.json"
+    },
+    {
+      "path": "tokenizer.json",
+      "bytes": 17549604,
+      "sha256": "ef6773c135b77b834de1d13c75a4c98ab7a3684ffd602d1831e1f1bf5467c563",
+      "revision": "8a8f89645574ccc2bb49b7c553c95e61006f5a5b",
+      "url": "https://modelscope.cn/api/v1/models/google/paligemma-3b-pt-224/repo?Revision=8a8f89645574ccc2bb49b7c553c95e61006f5a5b&FilePath=tokenizer.json"
+    },
+    {
+      "path": "tokenizer.model",
+      "bytes": 4264023,
+      "sha256": "8986bb4f423f07f8c7f70d0dbe3526fb2316056c17bae71b1ea975e77a168fc6",
+      "revision": "db4b5e2e028d1973d11d6ca7dac154af4569583c",
+      "url": "https://modelscope.cn/api/v1/models/google/paligemma-3b-pt-224/repo?Revision=db4b5e2e028d1973d11d6ca7dac154af4569583c&FilePath=tokenizer.model"
+    },
+    {
+      "path": "tokenizer_config.json",
+      "bytes": 39968,
+      "sha256": "3259402b1d1802e02417d7bff75a889ec61d359d15be6050a957b307c48edbbe",
+      "revision": "8a8f89645574ccc2bb49b7c553c95e61006f5a5b",
+      "url": "https://modelscope.cn/api/v1/models/google/paligemma-3b-pt-224/repo?Revision=8a8f89645574ccc2bb49b7c553c95e61006f5a5b&FilePath=tokenizer_config.json"
+    }
+  ]
+}

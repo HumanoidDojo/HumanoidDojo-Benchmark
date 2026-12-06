@@ -1,0 +1,312 @@
+{
+  "status": "passed",
+  "dataset_version": "Dataset.v4",
+  "revision": "40ac5eceae431d9e6c55fd044b380a146c682b39",
+  "task": "H01",
+  "episodes": 50,
+  "frames": 34322,
+  "fps": 50,
+  "split": "all_50_train",
+  "source_state_dim": 46,
+  "state_dim": 43,
+  "state_source_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42
+  ],
+  "state_names": [
+    "left_hip_pitch_joint",
+    "left_hip_roll_joint",
+    "left_hip_yaw_joint",
+    "left_knee_joint",
+    "left_ankle_pitch_joint",
+    "left_ankle_roll_joint",
+    "right_hip_pitch_joint",
+    "right_hip_roll_joint",
+    "right_hip_yaw_joint",
+    "right_knee_joint",
+    "right_ankle_pitch_joint",
+    "right_ankle_roll_joint",
+    "waist_yaw_joint",
+    "waist_roll_joint",
+    "waist_pitch_joint",
+    "left_shoulder_pitch_joint",
+    "left_shoulder_roll_joint",
+    "left_shoulder_yaw_joint",
+    "left_elbow_joint",
+    "left_wrist_roll_joint",
+    "left_wrist_pitch_joint",
+    "left_wrist_yaw_joint",
+    "left_hand_index_0_joint",
+    "left_hand_index_1_joint",
+    "left_hand_middle_0_joint",
+    "left_hand_middle_1_joint",
+    "left_hand_thumb_0_joint",
+    "left_hand_thumb_1_joint",
+    "left_hand_thumb_2_joint",
+    "right_shoulder_pitch_joint",
+    "right_shoulder_roll_joint",
+    "right_shoulder_yaw_joint",
+    "right_elbow_joint",
+    "right_wrist_roll_joint",
+    "right_wrist_pitch_joint",
+    "right_wrist_yaw_joint",
+    "right_hand_index_0_joint",
+    "right_hand_index_1_joint",
+    "right_hand_middle_0_joint",
+    "right_hand_middle_1_joint",
+    "right_hand_thumb_0_joint",
+    "right_hand_thumb_1_joint",
+    "right_hand_thumb_2_joint"
+  ],
+  "action_dim": 78,
+  "padded_model_dim": 80,
+  "horizon": 16,
+  "action_target_count": 549152,
+  "statistics": "all training frames, exact horizon-weighted action quantiles",
+  "normalization_sha256": "4b40c14f5ccd025a66968d0b9cb83532ca4604d0d5bcbaf5b6e0a96da4b8b3a9",
+  "video_files_unchanged": 50,
+  "source_modified": false,
+  "episode_checks": [
+    {
+      "episode": 0,
+      "frames": 1169
+    },
+    {
+      "episode": 1,
+      "frames": 1074
+    },
+    {
+      "episode": 2,
+      "frames": 775
+    },
+    {
+      "episode": 3,
+      "frames": 577
+    },
+    {
+      "episode": 4,
+      "frames": 811
+    },
+    {
+      "episode": 5,
+      "frames": 522
+    },
+    {
+      "episode": 6,
+      "frames": 621
+    },
+    {
+      "episode": 7,
+      "frames": 436
+    },
+    {
+      "episode": 8,
+      "frames": 687
+    },
+    {
+      "episode": 9,
+      "frames": 751
+    },
+    {
+      "episode": 10,
+      "frames": 664
+    },
+    {
+      "episode": 11,
+      "frames": 523
+    },
+    {
+      "episode": 12,
+      "frames": 535
+    },
+    {
+      "episode": 13,
+      "frames": 702
+    },
+    {
+      "episode": 14,
+      "frames": 514
+    },
+    {
+      "episode": 15,
+      "frames": 632
+    },
+    {
+      "episode": 16,
+      "frames": 482
+    },
+    {
+      "episode": 17,
+      "frames": 598
+    },
+    {
+      "episode": 18,
+      "frames": 459
+    },
+    {
+      "episode": 19,
+      "frames": 519
+    },
+    {
+      "episode": 20,
+      "frames": 471
+    },
+    {
+      "episode": 21,
+      "frames": 571
+    },
+    {
+      "episode": 22,
+      "frames": 493
+    },
+    {
+      "episode": 23,
+      "frames": 589
+    },
+    {
+      "episode": 24,
+      "frames": 529
+    },
+    {
+      "episode": 25,
+      "frames": 732
+    },
+    {
+      "episode": 26,
+      "frames": 555
+    },
+    {
+      "episode": 27,
+      "frames": 610
+    },
+    {
+      "episode": 28,
+      "frames": 656
+    },
+    {
+      "episode": 29,
+      "frames": 624
+    },
+    {
+      "episode": 30,
+      "frames": 624
+    },
+    {
+      "episode": 31,
+      "frames": 700
+    },
+    {
+      "episode": 32,
+      "frames": 574
+    },
+    {
+      "episode": 33,
+      "frames": 907
+    },
+    {
+      "episode": 34,
+      "frames": 488
+    },
+    {
+      "episode": 35,
+      "frames": 555
+    },
+    {
+      "episode": 36,
+      "frames": 681
+    },
+    {
+      "episode": 37,
+      "frames": 638
+    },
+    {
+      "episode": 38,
+      "frames": 880
+    },
+    {
+      "episode": 39,
+      "frames": 766
+    },
+    {
+      "episode": 40,
+      "frames": 511
+    },
+    {
+      "episode": 41,
+      "frames": 738
+    },
+    {
+      "episode": 42,
+      "frames": 859
+    },
+    {
+      "episode": 43,
+      "frames": 963
+    },
+    {
+      "episode": 44,
+      "frames": 928
+    },
+    {
+      "episode": 45,
+      "frames": 935
+    },
+    {
+      "episode": 46,
+      "frames": 952
+    },
+    {
+      "episode": 47,
+      "frames": 776
+    },
+    {
+      "episode": 48,
+      "frames": 909
+    },
+    {
+      "episode": 49,
+      "frames": 1057
+    }
+  ]
+}

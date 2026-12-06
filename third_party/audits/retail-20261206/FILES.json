@@ -1,0 +1,135 @@
+{
+  "self_excluded": true,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4385,
+      "sha256": "5ecb1e2c696b867783d5a301d6de4d8d5c306adb5e5041ee07c54feffc7a8526"
+    },
+    {
+      "path": "resources/baked-texture-history.json",
+      "bytes": 23257,
+      "sha256": "22da6cdfe6ba499871419ce296736e639cb8f85029594611605cc44104cae346"
+    },
+    {
+      "path": "resources/current-recorded-baked-textures.json",
+      "bytes": 7036,
+      "sha256": "df107365cfbaf08b19ebb145fa173014c1296de3cd4421c94bd606899b35da40"
+    },
+    {
+      "path": "resources/simready-asset-attributions.json",
+      "bytes": 32847,
+      "sha256": "7ef2cec13d84a2515824e118201ee485cdf6cc4746aadab9cc909923d6bd50d8"
+    },
+    {
+      "path": "resources/simready-file-bindings.json",
+      "bytes": 81009,
+      "sha256": "d9d792600a802c13976c87b0c87aa69e11dbb40c32ea68b8a5a368d0b5bdea52"
+    },
+    {
+      "path": "resources/source-evidence-lock.json",
+      "bytes": 8267,
+      "sha256": "09af01bc19f12b3469a94b5cea41813a0a7540b4eb30a1f7743372d547b67309"
+    },
+    {
+      "path": "resources/texture-license-review.json",
+      "bytes": 1014,
+      "sha256": "7596dbf2fd4880991bb200b39422a5c5d90388b77ff7db20dd77739eb4e4375d"
+    },
+    {
+      "path": "third_party/simready-notices/computer_printer_barcode_a01/LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/simready-notices/computer_scanner_barcode_b01/LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/simready-notices/computer_terminal_pos_c01/LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/simready-notices/dishware_cup_paper_stacked_a01/LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/simready-notices/facilityEquipment_beverageFridge_display_a01/LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/simready-notices/food_beverage_beerBottle_a01/LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/simready-notices/food_beverage_bottledDrink_a01/LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/simready-notices/food_beverage_bottledDrink_b01/LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/simready-notices/food_beverage_bottledWater_b01/LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/simready-notices/food_beverage_can_b01/LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/simready-notices/food_beverage_can_c01/LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/simready-notices/food_beverage_can_d01/LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/simready-notices/food_box_cracker_a01/LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/simready-notices/food_canned_fruit_a01/LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/simready-notices/food_produce_apple_b01/LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/simready-notices/food_produce_apple_grannySmith_a01/LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/simready-notices/food_produce_lemon_a01/LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/simready-notices/food_produce_orange_a01/LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "validation/retail-asset-review.json",
+      "bytes": 582,
+      "sha256": "6dea454686bef9b8ca3907729cb3f146e8ffa1f599ad1668f9c12afc712eefa9"
+    }
+  ]
+}

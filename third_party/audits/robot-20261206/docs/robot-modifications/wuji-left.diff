@@ -1,0 +1,158 @@
+--- upstream/left.xml
++++ delivered/left.xml
+@@ -31,8 +31,8 @@
+   </asset>
+ 
+   <worldbody>
+-    <body name="left_palm_link"><inertial pos="-0.002979471431 -0.0004557176227 0.03665408641" mass="0.16914" quat="-0.01772809 0.04274722 0.09308295 -0.99458230" diaginertia="0.000140677446 9.5889647500e-05 5.8132906100e-05" /><geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.6 0.8 0.9 1" mesh="left_palm_link" />
+-    <geom type="mesh" rgba="0.6 0.8 0.9 1" mesh="left_palm_link" contype="1" conaffinity="1" />
++    <body name="left_palm_link"><inertial pos="-0.002979471431 -0.0004557176227 0.03665408641" mass="0.16914" quat="-0.01772809 0.04274722 0.09308295 -0.99458230" diaginertia="0.000140677446 9.5889647500e-05 5.8132906100e-05" /><geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.92 0.92 0.90 1" mesh="left_palm_link" />
++    <geom type="mesh" rgba="0.92 0.92 0.90 1" mesh="left_palm_link" contype="1" conaffinity="1" />
+     <body name="left_finger1_link1" pos="0.0084399 -0.020587 0.028893" quat="0.682219 0.617669 0.0805047 0.382859">
+       <inertial pos="-0.00246636 0.00124336 0.00779645" quat="0.904243 0.21652 0.0443878 -0.365368" mass="0.0075" diaginertia="3.37599e-07 3.01198e-07 2.11203e-07" />
+       <joint name="left_finger1_joint1" pos="0 0 0" axis="0 1 0" range="0.0475 1.6033" actuatorfrcrange="-0.4452 0.4452" armature="0.0005" />
+@@ -41,20 +41,20 @@
+       <body name="left_finger1_link2" pos="-0.0047549 0.0058191 0.014132" quat="0.616955 0.0855901 -0.290851 -0.726255">
+         <inertial pos="0.00116592 1.46603e-05 0.015656" quat="0.815906 0.0024483 -0.00462559 0.57816" mass="0.0248" diaginertia="2.81725e-06 2.75299e-06 6.79766e-07" />
+         <joint name="left_finger1_joint2" pos="0 0 0" axis="0 -1 0" range="-0.1387 0.9324" actuatorfrcrange="-0.4259 0.4259" armature="0.0005" />
+-        <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.9 0.8 0.6 1" mesh="left_finger1_link2" />
+-        <geom type="mesh" rgba="0.9 0.8 0.6 1" mesh="left_finger1_link2" contype="2" conaffinity="2" />
++        <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.82 0.82 0.80 1" mesh="left_finger1_link2" />
++        <geom type="mesh" rgba="0.82 0.82 0.80 1" mesh="left_finger1_link2" contype="2" conaffinity="2" />
+         <body name="left_finger1_link3" pos="0.00026671 0.0009915 0.034666" quat="0.577852 -0.0212383 -0.0150031 0.815727">
+           <inertial pos="-0.0011232 1.57299e-05 0.0130566" quat="0.999951 0 0.00989566 0" mass="0.0165" diaginertia="1.4604e-06 1.42e-06 4.49604e-07" />
+           <joint name="left_finger1_joint3" pos="0 0 0" axis="0 1 0" range="-0.4642 1.5623" actuatorfrcrange="-0.1888 0.1888" />
+-          <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.6 0.8 0.9 1" mesh="left_finger1_link3" />
+-          <geom type="mesh" rgba="0.6 0.8 0.9 1" mesh="left_finger1_link3" contype="1" conaffinity="1" />
++          <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.92 0.92 0.90 1" mesh="left_finger1_link3" />
++          <geom type="mesh" rgba="0.92 0.92 0.90 1" mesh="left_finger1_link3" contype="1" conaffinity="1" />
+           <body name="left_finger1_link4" pos="0 -0.0002 0.0295">
+             <inertial pos="-0.00163886 0.000214814 0.0113475" quat="0.705316 -0.0503617 -0.0502939 0.705311" mass="0.0206" diaginertia="2.60196e-06 2.58216e-06 7.598e-07" />
+             <joint name="left_finger1_joint4" pos="0 0 0" axis="0 1 0" range="-0.4699 1.5568" actuatorfrcrange="-0.1468 0.1468" />
+-            <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.6 0.8 0.9 1" mesh="left_finger1_link4" />
+-            <geom type="mesh" rgba="0.6 0.8 0.9 1" mesh="left_finger1_link4" contype="1" conaffinity="1" />
+-            <geom pos="-0.00105 0.0002 0.0313" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.6 0.8 0.9 1" mesh="left_finger1_tip_link" />
+-            <geom pos="-0.00105 0.0002 0.0313" type="mesh" rgba="0.6 0.8 0.9 1" mesh="left_finger1_tip_link" contype="1" conaffinity="1" />
++            <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.92 0.92 0.90 1" mesh="left_finger1_link4" />
++            <geom type="mesh" rgba="0.92 0.92 0.90 1" mesh="left_finger1_link4" contype="1" conaffinity="1" />
++            <geom pos="-0.00105 0.0002 0.0313" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.92 0.92 0.90 1" mesh="left_finger1_tip_link" />
++            <geom pos="-0.00105 0.0002 0.0313" type="mesh" rgba="0.92 0.92 0.90 1" mesh="left_finger1_tip_link" contype="1" conaffinity="1" />
+           </body>
+         </body>
+       </body>
+@@ -67,20 +67,20 @@
+       <body name="left_finger2_link2" pos="0.0022 0 0.00400001" quat="0.707107 0 0 0.707107">
+         <inertial pos="4.37869e-07 0.00615752 0.020911" quat="0.70703 0.0104245 0.0104245 0.70703" mass="0.033" diaginertia="6.34e-06 6.31472e-06 8.85281e-07" />
+         <joint name="left_finger2_joint2" pos="0 0 0" axis="0 1 0" range="-0.37 0.37" actuatorfrcrange="-0.1822 0.1822" />
+-        <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.9 0.8 0.6 1" mesh="left_finger2_link2" />
+-        <geom type="mesh" rgba="0.9 0.8 0.6 1" mesh="left_finger2_link2" contype="2" conaffinity="2" />
++        <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.82 0.82 0.80 1" mesh="left_finger2_link2" />
++        <geom type="mesh" rgba="0.82 0.82 0.80 1" mesh="left_finger2_link2" contype="2" conaffinity="2" />
+         <body name="left_finger2_link3" pos="0 0.00475 0.0436177" quat="0.707202 0 0 -0.707012">
+           <inertial pos="-0.00112187 3.27619e-05 0.0157188" quat="0.999892 0 -0.0146884 0" mass="0.0165" diaginertia="1.47088e-06 1.44e-06 4.49118e-07" />
+           <joint name="left_finger2_joint3" pos="0 0 0" axis="0 1 0" range="-0.4777 1.5485" actuatorfrcrange="-0.2251 0.2251" />
+-          <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.6 0.8 0.9 1" mesh="left_finger2_link3" />
+-          <geom type="mesh" rgba="0.6 0.8 0.9 1" mesh="left_finger2_link3" contype="1" conaffinity="1" />
++          <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.92 0.92 0.90 1" mesh="left_finger2_link3" />
++          <geom type="mesh" rgba="0.92 0.92 0.90 1" mesh="left_finger2_link3" contype="1" conaffinity="1" />
+           <body name="left_finger2_link4" pos="0 -0.0002 0.0295">
+             <inertial pos="-0.000802981 -1.72016e-05 0.00761201" quat="0.998028 0.01288 -0.055568 0.0261826" mass="0.01718" diaginertia="1.55462e-06 1.45763e-06 4.20116e-07" />
+             <joint name="left_finger2_joint4" pos="0 0 0" axis="0 1 0" range="-0.4683 1.5753" actuatorfrcrange="-0.217 0.217" />
+-            <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.6 0.8 0.9 1" mesh="left_finger2_link4" />
+-            <geom type="mesh" rgba="0.6 0.8 0.9 1" mesh="left_finger2_link4" contype="1" conaffinity="1" />
+-            <geom pos="-0.0010521 0.000210869 0.0267" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.6 0.8 0.9 1" mesh="left_finger2_tip_link" />
+-            <geom pos="-0.0010521 0.000210869 0.0267" type="mesh" rgba="0.6 0.8 0.9 1" mesh="left_finger2_tip_link" contype="1" conaffinity="1" />
++            <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.92 0.92 0.90 1" mesh="left_finger2_link4" />
++            <geom type="mesh" rgba="0.92 0.92 0.90 1" mesh="left_finger2_link4" contype="1" conaffinity="1" />
++            <geom pos="-0.0010521 0.000210869 0.0267" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.92 0.92 0.90 1" mesh="left_finger2_tip_link" />
++            <geom pos="-0.0010521 0.000210869 0.0267" type="mesh" rgba="0.92 0.92 0.90 1" mesh="left_finger2_tip_link" contype="1" conaffinity="1" />
+           </body>
+         </body>
+       </body>
+@@ -93,20 +93,20 @@
+       <body name="left_finger3_link2" pos="0.0022 0 0.00400001" quat="0.707107 0 0 0.707107">
+         <inertial pos="4.38062e-07 0.00615753 0.020911" quat="0.70703 0.0104245 0.0104245 0.70703" mass="0.033" diaginertia="6.34e-06 6.31472e-06 8.85281e-07" />
+         <joint name="left_finger3_joint2" pos="0 0 0" axis="0 1 0" range="-0.37 0.37" actuatorfrcrange="-0.1827 0.1827" />
+-        <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.9 0.8 0.6 1" mesh="left_finger3_link2" />
+-        <geom type="mesh" rgba="0.9 0.8 0.6 1" mesh="left_finger3_link2" contype="2" conaffinity="2" />
++        <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.82 0.82 0.80 1" mesh="left_finger3_link2" />
++        <geom type="mesh" rgba="0.82 0.82 0.80 1" mesh="left_finger3_link2" contype="2" conaffinity="2" />
+         <body name="left_finger3_link3" pos="0 0.00475 0.0436177" quat="0.707202 0 0 -0.707012">
+           <inertial pos="-0.00112187 3.27807e-05 0.0157188" quat="0.999892 0 -0.0146884 0" mass="0.0165" diaginertia="1.47088e-06 1.44e-06 4.49118e-07" />
+           <joint name="left_finger3_joint3" pos="0 0 0" axis="0 1 0" range="-0.4739 1.5512" actuatorfrcrange="-0.2078 0.2078" />
+-          <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.6 0.8 0.9 1" mesh="left_finger3_link3" />
+-          <geom type="mesh" rgba="0.6 0.8 0.9 1" mesh="left_finger3_link3" contype="1" conaffinity="1" />
++          <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.92 0.92 0.90 1" mesh="left_finger3_link3" />
++          <geom type="mesh" rgba="0.92 0.92 0.90 1" mesh="left_finger3_link3" contype="1" conaffinity="1" />
+           <body name="left_finger3_link4" pos="0 -0.0002 0.0295">
+             <inertial pos="-0.000801449 -1.76824e-05 0.00761202" quat="0.998029 0.0129107 -0.0554603 0.026365" mass="0.01718" diaginertia="1.55458e-06 1.45766e-06 4.20206e-07" />
+             <joint name="left_finger3_joint4" pos="0 0 0" axis="0 1 0" range="-0.4684 1.5745" actuatorfrcrange="-0.2018 0.2018" />
+-            <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.6 0.8 0.9 1" mesh="left_finger3_link4" />
+-            <geom type="mesh" rgba="0.6 0.8 0.9 1" mesh="left_finger3_link4" contype="1" conaffinity="1" />
+-            <geom pos="-0.0010504 0.000202672 0.0267" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.6 0.8 0.9 1" mesh="left_finger3_tip_link" />
+-            <geom pos="-0.0010504 0.000202672 0.0267" type="mesh" rgba="0.6 0.8 0.9 1" mesh="left_finger3_tip_link" contype="1" conaffinity="1" />
++            <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.92 0.92 0.90 1" mesh="left_finger3_link4" />
++            <geom type="mesh" rgba="0.92 0.92 0.90 1" mesh="left_finger3_link4" contype="1" conaffinity="1" />
++            <geom pos="-0.0010504 0.000202672 0.0267" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.92 0.92 0.90 1" mesh="left_finger3_tip_link" />
++            <geom pos="-0.0010504 0.000202672 0.0267" type="mesh" rgba="0.92 0.92 0.90 1" mesh="left_finger3_tip_link" contype="1" conaffinity="1" />
+           </body>
+         </body>
+       </body>
+@@ -119,20 +119,20 @@
+       <body name="left_finger4_link2" pos="0.0022 0 0.00400001" quat="0.707107 0 0 0.707107">
+         <inertial pos="4.36896e-07 0.00615754 0.020911" quat="0.70703 0.0104245 0.0104245 0.70703" mass="0.033" diaginertia="6.34e-06 6.31472e-06 8.85281e-07" />
+         <joint name="left_finger4_joint2" pos="0 0 0" axis="0 1 0" range="-0.37 0.37" actuatorfrcrange="-0.1832 0.1832" />
+-        <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.9 0.8 0.6 1" mesh="left_finger4_link2" />
+-        <geom type="mesh" rgba="0.9 0.8 0.6 1" mesh="left_finger4_link2" contype="2" conaffinity="2" />
++        <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.82 0.82 0.80 1" mesh="left_finger4_link2" />
++        <geom type="mesh" rgba="0.82 0.82 0.80 1" mesh="left_finger4_link2" contype="2" conaffinity="2" />
+         <body name="left_finger4_link3" pos="0 0.00475 0.0436177" quat="0.707202 0 0 -0.707012">
+           <inertial pos="-0.00112188 3.27942e-05 0.0157188" quat="0.999892 0 -0.0146884 0" mass="0.0165" diaginertia="1.47088e-06 1.44e-06 4.49118e-07" />
+           <joint name="left_finger4_joint3" pos="0 0 0" axis="0 1 0" range="-0.4765 1.5487" actuatorfrcrange="-0.2249 0.2249" />
+-          <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.6 0.8 0.9 1" mesh="left_finger4_link3" />
+-          <geom type="mesh" rgba="0.6 0.8 0.9 1" mesh="left_finger4_link3" contype="1" conaffinity="1" />
++          <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.92 0.92 0.90 1" mesh="left_finger4_link3" />
++          <geom type="mesh" rgba="0.92 0.92 0.90 1" mesh="left_finger4_link3" contype="1" conaffinity="1" />
+           <body name="left_finger4_link4" pos="0 -0.0002 0.0295">
+             <inertial pos="-0.000801408 -1.86048e-05 0.00761203" quat="0.998025 0.012979 -0.0554598 0.0264871" mass="0.01718" diaginertia="1.55462e-06 1.45766e-06 4.20231e-07" />
+             <joint name="left_finger4_joint4" pos="0 0 0" axis="0 1 0" range="-0.4777 1.5634" actuatorfrcrange="-0.2044 0.2044" />
+-            <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.6 0.8 0.9 1" mesh="left_finger4_link4" />
+-            <geom type="mesh" rgba="0.6 0.8 0.9 1" mesh="left_finger4_link4" contype="1" conaffinity="1" />
+-            <geom pos="-0.00104998 0.000202557 0.0267" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.6 0.8 0.9 1" mesh="left_finger4_tip_link" />
+-            <geom pos="-0.00104998 0.000202557 0.0267" type="mesh" rgba="0.6 0.8 0.9 1" mesh="left_finger4_tip_link" contype="1" conaffinity="1" />
++            <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.92 0.92 0.90 1" mesh="left_finger4_link4" />
++            <geom type="mesh" rgba="0.92 0.92 0.90 1" mesh="left_finger4_link4" contype="1" conaffinity="1" />
++            <geom pos="-0.00104998 0.000202557 0.0267" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.92 0.92 0.90 1" mesh="left_finger4_tip_link" />
++            <geom pos="-0.00104998 0.000202557 0.0267" type="mesh" rgba="0.92 0.92 0.90 1" mesh="left_finger4_tip_link" contype="1" conaffinity="1" />
+           </body>
+         </body>
+       </body>
+@@ -145,20 +145,20 @@
+       <body name="left_finger5_link2" pos="0.0022 0 0.00400001" quat="0.707107 0 0 0.707107">
+         <inertial pos="4.36753e-07 0.00615753 0.020911" quat="0.70703 0.0104245 0.0104245 0.70703" mass="0.033" diaginertia="6.34e-06 6.31472e-06 8.85281e-07" />
+         <joint name="left_finger5_joint2" pos="0 0 0" axis="0 1 0" range="-0.37 0.37" actuatorfrcrange="-0.1798 0.1798" />
+-        <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.9 0.8 0.6 1" mesh="left_finger5_link2" />
+-        <geom type="mesh" rgba="0.9 0.8 0.6 1" mesh="left_finger5_link2" contype="2" conaffinity="2" />
++        <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.82 0.82 0.80 1" mesh="left_finger5_link2" />
++        <geom type="mesh" rgba="0.82 0.82 0.80 1" mesh="left_finger5_link2" contype="2" conaffinity="2" />
+         <body name="left_finger5_link3" pos="0 0.00475 0.0436177" quat="0.707202 0 0 -0.707012">
+           <inertial pos="-0.00112188 3.28067e-05 0.0157188" quat="0.999892 0 -0.0146884 0" mass="0.0165" diaginertia="1.47088e-06 1.44e-06 4.49118e-07" />
+           <joint name="left_finger5_joint3" pos="0 0 0" axis="0 1 0" range="-0.4768 1.549" actuatorfrcrange="-0.2384 0.2384" />
+-          <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.6 0.8 0.9 1" mesh="left_finger5_link3" />
+-          <geom type="mesh" rgba="0.6 0.8 0.9 1" mesh="left_finger5_link3" contype="1" conaffinity="1" />
++          <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.92 0.92 0.90 1" mesh="left_finger5_link3" />
++          <geom type="mesh" rgba="0.92 0.92 0.90 1" mesh="left_finger5_link3" contype="1" conaffinity="1" />
+           <body name="left_finger5_link4" pos="0 -0.0002 0.0295">
+             <inertial pos="-0.000801156 -1.7469e-05 0.00761203" quat="0.998031 0.0128934 -0.0554374 0.0263611" mass="0.01718" diaginertia="1.55457e-06 1.45766e-06 4.20216e-07" />
+             <joint name="left_finger5_joint4" pos="0 0 0" axis="0 1 0" range="-0.4683 1.5735" actuatorfrcrange="-0.1866 0.1866" />
+-            <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.6 0.8 0.9 1" mesh="left_finger5_link4" />
+-            <geom type="mesh" rgba="0.6 0.8 0.9 1" mesh="left_finger5_link4" contype="1" conaffinity="1" />
+-            <geom pos="-0.00105041 0.000201047 0.0267" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.6 0.8 0.9 1" mesh="left_finger5_tip_link" />
+-            <geom pos="-0.00105041 0.000201047 0.0267" type="mesh" rgba="0.6 0.8 0.9 1" mesh="left_finger5_tip_link" contype="1" conaffinity="1" />
++            <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.92 0.92 0.90 1" mesh="left_finger5_link4" />
++            <geom type="mesh" rgba="0.92 0.92 0.90 1" mesh="left_finger5_link4" contype="1" conaffinity="1" />
++            <geom pos="-0.00105041 0.000201047 0.0267" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.92 0.92 0.90 1" mesh="left_finger5_tip_link" />
++            <geom pos="-0.00105041 0.000201047 0.0267" type="mesh" rgba="0.92 0.92 0.90 1" mesh="left_finger5_tip_link" contype="1" conaffinity="1" />
+           </body>
+         </body>
+       </body>

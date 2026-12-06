@@ -1,0 +1,28 @@
+{
+  "repository": "FOrElysias/HumanoidDojo-Scenes",
+  "revision": "ba730e1c225575a87115750410f9f1b967721f04",
+  "private": true,
+  "resources": [
+    {
+      "id": "full40-render-control",
+      "url": "https://huggingface.co/datasets/FOrElysias/HumanoidDojo-Scenes/resolve/ba730e1c225575a87115750410f9f1b967721f04/scenes/20261206/full40-render-control-without-weights-20261206.tar.gz",
+      "bytes": 3477760138,
+      "sha256": "b3868ae16381ad9319d829e0b4a740719bafdfaf81627ea2bb2aa64f8453db45",
+      "download_enabled": false,
+      "distribution_status": "withheld_pending_chair_externalization_or_permission",
+      "download_block_reason": "This historical bundle contains Wilkhahn CAD. Download is disabled pending asset separation or applicable permission. See docs/asset-license-review/OFFICE-CHAIR-ACQUISITION.md."
+    },
+    {
+      "id": "fivefinger-render-control",
+      "url": "https://huggingface.co/datasets/FOrElysias/HumanoidDojo-Scenes/resolve/ba730e1c225575a87115750410f9f1b967721f04/scenes/20261206/fivefinger-render-control-without-weights-20261206.tar.gz",
+      "bytes": 760944964,
+      "sha256": "525a2bc3cf7b5a99b25aeee843f10e11bb262efd2f24fd99f2ed77f831c2467d"
+    },
+    {
+      "id": "fivefinger-cpu",
+      "url": "https://huggingface.co/datasets/FOrElysias/HumanoidDojo-Scenes/resolve/ba730e1c225575a87115750410f9f1b967721f04/scenes/20261206/fivefinger-cpu-without-weights-20261206.tar.gz",
+      "bytes": 1115785055,
+      "sha256": "3fd645ff9d64e2f8ac4a6cf7a4ac3bc4891c61136a434e11b9cf2dd27cd273bf"
+    }
+  ]
+}

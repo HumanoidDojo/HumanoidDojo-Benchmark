@@ -1,0 +1,1220 @@
+{
+  "tasks": [
+    {
+      "suite": "full40",
+      "task_id": "H01",
+      "name": "抱起桌面上的纸箱",
+      "runtime_task_id": "H01",
+      "phases": [
+        {
+          "phase_id": "H01-01",
+          "runtime_phase_id": "H01-01",
+          "name": "双臂建立抱持",
+          "budget": 18.181818181818183
+        },
+        {
+          "phase_id": "H01-02",
+          "runtime_phase_id": "H01-02",
+          "name": "抬箱离开桌面",
+          "budget": 54.54545454545454
+        },
+        {
+          "phase_id": "H01-03",
+          "runtime_phase_id": "H01-03",
+          "name": "悬空持稳",
+          "budget": 27.27272727272727
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "H02",
+      "name": "把桌上的碗放进厨房水池",
+      "runtime_task_id": "H02",
+      "phases": [
+        {
+          "phase_id": "H02-01",
+          "runtime_phase_id": "H02-01",
+          "name": "抓碗离桌",
+          "budget": 28.57142857142857
+        },
+        {
+          "phase_id": "H02-02",
+          "runtime_phase_id": "H02-02",
+          "name": "移至水池上方",
+          "budget": 28.57142857142857
+        },
+        {
+          "phase_id": "H02-03",
+          "runtime_phase_id": "H02-03",
+          "name": "入池释放并稳定",
+          "budget": 42.857142857142854
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "H03",
+      "name": "握住灶台上平底锅的把手，将锅放到身后的餐桌上并松手",
+      "runtime_task_id": "H03",
+      "phases": [
+        {
+          "phase_id": "H03-01",
+          "runtime_phase_id": "H03-01",
+          "name": "握锅把提起",
+          "budget": 22.22222222222222
+        },
+        {
+          "phase_id": "H03-02",
+          "runtime_phase_id": "H03-02",
+          "name": "搬运至身后餐桌",
+          "budget": 44.44444444444444
+        },
+        {
+          "phase_id": "H03-03",
+          "runtime_phase_id": "H03-03",
+          "name": "放稳并松手",
+          "budget": 33.33333333333333
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "H04",
+      "name": "弯腰打开洗衣机门",
+      "runtime_task_id": "H07",
+      "phases": [
+        {
+          "phase_id": "H04-01",
+          "runtime_phase_id": "H07-01",
+          "name": "弯腰抓门把",
+          "budget": 25
+        },
+        {
+          "phase_id": "H04-02",
+          "runtime_phase_id": "H07-02",
+          "name": "沿铰链轨迹开门",
+          "budget": 56.25
+        },
+        {
+          "phase_id": "H04-03",
+          "runtime_phase_id": "H07-03",
+          "name": "达到开度并稳定",
+          "budget": 18.75
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "H05",
+      "name": "扶正倾倒的洗手液瓶",
+      "runtime_task_id": "H04",
+      "phases": [
+        {
+          "phase_id": "H05-01",
+          "runtime_phase_id": "H04-01",
+          "name": "建立瓶身控制",
+          "budget": 18.181818181818183
+        },
+        {
+          "phase_id": "H05-02",
+          "runtime_phase_id": "H04-02",
+          "name": "翻转扶正",
+          "budget": 54.54545454545454
+        },
+        {
+          "phase_id": "H05-03",
+          "runtime_phase_id": "H04-03",
+          "name": "瓶底落稳并释放",
+          "budget": 27.27272727272727
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "H06",
+      "name": "抓起床上直立的小熊玩偶，放到旁边桌上",
+      "runtime_task_id": "H05",
+      "phases": [
+        {
+          "phase_id": "H06-01",
+          "runtime_phase_id": "H05-01",
+          "name": "抓起床上小熊",
+          "budget": 44.44444444444444
+        },
+        {
+          "phase_id": "H06-02",
+          "runtime_phase_id": "H05-02",
+          "name": "搬至旁边桌面",
+          "budget": 22.22222222222222
+        },
+        {
+          "phase_id": "H06-03",
+          "runtime_phase_id": "H05-03",
+          "name": "放置释放并稳定",
+          "budget": 33.33333333333333
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "H07",
+      "name": "把餐桌水杯搬到客厅沙发边几",
+      "runtime_task_id": "H06",
+      "phases": [
+        {
+          "phase_id": "H07-01",
+          "runtime_phase_id": "H06-01",
+          "name": "抓杯离桌",
+          "budget": 22.22222222222222
+        },
+        {
+          "phase_id": "H07-02",
+          "runtime_phase_id": "H06-02",
+          "name": "持杯行走至茶几",
+          "budget": 44.44444444444444
+        },
+        {
+          "phase_id": "H07-03",
+          "runtime_phase_id": "H06-03",
+          "name": "茶几放置并释放",
+          "budget": 33.33333333333333
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "H08",
+      "name": "打开冰箱，取出苹果放进水池",
+      "runtime_task_id": "H08",
+      "phases": [
+        {
+          "phase_id": "H08-01",
+          "runtime_phase_id": "H08-01",
+          "name": "打开冰箱门",
+          "budget": 30.76923076923077
+        },
+        {
+          "phase_id": "H08-02",
+          "runtime_phase_id": "H08-02",
+          "name": "抓取苹果并出柜",
+          "budget": 30.76923076923077
+        },
+        {
+          "phase_id": "H08-03",
+          "runtime_phase_id": "H08-03",
+          "name": "搬至水池",
+          "budget": 15.384615384615385
+        },
+        {
+          "phase_id": "H08-04",
+          "runtime_phase_id": "H08-04",
+          "name": "入池释放并稳定",
+          "budget": 23.076923076923077
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "H09",
+      "name": "拿起桌上瓶子，脚踩垃圾桶踏板，将瓶子投入桶内",
+      "runtime_task_id": "H10",
+      "phases": [
+        {
+          "phase_id": "H09-01",
+          "runtime_phase_id": "H10-01",
+          "name": "抓起桌上瓶子",
+          "budget": 7.6923076923076925
+        },
+        {
+          "phase_id": "H09-02",
+          "runtime_phase_id": "H10-02",
+          "name": "脚踩踏板开盖并维持平衡",
+          "budget": 34.61538461538461
+        },
+        {
+          "phase_id": "H09-03",
+          "runtime_phase_id": "H10-03",
+          "name": "保持开盖将瓶投入桶内",
+          "budget": 34.61538461538461
+        },
+        {
+          "phase_id": "H09-04",
+          "runtime_phase_id": "H10-04",
+          "name": "松踏板复位并恢复稳定",
+          "budget": 23.076923076923077
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "H10",
+      "name": "将左侧台灯桌上的小熊玩偶放入凳子上的收纳箱，再双臂抱箱放到书桌上",
+      "runtime_task_id": "H09",
+      "phases": [
+        {
+          "phase_id": "H10-01",
+          "runtime_phase_id": "H09-01",
+          "name": "台灯桌小熊玩偶入箱",
+          "budget": 14.285714285714285
+        },
+        {
+          "phase_id": "H10-02",
+          "runtime_phase_id": "H09-02",
+          "name": "双臂抱起装载箱",
+          "budget": 28.57142857142857
+        },
+        {
+          "phase_id": "H10-03",
+          "runtime_phase_id": "H09-03",
+          "name": "载物箱搬到书桌",
+          "budget": 28.57142857142857
+        },
+        {
+          "phase_id": "H10-04",
+          "runtime_phase_id": "H09-04",
+          "name": "箱落桌且小熊仍在箱内",
+          "budget": 28.57142857142857
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "I01",
+      "name": "从面对靠右墙零件桌时左侧的带毂链轮宽浅料盒中取出一个平放零件，放入旁边唯一小推车上的接收盒",
+      "runtime_task_id": "I01",
+      "phases": [
+        {
+          "phase_id": "I01-01",
+          "runtime_phase_id": "I01-01",
+          "name": "从带毂链轮盒取件",
+          "budget": 28.57142857142857
+        },
+        {
+          "phase_id": "I01-02",
+          "runtime_phase_id": "I01-02",
+          "name": "搬到小车接收盒",
+          "budget": 28.57142857142857
+        },
+        {
+          "phase_id": "I01-03",
+          "runtime_phase_id": "I01-03",
+          "name": "入盒松手并放稳",
+          "budget": 42.857142857142854
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "I02",
+      "name": "从面对靠右墙零件桌时左侧的多孔气动歧管宽浅料盒中取出一个平放零件，放入旁边唯一小推车上的接收盒",
+      "runtime_task_id": "I02",
+      "phases": [
+        {
+          "phase_id": "I02-01",
+          "runtime_phase_id": "I02-01",
+          "name": "从多孔气动歧管盒取件",
+          "budget": 28.57142857142857
+        },
+        {
+          "phase_id": "I02-02",
+          "runtime_phase_id": "I02-02",
+          "name": "搬到小车接收盒",
+          "budget": 28.57142857142857
+        },
+        {
+          "phase_id": "I02-03",
+          "runtime_phase_id": "I02-03",
+          "name": "入盒松手并放稳",
+          "budget": 42.857142857142854
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "I03",
+      "name": "从面对靠右墙零件桌时左侧的桥形安装架宽浅料盒中取出一个平放零件，放入旁边唯一小推车上的接收盒",
+      "runtime_task_id": "I03",
+      "phases": [
+        {
+          "phase_id": "I03-01",
+          "runtime_phase_id": "I03-01",
+          "name": "从桥形安装架盒取件",
+          "budget": 28.57142857142857
+        },
+        {
+          "phase_id": "I03-02",
+          "runtime_phase_id": "I03-02",
+          "name": "搬到小车接收盒",
+          "budget": 28.57142857142857
+        },
+        {
+          "phase_id": "I03-03",
+          "runtime_phase_id": "I03-03",
+          "name": "入盒松手并放稳",
+          "budget": 42.857142857142854
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "I04",
+      "name": "打开门并进入仓库",
+      "runtime_task_id": "I06",
+      "phases": [
+        {
+          "phase_id": "I04-01",
+          "runtime_phase_id": "I06-01",
+          "name": "抓把手并开至通行角度",
+          "budget": 25
+        },
+        {
+          "phase_id": "I04-02",
+          "runtime_phase_id": "I06-02",
+          "name": "受控穿越门洞",
+          "budget": 56.25
+        },
+        {
+          "phase_id": "I04-03",
+          "runtime_phase_id": "I06-03",
+          "name": "全身进入仓库并稳定",
+          "budget": 18.75
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "I05",
+      "name": "把货架纸箱抱到传送带",
+      "runtime_task_id": "I04",
+      "phases": [
+        {
+          "phase_id": "I05-01",
+          "runtime_phase_id": "I04-01",
+          "name": "双臂无把手抱箱离架",
+          "budget": 37.5
+        },
+        {
+          "phase_id": "I05-02",
+          "runtime_phase_id": "I04-02",
+          "name": "抱箱搬至传送带",
+          "budget": 25
+        },
+        {
+          "phase_id": "I05-03",
+          "runtime_phase_id": "I04-03",
+          "name": "落带释放并确认支撑",
+          "budget": 37.5
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "I06",
+      "name": "从传送带右侧双臂抱起中号纸箱，放到右侧货柜第二层的预留空位",
+      "runtime_task_id": "I05",
+      "phases": [
+        {
+          "phase_id": "I06-01",
+          "runtime_phase_id": "I05-01",
+          "name": "从传送带右侧双臂抱箱",
+          "budget": 24
+        },
+        {
+          "phase_id": "I06-02",
+          "runtime_phase_id": "I05-02",
+          "name": "搬至右侧货柜",
+          "budget": 16
+        },
+        {
+          "phase_id": "I06-03",
+          "runtime_phase_id": "I05-03",
+          "name": "对准第二层空位送入",
+          "budget": 36
+        },
+        {
+          "phase_id": "I06-04",
+          "runtime_phase_id": "I05-04",
+          "name": "松手确认层板支撑",
+          "budget": 24
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "I07",
+      "name": "双臂抱起码垛上层靠机器人一排右侧的中号纸箱，放到货架上",
+      "runtime_task_id": "I07",
+      "phases": [
+        {
+          "phase_id": "I07-01",
+          "runtime_phase_id": "I07-01",
+          "name": "双臂从码垛无扰动取箱",
+          "budget": 40.909090909090914
+        },
+        {
+          "phase_id": "I07-02",
+          "runtime_phase_id": "I07-02",
+          "name": "抱箱搬至货架",
+          "budget": 18.181818181818183
+        },
+        {
+          "phase_id": "I07-03",
+          "runtime_phase_id": "I07-03",
+          "name": "上架释放并稳定",
+          "budget": 40.909090909090914
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "I08",
+      "name": "推四轮手推车到传送带旁",
+      "runtime_task_id": "I08",
+      "phases": [
+        {
+          "phase_id": "I08-01",
+          "runtime_phase_id": "I08-01",
+          "name": "抓推把建立控制",
+          "budget": 16.666666666666664
+        },
+        {
+          "phase_id": "I08-02",
+          "runtime_phase_id": "I08-02",
+          "name": "推行转向至传送带旁",
+          "budget": 33.33333333333333
+        },
+        {
+          "phase_id": "I08-03",
+          "runtime_phase_id": "I08-03",
+          "name": "目标区制停并保持",
+          "budget": 50
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "I09",
+      "name": "三个零件依次入筐，筐放双层小车上层，再推车到零件桌旁",
+      "runtime_task_id": "I09",
+      "phases": [
+        {
+          "phase_id": "I09-01",
+          "runtime_phase_id": "I09-01",
+          "name": "粗管逐个入筐",
+          "budget": 8.333333333333332
+        },
+        {
+          "phase_id": "I09-02",
+          "runtime_phase_id": "I09-02",
+          "name": "细管逐个入筐",
+          "budget": 16.666666666666664
+        },
+        {
+          "phase_id": "I09-03",
+          "runtime_phase_id": "I09-03",
+          "name": "异形件逐个入筐",
+          "budget": 16.666666666666664
+        },
+        {
+          "phase_id": "I09-04",
+          "runtime_phase_id": "I09-04",
+          "name": "装载筐放双层车上层",
+          "budget": 25
+        },
+        {
+          "phase_id": "I09-05",
+          "runtime_phase_id": "I09-05",
+          "name": "抓推把载物推行",
+          "budget": 16.666666666666664
+        },
+        {
+          "phase_id": "I09-06",
+          "runtime_phase_id": "I09-06",
+          "name": "零件桌旁停稳且物品齐全",
+          "budget": 16.666666666666664
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "I10",
+      "name": "双臂抱起传送带最左端的中号纸箱，搬到码垛右上角朝俯视图上方边缘外移10厘米的最上层指定空位，放稳并松手",
+      "runtime_task_id": "I10",
+      "phases": [
+        {
+          "phase_id": "I10-01",
+          "runtime_phase_id": "I10-01",
+          "name": "双臂抱箱离开传送带",
+          "budget": 40.909090909090914
+        },
+        {
+          "phase_id": "I10-02",
+          "runtime_phase_id": "I10-02",
+          "name": "搬到码垛指定空位上方",
+          "budget": 18.181818181818183
+        },
+        {
+          "phase_id": "I10-03",
+          "runtime_phase_id": "I10-03",
+          "name": "码垛空位放稳并松手",
+          "budget": 40.909090909090914
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "O01",
+      "name": "把桌上白板擦磁吸到白板",
+      "runtime_task_id": "O03",
+      "phases": [
+        {
+          "phase_id": "O01-01",
+          "runtime_phase_id": "O03-01",
+          "name": "抓起并定向白板擦",
+          "budget": 18.181818181818183
+        },
+        {
+          "phase_id": "O01-02",
+          "runtime_phase_id": "O03-02",
+          "name": "贴板建立磁吸",
+          "budget": 54.54545454545454
+        },
+        {
+          "phase_id": "O01-03",
+          "runtime_phase_id": "O03-03",
+          "name": "撤手后磁吸保持",
+          "budget": 27.27272727272727
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "O02",
+      "name": "把桌上胶带卷放进收纳筐",
+      "runtime_task_id": "O01",
+      "phases": [
+        {
+          "phase_id": "O02-01",
+          "runtime_phase_id": "O01-01",
+          "name": "抓胶带离桌",
+          "budget": 28.57142857142857
+        },
+        {
+          "phase_id": "O02-02",
+          "runtime_phase_id": "O01-02",
+          "name": "移到收纳筐口",
+          "budget": 28.57142857142857
+        },
+        {
+          "phase_id": "O02-03",
+          "runtime_phase_id": "O01-03",
+          "name": "入筐释放并稳定",
+          "budget": 42.857142857142854
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "O03",
+      "name": "抓起桌上的马克笔，离开桌面并保持",
+      "runtime_task_id": "O02",
+      "phases": [
+        {
+          "phase_id": "O03-01",
+          "runtime_phase_id": "O02-01",
+          "name": "抓起并保持马克笔",
+          "budget": 100.0
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "O04",
+      "name": "取出斜靠的文件盒，放到旁边的 S01 办公桌并松手",
+      "runtime_task_id": "O04",
+      "phases": [
+        {
+          "phase_id": "O04-01",
+          "runtime_phase_id": "O04-01",
+          "name": "抓住斜靠文件盒",
+          "budget": 30.76923076923077
+        },
+        {
+          "phase_id": "O04-02",
+          "runtime_phase_id": "O04-02",
+          "name": "沿槽退出并搬向桌面",
+          "budget": 46.15384615384615
+        },
+        {
+          "phase_id": "O04-03",
+          "runtime_phase_id": "O04-03",
+          "name": "目标桌放置释放",
+          "budget": 23.076923076923077
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "O05",
+      "name": "双手抱起三层抽屉柜上的收纳筐，放到前方三把绿色椅子围着的会议桌上，放稳并松手",
+      "runtime_task_id": "O05",
+      "phases": [
+        {
+          "phase_id": "O05-01",
+          "runtime_phase_id": "O05-01",
+          "name": "抱筐离开抽屉柜",
+          "budget": 28.57142857142857
+        },
+        {
+          "phase_id": "O05-02",
+          "runtime_phase_id": "O05-02",
+          "name": "搬至三把椅子旁的会议桌",
+          "budget": 28.57142857142857
+        },
+        {
+          "phase_id": "O05-03",
+          "runtime_phase_id": "O05-03",
+          "name": "桌面放稳并松手",
+          "budget": 42.857142857142854
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "O06",
+      "name": "打开左侧靠墙木质打印机桌柜的右抽屉，拿出大号订书机",
+      "runtime_task_id": "O08",
+      "phases": [
+        {
+          "phase_id": "O06-01",
+          "runtime_phase_id": "O08-01",
+          "name": "拉开右侧抽屉",
+          "budget": 36.36363636363637
+        },
+        {
+          "phase_id": "O06-02",
+          "runtime_phase_id": "O08-02",
+          "name": "抓取并完全取出订书机",
+          "budget": 36.36363636363637
+        },
+        {
+          "phase_id": "O06-03",
+          "runtime_phase_id": "O08-03",
+          "name": "在抽屉外持稳",
+          "budget": 27.27272727272727
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "O07",
+      "name": "推动靠窗工位的轮式人体工学椅到另一办公桌",
+      "runtime_task_id": "O06",
+      "phases": [
+        {
+          "phase_id": "O07-01",
+          "runtime_phase_id": "O06-01",
+          "name": "建立推扶接触并推出工位",
+          "budget": 28.57142857142857
+        },
+        {
+          "phase_id": "O07-02",
+          "runtime_phase_id": "O06-02",
+          "name": "转向推行至另一桌",
+          "budget": 28.57142857142857
+        },
+        {
+          "phase_id": "O07-03",
+          "runtime_phase_id": "O06-03",
+          "name": "目标区减速停稳",
+          "budget": 42.857142857142854
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "O08",
+      "name": "打开文件柜，单手取出文件盒",
+      "runtime_task_id": "O07",
+      "phases": [
+        {
+          "phase_id": "O08-01",
+          "runtime_phase_id": "O07-01",
+          "name": "开柜门至可取角度",
+          "budget": 18.181818181818183
+        },
+        {
+          "phase_id": "O08-02",
+          "runtime_phase_id": "O07-02",
+          "name": "单手抓取并取出文件盒",
+          "budget": 40.909090909090914
+        },
+        {
+          "phase_id": "O08-03",
+          "runtime_phase_id": "O07-03",
+          "name": "完全出柜并单手持稳",
+          "budget": 40.909090909090914
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "O09",
+      "name": "拿起桌上的白板擦，擦除白板上的 Robot",
+      "runtime_task_id": "O10",
+      "phases": [
+        {
+          "phase_id": "O09-01",
+          "runtime_phase_id": "O10-01",
+          "name": "拿起白板擦",
+          "budget": 11.76470588235294
+        },
+        {
+          "phase_id": "O09-02",
+          "runtime_phase_id": "O10-02",
+          "name": "定向并建立有效擦拭接触",
+          "budget": 35.294117647058826
+        },
+        {
+          "phase_id": "O09-03",
+          "runtime_phase_id": "O10-03",
+          "name": "连续擦除Robot并验证笔迹",
+          "budget": 52.94117647058824
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "O10",
+      "name": "捡起地上轻靠垫，放到会议椅",
+      "runtime_task_id": "O09",
+      "phases": [
+        {
+          "phase_id": "O10-01",
+          "runtime_phase_id": "O09-01",
+          "name": "俯身抓起地面靠垫",
+          "budget": 44.44444444444444
+        },
+        {
+          "phase_id": "O10-02",
+          "runtime_phase_id": "O09-02",
+          "name": "移至会议椅",
+          "budget": 22.22222222222222
+        },
+        {
+          "phase_id": "O10-03",
+          "runtime_phase_id": "O09-03",
+          "name": "椅面放置并释放",
+          "budget": 33.33333333333333
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "R01",
+      "name": "用扫码枪扫描箱子顶部条形码，光轴有效命中即可。",
+      "runtime_task_id": "R08",
+      "phases": [
+        {
+          "phase_id": "R01-01",
+          "runtime_phase_id": "R08-01",
+          "name": "扫码命中",
+          "budget": 100.0
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "R02",
+      "name": "抓住并提起购物篮",
+      "runtime_task_id": "R03",
+      "phases": [
+        {
+          "phase_id": "R02-01",
+          "runtime_phase_id": "R03-01",
+          "name": "抓住购物篮提手",
+          "budget": 25
+        },
+        {
+          "phase_id": "R02-02",
+          "runtime_phase_id": "R03-02",
+          "name": "整篮离开支撑面",
+          "budget": 37.5
+        },
+        {
+          "phase_id": "R02-03",
+          "runtime_phase_id": "R03-03",
+          "name": "悬空持稳",
+          "budget": 37.5
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "R03",
+      "name": "把柜台盒装商品放进旁边购物篮",
+      "runtime_task_id": "R01",
+      "phases": [
+        {
+          "phase_id": "R03-01",
+          "runtime_phase_id": "R01-01",
+          "name": "抓商品离台",
+          "budget": 28.57142857142857
+        },
+        {
+          "phase_id": "R03-02",
+          "runtime_phase_id": "R01-02",
+          "name": "移至旁边购物篮",
+          "budget": 28.57142857142857
+        },
+        {
+          "phase_id": "R03-03",
+          "runtime_phase_id": "R01-03",
+          "name": "入篮释放并稳定",
+          "budget": 42.857142857142854
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "R04",
+      "name": "把货架瓶装饮料放进旁边购物篮",
+      "runtime_task_id": "R02",
+      "phases": [
+        {
+          "phase_id": "R04-01",
+          "runtime_phase_id": "R02-01",
+          "name": "抓瓶退出货架",
+          "budget": 44.44444444444444
+        },
+        {
+          "phase_id": "R04-02",
+          "runtime_phase_id": "R02-02",
+          "name": "移至旁边购物篮",
+          "budget": 22.22222222222222
+        },
+        {
+          "phase_id": "R04-03",
+          "runtime_phase_id": "R02-03",
+          "name": "入篮释放并稳定",
+          "budget": 33.33333333333333
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "R05",
+      "name": "从靠近收银台的一排货架取盒装商品，放到收银台",
+      "runtime_task_id": "R04",
+      "phases": [
+        {
+          "phase_id": "R05-01",
+          "runtime_phase_id": "R04-01",
+          "name": "货架取出指定盒",
+          "budget": 36.36363636363637
+        },
+        {
+          "phase_id": "R05-02",
+          "runtime_phase_id": "R04-02",
+          "name": "转向搬至收银台",
+          "budget": 36.36363636363637
+        },
+        {
+          "phase_id": "R05-03",
+          "runtime_phase_id": "R04-03",
+          "name": "台面放置释放",
+          "budget": 27.27272727272727
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "R06",
+      "name": "把柜台饮料放到身后货架的预留空位",
+      "runtime_task_id": "R05",
+      "phases": [
+        {
+          "phase_id": "R06-01",
+          "runtime_phase_id": "R05-01",
+          "name": "柜台抓起饮料",
+          "budget": 9.523809523809524
+        },
+        {
+          "phase_id": "R06-02",
+          "runtime_phase_id": "R05-02",
+          "name": "转身搬至身后货架",
+          "budget": 19.047619047619047
+        },
+        {
+          "phase_id": "R06-03",
+          "runtime_phase_id": "R05-03",
+          "name": "对准预留空位",
+          "budget": 28.57142857142857
+        },
+        {
+          "phase_id": "R06-04",
+          "runtime_phase_id": "R05-04",
+          "name": "放入空位释放并稳定",
+          "budget": 42.857142857142854
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "R07",
+      "name": "弯腰提起地上购物篮，放到收银台",
+      "runtime_task_id": "R06",
+      "phases": [
+        {
+          "phase_id": "R07-01",
+          "runtime_phase_id": "R06-01",
+          "name": "低位抓提手",
+          "budget": 17.391304347826086
+        },
+        {
+          "phase_id": "R07-02",
+          "runtime_phase_id": "R06-02",
+          "name": "提篮离地",
+          "budget": 26.08695652173913
+        },
+        {
+          "phase_id": "R07-03",
+          "runtime_phase_id": "R06-03",
+          "name": "搬至收银台",
+          "budget": 17.391304347826086
+        },
+        {
+          "phase_id": "R07-04",
+          "runtime_phase_id": "R06-04",
+          "name": "抬至台面放置释放",
+          "budget": 39.130434782608695
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "R08",
+      "name": "打开带把手冰柜门，取饮料放到柜台",
+      "runtime_task_id": "R07",
+      "phases": [
+        {
+          "phase_id": "R08-01",
+          "runtime_phase_id": "R07-01",
+          "name": "抓把手打开冰柜门",
+          "budget": 23.52941176470588
+        },
+        {
+          "phase_id": "R08-02",
+          "runtime_phase_id": "R07-02",
+          "name": "抓瓶并完全退出柜体",
+          "budget": 35.294117647058826
+        },
+        {
+          "phase_id": "R08-03",
+          "runtime_phase_id": "R07-03",
+          "name": "搬到指定柜台",
+          "budget": 23.52941176470588
+        },
+        {
+          "phase_id": "R08-04",
+          "runtime_phase_id": "R07-04",
+          "name": "放置释放并稳定",
+          "budget": 17.647058823529413
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "R09",
+      "name": "弯腰取出货架最下层盒装商品，放到靠墙购物篮里",
+      "runtime_task_id": "R09",
+      "phases": [
+        {
+          "phase_id": "R09-01",
+          "runtime_phase_id": "R09-01",
+          "name": "弯腰抓取并退出底层",
+          "budget": 37.5
+        },
+        {
+          "phase_id": "R09-02",
+          "runtime_phase_id": "R09-02",
+          "name": "起身搬至靠墙篮",
+          "budget": 25
+        },
+        {
+          "phase_id": "R09-03",
+          "runtime_phase_id": "R09-03",
+          "name": "入篮释放并稳定",
+          "budget": 37.5
+        }
+      ]
+    },
+    {
+      "suite": "full40",
+      "task_id": "R10",
+      "name": "将购物车推到收银台停靠区，将车内两个盒装商品放到收银台",
+      "runtime_task_id": "R10",
+      "phases": [
+        {
+          "phase_id": "R10-01",
+          "runtime_phase_id": "R10-01",
+          "name": "接触购物车推把",
+          "budget": 14.285714285714285
+        },
+        {
+          "phase_id": "R10-02",
+          "runtime_phase_id": "R10-02",
+          "name": "将购物车推行到收银台停靠区",
+          "budget": 28.57142857142857
+        },
+        {
+          "phase_id": "R10-03",
+          "runtime_phase_id": "R10-03",
+          "name": "取出盒子A",
+          "budget": 14.285714285714285
+        },
+        {
+          "phase_id": "R10-04",
+          "runtime_phase_id": "R10-04",
+          "name": "盒子A在指定收银台实际台面释放并稳定至少1秒",
+          "budget": 14.285714285714285
+        },
+        {
+          "phase_id": "R10-05",
+          "runtime_phase_id": "R10-05",
+          "name": "取出盒子B",
+          "budget": 14.285714285714285
+        },
+        {
+          "phase_id": "R10-06",
+          "runtime_phase_id": "R10-06",
+          "name": "盒子B在指定收银台实际台面释放并稳定至少1秒",
+          "budget": 14.285714285714285
+        }
+      ]
+    },
+    {
+      "suite": "fivefinger",
+      "task_id": "S01",
+      "runtime_task_id": "ODEN",
+      "name": "关东煮串放入纸筒",
+      "scoring_version": "s01-s04-stage-only-image-20261203",
+      "phases": [
+        {
+          "id": "S01-01",
+          "d": 1,
+          "k": 2,
+          "budget": 10.0,
+          "name": "走到关东煮机操作侧并面朝关东煮机"
+        },
+        {
+          "id": "S01-02",
+          "d": 3,
+          "k": 3,
+          "budget": 45.0,
+          "name": "夹住指定竹签、脱离外部支撑并连续保持0.5秒（无高度门槛）"
+        },
+        {
+          "id": "S01-03",
+          "d": 3,
+          "k": 3,
+          "budget": 45.0,
+          "name": "三颗丸子完整在纸筒允许范围内、筒内支撑且双手松开"
+        }
+      ]
+    },
+    {
+      "suite": "fivefinger",
+      "task_id": "S02",
+      "runtime_task_id": "S02",
+      "name": "烤肠串放置",
+      "scoring_version": "s01-s04-stage-only-image-20261203",
+      "phases": [
+        {
+          "id": "S02-01",
+          "d": 1,
+          "k": 2,
+          "budget": 11.764705882352942,
+          "name": "走到烤肠机操作侧并面朝烤肠机"
+        },
+        {
+          "id": "S02-02",
+          "d": 3,
+          "k": 3,
+          "budget": 52.94117647058823,
+          "name": "夹住指定竹签、脱离外部支撑并连续保持0.5秒（无高度门槛）"
+        },
+        {
+          "id": "S02-03",
+          "d": 2,
+          "k": 3,
+          "budget": 35.294117647058826,
+          "name": "肉肠完整在锡纸盘内、盘底支撑且双手松开"
+        }
+      ]
+    },
+    {
+      "suite": "fivefinger",
+      "task_id": "S03",
+      "runtime_task_id": "S03",
+      "name": "扫帚与簸箕清扫",
+      "scoring_version": "s01-s04-stage-only-image-20261203",
+      "phases": [
+        {
+          "id": "S03-01",
+          "d": 2,
+          "k": 2,
+          "budget": 21.05263157894737,
+          "name": "双手拿起簸箕与扫帚"
+        },
+        {
+          "id": "S03-02",
+          "d": 3,
+          "k": 2,
+          "budget": 31.57894736842105,
+          "name": "携工具到白桌并面向工作区"
+        },
+        {
+          "id": "S03-03",
+          "d": 3,
+          "k": 3,
+          "budget": 47.36842105263158,
+          "name": "刷毛扫入簸箕并稳定保持0.5秒"
+        }
+      ]
+    },
+    {
+      "suite": "fivefinger",
+      "task_id": "S04",
+      "runtime_task_id": "COFFEE",
+      "name": "方糖放入咖啡杯",
+      "scoring_version": "s01-s04-stage-only-image-20261203",
+      "phases": [
+        {
+          "id": "S04-01",
+          "d": 1,
+          "k": 2,
+          "budget": 11.764705882352942,
+          "name": "到达咖啡操作区并面向糖碗与杯子"
+        },
+        {
+          "id": "S04-02",
+          "d": 3,
+          "k": 3,
+          "budget": 52.94117647058823,
+          "name": "手部有效持握方糖、脱离环境支撑并连续保持0.5秒"
+        },
+        {
+          "id": "S04-03",
+          "d": 2,
+          "k": 3,
+          "budget": 35.294117647058826,
+          "name": "方糖完整入杯、杯底支撑且双手松开"
+        }
+      ]
+    }
+  ],
+  "count": 44,
+  "phase_count": 141
+}

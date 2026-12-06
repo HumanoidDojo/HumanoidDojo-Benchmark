@@ -1,0 +1,9 @@
+{
+  "numbering_version": "user-reordered-20261128-v2",
+  "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+  "source_recipe": "recipes/realrobot_v3_maching_20261202.json",
+  "source_recipe_sha256": "82e53449482e9d7e98b2332d4972f526f2f9f155268f839ca65d646253ce22a2",
+  "status": "archived_recipe_not_portable_training",
+  "groups": {},
+  "scope": "full40 public bindings only; specialized S/dex/gripper/realrobot tasks are outside this registry"
+}

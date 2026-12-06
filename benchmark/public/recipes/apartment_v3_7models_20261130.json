@@ -1,0 +1,70 @@
+{
+  "numbering_version": "user-reordered-20261128-v2",
+  "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+  "source_recipe": "recipes/apartment_v3_7models_20261130.json",
+  "source_recipe_sha256": "53ce458871393f774052533a411736c7305e14d097f6df7c9080c2b592a51c1b",
+  "status": "archived_recipe_not_portable_training",
+  "groups": {
+    "H01_H10": {
+      "runtime_group_id": "H01_H10",
+      "runtime_task_order": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06",
+        "H07",
+        "H08",
+        "H09",
+        "H10"
+      ],
+      "public_task_order": [
+        "H01",
+        "H02",
+        "H03",
+        "H05",
+        "H06",
+        "H07",
+        "H04",
+        "H08",
+        "H10",
+        "H09"
+      ],
+      "ordering": "preserved source sequence; never reassign model numeric task_index",
+      "fps": 50,
+      "source_observed_episode_count": 477
+    },
+    "H01_H10_30Hz": {
+      "runtime_group_id": "H01_H10_30Hz",
+      "runtime_task_order": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06",
+        "H07",
+        "H08",
+        "H09",
+        "H10"
+      ],
+      "public_task_order": [
+        "H01",
+        "H02",
+        "H03",
+        "H05",
+        "H06",
+        "H07",
+        "H04",
+        "H08",
+        "H10",
+        "H09"
+      ],
+      "ordering": "preserved source sequence; never reassign model numeric task_index",
+      "fps": 30,
+      "source_observed_episode_count": 477
+    }
+  },
+  "scope": "public task labels mapped; original training parameters retained"
+}

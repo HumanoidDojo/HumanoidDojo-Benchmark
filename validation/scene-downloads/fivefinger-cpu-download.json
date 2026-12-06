@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "resource_id": "fivefinger-cpu",
+  "revision": "ba730e1c225575a87115750410f9f1b967721f04",
+  "bytes": 1115785055,
+  "sha256": "3fd645ff9d64e2f8ac4a6cf7a4ac3bc4891c61136a434e11b9cf2dd27cd273bf",
+  "operation": "download",
+  "full_payload_verified": true,
+  "extracted": false
+}

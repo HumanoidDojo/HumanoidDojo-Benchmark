@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "predictions": [
+    {
+      "frame": 100,
+      "padded_shape": [
+        1,
+        40,
+        132
+      ],
+      "action_shape": [
+        1,
+        40,
+        78
+      ],
+      "finite": true
+    },
+    {
+      "frame": 200,
+      "padded_shape": [
+        1,
+        40,
+        132
+      ],
+      "action_shape": [
+        1,
+        40,
+        78
+      ],
+      "finite": true
+    }
+  ],
+  "checkpoint_files": [
+    {
+      "path": "model-00001-of-00003.safetensors",
+      "sha256": "d08919a2485ea5a11d8e8e1d1c179a6362cade2f24ba20b7927948c5f0e5bddb"
+    },
+    {
+      "path": "model-00002-of-00003.safetensors",
+      "sha256": "6249099a50ec8e723f7b4bc2956649fba19f00dd5e3c005f3c49da6e6495cd62"
+    },
+    {
+      "path": "model-00003-of-00003.safetensors",
+      "sha256": "172d5317132d9c86fb052c06d7e49956c50eb04fa43a6c3ebdbe60ee9c662ef9"
+    }
+  ],
+  "elapsed_seconds": 49.98624777793884,
+  "closed_loop": "not_run"
+}

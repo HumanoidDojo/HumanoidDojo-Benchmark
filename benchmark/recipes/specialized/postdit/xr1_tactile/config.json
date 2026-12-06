@@ -1,0 +1,42 @@
+{
+  "source": "sources/training/psi0_xr1_bench2dex_smoke_20261204/xr1_tactile/config.json",
+  "source_sha256": "997776d6db8693901a8f3fbb535234f1b97020645401cb4cd7a13b3b82f15709",
+  "status": "archived_specialized_recipe_not_portable_training",
+  "config": {
+    "name": "xr1_tactile_50hz",
+    "model": "Open-X-Humanoid/XR-1",
+    "fps": 50,
+    "use_tactile": true,
+    "datasets": [
+      "REQUIRES_BINDING:50hz"
+    ],
+    "horizon": 30,
+    "state_dim": 72,
+    "action_dim": 104,
+    "tactile_contract": "REQUIRES_BINDING:tactile_contract.json",
+    "stats": "REQUIRES_BINDING:stats.json",
+    "output_dir": "REQUIRES_BINDING:train",
+    "steps": 2,
+    "learning_rate": 0.0001,
+    "per_gpu_batch_size": 1,
+    "world_size": 1,
+    "trainable_scope": "full_model",
+    "zero_stage": 2,
+    "seed": 292285,
+    "precision": "FP32 parameters, BF16 native AMP, TF32 enabled, FP32 gradient communication",
+    "gradient_accumulation_steps": 1,
+    "effective_batch_size": 1,
+    "data_workers": 0,
+    "prefetch_factor": 2,
+    "save_steps": 40000,
+    "warmup_steps": 2000,
+    "min_lr_ratio": 0.01,
+    "optimizer_betas": [
+      0.9,
+      0.95
+    ],
+    "optimizer_eps": 1e-08,
+    "weight_decay": 1e-10,
+    "max_grad_norm": 1.0
+  }
+}

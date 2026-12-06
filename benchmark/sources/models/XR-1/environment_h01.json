@@ -1,0 +1,18 @@
+{
+  "python": "/gaozt-test1/guoerxin/guobench/models/XR-1/.venv/bin/python",
+  "versions": {
+    "torch": "2.9.0+cu128",
+    "torchvision": "0.24.0+cu128",
+    "torchcodec": "0.8.0",
+    "transformers": "4.49.0",
+    "tokenizers": "0.21.4",
+    "accelerate": "1.13.0",
+    "deepspeed": "0.17.6",
+    "draccus": "0.10.0",
+    "datasets": "3.5.0",
+    "pyarrow": "23.0.1",
+    "safetensors": "0.7.0"
+  },
+  "shared_packages": "/gaozt-test1/guoerxin/guobench/Isaac-GR00T/.venv_shared_backup/lib/python3.12/site-packages",
+  "xr1_private_site_packages": "/gaozt-test1/guoerxin/guobench/models/XR-1/.venv/lib/python3.12/site-packages"
+}

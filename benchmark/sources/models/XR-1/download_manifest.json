@@ -1,0 +1,160 @@
+{
+  "source": "https://modelscope.cn",
+  "proxy": false,
+  "models": [
+    {
+      "repo_id": "X-Humanoid/XR-1-Stage1-UVMC",
+      "url": "https://modelscope.cn/models/X-Humanoid/XR-1-Stage1-UVMC",
+      "files": [
+        {
+          "CommitMessage": "Upload to X-Humanoid/XR-1-Stage1-UVMC on ModelScope hub (batch 1/1)",
+          "CommittedDate": 1766543748,
+          "CommitterName": "bambooCV",
+          "InCheck": false,
+          "IsLFS": false,
+          "Mode": "33188",
+          "Name": ".gitattributes",
+          "Path": ".gitattributes",
+          "Revision": "84016157a5a00550f4a5e5841a53b5842020d816",
+          "Sha256": "443fb2103bfe0e71ff8121f1ab97b139a48be4122ea048c0ca36030f95fcf82d",
+          "Size": 2082,
+          "Type": "blob"
+        },
+        {
+          "CommitMessage": "Update README.md",
+          "CommittedDate": 1769955278,
+          "CommitterName": "jydong01",
+          "InCheck": false,
+          "IsLFS": false,
+          "Mode": "33188",
+          "Name": "README.md",
+          "Path": "README.md",
+          "Revision": "15a128518926e6d85a54baafb88e04d6b21b7a4e",
+          "Sha256": "29c691f3749784bd10fe60db370ad974f15a13844d9c693b2f124251c6300c13",
+          "Size": 2452,
+          "Type": "blob"
+        },
+        {
+          "CommitMessage": "Upload to X-Humanoid/XR-1-Stage1-UVMC on ModelScope hub (batch 1/1)",
+          "CommittedDate": 1766543748,
+          "CommitterName": "bambooCV",
+          "InCheck": false,
+          "IsLFS": false,
+          "Mode": "33188",
+          "Name": "config.json",
+          "Path": "config.json",
+          "Revision": "84016157a5a00550f4a5e5841a53b5842020d816",
+          "Sha256": "b4a24b4a736a025412d98b12c6aecd2645a4f7ddfec2ec89655184e117ae7b40",
+          "Size": 3596,
+          "Type": "blob"
+        },
+        {
+          "CommitMessage": "Upload to X-Humanoid/XR-1-Stage1-UVMC on ModelScope hub (batch 1/1)",
+          "CommittedDate": 1766543748,
+          "CommitterName": "bambooCV",
+          "InCheck": false,
+          "IsLFS": true,
+          "Mode": "33188",
+          "Name": "model.safetensors",
+          "Path": "model.safetensors",
+          "Revision": "84016157a5a00550f4a5e5841a53b5842020d816",
+          "Sha256": "ea8a9876f8be180a5dc1ff182bbc32ef4135d4bf918aa482653906b1ed58f6d6",
+          "Size": 4087568128,
+          "Type": "blob"
+        },
+        {
+          "CommitMessage": "Upload to X-Humanoid/XR-1-Stage1-UVMC on ModelScope hub (batch 1/1)",
+          "CommittedDate": 1766543748,
+          "CommitterName": "bambooCV",
+          "InCheck": false,
+          "IsLFS": false,
+          "Mode": "33188",
+          "Name": "train_config.json",
+          "Path": "train_config.json",
+          "Revision": "84016157a5a00550f4a5e5841a53b5842020d816",
+          "Sha256": "e5fe87613c0ef2dd4a0fdccfd47c74a4f30e1f8d329f15710253bdf093a19fef",
+          "Size": 7632,
+          "Type": "blob"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "repo_id": "X-Humanoid/XR-1-Stage2",
+      "url": "https://modelscope.cn/models/X-Humanoid/XR-1-Stage2",
+      "files": [
+        {
+          "CommitMessage": "Upload to X-Humanoid/XR-1-Stage2 on ModelScope hub (batch 1/1)",
+          "CommittedDate": 1766544294,
+          "CommitterName": "bambooCV",
+          "InCheck": false,
+          "IsLFS": false,
+          "Mode": "33188",
+          "Name": ".gitattributes",
+          "Path": ".gitattributes",
+          "Revision": "59bdcb709820fe0ae0b5538391a9327a710fea5c",
+          "Sha256": "443fb2103bfe0e71ff8121f1ab97b139a48be4122ea048c0ca36030f95fcf82d",
+          "Size": 2082,
+          "Type": "blob"
+        },
+        {
+          "CommitMessage": "Update README.md",
+          "CommittedDate": 1769955441,
+          "CommitterName": "jydong01",
+          "InCheck": false,
+          "IsLFS": false,
+          "Mode": "33188",
+          "Name": "README.md",
+          "Path": "README.md",
+          "Revision": "7ba0049bb3ef2ab6564eeef25da9ac7154685687",
+          "Sha256": "99011b9eed639dda19ca878602e395fc124608b2d3b591e795d612fc2577d1b1",
+          "Size": 2646,
+          "Type": "blob"
+        },
+        {
+          "CommitMessage": "Upload to X-Humanoid/XR-1-Stage2 on ModelScope hub (batch 1/1)",
+          "CommittedDate": 1766544294,
+          "CommitterName": "bambooCV",
+          "InCheck": false,
+          "IsLFS": false,
+          "Mode": "33188",
+          "Name": "config.json",
+          "Path": "config.json",
+          "Revision": "59bdcb709820fe0ae0b5538391a9327a710fea5c",
+          "Sha256": "115ebe7505cf80c1a1a31687a5bad49ced2683756574dbaaad4e7fa3ec3097b0",
+          "Size": 4290,
+          "Type": "blob"
+        },
+        {
+          "CommitMessage": "Upload to X-Humanoid/XR-1-Stage2 on ModelScope hub (batch 1/1)",
+          "CommittedDate": 1766544294,
+          "CommitterName": "bambooCV",
+          "InCheck": false,
+          "IsLFS": true,
+          "Mode": "33188",
+          "Name": "model.safetensors",
+          "Path": "model.safetensors",
+          "Revision": "59bdcb709820fe0ae0b5538391a9327a710fea5c",
+          "Sha256": "9ad846e3601d2449bfd9038e88a779c3b9e72947f69e956e761c74f58a3c95ce",
+          "Size": 16423335872,
+          "Type": "blob"
+        },
+        {
+          "CommitMessage": "Upload to X-Humanoid/XR-1-Stage2 on ModelScope hub (batch 1/1)",
+          "CommittedDate": 1766544294,
+          "CommitterName": "bambooCV",
+          "InCheck": false,
+          "IsLFS": false,
+          "Mode": "33188",
+          "Name": "train_config.json",
+          "Path": "train_config.json",
+          "Revision": "59bdcb709820fe0ae0b5538391a9327a710fea5c",
+          "Sha256": "60ee8060312875d2b0e11ebf5b809aae6808ed58f85a0a591ed511478160a002",
+          "Size": 8225,
+          "Type": "blob"
+        }
+      ],
+      "verified": true
+    }
+  ]
+}

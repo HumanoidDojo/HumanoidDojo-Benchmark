@@ -1,0 +1,24 @@
+未发送；请填写团队与联系人。收件入口：info@sharetextures.com（官网许可/服务条款页）。
+Subject: Limestone 1 license clarification for redistribution in a robotics benchmark
+
+Dear ShareTextures team,
+
+We are [team / institution], preparing the HumanoidDojo robotics benchmark:
+https://github.com/GuoErXing/HumanoidDojo
+
+Our scene records identify this texture as the source of a limestone surface:
+https://www.sharetextures.com/textures/floor/limestone_1
+Our original download date/archive is not yet established. The project texture is limestone_tile.png, SHA256 8c6518a52956825b5a9de5d79a5a2ba033f268516b0302b0e043a35a90ddd45a. A rendering copy has SHA256 21707c550fc1cdb5b31ddc9e2550b0c7965e5486aadf88b3a0a2bd8e80a0732e; PNG image data is unchanged, with EXIF differences. We can supply a preview or the files if helpful.
+
+We found a January 2024 snapshot of your license page referring to standard CC0, a January 2025 snapshot with additional redistribution terms, and a February 2022 page for Limestone 1. Your current license page asks for written permission for redistribution, while section 1 of the Terms of Service refers to CC0 1.0 and allows distribution, with subsequent restrictions on accessing your platform.
+
+Could you clarify:
+1. Was this version of Limestone 1 released under standard CC0 1.0, and can you identify an original file/archive/hash to bind that statement to our asset?
+2. May we include the texture and modified/baked derivatives in downloadable simulation scene packages hosted on our own Hugging Face repository, without hotlinking to your asset servers or integrating your download API?
+3. May downstream users copy, modify and redistribute those assets for research and commercial robotics development, and distribute generated training images, videos and paper illustrations?
+4. If separate written permission is required, could you grant it for the above scope and specify attribution, duration, territory and any restrictions?
+
+We will credit ShareTextures and link to the asset landing page. We are not requesting permission to scrape the platform or embed its download service.
+
+Thank you,
+[name / institution / email]

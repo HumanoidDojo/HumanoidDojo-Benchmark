@@ -1,0 +1,120 @@
+{
+  "models": [
+    {
+      "model": "FastWAM",
+      "methods": "archived",
+      "current_subset_runtime": "passed",
+      "historical_diagnostic": "Current one-update train/save/reload and two predictions passed",
+      "guide": "policies/FastWAM/README.md",
+      "cpu_conversion_available": false,
+      "scope": "minimal training/save/reload/inference; not formal benchmark results",
+      "optimizer_updates": 1,
+      "predictions": 2,
+      "evidence": [
+        "validation/runtime/fastwam-train-v3/training.json",
+        "validation/runtime/fastwam-reload/reload.json"
+      ]
+    },
+    {
+      "model": "GR00T",
+      "methods": "archived",
+      "current_subset_runtime": "passed",
+      "historical_diagnostic": "Current one-update train/save/reload and two predictions passed",
+      "guide": "policies/GR00T/README.md",
+      "cpu_conversion_available": false,
+      "scope": "minimal training/save/reload/inference; not formal benchmark results",
+      "optimizer_updates": 1,
+      "predictions": 2,
+      "evidence": [
+        "validation/runtime/groot-train-v4/training.json",
+        "validation/runtime/groot-reload-v2/reload.json"
+      ]
+    },
+    {
+      "model": "OpenWAM",
+      "methods": "archived",
+      "current_subset_runtime": "skipped_by_owner",
+      "historical_diagnostic": "not runtime accepted",
+      "guide": "policies/OpenWAM/README.md",
+      "cpu_conversion_available": false,
+      "scope": "methods archived; runtime not accepted"
+    },
+    {
+      "model": "Psi0",
+      "methods": "archived",
+      "current_subset_runtime": "passed",
+      "historical_diagnostic": "H01 50-step train/reload; Psi0 also diagnostic closed-loop (timeout, 0/100)",
+      "guide": "policies/Psi0/README.md",
+      "cpu_conversion_available": true,
+      "source_preparation": "verified_public_subset",
+      "source_commit": "4f3720d45e102b36d7c3e9465ab8062274170518",
+      "source_profile": "portable/psi0/source-reconstruction/source-manifest.json",
+      "training_dependency_build": "verified_derived_three_wheels",
+      "complete_gpu_environment": "derived overlay runtime inference accepted; 135 image packages reused",
+      "scope": "minimal training/save/reload/inference; not formal benchmark results",
+      "predictions": 3,
+      "training_evidence": "prior accepted 50-step diagnostic",
+      "evidence": [
+        "validation/runtime/psi0-prior-training.json",
+        "validation/runtime/psi0-xr1-summary.json"
+      ]
+    },
+    {
+      "model": "StarVLA",
+      "methods": "archived",
+      "current_subset_runtime": "skipped_by_owner",
+      "historical_diagnostic": "not runtime accepted",
+      "guide": "policies/StarVLA/README.md",
+      "cpu_conversion_available": false,
+      "scope": "methods archived; runtime not accepted"
+    },
+    {
+      "model": "XR1",
+      "methods": "archived",
+      "current_subset_runtime": "passed",
+      "historical_diagnostic": "Prior H01 50-step train/reload; current three-prediction check; no new closed-loop claim",
+      "guide": "policies/XR1/README.md",
+      "cpu_conversion_available": false,
+      "scope": "minimal training/save/reload/inference; not formal benchmark results",
+      "predictions": 3,
+      "training_evidence": "prior accepted 50-step diagnostic",
+      "evidence": [
+        "validation/runtime/xr1-prior-training.json",
+        "validation/runtime/xr1-prior-reload.json",
+        "validation/runtime/psi0-xr1-summary.json"
+      ]
+    },
+    {
+      "model": "XiaomiXR1",
+      "methods": "archived",
+      "current_subset_runtime": "passed",
+      "historical_diagnostic": "Current one-update train/save/reload and two predictions passed",
+      "guide": "policies/XiaomiXR1/README.md",
+      "cpu_conversion_available": false,
+      "scope": "minimal training/save/reload/inference; not formal benchmark results",
+      "optimizer_updates": 1,
+      "predictions": 2,
+      "evidence": [
+        "validation/runtime/xiaomi-train-v4/training.json",
+        "validation/runtime/xiaomi-reload/reload.json"
+      ]
+    },
+    {
+      "model": "pi05",
+      "methods": "archived",
+      "current_subset_runtime": "passed",
+      "historical_diagnostic": "Current one-update train/save/reload and two predictions passed",
+      "guide": "policies/pi05/README.md",
+      "cpu_conversion_available": false,
+      "scope": "minimal training/save/reload/inference; not formal benchmark results",
+      "optimizer_updates": 1,
+      "predictions": 2,
+      "evidence": [
+        "validation/runtime/pi05-train/training.json",
+        "validation/runtime/pi05-reload/reload.json"
+      ]
+    }
+  ],
+  "historical_gpu_validation_not_rerun": false,
+  "full_fresh_environment_install_all_models": false
+}

@@ -1,0 +1,48 @@
+{
+  "steps": 40000,
+  "groups": {
+    "gripper_tactile": {
+      "tasks": [
+        "I01",
+        "H04",
+        "O02",
+        "R05"
+      ],
+      "episodes": 196,
+      "source_fps_by_model": {
+        "Psi0": 30,
+        "XR1": 50
+      },
+      "display_label": "夹爪·有触觉"
+    },
+    "gripper_no_tactile": {
+      "tasks": [
+        "I01",
+        "H04",
+        "O02",
+        "R05"
+      ],
+      "episodes": 196,
+      "source_fps_by_model": {
+        "Psi0": 30,
+        "XR1": 50
+      },
+      "display_label": "夹爪·无触觉"
+    }
+  },
+  "models": {
+    "Psi0": {
+      "global_batch": 128,
+      "source_fps": 30
+    },
+    "XR1": {
+      "global_batch": 128,
+      "source_fps": 50
+    }
+  },
+  "id": "gripper_fourmodel_smoke_20261202",
+  "source": "sources/training/gripper_fourmodel_smoke_20261202/plan.json",
+  "source_sha256": "2b0610957661b071e82e4fe2c7281e0580ce821c0e73f4a1cba34ffec2c5cdc0",
+  "status": "archived_recipe_not_portable_training",
+  "dataset": "Dataset.v3/dex/gripper"
+}

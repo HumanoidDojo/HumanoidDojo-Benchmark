@@ -1,0 +1,70 @@
+{
+  "numbering_version": "user-reordered-20261128-v2",
+  "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+  "source_recipe": "recipes/retail_v3_6models_20261202.json",
+  "source_recipe_sha256": "d3ec127d012e58be0b91374f4c8d0c4efded66656f54c6c1265ae21f8cfe454f",
+  "status": "archived_recipe_not_portable_training",
+  "groups": {
+    "R01_R10": {
+      "runtime_group_id": "R01_R10",
+      "runtime_task_order": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10"
+      ],
+      "public_task_order": [
+        "R03",
+        "R04",
+        "R02",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R01",
+        "R09",
+        "R10"
+      ],
+      "ordering": "preserved source sequence; never reassign model numeric task_index",
+      "fps": 50,
+      "source_observed_episode_count": 470
+    },
+    "R01_R10_30Hz": {
+      "runtime_group_id": "R01_R10_30Hz",
+      "runtime_task_order": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10"
+      ],
+      "public_task_order": [
+        "R03",
+        "R04",
+        "R02",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R01",
+        "R09",
+        "R10"
+      ],
+      "ordering": "preserved source sequence; never reassign model numeric task_index",
+      "fps": 30,
+      "source_observed_episode_count": 470
+    }
+  },
+  "scope": "public task labels mapped; original training parameters retained"
+}

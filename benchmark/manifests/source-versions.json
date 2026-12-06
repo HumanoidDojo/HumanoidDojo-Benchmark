@@ -1,0 +1,130 @@
+[
+  {
+    "model": "FastWAM",
+    "files": 82,
+    "snapshot_sha256": "f9da0c5a917d3a5c8e83b8da86c2f2ec005ce3ced86787ac3f2d871947321dc2",
+    "digest_scheme": "sha256(json(sorted path/sha256 records),sort_keys=True,separators comma colon)",
+    "git_evidence": [],
+    "upstream_commit_status": "see_git_evidence_else_unknown",
+    "snapshot_scope": "original archived source snapshot; public export modifications/exclusions recorded in manifests/public-export.json",
+    "declared_upstream_base": {
+      "commit": "45d8e1458921d83f8ad6cf9ce993d371208dabd0",
+      "url": "https://github.com/yuantianyuan01/FastWAM",
+      "evidence": "sources/models/FastWAM/README.md",
+      "note": "modified fork; not identical to upstream commit"
+    }
+  },
+  {
+    "model": "GR00T-N1.7-3B",
+    "files": 28,
+    "snapshot_sha256": "0a91d688e43065cecee389eba705b6a01aced7fedefa53ce416c264bd7555907",
+    "digest_scheme": "sha256(json(sorted path/sha256 records),sort_keys=True,separators comma colon)",
+    "git_evidence": [],
+    "upstream_commit_status": "see_git_evidence_else_unknown",
+    "snapshot_scope": "original archived source snapshot; public export modifications/exclusions recorded in manifests/public-export.json"
+  },
+  {
+    "model": "Isaac-GR00T",
+    "files": 287,
+    "snapshot_sha256": "6e85e33bbf02d1b804964552ce1cfdc27c0dea288181ff58c7e32325edb980af",
+    "digest_scheme": "sha256(json(sorted path/sha256 records),sort_keys=True,separators comma colon)",
+    "git_evidence": [
+      {
+        "path": "private-provenance:sha256:3cd8df744a431766bfafbc03e14b9db1ea208dc2d9341d0bcf1ace709181b13c",
+        "head": "c56f54128d92f743889b7e4cecfc1ceafd88739e",
+        "origin": "https://github.com/NVIDIA/Isaac-GR00T.git",
+        "status": "M demo_data/cube_to_bowl_5/data/chunk-000/episode_000000.parquet\n M demo_data/cube_to_bowl_5/data/chunk-000/episode_000001.parquet\n M demo_data/cube_to_bowl_5/data/chunk-000/episode_000002.parquet\n M demo_data/cube_to_bowl_5/data/chunk-000/episode_000003.parquet\n M demo_data/cube_to_bowl_5/data/chunk-000/episode_000004.parquet\n M demo_data/cube_to_bowl_5/videos/chunk-000/observation.images.front/episode_000000.mp4\n M demo_data/cube_to_bowl_5/videos/chunk-000/observation.images.front/episode_000001.mp4\n M demo_data/cube_to_bowl_5/videos/chunk-000/observation.images.front/episode_000002.mp4\n M demo_data/cube_to_bowl_5/videos/chunk-000/observation.images.front/episode_000003.mp4\n M demo_data/cube_to_bowl_5/videos/chunk-000/observation.images.front/episode_000004.mp4\n M demo_data/cube_to_bowl_5/videos/chunk-000/observation.images.wrist/episode_000000.mp4\n M demo_data/cube_to_bowl_5/videos/chunk-000/observation.images.wrist/episode_000001.mp4\n M demo_data/cube_to_bowl_5/videos/chunk-000/observation.images.wrist/episode_000002.mp4\n M demo_data/cube_to_bowl_5/videos/chunk-000/observation.images.wrist/episode_000003.mp4\n M demo_data/cube_to_bowl_5/videos/chunk-000/observation.images.wrist/episode_000004.mp4\n M demo_data/cube_to_bowl_5_with_mask/data/chunk-000/episode_000000.parquet\n M demo_data/cube_to_bowl_5_with_mask/videos/chunk-000/observation.images.front/episode_000000.mp4\n M demo_data/cube_to_bowl_5_with_mask/videos/chunk-000/observation.images.wrist/episode_000000.mp4\n M demo_data/droid_sample/data/chunk-000/episode_000000.parquet\n M demo_data/droid_sample/data/chunk-000/episode_000001.parquet\n M demo_data/droid_sample/data/chunk-000/episode_000002.parquet\n M demo_data/droid_sample/videos/chunk-000/observation.images.exterior_1_left/episode_000000.mp4\n M demo_data/droid_sample/videos/chunk-000/observation.images.exterior_1_left/episode_000001.mp4\n M demo_data/droid_sample/videos/chunk-000/observation.images.exterior_1_left/episode_000002.mp4\n M demo_data/droid_sample/videos/chunk-000/observation.images.wrist_left/episode_000000.mp4\n M demo_data/droid_sample/videos/chunk-000/observation.images.wrist_left/episode_000001.mp4\n M demo_data/droid_sample/videos/chunk-000/observation.images.wrist_left/episode_000002.mp4\n M demo_data/libero_demo/data/chunk-000/episode_000000.parquet\n M demo_data/libero_demo/data/chunk-000/episode_000001.parquet\n M demo_data/libero_demo/data/chunk-000/episode_000002.parquet\n M demo_data/libero_demo/data/chunk-000/episode_000003.parquet\n M demo_data/libero_demo/data/chunk-000/episode_000004.parquet\n M demo_data/libero_demo/videos/chunk-000/observation.images.image/episode_000000.mp4\n M demo_data/libero_demo/videos/chunk-000/observation.images.image/episode_000001.mp4\n M demo_data/libero_demo/videos/chunk-000/observation.images.image/episode_000002.mp4\n M demo_data/libero_demo/videos/chunk-000/observation.images.image/episode_000003.mp4\n M demo_data/libero_demo/videos/chunk-000/observation.images.image/episode_000004.mp4\n M demo_data/libero_demo/videos/chunk-000/observation.images.wrist_image/episode_000000.mp4\n M demo_data/libero_demo/videos/chunk-000/observation.images.wrist_image/episode_000001.mp4\n M demo_data/libero_demo/videos/chunk-000/observation.images.wrist_image/episode_000002.mp4\n M demo_data/libero_demo/videos/chunk-000/observation.images.wrist_image/episode_000003.mp4\n M demo_data/libero_demo/videos/chunk-000/observation.images.wrist_image/episode_000004.mp4\n M demo_data/simplerenv_bridge_sample/data/chunk-000/episode_000000.parquet\n M demo_data/simplerenv_bridge_sample/data/chunk-000/episode_000001.parquet\n M demo_data/simplerenv_bridge_sample/data/chunk-000/episode_000002.parquet\n M demo_data/simplerenv_bridge_sample/videos/chunk-000/observation.images.image_0/episode_000000.mp4\n M demo_data/simplerenv_bridge_sample/videos/chunk-000/observation.images.image_0/episode_000001.mp4\n M demo_data/simplerenv_bridge_sample/videos/chunk-000/observation.images.image_0/episode_000002.mp4\n M demo_data/simplerenv_fractal_sample/data/chunk-000/episode_000000.parquet\n M demo_data/simplerenv_fractal_sample/data/chunk-000/episode_000001.parquet\n M demo_data/simplerenv_fractal_sample/data/chunk-000/episode_000002.parquet\n M demo_data/simplerenv_fractal_sample/videos/chunk-000/observation.images.image/episode_000000.mp4\n M demo_data/simplerenv_fractal_sample/videos/chunk-000/observation.images.image/episode_000001.mp4\n M demo_data/simplerenv_fractal_sample/videos/chunk-000/observation.images.image/episode_000002.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/mixed_pickup_apple_01_retry_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/mixed_pickup_apple_02_adjust_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/mixed_pickup_flashlight_01_smooth_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/mixed_pickup_flashlight_02_pickup_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/mixed_pickup_fruit_01_pickup_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/mixed_pickup_fruit_02_regrasp_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/mixed_pickup_lamp_01_pickup_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/mixed_pickup_lamp_02_base_grasp_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/mixed_pickup_scoop_01_pickup_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/mixed_pickup_scoop_02_noisy_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/mixed_pickup_shoe_01_many_attempts_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/mixed_pickup_shoe_02_regrasp_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/mixed_pickup_sock_01_top_grasp_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/mixed_pickup_sock_02_regrasp_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/mixed_pickup_towel_01_pickup_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/mixed_pickup_towel_02_regrasp_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/soda_can_table_trash_01_smooth_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/soda_can_table_trash_02_second_grasp_step_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/soda_can_table_trash_03_clean_success.mp4\n M examples/RoboLab/media/robolab/videos/robolab_butter_above_raisin_success.mp4\n M examples/RoboLab/media/robolab/videos/robolab_mustard_above_raisin_success.mp4\n M examples/RoboLab/media/robolab/videos/robolab_plastic_bottles_square_pail_success.mp4\n M examples/RoboLab/media/robolab/videos/robolab_put_bowl_on_shelf_success.mp4\n M examples/RoboLab/media/robolab/videos/robolab_red_dishes_bin_success.mp4\n M examples/RoboLab/media/robolab/videos/robolab_rubiks_cube_and_banana_success.mp4\n M examples/RoboLab/media/robolab/videos/robolab_rubiks_cube_success.mp4\n M examples/RoboLab/media/robolab/videos/robolab_rubiks_cube_then_banana_success.mp4\n M examples/RoboLab/media/robolab/videos/robolab_sauce_bottle_crate_success.mp4\n M examples/RoboLab/media/robolab/videos/robolab_take_measuring_spoon_out_success.mp4\n M examples/RoboLab/media/robolab/videos/robolab_unstack_rubiks_cube_success.mp4\n M gr00t/data/state_action/state_action_processor.py\n M gr00t/data/utils.py\n M gr00t/model/gr00t_n1d7/gr00t_n1d7.py\n M gr00t/model/gr00t_n1d7/processing_gr00t_n1d7.py\n M gr00t/policy/gr00t_policy.py\n M media/agibot_g1.gif\n M media/banner.gif\n M media/unitree_g1.gif\n M media/yam.gif\n M scripts/deployment/dgpu/wheels/torchcodec-0.8.0-cp312-cp312-linux_aarch64.whl\n M scripts/deployment/jetson/wheels/flash_attn-2.8.3-cp312-cp312-linux_aarch64.whl\n M scripts/deployment/spark/wheels/flash_attn-2.8.3-cp312-cp312-linux_aarch64.whl\n M scripts/deployment/spark/wheels/torchcodec-0.10.0a0-cp312-cp312-linux_aarch64.whl\n M tests/gr00t/data/state_action/test_state_action_processor.py\n M tests/gr00t/model/test_action_head.py"
+      }
+    ],
+    "upstream_commit_status": "see_git_evidence_else_unknown",
+    "snapshot_scope": "original archived source snapshot; public export modifications/exclusions recorded in manifests/public-export.json"
+  },
+  {
+    "model": "OpenWAM",
+    "files": 1723,
+    "snapshot_sha256": "a70e1175625fda7bbc683cfe6a5e8a6160f2700f38ecb381111426fc51b4f11b",
+    "digest_scheme": "sha256(json(sorted path/sha256 records),sort_keys=True,separators comma colon)",
+    "git_evidence": [
+      {
+        "path": "private-provenance:sha256:6a50e80fda3a619a4426a96fa29ef467a8f19c51425d75de31f5f4b8d60ece82",
+        "head": "090c4d41668fcb238d77d3d5a2da9183088b119c",
+        "origin": "/tmp/tmp.adivNWD1fw/base",
+        "status": ""
+      }
+    ],
+    "upstream_commit_status": "see_git_evidence_else_unknown",
+    "snapshot_scope": "original archived source snapshot; public export modifications/exclusions recorded in manifests/public-export.json",
+    "declared_upstream_base": {
+      "commit": "090c4d41668fcb238d77d3d5a2da9183088b119c",
+      "url": "https://github.com/OpenWAM-Official/OpenWAM",
+      "evidence": "sources/models/OpenWAM/README.md",
+      "note": "README-declared vendor base; snapshot digest identifies exported bytes"
+    }
+  },
+  {
+    "model": "Psi0",
+    "files": 1060,
+    "snapshot_sha256": "c95996e2f0cc35f24d0a633dacf7b0ce492a13973c0c8998afa14280c0aaf8db",
+    "digest_scheme": "sha256(json(sorted path/sha256 records),sort_keys=True,separators comma colon)",
+    "git_evidence": [],
+    "upstream_commit_status": "see_git_evidence_else_unknown",
+    "snapshot_scope": "original archived source snapshot; public export modifications/exclusions recorded in manifests/public-export.json"
+  },
+  {
+    "model": "XR-1",
+    "files": 140,
+    "snapshot_sha256": "74049539a7f852fd668f4a89cfe29107c2f54e3de5bbf7bce82cda4d378df4a9",
+    "digest_scheme": "sha256(json(sorted path/sha256 records),sort_keys=True,separators comma colon)",
+    "git_evidence": [],
+    "upstream_commit_status": "see_git_evidence_else_unknown",
+    "snapshot_scope": "original archived source snapshot; public export modifications/exclusions recorded in manifests/public-export.json",
+    "additional_version_evidence": "sources/models/XR-1/source_provenance.json"
+  },
+  {
+    "model": "Xiaomi-Robotics-1",
+    "files": 44,
+    "snapshot_sha256": "e4443887e27c519de0ee750c4f07acfabde8b8a843963ae59e883cffec4b4dcc",
+    "digest_scheme": "sha256(json(sorted path/sha256 records),sort_keys=True,separators comma colon)",
+    "git_evidence": [
+      {
+        "path": "private-provenance:sha256:512c03fae1afa81e605915becc625381edb34e7da477ef8c6cc6e46b9b12d7c0",
+        "head": null,
+        "origin": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-1.git",
+        "status": ""
+      }
+    ],
+    "upstream_commit_status": "see_git_evidence_else_unknown",
+    "snapshot_scope": "original archived source snapshot; public export modifications/exclusions recorded in manifests/public-export.json"
+  },
+  {
+    "model": "pi05",
+    "files": 288,
+    "snapshot_sha256": "b3314f4b50b9dacd3eb749d860ba3e866e72484e9daa28a7ba06a130fd5198fe",
+    "digest_scheme": "sha256(json(sorted path/sha256 records),sort_keys=True,separators comma colon)",
+    "git_evidence": [
+      {
+        "path": "private-provenance:sha256:f6b608a3d4c2de904b167e1f37f641762f881128e076feed60bc92383d05b3da",
+        "head": "0cf864870cf29f4738d3ade893e6fd13fbd7cdb5",
+        "origin": null,
+        "status": ""
+      },
+      {
+        "path": "private-provenance:sha256:0e93c8f3f328c802b52f19cea9ad309e0ace1d47728673ec852fbd24ec55e1d1",
+        "head": "a8f841ef8aa1a7fc04156cf49f68977fd3750d51",
+        "origin": "https://github.com/LocoManiLab/openpi.git",
+        "status": "M scripts/train.py\n M src/openpi/training/config.py"
+      }
+    ],
+    "upstream_commit_status": "see_git_evidence_else_unknown",
+    "snapshot_scope": "original archived source snapshot; public export modifications/exclusions recorded in manifests/public-export.json"
+  },
+  {
+    "model": "starvla",
+    "files": 228,
+    "snapshot_sha256": "95d5f68600d687249910183d214b1ae553c84e8361d1dcc7d2704bbe39436025",
+    "digest_scheme": "sha256(json(sorted path/sha256 records),sort_keys=True,separators comma colon)",
+    "git_evidence": [],
+    "upstream_commit_status": "see_git_evidence_else_unknown",
+    "snapshot_scope": "original archived source snapshot; public export modifications/exclusions recorded in manifests/public-export.json"
+  }
+]

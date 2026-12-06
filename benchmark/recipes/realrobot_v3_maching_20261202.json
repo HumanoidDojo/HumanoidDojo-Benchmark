@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "steps": 40000,
+  "seed": 292285,
+  "gpus_per_experiment": 8,
+  "groups": {
+    "real_robot": {
+      "tasks": [
+        "drawer_pick_toy",
+        "kneel_pick_toy_to_basket",
+        "place_cushion_on_chair",
+        "throw_trash_long_dis"
+      ],
+      "episodes": 160,
+      "frames": 158911,
+      "display_label": "真机四任务 · 30 Hz",
+      "fps": 30
+    }
+  },
+  "models": {
+    "GR00T": {
+      "global_batch": 128,
+      "per_gpu_batch": 16,
+      "data_workers": 4,
+      "batch_policy": "fixed_128",
+      "data_worker_scope": "per_gpu",
+      "trainable_scope": "full_model",
+      "entry_script": "train_gr00t.sh",
+      "backend": "torch_deepspeed_zero2",
+      "action_horizon": 40,
+      "state_dim": 132,
+      "action_dim": 132,
+      "raw_state_dim": 46,
+      "raw_action_dim": 78,
+      "learning_rate": 0.0001,
+      "data_kind": "gr00t",
+      "pretrained": "REQUIRES_BINDING:GR00T-N1.7-3B",
+      "final_weight": "final_model",
+      "micro_batch_per_gpu": 4,
+      "gradient_accumulation_steps": 4,
+      "source_fps": 30,
+      "training_group": "real_robot",
+      "startup_validation_steps": 0
+    },
+    "Psi0": {
+      "entry_script": "train_psi0.sh",
+      "backend": "torch_ddp",
+      "global_batch": 128,
+      "per_gpu_batch": 16,
+      "action_horizon": 30,
+      "state_dim": 45,
+      "action_dim": 80,
+      "learning_rate": 0.0001,
+      "trainable_scope": "action_header",
+      "data_kind": "psi0",
+      "pretrained": "REQUIRES_BINDING:postpre.sonic1.0.unifolm.2609092156.40k",
+      "final_weight": "checkpoints/ckpt_40000/model.safetensors",
+      "data_workers": 4,
+      "batch_policy": "fixed_128",
+      "data_worker_scope": "per_gpu",
+      "startup_validation_steps": 0,
+      "source_fps": 30,
+      "training_group": "real_robot",
+      "defaults_file": "psi0_defaults.json"
+    }
+  },
+  "id": "realrobot_v3_maching_20261202",
+  "source": "sources/training/realrobot_v3_maching_20261202/plan.json",
+  "source_sha256": "5e273d81b719682f3cb36be4e4d8c2c39dac0c9e7f50b28e5989f54fa12b9929",
+  "status": "archived_recipe_not_portable_training",
+  "dataset": "Dataset.v3/maching"
+}

@@ -1,0 +1,105 @@
+{
+  "source": "archived upstream source_provenance.json exact hashes; omitted code directory restored separately",
+  "files": [
+    {
+      "path": "lerobot/common/datasets/Humanoid_lerobot_dataset.py",
+      "sha256": "00fe97ce2b9e0900a84c55215753bfaca71daef64b6ad040ea84b735f6427cf6",
+      "bytes": 40465
+    },
+    {
+      "path": "lerobot/common/datasets/backward_compatibility.py",
+      "sha256": "cfe568207eed7c2eb656de952aeee8362bebec4334f61ccc32b0bcb5b657e01d",
+      "bytes": 3021
+    },
+    {
+      "path": "lerobot/common/datasets/card_template.md",
+      "sha256": "0a60fe690d5c06d817fe6b968f71f7d50e3f5411d6e95372403347249d2e9072",
+      "bytes": 780
+    },
+    {
+      "path": "lerobot/common/datasets/compute_stats.py",
+      "sha256": "cac4bcb3979fa4dadf38a15daaf5cfecb1cc76b2c8ed3862730b389a24d86388",
+      "bytes": 9246
+    },
+    {
+      "path": "lerobot/common/datasets/ego4d_dataset.py",
+      "sha256": "5992a68cdd044f622deffa3eb154b5f98579489f0fd9d21b3f69e1de363f74a2",
+      "bytes": 6573
+    },
+    {
+      "path": "lerobot/common/datasets/factory.py",
+      "sha256": "2fef761e7a66282fdcb2a4e78324a41ca7c3c1eebe7e7d4c99f02780af1dd907",
+      "bytes": 11365
+    },
+    {
+      "path": "lerobot/common/datasets/image_writer.py",
+      "sha256": "9ef3600e6906e5c9ab2a200cd72c8a2c58cd901bdbd50594f67dd5face440760",
+      "bytes": 6285
+    },
+    {
+      "path": "lerobot/common/datasets/lerobot_dataset.py",
+      "sha256": "490d2c4a673793845575df1e89026c906cd5b3f9314b24d678906543b32441e9",
+      "bytes": 51341
+    },
+    {
+      "path": "lerobot/common/datasets/online_buffer.py",
+      "sha256": "d249b0d221418e7538bba8e20b4f46b44f6c144c84463b3c15921eda70903a19",
+      "bytes": 17708
+    },
+    {
+      "path": "lerobot/common/datasets/push_dataset_to_hub/utils.py",
+      "sha256": "4aa7b52060ffde829bc736a0c5525f0dc6d6edfff4ec64616934b396acb7d66f",
+      "bytes": 5022
+    },
+    {
+      "path": "lerobot/common/datasets/sampler.py",
+      "sha256": "a093a78002b5e5a5d460566e060e2acbc9aa5e9f2e283dac128985c499679397",
+      "bytes": 2377
+    },
+    {
+      "path": "lerobot/common/datasets/transforms.py",
+      "sha256": "00353641da718d009eebf5282baf8369247874101fd140f0507d37fca0572cea",
+      "bytes": 9686
+    },
+    {
+      "path": "lerobot/common/datasets/utils.py",
+      "sha256": "9cefb10b2e34276bb5d4b38b0ad35c470271c2dba008615d4743a5ea53782f02",
+      "bytes": 34750
+    },
+    {
+      "path": "lerobot/common/datasets/v2/batch_convert_dataset_v1_to_v2.py",
+      "sha256": "c142827674743599d3e9a5a5d6818dbdc085eabfeb50c6324e55047aa3ef689d",
+      "bytes": 43024
+    },
+    {
+      "path": "lerobot/common/datasets/v2/convert_dataset_v1_to_v2.py",
+      "sha256": "0413fe2c349bdaccb2379be2272be561241c4d586b39e220a9f47475e13b3cbc",
+      "bytes": 24969
+    },
+    {
+      "path": "lerobot/common/datasets/v21/_remove_language_instruction.py",
+      "sha256": "41929fa6389b493ec15beaea83acc39c2c74e34fe8210c767eea70e4526ccdce",
+      "bytes": 3225
+    },
+    {
+      "path": "lerobot/common/datasets/v21/batch_convert_dataset_v20_to_v21.py",
+      "sha256": "faef9ce957a1ef43326b579c3f33236bbe8c9e369cdd8c826d6256c0f5f3e1c6",
+      "bytes": 1833
+    },
+    {
+      "path": "lerobot/common/datasets/v21/convert_dataset_v20_to_v21.py",
+      "sha256": "e4cf74c3bc5439fabfe1f3bb2edca868410254559850c7979feab8a0f5c02f04",
+      "bytes": 3745
+    },
+    {
+      "path": "lerobot/common/datasets/v21/convert_stats.py",
+      "sha256": "9a8d9f381a2e06288e8bee48d36f42fbb29a962976580fa9aca4759758e06d38",
+      "bytes": 4570
+    },
+    {
+      "path": "lerobot/common/datasets/video_utils.py",
+      "sha256": "6b44e0cbe298438af99308354b903f0d6da011a8ba65ad80bf4740d18bcd7f90",
+      "bytes": 15707
+    }
+  ]
+}

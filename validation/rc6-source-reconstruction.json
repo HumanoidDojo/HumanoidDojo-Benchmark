@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "source_manifest_sha256": "575bfb6ebd0306e849ba35617cd7208e5a811796b5bec5381ea9d16bedf1a105",
+  "commit": "4f3720d45e102b36d7c3e9465ab8062274170518",
+  "archive_url": "https://codeload.github.com/physical-superintelligence-lab/Psi0/tar.gz/4f3720d45e102b36d7c3e9465ab8062274170518",
+  "runtime_accepted": false,
+  "published": false,
+  "archive_bytes": 122298396,
+  "archive_sha256": "90d21d48d8c6da865d86796efea12b075b5d74ac4a16667fc95d270d9dc06cfc",
+  "authenticated": false,
+  "files": 1044,
+  "upstream_files": 1036,
+  "overlay_files": 8
+}

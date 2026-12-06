@@ -1,0 +1,230 @@
+{
+  "files": [
+    {
+      "path": "acceptance.json",
+      "bytes": 574,
+      "sha256": "369bd4029b1d78755874e4f10e872092ccdf583f5c3ed11766ef2b16a0a66a93"
+    },
+    {
+      "path": "asset-crosswalk.json",
+      "bytes": 4895317,
+      "sha256": "f97e9b67e79dd1603804554a62bdf6c709a6991ed76c5160b60a881290efd9a4"
+    },
+    {
+      "path": "input-lock.json",
+      "bytes": 10889,
+      "sha256": "b332cdfa3f746a6e3d3d6d242adf23dce718384b1b94f00e9550ae4b05b06086"
+    },
+    {
+      "path": "notice-index.json",
+      "bytes": 14353,
+      "sha256": "627b588883399ce552c547f06bcfa7533c23b02de41b49b915072278d75caaf9"
+    },
+    {
+      "path": "notices/fivefinger-cpu/python/g1_wuji/tactile_assets/LICENSE_DexTaG",
+      "bytes": 1087,
+      "sha256": "c7e120676bda1f197f8091f3414763793433b937d3401ab5df731fb9b48a0851"
+    },
+    {
+      "path": "notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/computer_printer_barcode_a01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/computer_scanner_barcode_b01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/computer_terminal_pos_c01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/dishware_cup_paper_stacked_a01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/facilityEquipment_beverageFridge_display_a01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_beverage_beerBottle_a01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_beverage_bottledDrink_a01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_beverage_bottledDrink_b01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_beverage_bottledWater_b01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_beverage_can_b01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_beverage_can_c01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_beverage_can_d01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_box_cracker_a01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_canned_fruit_a01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_packaged_bread_loaf_a01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_produce_apple_b01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_produce_apple_grannySmith_a01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_produce_lemon_a01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_produce_orange_a01_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "notices/fivefinger-render-control/python/g1_wuji/tactile_assets/LICENSE_DexTaG",
+      "bytes": 1087,
+      "sha256": "c7e120676bda1f197f8091f3414763793433b937d3401ab5df731fb9b48a0851"
+    },
+    {
+      "path": "notices/full40-render-control/figure_dojo/工厂_IsaacSim_USD/assets/licenses/IPD_ATTRIBUTION.txt",
+      "bytes": 773,
+      "sha256": "298e8b8425ff7c7ba5788b7c4498593ac6851f37d87cb626ea53f075dadab5e1"
+    },
+    {
+      "path": "notices/full40-render-control/figure_dojo/工厂_IsaacSim_USD/assets/licenses/NVIDIA_LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "notices/full40-render-control/runtime_assets/humanoidbench/licenses/Hunyuan3D_LICENSE",
+      "bytes": 17914,
+      "sha256": "b79ac5e11ce063b6c6570dbe9686a45a03ba08bd248aa6aa82fb342a23a81c0c"
+    },
+    {
+      "path": "notices/full40-render-control/runtime_assets/humanoidbench/licenses/ReplicaCAD_LICENSE.txt",
+      "bytes": 1421,
+      "sha256": "25940e79f7b3bce9419a98bd862c75d35d589c2c560165876340b5245ff7f036"
+    },
+    {
+      "path": "notices/full40-render-control/runtime_assets/humanoidbench/licenses/RoboCasa_LICENSE",
+      "bytes": 1418,
+      "sha256": "5da18670b3f00c59847b1ded9c28dee59940d963b1e03b528b0108d9c5a09885"
+    },
+    {
+      "path": "notices/full40-render-control/runtime_assets/humanoidbench/licenses/Unitree_LICENSE.txt",
+      "bytes": 1558,
+      "sha256": "84aac59fd3246e3ddc49d1387644e8fcf43b0def4f0b9fe687f372e90446df2d"
+    },
+    {
+      "path": "notices/full40-render-control/runtime_assets/humanoidbench/models/groot_wbc/LICENSE.source",
+      "bytes": 8886,
+      "sha256": "24ab66be50d1aca4fc5e029ef76ce4ceaac6557ea21665caf4b140695a76ffee"
+    },
+    {
+      "path": "notices/full40-render-control/runtime_assets/humanoidbench/models/groot_wbc/LICENSE.weights",
+      "bytes": 10125,
+      "sha256": "a0c4f6a35dd2c858c86069d84140052831820e78f3074a2fb758bb4156b66994"
+    },
+    {
+      "path": "notices/full40-render-control/runtime_assets/humanoidbench/source/external/ipd/ATTRIBUTION.txt",
+      "bytes": 773,
+      "sha256": "298e8b8425ff7c7ba5788b7c4498593ac6851f37d87cb626ea53f075dadab5e1"
+    },
+    {
+      "path": "notices/full40-render-control/runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/license.md",
+      "bytes": 1117,
+      "sha256": "8a31b4c478adcb1d71bc26a99f2f4339d1b544cd80795893ecb1a6f8053afcd2"
+    },
+    {
+      "path": "notices/full40-render-control/runtime_assets/humanoidbench/third_party/SIMPLE/license.md",
+      "bytes": 1045,
+      "sha256": "9d9e250c9e7e509c17754287646f6f99a958aba45bbabdeadb3e3c4f76350d98"
+    },
+    {
+      "path": "notices/full40-render-control/runtime_assets/humanoidbench/third_party/SIMPLE/third_party/evdev/LICENSE",
+      "bytes": 1507,
+      "sha256": "d4554960d6496150c88c1fd02d7973121a9a57b961ea58fe349fbf8ada3816b2"
+    },
+    {
+      "path": "notices/full40-render-control/runtime_assets/robosuite/LICENSE",
+      "bytes": 1474,
+      "sha256": "177978cbece0a4c454c2aaec5b3f145b39270814874c43109da9e829c39d9cba"
+    },
+    {
+      "path": "official-source-checks.json",
+      "bytes": 1005,
+      "sha256": "4f840da2492ad0f4f59c05fa62a24f09c8217a34f0be2b4062393b536f157762"
+    },
+    {
+      "path": "recorded-but-not-delivered.json",
+      "bytes": 7408,
+      "sha256": "feb625fbbdc874d625a157a76bc80611f074a8d2abdb3a69e0a326960b97cb1c"
+    },
+    {
+      "path": "retail-object-attributions.json",
+      "bytes": 4858,
+      "sha256": "0837fde074b0be53529d6d5ff95160816df1128993aa4217739cd254a5bc3838"
+    },
+    {
+      "path": "retail-surface-bindings.json",
+      "bytes": 2004,
+      "sha256": "9bca35b83a77ac5109e81287a4931927c1334219248bda6b508fedf9da8f7a26"
+    },
+    {
+      "path": "source-groups.json",
+      "bytes": 8131,
+      "sha256": "a4cb0e91c0569218daee1c9132a0e88fb7a0969cc4c37214265cf6058882444f"
+    },
+    {
+      "path": "summary.json",
+      "bytes": 1033,
+      "sha256": "1497092748a798a3bff82879aa3c77346bb7258cceed87dc86c48bb28e03aa1c"
+    },
+    {
+      "path": "核对结果.md",
+      "bytes": 5403,
+      "sha256": "1166751b6abacb206c54ce9900953173baadcb0a9dd702624f506a67f97c58e9"
+    }
+  ],
+  "self_excluded": true
+}

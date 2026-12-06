@@ -1,0 +1,7 @@
+{
+  "isolated": true,
+  "network": "none",
+  "inputs_readonly": true,
+  "image": "sha256:23a57c9b543a655b7ca0cf872d857356e3b456fa2373e6bd7d7abe136ea8eaf7",
+  "python": "3.11.14 (main, Feb 24 2026, 21:55:49) [GCC 12.2.0]"
+}

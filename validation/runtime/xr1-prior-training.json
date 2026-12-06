@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "validation": {
+    "status": "passed",
+    "final_step": 50,
+    "checkpoints": [
+      {
+        "step": 50,
+        "model_bytes": 8283537508,
+        "exported_tensors": 815,
+        "rng_ranks": 8,
+        "optimizer_ranks": 8
+      }
+    ]
+  },
+  "changed_projection_tensors": [
+    "stage2_model.action_in_proj.weight",
+    "stage2_model.action_out_proj.bias",
+    "stage2_model.action_out_proj.weight",
+    "stage2_model.state_proj.weight"
+  ],
+  "elapsed_seconds": 262.3865803508088,
+  "formal_baseline": false,
+  "checkpoint_integrity_sha256": "657412ee7cb2de54e92e0fc55a3423c3cc204dc261521b592752b9ea66816717"
+}

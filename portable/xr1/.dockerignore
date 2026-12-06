@@ -1,0 +1,15 @@
+*
+!Dockerfile
+!requirements.lock
+!deepspeed.lock
+!environment-files.json
+!wheelhouse/
+!wheelhouse/*.whl
+!wheelhouse/*.tar.gz
+!system-packages/
+!system-packages/*.deb
+!system-files.json
+!verify_artifacts.py
+wheelhouse/receipt.json
+wheelhouse/*.partial
+!patch_deepspeed.py

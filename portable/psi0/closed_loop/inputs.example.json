@@ -1,0 +1,12 @@
+{
+  "project": "HumanoidDojo",
+  "scope": "H01 diagnostic only",
+  "bundle": "/absolute/path/to/verified/full40/bundle",
+  "scenes": "/absolute/path/to/verified/full40/scenes/full40",
+  "isaac_environment": "/absolute/path/to/verified/isaac-environment",
+  "policy_image": "sha256:b2a7632a2e386084ab0b42c5f2d97a944344f8279ebee00d22480d0579df5b6a",
+  "policy_legacy_config_id": "sha256:e58293f55579039b4890182774bcdccf8a5797df3438a2a4b69e2fb75d17f459",
+  "control_image": "sha256:b39f5e03d8b5ca1ea83d40907acf93912d42b5f28c0d89e955de9033744d09e9",
+  "renderer_image": "sha256:89d5c8ba370010d9af286d58f646f3400ecde9a722abb15d81804b90b8c02594",
+  "formal_denominator": 0
+}

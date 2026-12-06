@@ -1,0 +1,61 @@
+{
+  "scope": "archived recipe identity; V3 settings must not be silently relabeled as V4",
+  "recipes": [
+    {
+      "path": "benchmark/recipes/apartment_v3_7models_20261130.json",
+      "sha256": "53ce458871393f774052533a411736c7305e14d097f6df7c9080c2b592a51c1b",
+      "dataset": "Dataset.v3/Apartment",
+      "status": "archived_recipe_not_portable_training"
+    },
+    {
+      "path": "benchmark/recipes/industry_v3_7models_20261201.json",
+      "sha256": "46e2b81efc609d4b6acbd4e582a04aaf591cbfe0297a5d7bb910124acbd0b356",
+      "dataset": "Dataset.v3/Industry",
+      "status": "archived_recipe_not_portable_training"
+    },
+    {
+      "path": "benchmark/recipes/office_v3_7models_20261201.json",
+      "sha256": "453cff0c1be76736bfc154f8ce488361d03a534562e239a90df1ebc2158ecf35",
+      "dataset": "Dataset.v3/Office",
+      "status": "archived_recipe_not_portable_training"
+    },
+    {
+      "path": "benchmark/recipes/realrobot_v3_maching_20261202.json",
+      "sha256": "82e53449482e9d7e98b2332d4972f526f2f9f155268f839ca65d646253ce22a2",
+      "dataset": "Dataset.v3/maching",
+      "status": "archived_recipe_not_portable_training"
+    },
+    {
+      "path": "benchmark/recipes/retail_v3_6models_20261202.json",
+      "sha256": "d3ec127d012e58be0b91374f4c8d0c4efded66656f54c6c1265ae21f8cfe454f",
+      "dataset": "Dataset.v3/Retail",
+      "status": "archived_recipe_not_portable_training"
+    }
+  ],
+  "source_versions": [
+    {
+      "model": "GR00T-N1.7-3B",
+      "files": 28,
+      "snapshot_sha256": "0a91d688e43065cecee389eba705b6a01aced7fedefa53ce416c264bd7555907",
+      "digest_scheme": "sha256(json(sorted path/sha256 records),sort_keys=True,separators comma colon)",
+      "git_evidence": [],
+      "upstream_commit_status": "see_git_evidence_else_unknown",
+      "snapshot_scope": "original archived source snapshot; public export modifications/exclusions recorded in manifests/public-export.json"
+    },
+    {
+      "model": "Isaac-GR00T",
+      "files": 287,
+      "snapshot_sha256": "6e85e33bbf02d1b804964552ce1cfdc27c0dea288181ff58c7e32325edb980af",
+      "digest_scheme": "sha256(json(sorted path/sha256 records),sort_keys=True,separators comma colon)",
+      "git_evidence": [
+        {
+          "head": "c56f54128d92f743889b7e4cecfc1ceafd88739e",
+          "origin": "https://github.com/NVIDIA/Isaac-GR00T.git",
+          "status": "M demo_data/cube_to_bowl_5/data/chunk-000/episode_000000.parquet\n M demo_data/cube_to_bowl_5/data/chunk-000/episode_000001.parquet\n M demo_data/cube_to_bowl_5/data/chunk-000/episode_000002.parquet\n M demo_data/cube_to_bowl_5/data/chunk-000/episode_000003.parquet\n M demo_data/cube_to_bowl_5/data/chunk-000/episode_000004.parquet\n M demo_data/cube_to_bowl_5/videos/chunk-000/observation.images.front/episode_000000.mp4\n M demo_data/cube_to_bowl_5/videos/chunk-000/observation.images.front/episode_000001.mp4\n M demo_data/cube_to_bowl_5/videos/chunk-000/observation.images.front/episode_000002.mp4\n M demo_data/cube_to_bowl_5/videos/chunk-000/observation.images.front/episode_000003.mp4\n M demo_data/cube_to_bowl_5/videos/chunk-000/observation.images.front/episode_000004.mp4\n M demo_data/cube_to_bowl_5/videos/chunk-000/observation.images.wrist/episode_000000.mp4\n M demo_data/cube_to_bowl_5/videos/chunk-000/observation.images.wrist/episode_000001.mp4\n M demo_data/cube_to_bowl_5/videos/chunk-000/observation.images.wrist/episode_000002.mp4\n M demo_data/cube_to_bowl_5/videos/chunk-000/observation.images.wrist/episode_000003.mp4\n M demo_data/cube_to_bowl_5/videos/chunk-000/observation.images.wrist/episode_000004.mp4\n M demo_data/cube_to_bowl_5_with_mask/data/chunk-000/episode_000000.parquet\n M demo_data/cube_to_bowl_5_with_mask/videos/chunk-000/observation.images.front/episode_000000.mp4\n M demo_data/cube_to_bowl_5_with_mask/videos/chunk-000/observation.images.wrist/episode_000000.mp4\n M demo_data/droid_sample/data/chunk-000/episode_000000.parquet\n M demo_data/droid_sample/data/chunk-000/episode_000001.parquet\n M demo_data/droid_sample/data/chunk-000/episode_000002.parquet\n M demo_data/droid_sample/videos/chunk-000/observation.images.exterior_1_left/episode_000000.mp4\n M demo_data/droid_sample/videos/chunk-000/observation.images.exterior_1_left/episode_000001.mp4\n M demo_data/droid_sample/videos/chunk-000/observation.images.exterior_1_left/episode_000002.mp4\n M demo_data/droid_sample/videos/chunk-000/observation.images.wrist_left/episode_000000.mp4\n M demo_data/droid_sample/videos/chunk-000/observation.images.wrist_left/episode_000001.mp4\n M demo_data/droid_sample/videos/chunk-000/observation.images.wrist_left/episode_000002.mp4\n M demo_data/libero_demo/data/chunk-000/episode_000000.parquet\n M demo_data/libero_demo/data/chunk-000/episode_000001.parquet\n M demo_data/libero_demo/data/chunk-000/episode_000002.parquet\n M demo_data/libero_demo/data/chunk-000/episode_000003.parquet\n M demo_data/libero_demo/data/chunk-000/episode_000004.parquet\n M demo_data/libero_demo/videos/chunk-000/observation.images.image/episode_000000.mp4\n M demo_data/libero_demo/videos/chunk-000/observation.images.image/episode_000001.mp4\n M demo_data/libero_demo/videos/chunk-000/observation.images.image/episode_000002.mp4\n M demo_data/libero_demo/videos/chunk-000/observation.images.image/episode_000003.mp4\n M demo_data/libero_demo/videos/chunk-000/observation.images.image/episode_000004.mp4\n M demo_data/libero_demo/videos/chunk-000/observation.images.wrist_image/episode_000000.mp4\n M demo_data/libero_demo/videos/chunk-000/observation.images.wrist_image/episode_000001.mp4\n M demo_data/libero_demo/videos/chunk-000/observation.images.wrist_image/episode_000002.mp4\n M demo_data/libero_demo/videos/chunk-000/observation.images.wrist_image/episode_000003.mp4\n M demo_data/libero_demo/videos/chunk-000/observation.images.wrist_image/episode_000004.mp4\n M demo_data/simplerenv_bridge_sample/data/chunk-000/episode_000000.parquet\n M demo_data/simplerenv_bridge_sample/data/chunk-000/episode_000001.parquet\n M demo_data/simplerenv_bridge_sample/data/chunk-000/episode_000002.parquet\n M demo_data/simplerenv_bridge_sample/videos/chunk-000/observation.images.image_0/episode_000000.mp4\n M demo_data/simplerenv_bridge_sample/videos/chunk-000/observation.images.image_0/episode_000001.mp4\n M demo_data/simplerenv_bridge_sample/videos/chunk-000/observation.images.image_0/episode_000002.mp4\n M demo_data/simplerenv_fractal_sample/data/chunk-000/episode_000000.parquet\n M demo_data/simplerenv_fractal_sample/data/chunk-000/episode_000001.parquet\n M demo_data/simplerenv_fractal_sample/data/chunk-000/episode_000002.parquet\n M demo_data/simplerenv_fractal_sample/videos/chunk-000/observation.images.image/episode_000000.mp4\n M demo_data/simplerenv_fractal_sample/videos/chunk-000/observation.images.image/episode_000001.mp4\n M demo_data/simplerenv_fractal_sample/videos/chunk-000/observation.images.image/episode_000002.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/mixed_pickup_apple_01_retry_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/mixed_pickup_apple_02_adjust_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/mixed_pickup_flashlight_01_smooth_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/mixed_pickup_flashlight_02_pickup_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/mixed_pickup_fruit_01_pickup_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/mixed_pickup_fruit_02_regrasp_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/mixed_pickup_lamp_01_pickup_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/mixed_pickup_lamp_02_base_grasp_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/mixed_pickup_scoop_01_pickup_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/mixed_pickup_scoop_02_noisy_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/mixed_pickup_shoe_01_many_attempts_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/mixed_pickup_shoe_02_regrasp_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/mixed_pickup_sock_01_top_grasp_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/mixed_pickup_sock_02_regrasp_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/mixed_pickup_towel_01_pickup_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/mixed_pickup_towel_02_regrasp_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/soda_can_table_trash_01_smooth_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/soda_can_table_trash_02_second_grasp_step_success.mp4\n M examples/GR00TWholeBodyControl/media/g1_real_eval/videos/soda_can_table_trash_03_clean_success.mp4\n M examples/RoboLab/media/robolab/videos/robolab_butter_above_raisin_success.mp4\n M examples/RoboLab/media/robolab/videos/robolab_mustard_above_raisin_success.mp4\n M examples/RoboLab/media/robolab/videos/robolab_plastic_bottles_square_pail_success.mp4\n M examples/RoboLab/media/robolab/videos/robolab_put_bowl_on_shelf_success.mp4\n M examples/RoboLab/media/robolab/videos/robolab_red_dishes_bin_success.mp4\n M examples/RoboLab/media/robolab/videos/robolab_rubiks_cube_and_banana_success.mp4\n M examples/RoboLab/media/robolab/videos/robolab_rubiks_cube_success.mp4\n M examples/RoboLab/media/robolab/videos/robolab_rubiks_cube_then_banana_success.mp4\n M examples/RoboLab/media/robolab/videos/robolab_sauce_bottle_crate_success.mp4\n M examples/RoboLab/media/robolab/videos/robolab_take_measuring_spoon_out_success.mp4\n M examples/RoboLab/media/robolab/videos/robolab_unstack_rubiks_cube_success.mp4\n M gr00t/data/state_action/state_action_processor.py\n M gr00t/data/utils.py\n M gr00t/model/gr00t_n1d7/gr00t_n1d7.py\n M gr00t/model/gr00t_n1d7/processing_gr00t_n1d7.py\n M gr00t/policy/gr00t_policy.py\n M media/agibot_g1.gif\n M media/banner.gif\n M media/unitree_g1.gif\n M media/yam.gif\n M scripts/deployment/dgpu/wheels/torchcodec-0.8.0-cp312-cp312-linux_aarch64.whl\n M scripts/deployment/jetson/wheels/flash_attn-2.8.3-cp312-cp312-linux_aarch64.whl\n M scripts/deployment/spark/wheels/flash_attn-2.8.3-cp312-cp312-linux_aarch64.whl\n M scripts/deployment/spark/wheels/torchcodec-0.10.0a0-cp312-cp312-linux_aarch64.whl\n M tests/gr00t/data/state_action/test_state_action_processor.py\n M tests/gr00t/model/test_action_head.py"
+        }
+      ],
+      "upstream_commit_status": "see_git_evidence_else_unknown",
+      "snapshot_scope": "original archived source snapshot; public export modifications/exclusions recorded in manifests/public-export.json"
+    }
+  ]
+}

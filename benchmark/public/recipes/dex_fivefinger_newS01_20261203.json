@@ -1,0 +1,9 @@
+{
+  "numbering_version": "user-reordered-20261128-v2",
+  "runtime_numbering_version": "runtime-full40-20261203-snapshot",
+  "source_recipe": "recipes/dex_fivefinger_newS01_20261203.json",
+  "source_recipe_sha256": "d2101fdba6d39d75e9e552eac5338f5500bbf5e495dcd134793304ab5d2d9168",
+  "status": "archived_recipe_not_portable_training",
+  "groups": {},
+  "scope": "full40 public bindings only; specialized S/dex/gripper/realrobot tasks are outside this registry"
+}

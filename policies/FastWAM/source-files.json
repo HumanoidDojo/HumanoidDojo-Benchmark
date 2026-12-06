@@ -1,0 +1,412 @@
+[
+  {
+    "path": "benchmark/sources/models/FastWAM/FINETUNE_CUSTOM.md",
+    "bytes": 6526,
+    "sha256": "00727ecda2af3ef417a63c9ab85a246b5055a3c9791ec7d92caf05ace71f03ea"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/LICENSE",
+    "bytes": 1210,
+    "sha256": "8379dddfbbb1154ad9cc57f008f1f8d4a8d26c3de99bd6b36aa4d8067888aa92"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/LOCAL_TRAINING.md",
+    "bytes": 1869,
+    "sha256": "b6ec864a87ba7ef459953ea30be4860c9043657993f515daa9121d550d0a801f"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/README.md",
+    "bytes": 13238,
+    "sha256": "06fbac0d6a29339aa53874e7c68c4b82eaca3e614c8edc590d52ac2b1875884a"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/README_zh.md",
+    "bytes": 10130,
+    "sha256": "ead17e69b0893a0e233ab7f6897a23e3160ed303598078d52d9cebe21cd3f19a"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/__init__.py",
+    "bytes": 55,
+    "sha256": "bfeb42c963795cc57c93c8508057130e77d154b138d1428245a1d7a437af3b98"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/configs/data/custom_1cam.yaml",
+    "bytes": 3080,
+    "sha256": "de70c656addc55b7e57463fb61b449d8ed8141f409342cbc32ebdf278f5ab743"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/configs/data/custom_1cam_amo.yaml",
+    "bytes": 3074,
+    "sha256": "519a462af324c3b449acfef4c19cd8e8d6489bb31f5f01f458970c0cf0003bb6"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/configs/data/custom_1cam_heft.yaml",
+    "bytes": 3287,
+    "sha256": "184b93090087f1665460e645a03021aebafa9a3b7adbbbbdce40e2f5d9218f21"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/configs/data/custom_1cam_heft14.yaml",
+    "bytes": 2974,
+    "sha256": "06814f9e0b0935b855a21e7910ca70c3836574b8aef510b10a2e6ff6f0c8c9f3"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/configs/data/libero_2cam.yaml",
+    "bytes": 2419,
+    "sha256": "4d40ad0cd31337e0ccd04232c548a1a292bf3a0672644db781af4155bedb9b7d"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/configs/data/robotwin.yaml",
+    "bytes": 4110,
+    "sha256": "f1ba509fac21fc59d5a210d6f68bcf94640729ce00dce695b7ca6df24c7b5aa7"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/configs/model/fastwam.yaml",
+    "bytes": 1502,
+    "sha256": "7033b11ba63a7566ec0b668fda971f1d5da4cae04bd39a3bc707d6ab2ac15ff4"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/configs/model/fastwam_idm.yaml",
+    "bytes": 1507,
+    "sha256": "e84d8299bf386564aec988afe8218fcebb1435d5fef8074b13fb5dd46afd142c"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/configs/model/fastwam_joint.yaml",
+    "bytes": 1509,
+    "sha256": "86686a36f3e29f7ec6218c37a84272e3f89b185fb3c17bbd8069a122f9d4e1f9"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/configs/sim_libero.yaml",
+    "bytes": 1076,
+    "sha256": "c5b60228495987739fd222d620e9a643d9d527d44e2e63c0832c403041931df3"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/configs/sim_robotwin.yaml",
+    "bytes": 975,
+    "sha256": "b96b579a8f243c935f1e17f8f3d6e9b7cb6bf2f2a6823272f626ecc33d68056f"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/configs/task/custom_1cam_1e-4.yaml",
+    "bytes": 443,
+    "sha256": "c249bacb7ce8b44150f16ea46a68399569b56f34b5c2aa6ae3f8da982ab6a5ab"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/configs/task/custom_1cam_amo_1e-4.yaml",
+    "bytes": 603,
+    "sha256": "34808819f9627a2401b6c31dde6cde4029cc0fba4c2eb3e49f5638ab5cf252e4"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/configs/task/custom_1cam_heft14_1e-4.yaml",
+    "bytes": 629,
+    "sha256": "d5d6dded227f3492301d38496d3a4da2cd2d9091db75dafc17ad657fc23ac1df"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/configs/task/custom_1cam_heft_1e-4.yaml",
+    "bytes": 613,
+    "sha256": "8f59b9421559e6d5d5bc7c94f611b8840da14c2de568e3b46c9a4776db5d9ffb"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/configs/task/libero_idm_2cam224_1e-4.yaml",
+    "bytes": 409,
+    "sha256": "5df6cf62843806b0d9d2fb48b873945865bbfa74d135c58032651d54d6992c4e"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/configs/task/libero_joint_2cam224_1e-4.yaml",
+    "bytes": 411,
+    "sha256": "1c46f34058c9c5363bab6814a0b86eb13be3a0077e944db7d39cf151da07636e"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/configs/task/libero_uncond_2cam224_1e-4.yaml",
+    "bytes": 405,
+    "sha256": "27bdc30545aa06bca81137690a241d469d5a67a433881976bd79da3d4171d1a0"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/configs/task/robotwin_idm_3cam_384_1e-4.yaml",
+    "bytes": 405,
+    "sha256": "2e67c9f301105752962af825e57e5b46ef5e6ba4290e397e5efc7abb88652619"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/configs/task/robotwin_joint_3cam_384_1e-4.yaml",
+    "bytes": 407,
+    "sha256": "daf4cb5246728ba60ae6903fbfd9d5e029d7172f30916b8143f81783450fa874"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/configs/task/robotwin_uncond_3cam_384_1e-4.yaml",
+    "bytes": 401,
+    "sha256": "2f78a207415b452b05e0238f3e00eb9942d7960413076b5b3cdcf1ce09caef9f"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/configs/train.yaml",
+    "bytes": 700,
+    "sha256": "62380dd0790189553ac12b3cd3f7397eab3b5b118ec487f99ff4e1c5fcf0f9c1"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/deployment/run_fastwam_server.py",
+    "bytes": 46053,
+    "sha256": "5ba94c17c5aa7d741423581823636cd5ae1fb853e91d10d69b197b6045a65a70"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/eval.sh",
+    "bytes": 984,
+    "sha256": "54fc1e3ee9a38e0ea8720be841962d61ccf8fc581dc8208e4bd8589eb467a59a"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/integration/env.local.yaml",
+    "bytes": 1462,
+    "sha256": "804fa05f479a2476ba3a9d6a73e9ad651974a8e40c91703a6413e8b2842b8184"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/integration/eval.sh",
+    "bytes": 942,
+    "sha256": "7cf183fbc54d9803e61fc45a6d74bbbac6f15d35c333caef77bcce686ace0220"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/integration/fastwam_local.yaml",
+    "bytes": 1573,
+    "sha256": "b170bf85c60878496e5c7be2b23395ac3dcf753b15671c738907ffb9c00748ca"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/integration/locomanilab_README.md",
+    "bytes": 11038,
+    "sha256": "09aaf606e3ffb658589d927760499afd629e505759ddcbb89766ffc715d1a161"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/integration/locomanilab_fastwam.yaml",
+    "bytes": 2365,
+    "sha256": "91114469cf1836f8d3608ce780b7f495c590a475dd09ad93e084eb2e73f3d4e9"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/integration/locomanilab_fastwam_adapter.py",
+    "bytes": 15568,
+    "sha256": "f753db674330633139478bf0262ca5803f8838e74fca7a5cac9c412bdebfdae7"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/integration/sonic_policy.yaml",
+    "bytes": 4610,
+    "sha256": "55a14f332c59d392c29dca68297ca20c1bd891b8534f70909b7bad114fca7253"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/integration/train.sh",
+    "bytes": 1523,
+    "sha256": "c338d8b52c2d070c8f7799971dbf46ea39e1cdcc2fac522e247f2cd5cb39143b"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/latest_run.json",
+    "bytes": 131,
+    "sha256": "a07d4bc3a7be61a6547d02658411483bfee0c5cdae95dab68f78d9e86418076d"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/pyproject.toml",
+    "bytes": 1074,
+    "sha256": "88bf661b42400fee23ae8fcf34021bb9a1561045ea19eafce925928dc8ed3850"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/scripts/__init__.py",
+    "bytes": 37,
+    "sha256": "5a71e51c716ea7579151f36996bebb1ff82c6fedd0c45c68f2918cf5812f1053"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/scripts/accelerate_configs/accelerate_zero0.yaml",
+    "bytes": 489,
+    "sha256": "dacdf1cee3675246567f1f61e943c6762a4700b8b40c888af8fdf89773adc35b"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/scripts/accelerate_configs/accelerate_zero1_ds.yaml",
+    "bytes": 496,
+    "sha256": "5b9e24f38c199fdff6bbd17981d86e2624f855f707660094c99f711efc8e0833"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/scripts/accelerate_configs/accelerate_zero2_ds.yaml",
+    "bytes": 496,
+    "sha256": "3b838fbf44cd279613797e9ac3265f306806391963be593cb47787d38240a2e1"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/scripts/custom_setup.sh",
+    "bytes": 1948,
+    "sha256": "c93e9ba2c42145e0fe6018cd55022d5d737534674e8eaa1881b7738152946ee1"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/scripts/ds_configs/ds_zero1_config.json",
+    "bytes": 400,
+    "sha256": "8b65ebcb8de8c3c89113695a61783cdb97c2aa5003477f0ca743aa511bc68312"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/scripts/ds_configs/ds_zero2_config.json",
+    "bytes": 400,
+    "sha256": "57a47cd51dc5434250e2975ab46fe6f9f0e742f5e5b6ae50a587368959bae77a"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/scripts/precompute_text_embeds.py",
+    "bytes": 14453,
+    "sha256": "c901bbd7d7b75402648ec13e6f9bd9b46eea7e840ba4eeb24c71dc0a25104737"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/scripts/preprocess_action_dit_backbone.py",
+    "bytes": 9947,
+    "sha256": "2860322c9b0d7e7a47f7698dbfde7c48cf4f3d6750e48894fbf23a76ea28df7a"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/scripts/train.py",
+    "bytes": 358,
+    "sha256": "9fb7bff4bcc0eb47294b6815c547e8cf47c02532da4d58bcb072e1f18ba67ef8"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/scripts/train_zero1.sh",
+    "bytes": 3269,
+    "sha256": "52dd8791d5b668aeeb8aa75be89d27651346508e11f4ce20b90a90dcdcae6112"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/scripts/train_zero2.sh",
+    "bytes": 3216,
+    "sha256": "5b8e78d8a8f126313511d1874517378b40894de54d97414fec00705bce7b26c1"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/src/fastwam/__init__.py",
+    "bytes": 23,
+    "sha256": "c4149c5ff0f9abd1517360daf761e692feb8570eb7a0caa2dfde52d4412c3e23"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/src/fastwam/models/__init__.py",
+    "bytes": 35,
+    "sha256": "ae4c5733f4bbf7caf31df2ae6f789516f6a10cd84a321f7d0375a7034253ac6d"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/src/fastwam/models/wan22/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/src/fastwam/models/wan22/action_dit.py",
+    "bytes": 13347,
+    "sha256": "1301d9224149de43bb701f620a5d41858ecc63c6b19a573ec32edd45a3bdb0a2"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/src/fastwam/models/wan22/fastwam.py",
+    "bytes": 48807,
+    "sha256": "36a61b652944a89dfd59dbba94ce206a664e40ed27868ca6d7bdbf0642e3bd0a"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/src/fastwam/models/wan22/fastwam_idm.py",
+    "bytes": 20427,
+    "sha256": "aae332d17645a6744aafd85edde8e8d7dacbb8b110de3988015ca330146c3c65"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/src/fastwam/models/wan22/fastwam_joint.py",
+    "bytes": 10088,
+    "sha256": "35bf9bceba78b5c49b6655e5e103fce3566595fce31974a5da54a35ddc3a2ffb"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/src/fastwam/models/wan22/helpers/__init__.py",
+    "bytes": 415,
+    "sha256": "f26116de229557a37a4812dc4ee75971f5f9e8b80240786ea4d0e5b0ff703cbf"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/src/fastwam/models/wan22/helpers/gradient.py",
+    "bytes": 565,
+    "sha256": "ba5d8f7272eb029dc6cd2849ca99b70f6ad5abb838d21c818beb0590620dc793"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/src/fastwam/models/wan22/helpers/io.py",
+    "bytes": 7751,
+    "sha256": "1c6c1bc8a975b47092912833194fce25e2e3ac886fbab72d73af3ff5a00b3c62"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/src/fastwam/models/wan22/helpers/loader.py",
+    "bytes": 8279,
+    "sha256": "792f66bd0609c1365256aa24d43301340f81260c1651d89b04d2ae8224a08726"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/src/fastwam/models/wan22/helpers/state_dict_converters.py",
+    "bytes": 5226,
+    "sha256": "81d213373e5056a8d8bf31768b9b04164138ea78d0b306e316334841499f4bf9"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/src/fastwam/models/wan22/mot.py",
+    "bytes": 22134,
+    "sha256": "9f3f09cd73bf6e4547955336cb8a9055c5345f9dbabf06361ebf139b8d8accb5"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/src/fastwam/models/wan22/schedulers/scheduler_continuous.py",
+    "bytes": 4068,
+    "sha256": "2ececce284f7b9fe876965fbf5e11ca7b69caaf693979266b0f63062a589f181"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/src/fastwam/models/wan22/wan22.py",
+    "bytes": 16945,
+    "sha256": "b72998999b4b2c5096773092339b8ca81e9e7d96f398b81c57d3d22d14972ac4"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/src/fastwam/models/wan22/wan_video_dit.py",
+    "bytes": 30915,
+    "sha256": "d098ad77665feeefa81634f31f5bb1d5771c4556d1a67859135f0ed35f9eb6c2"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/src/fastwam/models/wan22/wan_video_text_encoder.py",
+    "bytes": 11459,
+    "sha256": "aedf7f131556a39b99a273deec3a85d67f41b5367cef41f310f33a807ae60a87"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/src/fastwam/models/wan22/wan_video_vae.py",
+    "bytes": 50058,
+    "sha256": "31b3fb9f844a76f5db5af4854e14802aae640b85b61d0de03a4b53b52515abb7"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/src/fastwam/runtime.py",
+    "bytes": 18262,
+    "sha256": "e19cd2abf94f3af9f65a231158406b3d61887136a603bd3a954335d3623319b0"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/src/fastwam/trainer.py",
+    "bytes": 36086,
+    "sha256": "8586dec2f3cf779ed67351ada312c206f11e9503d84e5e0d0a73750578cf4074"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/src/fastwam/utils/__init__.py",
+    "bytes": 96,
+    "sha256": "2893c05b99b17162941c70a41859c2808f8ae390be367a26cac7d5ab93ee197b"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/src/fastwam/utils/config_resolvers.py",
+    "bytes": 2526,
+    "sha256": "01c48cbd42b86e636b70ccc3e193a81147162ba890777102b2c61086fa415340"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/src/fastwam/utils/fs.py",
+    "bytes": 76,
+    "sha256": "69e6df236b43360428a613686c8f37c531c0d16a3a2c5b06a725c46b49d657c5"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/src/fastwam/utils/logging_config.py",
+    "bytes": 4679,
+    "sha256": "cadc4f6ad487c3f37171a6defad36d23d9ab8bf262f73a461cd9ee9b03b757e7"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/src/fastwam/utils/misc.py",
+    "bytes": 1223,
+    "sha256": "05aa51247936a8d3faac27f90b78b65ff83a688259bed55d114b6a617ced532d"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/src/fastwam/utils/pytorch_utils.py",
+    "bytes": 5049,
+    "sha256": "ffc483e7fb435cd654326750eaffdbfc9243837c3140dcc74e45b24abb751a33"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/src/fastwam/utils/samplers.py",
+    "bytes": 1339,
+    "sha256": "4d3bd9b2d498f4ad8f2cf9765d60c4bf5368fa6fa2a7d42d0db6210f66899652"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/src/fastwam/utils/video_io.py",
+    "bytes": 819,
+    "sha256": "9e9898b021a44e87aa1b4e6d13e3755a9869a2e27a7eb53c72a6802808d5bd80"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/src/fastwam/utils/video_metrics.py",
+    "bytes": 3446,
+    "sha256": "aaa37e458cc9e4bb79a17923b5ff5900c97b4309f7abd50db44cf76e9143ffd6"
+  },
+  {
+    "path": "benchmark/sources/models/FastWAM/train_apartment_h01_h08.py",
+    "bytes": 4789,
+    "sha256": "0d5666718de1c0c91c6f831fbdbca7b50bf4d6a0861461d79f3755904a1c8101"
+  }
+]

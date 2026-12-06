@@ -1,0 +1,46 @@
+{
+  "scope": "archived recipe identity; V3 settings must not be silently relabeled as V4",
+  "recipes": [
+    {
+      "path": "benchmark/recipes/apartment_v3_7models_20261130.json",
+      "sha256": "53ce458871393f774052533a411736c7305e14d097f6df7c9080c2b592a51c1b",
+      "dataset": "Dataset.v3/Apartment",
+      "status": "archived_recipe_not_portable_training"
+    },
+    {
+      "path": "benchmark/recipes/industry_v3_7models_20261201.json",
+      "sha256": "46e2b81efc609d4b6acbd4e582a04aaf591cbfe0297a5d7bb910124acbd0b356",
+      "dataset": "Dataset.v3/Industry",
+      "status": "archived_recipe_not_portable_training"
+    },
+    {
+      "path": "benchmark/recipes/office_v3_7models_20261201.json",
+      "sha256": "453cff0c1be76736bfc154f8ce488361d03a534562e239a90df1ebc2158ecf35",
+      "dataset": "Dataset.v3/Office",
+      "status": "archived_recipe_not_portable_training"
+    },
+    {
+      "path": "benchmark/recipes/retail_v3_6models_20261202.json",
+      "sha256": "d3ec127d012e58be0b91374f4c8d0c4efded66656f54c6c1265ae21f8cfe454f",
+      "dataset": "Dataset.v3/Retail",
+      "status": "archived_recipe_not_portable_training"
+    }
+  ],
+  "source_versions": [
+    {
+      "model": "Xiaomi-Robotics-1",
+      "files": 44,
+      "snapshot_sha256": "e4443887e27c519de0ee750c4f07acfabde8b8a843963ae59e883cffec4b4dcc",
+      "digest_scheme": "sha256(json(sorted path/sha256 records),sort_keys=True,separators comma colon)",
+      "git_evidence": [
+        {
+          "head": null,
+          "origin": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-1.git",
+          "status": ""
+        }
+      ],
+      "upstream_commit_status": "see_git_evidence_else_unknown",
+      "snapshot_scope": "original archived source snapshot; public export modifications/exclusions recorded in manifests/public-export.json"
+    }
+  ]
+}

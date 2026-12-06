@@ -1,0 +1,1 @@
+{"numbering_version": "runtime-full40-20261203-snapshot", "task_id": "O03", "episode_id": "synthetic/O03", "split": "test", "task_index": 20, "files": [{"path": "original/O03/episode.parquet", "sha256": "0000000000000000000000000000000000000000000000000000000000000000"}], "synthetic": true}

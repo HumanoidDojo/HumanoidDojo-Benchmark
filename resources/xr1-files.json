@@ -1,0 +1,105 @@
+{
+  "resource_id": "xr1-stage1-stage2",
+  "groups": [
+    {
+      "repository": "X-Humanoid/XR-1-Stage1-UVMC",
+      "revision_scope": "per_file_frozen_revisions_from_historical_download_manifest",
+      "files": [
+        {
+          "path": ".gitattributes",
+          "revision": "84016157a5a00550f4a5e5841a53b5842020d816",
+          "bytes": 2082,
+          "sha256": "443fb2103bfe0e71ff8121f1ab97b139a48be4122ea048c0ca36030f95fcf82d",
+          "url": "https://modelscope.cn/api/v1/models/X-Humanoid/XR-1-Stage1-UVMC/repo?Revision=84016157a5a00550f4a5e5841a53b5842020d816&FilePath=.gitattributes",
+          "verification": "fresh_download_sha256_verified"
+        },
+        {
+          "path": "README.md",
+          "revision": "15a128518926e6d85a54baafb88e04d6b21b7a4e",
+          "bytes": 2452,
+          "sha256": "29c691f3749784bd10fe60db370ad974f15a13844d9c693b2f124251c6300c13",
+          "url": "https://modelscope.cn/api/v1/models/X-Humanoid/XR-1-Stage1-UVMC/repo?Revision=15a128518926e6d85a54baafb88e04d6b21b7a4e&FilePath=README.md",
+          "verification": "fresh_download_sha256_verified"
+        },
+        {
+          "path": "config.json",
+          "revision": "84016157a5a00550f4a5e5841a53b5842020d816",
+          "bytes": 3596,
+          "sha256": "b4a24b4a736a025412d98b12c6aecd2645a4f7ddfec2ec89655184e117ae7b40",
+          "url": "https://modelscope.cn/api/v1/models/X-Humanoid/XR-1-Stage1-UVMC/repo?Revision=84016157a5a00550f4a5e5841a53b5842020d816&FilePath=config.json",
+          "verification": "fresh_download_sha256_verified"
+        },
+        {
+          "path": "model.safetensors",
+          "revision": "84016157a5a00550f4a5e5841a53b5842020d816",
+          "bytes": 4087568128,
+          "sha256": "ea8a9876f8be180a5dc1ff182bbc32ef4135d4bf918aa482653906b1ed58f6d6",
+          "url": "https://modelscope.cn/api/v1/models/X-Humanoid/XR-1-Stage1-UVMC/repo?Revision=84016157a5a00550f4a5e5841a53b5842020d816&FilePath=model.safetensors",
+          "verification": "historical_manifest_only"
+        },
+        {
+          "path": "train_config.json",
+          "revision": "84016157a5a00550f4a5e5841a53b5842020d816",
+          "bytes": 7632,
+          "sha256": "e5fe87613c0ef2dd4a0fdccfd47c74a4f30e1f8d329f15710253bdf093a19fef",
+          "url": "https://modelscope.cn/api/v1/models/X-Humanoid/XR-1-Stage1-UVMC/repo?Revision=84016157a5a00550f4a5e5841a53b5842020d816&FilePath=train_config.json",
+          "verification": "fresh_download_sha256_verified"
+        }
+      ]
+    },
+    {
+      "repository": "X-Humanoid/XR-1-Stage2",
+      "revision_scope": "per_file_frozen_revisions_from_historical_download_manifest",
+      "files": [
+        {
+          "path": ".gitattributes",
+          "revision": "59bdcb709820fe0ae0b5538391a9327a710fea5c",
+          "bytes": 2082,
+          "sha256": "443fb2103bfe0e71ff8121f1ab97b139a48be4122ea048c0ca36030f95fcf82d",
+          "url": "https://modelscope.cn/api/v1/models/X-Humanoid/XR-1-Stage2/repo?Revision=59bdcb709820fe0ae0b5538391a9327a710fea5c&FilePath=.gitattributes",
+          "verification": "fresh_download_sha256_verified"
+        },
+        {
+          "path": "README.md",
+          "revision": "7ba0049bb3ef2ab6564eeef25da9ac7154685687",
+          "bytes": 2646,
+          "sha256": "99011b9eed639dda19ca878602e395fc124608b2d3b591e795d612fc2577d1b1",
+          "url": "https://modelscope.cn/api/v1/models/X-Humanoid/XR-1-Stage2/repo?Revision=7ba0049bb3ef2ab6564eeef25da9ac7154685687&FilePath=README.md",
+          "verification": "fresh_download_sha256_verified"
+        },
+        {
+          "path": "config.json",
+          "revision": "59bdcb709820fe0ae0b5538391a9327a710fea5c",
+          "bytes": 4290,
+          "sha256": "115ebe7505cf80c1a1a31687a5bad49ced2683756574dbaaad4e7fa3ec3097b0",
+          "url": "https://modelscope.cn/api/v1/models/X-Humanoid/XR-1-Stage2/repo?Revision=59bdcb709820fe0ae0b5538391a9327a710fea5c&FilePath=config.json",
+          "verification": "fresh_download_sha256_verified"
+        },
+        {
+          "path": "model.safetensors",
+          "revision": "59bdcb709820fe0ae0b5538391a9327a710fea5c",
+          "bytes": 16423335872,
+          "sha256": "9ad846e3601d2449bfd9038e88a779c3b9e72947f69e956e761c74f58a3c95ce",
+          "url": "https://modelscope.cn/api/v1/models/X-Humanoid/XR-1-Stage2/repo?Revision=59bdcb709820fe0ae0b5538391a9327a710fea5c&FilePath=model.safetensors",
+          "verification": "fresh_download_sha256_verified"
+        },
+        {
+          "path": "train_config.json",
+          "revision": "59bdcb709820fe0ae0b5538391a9327a710fea5c",
+          "bytes": 8225,
+          "sha256": "60ee8060312875d2b0e11ebf5b809aae6808ed58f85a0a591ed511478160a002",
+          "url": "https://modelscope.cn/api/v1/models/X-Humanoid/XR-1-Stage2/repo?Revision=59bdcb709820fe0ae0b5538391a9327a710fea5c&FilePath=train_config.json",
+          "verification": "fresh_download_sha256_verified"
+        }
+      ]
+    }
+  ],
+  "files": 10,
+  "bytes": 20510937005,
+  "large_weights_downloaded": true,
+  "runtime_dependency_closure_verified": false,
+  "url_format_reference": "https://github.com/modelscope/modelscope/blob/master/modelscope/hub/file_download.py",
+  "large_weight_scope": "Stage2 only, private acceptance inputs; Stage1 not downloaded",
+  "stage2_training_dependency_closure_verified": true,
+  "weights_distributed": false
+}

@@ -1,0 +1,2186 @@
+{
+  "status": "requires_portability_refactor_before_training_or_closed_loop_eval",
+  "files": [
+    {
+      "file": "sources/evaluation/release/compact_recorder.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201"
+      ]
+    },
+    {
+      "file": "sources/evaluation/release/figure_renderer.py",
+      "references": [
+        "private-provenance:sha256:68c2c639e8e785f002c57200a1c48965efa4ca9274b5b009bd9b723845f45581",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201"
+      ]
+    },
+    {
+      "file": "sources/evaluation/release/figure_renderer_optimized.py",
+      "references": [
+        "private-provenance:sha256:68c2c639e8e785f002c57200a1c48965efa4ca9274b5b009bd9b723845f45581",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201"
+      ]
+    },
+    {
+      "file": "sources/evaluation/release/fullspeed.py",
+      "references": [
+        "/mnt/pfs/ct0odu/"
+      ]
+    },
+    {
+      "file": "sources/evaluation/release/runtime_admission.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/bootstrap_envs.py",
+      "references": [
+        "/root/miniforge/bin/python3"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/cross_task_speed_20261202/all_models_default_20261202/rollout.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/cross_task_speed_20261202/all_models_default_20261202"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/cross_task_speed_20261202/all_models_default_20261202/runtime_admission.before.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/cross_task_speed_20261202/all_models_default_20261202/runtime_admission.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/cross_task_speed_20261202/pi05_apartment_H04_H05_20261202/build_active.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/cross_task_speed_20261202/pi05_apartment_H04_H05_20261202",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/policy_speed_20261202/apartment_render_20261202/v3"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/cross_task_speed_20261202/pi05_apartment_H04_H05_20261202/compare_dispatch.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/cross_task_speed_20261202/pi05_apartment_H04_H05_20261202"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/cross_task_speed_20261202/pi05_apartment_H04_H05_20261202/follow_industry_recovery.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/cross_task_speed_20261202/pi05_apartment_H04_H05_20261202"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/cross_task_speed_20261202/pi05_apartment_H04_H05_20261202/phase1-apartment_native.py",
+      "references": [
+        "private-provenance:sha256:68c2c639e8e785f002c57200a1c48965efa4ca9274b5b009bd9b723845f45581",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/releases/outcome_compact_v2_20261202"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/cross_task_speed_20261202/pi05_apartment_H04_H05_20261202/refine_product.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/cross_task_speed_20261202/pi05_apartment_H04_H05_20261202",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/policy_speed_20261202/apartment_render_20261202/v3"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/cross_task_speed_20261202/pi05_apartment_H04_H05_20261202/verify_native.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/cross_task_speed_20261202/pi05_apartment_H04_H05_20261202",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/policy_speed_20261202/apartment_render_20261202/v3"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/cross_task_speed_20261202/pi05_apartment_H05_H06_20261203/sampler.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/cross_task_speed_20261202/pi05_apartment_H05_H06_20261203"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/cross_task_speed_20261202/pi05_office_retail_20261203/figure_renderer_optimized.py",
+      "references": [
+        "private-provenance:sha256:68c2c639e8e785f002c57200a1c48965efa4ca9274b5b009bd9b723845f45581",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/releases/outcome_compact_v2_20261202"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/cross_task_speed_20261202/psi0_gripper_scenes_20261203/sample.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/cross_task_speed_20261202/psi0_gripper_scenes_20261203"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/cross_task_speed_20261202/psi0_three_tasks_20261203/pair.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/cross_task_speed_20261202/psi0_extra_isaac_20261203",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/cross_task_speed_20261202/psi0_three_tasks_20261203"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/cross_task_speed_20261202/psi0_three_tasks_20261203/sample.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/cross_task_speed_20261202/psi0_three_tasks_20261203"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/cross_task_speed_20261202/xr_industry_resident_20261202/check_live_models.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/cross_task_speed_20261202/xr_industry_resident_20261202"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/fetch_qwen_assets.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/finish_compact_export.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/fivefinger_newS01_r03_20261203/terminal_only/install_assets.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/fivefinger_newS01_r03_20261203/terminal_only/render.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/runtime/dexhuman_20261204/materialized"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/fivefinger_newS01_r03_20261203/terminal_only/runtime.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/fleet_eval_tuning_20261203/gpu0_retail_2202/post_sample.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/fleet_eval_tuning_20261203/gpu0_retail_2202/sample.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/fleet_eval_tuning_20261203/incoming/runtime_admission.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/fleet_eval_tuning_20261203/office-render-candidate/figure_renderer_optimized.py",
+      "references": [
+        "private-provenance:sha256:68c2c639e8e785f002c57200a1c48965efa4ca9274b5b009bd9b723845f45581",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/releases/outcome_compact_v2_20261202"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/fleet_eval_tuning_20261203/previous/pre-product-v3-figure_renderer_optimized.py",
+      "references": [
+        "private-provenance:sha256:68c2c639e8e785f002c57200a1c48965efa4ca9274b5b009bd9b723845f45581",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/releases/outcome_compact_v2_20261202"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/fleet_eval_tuning_20261203/previous/runtime_admission.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/fleet_eval_tuning_20261203/previous/stage2-figure_renderer_optimized.py",
+      "references": [
+        "private-provenance:sha256:68c2c639e8e785f002c57200a1c48965efa4ca9274b5b009bd9b723845f45581",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/releases/outcome_compact_v2_20261202"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/fleet_eval_tuning_20261203/retail-product-v3/figure_renderer_optimized.py",
+      "references": [
+        "private-provenance:sha256:68c2c639e8e785f002c57200a1c48965efa4ca9274b5b009bd9b723845f45581",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/releases/outcome_compact_v2_20261202"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/formal_review_20261203_zavkokch/audit_conservative.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/h05_binding_e04_7rne"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/formal_review_20261203_zavkokch/audit_reviews.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/h05_binding_e04_7rne"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/formal_review_20261203_zavkokch/batch_x3yyvivq/audit_conservative.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/h05_binding_e04_7rne"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/formal_review_20261203_zavkokch/batch_x3yyvivq/audit_reviews.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/h05_binding_e04_7rne"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/formal_review_followup_20261203_e3tkfqge/additional-28h6_oij/friction_bounds.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/formal_review_20261203_zavkokch"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/formal_review_followup_20261203_e3tkfqge/additional-28h6_oij/mechanics.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/formal_review_20261203_zavkokch"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/formal_review_followup_20261203_e3tkfqge/additional-28h6_oij/physics_checks.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/formal_review_20261203_zavkokch"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/formal_review_followup_20261203_e3tkfqge/additional-28h6_oij/replay_recorded.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/formal_review_20261203_zavkokch"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/formal_review_followup_20261203_e3tkfqge/additional-28h6_oij/replay_toy.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/formal_review_20261203_zavkokch"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/formal_review_followup_20261203_e3tkfqge/additional-m4tgm2a4/mechanics.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/formal_review_20261203_zavkokch"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/formal_review_followup_20261203_e3tkfqge/additional-m4tgm2a4/physics_checks.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/formal_review_20261203_zavkokch"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/formal_review_followup_20261203_e3tkfqge/additional-m4tgm2a4/replay_recorded.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/formal_review_20261203_zavkokch"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/formal_review_followup_20261203_e3tkfqge/additional-t6lkg1e1/friction_bounds.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/formal_review_20261203_zavkokch"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/formal_review_followup_20261203_e3tkfqge/additional-t6lkg1e1/mechanics.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/formal_review_20261203_zavkokch"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/formal_review_followup_20261203_e3tkfqge/additional-t6lkg1e1/physics_checks.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/formal_review_20261203_zavkokch"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/formal_review_followup_20261203_e3tkfqge/additional-t6lkg1e1/replay_recorded.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/formal_review_20261203_zavkokch"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/formal_review_followup_20261203_e3tkfqge/additional-t6lkg1e1/replay_toy.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/formal_review_20261203_zavkokch"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/formal_review_followup_20261203_e3tkfqge/exact_windows.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/formal_review_20261203_zavkokch"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/formal_review_followup_20261203_e3tkfqge/finalize_review.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/formal_review_20261203_zavkokch"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/formal_review_followup_20261203_e3tkfqge/friction_bounds.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/formal_review_20261203_zavkokch"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/formal_review_followup_20261203_e3tkfqge/mechanics.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/formal_review_20261203_zavkokch"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/formal_review_followup_20261203_e3tkfqge/physics_checks.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/formal_review_20261203_zavkokch"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/formal_review_followup_20261203_e3tkfqge/r05_operator_hmdtdozp/apply_r05.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/formal_review_20261203_zavkokch",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/formal_review_followup_20261203_e3tkfqge"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/formal_review_followup_20261203_e3tkfqge/replay_controls.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/formal_review_20261203_zavkokch"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/formal_review_followup_20261203_e3tkfqge/replay_grip.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/formal_review_20261203_zavkokch"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/formal_review_followup_20261203_e3tkfqge/replay_recorded.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/formal_review_20261203_zavkokch"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/formal_review_followup_20261203_e3tkfqge/replay_toy.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/formal_review_20261203_zavkokch"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/gripper4_runtime_20261203/before/runtime_admission.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/gripper4_runtime_20261203/xr1/h01_training.py",
+      "references": [
+        "private-provenance:sha256:cb49fcc01ae20ed5ce1cfe776a18676c32e0754174f31bf8e82e5d39494a8ded"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/gripper4_runtime_20261203/xr1/source/deploy/real_robot/root_path.py",
+      "references": [
+        "/home/a/Dev/bamboo/",
+        "/home/agilex/Dev/bamboo/",
+        "/home/bamboofan/EmbodiedAI",
+        "/home/eai/Dev/bamboo"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/gripper4_runtime_20261203/xr1/source/lerobot/common/policies/pi0/conversion_scripts/convert_pi0_to_hf_lerobot.py",
+      "references": [
+        "/home/remi_cadene/.cache/openpi/openpi-assets/checkpoints/pi0_aloha_sim/params",
+        "/home/remi_cadene/.cache/openpi/openpi-assets/checkpoints/pi0_aloha_sim_pytorch",
+        "/home/remi_cadene/.cache/openpi/openpi-assets/checkpoints/pi0_base/params",
+        "/home/remi_cadene/.cache/openpi/openpi-assets/checkpoints/pi0_base_pytorch"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/gripper4_runtime_20261203/xr1/source/lerobot/common/policies/xr1/modeling_xr1_stage2.py",
+      "references": [
+        "private-provenance:sha256:815e197fe66df553783a1a076446e9ce933e4e717875c6421f9bc12151e944c2"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/native_batch/common.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/native_batch/discover_weights.py",
+      "references": [
+        "private-provenance:sha256:fd94df57f66deac2953247d425dd880334bfc68d5d546d43e77734e8921ad6a2"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/native_batch/office_xr_builder.py",
+      "references": [
+        "private-provenance:sha256:ccc08a9e34f38ef5f1b41d844dbae22e78445a0544c1e6f3c70038477564ec9e"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/native_common.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/policy_speed_20261202/apartment_render_20261202/apartment_native.py",
+      "references": [
+        "private-provenance:sha256:68c2c639e8e785f002c57200a1c48965efa4ca9274b5b009bd9b723845f45581",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/releases/outcome_compact_v2_20261202"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/policy_speed_20261202/apartment_render_20261202/v1/apartment_native.py",
+      "references": [
+        "private-provenance:sha256:68c2c639e8e785f002c57200a1c48965efa4ca9274b5b009bd9b723845f45581",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/releases/outcome_compact_v2_20261202"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/policy_speed_20261202/apartment_render_20261202/v2/apartment_native.py",
+      "references": [
+        "private-provenance:sha256:68c2c639e8e785f002c57200a1c48965efa4ca9274b5b009bd9b723845f45581",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/releases/outcome_compact_v2_20261202"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/policy_speed_20261202/apartment_render_20261202/v3/apartment_native.py",
+      "references": [
+        "private-provenance:sha256:68c2c639e8e785f002c57200a1c48965efa4ca9274b5b009bd9b723845f45581",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/releases/outcome_compact_v2_20261202"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/policy_speed_20261202/industry_render_20261202/factory_native.py",
+      "references": [
+        "private-provenance:sha256:68c2c639e8e785f002c57200a1c48965efa4ca9274b5b009bd9b723845f45581",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/releases/outcome_compact_v2_20261202"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/policy_speed_20261202/industry_render_20261202/monitor.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/offline_eval_20261202/policy_speed_20261202/industry_render_20261202"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/policy_speed_20261202/industry_render_v2_20261202/factory_native.py",
+      "references": [
+        "private-provenance:sha256:68c2c639e8e785f002c57200a1c48965efa4ca9274b5b009bd9b723845f45581",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201/releases/outcome_compact_v2_20261202"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/policy_speed_20261202/measure_policy_rates.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/prepare_native_batch.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/probe_native_policy.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/renderer_pilot_gpu0_gpu4_20261202/figure_renderer_optimized.py",
+      "references": [
+        "private-provenance:sha256:68c2c639e8e785f002c57200a1c48965efa4ca9274b5b009bd9b723845f45581",
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/smoke_compact_runtime.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/smoke_model.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/validate_export_isaac.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/validate_remaining_models.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/verify_low_contrast_replay.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/verify_portable_archive.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/verify_renderer_registration.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201"
+      ]
+    },
+    {
+      "file": "sources/evaluation/service/xiaomi_true_batch_20261203/formal_batch2/measure_formal.py",
+      "references": [
+        "/mnt/pfs/ct0odu/workspace/guobench_fullspeed_eval_20261201"
+      ]
+    },
+    {
+      "file": "sources/models/FastWAM/train_apartment_h01_h08.py",
+      "references": [
+        "private-provenance:sha256:ca9c209cb51088996a94dba7ed2f7a0a67e49391549a30dd2c8d3d6d5a63386b",
+        "private-provenance:sha256:7fda6c70fe2652db37587161bc8ada4233053729f4896b60350f214986dff0ff",
+        "private-provenance:sha256:a577fe48edb3a87bca550333d5c96144852d73def8d4ef4ce523c9c2965f1f78",
+        "private-provenance:sha256:debba8584af13ee786c1aa66406f455709babe80f4af369c84ae56d90fecb8d9",
+        "private-provenance:sha256:0d14673e485fb272c0a129d178e888564759595b49f2faf6179c37ade41136f3"
+      ]
+    },
+    {
+      "file": "sources/models/Isaac-GR00T/tests/examples/test_libero.py",
+      "references": [
+        "/root/.local/share/uv/python/...,"
+      ]
+    },
+    {
+      "file": "sources/models/OpenWAM/.benchmark_deps/deepspeed/deepspeed/ops/op_builder/xpu/builder.py",
+      "references": [
+        "/home/user/miniforge3/envs/myenv"
+      ]
+    },
+    {
+      "file": "sources/models/Psi0/baselines/act/act_inference.py",
+      "references": [
+        "/home/jliu/we_learn",
+        "/home/jliu/we_learn/.env"
+      ]
+    },
+    {
+      "file": "sources/models/Psi0/baselines/dp/dp_inference.py",
+      "references": [
+        "/home/jliu/we_learn",
+        "/home/jliu/we_learn/.env"
+      ]
+    },
+    {
+      "file": "sources/models/Psi0/real/teleop/replay_whole_body.py",
+      "references": [
+        "/home/replay"
+      ]
+    },
+    {
+      "file": "sources/models/Psi0/real/teleop/robot_control/hand_retargeting.py",
+      "references": [
+        "/home/en/G1_developer/dexterous_hand"
+      ]
+    },
+    {
+      "file": "sources/models/Psi0/real/teleop/robot_control/robot_hand_inspire.py",
+      "references": [
+        "/home/en/G1_developer/inspire_dfx_dexterous_hand",
+        "/home/en/G1_developer/inspire_dfx_dexterous_hand,"
+      ]
+    },
+    {
+      "file": "sources/models/Psi0/scripts/data/split_lerobot_by_task.py",
+      "references": [
+        "/home/songlin/hfm/data/g1_sonic_lerobot_0810_merged_train",
+        "/home/songlin/hfm/data/g1_sonic_lerobot_0810_merged_train_pnp"
+      ]
+    },
+    {
+      "file": "sources/models/Psi0/scripts/viz/viz_episode_g1_sonic.py",
+      "references": [
+        "/home/songlin/hfm/data/g1_sonic_lerobot_0810_merged_train"
+      ]
+    },
+    {
+      "file": "sources/models/Psi0/src/egovla/VILA/llava/cli/analyze.py",
+      "references": [
+        "/home/jasonlu/workspace/VILA/runs/eval/qwen2-vl-7b-dynamic-pretrain_sft-20240908141045",
+        "/home/zhijianl/workspace/runs/eval/qwen2-7b-instruct-sft-20240826233532"
+      ]
+    },
+    {
+      "file": "sources/models/Psi0/src/egovla/human_plan/utils/legacy/nn_retarget.py",
+      "references": [
+        "/home/xiaolwang/new_home/datasets/Manipulation-Summer/otv_isaaclab_hf_v3/HF_hand_V1_train"
+      ]
+    },
+    {
+      "file": "sources/models/Psi0/src/egovla/human_plan/utils/nn_retarget.py",
+      "references": [
+        "/home/xiaolwang/new_home/datasets/Manipulation-Summer/otv_isaaclab_hf_v3/HF_hand_V1_train"
+      ]
+    },
+    {
+      "file": "sources/models/Psi0/src/gr00t/gr00t/model/modules/nvidia/Eagle-Block2A-2B-v2/processing_eagle3_vl.py",
+      "references": [
+        "/home/zhidingy/workspace/libs/eagle/Eagle2/"
+      ]
+    },
+    {
+      "file": "sources/models/XR-1/source/deploy/real_robot/root_path.py",
+      "references": [
+        "/home/a/Dev/bamboo/",
+        "/home/agilex/Dev/bamboo/",
+        "/home/bamboofan/EmbodiedAI",
+        "/home/eai/Dev/bamboo"
+      ]
+    },
+    {
+      "file": "sources/models/XR-1/source/lerobot/common/policies/pi0/conversion_scripts/convert_pi0_to_hf_lerobot.py",
+      "references": [
+        "/home/remi_cadene/.cache/openpi/openpi-assets/checkpoints/pi0_aloha_sim/params",
+        "/home/remi_cadene/.cache/openpi/openpi-assets/checkpoints/pi0_aloha_sim_pytorch",
+        "/home/remi_cadene/.cache/openpi/openpi-assets/checkpoints/pi0_base/params",
+        "/home/remi_cadene/.cache/openpi/openpi-assets/checkpoints/pi0_base_pytorch"
+      ]
+    },
+    {
+      "file": "sources/models/pi05/external/lerobot/lerobot/common/policies/pi0/conversion_scripts/convert_pi0_to_hf_lerobot.py",
+      "references": [
+        "/home/remi_cadene/.cache/openpi/openpi-assets/checkpoints/pi0_aloha_sim/params",
+        "/home/remi_cadene/.cache/openpi/openpi-assets/checkpoints/pi0_aloha_sim_pytorch",
+        "/home/remi_cadene/.cache/openpi/openpi-assets/checkpoints/pi0_base/params",
+        "/home/remi_cadene/.cache/openpi/openpi-assets/checkpoints/pi0_base_pytorch"
+      ]
+    },
+    {
+      "file": "sources/models/pi05/external/openpi/examples/aloha_real/robot_utils.py",
+      "references": [
+        "/home/lucyshi/Desktop/sample.jpg"
+      ]
+    },
+    {
+      "file": "sources/models/pi05/external/openpi/examples/convert_jax_model_to_pytorch.py",
+      "references": [
+        "/home/$USER/.cache/openpi/openpi-assets/checkpoints/pi05_droid",
+        "/home/$USER/.cache/openpi/openpi-assets/checkpoints/pi05_droid_pytorch",
+        "/home/$USER/.cache/openpi/openpi-assets/checkpoints/pi0_aloha_sim",
+        "/home/$USER/.cache/openpi/openpi-assets/checkpoints/pi0_aloha_sim_pytorch",
+        "/home/$USER/.cache/openpi/openpi-assets/checkpoints/pi0_droid",
+        "/home/$USER/.cache/openpi/openpi-assets/checkpoints/pi0_droid_pytorch"
+      ]
+    },
+    {
+      "file": "sources/models/pi05/prepare_datasets.py",
+      "references": [
+        "private-provenance:sha256:ca9c209cb51088996a94dba7ed2f7a0a67e49391549a30dd2c8d3d6d5a63386b",
+        "private-provenance:sha256:00d30ccf7ff7a921da3fc69b50a5c9a46e0648a8aabc7116ae4e4efcd12709f3"
+      ]
+    },
+    {
+      "file": "sources/models/starvla/launch_80k.py",
+      "references": [
+        "private-provenance:sha256:00d30ccf7ff7a921da3fc69b50a5c9a46e0648a8aabc7116ae4e4efcd12709f3",
+        "private-provenance:sha256:986be32b79cb9232798a5a9b00e6c738aca44c7071b0f51c6e7b2700da80c6c4"
+      ]
+    },
+    {
+      "file": "sources/scoring/robocasa-tools/check_g1_r10_cart_scoring.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/scoring/robocasa-tools/check_g1_scoring_floor_drop.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/scoring/robocasa-tools/check_g1_scoring_h10_deposit.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/scoring/robocasa-tools/check_g1_scoring_h10_pedal.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/scoring/robocasa-tools/check_g1_scoring_observer.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/scoring/robocasa-tools/check_g1_scoring_region_cache.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/scoring/robocasa-tools/check_i10_cart_to_conveyor.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/scoring/robocasa-tools/check_i10_quality_cycles.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/scoring/robocasa-tools/g1_humanoidbench_eval.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/scoring/robocasa-tools/g1_sonic_data_exporter.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3"
+      ]
+    },
+    {
+      "file": "sources/scoring/robocasa-tools/g1_sonic_demo.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3"
+      ]
+    },
+    {
+      "file": "sources/scoring/robocasa-tools/sonic_cpu_backend/__init__.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:9a3d20bf05e9156cba5bf16824777d1559e6894b66987a498de6df75c0e50a42",
+        "private-provenance:sha256:53de3d3f2b5ef5884777be073fafadc8054f5281afc6d3c9736234cde6c6c607"
+      ]
+    },
+    {
+      "file": "sources/scoring/workspace/trajectory-score-viewer/check_reference_efficiency.py",
+      "references": [
+        "private-provenance:sha256:fcf44bc18d153bdd0bcfa4aad0360f491f6ea45b52705ed0e1bb0692ba8d91b0"
+      ]
+    },
+    {
+      "file": "sources/scoring/workspace/trajectory-score-viewer/server.py",
+      "references": [
+        "private-provenance:sha256:fcf44bc18d153bdd0bcfa4aad0360f491f6ea45b52705ed0e1bb0692ba8d91b0"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/control/compare_rebuild_known.py",
+      "references": [
+        "private-provenance:sha256:e9eeb799aeb237daea3d99aaa18cffba86fbcb3291c277b96f6528ffe92e7073"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/control/rebuild_canonical_models.py",
+      "references": [
+        "private-provenance:sha256:465ed93aa21eb7724f7d243a6ad77b5a4dd03a8b0e4da577bf3bda6127b635e3",
+        "private-provenance:sha256:9824abf0966c21fc51c46e046c16cb96bd18a48166c2c20c7d9dce64149896a9",
+        "private-provenance:sha256:64b3905307a8a5d5ed00b825001636d47f7fd62ef71c4a4eacf57d89050a8099"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/control/rebuild_models.py",
+      "references": [
+        "private-provenance:sha256:465ed93aa21eb7724f7d243a6ad77b5a4dd03a8b0e4da577bf3bda6127b635e3",
+        "private-provenance:sha256:e68b40a0afbb4ed1cf6e793d0508b3cf8fedec5fff1f7063f01b7a2e8a6bb8d5"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/control/receive_scene_models.py",
+      "references": [
+        "private-provenance:sha256:20f1f8bb047e84929dcd2816af50f22cd6694233a28a15504af9db51811190a9"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/discover_weights.py",
+      "references": [
+        "private-provenance:sha256:fd94df57f66deac2953247d425dd880334bfc68d5d546d43e77734e8921ad6a2"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/audit_H01_beverage_contacts.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/build_g1_dex3_assets.py",
+      "references": [
+        "private-provenance:sha256:94d70c5c4b6d661079e4970fc4798b609bd30b12b69053463cea760f33041471"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/build_photo_conference_assets.py",
+      "references": [
+        "private-provenance:sha256:b71412f6a3a89bac1ed3e4df2930ef9a37bad7832492c9194317628964a8fa99"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/capture_reset_appearance.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_contact_scope.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_dataset_token_sender.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:f6910c6914d8220d5c2f6be19e927ade483aa31bb769ac49192abda36cf04ee9",
+        "private-provenance:sha256:cccad635de64b4c3b92bca3fa6ef87de416f354e14784ec8fbf2415370275953"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_deferred_dataset.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_factory_part_candidates.py",
+      "references": [
+        "private-provenance:sha256:97b18d2f76093434dd5ba5b1ffb0f8a5caeb62b8aea10f17fa53588ff546f735"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_h07_washer_collision.py",
+      "references": [
+        "private-provenance:sha256:634dd013b83437864bc9814b7cd175b1fc97c6124baa805ce85bd88cfb24181e"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_h10_head_camera.py",
+      "references": [
+        "private-provenance:sha256:990af3158dea006c0af2dd9c774ad9e6e5bd24864c5f1623a8d63e93b0ae17ac",
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_humanoidbench.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_humanoidbench_camera_mounts.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_humanoidbench_cup_diameter.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_humanoidbench_dex3.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_humanoidbench_display.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_humanoidbench_factory_cart.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_humanoidbench_factory_realtime.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_humanoidbench_frontend.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_humanoidbench_policy_latency.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_i09_push_freeze.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_i10_edge_placement.py",
+      "references": [
+        "private-provenance:sha256:6ff328b8f744d9329af6e9a1d20293310601bacf5307456069e188b04f255d2b"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_left_parts_mapping.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_magnetic_board.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_o04_terminal_freeze.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_o05_meeting_table.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_o06_push_freeze.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_o07_single_hand.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_o08_place_freeze.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_o10_eraser_friction.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_o11_drawer.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_pico_pitch.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_pico_tracking_guard.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_pose_alignment.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_pose_pause_live.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_r07_door_physics.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa",
+        "private-provenance:sha256:8f7b60b551c23f9fb0e53b0a26c2d7d2607f84682c4beebec471d7df561db5af"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_r07_handle.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_r08_bending_fall.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_r08_handle.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_r10_cart_scoring.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_r11_barcode.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_reviewed_retail_geometry.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_scene_appearance.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_scene_reset.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_scoring_floor_drop.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_scoring_h10_deposit.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_scoring_h10_pedal.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_scoring_observer.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_scoring_region_cache.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_sonic_collection.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_sonic_cpu_engine.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_sonic_teleop.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_spatial_pipeline.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_spatial_randomization.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_tactile.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_task_expansion_integration.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_teleop_monitor.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_g1_tracking_wait.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_i10_cart_to_conveyor.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_i10_conveyor_surface.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa",
+        "private-provenance:sha256:6ff328b8f744d9329af6e9a1d20293310601bacf5307456069e188b04f255d2b"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/check_i10_quality_cycles.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/g1_head_camera_view.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/g1_humanoidbench_eval.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/g1_humanoidbench_teleop.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/g1_sonic_collection.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/g1_sonic_data_exporter.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/g1_sonic_demo.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/play_g1_action_dataset.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/prepare_H02_clean.py",
+      "references": [
+        "private-provenance:sha256:bacb93c5720def827a949dcb3312c21a19ad4466d2d19afb77f103ffbe4e3299"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/render_H02_clean_batches.py",
+      "references": [
+        "private-provenance:sha256:bacb93c5720def827a949dcb3312c21a19ad4466d2d19afb77f103ffbe4e3299"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/run_H02_head48_pipeline.py",
+      "references": [
+        "private-provenance:sha256:560759b6bf7debd97b53b93b68e7c869c3aa118ff44b59c0d6eb54d30e81d483",
+        "private-provenance:sha256:0d3c331465f13401890f7b84073c43c9b89f6d353a1379876200f0a6357ab9af",
+        "private-provenance:sha256:998596dccc01d90cc2f53de388acdf45c1f4fd5bf27d6140b4e24f6872243961",
+        "private-provenance:sha256:9925a3da3c16c6f899fde573787c0ac595affd96ab0a019a42fbcfeb47dfb369",
+        "private-provenance:sha256:e932c045344fb0d8086fa3bfa09ab6b258d3ef509ab46dd9a45377dcd0c37035"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/sonic_cpu_backend/__init__.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:9a3d20bf05e9156cba5bf16824777d1559e6894b66987a498de6df75c0e50a42",
+        "private-provenance:sha256:53de3d3f2b5ef5884777be073fafadc8054f5281afc6d3c9736234cde6c6c607"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/test_g1_sim_pause.py",
+      "references": [
+        "private-provenance:sha256:da0b83325517c14b2c437f9312e97276310a3e9cd51827a114daf5285015d283"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/test_operation_regions.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa",
+        "private-provenance:sha256:15963423ef40599b6afd64ca0fcbd2e7a0912ef14953bcd5df8a9b91aa51b85b"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/native/robocasa-tools/view_humanoidbench_task.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/office_8/office_xr_builder.py",
+      "references": [
+        "private-provenance:sha256:ccc08a9e34f38ef5f1b41d844dbae22e78445a0544c1e6f3c70038477564ec9e"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/common.py",
+      "references": [
+        "private-provenance:sha256:fdb1560e3fda9daf98cf30d6c298fcd5a0ebbf5ce4c495e7736d0374350de0d8"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/control/manager.py",
+      "references": [
+        "private-provenance:sha256:67d87096c301b0cd19b26086bff24917469fb4e95f24f365eed362b0326eae87"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/discover_weights.py",
+      "references": [
+        "private-provenance:sha256:fd94df57f66deac2953247d425dd880334bfc68d5d546d43e77734e8921ad6a2"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/audit_H01_beverage_contacts.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/build_g1_dex3_assets.py",
+      "references": [
+        "private-provenance:sha256:94d70c5c4b6d661079e4970fc4798b609bd30b12b69053463cea760f33041471"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/build_photo_conference_assets.py",
+      "references": [
+        "private-provenance:sha256:b71412f6a3a89bac1ed3e4df2930ef9a37bad7832492c9194317628964a8fa99"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/capture_reset_appearance.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_contact_scope.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_dataset_token_sender.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:f6910c6914d8220d5c2f6be19e927ade483aa31bb769ac49192abda36cf04ee9",
+        "private-provenance:sha256:cccad635de64b4c3b92bca3fa6ef87de416f354e14784ec8fbf2415370275953"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_deferred_dataset.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_factory_part_candidates.py",
+      "references": [
+        "private-provenance:sha256:97b18d2f76093434dd5ba5b1ffb0f8a5caeb62b8aea10f17fa53588ff546f735"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_h07_washer_collision.py",
+      "references": [
+        "private-provenance:sha256:634dd013b83437864bc9814b7cd175b1fc97c6124baa805ce85bd88cfb24181e"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_h10_head_camera.py",
+      "references": [
+        "private-provenance:sha256:990af3158dea006c0af2dd9c774ad9e6e5bd24864c5f1623a8d63e93b0ae17ac",
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_humanoidbench.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_humanoidbench_camera_mounts.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_humanoidbench_cup_diameter.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_humanoidbench_dex3.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_humanoidbench_display.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_humanoidbench_factory_cart.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_humanoidbench_factory_realtime.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_humanoidbench_frontend.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_humanoidbench_policy_latency.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_i09_push_freeze.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_i10_edge_placement.py",
+      "references": [
+        "private-provenance:sha256:6ff328b8f744d9329af6e9a1d20293310601bacf5307456069e188b04f255d2b"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_left_parts_mapping.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_magnetic_board.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_o04_terminal_freeze.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_o05_meeting_table.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_o06_push_freeze.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_o07_single_hand.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_o08_place_freeze.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_o10_eraser_friction.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_o11_drawer.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_pico_pitch.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_pico_tracking_guard.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_pose_alignment.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_pose_pause_live.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_r07_door_physics.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa",
+        "private-provenance:sha256:8f7b60b551c23f9fb0e53b0a26c2d7d2607f84682c4beebec471d7df561db5af"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_r07_handle.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_r08_bending_fall.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_r08_handle.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_r10_cart_scoring.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_r11_barcode.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_reviewed_retail_geometry.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_scene_appearance.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_scene_reset.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_scoring_floor_drop.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_scoring_h10_deposit.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_scoring_h10_pedal.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_scoring_observer.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_scoring_region_cache.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_sonic_collection.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_sonic_cpu_engine.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_sonic_teleop.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_spatial_pipeline.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_spatial_randomization.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_tactile.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_task_expansion_integration.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_teleop_monitor.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_g1_tracking_wait.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_i10_cart_to_conveyor.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_i10_conveyor_surface.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa",
+        "private-provenance:sha256:6ff328b8f744d9329af6e9a1d20293310601bacf5307456069e188b04f255d2b"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/check_i10_quality_cycles.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/g1_head_camera_view.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/g1_humanoidbench_eval.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/g1_humanoidbench_teleop.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/g1_sonic_collection.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/g1_sonic_data_exporter.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/g1_sonic_demo.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/play_g1_action_dataset.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/prepare_H02_clean.py",
+      "references": [
+        "private-provenance:sha256:bacb93c5720def827a949dcb3312c21a19ad4466d2d19afb77f103ffbe4e3299"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/render_H02_clean_batches.py",
+      "references": [
+        "private-provenance:sha256:bacb93c5720def827a949dcb3312c21a19ad4466d2d19afb77f103ffbe4e3299"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/run_H02_head48_pipeline.py",
+      "references": [
+        "private-provenance:sha256:560759b6bf7debd97b53b93b68e7c869c3aa118ff44b59c0d6eb54d30e81d483",
+        "private-provenance:sha256:0d3c331465f13401890f7b84073c43c9b89f6d353a1379876200f0a6357ab9af",
+        "private-provenance:sha256:998596dccc01d90cc2f53de388acdf45c1f4fd5bf27d6140b4e24f6872243961",
+        "private-provenance:sha256:9925a3da3c16c6f899fde573787c0ac595affd96ab0a019a42fbcfeb47dfb369",
+        "private-provenance:sha256:e932c045344fb0d8086fa3bfa09ab6b258d3ef509ab46dd9a45377dcd0c37035"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/sonic_cpu_backend/__init__.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:9a3d20bf05e9156cba5bf16824777d1559e6894b66987a498de6df75c0e50a42",
+        "private-provenance:sha256:53de3d3f2b5ef5884777be073fafadc8054f5281afc6d3c9736234cde6c6c607"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/test_g1_sim_pause.py",
+      "references": [
+        "private-provenance:sha256:da0b83325517c14b2c437f9312e97276310a3e9cd51827a114daf5285015d283"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/test_operation_regions.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3",
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa",
+        "private-provenance:sha256:15963423ef40599b6afd64ca0fcbd2e7a0912ef14953bcd5df8a9b91aa51b85b"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robocasa-tools/view_humanoidbench_task.py",
+      "references": [
+        "private-provenance:sha256:e0255e2046d84784c2766779179ac7642e7967473ab70da9444c85d5036de0aa"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/native/robosuite/robosuite/controllers/g1_sonic_controller.py",
+      "references": [
+        "private-provenance:sha256:bd598a98d7682d4be64b0908a37ad71ffda92c1e9becac5472e6bba0d8e032d3"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/office_xr_builder.py",
+      "references": [
+        "private-provenance:sha256:ccc08a9e34f38ef5f1b41d844dbae22e78445a0544c1e6f3c70038477564ec9e"
+      ]
+    },
+    {
+      "file": "sources/simulation/retail_8/retail_reference.py",
+      "references": [
+        "private-provenance:sha256:708764803f34aac0441852da8ecb6455677d5b68b065ff5857b98936f26086ea"
+      ]
+    },
+    {
+      "file": "sources/training/apartment_v3_7models_20261130/common.py",
+      "references": [
+        "private-provenance:sha256:3f646dc3b6e965c97e4fe49ba3741f7b0b400ad7324555edf5be1ed1fd325727"
+      ]
+    },
+    {
+      "file": "sources/training/apartment_v3_7models_20261130/groot_entry.py",
+      "references": [
+        "private-provenance:sha256:798f4ff8d8dedf3aa5f0195fcdf482be77b2e1c07b3ec0b707da3ecce8c7d4da"
+      ]
+    },
+    {
+      "file": "sources/training/apartment_v3_7models_20261130/h01_training.py",
+      "references": [
+        "private-provenance:sha256:cb49fcc01ae20ed5ce1cfe776a18676c32e0754174f31bf8e82e5d39494a8ded"
+      ]
+    },
+    {
+      "file": "sources/training/apartment_v3_7models_20261130/pi05_io_calibrate.py",
+      "references": [
+        "private-provenance:sha256:55f8c026348a284085842040f48fc38a8d576f6bd2f9115de2867714a4d394ec"
+      ]
+    },
+    {
+      "file": "sources/training/apartment_v3_7models_20261130/queue_cache_view.py",
+      "references": [
+        "private-provenance:sha256:9029536906878e90303ec10de36217e59c1db08c35da77fd455422358e0768de"
+      ]
+    },
+    {
+      "file": "sources/training/apartment_v3_7models_20261130/register_wam_models.py",
+      "references": [
+        "private-provenance:sha256:0d14673e485fb272c0a129d178e888564759595b49f2faf6179c37ade41136f3"
+      ]
+    },
+    {
+      "file": "sources/training/dex_fivefinger_newS01_20261203/deployment/launch.py",
+      "references": [
+        "private-provenance:sha256:fd94df57f66deac2953247d425dd880334bfc68d5d546d43e77734e8921ad6a2"
+      ]
+    },
+    {
+      "file": "sources/training/dex_fivefinger_newS01_20261203/psi/dex_entry.py",
+      "references": [
+        "private-provenance:sha256:3f646dc3b6e965c97e4fe49ba3741f7b0b400ad7324555edf5be1ed1fd325727"
+      ]
+    },
+    {
+      "file": "sources/training/dex_fivefinger_newS01_20261203/psi/train_wuji20.py",
+      "references": [
+        "private-provenance:sha256:3f646dc3b6e965c97e4fe49ba3741f7b0b400ad7324555edf5be1ed1fd325727",
+        "/root/.cache"
+      ]
+    },
+    {
+      "file": "sources/training/dex_fivefinger_newS01_20261203/xr1/dex_entry.py",
+      "references": [
+        "private-provenance:sha256:cb49fcc01ae20ed5ce1cfe776a18676c32e0754174f31bf8e82e5d39494a8ded",
+        "/root/.cache"
+      ]
+    },
+    {
+      "file": "sources/training/dex_fivefinger_newS01_20261203/xr1/h01_training.py",
+      "references": [
+        "private-provenance:sha256:cb49fcc01ae20ed5ce1cfe776a18676c32e0754174f31bf8e82e5d39494a8ded"
+      ]
+    },
+    {
+      "file": "sources/training/dex_fivefinger_newS01_20261203/xr1/source/lerobot/common/policies/pi0/conversion_scripts/convert_pi0_to_hf_lerobot.py",
+      "references": [
+        "/home/remi_cadene/.cache/openpi/openpi-assets/checkpoints/pi0_aloha_sim/params",
+        "/home/remi_cadene/.cache/openpi/openpi-assets/checkpoints/pi0_aloha_sim_pytorch",
+        "/home/remi_cadene/.cache/openpi/openpi-assets/checkpoints/pi0_base/params",
+        "/home/remi_cadene/.cache/openpi/openpi-assets/checkpoints/pi0_base_pytorch"
+      ]
+    },
+    {
+      "file": "sources/training/fixed_lane_profiles_20261202/launch.py",
+      "references": [
+        "private-provenance:sha256:9029536906878e90303ec10de36217e59c1db08c35da77fd455422358e0768de"
+      ]
+    },
+    {
+      "file": "sources/training/gripper_fourmodel_smoke_20261202/deployment/launch.py",
+      "references": [
+        "private-provenance:sha256:fd94df57f66deac2953247d425dd880334bfc68d5d546d43e77734e8921ad6a2"
+      ]
+    },
+    {
+      "file": "sources/training/gripper_fourmodel_smoke_20261202/deployment/validate.py",
+      "references": [
+        "private-provenance:sha256:2657cbab03857cf86e665290047d19f95a6e20f31ac525515607a99ad307dd1d"
+      ]
+    },
+    {
+      "file": "sources/training/gripper_fourmodel_smoke_20261202/psi/dex_entry.py",
+      "references": [
+        "private-provenance:sha256:3f646dc3b6e965c97e4fe49ba3741f7b0b400ad7324555edf5be1ed1fd325727"
+      ]
+    },
+    {
+      "file": "sources/training/gripper_fourmodel_smoke_20261202/psi/train_wuji20.py",
+      "references": [
+        "private-provenance:sha256:3f646dc3b6e965c97e4fe49ba3741f7b0b400ad7324555edf5be1ed1fd325727",
+        "/root/.cache"
+      ]
+    },
+    {
+      "file": "sources/training/gripper_fourmodel_smoke_20261202/verify_upload.py",
+      "references": [
+        "private-provenance:sha256:354dd45736bb172c3332d2dcd5c2489c4920d4f4bb84a4883ae869ec798aab13"
+      ]
+    },
+    {
+      "file": "sources/training/gripper_fourmodel_smoke_20261202/xr1/dex_entry.py",
+      "references": [
+        "private-provenance:sha256:cb49fcc01ae20ed5ce1cfe776a18676c32e0754174f31bf8e82e5d39494a8ded",
+        "/root/.cache"
+      ]
+    },
+    {
+      "file": "sources/training/gripper_fourmodel_smoke_20261202/xr1/h01_training.py",
+      "references": [
+        "private-provenance:sha256:cb49fcc01ae20ed5ce1cfe776a18676c32e0754174f31bf8e82e5d39494a8ded"
+      ]
+    },
+    {
+      "file": "sources/training/gripper_fourmodel_smoke_20261202/xr1/source/deploy/real_robot/root_path.py",
+      "references": [
+        "/home/a/Dev/bamboo/",
+        "/home/agilex/Dev/bamboo/",
+        "/home/bamboofan/EmbodiedAI",
+        "/home/eai/Dev/bamboo"
+      ]
+    },
+    {
+      "file": "sources/training/gripper_fourmodel_smoke_20261202/xr1/source/lerobot/common/policies/pi0/conversion_scripts/convert_pi0_to_hf_lerobot.py",
+      "references": [
+        "/home/remi_cadene/.cache/openpi/openpi-assets/checkpoints/pi0_aloha_sim/params",
+        "/home/remi_cadene/.cache/openpi/openpi-assets/checkpoints/pi0_aloha_sim_pytorch",
+        "/home/remi_cadene/.cache/openpi/openpi-assets/checkpoints/pi0_base/params",
+        "/home/remi_cadene/.cache/openpi/openpi-assets/checkpoints/pi0_base_pytorch"
+      ]
+    },
+    {
+      "file": "sources/training/gripper_fourmodel_smoke_20261202/xr1/source/lerobot/common/policies/xr1/modeling_xr1_stage2.py",
+      "references": [
+        "private-provenance:sha256:815e197fe66df553783a1a076446e9ce933e4e717875c6421f9bc12151e944c2"
+      ]
+    },
+    {
+      "file": "sources/training/industry_v3_7models_20261201/common.py",
+      "references": [
+        "private-provenance:sha256:3f646dc3b6e965c97e4fe49ba3741f7b0b400ad7324555edf5be1ed1fd325727"
+      ]
+    },
+    {
+      "file": "sources/training/industry_v3_7models_20261201/groot_entry.py",
+      "references": [
+        "private-provenance:sha256:798f4ff8d8dedf3aa5f0195fcdf482be77b2e1c07b3ec0b707da3ecce8c7d4da"
+      ]
+    },
+    {
+      "file": "sources/training/industry_v3_7models_20261201/h01_training.py",
+      "references": [
+        "private-provenance:sha256:cb49fcc01ae20ed5ce1cfe776a18676c32e0754174f31bf8e82e5d39494a8ded"
+      ]
+    },
+    {
+      "file": "sources/training/industry_v3_7models_20261201/pi05_io_calibrate.py",
+      "references": [
+        "private-provenance:sha256:55f8c026348a284085842040f48fc38a8d576f6bd2f9115de2867714a4d394ec"
+      ]
+    },
+    {
+      "file": "sources/training/industry_v3_7models_20261201/queue_cache_view.py",
+      "references": [
+        "private-provenance:sha256:9029536906878e90303ec10de36217e59c1db08c35da77fd455422358e0768de"
+      ]
+    },
+    {
+      "file": "sources/training/industry_v3_7models_20261201/register_wam_models.py",
+      "references": [
+        "private-provenance:sha256:0d14673e485fb272c0a129d178e888564759595b49f2faf6179c37ade41136f3"
+      ]
+    },
+    {
+      "file": "sources/training/office_v3_7models_20261201/common.py",
+      "references": [
+        "private-provenance:sha256:3f646dc3b6e965c97e4fe49ba3741f7b0b400ad7324555edf5be1ed1fd325727"
+      ]
+    },
+    {
+      "file": "sources/training/office_v3_7models_20261201/groot_entry.py",
+      "references": [
+        "private-provenance:sha256:798f4ff8d8dedf3aa5f0195fcdf482be77b2e1c07b3ec0b707da3ecce8c7d4da"
+      ]
+    },
+    {
+      "file": "sources/training/office_v3_7models_20261201/h01_training.py",
+      "references": [
+        "private-provenance:sha256:cb49fcc01ae20ed5ce1cfe776a18676c32e0754174f31bf8e82e5d39494a8ded"
+      ]
+    },
+    {
+      "file": "sources/training/office_v3_7models_20261201/pi05_io_calibrate.py",
+      "references": [
+        "private-provenance:sha256:55f8c026348a284085842040f48fc38a8d576f6bd2f9115de2867714a4d394ec"
+      ]
+    },
+    {
+      "file": "sources/training/office_v3_7models_20261201/queue_cache_view.py",
+      "references": [
+        "private-provenance:sha256:9029536906878e90303ec10de36217e59c1db08c35da77fd455422358e0768de"
+      ]
+    },
+    {
+      "file": "sources/training/office_v3_7models_20261201/register_wam_models.py",
+      "references": [
+        "private-provenance:sha256:0d14673e485fb272c0a129d178e888564759595b49f2faf6179c37ade41136f3"
+      ]
+    },
+    {
+      "file": "sources/training/psi0_xr1_bench2dex_smoke_20261204/audit_and_summarize.py",
+      "references": [
+        "private-provenance:sha256:fd94df57f66deac2953247d425dd880334bfc68d5d546d43e77734e8921ad6a2"
+      ]
+    },
+    {
+      "file": "sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/psi/dex_entry.py",
+      "references": [
+        "private-provenance:sha256:3f646dc3b6e965c97e4fe49ba3741f7b0b400ad7324555edf5be1ed1fd325727"
+      ]
+    },
+    {
+      "file": "sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/psi/train_wuji20.py",
+      "references": [
+        "private-provenance:sha256:3f646dc3b6e965c97e4fe49ba3741f7b0b400ad7324555edf5be1ed1fd325727",
+        "/root/.cache"
+      ]
+    },
+    {
+      "file": "sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/xr1/dex_entry.py",
+      "references": [
+        "private-provenance:sha256:cb49fcc01ae20ed5ce1cfe776a18676c32e0754174f31bf8e82e5d39494a8ded",
+        "/root/.cache"
+      ]
+    },
+    {
+      "file": "sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/xr1/h01_training.py",
+      "references": [
+        "private-provenance:sha256:cb49fcc01ae20ed5ce1cfe776a18676c32e0754174f31bf8e82e5d39494a8ded"
+      ]
+    },
+    {
+      "file": "sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/xr1/source/lerobot/common/policies/pi0/conversion_scripts/convert_pi0_to_hf_lerobot.py",
+      "references": [
+        "/home/remi_cadene/.cache/openpi/openpi-assets/checkpoints/pi0_aloha_sim/params",
+        "/home/remi_cadene/.cache/openpi/openpi-assets/checkpoints/pi0_aloha_sim_pytorch",
+        "/home/remi_cadene/.cache/openpi/openpi-assets/checkpoints/pi0_base/params",
+        "/home/remi_cadene/.cache/openpi/openpi-assets/checkpoints/pi0_base_pytorch"
+      ]
+    },
+    {
+      "file": "sources/training/psi0_xr1_bench2dex_smoke_20261204/prepare.py",
+      "references": [
+        "private-provenance:sha256:057812e8debc25f98228a7bf8283cdd762859673bc7c0a7108d5632e414ec583"
+      ]
+    },
+    {
+      "file": "sources/training/psi0_xr1_bench2dex_smoke_20261204/prepare_formal_config.py",
+      "references": [
+        "private-provenance:sha256:fd94df57f66deac2953247d425dd880334bfc68d5d546d43e77734e8921ad6a2"
+      ]
+    },
+    {
+      "file": "sources/training/psi0_xr1_bench2dex_smoke_20261204/single_episode_train.py",
+      "references": [
+        "private-provenance:sha256:fd94df57f66deac2953247d425dd880334bfc68d5d546d43e77734e8921ad6a2"
+      ]
+    },
+    {
+      "file": "sources/training/realrobot_v3_maching_20261202/common.py",
+      "references": [
+        "private-provenance:sha256:3f646dc3b6e965c97e4fe49ba3741f7b0b400ad7324555edf5be1ed1fd325727"
+      ]
+    },
+    {
+      "file": "sources/training/realrobot_v3_maching_20261202/groot_entry.py",
+      "references": [
+        "private-provenance:sha256:798f4ff8d8dedf3aa5f0195fcdf482be77b2e1c07b3ec0b707da3ecce8c7d4da"
+      ]
+    },
+    {
+      "file": "sources/training/realrobot_v3_maching_20261202/source_audit.py",
+      "references": [
+        "private-provenance:sha256:95afd98f8d5c37fbf2ecf7ca1826a0241d75a0682a7384c3629b28b9bf82cb2a"
+      ]
+    },
+    {
+      "file": "sources/training/retail_v3_6models_20261202/common.py",
+      "references": [
+        "private-provenance:sha256:3f646dc3b6e965c97e4fe49ba3741f7b0b400ad7324555edf5be1ed1fd325727"
+      ]
+    },
+    {
+      "file": "sources/training/retail_v3_6models_20261202/groot_entry.py",
+      "references": [
+        "private-provenance:sha256:798f4ff8d8dedf3aa5f0195fcdf482be77b2e1c07b3ec0b707da3ecce8c7d4da"
+      ]
+    },
+    {
+      "file": "sources/training/retail_v3_6models_20261202/h01_training.py",
+      "references": [
+        "private-provenance:sha256:cb49fcc01ae20ed5ce1cfe776a18676c32e0754174f31bf8e82e5d39494a8ded"
+      ]
+    },
+    {
+      "file": "sources/training/retail_v3_6models_20261202/pi05_io_calibrate.py",
+      "references": [
+        "private-provenance:sha256:55f8c026348a284085842040f48fc38a8d576f6bd2f9115de2867714a4d394ec"
+      ]
+    },
+    {
+      "file": "sources/training/retail_v3_6models_20261202/queue_cache_view.py",
+      "references": [
+        "private-provenance:sha256:9029536906878e90303ec10de36217e59c1db08c35da77fd455422358e0768de"
+      ]
+    },
+    {
+      "file": "sources/training/retail_v3_6models_20261202/register_wam_models.py",
+      "references": [
+        "private-provenance:sha256:0d14673e485fb272c0a129d178e888564759595b49f2faf6179c37ade41136f3"
+      ]
+    }
+  ]
+}

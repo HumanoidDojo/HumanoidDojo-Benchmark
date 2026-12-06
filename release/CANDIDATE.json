@@ -1,0 +1,12 @@
+{
+  "candidate_id": "HumanoidDojo-runtime-rc7-20261206",
+  "version": "0.1.0rc7",
+  "type": "methods_and_interfaces_subset",
+  "parent_candidate_id": "HumanoidDojo-training-preparation-rc6-20261206",
+  "parent_manifest_sha256": "8e3951cd58e84434110acdfb2d3112e1e41be9193f635a0a9cf3bbd049c94525",
+  "scene_payloads_included": false,
+  "model_weights_included": false,
+  "published": false,
+  "release_ready": false,
+  "publishing": "manual_by_owner"
+}

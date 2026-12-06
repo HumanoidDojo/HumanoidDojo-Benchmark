@@ -1,0 +1,38 @@
+{
+  "review_date": "2026-12-06",
+  "source_archive_sha256": "44ad5dfdbc6d7935286bdd5bbfca73b9bf1456f260d5bc006f842124024e2ecc",
+  "source_archive_publicly_bundled": false,
+  "assets": [
+    {
+      "asset": "ShareTextures Limestone 1",
+      "status": "historical_cc0_basis_strengthened_with_identity_limits",
+      "license_basis": "CC0-1.0 historical publication",
+      "evidence": [
+        "2022 asset-specific CC0 metadata",
+        "contemporaneous license page links standard CC0",
+        "same official 4K download URL",
+        "reported archived preview correspondence"
+      ],
+      "limitations": [
+        "No historical full 4K archive or independent historical hash",
+        "Preview correspondence does not prove all seven high-resolution maps unchanged",
+        "Current website redistribution/platform terms remain a separate consideration",
+        "No new written permission obtained"
+      ],
+      "release_asset_binding": "Full candidate payload correspondence not newly verified by this documentation update"
+    },
+    {
+      "asset": "Wilkhahn AT / range 187",
+      "status": "public_redistribution_permission_pending",
+      "license_basis": null,
+      "limitations": [
+        "Manufacturer source and CAD identity do not establish redistribution permission",
+        "Submitted audit reports final variant 187/8 while source record selects 187/1; final candidate binding not newly verified",
+        "No written redistribution permission supplied"
+      ]
+    }
+  ],
+  "published": false,
+  "scene_files_modified": false,
+  "whole_bundle_cleared": false
+}

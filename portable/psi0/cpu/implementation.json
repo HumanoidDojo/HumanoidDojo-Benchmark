@@ -1,0 +1,37 @@
+{
+  "scope": "standalone conversion only; no model/training snapshot dependency",
+  "files": [
+    {
+      "path": "portable/psi0/convert.py",
+      "sha256": "2707a890809efffdfc64f36ef32914c20692f788a1421d6835aedf92574c99a8"
+    },
+    {
+      "path": "portable/psi0/contract.json",
+      "sha256": "ed9bd5c95eb8daa1d9fe184a0ab86457395221c5cce76042dda58d84c594e5d8"
+    },
+    {
+      "path": "portable/psi0/requirements.lock",
+      "sha256": "31158a6ecfe1888e617f7743669e8e567f0e69b7800fbc1c22d76686fa528558"
+    },
+    {
+      "path": "benchmark/public/tasks.json",
+      "sha256": "b0f345a5b06dc5c26979cbcd24ac3e367c2e3bcaa1f0fd5d26cf81254e039cbc"
+    },
+    {
+      "path": "portable/psi0/cpu/dependencies.json",
+      "sha256": "7c493da2ba80dc5688ee189057fc3f98472e70a395c968359128d9716b07dc4b"
+    },
+    {
+      "path": "portable/psi0/cpu/dependencies.py",
+      "sha256": "0f847b26c54ba647f26e4651ed7cf7a133ed3474aa502363cc721d3ecacb178e"
+    },
+    {
+      "path": "portable/psi0/cpu/run.py",
+      "sha256": "df7b11a462203874735cf027f232ee0ac8fa000a1d3516eafb4f8ad13f7ea416"
+    },
+    {
+      "path": "portable/psi0/cpu/worker.py",
+      "sha256": "ff502b58a316ad2ef9464f9189a4321f2606331c13a338171409661793c60a18"
+    }
+  ]
+}

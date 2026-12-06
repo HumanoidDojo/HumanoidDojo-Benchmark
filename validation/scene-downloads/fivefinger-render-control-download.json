@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "resource_id": "fivefinger-render-control",
+  "revision": "ba730e1c225575a87115750410f9f1b967721f04",
+  "bytes": 760944964,
+  "sha256": "525a2bc3cf7b5a99b25aeee843f10e11bb262efd2f24fd99f2ed77f831c2467d",
+  "operation": "download",
+  "full_payload_verified": true,
+  "extracted": false
+}

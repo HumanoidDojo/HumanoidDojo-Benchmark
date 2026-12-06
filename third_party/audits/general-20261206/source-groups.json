@@ -1,0 +1,165 @@
+[
+  {
+    "id": "g1-dex3",
+    "bundle": "full40-render-control",
+    "evidence_path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/SOURCES.json",
+    "evidence_sha256": "08fd1981e98e8ed5940812721bbb6c0c5d186367ccf8c448bedaf79d6bc820a6",
+    "upstream": [
+      "https://github.com/unitreerobotics/unitree_ros",
+      "https://github.com/OpenTeleVision/AMO"
+    ],
+    "version": [
+      "7d6075f7f58588b189b940130e3edab3c839b2df",
+      "34caaf943660e6f9420e35f64e86dd56fb51dd0e"
+    ],
+    "license_claim": null,
+    "notes": "来源记录引用 LICENSE.Unitree / LICENSE.AMO，需核对实际交付文件及适用范围。",
+    "redistribution_decision": "not_granted_by_this_audit"
+  },
+  {
+    "id": "locomotion-AMO",
+    "bundle": "full40-render-control",
+    "evidence_path": "runtime_assets/tools/g1_locomotion/assets/SOURCES.json",
+    "evidence_sha256": "79985fbf3905c7ac1cd8ddbf8e4c22d380858e7fdc824c4db5a8323a4e181c12",
+    "upstream": "https://github.com/OpenTeleVision/AMO",
+    "version": "34caaf943660e6f9420e35f64e86dd56fb51dd0e",
+    "license_claim": "LICENSE.AMO",
+    "notes": null,
+    "redistribution_decision": "not_granted_by_this_audit"
+  },
+  {
+    "id": "locomotion-Unitree",
+    "bundle": "full40-render-control",
+    "evidence_path": "runtime_assets/tools/g1_locomotion/assets/SOURCES.json",
+    "evidence_sha256": "79985fbf3905c7ac1cd8ddbf8e4c22d380858e7fdc824c4db5a8323a4e181c12",
+    "upstream": "https://github.com/unitreerobotics/unitree_mujoco",
+    "version": "4134cb5dc7ff1ba7f484deda48b5274b58694519",
+    "license_claim": "LICENSE.Unitree",
+    "notes": null,
+    "redistribution_decision": "not_granted_by_this_audit"
+  },
+  {
+    "id": "ipd",
+    "bundle": "full40-render-control",
+    "evidence_path": "runtime_assets/humanoidbench/source/external/ipd/provenance.json",
+    "evidence_sha256": "7e848de31281a9a870b3435c316aeec0a851d9350e80ad656a405b3d206e584e",
+    "upstream": "https://github.com/intrinsic-ai/ipd",
+    "version": "1fe57dbe4807598088c145a15c5bf94084e34191",
+    "license_claim": "CC-BY-4.0",
+    "notes": "包内记录保留 CC-BY / CC-BY-SA 历史差异；本轮未消除差异。",
+    "redistribution_decision": "not_granted_by_this_audit"
+  },
+  {
+    "id": "fruit-apple",
+    "bundle": "full40-render-control",
+    "evidence_path": "runtime_assets/humanoidbench/source/external/fruit_scans/provenance.json",
+    "evidence_sha256": "49b194a5defa4e6da856c1a390c4c8a0be8c9b34b3263947c4b472f9ca05da1e",
+    "upstream": "https://ambientcg.com/view?id=3DApple002",
+    "version": "e84cadd901ed14473e518f945820256b2898979e894ff1f94dc4f6c1566decb2",
+    "license_claim": "CC0",
+    "notes": "archive hash 对应原始压缩包；子文件仅按来源组关联，不宣称逐文件上游哈希验证。",
+    "redistribution_decision": "not_granted_by_this_audit"
+  },
+  {
+    "id": "fruit-pear",
+    "bundle": "full40-render-control",
+    "evidence_path": "runtime_assets/humanoidbench/source/external/fruit_scans/provenance.json",
+    "evidence_sha256": "49b194a5defa4e6da856c1a390c4c8a0be8c9b34b3263947c4b472f9ca05da1e",
+    "upstream": "https://ambientcg.com/view?id=3DPear004",
+    "version": "1c09c844e7ad83b5b39f855e9be78c17def22d7f07c38e0111bde38ea8f5ef79",
+    "license_claim": "CC0",
+    "notes": "archive hash 对应原始压缩包；子文件仅按来源组关联，不宣称逐文件上游哈希验证。",
+    "redistribution_decision": "not_granted_by_this_audit"
+  },
+  {
+    "id": "fruit-lemon",
+    "bundle": "full40-render-control",
+    "evidence_path": "runtime_assets/humanoidbench/source/external/fruit_scans/provenance.json",
+    "evidence_sha256": "49b194a5defa4e6da856c1a390c4c8a0be8c9b34b3263947c4b472f9ca05da1e",
+    "upstream": "https://ambientcg.com/view?id=3DLemon001",
+    "version": "0a436a61185f16bacac7bca468486135d603c6744264774c405f9e9affcaed40",
+    "license_claim": "CC0",
+    "notes": "archive hash 对应原始压缩包；子文件仅按来源组关联，不宣称逐文件上游哈希验证。",
+    "redistribution_decision": "not_granted_by_this_audit"
+  },
+  {
+    "id": "wilkhahn-chair",
+    "bundle": "full40-render-control",
+    "evidence_path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/source.json",
+    "evidence_sha256": "c5a90bbe688f7147f328f7bfff904bdd82e922c76e176d8460af69aae8725e6f",
+    "upstream": "https://www.wilkhahn.com/en-us/products/task-chairs-office-chairs/at/",
+    "version": "319267a5588d15ba30a6a8a1b75ae1af94675a8336ef7e5ddad3b906154d1262",
+    "license_claim": null,
+    "notes": "厂商 CAD；记录明确未声明 CC 许可。O07 / S02 是原作者对象标识，未直接当作当前稳定任务 ID。",
+    "redistribution_decision": "not_granted_by_this_audit"
+  },
+  {
+    "id": "robosuite-g1",
+    "bundle": "full40-render-control",
+    "evidence_path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1/source_manifest.json",
+    "evidence_sha256": "aae2f13d14673f74c82c4d5fd903c87d64cff09b017491d54321fe1fdd92ec8a",
+    "upstream": "https://github.com/ARISE-Initiative/robosuite_models",
+    "version": "2d63a6b4319bda772420daf10594ce0de5bd793d",
+    "license_claim": null,
+    "notes": "源清单为 git blob SHA1；此轮仅建立目标路径对应，未当作 SHA256 验证。",
+    "redistribution_decision": "not_granted_by_this_audit"
+  },
+  {
+    "id": "dextag-fivefinger-render-control",
+    "bundle": "fivefinger-render-control",
+    "evidence_path": "python/g1_wuji/tactile_assets/SOURCE.json",
+    "evidence_sha256": "ba06336b4e7598ae56ca6fca980a0083f463d0c86312db79b58e2d40c9a792a5",
+    "upstream": "https://github.com/UMass-Embodied-AGI/DexTaG",
+    "version": "b4f5fd0f443969c02c1d6cde86de09c487d163b2",
+    "license_claim": "LICENSE_DexTaG",
+    "notes": null,
+    "redistribution_decision": "not_granted_by_this_audit"
+  },
+  {
+    "id": "dextag-fivefinger-cpu",
+    "bundle": "fivefinger-cpu",
+    "evidence_path": "python/g1_wuji/tactile_assets/SOURCE.json",
+    "evidence_sha256": "ba06336b4e7598ae56ca6fca980a0083f463d0c86312db79b58e2d40c9a792a5",
+    "upstream": "https://github.com/UMass-Embodied-AGI/DexTaG",
+    "version": "b4f5fd0f443969c02c1d6cde86de09c487d163b2",
+    "license_claim": "LICENSE_DexTaG",
+    "notes": null,
+    "redistribution_decision": "not_granted_by_this_audit"
+  },
+  {
+    "id": "wuji-hand",
+    "bundle": "fivefinger-render-control",
+    "evidence_path": "python/g1_wuji/assets/SOURCE.json",
+    "evidence_sha256": "50aa0648f6832652e50ea50416cffc107b9fd3b32f50738e3fe63f150395055b",
+    "upstream": "https://github.com/wuji-technology/wuji-description",
+    "version": "ffeb47f18545e135abba4386ff745c940cb8ce28",
+    "license_claim": null,
+    "notes": "有提交和子目录；未含逐文件上游哈希或本组许可。",
+    "redistribution_decision": "not_granted_by_this_audit"
+  },
+  {
+    "id": "retail-simready",
+    "bundle": "fivefinger-render-control",
+    "evidence_path": "Right80_Portable/Store_Right80/provenance/replacement_report.json",
+    "evidence_sha256": "29fab35a845b4a4d14a881fec4a8f53292645c7e7fea50c80a435f95e0526627",
+    "upstream": "https://huggingface.co/datasets/nvidia/simready-assets",
+    "version": "99bb6c7c1247ff3a1f63e484996336e9e35b9cf8",
+    "license_claim": "CC-BY-4.0 (packaged ASSET_CREDITS claim)",
+    "notes": "替换报告给出资产名和使用次数；尚未将合并 USD / 纹理逐文件绑定原始下载哈希。",
+    "redistribution_decision": "not_granted_by_this_audit"
+  },
+  {
+    "id": "retail-surface-cmf",
+    "bundle": "fivefinger-render-control",
+    "evidence_path": "Right80_Portable/Store_Right80/provenance/approved_cmf.json",
+    "evidence_sha256": "1f6eea1cb6f3e053348ccdd7351e7cbf831a8dba47209b842994a730a56968c7",
+    "upstream": [
+      "https://polyhaven.com/a/natural_walnut_veneer",
+      "https://www.sharetextures.com/textures/floor/limestone_1"
+    ],
+    "version": null,
+    "license_claim": "CC0 (packaged ASSET_CREDITS claim)",
+    "notes": "有材质和对象名；加工前后文件哈希链仍缺。用户外观确认不是再分发授权。",
+    "redistribution_decision": "not_granted_by_this_audit"
+  }
+]

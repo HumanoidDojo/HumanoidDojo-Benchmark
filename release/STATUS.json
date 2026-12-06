@@ -1,0 +1,89 @@
+{
+  "candidate_id": "HumanoidDojo-runtime-rc7-20261206",
+  "status": "local_review_candidate_complete",
+  "enabled": [
+    "installation",
+    "task/method inspection",
+    "authorized fresh data download",
+    "offline data verification",
+    "Psi0 CPU conversion",
+    "Psi0 public source reconstruction",
+    "derived training dependency fetch/build/verification",
+    "training input preflight",
+    "explicit model runtime dispatch",
+    "fixed-revision scene download and SHA256 verification"
+  ],
+  "disabled": [
+    "scoring",
+    "closed-loop evaluation"
+  ],
+  "current_evidence": [
+    "validation/rc7-installation.json",
+    "validation/rc7-launcher-contracts.json",
+    "validation/runtime/worker-identity.json",
+    "resources/model-status.json",
+    "validation/scene-downloads/"
+  ],
+  "published": false,
+  "release_ready": false,
+  "open_publication_gates": [
+    {
+      "id": "dataset-v4",
+      "gate": "anonymous_fixed_revision_download_not_verified"
+    },
+    {
+      "id": "isaac-install-materials",
+      "gate": "external_vendor_acquisition_and_terms_require_review"
+    },
+    {
+      "id": "dataset-v4",
+      "gate": "data_license_scope_beyond_download_training_unrecorded"
+    },
+    {
+      "id": "main40-physics",
+      "gate": "distribution_basis_unconfirmed"
+    },
+    {
+      "id": "full40-render-control",
+      "gate": "distribution_basis_unconfirmed"
+    },
+    {
+      "id": "fivefinger-render-control",
+      "gate": "distribution_basis_unconfirmed"
+    },
+    {
+      "id": "fivefinger-cpu",
+      "gate": "distribution_basis_unconfirmed"
+    },
+    {
+      "id": "third-party-source-and-binary-notices",
+      "gate": "distribution_basis_unconfirmed"
+    },
+    {
+      "id": "public-access",
+      "gate": "code_lfs_and_resource_anonymous_acceptance_missing"
+    },
+    {
+      "id": "scenes-public-access",
+      "gate": "repository_private_at_acceptance; owner_controls_visibility"
+    },
+    {
+      "id": "wilkhahn-at",
+      "gate": "external_dependency_design_selected; existing_payload_separation_and_local_assembly_not_complete; manufacturer_permission_pending"
+    }
+  ],
+  "historical_evidence": [
+    "validation/rc5-real-download.json",
+    "validation/rc5-conversion.json",
+    "validation/rc5-cpu-contracts.json"
+  ],
+  "asset_license_review": "docs/asset-license-review/CHAIR-FLOOR-STATUS.json",
+  "chair_distribution_policy": "resources/office-chair-external-dependency.json",
+  "deferred_by_owner": [
+    "office_chair_distribution_implementation_and_permission",
+    "remaining_data_asset_and_binary_licensing"
+  ],
+  "public_access_acceptance": "pending_owner_manual_publication",
+  "technical_scope": "six-model minimum runtime evidence integrated; offline CLI installation and source/entry contracts passed",
+  "candidate_integrity_tool": "tools/check_candidate.py"
+}

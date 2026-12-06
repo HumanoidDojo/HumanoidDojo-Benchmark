@@ -1,0 +1,40 @@
+{
+  "bundles": {
+    "full40-render-control": {
+      "files": 7038,
+      "asset_files": 5316,
+      "asset_status": {
+        "no_specific_source_match": 791,
+        "deployment_trace_only": 4140,
+        "upstream_record_sha256_match": 46,
+        "upstream_group_or_path_record": 65,
+        "derived_output_record_only": 274
+      }
+    },
+    "fivefinger-render-control": {
+      "files": 1187,
+      "asset_files": 993,
+      "asset_status": {
+        "deployment_trace_only": 930,
+        "upstream_group_or_path_record": 2,
+        "upstream_record_sha256_match": 3,
+        "no_specific_source_match": 58
+      }
+    },
+    "fivefinger-cpu": {
+      "files": 874,
+      "asset_files": 674,
+      "asset_status": {
+        "deployment_trace_only": 630,
+        "upstream_record_sha256_match": 44
+      }
+    }
+  },
+  "evidence_records_checked": 45,
+  "source_groups": 14,
+  "notices_preserved": 34,
+  "retail_asset_types": 18,
+  "retail_instances_in_record": 381,
+  "license_review_complete": false,
+  "published": false
+}

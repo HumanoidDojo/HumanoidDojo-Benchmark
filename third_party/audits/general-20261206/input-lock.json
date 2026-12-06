@@ -1,0 +1,280 @@
+{
+  "candidate_files_manifest_sha256": "509879b00404bc0e37770fb4ee22132a1a73772665eab7073d99d1f56124c1d2",
+  "delivery_manifests": {
+    "full40-render-control": "bd33ef1b716a3ad041ad1aa967434288950e47f0bd9fafecceba2f240a48ae69",
+    "fivefinger-render-control": "03f508c5226e02c4ae8c2b618520fb685b6490594826fec06352a27958026a53",
+    "fivefinger-cpu": "735c10f8a85621b97ae2d5e342ad6657b3b100a8fff9dc5bfcbf9bfb5b63c559"
+  },
+  "evidence_records": [
+    {
+      "bundle": "full40-render-control",
+      "path": "THIRD_PARTY.md",
+      "sha256": "ab93cfe56fa63361597b66ccf71ff2bd4d66406dcd23deddda84a03104fe6e32",
+      "bytes": 1535
+    },
+    {
+      "bundle": "full40-render-control",
+      "path": "assets-manifest.json",
+      "sha256": "e3f8dea72a6ba4677f1e4bd46c7dff86f705b8b25b922ad79184cb30b1bc2dc4",
+      "bytes": 2148771
+    },
+    {
+      "bundle": "full40-render-control",
+      "path": "runtime/driver-data/source.json",
+      "sha256": "0de161de02a9092a557ec1125cadef5f386d991ad48ccdfc9e99118087cfe3d1",
+      "bytes": 695
+    },
+    {
+      "bundle": "full40-render-control",
+      "path": "runtime_assets/humanoidbench/isaac_assets/factory/authoring_manifest.json",
+      "sha256": "e04a926db14eebe39558916dc5ab06c4061a968e8885cdfd3a4ab3db758b3776",
+      "bytes": 3699108
+    },
+    {
+      "bundle": "full40-render-control",
+      "path": "runtime_assets/humanoidbench/isaac_assets/factory/source_objects.json",
+      "sha256": "6b875e266332c8043a97d0e2787ec9d41d6684cb9e1341c1207ab63d2a2609b4",
+      "bytes": 202715
+    },
+    {
+      "bundle": "full40-render-control",
+      "path": "runtime_assets/humanoidbench/isaac_assets/office/authoring_manifest.json",
+      "sha256": "464b468694d5c1be61aa0cae9d6412f214416f4d50a0464ec7a031f605efdbaa",
+      "bytes": 330222
+    },
+    {
+      "bundle": "full40-render-control",
+      "path": "runtime_assets/humanoidbench/isaac_assets/office/source_objects.json",
+      "sha256": "2fe3acca116fe0bfcbb1afc74bf3687123d036c8807334c47f7cf7383079f498",
+      "bytes": 155753
+    },
+    {
+      "bundle": "full40-render-control",
+      "path": "runtime_assets/humanoidbench/isaac_assets/reference_apartment/authoring_manifest.json",
+      "sha256": "b5b76c407b163cb051d13c4cab365ef793c5c61f3ea572d1d54571c33b07f60d",
+      "bytes": 560038
+    },
+    {
+      "bundle": "full40-render-control",
+      "path": "runtime_assets/humanoidbench/isaac_assets/reference_apartment/source_objects.json",
+      "sha256": "fb3e286fbf8676ff95e849006f716295f7916f8ad135037ca288ee5bbb608426",
+      "bytes": 92350
+    },
+    {
+      "bundle": "full40-render-control",
+      "path": "runtime_assets/humanoidbench/isaac_assets/retail/authoring_manifest.json",
+      "sha256": "39c6c0700bff94ba35003f554cf20812e65053876617da3714572d0ec6bc47f6",
+      "bytes": 856983
+    },
+    {
+      "bundle": "full40-render-control",
+      "path": "runtime_assets/humanoidbench/isaac_assets/retail/source_objects.json",
+      "sha256": "6ec0de13bd9812ca3e48be2b56eca88e4158198641c8cf5c41d53a6bec2ad6b9",
+      "bytes": 599828
+    },
+    {
+      "bundle": "full40-render-control",
+      "path": "runtime_assets/humanoidbench/isaac_assets/source_looks.json",
+      "sha256": "c457f2f65677537f99e291a3c5f304f212ee585faad4f66965376e7bc1f95042",
+      "bytes": 204017
+    },
+    {
+      "bundle": "full40-render-control",
+      "path": "runtime_assets/humanoidbench/models/groot_wbc/provenance.json",
+      "sha256": "c36cda2d9dd1e4d3845d5fcd543771f44542bd6c195bf691df71dafbaf49383c",
+      "bytes": 922
+    },
+    {
+      "bundle": "full40-render-control",
+      "path": "runtime_assets/humanoidbench/scenes/reference_apartment/robot_source.json",
+      "sha256": "808a09b1e6ab8b8f09505a36e573a5afda483104ef8d43ce437741a561cef951",
+      "bytes": 17834
+    },
+    {
+      "bundle": "full40-render-control",
+      "path": "runtime_assets/humanoidbench/source/external/fruit_scans/provenance.json",
+      "sha256": "49b194a5defa4e6da856c1a390c4c8a0be8c9b34b3263947c4b472f9ca05da1e",
+      "bytes": 1103
+    },
+    {
+      "bundle": "full40-render-control",
+      "path": "runtime_assets/humanoidbench/source/external/ipd/provenance.json",
+      "sha256": "7e848de31281a9a870b3435c316aeec0a851d9350e80ad656a405b3d206e584e",
+      "bytes": 1419
+    },
+    {
+      "bundle": "full40-render-control",
+      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/source.json",
+      "sha256": "c5a90bbe688f7147f328f7bfff904bdd82e922c76e176d8460af69aae8725e6f",
+      "bytes": 865
+    },
+    {
+      "bundle": "full40-render-control",
+      "path": "runtime_assets/humanoidbench/textures_baked/factory/manifest.json",
+      "sha256": "df60c0af6278b29f74d835bcb6e1da6d27af4c2133bf2a024898ca6981ac3a02",
+      "bytes": 7077
+    },
+    {
+      "bundle": "full40-render-control",
+      "path": "runtime_assets/humanoidbench/textures_baked/office/manifest.json",
+      "sha256": "efd82f2187b409d36e1b4a0c587a3a8690351904ea08b07402b119da4e2df4cd",
+      "bytes": 8340
+    },
+    {
+      "bundle": "full40-render-control",
+      "path": "runtime_assets/humanoidbench/textures_baked/reference_apartment/manifest.json",
+      "sha256": "854b697bba5c317deb9f798d2fc8f6c7466e9796ea99acbafc4dd9ebb1c8bfaa",
+      "bytes": 24768
+    },
+    {
+      "bundle": "full40-render-control",
+      "path": "runtime_assets/humanoidbench/textures_baked/retail/manifest.json",
+      "sha256": "fdeff5b37a22fabd484f808fa3b76991c7c9e616b8685738d623a3816812eee5",
+      "bytes": 6493
+    },
+    {
+      "bundle": "full40-render-control",
+      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/resources.json",
+      "sha256": "c92acf4fec0100694b4eb11b5a878de92edbd73a5d3bbce77028947375ba2674",
+      "bytes": 165
+    },
+    {
+      "bundle": "full40-render-control",
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1/source_manifest.json",
+      "sha256": "aae2f13d14673f74c82c4d5fd903c87d64cff09b017491d54321fe1fdd92ec8a",
+      "bytes": 13646
+    },
+    {
+      "bundle": "full40-render-control",
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/SOURCES.json",
+      "sha256": "08fd1981e98e8ed5940812721bbb6c0c5d186367ccf8c448bedaf79d6bc820a6",
+      "bytes": 19301
+    },
+    {
+      "bundle": "full40-render-control",
+      "path": "runtime_assets/source_manifest.json",
+      "sha256": "1e183d627d6f0eb0a2d00b79704e94065d810a5ac6408cbb4097c3b393ab7211",
+      "bytes": 1732904
+    },
+    {
+      "bundle": "full40-render-control",
+      "path": "runtime_assets/tools/g1_locomotion/assets/SOURCES.json",
+      "sha256": "79985fbf3905c7ac1cd8ddbf8e4c22d380858e7fdc824c4db5a8323a4e181c12",
+      "bytes": 7868
+    },
+    {
+      "bundle": "full40-render-control",
+      "path": "source-lock.json",
+      "sha256": "de251c1eae99537fe7df5d273e8f4f448ce68fee54c892c4ed35269f2dd23468",
+      "bytes": 570
+    },
+    {
+      "bundle": "fivefinger-render-control",
+      "path": "Right80_Portable/Store_Right80/ASSET_CREDITS.txt",
+      "sha256": "9dabd8e5d42fd4837ae69b3ad8111b28087960659b691762ff0f4629a659f407",
+      "bytes": 3334
+    },
+    {
+      "bundle": "fivefinger-render-control",
+      "path": "Right80_Portable/Store_Right80/provenance/approved_cmf.json",
+      "sha256": "1f6eea1cb6f3e053348ccdd7351e7cbf831a8dba47209b842994a730a56968c7",
+      "bytes": 8647
+    },
+    {
+      "bundle": "fivefinger-render-control",
+      "path": "Right80_Portable/Store_Right80/provenance/replacement_report.json",
+      "sha256": "29fab35a845b4a4d14a881fec4a8f53292645c7e7fea50c80a435f95e0526627",
+      "bytes": 116739
+    },
+    {
+      "bundle": "fivefinger-render-control",
+      "path": "THIRD_PARTY.md",
+      "sha256": "d0d838d4f2145d3d8ded963a82f549b0d09a867934e3e33780f920083cb74d7d",
+      "bytes": 1560
+    },
+    {
+      "bundle": "fivefinger-render-control",
+      "path": "python/g1_wuji/assets/SOURCE.json",
+      "sha256": "50aa0648f6832652e50ea50416cffc107b9fd3b32f50738e3fe63f150395055b",
+      "bytes": 220
+    },
+    {
+      "bundle": "fivefinger-render-control",
+      "path": "python/g1_wuji/tactile_assets/SOURCE.json",
+      "sha256": "ba06336b4e7598ae56ca6fca980a0083f463d0c86312db79b58e2d40c9a792a5",
+      "bytes": 871
+    },
+    {
+      "bundle": "fivefinger-render-control",
+      "path": "source-lock.json",
+      "sha256": "121bb16ad59339ccbdf563c1cd7eff2398c7465ad37567f40d0047002a02fbda",
+      "bytes": 352575
+    },
+    {
+      "bundle": "fivefinger-render-control",
+      "path": "training_camera_reference/COFFEE/30hz/source_manifest.json",
+      "sha256": "d76ff736c1a83f163a0998ff1406fd0671ac327a116a28d8858dbfafce273896",
+      "bytes": 794
+    },
+    {
+      "bundle": "fivefinger-render-control",
+      "path": "training_camera_reference/COFFEE/50hz/source_manifest.json",
+      "sha256": "ac8140159b54e2b11388a60983596dcae3e3167ed7dd394744a24079fb784c07",
+      "bytes": 794
+    },
+    {
+      "bundle": "fivefinger-render-control",
+      "path": "training_camera_reference/ODEN/30hz/source_manifest.json",
+      "sha256": "6d5c276f356ffd29cc4f15bbc26d039178d215469ea637fd23609050395852a8",
+      "bytes": 794
+    },
+    {
+      "bundle": "fivefinger-render-control",
+      "path": "training_camera_reference/ODEN/50hz/source_manifest.json",
+      "sha256": "0beb5130b47c38a325bd91944fa837c59ad2fe8bddda3b5f60f932a602eaa052",
+      "bytes": 794
+    },
+    {
+      "bundle": "fivefinger-render-control",
+      "path": "training_camera_reference/S02/30hz/source_manifest.json",
+      "sha256": "051f5fd12ece3fc61287244db5a6facf026a9d66b75ae487d906fa52191e630a",
+      "bytes": 794
+    },
+    {
+      "bundle": "fivefinger-render-control",
+      "path": "training_camera_reference/S02/50hz/source_manifest.json",
+      "sha256": "a90747188bd136453c9780eddcbfd0ab9bcccec78c65265bef74fd2f83592c57",
+      "bytes": 794
+    },
+    {
+      "bundle": "fivefinger-render-control",
+      "path": "training_camera_reference/S03/30hz/source_manifest.json",
+      "sha256": "2e74b6568a34aefbfb67a1bfa776eedf6123e7fa0fc17bf57963d5dad3eb64ad",
+      "bytes": 794
+    },
+    {
+      "bundle": "fivefinger-render-control",
+      "path": "training_camera_reference/S03/50hz/source_manifest.json",
+      "sha256": "14f7ae83f8c320b58da027c60d838c1e172db10e9748e4ed3d00254359568e66",
+      "bytes": 794
+    },
+    {
+      "bundle": "fivefinger-cpu",
+      "path": "THIRD_PARTY.md",
+      "sha256": "0046f46445b74966ba3cbc7e178aed281a2918cef1e193d04ea9cca12740c237",
+      "bytes": 1422
+    },
+    {
+      "bundle": "fivefinger-cpu",
+      "path": "manifests/source-lock.json",
+      "sha256": "6f28780ec0b6c0a6092fbc94cb0d7a589c16ff8038e6005afe0df456ff4e787e",
+      "bytes": 262485
+    },
+    {
+      "bundle": "fivefinger-cpu",
+      "path": "python/g1_wuji/tactile_assets/SOURCE.json",
+      "sha256": "ba06336b4e7598ae56ca6fca980a0083f463d0c86312db79b58e2d40c9a792a5",
+      "bytes": 871
+    }
+  ]
+}

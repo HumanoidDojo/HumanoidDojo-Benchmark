@@ -1,0 +1,27 @@
+{
+  "checked_date": "2026-12-06",
+  "sources": [
+    {
+      "url": "https://docs.ambientcg.com/license/",
+      "observed": "official asset license page declares CC0",
+      "scope": "upstream asset category only; project file lineage still required"
+    },
+    {
+      "url": "https://polyhaven.com/license",
+      "observed": "official asset license page declares CC0",
+      "scope": "assets, not all website content"
+    },
+    {
+      "url": "https://github.com/intrinsic-ai/ipd",
+      "observed": "official repository points dataset license to BOP Hugging Face; distinguishes code license"
+    },
+    {
+      "url": "https://huggingface.co/datasets/bop-benchmark/ipd/raw/1fe57dbe4807598088c145a15c5bf94084e34191/README.md",
+      "status": "web_tool_unavailable_no_license_conclusion"
+    },
+    {
+      "url": "https://huggingface.co/datasets/nvidia/simready-assets/raw/99bb6c7c1247ff3a1f63e484996336e9e35b9cf8/README.md",
+      "status": "web_tool_unavailable_no_license_conclusion"
+    }
+  ]
+}

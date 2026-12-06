@@ -1,0 +1,133 @@
+{
+  "repository": "https://github.com/huggingface/lerobot",
+  "revision": "0cf864870cf29f4738d3ade893e6fd13fbd7cdb5",
+  "scope": "datasets source excluded from initial archive; fresh fixed-commit downloads verified against Git blobs",
+  "files": [
+    {
+      "path": "external/lerobot/lerobot/common/datasets/backward_compatibility.py",
+      "bytes": 3021,
+      "sha256": "cfe568207eed7c2eb656de952aeee8362bebec4334f61ccc32b0bcb5b657e01d",
+      "git_blob": "cf8e31c4fb704c5bd9291be5fb155e91f67b463b",
+      "url": "https://raw.githubusercontent.com/huggingface/lerobot/0cf864870cf29f4738d3ade893e6fd13fbd7cdb5/lerobot/common/datasets/backward_compatibility.py"
+    },
+    {
+      "path": "external/lerobot/lerobot/common/datasets/card_template.md",
+      "bytes": 780,
+      "sha256": "0a60fe690d5c06d817fe6b968f71f7d50e3f5411d6e95372403347249d2e9072",
+      "git_blob": "7ee27df95dfdbe6ecb5f65054937fc09e4113523",
+      "url": "https://raw.githubusercontent.com/huggingface/lerobot/0cf864870cf29f4738d3ade893e6fd13fbd7cdb5/lerobot/common/datasets/card_template.md"
+    },
+    {
+      "path": "external/lerobot/lerobot/common/datasets/compute_stats.py",
+      "bytes": 6949,
+      "sha256": "9afd2da5f91d646e90cdacf9d9ab638e6d7c846fe8b82eb7630d5115fce30466",
+      "git_blob": "1149ec83ed1b564860b45090aad9996d7c94bcb9",
+      "url": "https://raw.githubusercontent.com/huggingface/lerobot/0cf864870cf29f4738d3ade893e6fd13fbd7cdb5/lerobot/common/datasets/compute_stats.py"
+    },
+    {
+      "path": "external/lerobot/lerobot/common/datasets/factory.py",
+      "bytes": 4604,
+      "sha256": "9ad5c3023d0a7b58efa28df3fbbf665e1f31d36fe8cfe275cca47a39680992b4",
+      "git_blob": "88d3f767fc5f0261b5a76d48f765017548c6c787",
+      "url": "https://raw.githubusercontent.com/huggingface/lerobot/0cf864870cf29f4738d3ade893e6fd13fbd7cdb5/lerobot/common/datasets/factory.py"
+    },
+    {
+      "path": "external/lerobot/lerobot/common/datasets/image_writer.py",
+      "bytes": 6284,
+      "sha256": "44f057d19b1036a5e64d67503a073c9c256ed956005fcefce51902b05c5e231c",
+      "git_blob": "4a4e1ab0586f1c18c48e9e2d0f0338b5cb76e949",
+      "url": "https://raw.githubusercontent.com/huggingface/lerobot/0cf864870cf29f4738d3ade893e6fd13fbd7cdb5/lerobot/common/datasets/image_writer.py"
+    },
+    {
+      "path": "external/lerobot/lerobot/common/datasets/lerobot_dataset.py",
+      "bytes": 51001,
+      "sha256": "2c56f002392d15f41147f0e635d53cdc31cd04fe676bec6f329206bbea622a0d",
+      "git_blob": "df365a3ce3bdb152008baa82d51c120709018d0e",
+      "url": "https://raw.githubusercontent.com/huggingface/lerobot/0cf864870cf29f4738d3ade893e6fd13fbd7cdb5/lerobot/common/datasets/lerobot_dataset.py"
+    },
+    {
+      "path": "external/lerobot/lerobot/common/datasets/online_buffer.py",
+      "bytes": 17708,
+      "sha256": "d249b0d221418e7538bba8e20b4f46b44f6c144c84463b3c15921eda70903a19",
+      "git_blob": "d907e46874f702b9d94313a0c7c80bd8fb661f72",
+      "url": "https://raw.githubusercontent.com/huggingface/lerobot/0cf864870cf29f4738d3ade893e6fd13fbd7cdb5/lerobot/common/datasets/online_buffer.py"
+    },
+    {
+      "path": "external/lerobot/lerobot/common/datasets/push_dataset_to_hub/utils.py",
+      "bytes": 5022,
+      "sha256": "4aa7b52060ffde829bc736a0c5525f0dc6d6edfff4ec64616934b396acb7d66f",
+      "git_blob": "ebcf87f77f1e2892d4c536b574ba2a15acaf82d3",
+      "url": "https://raw.githubusercontent.com/huggingface/lerobot/0cf864870cf29f4738d3ade893e6fd13fbd7cdb5/lerobot/common/datasets/push_dataset_to_hub/utils.py"
+    },
+    {
+      "path": "external/lerobot/lerobot/common/datasets/sampler.py",
+      "bytes": 2377,
+      "sha256": "a093a78002b5e5a5d460566e060e2acbc9aa5e9f2e283dac128985c499679397",
+      "git_blob": "2f6c15c1500055d197fe081401840e5ba7847479",
+      "url": "https://raw.githubusercontent.com/huggingface/lerobot/0cf864870cf29f4738d3ade893e6fd13fbd7cdb5/lerobot/common/datasets/sampler.py"
+    },
+    {
+      "path": "external/lerobot/lerobot/common/datasets/transforms.py",
+      "bytes": 9685,
+      "sha256": "347e95d505e53973b9178e9c07fad966624171fb3bb0d8e96c8b40096379088a",
+      "git_blob": "3ac1d57715929ee6ce3eccde35000a411d10e699",
+      "url": "https://raw.githubusercontent.com/huggingface/lerobot/0cf864870cf29f4738d3ade893e6fd13fbd7cdb5/lerobot/common/datasets/transforms.py"
+    },
+    {
+      "path": "external/lerobot/lerobot/common/datasets/utils.py",
+      "bytes": 29692,
+      "sha256": "ecb63a1d84610f36dda78047058ef2e8c7b840544fef262baad7ccc2142ad031",
+      "git_blob": "9d8a54db14d60e82ddfd1726d96b515734ba37a0",
+      "url": "https://raw.githubusercontent.com/huggingface/lerobot/0cf864870cf29f4738d3ade893e6fd13fbd7cdb5/lerobot/common/datasets/utils.py"
+    },
+    {
+      "path": "external/lerobot/lerobot/common/datasets/v2/batch_convert_dataset_v1_to_v2.py",
+      "bytes": 43024,
+      "sha256": "c142827674743599d3e9a5a5d6818dbdc085eabfeb50c6324e55047aa3ef689d",
+      "git_blob": "99ab2cbf6d5ad8a349064bd7e57d78ca59a35189",
+      "url": "https://raw.githubusercontent.com/huggingface/lerobot/0cf864870cf29f4738d3ade893e6fd13fbd7cdb5/lerobot/common/datasets/v2/batch_convert_dataset_v1_to_v2.py"
+    },
+    {
+      "path": "external/lerobot/lerobot/common/datasets/v2/convert_dataset_v1_to_v2.py",
+      "bytes": 24961,
+      "sha256": "6c00ec375e07481a3a5b6b833cacc06b04951520210090df35c79c3116ea0ba8",
+      "git_blob": "024576d709c7eda0c446a3e84b1fc9c83a12f4b1",
+      "url": "https://raw.githubusercontent.com/huggingface/lerobot/0cf864870cf29f4738d3ade893e6fd13fbd7cdb5/lerobot/common/datasets/v2/convert_dataset_v1_to_v2.py"
+    },
+    {
+      "path": "external/lerobot/lerobot/common/datasets/v21/_remove_language_instruction.py",
+      "bytes": 3225,
+      "sha256": "41929fa6389b493ec15beaea83acc39c2c74e34fe8210c767eea70e4526ccdce",
+      "git_blob": "643ddd3f20541bbd7dd809067fb37707a375d053",
+      "url": "https://raw.githubusercontent.com/huggingface/lerobot/0cf864870cf29f4738d3ade893e6fd13fbd7cdb5/lerobot/common/datasets/v21/_remove_language_instruction.py"
+    },
+    {
+      "path": "external/lerobot/lerobot/common/datasets/v21/batch_convert_dataset_v20_to_v21.py",
+      "bytes": 1833,
+      "sha256": "faef9ce957a1ef43326b579c3f33236bbe8c9e369cdd8c826d6256c0f5f3e1c6",
+      "git_blob": "cc9272a83575cb46f1581ea802e4b93c6b787b64",
+      "url": "https://raw.githubusercontent.com/huggingface/lerobot/0cf864870cf29f4738d3ade893e6fd13fbd7cdb5/lerobot/common/datasets/v21/batch_convert_dataset_v20_to_v21.py"
+    },
+    {
+      "path": "external/lerobot/lerobot/common/datasets/v21/convert_dataset_v20_to_v21.py",
+      "bytes": 3725,
+      "sha256": "0c58d8290af74df5a26cf08360586a440f0ff8561b46929adf210fafcb8e044e",
+      "git_blob": "176d16d0f33a29c13d17658e706ce2b0219f80af",
+      "url": "https://raw.githubusercontent.com/huggingface/lerobot/0cf864870cf29f4738d3ade893e6fd13fbd7cdb5/lerobot/common/datasets/v21/convert_dataset_v20_to_v21.py"
+    },
+    {
+      "path": "external/lerobot/lerobot/common/datasets/v21/convert_stats.py",
+      "bytes": 4230,
+      "sha256": "f1ff6f7f6e192dad238a74edaaaab209006d7f80f05cebf872b3932dff5ee99e",
+      "git_blob": "4a20b4276d5eb0f30a41e66afbfec859ccac18a0",
+      "url": "https://raw.githubusercontent.com/huggingface/lerobot/0cf864870cf29f4738d3ade893e6fd13fbd7cdb5/lerobot/common/datasets/v21/convert_stats.py"
+    },
+    {
+      "path": "external/lerobot/lerobot/common/datasets/video_utils.py",
+      "bytes": 16915,
+      "sha256": "0bcc946fb5e176aa0a8f547db81f6ad725746aa799f481a7c66160b2fce10e1b",
+      "git_blob": "3a77f36e4a0164bf3b3d0579a3a0a692a7328393",
+      "url": "https://raw.githubusercontent.com/huggingface/lerobot/0cf864870cf29f4738d3ade893e6fd13fbd7cdb5/lerobot/common/datasets/video_utils.py"
+    }
+  ]
+}

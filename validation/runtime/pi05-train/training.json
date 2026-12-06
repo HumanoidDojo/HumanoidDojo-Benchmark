@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "steps": 1,
+  "history": [
+    {
+      "step": 1,
+      "grad_norm": 2.7869632244110107,
+      "loss": 1.5673017501831055,
+      "param_norm": 1802.3016357421875
+    }
+  ],
+  "changed_projection_leaves": [
+    "action_in_proj/bias",
+    "action_in_proj/kernel",
+    "action_out_proj/bias",
+    "action_out_proj/kernel"
+  ],
+  "elapsed_seconds": 223.0288785030134,
+  "checkpoint": "checkpoints/H01_v4/diagnostic1/1",
+  "checkpoint_integrity_sha256": "cc8a8b5d772b338e67cd2b2cbf91615413c181a14324150c0699c766027e5d46",
+  "formal_baseline": false
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "path": "runtime/wheels/absl_py-2.5.1-py3-none-any.whl",
+    "bytes": 137673,
+    "sha256": "721200f2f0e9960f2ca9dc3a2a706b201f5f75d812c158f059cbbe29eeafbdb8",
+    "name": "absl_py",
+    "version": "2.5.1"
+  },
+  {
+    "path": "runtime/wheels/etils-1.15.0-py3-none-any.whl",
+    "bytes": 177402,
+    "sha256": "b9e7f3d7ab980c564245cd54e2b928e6abcb0521d6042ad3fdb13eea725309f0",
+    "name": "etils",
+    "version": "1.15.0"
+  },
+  {
+    "path": "runtime/wheels/fsspec-2026.9.0-py3-none-any.whl",
+    "bytes": 221738,
+    "sha256": "8dd6e646e99ea382bd85f97a45e6b526a442d79423a7dc673f1e2756d05fcb5f",
+    "name": "fsspec",
+    "version": "2026.9.0"
+  },
+  {
+    "path": "runtime/wheels/glfw-2.11.0-py2.py3-none-manylinux_2_28_x86_64.whl",
+    "bytes": 248539,
+    "sha256": "76484fae4a4ef0f778a05e02422ecbe6960ae23039087fe2e0ad9742ab8c7bbe",
+    "name": "glfw",
+    "version": "2.11.0"
+  },
+  {
+    "path": "runtime/wheels/mujoco-3.3.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "bytes": 6685576,
+    "sha256": "4e7381d186402cc7591de49078f3c911b1fea2a9f7b5156db0e1aa934d7bcd24",
+    "name": "mujoco",
+    "version": "3.3.1"
+  },
+  {
+    "path": "runtime/wheels/numpy-2.2.5-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "bytes": 16135742,
+    "sha256": "3a801fef99668f309b88640e28d261991bfad9617c27beda4a3aec4f217ea073",
+    "name": "numpy",
+    "version": "2.2.5"
+  },
+  {
+    "path": "runtime/wheels/pandas-3.0.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "bytes": 10788193,
+    "sha256": "0704044b676496b8350e023b09f174a26772456c974a2b11c36bebb558c9490d",
+    "name": "pandas",
+    "version": "3.0.6"
+  },
+  {
+    "path": "runtime/wheels/pillow-12.3.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "bytes": 6940830,
+    "sha256": "78cb2c6865a35ab8ff8b75fd122f6033b92a62c82801110e48ddd6c936a45d91",
+    "name": "pillow",
+    "version": "12.3.0"
+  },
+  {
+    "path": "runtime/wheels/pyarrow-25.0.1-cp312-cp312-manylinux_2_28_x86_64.whl",
+    "bytes": 50102437,
+    "sha256": "5389cdf79447ed1515c9e31620e6e1e2302249564d603f2ad727d4f6d313e4c3",
+    "name": "pyarrow",
+    "version": "25.0.1"
+  },
+  {
+    "path": "runtime/wheels/pyopengl-3.1.10-py3-none-any.whl",
+    "bytes": 3194996,
+    "sha256": "794a943daced39300879e4e47bd94525280685f42dbb5a998d336cfff151d74f",
+    "name": "pyopengl",
+    "version": "3.1.10"
+  },
+  {
+    "path": "runtime/wheels/python_dateutil-4.0.0-py3-none-any.whl",
+    "bytes": 92853,
+    "sha256": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c",
+    "name": "python_dateutil",
+    "version": "4.0.0"
+  },
+  {
+    "path": "runtime/wheels/scipy-1.15.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "bytes": 37309455,
+    "sha256": "271e3713e645149ea5ea3e97b57fdab61ce61333f97cfae392c28ba786f9bb49",
+    "name": "scipy",
+    "version": "1.15.3"
+  },
+  {
+    "path": "runtime/wheels/typing_extensions-4.16.0-py3-none-any.whl",
+    "bytes": 45571,
+    "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+    "name": "typing_extensions",
+    "version": "4.16.0"
+  },
+  {
+    "path": "runtime/wheels/tzdata-2026.6-py2.py3-none-any.whl",
+    "bytes": 348210,
+    "sha256": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec",
+    "name": "tzdata",
+    "version": "2026.6"
+  },
+  {
+    "path": "runtime/wheels/zipp-4.1.2-py3-none-any.whl",
+    "bytes": 10581,
+    "sha256": "b30cb6cd253122169c47de245ca24a86bac2a5d3802ba15bf7ba6414eb9e144d",
+    "name": "zipp",
+    "version": "4.1.2"
+  },
+  {
+    "path": "runtime/wheels/zstandard-0.25.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "bytes": 5546993,
+    "sha256": "5a56ba0db2d244117ed744dfa8f6f5b366e14148e00de44723413b2f3938a902",
+    "name": "zstandard",
+    "version": "0.25.0"
+  }
+]
