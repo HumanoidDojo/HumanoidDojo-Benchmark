@@ -71,7 +71,7 @@
   },
   "huggingface_revision": "78ced7bb611b1d70d75141c0224032ae711cb7ae",
   "xr1_checkpoint_distribution": "user-provided; excluded from published repository",
-  "controllers": "Two separate SONIC ONNX files in the private release; original NVIDIA version and hashes preserved",
+  "controllers": "Direct NVIDIA original pinned URLs; downloaded bytes and SHA256 verified against the closed-loop-tested weights",
   "download_verification": {
     "release": "xr1-h01-741-v1",
     "revision": "78ced7bb611b1d70d75141c0224032ae711cb7ae",
@@ -81,5 +81,12 @@
     "gpu": "NVIDIA GeForce RTX 4090",
     "driver": "575.57.08",
     "gpu_count": 1
-  }
+  },
+  "official_download_verification": {
+    "release": "xr1-h01-741-v1",
+    "revision": "be60d0c331e70cd205d69b0ab9a60608a07cd012",
+    "files_verified": 3
+  },
+  "current_resource_revision": "be60d0c331e70cd205d69b0ab9a60608a07cd012",
+  "controller_mirrors_in_current_resource_revision": false
 }

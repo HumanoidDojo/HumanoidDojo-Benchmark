@@ -24,7 +24,7 @@
     "code": "portable/xr1_h01",
     "scene": "xr1-h01-741-v1",
     "scene_contains_weights": false,
-    "controller_acquisition": "private versioned mirror of two original nvidia/GEAR-SONIC ONNX files, explicitly authorized by owner",
+    "controller_acquisition": "Original NVIDIA pinned URLs only; owner requested removal of mirrored controllers from latest private release",
     "trained_checkpoint": "User explicitly excluded XR-1 checkpoint upload; local files required and SHA256 verified",
     "visibility_changed": false
   }

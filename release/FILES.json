@@ -1,5 +1,5 @@
 {
-  "candidate_id": "HumanoidDojo-xr1-h01-741-v1",
+  "candidate_id": "HumanoidDojo-xr1-h01-741-v1-official-controllers",
   "scope": "local technical review candidate; not a publication decision",
   "files": [
     {
@@ -34,8 +34,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4025,
-      "sha256": "3c1012aff7c47374a84f56381cfac713f8e515c9dd6dd05884ca58a46dd88d3d"
+      "bytes": 3992,
+      "sha256": "6234462796e51e02b91a2e0ec97cbaf2d568b29f518b9354a8639c30a7749ea8"
     },
     {
       "path": "THIRD_PARTY.md",
@@ -13899,8 +13899,8 @@
     },
     {
       "path": "portable/xr1_h01/README.md",
-      "bytes": 6858,
-      "sha256": "15d8e9aa60140ddeba57c07c8d4bba36ccb6f7180cba13ed12bd0cd2f5fb41c9"
+      "bytes": 7436,
+      "sha256": "e54d7fcb84b2a8419e92d0ec15b7499d7efaad49d4ed8f5405ad700d23f06c07"
     },
     {
       "path": "portable/xr1_h01/config-template/runtime/xr1-741/active/figure_dojo/_fixed_render/scene_profiles/reference_apartment.json",
@@ -13939,8 +13939,8 @@
     },
     {
       "path": "portable/xr1_h01/release.json",
-      "bytes": 2392,
-      "sha256": "accfb87c12885b453a0dc926809869ab9d5ce8b23c5fa66fa5e5a30d7523afae"
+      "bytes": 2216,
+      "sha256": "9408250533ff3bc531005b7448a49dc6d3a0f0b53cfb026a0e0aa155175554e0"
     },
     {
       "path": "portable/xr1_h01/run.py",
@@ -16989,8 +16989,8 @@
     },
     {
       "path": "portable/xr1_h01/validation.json",
-      "bytes": 3086,
-      "sha256": "f10ea6a3540efd8829afae160533813c0cd6d2669077c72be0cb3c5d6c698243"
+      "bytes": 3394,
+      "sha256": "e56bbd50db146e450ad0d609e2a93f74569eefb73c4e2ab169f326cb24e4084f"
     },
     {
       "path": "pyproject.toml",
@@ -17134,8 +17134,8 @@
     },
     {
       "path": "resources/publication-scope.json",
-      "bytes": 1519,
-      "sha256": "0e5b7978bc3615c8fff239ddfae25bfef077754b021bbd344f5003c4bc11f5ff"
+      "bytes": 1527,
+      "sha256": "697ccbd2cd8b85f8bd62734fe46c936ff5766a32ca1d8ed55edcd78c855ff0bd"
     },
     {
       "path": "resources/redistribution-status.json",
@@ -17145,7 +17145,7 @@
     {
       "path": "resources/scene-downloads.json",
       "bytes": 2175,
-      "sha256": "95d199e271b34e6a9e201ff143cce325fd645b64fa21661048648469d8211b44"
+      "sha256": "77359417c6e881e53196923c1c52dfd68e61749f77ce8c6e95cff04bfcd534d7"
     },
     {
       "path": "resources/weight-exclusions.json",
@@ -18319,5 +18319,5 @@
     }
   ],
   "file_count": 3663,
-  "bytes": 65170447
+  "bytes": 65171132
 }

@@ -16,7 +16,7 @@
 
 [741 场景复现指南](portable/xr1_h01/README.md)提供场景下载、正式 checkpoint-40000 接入与校验、Isaac Sim PathTracing 渲染、冻结初态和种子的运行入口。下载清单固定 Hugging Face commit、文件大小和 SHA256；Dockerfile 固定已验证的 Python 依赖。运行一轮后自动停止模型和渲染进程。
 
-这是一个已成功的 H01/01 样例，不代表所有任务或随机初态的成功率。场景存于现有私有 Hugging Face 仓库，使用者需获得读取权限；SONIC控制器按固定版本从该私有资源版本下载，并保留NVIDIA上游来源，XR-1正式权重由使用者取得。GitHub 保存代码、配置、安装和验证入口。
+这是一个已成功的 H01/01 样例，不代表所有任务或随机初态的成功率。场景存于现有私有 Hugging Face 仓库，使用者需获得读取权限；SONIC控制器按固定版本从NVIDIA官方仓库下载，XR-1正式权重由使用者取得。GitHub 保存代码、配置、安装和验证入口。
 
 ## 安装主 CLI
 

@@ -1,7 +1,7 @@
 {
   "id": "xr1-h01-741-v1",
   "repository": "HumanoidLab/HumanoidDojo-Scenes",
-  "revision": "78ced7bb611b1d70d75141c0224032ae711cb7ae",
+  "revision": "be60d0c331e70cd205d69b0ab9a60608a07cd012",
   "scene": {
     "hub_path": "reproductions/xr1-h01-741-v1/xr1-h01-741-v1.tar.gz",
     "filename": "xr1-h01-741-v1.tar.gz",
@@ -39,8 +39,7 @@
       "filename": "model_decoder.onnx",
       "repository": "nvidia/GEAR-SONIC",
       "revision": "6733128a3d8a523b1418b06bca3cdf61c8b0987f",
-      "source_url": "https://huggingface.co/nvidia/GEAR-SONIC/resolve/6733128a3d8a523b1418b06bca3cdf61c8b0987f/model_decoder.onnx",
-      "hub_path": "reproductions/xr1-h01-741-v1/controllers/model_decoder.onnx"
+      "url": "https://huggingface.co/nvidia/GEAR-SONIC/resolve/6733128a3d8a523b1418b06bca3cdf61c8b0987f/model_decoder.onnx"
     },
     {
       "path": "runtime/h01-eval/assets/sonic/gear_sonic_deploy/policy/release/model_encoder.onnx",
@@ -49,8 +48,7 @@
       "filename": "model_encoder.onnx",
       "repository": "nvidia/GEAR-SONIC",
       "revision": "6733128a3d8a523b1418b06bca3cdf61c8b0987f",
-      "source_url": "https://huggingface.co/nvidia/GEAR-SONIC/resolve/6733128a3d8a523b1418b06bca3cdf61c8b0987f/model_encoder.onnx",
-      "hub_path": "reproductions/xr1-h01-741-v1/controllers/model_encoder.onnx"
+      "url": "https://huggingface.co/nvidia/GEAR-SONIC/resolve/6733128a3d8a523b1418b06bca3cdf61c8b0987f/model_encoder.onnx"
     }
   ]
 }

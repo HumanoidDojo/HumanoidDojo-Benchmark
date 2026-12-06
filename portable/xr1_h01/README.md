@@ -35,7 +35,7 @@ python3 -I -B fetch.py --output /absolute/downloads/xr1-h01 --token-file /absolu
 python3 -I -B install.py --archive /absolute/downloads/xr1-h01/xr1-h01-741-v1.tar.gz --workspace /absolute/workspaces/xr1-h01
 ```
 
-安装目录必须不存在，且位于Git检出目录之外。安装器先验证归档与每个文件，再安装代码模板并替换工作目录前缀。USD引用均在包内相对解析。SONIC的两个ONNX文件单独存于本次私有Hugging Face版本，来源是NVIDIA原始仓库的固定commit；清单保留原始URL与哈希，安装器独立校验后复制。XR-1正式权重遵循项目不分发XR-1 checkpoint的约定，由使用者向权重所有者取得，单独放置；不要用checkpoint-50替代。
+安装目录必须不存在，且位于Git检出目录之外。安装器先验证归档与每个文件，再安装代码模板并替换工作目录前缀。USD引用均在包内相对解析。SONIC的两个ONNX文件直接从NVIDIA官方仓库的固定commit下载；清单保留官方URL与哈希，安装器独立校验后复制。XR-1正式权重遵循项目不分发XR-1 checkpoint的约定，由使用者向权重所有者取得，单独放置；不要用checkpoint-50替代。
 
 ## 正式策略权重
 
@@ -87,8 +87,15 @@ GitHub 的 `config-template/` 保存运行配置、H01资产及任务编号映�
 
 关键值：master seed `20261201`（派生策略seed `6439225613001754760`），50 Hz控制、500 Hz物理、2秒站稳、640×480输入、相机俯角50°、垂直FOV70°；PathTracing 4 spp、OptiX降噪、ISO64、f/5、1/50秒，关闭自动曝光与景深。profile的1440×900为归档展示设置，策略输入使用运行代码明确建立的640×480渲染产品。
 
-控制器不是XR-1任务策略：`model_encoder.onnx`（50.1 MB）在本流程生成2秒站稳阶段的动作编码；`model_decoder.onnx`（40.9 MB）结合动作编码和本体状态生成29个身体关节目标。手部14个目标由独立伺服执行。这两份控制器获准随私有资源版本提供；XR-1 checkpoint不上传。
+控制器不是XR-1任务策略：`model_encoder.onnx`（50.1 MB）在本流程生成2秒站稳阶段的动作编码；`model_decoder.onnx`（40.9 MB）结合动作编码和本体状态生成29个身体关节目标。手部14个目标由独立伺服执行。这两份控制器仅提供官方下载链接，不在本项目资源版本中分发；XR-1 checkpoint不上传。
 
 ## 本次验证
 
-从Hugging Face固定版本重新下载场景及两份SONIC文件，在新的工作目录安装，并使用上述Dockerfile新构建镜像、本机已有正式XR-1 checkpoint执行H01/01：结果`SUCCESS`，计分时间37.23秒；初态qpos/qvel最大误差0，物理模型字段无差异，未启用抓取辅助，所有工作进程已停止。Isaac Sim使用已安装的5.1.0.0环境，本轮没有重新安装Isaac。详见`validation.json`。
+此前从Hugging Face固定版本重新下载场景及两份SONIC文件，在新的工作目录安装，并使用上述Dockerfile新构建镜像、本机已有正式XR-1 checkpoint执行H01/01：结果`SUCCESS`，计分时间37.23秒；初态qpos/qvel最大误差0，物理模型字段无差异，未启用抓取辅助，所有工作进程已停止。Isaac Sim使用已安装的5.1.0.0环境，本轮没有重新安装Isaac。详见`validation.json`。
+
+官方下载：[NVIDIA GEAR-SONIC](https://huggingface.co/nvidia/GEAR-SONIC)。本入口固定使用下列已校验版本：
+
+- [model_decoder.onnx](https://huggingface.co/nvidia/GEAR-SONIC/resolve/6733128a3d8a523b1418b06bca3cdf61c8b0987f/model_decoder.onnx)
+- [model_encoder.onnx](https://huggingface.co/nvidia/GEAR-SONIC/resolve/6733128a3d8a523b1418b06bca3cdf61c8b0987f/model_encoder.onnx)
+
+改为官方来源后，文件大小和SHA256保持相同；此前闭环验证仍对应同一权重内容。私有仓库最新版本已移除控制器副本，历史提交未重写。
