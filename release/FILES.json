@@ -17213,6 +17213,11 @@
       "sha256": "229fb4d298925f74141c4509762db04b46807637072700342c296c5315ace1c4"
     },
     {
+      "path": "runtime/scene-bundles/.gitattributes",
+      "bytes": 156,
+      "sha256": "aab7d76909c5164a89c47b47ad0a9ef00bd95e4286011e9ed32ceb0d3d91d67e"
+    },
+    {
       "path": "runtime/scene-bundles/README.md",
       "bytes": 684,
       "sha256": "d1c48695ddc9702bcee4c69853f563501525fe07cac24082ffffaafef7cc23bb"
@@ -24423,6 +24428,6 @@
       "sha256": "b189b42538714e73790a05894a53769466c0ac49fa3cfabaf40e8b555e1e7a27"
     }
   ],
-  "file_count": 4884,
-  "bytes": 103634867
+  "file_count": 4885,
+  "bytes": 103635023
 }

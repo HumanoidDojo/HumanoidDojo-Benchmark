@@ -1,0 +1,3 @@
+# Imported runtime files retain archive bytes, including original line endings.
+# Their identities are verified by resources/scene-bundles/*.json.
+** -text
