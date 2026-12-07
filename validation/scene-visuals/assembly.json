@@ -1,0 +1,14 @@
+{
+  "schema": "humanoiddojo-scene-install-v1",
+  "bundle_id": "full40-render-control",
+  "asset_archive_sha256": "c09f5cdeba4b974fe21f9aa5a3f46f7e070220ed838dc7c3aff613617816f358",
+  "code_inventory_sha256": "e7e7b4326ca97bc28c2b5419eaa7bc2095cb6330896d57e45d73f91e1fdb2850",
+  "asset_files": 5363,
+  "original_release_code_inventory_sha256": "e7e7b4326ca97bc28c2b5419eaa7bc2095cb6330896d57e45d73f91e1fdb2850",
+  "code_runtime_paths": 1117,
+  "algorithms_copied_without_changes": true,
+  "generated_runtime_manifests": [
+    "bundle/files.json",
+    "DELIVERY.json"
+  ]
+}

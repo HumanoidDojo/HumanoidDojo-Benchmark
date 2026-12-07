@@ -157,3 +157,5 @@ For questions, bug reports, or collaboration inquiries, please open an issue on 
   <img alt="Code License MIT" src="https://img.shields.io/badge/Code-MIT-475569?style=flat-square&labelColor=64748b" height="22"/>&nbsp;
   <img alt="Data License Apache-2.0" src="https://img.shields.io/badge/Data-Apache--2.0-475569?style=flat-square&labelColor=64748b" height="22"/>
 </p>
+
+Office, Retail and Factory now use the unchanged 741 visual assets through all compatibility entries. See [visual asset integration](docs/SCENE-VISUALS.md) for task mapping and validation boundaries.

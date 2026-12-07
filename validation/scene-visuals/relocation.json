@@ -1,0 +1,6 @@
+{
+  "status": "passed",
+  "task_entries": 40,
+  "unique_local_dependencies": 790,
+  "scope": "All task USD references resolve inside a fresh installation; NVIDIA Omni*.mdl resolved by Isaac Sim"
+}

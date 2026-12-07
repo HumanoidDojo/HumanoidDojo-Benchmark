@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "canonical_files_unchanged": 714,
+  "exceptions": "30 task layers only change robot dependency path; scene lookup and viewer use relative paths",
+  "physics_archive_unchanged": true,
+  "weights_uploaded": false
+}

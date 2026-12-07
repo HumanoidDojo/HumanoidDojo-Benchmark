@@ -10,6 +10,8 @@ parser.add_argument('--frame',type=int,default=0,help='Recorded output frame (25
 a=parser.parse_args()
 ROOT=Path(__file__).resolve().parent
 scene=json.loads((ROOT/'scenes.json').read_text())[a.scene]
+for key in ('fixed_scene','profile','task_directory'):
+ if key in scene:scene[key]=str((ROOT/scene[key]).resolve())
 if a.task:
  task_stage=(Path(scene['task_directory'])/(a.task.upper()+'_replay.usda')) if scene.get('task_directory') else Path(scene['fixed_scene']).parent/('benchmark_aligned_20261127' if a.aligned else 'benchmark_replays')/(a.task.upper()+('_aligned.usda' if a.aligned else '_replay.usda'))
  if not task_stage.exists():raise FileNotFoundError(task_stage)

@@ -1,0 +1,294 @@
+{
+  "schema": "humanoiddojo-scene-visuals-v1",
+  "default_visuals": "741",
+  "legacy_visual_fallback": false,
+  "task_numbering": "public IDs mapped explicitly to runtime IDs",
+  "tasks": {
+    "H01": {
+      "runtime_task": "H01",
+      "scene": "reference_apartment",
+      "stage": "figure_dojo/公寓_IsaacSim_USD/benchmark_replays/H01_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/reference_apartment.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/reference_apartment/dual_render.json"
+    },
+    "H02": {
+      "runtime_task": "H02",
+      "scene": "reference_apartment",
+      "stage": "figure_dojo/公寓_IsaacSim_USD/benchmark_replays/H02_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/reference_apartment.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/reference_apartment/dual_render.json"
+    },
+    "H03": {
+      "runtime_task": "H03",
+      "scene": "reference_apartment",
+      "stage": "figure_dojo/公寓_IsaacSim_USD/benchmark_replays/H03_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/reference_apartment.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/reference_apartment/dual_render.json"
+    },
+    "H04": {
+      "runtime_task": "H07",
+      "scene": "reference_apartment",
+      "stage": "figure_dojo/公寓_IsaacSim_USD/benchmark_replays/H07_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/reference_apartment.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/reference_apartment/dual_render.json"
+    },
+    "H05": {
+      "runtime_task": "H04",
+      "scene": "reference_apartment",
+      "stage": "figure_dojo/公寓_IsaacSim_USD/benchmark_replays/H04_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/reference_apartment.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/reference_apartment/dual_render.json"
+    },
+    "H06": {
+      "runtime_task": "H05",
+      "scene": "reference_apartment",
+      "stage": "figure_dojo/公寓_IsaacSim_USD/benchmark_replays/H05_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/reference_apartment.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/reference_apartment/dual_render.json"
+    },
+    "H07": {
+      "runtime_task": "H06",
+      "scene": "reference_apartment",
+      "stage": "figure_dojo/公寓_IsaacSim_USD/benchmark_replays/H06_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/reference_apartment.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/reference_apartment/dual_render.json"
+    },
+    "H08": {
+      "runtime_task": "H08",
+      "scene": "reference_apartment",
+      "stage": "figure_dojo/公寓_IsaacSim_USD/benchmark_replays/H08_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/reference_apartment.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/reference_apartment/dual_render.json"
+    },
+    "H09": {
+      "runtime_task": "H10",
+      "scene": "reference_apartment",
+      "stage": "figure_dojo/公寓_IsaacSim_USD/benchmark_replays/H10_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/reference_apartment.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/reference_apartment/dual_render.json"
+    },
+    "H10": {
+      "runtime_task": "H09",
+      "scene": "reference_apartment",
+      "stage": "figure_dojo/公寓_IsaacSim_USD/benchmark_replays/H09_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/reference_apartment.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/reference_apartment/dual_render.json"
+    },
+    "O01": {
+      "runtime_task": "O03",
+      "scene": "office",
+      "stage": "figure_dojo/办公室_IsaacSim_USD/benchmark_replays/O03_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/office.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/office/dual_render.json"
+    },
+    "O02": {
+      "runtime_task": "O01",
+      "scene": "office",
+      "stage": "figure_dojo/办公室_IsaacSim_USD/benchmark_replays/O01_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/office.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/office/dual_render.json"
+    },
+    "O03": {
+      "runtime_task": "O02",
+      "scene": "office",
+      "stage": "figure_dojo/办公室_IsaacSim_USD/benchmark_replays/O02_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/office.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/office/dual_render.json"
+    },
+    "O04": {
+      "runtime_task": "O04",
+      "scene": "office",
+      "stage": "figure_dojo/办公室_IsaacSim_USD/benchmark_replays/O04_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/office.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/office/dual_render.json"
+    },
+    "O05": {
+      "runtime_task": "O05",
+      "scene": "office",
+      "stage": "figure_dojo/办公室_IsaacSim_USD/benchmark_replays/O05_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/office.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/office/dual_render.json"
+    },
+    "O06": {
+      "runtime_task": "O08",
+      "scene": "office",
+      "stage": "figure_dojo/办公室_IsaacSim_USD/benchmark_replays/O08_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/office.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/office/dual_render.json"
+    },
+    "O07": {
+      "runtime_task": "O06",
+      "scene": "office",
+      "stage": "figure_dojo/办公室_IsaacSim_USD/benchmark_replays/O06_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/office.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/office/dual_render.json"
+    },
+    "O08": {
+      "runtime_task": "O07",
+      "scene": "office",
+      "stage": "figure_dojo/办公室_IsaacSim_USD/benchmark_replays/O07_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/office.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/office/dual_render.json"
+    },
+    "O09": {
+      "runtime_task": "O10",
+      "scene": "office",
+      "stage": "figure_dojo/办公室_IsaacSim_USD/benchmark_replays/O10_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/office.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/office/dual_render.json"
+    },
+    "O10": {
+      "runtime_task": "O09",
+      "scene": "office",
+      "stage": "figure_dojo/办公室_IsaacSim_USD/benchmark_replays/O09_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/office.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/office/dual_render.json"
+    },
+    "R01": {
+      "runtime_task": "R08",
+      "scene": "retail",
+      "stage": "figure_dojo/超市_IsaacSim_USD/benchmark_replays/R08_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/retail.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/retail/dual_render.json"
+    },
+    "R02": {
+      "runtime_task": "R03",
+      "scene": "retail",
+      "stage": "figure_dojo/超市_IsaacSim_USD/benchmark_replays/R03_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/retail.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/retail/dual_render.json"
+    },
+    "R03": {
+      "runtime_task": "R01",
+      "scene": "retail",
+      "stage": "figure_dojo/超市_IsaacSim_USD/benchmark_replays/R01_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/retail.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/retail/dual_render.json"
+    },
+    "R04": {
+      "runtime_task": "R02",
+      "scene": "retail",
+      "stage": "figure_dojo/超市_IsaacSim_USD/benchmark_replays/R02_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/retail.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/retail/dual_render.json"
+    },
+    "R05": {
+      "runtime_task": "R04",
+      "scene": "retail",
+      "stage": "figure_dojo/超市_IsaacSim_USD/benchmark_replays/R04_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/retail.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/retail/dual_render.json"
+    },
+    "R06": {
+      "runtime_task": "R05",
+      "scene": "retail",
+      "stage": "figure_dojo/超市_IsaacSim_USD/benchmark_replays/R05_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/retail.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/retail/dual_render.json"
+    },
+    "R07": {
+      "runtime_task": "R06",
+      "scene": "retail",
+      "stage": "figure_dojo/超市_IsaacSim_USD/benchmark_replays/R06_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/retail.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/retail/dual_render.json"
+    },
+    "R08": {
+      "runtime_task": "R07",
+      "scene": "retail",
+      "stage": "figure_dojo/超市_IsaacSim_USD/benchmark_replays/R07_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/retail.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/retail/dual_render.json"
+    },
+    "R09": {
+      "runtime_task": "R09",
+      "scene": "retail",
+      "stage": "figure_dojo/超市_IsaacSim_USD/benchmark_replays/R09_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/retail.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/retail/dual_render.json"
+    },
+    "R10": {
+      "runtime_task": "R10",
+      "scene": "retail",
+      "stage": "figure_dojo/超市_IsaacSim_USD/benchmark_replays/R10_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/retail.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/retail/dual_render.json"
+    },
+    "I01": {
+      "runtime_task": "I01",
+      "scene": "factory",
+      "stage": "figure_dojo/_fixed_render/task_entries/factory/I01_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/factory.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/factory/dual_render.json"
+    },
+    "I02": {
+      "runtime_task": "I02",
+      "scene": "factory",
+      "stage": "figure_dojo/_fixed_render/task_entries/factory/I02_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/factory.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/factory/dual_render.json"
+    },
+    "I03": {
+      "runtime_task": "I03",
+      "scene": "factory",
+      "stage": "figure_dojo/_fixed_render/task_entries/factory/I03_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/factory.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/factory/dual_render.json"
+    },
+    "I04": {
+      "runtime_task": "I06",
+      "scene": "factory",
+      "stage": "figure_dojo/_fixed_render/task_entries/factory/I06_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/factory.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/factory/dual_render.json"
+    },
+    "I05": {
+      "runtime_task": "I04",
+      "scene": "factory",
+      "stage": "figure_dojo/_fixed_render/task_entries/factory/I04_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/factory.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/factory/dual_render.json"
+    },
+    "I06": {
+      "runtime_task": "I05",
+      "scene": "factory",
+      "stage": "figure_dojo/_fixed_render/task_entries/factory/I05_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/factory.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/factory/dual_render.json"
+    },
+    "I07": {
+      "runtime_task": "I07",
+      "scene": "factory",
+      "stage": "figure_dojo/_fixed_render/task_entries/factory/I07_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/factory.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/factory/dual_render.json"
+    },
+    "I08": {
+      "runtime_task": "I08",
+      "scene": "factory",
+      "stage": "figure_dojo/_fixed_render/task_entries/factory/I08_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/factory.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/factory/dual_render.json"
+    },
+    "I09": {
+      "runtime_task": "I09",
+      "scene": "factory",
+      "stage": "figure_dojo/_fixed_render/task_entries/factory/I09_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/factory.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/factory/dual_render.json"
+    },
+    "I10": {
+      "runtime_task": "I10",
+      "scene": "factory",
+      "stage": "figure_dojo/_fixed_render/task_entries/factory/I10_replay.usda",
+      "profile": "figure_dojo/_fixed_render/scene_profiles/factory.json",
+      "body_mapping": "runtime_assets/humanoidbench/isaac_assets/factory/dual_render.json"
+    }
+  },
+  "physics": "MuJoCo; Isaac Sim is a renderer only",
+  "policy_rgb": [
+    640,
+    480
+  ],
+  "camera": "Use the live MuJoCo camera pose and field of view; preview camera is not a policy observation."
+}

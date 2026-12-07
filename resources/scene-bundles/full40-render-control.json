@@ -11,9 +11,9 @@
   "legacy_file_count": 6527,
   "asset_archive": {
     "filename": "full40-render-control-assets.tar.gz",
-    "bytes": 2923795107,
-    "sha256": "7c1e07ccd9601244c59e3aa9b1853854797e6b23ef99c5851cc9bb64e67580b9",
-    "asset_manifest_sha256": "47ac7d60851cbfd7fde5b2bcec9709fb227002ecb36760ea4882876a7de31d55"
+    "bytes": 2787447467,
+    "sha256": "c09f5cdeba4b974fe21f9aa5a3f46f7e070220ed838dc7c3aff613617816f358",
+    "asset_manifest_sha256": "f19b36419a0cbb60fb37aaa339c2dff68a4ed65fafc129c05819b520b474f1cb"
   },
   "asset_files": [
     {
@@ -54,62 +54,62 @@
     },
     {
       "path": "bundle/figure_dojo/_fixed_render/task_entries/factory/I01_replay.usda",
-      "bytes": 24350,
-      "sha256": "a2627dc630dce468a2f450f2acaf643f79313dbe6e66371848b5428067dfe4fa",
+      "bytes": 24344,
+      "sha256": "43317ad3292eb9f5856a766cfdec7b118113938cf271471eb9015861cd24571a",
       "mode": 436
     },
     {
       "path": "bundle/figure_dojo/_fixed_render/task_entries/factory/I02_replay.usda",
-      "bytes": 24318,
-      "sha256": "10f8f2d1a2653fb8577d1b7268286dafc92ca79a288f0d02011842ec3569f3a2",
+      "bytes": 24312,
+      "sha256": "b1492daa55b79bb92d8ff92cf0eec739c28898f4cd878acb06943ad3fe442e33",
       "mode": 436
     },
     {
       "path": "bundle/figure_dojo/_fixed_render/task_entries/factory/I03_replay.usda",
-      "bytes": 24284,
-      "sha256": "72739cdc9549955696e71579a996d91f1d1f73d9c93bddb56e08faa185d63d13",
+      "bytes": 24278,
+      "sha256": "5c269a292cacfc316eaabd88532c608fd61f559ca4f57c282b2c14cce099b474",
       "mode": 436
     },
     {
       "path": "bundle/figure_dojo/_fixed_render/task_entries/factory/I04_replay.usda",
-      "bytes": 24295,
-      "sha256": "5b9eb87b2977f8537b67d0c1c022dfc4db49f35ede32f210f68d18ac2ab18c5c",
+      "bytes": 24289,
+      "sha256": "cb867f10aa5b17454fda7b7dbce0048c186c8558834914af3cd7a884fb5b0bbf",
       "mode": 436
     },
     {
       "path": "bundle/figure_dojo/_fixed_render/task_entries/factory/I05_replay.usda",
-      "bytes": 24317,
-      "sha256": "0ffbdfe8be53f3c43459927c4358baba46720b422be9f33a832573558a9dcf2e",
+      "bytes": 24311,
+      "sha256": "c0291e38b2088be2b9ee699a7c8f89d6f4ea2737a841f268ea2331b8f9478b7c",
       "mode": 436
     },
     {
       "path": "bundle/figure_dojo/_fixed_render/task_entries/factory/I06_replay.usda",
-      "bytes": 24328,
-      "sha256": "578196653599530174d3513d5aa9e9c5435e433457821c3cfd97c7bf8399375b",
+      "bytes": 24322,
+      "sha256": "cebbaa0d73252ae08633908f790817bda5fc8bf90e56817729568705583ae2c6",
       "mode": 436
     },
     {
       "path": "bundle/figure_dojo/_fixed_render/task_entries/factory/I07_replay.usda",
-      "bytes": 24240,
-      "sha256": "d5828c08e4fdc159da43a79cfd89578eecf87e0aee3269931285dd31a9444d40",
+      "bytes": 24234,
+      "sha256": "08ba9c6c9b3ba8a6ab9819cb32cf1282dd4823b071c411728c7c076a17c55194",
       "mode": 436
     },
     {
       "path": "bundle/figure_dojo/_fixed_render/task_entries/factory/I08_replay.usda",
-      "bytes": 24335,
-      "sha256": "b81a28468eba0ac1541fc5e8bff4edd2bb1e3d57a8c77b9288e2b1d7b71f0e36",
+      "bytes": 24329,
+      "sha256": "bbc2ca4e9dc574de2110435338ff8eb5e86aae41a01e26eff9e6b49f7ab067bf",
       "mode": 436
     },
     {
       "path": "bundle/figure_dojo/_fixed_render/task_entries/factory/I09_replay.usda",
-      "bytes": 24403,
-      "sha256": "202acbd4b498addda9a3f752b3f692da696cfb5f9914bb2d5fe9ba857f65e4cb",
+      "bytes": 24397,
+      "sha256": "a04557fd31b7cee234d287e886819839f2f539fe38ebd80a1f2600d3b68c691b",
       "mode": 436
     },
     {
       "path": "bundle/figure_dojo/_fixed_render/task_entries/factory/I10_replay.usda",
-      "bytes": 24138,
-      "sha256": "fd18c452b51bc9907903694d96c0bcc50fdf95334b974569d64e35f9e4447530",
+      "bytes": 24132,
+      "sha256": "5a94fb5573b86a94926d189864681c914edaf99effb2a4df6a3d4d1a5fd82fba",
       "mode": 436
     },
     {
@@ -1914,62 +1914,62 @@
     },
     {
       "path": "bundle/figure_dojo/办公室_IsaacSim_USD/benchmark_replays/O01_replay.usda",
-      "bytes": 74695,
-      "sha256": "dc2cb227eb19183a2a0eee7b875770a08e0fc1d6520645703880c94807b09952",
+      "bytes": 74689,
+      "sha256": "84bfe1da8a408426b6cf4723fbbf52b04e8c8e437df06a48572358caf672a40e",
       "mode": 436
     },
     {
       "path": "bundle/figure_dojo/办公室_IsaacSim_USD/benchmark_replays/O02_replay.usda",
-      "bytes": 74793,
-      "sha256": "08df52aacbfff8f8f413ba290aedb47ff06f122f7591e9437b88fe0d7dc06f69",
+      "bytes": 74787,
+      "sha256": "9fb67090dbba64f430189719be71b16e12e8209f47ac2f5289ec7a5911053e97",
       "mode": 436
     },
     {
       "path": "bundle/figure_dojo/办公室_IsaacSim_USD/benchmark_replays/O03_replay.usda",
-      "bytes": 75123,
-      "sha256": "85d17c3d1e0f07db924f14b7e27a69c0a3035d00673fa05555d4eddcb53b0448",
+      "bytes": 75117,
+      "sha256": "624eceba12c8b7beff155cdc5212b27b17254554f747db2ac78a3d9aa84ca097",
       "mode": 436
     },
     {
       "path": "bundle/figure_dojo/办公室_IsaacSim_USD/benchmark_replays/O04_replay.usda",
-      "bytes": 75181,
-      "sha256": "dea1642efb802b3600ee949b1d444be9e90cace3bd255cc72ac32c323d880ae7",
+      "bytes": 75175,
+      "sha256": "1d631b707915072f421cdb4230a8ca17b401e5be29a5192a4decc5ad641b5b19",
       "mode": 436
     },
     {
       "path": "bundle/figure_dojo/办公室_IsaacSim_USD/benchmark_replays/O05_replay.usda",
-      "bytes": 74485,
-      "sha256": "6f64089deafb57daa1ada47012c0da20be1fe1862d797a59aee31e3d9fd66f17",
+      "bytes": 74479,
+      "sha256": "2184eb714eec6d13180b7b46af0e331a44e1a5a0b2a9c1b80017fb5dc207638c",
       "mode": 436
     },
     {
       "path": "bundle/figure_dojo/办公室_IsaacSim_USD/benchmark_replays/O06_replay.usda",
-      "bytes": 75064,
-      "sha256": "76645dad11849fe216832430a738c649c2c809bf3a56e01917dbf6e6f7a14143",
+      "bytes": 75058,
+      "sha256": "b83e6d316e7efa2ddd7081fba1fb119794b1146a2befce44932458d23cd797d1",
       "mode": 436
     },
     {
       "path": "bundle/figure_dojo/办公室_IsaacSim_USD/benchmark_replays/O07_replay.usda",
-      "bytes": 74468,
-      "sha256": "0491b4e5ce9779d63b008f23235099b64abb090c3dd7b62de42d03b476843fe3",
+      "bytes": 74462,
+      "sha256": "2f5c2c369d8fdc47fd3f2d157c8795330335260f52ace212a71bd91e3735022c",
       "mode": 436
     },
     {
       "path": "bundle/figure_dojo/办公室_IsaacSim_USD/benchmark_replays/O08_replay.usda",
-      "bytes": 74638,
-      "sha256": "aad9bc792876113aa40194a1e67172fe9ebd13beb61784163fa82e75649cf13c",
+      "bytes": 74632,
+      "sha256": "d6b730f92592496c6c3d8acd47355aba73cf6eb23ac882cb1ba4e2b62960650b",
       "mode": 436
     },
     {
       "path": "bundle/figure_dojo/办公室_IsaacSim_USD/benchmark_replays/O09_replay.usda",
-      "bytes": 74459,
-      "sha256": "90aaf1f4626dcf9d780f609a885017843b3bb925c3c2c4de1df310833b9b08ec",
+      "bytes": 74453,
+      "sha256": "95a8ee5a71ed2ca1c1804690a464161036fd05cce479e8e0f5308ee365a70f19",
       "mode": 436
     },
     {
       "path": "bundle/figure_dojo/办公室_IsaacSim_USD/benchmark_replays/O10_replay.usda",
-      "bytes": 75080,
-      "sha256": "39de27decadcc833b91e688e5b9f223b0ee518f45f9a32035d46a07bf26685bd",
+      "bytes": 75074,
+      "sha256": "c0e3e2d880a067ff404995bdeed0df68d6bb9bc529f9b32d8b25e83bdbd5927d",
       "mode": 436
     },
     {
@@ -3786,62 +3786,62 @@
     },
     {
       "path": "bundle/figure_dojo/超市_IsaacSim_USD/benchmark_replays/R01_replay.usda",
-      "bytes": 158895,
-      "sha256": "11b0a2939e75b060af0e2abb4cedc5d8713bac14168858e4c4efd8d23c2a6179",
+      "bytes": 158889,
+      "sha256": "8498c2add32314430905f0c3f636fa0ff45ed1913f63bb9513a5ed207eefd3ad",
       "mode": 436
     },
     {
       "path": "bundle/figure_dojo/超市_IsaacSim_USD/benchmark_replays/R02_replay.usda",
-      "bytes": 159862,
-      "sha256": "c3b9122bfdf5236de782c10a31c30d3acd79a180b71776bc121fcf6a356ad79d",
+      "bytes": 159856,
+      "sha256": "85efd539622f8f0a1d5a6be7fa08df5b07d7ccc8507655fdcdcb9e4e8a99422d",
       "mode": 436
     },
     {
       "path": "bundle/figure_dojo/超市_IsaacSim_USD/benchmark_replays/R03_replay.usda",
-      "bytes": 158789,
-      "sha256": "0e99da48236efadd3c8e8f498a8304060af22cf213ed5a914568985c558017f5",
+      "bytes": 158783,
+      "sha256": "fadad2219487b489fce9cc2de0ad26a62d9395711958302313489765e8d1bc00",
       "mode": 436
     },
     {
       "path": "bundle/figure_dojo/超市_IsaacSim_USD/benchmark_replays/R04_replay.usda",
-      "bytes": 159025,
-      "sha256": "d4079f355a0e0aca93f7a2495da9b466bb4fdc305dc292df51c9baf3460ffae9",
+      "bytes": 159019,
+      "sha256": "c3b4bd9c01366cd53ec0bbefe9bba26f533e176cbd8253da3ee32ee53c5a1e8f",
       "mode": 436
     },
     {
       "path": "bundle/figure_dojo/超市_IsaacSim_USD/benchmark_replays/R05_replay.usda",
-      "bytes": 158876,
-      "sha256": "c1e3545df22deab4e6f04b3f254235f0a52bf7d4afdc4ecbc0358c1360b19efb",
+      "bytes": 158870,
+      "sha256": "405b9543b7d851ca5683a9b173c6653814178559eb3498ee31ac2f8e6773370a",
       "mode": 436
     },
     {
       "path": "bundle/figure_dojo/超市_IsaacSim_USD/benchmark_replays/R06_replay.usda",
-      "bytes": 160019,
-      "sha256": "d8a967cebf959a34404a6dbad657f8d2ca89bd45cbef61b7718fdeccb159e8d5",
+      "bytes": 160013,
+      "sha256": "29f5f3d04ec464b5447f04e8b0d4b0cbb34a513eebdd05b6d4f307eb555448c7",
       "mode": 436
     },
     {
       "path": "bundle/figure_dojo/超市_IsaacSim_USD/benchmark_replays/R07_replay.usda",
-      "bytes": 158952,
-      "sha256": "caa353e848b99bbef2230e5db914f005b371c36b0874c93fb392c294a37f497e",
+      "bytes": 158946,
+      "sha256": "7b7af7f1f82e102d3fdaa464b2bbdf904fe47eea58f1b25435cf353da98943ef",
       "mode": 436
     },
     {
       "path": "bundle/figure_dojo/超市_IsaacSim_USD/benchmark_replays/R08_replay.usda",
-      "bytes": 159940,
-      "sha256": "59d0030c1ebb5be3036a911a9e060d6d36f401485578279306df350b6f5ea717",
+      "bytes": 159934,
+      "sha256": "8070d82d5d3ebedc0b9ccfb735091a3778f246c0b868681bf43195cfb5c79fec",
       "mode": 436
     },
     {
       "path": "bundle/figure_dojo/超市_IsaacSim_USD/benchmark_replays/R09_replay.usda",
-      "bytes": 159907,
-      "sha256": "8a34d86d309c0f45e8afd7c3ec7d074524e573b1ab088fcaa93ce5892d9f89c4",
+      "bytes": 159901,
+      "sha256": "dee465478ae25cebcd5d5e4306855c1222d93352ccefbe2197e9193e455c6375",
       "mode": 436
     },
     {
       "path": "bundle/figure_dojo/超市_IsaacSim_USD/benchmark_replays/R10_replay.usda",
-      "bytes": 163445,
-      "sha256": "2ebe98db007f8b7260601732395155f8b2666e4512adadc0a275cd1529f0d9fd",
+      "bytes": 163439,
+      "sha256": "c4e5fd7cb090f2899d1a490af6498b7e4da2d430ba1bc4d15633f4038a8d97ec",
       "mode": 436
     },
     {
@@ -27678,14 +27678,14 @@
     },
     {
       "path": "bundle/runtime_assets/humanoidbench/isaac_assets/factory/authored.usdc",
-      "bytes": 4553466,
-      "sha256": "91e4fe282d005c37ab9124b11e5c0ac3e159bf092e0a976a07b02f3b635e86f8",
+      "bytes": 653,
+      "sha256": "973377a04061f5293a20f748dd27746edf2318106651e11a3ab33b2a263faf2f",
       "mode": 436
     },
     {
       "path": "bundle/runtime_assets/humanoidbench/isaac_assets/factory/authoring_manifest.json",
-      "bytes": 3699108,
-      "sha256": "e04a926db14eebe39558916dc5ab06c4061a968e8885cdfd3a4ab3db758b3776",
+      "bytes": 247,
+      "sha256": "b9eed27c7aef9410390f47051a8505dac0abfefec0e9f911455d1bfcfb81c919",
       "mode": 436
     },
     {
@@ -27696,20 +27696,20 @@
     },
     {
       "path": "bundle/runtime_assets/humanoidbench/isaac_assets/factory/dual_render.usdc",
-      "bytes": 9384052,
-      "sha256": "55acf5d51465171f536f914ddb598fe6835f62b3d6e35649d17acf0833ab4af5",
+      "bytes": 831,
+      "sha256": "e49353781c11ac600f4d4d8744244b24c1ca34674ceb9e6eb93b2bc6273d9a5e",
       "mode": 436
     },
     {
       "path": "bundle/runtime_assets/humanoidbench/isaac_assets/factory/look_restoration.json",
-      "bytes": 774,
-      "sha256": "80df6d1024ef82fae71c4118b2f8d281b12189fa54341d3a55ecdb0aed457fe0",
+      "bytes": 247,
+      "sha256": "b9eed27c7aef9410390f47051a8505dac0abfefec0e9f911455d1bfcfb81c919",
       "mode": 436
     },
     {
       "path": "bundle/runtime_assets/humanoidbench/isaac_assets/factory/native.usdc",
-      "bytes": 5217923,
-      "sha256": "d141bcda426afacf8439b5bcdb58dbf9da126644db803aa334ff944355238d30",
+      "bytes": 653,
+      "sha256": "973377a04061f5293a20f748dd27746edf2318106651e11a3ab33b2a263faf2f",
       "mode": 436
     },
     {
@@ -27719,123 +27719,27 @@
       "mode": 436
     },
     {
+      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/factory/robot.usdc",
+      "bytes": 4276012,
+      "sha256": "8a4cbb09be9ea5187d84a9d410258f4ca714257f1c739dbf261434b3335e8f40",
+      "mode": 420
+    },
+    {
       "path": "bundle/runtime_assets/humanoidbench/isaac_assets/factory/source_objects.json",
-      "bytes": 202715,
-      "sha256": "6b875e266332c8043a97d0e2787ec9d41d6684cb9e1341c1207ab63d2a2609b4",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/factory/textures/concrete_normal.jpg",
-      "bytes": 303292,
-      "sha256": "7354b8dc84c56977230ed3d29ff545c0e13d32eee0d0b70b9629fa3f2e59a485",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/factory/textures/concrete_normal.png",
-      "bytes": 6995745,
-      "sha256": "e4187cf47cdb0b595b9e1ed12f7c4ef88d26e475f41b6dd507f0c36e4748aa3d",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/factory/textures/concrete_rough.jpg",
-      "bytes": 369748,
-      "sha256": "a4048df71ee6534d98f1e341a60e14be44261ef487a3acc1b65b2110f6572bc2",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/factory/textures/concrete_rough.png",
-      "bytes": 3870334,
-      "sha256": "f62eac3bb45e983d06caa68524e5fa29a0c0bc6751fc479e97b1c72440fa359b",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/factory/textures/daylight.hdr",
-      "bytes": 1696269,
-      "sha256": "e67375321c7c2f413bc1a2855f9e4b391181a40fd6a34058bb7fac410d03b59e",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/factory/textures/kraft_color.jpg",
-      "bytes": 52161,
-      "sha256": "2c38647f689dc3140ad55b682651bc1752e18cef3d2b430906c3ae4f5bc5625f",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/factory/textures/kraft_color.png",
-      "bytes": 601573,
-      "sha256": "6394188e708113d59d0a82b8509a3b50a9422ecc8090c7f0ffb7eb2c05d51101",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/factory/textures/kraft_normal.png",
-      "bytes": 828743,
-      "sha256": "1a360445484815b5389c77347174355158604a3784c995a24bedad1a412b64a3",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/factory/textures/kraft_rough.jpg",
-      "bytes": 12634,
-      "sha256": "b347cbe430885dde3d49d2e75bdc18843a45dd93ca30a29c6d7e7313a6242695",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/factory/textures/kraft_rough.png",
-      "bytes": 10773,
-      "sha256": "770ceb970156852eb58a60bf27c34c3078e62acb56b632f0aae0e0794491c092",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/factory/textures/oak_color.jpg",
-      "bytes": 544726,
-      "sha256": "17ed81f583bf838d304c3138f906b870dd0ee29fd9648c24ee596bcc541b091d",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/factory/textures/oak_color.png",
-      "bytes": 5721797,
-      "sha256": "8c3802d294a2b0c53720fbc26af83a648debc9ff005e0afb891b22082d1f1be7",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/factory/textures/oak_normal.jpg",
-      "bytes": 240237,
-      "sha256": "15ec59200ae00eea70d7a8be3191677099a6443f14a34acdf2a3d29b74abff21",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/factory/textures/oak_normal.png",
-      "bytes": 5984457,
-      "sha256": "566360b9b10b4fe333baa5ef6ecc1789c58912ead73f7a66e1663fba175031df",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/factory/textures/oak_rough.jpg",
-      "bytes": 1255007,
-      "sha256": "f7610115ad996731d26237684603b4c39f1f567aa2e71f36a511e087ac00e121",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/factory/textures/oak_rough.png",
-      "bytes": 5384061,
-      "sha256": "4212e1be12b874d9500ea9c22fe0722f669510f15351c2eb9a45932a4bc4e5c8",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/factory/textures/shipping_label.png",
-      "bytes": 11537,
-      "sha256": "c8455ebccbe1e2faa7106282a5f722981643bf8583c84fe314cf11bf08267743",
+      "bytes": 247,
+      "sha256": "b9eed27c7aef9410390f47051a8505dac0abfefec0e9f911455d1bfcfb81c919",
       "mode": 436
     },
     {
       "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/authored.usdc",
-      "bytes": 6001096,
-      "sha256": "6300ddc807f7cb515eaee7be2dc60324b656a117d980282b6449bdb8362fc460",
+      "bytes": 655,
+      "sha256": "3ffb05d782482b0a4b8bf729a06e740c26768ddb06662854324561b3856fbc86",
       "mode": 436
     },
     {
       "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/authoring_manifest.json",
-      "bytes": 330222,
-      "sha256": "464b468694d5c1be61aa0cae9d6412f214416f4d50a0464ec7a031f605efdbaa",
+      "bytes": 251,
+      "sha256": "6d26eb343d2631d48e56c1ebd0bf9afbcbe2ca5f6c0414821773db26418e63aa",
       "mode": 436
     },
     {
@@ -27846,20 +27750,20 @@
     },
     {
       "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/dual_render.usdc",
-      "bytes": 10452945,
-      "sha256": "d2ed4870597f6d96be92b3ef67f01b12ce9fc7097101fb0d144f9e988964bea7",
+      "bytes": 833,
+      "sha256": "996b71d60784020260bdb74f921bbc681684e25469bce03741d6251481aa2e21",
       "mode": 436
     },
     {
       "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/look_restoration.json",
-      "bytes": 799,
-      "sha256": "f912e58631d1cb9b17c8ac448734bf57e3da02cb89f77166a3335ed4c8ece499",
+      "bytes": 251,
+      "sha256": "6d26eb343d2631d48e56c1ebd0bf9afbcbe2ca5f6c0414821773db26418e63aa",
       "mode": 436
     },
     {
       "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/native.usdc",
-      "bytes": 6215867,
-      "sha256": "e4e5b114635bc1b3c84fc326158bd17738c27d6960613205ceeb8899cb0be384",
+      "bytes": 655,
+      "sha256": "3ffb05d782482b0a4b8bf729a06e740c26768ddb06662854324561b3856fbc86",
       "mode": 436
     },
     {
@@ -27869,195 +27773,15 @@
       "mode": 436
     },
     {
+      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/robot.usdc",
+      "bytes": 4276017,
+      "sha256": "2a4d5505c383f732fe5744d838cfc19a48667ae6b1e65e1b14d51a487a4ff6c9",
+      "mode": 420
+    },
+    {
       "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/source_objects.json",
-      "bytes": 155753,
-      "sha256": "2fe3acca116fe0bfcbb1afc74bf3687123d036c8807334c47f7cf7383079f498",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/textures/carpet_color.jpg",
-      "bytes": 953792,
-      "sha256": "dbbda4e6b3a1fe8755f29535f01206cc170ab57fb489b733b550878e53df635a",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/textures/carpet_color.png",
-      "bytes": 6723477,
-      "sha256": "444a9d45e10112009d0219b92f2572a589fff32c74a55817979ee53e5deeffe8",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/textures/carpet_normal.jpg",
-      "bytes": 888801,
-      "sha256": "6cf14f775295a451d4599e0fbfb7aa2ba45dbb4f0e9ef3fbd073ae28bcb2f3ad",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/textures/carpet_normal.png",
-      "bytes": 7235350,
-      "sha256": "179f0ba4fa36789f2719c4d08f72ffe03206109cbc7ae768eac1a1cd3f6671bd",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/textures/carpet_rough.jpg",
-      "bytes": 285819,
-      "sha256": "e8657d8da16ce25178ff8fc068e22242dffb234edb71ef36f02bd6b66ba07e7a",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/textures/carpet_rough.png",
-      "bytes": 3319623,
-      "sha256": "61cff5dc55f37297695e64c3e60672970112050f29348ba730e29af3dfdd4b4a",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/textures/concrete_normal.jpg",
-      "bytes": 303292,
-      "sha256": "7354b8dc84c56977230ed3d29ff545c0e13d32eee0d0b70b9629fa3f2e59a485",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/textures/concrete_normal.png",
-      "bytes": 6995745,
-      "sha256": "e4187cf47cdb0b595b9e1ed12f7c4ef88d26e475f41b6dd507f0c36e4748aa3d",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/textures/concrete_rough.jpg",
-      "bytes": 369748,
-      "sha256": "a4048df71ee6534d98f1e341a60e14be44261ef487a3acc1b65b2110f6572bc2",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/textures/concrete_rough.png",
-      "bytes": 3870334,
-      "sha256": "f62eac3bb45e983d06caa68524e5fa29a0c0bc6751fc479e97b1c72440fa359b",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/textures/daylight.hdr",
-      "bytes": 1696269,
-      "sha256": "e67375321c7c2f413bc1a2855f9e4b391181a40fd6a34058bb7fac410d03b59e",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/textures/fabric_color.jpg",
-      "bytes": 82629,
-      "sha256": "8042e1c02d68aff713c34f66c21e5c36308bdbf9450c8a45de243bd18804fd17",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/textures/fabric_color.png",
-      "bytes": 854787,
-      "sha256": "71c1afcfbc34824df293d82c72108c7538fe37809a27a9ea112dd3e88c58909e",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/textures/fabric_normal.png",
-      "bytes": 1083275,
-      "sha256": "a64448e7af7ab6df34f91bd4d16ac964c83c7e49200807241c57eeb0348a34d8",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/textures/fabric_rough.jpg",
-      "bytes": 12838,
-      "sha256": "756bd4b88df6b9d81605bef8c252e068d26d87ec8beb8f2dcfa2a235ae20440a",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/textures/fabric_rough.png",
-      "bytes": 97281,
-      "sha256": "f92fa6a78ee986f6174b4ae31404fe9e46699fed28898634c6ecd99d75c3ed51",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/textures/kraft_color.jpg",
-      "bytes": 52161,
-      "sha256": "2c38647f689dc3140ad55b682651bc1752e18cef3d2b430906c3ae4f5bc5625f",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/textures/kraft_normal.png",
-      "bytes": 828743,
-      "sha256": "0a87ef7f292ecfbc2a74a0b5d9907f00ce9f00ce0ec8e9fd07de646e701f8471",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/textures/kraft_rough.jpg",
-      "bytes": 12634,
-      "sha256": "b347cbe430885dde3d49d2e75bdc18843a45dd93ca30a29c6d7e7313a6242695",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/textures/oak_color.jpg",
-      "bytes": 544726,
-      "sha256": "17ed81f583bf838d304c3138f906b870dd0ee29fd9648c24ee596bcc541b091d",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/textures/oak_color.png",
-      "bytes": 5721797,
-      "sha256": "8c3802d294a2b0c53720fbc26af83a648debc9ff005e0afb891b22082d1f1be7",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/textures/oak_normal.jpg",
-      "bytes": 240237,
-      "sha256": "15ec59200ae00eea70d7a8be3191677099a6443f14a34acdf2a3d29b74abff21",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/textures/oak_normal.png",
-      "bytes": 5984457,
-      "sha256": "566360b9b10b4fe333baa5ef6ecc1789c58912ead73f7a66e1663fba175031df",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/textures/oak_rough.jpg",
-      "bytes": 1255007,
-      "sha256": "f7610115ad996731d26237684603b4c39f1f567aa2e71f36a511e087ac00e121",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/textures/oak_rough.png",
-      "bytes": 5384061,
-      "sha256": "4212e1be12b874d9500ea9c22fe0722f669510f15351c2eb9a45932a4bc4e5c8",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/textures/porcelain_color.jpg",
-      "bytes": 21205,
-      "sha256": "2d56f2c25a281a4a5fa4701ad22384927553cbdb5f22dc1a4c401c46c71f56f5",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/textures/porcelain_color.png",
-      "bytes": 475758,
-      "sha256": "26db3e22a06cf37ea25c423f52acecf95e055bc162068735cf37d47daacdfcc6",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/textures/porcelain_normal.png",
-      "bytes": 601687,
-      "sha256": "89ca0de8e4540c559878293ea4140fadc7b358e3f17058438d656ed1a80f5983",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/textures/porcelain_rough.jpg",
-      "bytes": 12633,
-      "sha256": "e3e0590f7f23f3bed7a47af47ae76f3378039a95b50028153b2058738e5eede3",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/textures/porcelain_rough.png",
-      "bytes": 6594,
-      "sha256": "1adcffe2165c4afd2856bc88586dc09bdbf96d4d56f8c4f85109d87871690882",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/textures/shipping_label.png",
-      "bytes": 11537,
-      "sha256": "c8455ebccbe1e2faa7106282a5f722981643bf8583c84fe314cf11bf08267743",
+      "bytes": 251,
+      "sha256": "6d26eb343d2631d48e56c1ebd0bf9afbcbe2ca5f6c0414821773db26418e63aa",
       "mode": 436
     },
     {
@@ -28308,14 +28032,14 @@
     },
     {
       "path": "bundle/runtime_assets/humanoidbench/isaac_assets/retail/authored.usdc",
-      "bytes": 2830500,
-      "sha256": "e51c30b03a54babb4db3f639a7cec60fedfaa32e8f5f528c5d003c8c812fc6f5",
+      "bytes": 652,
+      "sha256": "c4a40bad1e83cf1f9a734a6f9a2072a47f67d035c287557bb9c91260a5c96224",
       "mode": 436
     },
     {
       "path": "bundle/runtime_assets/humanoidbench/isaac_assets/retail/authoring_manifest.json",
-      "bytes": 856983,
-      "sha256": "39c6c0700bff94ba35003f554cf20812e65053876617da3714572d0ec6bc47f6",
+      "bytes": 245,
+      "sha256": "9ad1bc4023f427d7c795cce2587ba0dbd6247224adb47407288ede2db43e2d0c",
       "mode": 436
     },
     {
@@ -28326,20 +28050,20 @@
     },
     {
       "path": "bundle/runtime_assets/humanoidbench/isaac_assets/retail/dual_render.usdc",
-      "bytes": 8143713,
-      "sha256": "0a48a709aef61176ba80ad3cc239413edf1c97058997ddc7d36db8c83798aa7c",
+      "bytes": 830,
+      "sha256": "6c886fa17d34ce223abd7f4a916c26c9a28cf6464a9b3c0855ece563ba52f936",
       "mode": 436
     },
     {
       "path": "bundle/runtime_assets/humanoidbench/isaac_assets/retail/look_restoration.json",
-      "bytes": 795,
-      "sha256": "2fcb2586466c49c299f555778b24079ca15895fb80e7b3bb712f3c5c38736cd0",
+      "bytes": 245,
+      "sha256": "9ad1bc4023f427d7c795cce2587ba0dbd6247224adb47407288ede2db43e2d0c",
       "mode": 436
     },
     {
       "path": "bundle/runtime_assets/humanoidbench/isaac_assets/retail/native.usdc",
-      "bytes": 4186968,
-      "sha256": "192f99fe80d94706b36f64375e429b23d1eca066145bfcf2596db928ced1a3c9",
+      "bytes": 652,
+      "sha256": "c4a40bad1e83cf1f9a734a6f9a2072a47f67d035c287557bb9c91260a5c96224",
       "mode": 436
     },
     {
@@ -28349,141 +28073,15 @@
       "mode": 436
     },
     {
+      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/retail/robot.usdc",
+      "bytes": 4276020,
+      "sha256": "8d753e778a750a0a13d4e592537a72d6d3f314096793fa869f36b0cb313bc486",
+      "mode": 420
+    },
+    {
       "path": "bundle/runtime_assets/humanoidbench/isaac_assets/retail/source_objects.json",
-      "bytes": 599828,
-      "sha256": "6ec0de13bd9812ca3e48be2b56eca88e4158198641c8cf5c41d53a6bec2ad6b9",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/retail/textures/cereal_carton.png",
-      "bytes": 1461703,
-      "sha256": "3e21c2cd6521f026f05f6add7d2584958b85715ab2839fd375ffee2bc769321c",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/retail/textures/concrete_normal.jpg",
-      "bytes": 303292,
-      "sha256": "7354b8dc84c56977230ed3d29ff545c0e13d32eee0d0b70b9629fa3f2e59a485",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/retail/textures/concrete_normal.png",
-      "bytes": 6995745,
-      "sha256": "e4187cf47cdb0b595b9e1ed12f7c4ef88d26e475f41b6dd507f0c36e4748aa3d",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/retail/textures/concrete_rough.jpg",
-      "bytes": 369748,
-      "sha256": "a4048df71ee6534d98f1e341a60e14be44261ef487a3acc1b65b2110f6572bc2",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/retail/textures/concrete_rough.png",
-      "bytes": 3870334,
-      "sha256": "f62eac3bb45e983d06caa68524e5fa29a0c0bc6751fc479e97b1c72440fa359b",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/retail/textures/daylight.hdr",
-      "bytes": 1696269,
-      "sha256": "e67375321c7c2f413bc1a2855f9e4b391181a40fd6a34058bb7fac410d03b59e",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/retail/textures/oak_color.jpg",
-      "bytes": 544726,
-      "sha256": "17ed81f583bf838d304c3138f906b870dd0ee29fd9648c24ee596bcc541b091d",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/retail/textures/oak_color.png",
-      "bytes": 5721797,
-      "sha256": "8c3802d294a2b0c53720fbc26af83a648debc9ff005e0afb891b22082d1f1be7",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/retail/textures/oak_normal.jpg",
-      "bytes": 240237,
-      "sha256": "15ec59200ae00eea70d7a8be3191677099a6443f14a34acdf2a3d29b74abff21",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/retail/textures/oak_normal.png",
-      "bytes": 5984457,
-      "sha256": "566360b9b10b4fe333baa5ef6ecc1789c58912ead73f7a66e1663fba175031df",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/retail/textures/oak_rough.jpg",
-      "bytes": 1255007,
-      "sha256": "f7610115ad996731d26237684603b4c39f1f567aa2e71f36a511e087ac00e121",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/retail/textures/oak_rough.png",
-      "bytes": 5384061,
-      "sha256": "4212e1be12b874d9500ea9c22fe0722f669510f15351c2eb9a45932a4bc4e5c8",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/retail/textures/package_0.png",
-      "bytes": 17870,
-      "sha256": "142f8a17f622f564e1241e9926a42581391eef13d951f9632c0700d10adea352",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/retail/textures/package_1.png",
-      "bytes": 14337,
-      "sha256": "376bc085b4623c604e1196abb598093f0a383836d61dae2e127d83139fa75427",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/retail/textures/package_2.png",
-      "bytes": 17682,
-      "sha256": "43022dec23a07a8347bafc2d27e5a75e8c85b977f7146239395c1b20c6b74d6e",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/retail/textures/package_3.png",
-      "bytes": 14415,
-      "sha256": "08061f26728eb3d1625cbbe1ab39faba11186372344cd4fad29f4444df2ca2cb",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/retail/textures/package_4.png",
-      "bytes": 16177,
-      "sha256": "d1b21bc511dca9e808416ec6eb4b1d3f5823d1abc4388ebdda9d07116d0b0e15",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/retail/textures/porcelain_color.jpg",
-      "bytes": 21205,
-      "sha256": "2d56f2c25a281a4a5fa4701ad22384927553cbdb5f22dc1a4c401c46c71f56f5",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/retail/textures/porcelain_color.png",
-      "bytes": 475758,
-      "sha256": "26db3e22a06cf37ea25c423f52acecf95e055bc162068735cf37d47daacdfcc6",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/retail/textures/porcelain_normal.png",
-      "bytes": 601687,
-      "sha256": "89ca0de8e4540c559878293ea4140fadc7b358e3f17058438d656ed1a80f5983",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/retail/textures/porcelain_rough.jpg",
-      "bytes": 12633,
-      "sha256": "e3e0590f7f23f3bed7a47af47ae76f3378039a95b50028153b2058738e5eede3",
-      "mode": 436
-    },
-    {
-      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/retail/textures/porcelain_rough.png",
-      "bytes": 6594,
-      "sha256": "1adcffe2165c4afd2856bc88586dc09bdbf96d4d56f8c4f85109d87871690882",
+      "bytes": 245,
+      "sha256": "9ad1bc4023f427d7c795cce2587ba0dbd6247224adb47407288ede2db43e2d0c",
       "mode": 436
     },
     {
@@ -32657,8 +32255,8 @@
     {
       "path": "bundle/figure_dojo/_fixed_render/open_scene.py",
       "source": "runtime/scene-bundles/full40-render-control/figure_dojo/_fixed_render/open_scene.py",
-      "bytes": 4454,
-      "sha256": "7553c02addb89fa9cab0c34357428f4dac9a0fd01688a7632bd63f1f47cffc99",
+      "bytes": 4570,
+      "sha256": "73cd7c5f6b76b47544d3cb9ec38028d1445a2a131e99e5542c672ab8d7364f1a",
       "mode": 436
     },
     {
@@ -32706,8 +32304,8 @@
     {
       "path": "bundle/figure_dojo/_fixed_render/scenes.json",
       "source": "runtime/scene-bundles/full40-render-control/figure_dojo/_fixed_render/scenes.json",
-      "bytes": 4709,
-      "sha256": "122b889e642b97f46f075b9eb47a522fd66b303bb67a0185a64db2544a3cf08f",
+      "bytes": 4607,
+      "sha256": "bbe230c6a5076a947d4459a2e6e6170ba1a08a0868de857566dc0c6d1d3c204b",
       "mode": 436
     },
     {
@@ -40369,6 +39967,13 @@
       "mode": 436
     },
     {
+      "path": "bundle/scene-visuals.json",
+      "source": "runtime/scene-bundles/full40-render-control/scene-visuals.json",
+      "bytes": 13658,
+      "sha256": "7c7e2df89521fe7077bd8664e8b01ed557a1236d997366f38e649a6f6c681db5",
+      "mode": 420
+    },
+    {
       "path": "bundle/source-lock.json",
       "source": "runtime/scene-bundles/full40-render-control/source-lock.json",
       "bytes": 570,
@@ -40378,8 +39983,8 @@
     {
       "path": "bundle/task-assets.json",
       "source": "runtime/scene-bundles/full40-render-control/task-assets.json",
-      "bytes": 930478,
-      "sha256": "c081aa17901743fd347aa224af17088f2373c7d7a5f492d206848226ad2a2ae3",
+      "bytes": 848499,
+      "sha256": "ffbaec5022c3780b73e5cc251c9c254aa7e162aedc42996ad4583af168aa7993",
       "mode": 436
     },
     {
@@ -40395,11 +40000,34 @@
       "bytes": 63410,
       "sha256": "3ab6fcced15a1e0e01991720e70dd6155c34175108daa5471d2b0f6527d1dc20",
       "mode": 436
+    },
+    {
+      "path": "bundle/visual-assets.json",
+      "source": "runtime/scene-bundles/full40-render-control/visual-assets.json",
+      "bytes": 13089,
+      "sha256": "a5ee23e887d125cf37216112320e382488488ae1aae4aec769c42fc706cc551c",
+      "mode": 420
+    },
+    {
+      "path": "bundle/visual-validation.json",
+      "source": "runtime/scene-bundles/full40-render-control/visual-validation.json",
+      "bytes": 239,
+      "sha256": "b247a01f6cf136fcbdd5d0d21dc2c297ef0a95b5a3689eb7c36974132acbbf14",
+      "mode": 420
     }
   ],
   "reconstructed_inventory_paths": [
     "bundle/files.json",
     "DELIVERY.json"
   ],
-  "all_original_payload_hashes_preserved": true
+  "all_original_payload_hashes_preserved": false,
+  "visual_update": {
+    "canonical_741_assets_unchanged": true,
+    "physics_unchanged": true,
+    "modified_asset_files": 48,
+    "removed_asset_files": 70,
+    "added_asset_files": 3,
+    "modified_code_files": 3,
+    "added_code_files": 3
+  }
 }

@@ -5,11 +5,11 @@
   "resources": [
     {
       "id": "full40-render-control",
-      "url": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes/resolve/bb906c0f6f9b40966800a56ba08ab7184f2747cd/scenes/v1.1/full40-render-control-assets.tar.gz",
-      "bytes": 2923795107,
-      "sha256": "7c1e07ccd9601244c59e3aa9b1853854797e6b23ef99c5851cc9bb64e67580b9",
+      "url": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes/resolve/main/scenes/v1.1/full40-render-control-assets.tar.gz",
+      "bytes": 2787447467,
+      "sha256": "c09f5cdeba4b974fe21f9aa5a3f46f7e070220ed838dc7c3aff613617816f358",
       "download_enabled": true,
-      "revision": "bb906c0f6f9b40966800a56ba08ab7184f2747cd",
+      "revision": "main",
       "assets_only": true,
       "assembly_tool": "tools/assemble_scene_bundle.py"
     },

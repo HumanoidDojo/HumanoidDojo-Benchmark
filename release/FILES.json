@@ -1,6 +1,6 @@
 {
-  "candidate_id": "HumanoidDojo-scene-assets-v1.1",
-  "scope": "Tracked Git source inventory; HF scene assets and external model weights excluded",
+  "candidate_id": "741-visual-assets-v11",
+  "scope": "local technical review candidate; not a publication decision",
   "files": [
     {
       "path": ".gitattributes",
@@ -34,8 +34,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 11919,
-      "sha256": "be171b5d460d7a202c0edf699df4eb3d9c3bac39e482af3fe36f07ea5bdbcce6"
+      "bytes": 12120,
+      "sha256": "bff3bbd1184fcef0d580f19212c364b0a62ed7b04540ac5483d8547990d5403a"
     },
     {
       "path": "THIRD_PARTY.md",
@@ -1583,11 +1583,6 @@
       "sha256": "3c88439123002b071d1d3d5d3f8f290c6bbe87038a412ce17bd6dbb0809fb560"
     },
     {
-      "path": "benchmark/sources/models/Psi0/scripts/train.py",
-      "bytes": 19962,
-      "sha256": "4f267ed7742ef6c8ae9b7ac0ada197892efdff510438e1ee1825ffd3cac91842"
-    },
-    {
       "path": "benchmark/sources/models/Psi0/scripts/train/Dockerfile",
       "bytes": 3324,
       "sha256": "f0992995272784f450b9a90ad541e3d03bcc98d9b5c82dae6a7a6b60beb1d33a"
@@ -1746,6 +1741,11 @@
       "path": "benchmark/sources/models/Psi0/scripts/train/slurm_job.sh",
       "bytes": 7269,
       "sha256": "cc787c42fd7788ab995a6805d6b6c69ceb30f4d892771d9a30f72a96272a0936"
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/scripts/train.py",
+      "bytes": 19962,
+      "sha256": "4f267ed7742ef6c8ae9b7ac0ada197892efdff510438e1ee1825ffd3cac91842"
     },
     {
       "path": "benchmark/sources/models/Psi0/scripts/viz/fk.py",
@@ -3878,11 +3878,6 @@
       "sha256": "01676de0337943fffbd74307f421ac63c0ff2f88e6d4d812cbe9f2b709d7f323"
     },
     {
-      "path": "benchmark/sources/models/Psi0/src/gr00t/gr00t/data/dataset.py",
-      "bytes": 56631,
-      "sha256": "cb4a8b016dd9d56c61c041b20b179e761c3b6f060e07b4427e4973c1fc719381"
-    },
-    {
       "path": "benchmark/sources/models/Psi0/src/gr00t/gr00t/data/dataset/__init__.py",
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
@@ -3906,6 +3901,11 @@
       "path": "benchmark/sources/models/Psi0/src/gr00t/gr00t/data/dataset/sharded_single_step_dataset.py",
       "bytes": 11600,
       "sha256": "29392473cf5af091974a3fc0247845e6372d406ff100efc3d5c00a8d3217f1e0"
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/src/gr00t/gr00t/data/dataset.py",
+      "bytes": 56631,
+      "sha256": "cb4a8b016dd9d56c61c041b20b179e761c3b6f060e07b4427e4973c1fc719381"
     },
     {
       "path": "benchmark/sources/models/Psi0/src/gr00t/gr00t/data/embodiment_tags.py",
@@ -4018,14 +4018,14 @@
       "sha256": "2c501d77b462f55d251bfe188b888bf4c1800f00ed7935c15e7329732bb703e2"
     },
     {
-      "path": "benchmark/sources/models/Psi0/src/gr00t/gr00t/eval/sim/robocasa-gr1-tabletop-tasks/setup_RoboCasaGR1TabletopTasks.sh",
-      "bytes": 3096,
-      "sha256": "b9dc22c0b81dd5a211096223253692abe945f416471e548d5a0af6f40c9a6c23"
-    },
-    {
       "path": "benchmark/sources/models/Psi0/src/gr00t/gr00t/eval/sim/robocasa/setup_RoboCasa.sh",
       "bytes": 2408,
       "sha256": "7f213b9c262f7a6376a7ce01ca78e3038db4dc9315be1cd33344690c9e3e3eb0"
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/src/gr00t/gr00t/eval/sim/robocasa-gr1-tabletop-tasks/setup_RoboCasaGR1TabletopTasks.sh",
+      "bytes": 3096,
+      "sha256": "b9dc22c0b81dd5a211096223253692abe945f416471e548d5a0af6f40c9a6c23"
     },
     {
       "path": "benchmark/sources/models/Psi0/src/gr00t/gr00t/experiment/__init__.py",
@@ -6393,14 +6393,14 @@
       "sha256": "9d8a55169720ff45f48ccfa2042dd02722201680163d45200ddfc09f75274aab"
     },
     {
-      "path": "benchmark/sources/models/pi05/external/lerobot/docker/lerobot-gpu-dev/Dockerfile",
-      "bytes": 2443,
-      "sha256": "175e17e61edf4df9d4fff7ea7887fdcfdc31380f99246698adc8fb404eee31af"
-    },
-    {
       "path": "benchmark/sources/models/pi05/external/lerobot/docker/lerobot-gpu/Dockerfile",
       "bytes": 953,
       "sha256": "c751b28d586b7d814c1f8aa4c6fd44378e092a5ebeb5f016d1f42cee9e5b5358"
+    },
+    {
+      "path": "benchmark/sources/models/pi05/external/lerobot/docker/lerobot-gpu-dev/Dockerfile",
+      "bytes": 2443,
+      "sha256": "175e17e61edf4df9d4fff7ea7887fdcfdc31380f99246698adc8fb404eee31af"
     },
     {
       "path": "benchmark/sources/models/pi05/external/lerobot/docs/README.md",
@@ -6993,11 +6993,6 @@
       "sha256": "09b19fcf7828464672801ec8c5ba0d8fe20b0ad24f94f9b1d67a4e606b6f631f"
     },
     {
-      "path": "benchmark/sources/models/pi05/external/lerobot/tests/utils.py",
-      "bytes": 11936,
-      "sha256": "d053826be4c58bbecbe5669229616189642bd303d7297f843614e406297a47d9"
-    },
-    {
       "path": "benchmark/sources/models/pi05/external/lerobot/tests/utils/test_io_utils.py",
       "bytes": 2754,
       "sha256": "1da7428cb759b6b7f4b4ee45854b4c5c78fa21f127904e8916ca96e7952dce17"
@@ -7016,6 +7011,11 @@
       "path": "benchmark/sources/models/pi05/external/lerobot/tests/utils/test_train_utils.py",
       "bytes": 3392,
       "sha256": "c79946e0dab9952298cf542ef8ef0b90502c2738135f1f209d199e3d854e59c4"
+    },
+    {
+      "path": "benchmark/sources/models/pi05/external/lerobot/tests/utils.py",
+      "bytes": 11936,
+      "sha256": "d053826be4c58bbecbe5669229616189642bd303d7297f843614e406297a47d9"
     },
     {
       "path": "benchmark/sources/models/pi05/external/openpi/.github/workflows/pre-commit.yml",
@@ -7903,6 +7903,11 @@
       "sha256": "b6641a1cf7d80736ab625ebd16d15e349e284bc4936cca0efb07b4fd9428469b"
     },
     {
+      "path": "docs/SCENE-VISUALS.md",
+      "bytes": 1514,
+      "sha256": "dbd4bf7fc6487f58ebc9c0c2232017dc069618779446d7dfa6a5c5c57b2729e3"
+    },
+    {
       "path": "docs/SUPPORT.md",
       "bytes": 4540,
       "sha256": "e281569e147c8e8333c14d7ed6c34dfcff44f66509afb4359de775b159e9800f"
@@ -8193,11 +8198,6 @@
       "sha256": "c8a5e7d75a136da2e03748bfc712495f9ba477f3ab8b25c78953229c5bf28ca3"
     },
     {
-      "path": "portable/native/sources/fastwam-source.json",
-      "bytes": 164034,
-      "sha256": "9957b10af69109d5267173ecd17372e8fba19491a8ea055ddfa56e2629ccce5f"
-    },
-    {
       "path": "portable/native/sources/fastwam-source/LICENSE",
       "bytes": 1210,
       "sha256": "8379dddfbbb1154ad9cc57f008f1f8d4a8d26c3de99bd6b36aa4d8067888aa92"
@@ -8381,26 +8381,6 @@
       "path": "portable/native/sources/fastwam-source/scripts/train_zero2.sh",
       "bytes": 3216,
       "sha256": "5b8e78d8a8f126313511d1874517378b40894de54d97414fec00705bce7b26c1"
-    },
-    {
-      "path": "portable/native/sources/fastwam-source/src/fastwam.egg-info/SOURCES.txt",
-      "bytes": 2215,
-      "sha256": "e6540b07880653c3c7dc9aa010ce43c4c80211d5fc3797de972d48787bde1d40"
-    },
-    {
-      "path": "portable/native/sources/fastwam-source/src/fastwam.egg-info/dependency_links.txt",
-      "bytes": 1,
-      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
-    },
-    {
-      "path": "portable/native/sources/fastwam-source/src/fastwam.egg-info/requires.txt",
-      "bytes": 541,
-      "sha256": "8c4857e389c0fcade28b0c276a706bfa6ae65092b264305ec64e0b63de792385"
-    },
-    {
-      "path": "portable/native/sources/fastwam-source/src/fastwam.egg-info/top_level.txt",
-      "bytes": 8,
-      "sha256": "8a42966a9145ab062768faad7503d31d40a654dcd024e8a8fb1885fe4bddeedb"
     },
     {
       "path": "portable/native/sources/fastwam-source/src/fastwam/__init__.py",
@@ -8636,6 +8616,26 @@
       "path": "portable/native/sources/fastwam-source/src/fastwam/utils/video_metrics.py",
       "bytes": 3446,
       "sha256": "aaa37e458cc9e4bb79a17923b5ff5900c97b4309f7abd50db44cf76e9143ffd6"
+    },
+    {
+      "path": "portable/native/sources/fastwam-source/src/fastwam.egg-info/SOURCES.txt",
+      "bytes": 2215,
+      "sha256": "e6540b07880653c3c7dc9aa010ce43c4c80211d5fc3797de972d48787bde1d40"
+    },
+    {
+      "path": "portable/native/sources/fastwam-source/src/fastwam.egg-info/dependency_links.txt",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "portable/native/sources/fastwam-source/src/fastwam.egg-info/requires.txt",
+      "bytes": 541,
+      "sha256": "8c4857e389c0fcade28b0c276a706bfa6ae65092b264305ec64e0b63de792385"
+    },
+    {
+      "path": "portable/native/sources/fastwam-source/src/fastwam.egg-info/top_level.txt",
+      "bytes": 8,
+      "sha256": "8a42966a9145ab062768faad7503d31d40a654dcd024e8a8fb1885fe4bddeedb"
     },
     {
       "path": "portable/native/sources/fastwam-source/third_party/RoboTwin/README.md",
@@ -12268,9 +12268,9 @@
       "sha256": "d7a32079dd533195051134c5780b2641f29837409104ad6f570a6c2546b134e0"
     },
     {
-      "path": "portable/native/sources/groot-source.json",
-      "bytes": 13990,
-      "sha256": "109c3330c42d4beb4145325d090c8da43c59e8923d906213e47b3b4d426294fa"
+      "path": "portable/native/sources/fastwam-source.json",
+      "bytes": 164034,
+      "sha256": "9957b10af69109d5267173ecd17372e8fba19491a8ea055ddfa56e2629ccce5f"
     },
     {
       "path": "portable/native/sources/groot-source/AGENTS.md",
@@ -12513,14 +12513,14 @@
       "sha256": "990a4b1dcc00c18b26c83837578bcd042ddef1893dccdd396a55654c77a9d7dc"
     },
     {
-      "path": "portable/native/sources/groot-source/gr00t/eval/sim/robocasa-gr1-tabletop-tasks/setup_RoboCasaGR1TabletopTasks.sh",
-      "bytes": 4802,
-      "sha256": "4bbbbc5513e6de6fe3ccd4f33fd02cbf23c2684ae3296ee836c1f1c294ecd147"
-    },
-    {
       "path": "portable/native/sources/groot-source/gr00t/eval/sim/robocasa/setup_RoboCasa.sh",
       "bytes": 6518,
       "sha256": "faa8806b8fcb70128b6cb5c9fd75cce72a3ba02945a529921b5de5124893badb"
+    },
+    {
+      "path": "portable/native/sources/groot-source/gr00t/eval/sim/robocasa-gr1-tabletop-tasks/setup_RoboCasaGR1TabletopTasks.sh",
+      "bytes": 4802,
+      "sha256": "4bbbbc5513e6de6fe3ccd4f33fd02cbf23c2684ae3296ee836c1f1c294ecd147"
     },
     {
       "path": "portable/native/sources/groot-source/gr00t/eval/sim/robocasa365/__init__.py",
@@ -12688,9 +12688,9 @@
       "sha256": "a451af4cf723cc58b710a2f6f3a12a8d7f03850a39cc5ba420a18fcc20e2a3d0"
     },
     {
-      "path": "portable/native/sources/xiaomi-source.json",
-      "bytes": 7186,
-      "sha256": "fac23de39f1518e3cc507c359c14c019cb106ab6bf9b3ee51aadb5ba2c648055"
+      "path": "portable/native/sources/groot-source.json",
+      "bytes": 13990,
+      "sha256": "109c3330c42d4beb4145325d090c8da43c59e8923d906213e47b3b4d426294fa"
     },
     {
       "path": "portable/native/sources/xiaomi-source/README.md",
@@ -12913,6 +12913,11 @@
       "sha256": "1882ae004bc7b436c047d5a72e66542b7961b93a401683ac55b41d9790c0c725"
     },
     {
+      "path": "portable/native/sources/xiaomi-source.json",
+      "bytes": 7186,
+      "sha256": "fac23de39f1518e3cc507c359c14c019cb106ab6bf9b3ee51aadb5ba2c648055"
+    },
+    {
       "path": "portable/pi05/.dockerignore",
       "bytes": 45,
       "sha256": "f44c09b9d900b4ae5b4a48a2cc0f877be3c067ea7b9edaf6eb023f7b2dee352b"
@@ -12986,11 +12991,6 @@
       "path": "portable/pi05/run.py",
       "bytes": 3444,
       "sha256": "96a0d9110151c88b3b62630ebbe1a7446f9ac5a44412bca7a153c3ce9b7c965e"
-    },
-    {
-      "path": "portable/pi05/source-supplement.json",
-      "bytes": 7754,
-      "sha256": "c1916a6f2817de7030d3fb88a7a2c179bd81ac9fd4b3a78c92856b96bf2896fc"
     },
     {
       "path": "portable/pi05/source-supplement/external/lerobot/lerobot/common/datasets/backward_compatibility.py",
@@ -13081,6 +13081,11 @@
       "path": "portable/pi05/source-supplement/external/lerobot/lerobot/common/datasets/video_utils.py",
       "bytes": 16915,
       "sha256": "0bcc946fb5e176aa0a8f547db81f6ad725746aa799f481a7c66160b2fce10e1b"
+    },
+    {
+      "path": "portable/pi05/source-supplement.json",
+      "bytes": 7754,
+      "sha256": "c1916a6f2817de7030d3fb88a7a2c179bd81ac9fd4b3a78c92856b96bf2896fc"
     },
     {
       "path": "portable/pi05/test_statistics.py",
@@ -13733,11 +13738,6 @@
       "sha256": "7fcfa88a1662356a1507fad521fda836ea5afd3677b1292fb9d1bf455c4813c4"
     },
     {
-      "path": "portable/xr1/source-supplement.json",
-      "bytes": 3745,
-      "sha256": "180d7a983da6c4a460054b82ae741a13471c36601eac0a26b255e7a689c910c5"
-    },
-    {
       "path": "portable/xr1/source-supplement/lerobot/common/datasets/Humanoid_lerobot_dataset.py",
       "bytes": 40465,
       "sha256": "00fe97ce2b9e0900a84c55215753bfaca71daef64b6ad040ea84b735f6427cf6"
@@ -13836,6 +13836,11 @@
       "path": "portable/xr1/source-supplement/lerobot/common/datasets/video_utils.py",
       "bytes": 15707,
       "sha256": "6b44e0cbe298438af99308354b903f0d6da011a8ba65ad80bf4740d18bcd7f90"
+    },
+    {
+      "path": "portable/xr1/source-supplement.json",
+      "bytes": 3745,
+      "sha256": "180d7a983da6c4a460054b82ae741a13471c36601eac0a26b255e7a689c910c5"
     },
     {
       "path": "portable/xr1/system-files.json",
@@ -17044,8 +17049,8 @@
     },
     {
       "path": "resources/catalog.json",
-      "bytes": 15244,
-      "sha256": "69269f8d1d3c42439c28b34d6613f991083b4d19944a4362d2f90a2ffeb0abfc"
+      "bytes": 15166,
+      "sha256": "a9577043be70b3fcaf5228fdfce7832724bec4cbe1bd70f277cc3246fdb52c95"
     },
     {
       "path": "resources/command-status.json",
@@ -17174,8 +17179,8 @@
     },
     {
       "path": "resources/scene-bundles/full40-render-control.json",
-      "bytes": 1642855,
-      "sha256": "921e33429e66a11e97164758928985723c0aec3a827da56d450d5f63a4df295b"
+      "bytes": 1627911,
+      "sha256": "c1ea20b3bb12d3985cf241be6845b8cf3d0913a220b841e35284c6db69d5aed1"
     },
     {
       "path": "resources/scene-bundles/xr1-h01-741-v1.json",
@@ -17189,8 +17194,8 @@
     },
     {
       "path": "resources/scene-downloads.json",
-      "bytes": 2400,
-      "sha256": "be28fe0a9b828f00b8a9ce4982a5489b2dc2d8b5be955442b0eed1b84ceb215f"
+      "bytes": 2328,
+      "sha256": "d12af2e0d7b6568e12d8b32c9f0c746fc173fc7ee8187bbbad7609e622f84db0"
     },
     {
       "path": "resources/scene-migration-publication.json",
@@ -17659,8 +17664,8 @@
     },
     {
       "path": "runtime/scene-bundles/full40-render-control/figure_dojo/_fixed_render/open_scene.py",
-      "bytes": 4454,
-      "sha256": "7553c02addb89fa9cab0c34357428f4dac9a0fd01688a7632bd63f1f47cffc99"
+      "bytes": 4570,
+      "sha256": "73cd7c5f6b76b47544d3cb9ec38028d1445a2a131e99e5542c672ab8d7364f1a"
     },
     {
       "path": "runtime/scene-bundles/full40-render-control/figure_dojo/_fixed_render/profile_runtime.py",
@@ -17679,8 +17684,8 @@
     },
     {
       "path": "runtime/scene-bundles/full40-render-control/figure_dojo/_fixed_render/scenes.json",
-      "bytes": 4709,
-      "sha256": "122b889e642b97f46f075b9eb47a522fd66b303bb67a0185a64db2544a3cf08f"
+      "bytes": 4607,
+      "sha256": "bbe230c6a5076a947d4459a2e6e6170ba1a08a0868de857566dc0c6d1d3c204b"
     },
     {
       "path": "runtime/scene-bundles/full40-render-control/figure_dojo/_fixed_render/task_entries/factory/任务加载来源.json",
@@ -17838,11 +17843,6 @@
       "sha256": "76fb32d8af53716043e89ce7d5f978ffd09e7453dc041d4885e82c78a201d6d2"
     },
     {
-      "path": "runtime/scene-bundles/full40-render-control/runtime-components.json",
-      "bytes": 503,
-      "sha256": "65ef21c9be79cefeafac13801d56ff21a236d9d5476b4c9cc9d2972ceb416a48"
-    },
-    {
       "path": "runtime/scene-bundles/full40-render-control/runtime/Dockerfile",
       "bytes": 628,
       "sha256": "7d2048fa85f465e586786c61e596c2787c26f868b9eff08d32ca75209e775e77"
@@ -17851,6 +17851,11 @@
       "path": "runtime/scene-bundles/full40-render-control/runtime/driver-data/COPYRIGHT",
       "bytes": 27530,
       "sha256": "89b836340d5217ad1aca3097c0c7d00c85de24a2cc956361f755e08ae91df26e"
+    },
+    {
+      "path": "runtime/scene-bundles/full40-render-control/runtime-components.json",
+      "bytes": 503,
+      "sha256": "65ef21c9be79cefeafac13801d56ff21a236d9d5476b4c9cc9d2972ceb416a48"
     },
     {
       "path": "runtime/scene-bundles/full40-render-control/runtime_assets/humanoidbench/.gitignore",
@@ -22393,14 +22398,19 @@
       "sha256": "32be4cba0ee2c79fc869c452e59fa0641eef20b3f29b9bdbe2eff7c4c0f8b310"
     },
     {
+      "path": "runtime/scene-bundles/full40-render-control/scene-visuals.json",
+      "bytes": 13658,
+      "sha256": "7c7e2df89521fe7077bd8664e8b01ed557a1236d997366f38e649a6f6c681db5"
+    },
+    {
       "path": "runtime/scene-bundles/full40-render-control/source-lock.json",
       "bytes": 570,
       "sha256": "de251c1eae99537fe7df5d273e8f4f448ce68fee54c892c4ed35269f2dd23468"
     },
     {
       "path": "runtime/scene-bundles/full40-render-control/task-assets.json",
-      "bytes": 930478,
-      "sha256": "c081aa17901743fd347aa224af17088f2373c7d7a5f492d206848226ad2a2ae3"
+      "bytes": 848499,
+      "sha256": "ffbaec5022c3780b73e5cc251c9c254aa7e162aedc42996ad4583af168aa7993"
     },
     {
       "path": "runtime/scene-bundles/full40-render-control/task-numbering.json",
@@ -22411,6 +22421,16 @@
       "path": "runtime/scene-bundles/full40-render-control/tasks.json",
       "bytes": 63410,
       "sha256": "3ab6fcced15a1e0e01991720e70dd6155c34175108daa5471d2b0f6527d1dc20"
+    },
+    {
+      "path": "runtime/scene-bundles/full40-render-control/visual-assets.json",
+      "bytes": 13089,
+      "sha256": "a5ee23e887d125cf37216112320e382488488ae1aae4aec769c42fc706cc551c"
+    },
+    {
+      "path": "runtime/scene-bundles/full40-render-control/visual-validation.json",
+      "bytes": 239,
+      "sha256": "b247a01f6cf136fcbdd5d0d21dc2c297ef0a95b5a3689eb7c36974132acbbf14"
     },
     {
       "path": "runtime/scene-bundles/xr1-h01-741-v1/PAYLOAD.json",
@@ -23973,6 +23993,11 @@
       "sha256": "890be4ab857529668a43deb66fa6bbbce89c197b98328921000f8544a93611a6"
     },
     {
+      "path": "tools/render_scene_preview.py",
+      "bytes": 3644,
+      "sha256": "9acbacec4defde3238599edc9ff8f036773f657f965a8dbb1de5a4044a8eef91"
+    },
+    {
       "path": "tools/resources/audit_hf_archives.py",
       "bytes": 4810,
       "sha256": "2e3c67af814b93cbecbd2e14e2026f14a845cec267a4c089878b88aaa9196776"
@@ -24011,6 +24036,11 @@
       "path": "tools/resources/split_scene_bundle.py",
       "bytes": 6649,
       "sha256": "ed185d630c278a9c3a70c0e0b425192e58e4654c68281e266872e69c1ef5e8ca"
+    },
+    {
+      "path": "tools/scene_assets.py",
+      "bytes": 670,
+      "sha256": "255fa58906959c2de42cdde721142a522a47813657a190a7688e530e975e2323"
     },
     {
       "path": "tools/scenes.py",
@@ -24431,6 +24461,23 @@
       "path": "validation/scene-downloads/full40-render-control-download.json",
       "bytes": 310,
       "sha256": "b189b42538714e73790a05894a53769466c0ac49fa3cfabaf40e8b555e1e7a27"
+    },
+    {
+      "path": "validation/scene-visuals/assembly.json",
+      "bytes": 572,
+      "sha256": "24c0686f47c7f80d806c6b780c5f0a18e92f4904f72b9b1870e328831381d1c8"
+    },
+    {
+      "path": "validation/scene-visuals/composition-final.json",
+      "bytes": 135,
+      "sha256": "438395b9578b766b2dd08e606edf41646819c2ee26c8ceae9b76d02a8b6f7d71"
+    },
+    {
+      "path": "validation/scene-visuals/relocation.json",
+      "bytes": 197,
+      "sha256": "4536f921a46d97abb7eca6c99367783875b21c06a6e86054062b92f1c722b8bd"
     }
-  ]
+  ],
+  "file_count": 4895,
+  "bytes": 103577445
 }

@@ -1,8 +1,7 @@
 {
   "office": {
-    "source": "<LOCAL_WORKSTATION_PATH>",
     "source_sha256": "5efdd12fdee4e560dc21b811e8f681c5cf816c96867cc32a251a29b96195132d",
-    "fixed_scene": "<LOCAL_WORKSTATION_PATH>",
+    "fixed_scene": "../办公室_IsaacSim_USD/Office.usdc",
     "camera": "/World/FixedViews/Overview",
     "camera_source": "/World/ReviewCameras/Overview",
     "camera_matrix": [
@@ -31,14 +30,13 @@
         1.0
       ]
     ],
-    "profile": "<LOCAL_WORKSTATION_PATH>",
+    "profile": "scene_profiles/office.json",
     "source_sha256_before_20261127": "d4feacf73e65546903c55605cc33db18581e6ca158e04025d5e9ec69c3fb279b",
     "source_sha256_before_realtime": "9d16c4022e1251b78bb223c7372c1d4ddaa348b9e73e9c5e6f7f5d7673b8d1e0"
   },
   "factory": {
-    "source": "<LOCAL_WORKSTATION_PATH>",
     "source_sha256": "6b5b553261f3c12d745f163a2528b38a205bc583a1897dac17877039a6f4cdb0",
-    "fixed_scene": "<LOCAL_WORKSTATION_PATH>",
+    "fixed_scene": "../工厂_IsaacSim_USD/Factory.usdc",
     "camera": "/World/FixedViews/Overview",
     "camera_source": "/World/FactoryCameras/Source0",
     "camera_matrix": [
@@ -67,19 +65,18 @@
         1.0
       ]
     ],
-    "profile": "<LOCAL_WORKSTATION_PATH>",
+    "profile": "scene_profiles/factory.json",
     "source_sha256_before_20261127": "b7c7e1ff36cff5043e7312a26c23b63079b977523e43e8aacbee8a8fb6693654",
     "source_sha256_before_realtime": "b71519fde66490f90081c1ea5f4c2d47060de3d291adc10d2ff4961730f53ff0",
     "render_source_sha256": "6b5b553261f3c12d745f163a2528b38a205bc583a1897dac17877039a6f4cdb0",
     "render_snapshot_scene": "<LOCAL_WORKSTATION_PATH>",
-    "task_directory": "<LOCAL_WORKSTATION_PATH>",
+    "task_directory": "task_entries/factory",
     "source_sha256_before_normal_repair": "567070d0e5fd1c280a7d37757ec895d2560f1a4b468bc02de0b4e997ee6c77c5",
     "normal_repair_report": "<LOCAL_WORKSTATION_PATH>"
   },
   "retail": {
-    "source": "<LOCAL_WORKSTATION_PATH>",
     "source_sha256": "9139aca1e188aefba765745f454d5f5e51922c7ce362d697edc3743213fc188d",
-    "fixed_scene": "<LOCAL_WORKSTATION_PATH>",
+    "fixed_scene": "../超市_IsaacSim_USD/Retail.usdc",
     "camera": "/World/FixedViews/Overview",
     "camera_source": "/World/Lighting/Cameras/Aisle",
     "camera_matrix": [
@@ -108,7 +105,7 @@
         1.0
       ]
     ],
-    "profile": "<LOCAL_WORKSTATION_PATH>",
+    "profile": "scene_profiles/retail.json",
     "source_sha256_before_20261127": "e47a53eb5a6546b859fe8dfaffc33fcefe45f8e89efa90e0aea2d7c6f7a7985d",
     "source_sha256_before_realtime": "049bad5a02231a29e69c71eb84ad58ad559f96ee4b5c21ee7ebfde63c78ada88",
     "render_source_sha256": "9139aca1e188aefba765745f454d5f5e51922c7ce362d697edc3743213fc188d",
@@ -125,11 +122,10 @@
     }
   },
   "reference_apartment": {
-    "source": "<LOCAL_WORKSTATION_PATH>",
     "source_sha256": "ad8fb5b2ccc6d4206f5380f2159976e4a9092146fcc2a915fd1eb1b307372f23",
-    "fixed_scene": "<LOCAL_WORKSTATION_PATH>",
+    "fixed_scene": "../公寓_IsaacSim_USD/Apartment.usdc",
     "camera": "/World/FixedViews/Overview",
-    "profile": "<LOCAL_WORKSTATION_PATH>",
+    "profile": "scene_profiles/reference_apartment.json",
     "source_sha256_before_20261127": "c1c29c8bad5873b7e37a090da97b98dfb88242914818ce2aa1960f421097358f",
     "source_sha256_before_realtime": "cddfcce30f03b38b9b6190d69b11937913c50624c53c821a8570a7dfa6ef7c73",
     "source_sha256_before_normal_repair": "3acea2dc19a1f8506c0509b128a5adfa466ceb1fdd350df404f36ce73beeb01d",
