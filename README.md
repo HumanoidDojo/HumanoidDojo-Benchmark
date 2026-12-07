@@ -16,7 +16,7 @@
 
 ## 📣 News
 
-- **December 7, 2026** — Released the official **HumanoidDojo** benchmark repository (`HumanoidDojo/HumanoidDojo-Benchmark`), cleaned scene archives (`scenes/20261207-clean/` on [Hugging Face](https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes)), and the verified **XR-1 H01/01** Isaac Sim PathTracing reproduction pipeline (`portable/xr1_h01/`).
+- **December 7, 2026** — Released the official **HumanoidDojo** benchmark repository (`HumanoidDojo/HumanoidDojo-Benchmark`), official scene archives (`scenes/v1.0/` on [Hugging Face](https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes)), and the verified **XR-1 H01/01** Isaac Sim PathTracing reproduction pipeline (`portable/xr1_h01/`).
 - **December 2026** — Released the HumanoidDojo paper (`arXiv:2612.xxxxx`, link coming soon), [project webpage](https://humanoiddojo.github.io/), and [official leaderboard](https://humanoiddojo.github.io/leaderboard/).
 
 ## ✨ Highlights
@@ -27,12 +27,20 @@
 
 <p align="center"><em>Overview of HumanoidDojo — 56 Tasks · 164 Verifiable Stages · 2,800 Demonstrations · 6 Environments.</em></p>
 
-- 🤖 **Comprehensive humanoid loco-manipulation benchmark** — 56 tasks (40 core simulation tasks across Home, Office, Retail, and Industry, plus dexterous-hand tactile and physical Unitree G1 real-world suites) with 164 verifiable stages and 2,800 demonstrations (50 episodes/task).
-- 🧭 **Whole-body coordination & long-horizon evaluation** — goes beyond tabletop manipulation to evaluate coupled loco-manipulation, multi-stage sequential execution, and whole-body stability.
+- 🤖 **Comprehensive humanoid loco-manipulation benchmark** — 56 tasks across 6 real-world-inspired environments (Home, Office, Retail, Industry, dexterous-hand tactile convenience store, and physical Unitree G1 real-world suites) with 164 verifiable stages and 2,800 demonstrations (50 episodes/task).
+- 🧭 **Whole-body coordination & long-horizon evaluation** — evaluates coupled loco-manipulation, multi-stage sequential execution, and whole-body stability beyond tabletop manipulation.
 - 🖐️ **Dexterous-hand & tactile sensing suites** — includes specialized dexterous manipulation protocols with `3×11` Dex3-1 and `24×32` Wuji Hand contact-depth tactile maps (`TacMaps`).
 - 🎥 **Verified Isaac Sim PathTracing reproduction** — ships a turnkey reproduction entry ([`portable/xr1_h01/README.md`](portable/xr1_h01/README.md)) for XR-1 H01/01 with pinned Hugging Face commits, SHA-256 verification, official NVIDIA GEAR-SONIC controllers, and Dockerized runtime.
 - 🧠 **Unified multi-model baseline recipes** — provides isolated training/inference entries and method archives for 8 generalist policies (`π0.5`, `GR00T`, `Psi0`, `XR-1`, `FastWAM`, `Xiaomi-Robotics-1`, `StarVLA`, `OpenWAM`), with per-model status tracked in [`resources/model-status.json`](resources/model-status.json).
 - 🛡️ **Zero-dependency verification CLI** — lightweight Python 3.10+ CLI (`humanoiddojo`) for environment diagnostics, Dataset v4 manifest inspection, SHA-256-verified scene downloads, and isolated training/inference dispatch.
+
+## 📊 Benchmark Suites
+
+| Suite | Tasks | Stages | Robot & Sensors | Description |
+| :--- | :---: | :---: | :--- | :--- |
+| **HumanoidDojo-Main** | 40 | 129 | Unitree G1 + Dex3-1 (`3×11` TacMaps) | 4 core environments: Apartment (Home), Office, Retail, and Factory (Industry) |
+| **HumanoidDojo-Dex** | 12 | 23 | Unitree G1 + Dex3-1 / Wuji Hand (`24×32` TacMaps) | Dexterous-hand & tactile manipulation protocols (`Store_Right80`) |
+| **HumanoidDojo-Real** | 4 | 12 | Physical Unitree G1 + ZED Mini + SONIC WBC | Real-world evaluation across RW1–RW4 (200 real demonstrations) |
 
 ## 🚀 Quick Start
 
@@ -55,20 +63,25 @@ python3 -m venv /path/to/workspace/cli-env
 ### 2. Datasets, Scenes & Model Entrypoints
 
 - **Dataset v4**: [HumanoidLab/HumanoidDojo](https://huggingface.co/datasets/HumanoidLab/HumanoidDojo) (50 demonstrations per task)
-- **Scene Assets**: [HumanoidLab/HumanoidDojo-Scenes](https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes) (recommended cleaned release under `scenes/20261207-clean/`)
+- **Scene Assets (`v1.0`)**: [HumanoidLab/HumanoidDojo-Scenes](https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes) (`scenes/v1.0/`)
 
 ```bash
+# Download official v1.0 scene bundles from Hugging Face
+pip install -U huggingface_hub
+hf download HumanoidLab/HumanoidDojo-Scenes \
+  --repo-type dataset \
+  --include "scenes/v1.0/*" \
+  --local-dir /path/to/workspace/scenes
+
+# Inspect datasets, models, and isolated training/inference CLI entries
 humanoiddojo --repo /path/to/HumanoidDojo-Benchmark data --help
 humanoiddojo --repo /path/to/HumanoidDojo-Benchmark scenes list
-humanoiddojo --repo /path/to/HumanoidDojo-Benchmark scenes download \
-  --bundle fivefinger-render-control \
-  --output /path/to/workspace/scenes
 humanoiddojo --repo /path/to/HumanoidDojo-Benchmark models
 humanoiddojo --repo /path/to/HumanoidDojo-Benchmark train pi05 -- --help
 humanoiddojo --repo /path/to/HumanoidDojo-Benchmark infer GR00T -- --help
 ```
 
-All downloaded files are verified against pinned sizes and SHA-256 checksums before being finalized. Base and trained model checkpoints are obtained separately according to each model's instructions.
+All downloaded archives are verified against pinned sizes and SHA-256 checksums (`SHA256SUMS`). Base and trained model checkpoints are obtained separately according to each model's instructions.
 
 ### 3. XR-1 H01/01 Closed-Loop Reproduction
 
@@ -103,7 +116,7 @@ third_party/       preserved upstream license notices and asset audits
 
 ## 🏆 Leaderboard
 
-View live simulation and real-world rankings across all 4 benchmark suites on the [HumanoidDojo Leaderboard](https://humanoiddojo.github.io/leaderboard/).
+View live simulation and real-world rankings across all benchmark suites on the [HumanoidDojo Leaderboard](https://humanoiddojo.github.io/leaderboard/).
 
 ## 📝 Citation
 
@@ -122,10 +135,12 @@ If you find **HumanoidDojo** useful in your research, please consider citing our
 
 HumanoidDojo builds upon [Isaac Sim](https://developer.nvidia.com/isaac/sim), [MuJoCo](https://mujoco.org/), [robosuite](https://robosuite.ai/), [RoboCasa](https://robocasa.ai/), [HumanoidBench](https://humanoidbench.github.io/), [NVIDIA GEAR-SONIC](https://huggingface.co/nvidia/GEAR-SONIC), [OpenPI (π0.5)](https://github.com/Physical-Intelligence/openpi), [Isaac-GR00T](https://github.com/NVIDIA/Isaac-GR00T), Psi0, XR-1, FastWAM, and Xiaomi-Robotics-1. We sincerely thank the authors and open-source robotics community for their foundational contributions.
 
+For questions, bug reports, or collaboration inquiries, please open an issue on [GitHub Issues](https://github.com/HumanoidDojo/HumanoidDojo-Benchmark/issues).
+
 ## ⚖️ License
 
 - **GitHub Repository Code**: Original code in this repository is released under the [MIT License](LICENSE).
-- **Hugging Face Datasets & Scenes**: Datasets ([`HumanoidLab/HumanoidDojo`](https://huggingface.co/datasets/HumanoidLab/HumanoidDojo)) and cleaned scene archives ([`HumanoidLab/HumanoidDojo-Scenes`](https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes)) are released under the **Apache-2.0 License**.
+- **Hugging Face Datasets & Scenes**: Datasets ([`HumanoidLab/HumanoidDojo`](https://huggingface.co/datasets/HumanoidLab/HumanoidDojo)) and scene archives ([`HumanoidLab/HumanoidDojo-Scenes`](https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes)) are released under the **Apache-2.0 License**.
 - **Third-Party Components**: Upstream models, simulator components, and third-party assets retain their respective original licenses; see [THIRD_PARTY.md](THIRD_PARTY.md) for full details.
 
 <p align="center">
