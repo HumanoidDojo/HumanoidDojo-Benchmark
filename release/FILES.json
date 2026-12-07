@@ -1,5 +1,5 @@
 {
-  "candidate_id": "741-visual-assets-v11",
+  "candidate_id": "741-visual-assets-v11-fixed-hf",
   "scope": "local technical review candidate; not a publication decision",
   "files": [
     {
@@ -17049,8 +17049,8 @@
     },
     {
       "path": "resources/catalog.json",
-      "bytes": 15166,
-      "sha256": "a9577043be70b3fcaf5228fdfce7832724bec4cbe1bd70f277cc3246fdb52c95"
+      "bytes": 15238,
+      "sha256": "e405029adaea98a417960de8d452b55178f4563ea3f90656a87c932388b67b5c"
     },
     {
       "path": "resources/command-status.json",
@@ -17194,8 +17194,8 @@
     },
     {
       "path": "resources/scene-downloads.json",
-      "bytes": 2328,
-      "sha256": "d12af2e0d7b6568e12d8b32c9f0c746fc173fc7ee8187bbbad7609e622f84db0"
+      "bytes": 2400,
+      "sha256": "7027121d2ba91f9acdf73f94f165c90dd959ef84acaa65d934106811bb2e3e47"
     },
     {
       "path": "resources/scene-migration-publication.json",
@@ -24479,5 +24479,5 @@
     }
   ],
   "file_count": 4895,
-  "bytes": 103577445
+  "bytes": 103577589
 }

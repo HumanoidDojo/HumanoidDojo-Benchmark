@@ -111,7 +111,7 @@
       "archive_filename": "full40-render-control-assets.tar.gz",
       "archive_bytes": 2787447467,
       "archive_sha256": "c09f5cdeba4b974fe21f9aa5a3f46f7e070220ed838dc7c3aff613617816f358",
-      "download_url": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes/resolve/main/scenes/v1.1/full40-render-control-assets.tar.gz",
+      "download_url": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes/resolve/bbe2b098714f656ceede0386c07337ee6f358e3e/scenes/v1.1/full40-render-control-assets.tar.gz",
       "status": "official_release_v1.1",
       "requires": [
         "isaac-install-materials"
@@ -132,7 +132,7 @@
       "publication_authorized": true,
       "payload_in_this_candidate": false,
       "first_release_status": "official_release_v1.0",
-      "revision": "main",
+      "revision": "bbe2b098714f656ceede0386c07337ee6f358e3e",
       "network_status": "authorized_fixed_revision_download_full_sha256_passed",
       "chair_acquisition_guide": "docs/asset-license-review/OFFICE-CHAIR-ACQUISITION.md",
       "download_acceptance": "validation/scene-visuals/assembly.json",
