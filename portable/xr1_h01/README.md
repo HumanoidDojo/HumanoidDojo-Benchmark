@@ -99,3 +99,58 @@ GitHub 的 `config-template/` 保存运行配置、H01资产及任务编号映�
 - [model_encoder.onnx](https://huggingface.co/nvidia/GEAR-SONIC/resolve/6733128a3d8a523b1418b06bca3cdf61c8b0987f/model_encoder.onnx)
 
 改为官方来源后，文件大小和SHA256保持相同；此前闭环验证仍对应同一权重内容。私有仓库最新版本已移除控制器副本，历史提交未重写。
+
+## MuJoCo 离线视频回放
+
+仓库中的 `runtime-template/runtime/xr1-741/deployment/mujoco_replay.py` 直接读取某次运行的 `scene.mjb` 和 `states.npz`，恢复状态后调用 `mj_forward`，不会推进物理或调用策略。可用当前 Git 检出中的脚本重放已有运行，无需重跑推理或重新下载 HF 场景包。
+
+当前默认值来自另一台电脑的 MuJoCo 数采预览参数检查记录（2026-12-07），已应用到离线回放：
+
+| 项目 | 默认行为 |
+| --- | --- |
+| 近/远裁剪 | 每次 `update_scene` 后直接覆盖 GL 相机为 **0.01 m / 1000 m**；同步缩放视锥，保持原 FOV 和宽高比 |
+| 背面剔除 | 关闭；阴影保持开启 |
+| 渲染设备 | EGL，检查 `GL_VENDOR` 必须为 NVIDIA；检测到 Mesa/llvmpipe 即报错，不静默回退 |
+| 头部视角 | 按 `guobench_ego` 名称查找，不假定 camera 0 是头部；缺少该相机则报错 |
+| 相机姿态 | 继承录制模型；本入口 H01 的70°垂直FOV、向下50°不变，不改成对方数采预览的53.13°/6.84° |
+| 单视角 / 视频尺寸 | 640×480；外部与头部拼接1280×480 |
+| 阴影分辨率 / 抗锯齿 | 4096 / 4 |
+| 灯光 / 材质 / 物理资产 | 保留录制模型，不替换为Isaac USD资产 |
+| 帧率 | 默认20 fps；选取最近的录制状态并保留终态，不插值；可用 `--fps` 指定兼容输出频率 |
+| 输出 | `--video` 输出H.264 MP4；保留原RGB24 stdout接口。对方JPEG网络预览传输不用于离线视频 |
+
+在已有 MuJoCo 3.3.1、NumPy、Pillow、PyOpenGL 和 `ffmpeg` 的环境中，从本目录执行：
+
+```bash
+/absolute/replay-env/bin/python -I -B \
+  runtime-template/runtime/xr1-741/deployment/mujoco_replay.py \
+  --input /absolute/workspaces/xr1-h01/runs/RUN_ID/simulation/trajectory \
+  --output /absolute/replay-output --video
+```
+
+脚本在导入 MuJoCo / PyOpenGL 前设置 EGL。必须能访问NVIDIA的EGL图形库；若系统混有多个EGL供应商，可按本机实际位置设置 `__EGL_VENDOR_LIBRARY_FILENAMES` 指向 NVIDIA 的 vendor JSON。不能只设置 `MUJOCO_GL=egl` 就认定已启用硬件渲染，也不要固定复制另一台电脑的驱动版本。
+
+Docker 用户需安装 NVIDIA Container Toolkit，并向容器开放图形能力；普通只含 CUDA/计算库的旧 `--driver-bundle` 不足以支持此次回放。示例仍使用本目录构建的 sim 镜像：
+
+```bash
+mkdir -p /absolute/replay-output
+docker run --rm --gpus all \
+  -e NVIDIA_DRIVER_CAPABILITIES=compute,utility,graphics \
+  -e MUJOCO_GL=egl -e PYOPENGL_PLATFORM=egl \
+  --mount type=bind,src=/absolute/workspaces/xr1-h01/runs/RUN_ID,dst=/input,readonly \
+  --mount type=bind,src=/absolute/replay-output,dst=/output \
+  --mount type=bind,src=/absolute/HumanoidDojo-Benchmark/portable/xr1_h01/runtime-template/runtime/xr1-741/deployment/mujoco_replay.py,dst=/replay.py,readonly \
+  humanoiddojo-xr1-h01-sim:741-v1 python -I -B /replay.py --video
+```
+
+输出包括 `xr1-h01.mp4`、`replay-render.json` 和关键帧PNG。JSON记录实际OpenGL设备、最终裁剪面、渲染开关、相机姿态、源文件SHA256、状态索引和终态覆盖情况。20 fps取样可能交替选取间隔40/60 ms的50 Hz状态；末帧补齐使视频时长略长于轨迹跨度。原始RGB24流的外部编码器也必须同步改为20 fps（或匹配显式 `--fps`），否则播放速度会错误。
+
+近裁剪更新解决已验证的箱面裁掉问题，但不保证消除阶梯阴影；MJB中的旧瓶体也不会因此变成新版Isaac瓶体。已有成功回合的物理结果没有因离线视频设置而改变。
+
+运行不依赖GPU的回放契约检查：
+
+```bash
+/absolute/replay-env/bin/python -I -B test_mujoco_replay.py
+```
+
+本次仓库代码验证：RTX 4090 宿主机EGL，完整H01轨迹输出445帧、20 fps、22.25秒，终态保留；实际Mesa负例被拒绝，RGB24输出接口验证通过。测试未运行策略。详见 [`replay-validation.json`](replay-validation.json)。Docker命令给出部署方式，本机未配置NVIDIA Container Toolkit，因此本次没有实测该容器启动方式。

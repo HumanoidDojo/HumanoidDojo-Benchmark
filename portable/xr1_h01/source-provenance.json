@@ -5459,7 +5459,9 @@
     {
       "path": "runtime/xr1-741/deployment/mujoco_replay.py",
       "kind": "code",
-      "source_sha256": "b8e5e8124d3fd6e994c7bb881c189ef6bcb8f0be2c6a67dba906f883ae045f9e"
+      "source_sha256": "b8e5e8124d3fd6e994c7bb881c189ef6bcb8f0be2c6a67dba906f883ae045f9e",
+      "repository_sha256": "6109e9b96a5eda4590574a9ec4f4dd54d00c13af99c7bcbc9cc6d4720c3b320a",
+      "repository_change": "2026-12-07: offline replay GL near/far 0.01/1000 m, culling off, named ego camera, 20 fps with terminal state, NVIDIA EGL verification and optional MP4 encoder. Original source_sha256 retained as provenance."
     },
     {
       "path": "runtime/xr1-741/deployment/office_xr_builder.py",

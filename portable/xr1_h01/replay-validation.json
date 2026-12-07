@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-07",
+  "scope": "Offline H01 rendering only; no new policy rollout or success-rate evaluation",
+  "status": "passed",
+  "mujoco": "3.3.1",
+  "script_sha256": "6109e9b96a5eda4590574a9ec4f4dd54d00c13af99c7bcbc9cc6d4720c3b320a",
+  "settings_source": "User-provided peer MuJoCo preview audit dated 2026-12-07; selected rendering parameters only, not peer camera pitch/FOV or JPEG transport",
+  "contract_tests": {
+    "count": 4,
+    "passed": true,
+    "coverage": [
+      "20 Hz nearest-state sampling with terminal state",
+      "invalid timestamps and excessive FPS rejected",
+      "direct GL clipping preserves FOV/aspect across scene updates",
+      "software vendor rejected"
+    ]
+  },
+  "full_replay": {
+    "gl": {
+      "vendor": "NVIDIA Corporation",
+      "renderer": "NVIDIA GeForce RTX 4090/PCIe/SSE2",
+      "version": "4.6.0 NVIDIA 575.57.08"
+    },
+    "source_sha256": {
+      "scene.mjb": "58102ee2c8a68bab9d5811ce2178910de6b5125c0a65a4ab7405f098a258c4de",
+      "states.npz": "e318e6a87d40406b879d667095e55779cb44f14ee9121d6773df79678498c570"
+    },
+    "physics_steps_during_replay": 0,
+    "policy_calls_during_replay": 0,
+    "fps": 20,
+    "width": 1280,
+    "height": 480,
+    "frame_count": 445,
+    "start_time": 0.0,
+    "end_time": 22.17399999999859,
+    "final_state_included": true,
+    "effective_gl_cameras": [
+      {
+        "frustum_near": 0.009999999776482582,
+        "frustum_far": 1000.0,
+        "frustum_top": 0.007002075202763081,
+        "frustum_bottom": -0.007002075202763081,
+        "frustum_width": 0.0
+      },
+      {
+        "frustum_near": 0.009999999776482582,
+        "frustum_far": 1000.0,
+        "frustum_top": 0.007002075202763081,
+        "frustum_bottom": -0.007002075202763081,
+        "frustum_width": 0.0
+      }
+    ],
+    "render_flags": {
+      "mjRND_SHADOW": 1,
+      "mjRND_REFLECTION": 1,
+      "mjRND_FOG": 0,
+      "mjRND_SKYBOX": 1,
+      "mjRND_WIREFRAME": 0,
+      "mjRND_ADDITIVE": 0,
+      "mjRND_HAZE": 1,
+      "mjRND_SEGMENT": 0,
+      "mjRND_IDCOLOR": 0,
+      "mjRND_CULL_FACE": 0
+    },
+    "shadowsize": 4096,
+    "offsamples": 4,
+    "ego_camera_name": "guobench_ego",
+    "vertical_fov_degrees": 70.0,
+    "ego_local_position": [
+      0.06,
+      0.0,
+      0.42
+    ],
+    "ego_local_quaternion": [
+      0.6644630243886747,
+      0.2418447626479753,
+      -0.2418447626479753,
+      -0.6644630243886747
+    ]
+  },
+  "video_decode": {
+    "codec": "h264",
+    "frames": 445,
+    "fps": 20,
+    "duration_s": 22.25,
+    "width": 1280,
+    "height": 480
+  },
+  "raw_rgb24_check": {
+    "frames": 3,
+    "bytes": 5529600,
+    "terminal_state_included": true,
+    "source": "First six recorded states from the same H01 trajectory; not a complete replay"
+  },
+  "actual_mesa_negative_check": {
+    "rejected": true,
+    "vendor": "Mesa",
+    "renderer": "llvmpipe (LLVM 15.0.7, 256 bits)",
+    "video_written": false
+  },
+  "limitations": [
+    "Verification used host NVIDIA EGL; the documented NVIDIA Container Toolkit invocation was not exercised on this machine, which has no configured NVIDIA Docker runtime.",
+    "Stair-step shadows remain visible; no claim of full shadow-artifact removal.",
+    "MuJoCo embedded visual assets are unchanged and do not become Isaac USD assets.",
+    "NVIDIA EGL validation checks the actual renderer and does not install host drivers."
+  ]
+}
