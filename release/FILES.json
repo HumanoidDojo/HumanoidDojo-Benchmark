@@ -9,8 +9,8 @@
     },
     {
       "path": ".github/workflows/cpu-contracts.yml",
-      "bytes": 729,
-      "sha256": "8b91ed06319790d4b1a50e3cb0ce5bfe96a07d35a2a6eeba9e318e0d9863522e"
+      "bytes": 916,
+      "sha256": "3098f2fe9b5076ae75f3cef74e968f14265fca1ecc50c7af11da266d5165fee9"
     },
     {
       "path": ".gitignore",
@@ -34,13 +34,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 11621,
-      "sha256": "d566bf97b135e29647bc019dcc86c5160abdec904003c733eb52277bd661fc08"
+      "bytes": 11919,
+      "sha256": "be171b5d460d7a202c0edf699df4eb3d9c3bac39e482af3fe36f07ea5bdbcce6"
     },
     {
       "path": "THIRD_PARTY.md",
-      "bytes": 6458,
-      "sha256": "07306e63a085309b0083704b6b3326fd03dd7c60eafc12a982667eb904bbcfd0"
+      "bytes": 6771,
+      "sha256": "259ac212560fb494f66b6ceeafcba98b412d8f3e044ed244287a72cc27d08a8b"
     },
     {
       "path": "benchmark/README.md",
@@ -13924,8 +13924,8 @@
     },
     {
       "path": "portable/xr1_h01/release.json",
-      "bytes": 2244,
-      "sha256": "3ff4b4f42802f961ed2a292e70ba0a2e9bf263a5dc3f46babc2250fd04f084b9"
+      "bytes": 2280,
+      "sha256": "4371f1fc21d33bf13f4c2ba6e723d1fa06b8e5f6d3c690adcf3104601c9432e7"
     },
     {
       "path": "portable/xr1_h01/run.py",
@@ -17044,8 +17044,8 @@
     },
     {
       "path": "resources/catalog.json",
-      "bytes": 14956,
-      "sha256": "dcefa6dde8204795ce8678bf572b07bda4dd13c543fbed639ecc22f25f443e33"
+      "bytes": 15244,
+      "sha256": "69269f8d1d3c42439c28b34d6613f991083b4d19944a4362d2f90a2ffeb0abfc"
     },
     {
       "path": "resources/command-status.json",
@@ -17189,13 +17189,18 @@
     },
     {
       "path": "resources/scene-downloads.json",
-      "bytes": 2076,
-      "sha256": "b62ec32659cf1b95154c23eb3b80cd8d31de4a7b10a7b8802a59d8550120e2fe"
+      "bytes": 2400,
+      "sha256": "be28fe0a9b828f00b8a9ce4982a5489b2dc2d8b5be955442b0eed1b84ceb215f"
+    },
+    {
+      "path": "resources/scene-migration-publication.json",
+      "bytes": 3854,
+      "sha256": "2dc38249d63cdf68f7739bf9d0b4d1424f848371f8a56cfc25b8fce105288b7d"
     },
     {
       "path": "resources/scene-migration-validation.json",
-      "bytes": 5545,
-      "sha256": "ee2a75d59e22b2d54149ffb8d1fa460115dc839a4304a27e5fdc211b9351e7ce"
+      "bytes": 5747,
+      "sha256": "f442aa74597645e32f6381c9e60e222385a2b78e6d1657e76bdcdccdd7f7ac4f"
     },
     {
       "path": "resources/weight-exclusions.json",
@@ -23999,8 +24004,8 @@
     },
     {
       "path": "tools/resources/refresh_scene_code.py",
-      "bytes": 1551,
-      "sha256": "e63aac9c6c56cb51b3e112bbf0315d8ce7d446fae00ff772639bf5351f976f37"
+      "bytes": 1611,
+      "sha256": "b6fc037665ff68fd74ed8dabe51a04526b4e98b2ded2185d75e6a4d46e60cee2"
     },
     {
       "path": "tools/resources/split_scene_bundle.py",
@@ -24427,7 +24432,5 @@
       "bytes": 310,
       "sha256": "b189b42538714e73790a05894a53769466c0ac49fa3cfabaf40e8b555e1e7a27"
     }
-  ],
-  "file_count": 4885,
-  "bytes": 103635023
+  ]
 }

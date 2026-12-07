@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Refresh Git code identities after algorithm edits without modifying HF assets."""
-import argparse,hashlib,json
+import argparse,hashlib,json,sys
 from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parent))
 from audit_hf_archives import write_json
 
 

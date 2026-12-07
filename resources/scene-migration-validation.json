@@ -149,7 +149,12 @@
     "policy inference",
     "external controller acquisition"
   ],
-  "publication": "pending",
+  "publication": {
+    "status": "published",
+    "repository": "HumanoidLab/HumanoidDojo-Scenes",
+    "asset_revision": "bb906c0f6f9b40966800a56ba08ab7184f2747cd",
+    "receipt": "resources/scene-migration-publication.json"
+  },
   "algorithm_updates_without_hf_repack_verified": true,
   "classification_refinements": "resources/scene-classification-refinements.json"
 }

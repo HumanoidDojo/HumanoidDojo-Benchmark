@@ -1,7 +1,7 @@
 {
   "id": "xr1-h01-741-v2-assets",
   "repository": "HumanoidLab/HumanoidDojo-Scenes",
-  "revision": "main",
+  "revision": "bb906c0f6f9b40966800a56ba08ab7184f2747cd",
   "scene": {
     "hub_path": "scenes/v1.1/xr1-h01-741-v1-assets.tar.gz",
     "filename": "xr1-h01-741-v1-assets.tar.gz",

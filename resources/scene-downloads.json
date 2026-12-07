@@ -1,42 +1,42 @@
 {
   "repository": "HumanoidLab/HumanoidDojo-Scenes",
-  "revision": "main",
+  "revision": "bb906c0f6f9b40966800a56ba08ab7184f2747cd",
   "private": true,
   "resources": [
     {
       "id": "full40-render-control",
-      "url": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes/resolve/main/scenes/v1.1/full40-render-control-assets.tar.gz",
+      "url": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes/resolve/bb906c0f6f9b40966800a56ba08ab7184f2747cd/scenes/v1.1/full40-render-control-assets.tar.gz",
       "bytes": 2923795107,
       "sha256": "7c1e07ccd9601244c59e3aa9b1853854797e6b23ef99c5851cc9bb64e67580b9",
       "download_enabled": true,
-      "revision": "main",
+      "revision": "bb906c0f6f9b40966800a56ba08ab7184f2747cd",
       "assets_only": true,
       "assembly_tool": "tools/assemble_scene_bundle.py"
     },
     {
       "id": "fivefinger-render-control",
-      "url": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes/resolve/main/scenes/v1.1/fivefinger-render-control-assets.tar.gz",
+      "url": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes/resolve/bb906c0f6f9b40966800a56ba08ab7184f2747cd/scenes/v1.1/fivefinger-render-control-assets.tar.gz",
       "bytes": 558181650,
       "sha256": "666164433341ebfcd529eead123355430be308502c7bf45f5e63ded9dd35d569",
       "download_enabled": true,
-      "revision": "main",
+      "revision": "bb906c0f6f9b40966800a56ba08ab7184f2747cd",
       "assets_only": true,
       "assembly_tool": "tools/assemble_scene_bundle.py"
     },
     {
       "id": "fivefinger-cpu",
-      "url": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes/resolve/main/scenes/v1.1/fivefinger-cpu-assets.tar.gz",
+      "url": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes/resolve/bb906c0f6f9b40966800a56ba08ab7184f2747cd/scenes/v1.1/fivefinger-cpu-assets.tar.gz",
       "bytes": 1000548451,
       "sha256": "8dc971527ebfc3490e5d8b35983a33f91e21d9c0058a78564e5ca5a909c1c434",
       "download_enabled": true,
-      "revision": "main",
+      "revision": "bb906c0f6f9b40966800a56ba08ab7184f2747cd",
       "assets_only": true,
       "assembly_tool": "tools/assemble_scene_bundle.py"
     },
     {
       "id": "xr1-h01-741-v1",
-      "revision": "main",
-      "url": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes/resolve/main/scenes/v1.1/xr1-h01-741-v1-assets.tar.gz",
+      "revision": "bb906c0f6f9b40966800a56ba08ab7184f2747cd",
+      "url": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes/resolve/bb906c0f6f9b40966800a56ba08ab7184f2747cd/scenes/v1.1/xr1-h01-741-v1-assets.tar.gz",
       "bytes": 675573728,
       "sha256": "e414d757f7e6a8ae3048395272701a72490dac98878835d9c099311fd8fc1173",
       "download_enabled": true,
