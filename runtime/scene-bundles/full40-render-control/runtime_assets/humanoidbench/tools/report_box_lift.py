@@ -1,0 +1,18 @@
+from pathlib import Path
+import json,sys,subprocess,hashlib
+import numpy as np
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+R=Path(__file__).resolve().parents[1];out=R/'artifacts/g1_box_lift';r=json.loads((out/'result.json').read_text());traj=np.load(out/'trajectory.npz');fps=1/float(np.median(np.diff(traj['time']))*2)
+for backend in ['mujoco','isaac']:
+ subprocess.run(['ffmpeg','-y','-loglevel','error','-framerate',str(fps),'-i',str(out/f'{backend}_frames/%04d.png'),'-frames:v',str(len(traj['time'][::2])),'-c:v','libx264','-crf','20','-pix_fmt','yuv420p',str(out/f'{backend}.mp4')],check=True)
+t=np.array([row['t'] for row in r['rows']]);h=np.array([row['lift_m'] for row in r['rows']])*100
+fig,ax=plt.subplots(figsize=(10,3.7));ax.plot(t,h,color='#1665aa',lw=2.5,label='Lowest box point above initial tabletop');ax.axhline(10,color='#df8c20',ls='--',label='Pass threshold: 10 cm');ax.set(xlabel='Simulation time (s)',ylabel='Lift (cm)',title='G1 + Dex3 carton lift — pelvis fixture, contact-only box');ax.grid(alpha=.2);ax.legend(loc='upper left');fig.tight_layout();fig.savefig(out/'height.png',dpi=150);plt.close(fig)
+peak=int(np.argmax(h));idx=round(peak/2);(out/'lifted.png').write_bytes((out/f'isaac_frames/{idx:04d}.png').read_bytes())
+meta={'script_sha256':hashlib.sha256((R/'tools/g1_box_lift.py').read_bytes()).hexdigest(),'source_model_sha256':hashlib.sha256((R/'scenes/factory/scene_g1.xml').read_bytes()).hexdigest(),'trajectory_sha256':hashlib.sha256((out/'trajectory.npz').read_bytes()).hexdigest(),'frames':len(traj['time']),'video_fps':fps,'renderer':'Isaac RTX replay of actual MuJoCo rollout; no PhysX simulation','initial_robot_position_m':[2,1.4,.793],'initial_box_position_m':[2,1.75,.81],'initial_pose_setup_only':True}
+(out/'provenance.json').write_text(json.dumps(meta,indent=2))
+(out/'index.html').write_text(f'''<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>G1 箱子搬起验证</title><style>body{{background:#e9edf2;color:#19324a;margin:30px;font:17px "Noto Sans CJK SC",sans-serif;line-height:1.8}}section{{background:white;padding:24px;border-radius:12px;margin:24px 0}}.pair{{display:flex;gap:20px}}figure{{flex:1;min-width:0;margin:0}}video,img{{width:100%}}code{{font-size:14px}}strong{{color:#17613a}}@media(max-width:800px){{.pair{{display:block}}}}</style><h1>G1 + Dex3：箱子搬起子任务验证</h1><section><p><strong>搬起子任务：{'通过' if r['success'] else '未通过'}</strong>。箱子质量 {r['mass_kg']} kg，尺寸 32 × 24 × 20 cm；箱底最大抬升 <strong>{r['max_lift_m']*100:.1f} cm</strong>，满足双侧接触、无环境支撑且抬升超过 10 cm 的连续时间 <strong>{r['continuous_two_hand_hold_s']:.2f} 秒</strong>。</p><p><b>测试条件：骨盆固定夹具。</b>机器人从桌前预设起始姿态执行双臂接近、夹持、抬升和保持。保留原关节力矩上限；箱子为自由刚体，无箱体焊接、吸附、额外抬升力或运行中位置写入，初始箱体无穿透。掌部及腕部接触属于抱持式搬起，并非精细指尖抓握。</p><p>这是 I10 的“抱起箱子”子任务。未验证无辅助站立、行走、放到小车及推车；<b>完整 I10 不标为完成。</b></p></section><section><div class="pair"><figure><video controls preload="metadata" src="mujoco.mp4"></video><figcaption>MuJoCo 真实物理执行记录</figcaption></figure><figure><video controls preload="metadata" src="isaac.mp4" poster="lifted.png"></video><figcaption>同一执行轨迹在 Isaac RTX 中渲染回放</figcaption></figure></div></section><section><img src="height.png"><p><a href="result.json">逐帧接触及高度记录</a> · <a href="trajectory.npz">物理轨迹</a> · <a href="provenance.json">复现信息</a> · <a href="../../tools/g1_box_lift.py">测试程序</a></p><pre>cd /home/wbc/projects/humanoidbench
+.venv/bin/python tools/g1_box_lift.py
+.isaac-venv/bin/python tools/render_box_lift.py --backend isaac --stride 2</pre></section></html>''',encoding='utf8')
+print(out/'index.html')

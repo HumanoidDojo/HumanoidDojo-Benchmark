@@ -1,0 +1,2562 @@
+{
+  "version": "i10-conveyor-left-yaw90-to-outer-right-pallet-slot-v3-20261125",
+  "description": "四场景43任务、138评分阶段。I10从传送带左端抱箱放到码垛右上外移10厘米的目标槽；数值评分门槛不变。重置时未决定片段默认discard，不计有效保存数据。",
+  "sources": [
+    "scenes_tasks_atlas/index.html",
+    "scenes_tasks_atlas/manifest.json"
+  ],
+  "difficultyCounts": {
+    "低": 12,
+    "中": 23,
+    "高": 7,
+    "困难": 1
+  },
+  "method": {
+    "phaseDifficulty": {
+      "低": 1,
+      "中": 2,
+      "高": 3
+    },
+    "importance": {
+      "一般": 1,
+      "关键": 2,
+      "核心": 3
+    },
+    "qualityWeights": {
+      "fluency": 0.4,
+      "stability": 0.6
+    },
+    "fluencyWeights": {
+      "smoothness": 0.4,
+      "continuity": 0.25,
+      "pathEconomy": 0.2,
+      "timeEfficiency": 0.15
+    },
+    "stabilityWeights": {
+      "balance": 0.4,
+      "objectRelation": 0.35,
+      "contact": 0.25
+    },
+    "budgetFormula": "100*d*k/sum(d*k)",
+    "qualityFormula": "0.4*F+0.6*B",
+    "phaseScoreFormula": "budget*c*quality/100",
+    "actualScores": "not provided"
+  },
+  "tasks": [
+    {
+      "id": "H01",
+      "domain": "家庭",
+      "difficulty": "低",
+      "name": "抱起桌面上的纸箱",
+      "terminal": "指定纸箱由双臂抱持，完全离开桌面并保持；不要求搬运或放下。",
+      "reason": "双臂抱持与载荷转移",
+      "baseTotal": 11,
+      "phases": [
+        {
+          "name": "双臂建立抱持",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "建立后续抬箱所需的可靠双臂抱持。",
+          "completion": "双臂与指定纸箱形成有效抱持，具备承载条件。",
+          "failure": "截止仍未抓牢指定箱，或抱持对象错误。",
+          "id": "H01-01",
+          "weight": 0.18181818181818182,
+          "max": 18.181818181818183,
+          "displayMax": 18.2
+        },
+        {
+          "name": "抬箱离开桌面",
+          "d": 2,
+          "k": 3,
+          "importanceReason": "箱体离桌直接建立任务要求的悬空状态。",
+          "completion": "指定纸箱完全脱离桌面支撑，净空达到预设值。",
+          "failure": "截止箱体仍由桌面支撑，或未达到预设净空。",
+          "id": "H01-02",
+          "weight": 0.5454545454545454,
+          "max": 54.54545454545454,
+          "displayMax": 54.5
+        },
+        {
+          "name": "悬空持稳",
+          "d": 1,
+          "k": 3,
+          "importanceReason": "持续悬空保持是任务的最终验收目标。",
+          "completion": "双臂承托纸箱，悬空状态持续达到预设保持时间。",
+          "failure": "截止仍不能保持悬空，或重新落桌且未恢复。",
+          "id": "H01-03",
+          "weight": 0.2727272727272727,
+          "max": 27.27272727272727,
+          "displayMax": 27.3
+        }
+      ],
+      "imageBase": "reference_apartment_H01",
+      "orderNote": "",
+      "sourceNote": "",
+      "objects": [
+        "H_carton",
+        "$table"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "H02",
+      "domain": "家庭",
+      "difficulty": "低",
+      "name": "把桌上的碗放进厨房水池",
+      "terminal": "指定碗进入指定水池内部，由水池支撑且机器人已释放。",
+      "reason": "近距单物体取放",
+      "baseTotal": 7,
+      "phases": [
+        {
+          "name": "抓碗离桌",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "建立搬运碗所需的抓持条件。",
+          "completion": "指定碗已离桌，由手稳定控制。",
+          "failure": "截止仍未取起指定碗，或抓错物体。",
+          "id": "H02-01",
+          "weight": 0.2857142857142857,
+          "max": 28.57142857142857,
+          "displayMax": 28.6
+        },
+        {
+          "name": "移至水池上方",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "建立入池释放所需的放置位置。",
+          "completion": "持碗到达水池上方预设放置区域，具备入池条件。",
+          "failure": "截止仍未到达可放置区域，或碗失去控制。",
+          "id": "H02-02",
+          "weight": 0.2857142857142857,
+          "max": 28.57142857142857,
+          "displayMax": 28.6
+        },
+        {
+          "name": "入池释放并稳定",
+          "d": 1,
+          "k": 3,
+          "importanceReason": "入池、释放及稳定直接满足最终目标。",
+          "completion": "碗位于指定水池内部并由水池支撑，已释放且保持时间达标。",
+          "failure": "截止碗不在池内、卡在池沿、未释放或未稳定。",
+          "id": "H02-03",
+          "weight": 0.42857142857142855,
+          "max": 42.857142857142854,
+          "displayMax": 42.9
+        }
+      ],
+      "imageBase": "reference_apartment_H02",
+      "orderNote": "",
+      "sourceNote": "",
+      "objects": [
+        "H_bowl",
+        "$sink"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "H03",
+      "domain": "家庭",
+      "difficulty": "低",
+      "name": "握住灶台上平底锅的把手，将锅放到身后的餐桌上并松手",
+      "terminal": "平底锅由指定餐桌支撑，已松手并稳定至少1秒；抓取必须通过锅把。",
+      "reason": "锅把抓持与桌面放置",
+      "baseTotal": 9,
+      "phases": [
+        {
+          "name": "握锅把提起",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "通过锅把接触控制指定锅，离开灶台且无环境支撑。",
+          "completion": "通过锅把接触控制指定锅，离开灶台且无环境支撑。",
+          "failure": "未满足本阶段接触、位置或稳定条件。",
+          "id": "H03-01",
+          "weight": 0.2222222222222222,
+          "max": 22.22222222222222,
+          "displayMax": 22.2
+        },
+        {
+          "name": "搬运至身后餐桌",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "保持锅把控制，到达餐桌可放置区域。",
+          "completion": "保持锅把控制，到达餐桌可放置区域。",
+          "failure": "未满足本阶段接触、位置或稳定条件。",
+          "id": "H03-02",
+          "weight": 0.4444444444444444,
+          "max": 44.44444444444444,
+          "displayMax": 44.4
+        },
+        {
+          "name": "放稳并松手",
+          "d": 1,
+          "k": 3,
+          "importanceReason": "锅由餐桌支撑、释放并稳定至少1秒。",
+          "completion": "锅由餐桌支撑、释放并稳定至少1秒。",
+          "failure": "未满足本阶段接触、位置或稳定条件。",
+          "id": "H03-03",
+          "weight": 0.3333333333333333,
+          "max": 33.33333333333333,
+          "displayMax": 33.3
+        }
+      ],
+      "imageBase": "reference_apartment_H03",
+      "orderNote": "",
+      "sourceNote": "",
+      "objects": [
+        "H_frying_pan",
+        "$table"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "H04",
+      "domain": "家庭",
+      "difficulty": "中",
+      "name": "扶正倾倒的洗手液瓶",
+      "terminal": "洗手液瓶以瓶底立于原操作面，释放后保持直立。",
+      "reason": "姿态重定向与防倾倒",
+      "baseTotal": 11,
+      "phases": [
+        {
+          "name": "建立瓶身控制",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "建立扶正瓶体所需的姿态控制。",
+          "completion": "抓住指定洗手液瓶并能控制其姿态。",
+          "failure": "截止仍无法控制瓶身，或抓错物体。",
+          "id": "H04-01",
+          "weight": 0.18181818181818182,
+          "max": 18.181818181818183,
+          "displayMax": 18.2
+        },
+        {
+          "name": "翻转扶正",
+          "d": 2,
+          "k": 3,
+          "importanceReason": "由倒伏转为直立直接建立目标姿态。",
+          "completion": "指定瓶体转至预设直立容差内，瓶底朝向支撑面。",
+          "failure": "截止瓶体仍倾倒，或姿态未进入容差。",
+          "id": "H04-02",
+          "weight": 0.5454545454545454,
+          "max": 54.54545454545454,
+          "displayMax": 54.5
+        },
+        {
+          "name": "瓶底落稳并释放",
+          "d": 1,
+          "k": 3,
+          "importanceReason": "撤手后直立稳定是最终验收目标。",
+          "completion": "瓶底由操作面支撑，已释放并在直立容差内保持达标时间。",
+          "failure": "截止仍靠手支撑、瓶身倒伏或持续不稳。",
+          "id": "H04-03",
+          "weight": 0.2727272727272727,
+          "max": 27.27272727272727,
+          "displayMax": 27.3
+        }
+      ],
+      "imageBase": "reference_apartment_H04",
+      "orderNote": "",
+      "sourceNote": "",
+      "objects": [
+        "H_soap"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "H05",
+      "domain": "家庭",
+      "difficulty": "中",
+      "name": "抓起床上直立的小熊玩偶，放到旁边桌上",
+      "terminal": "指定小熊在旁边指定桌面受支撑并已释放；放后姿态不限。",
+      "reason": "床面取物与可达性",
+      "baseTotal": 9,
+      "phases": [
+        {
+          "name": "抓起床上小熊",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "建立从床面搬运小熊所需的抓持条件。",
+          "completion": "指定床上小熊离开床面并由手控制。",
+          "failure": "截止仍未取起指定小熊，或取错玩偶。",
+          "id": "H05-01",
+          "weight": 0.4444444444444444,
+          "max": 44.44444444444444,
+          "displayMax": 44.4
+        },
+        {
+          "name": "搬至旁边桌面",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "为桌面放置建立可达的位置条件。",
+          "completion": "持小熊到达旁边指定桌面的放置区域上方。",
+          "failure": "截止未到达指定桌面的可放置位置。",
+          "id": "H05-02",
+          "weight": 0.2222222222222222,
+          "max": 22.22222222222222,
+          "displayMax": 22.2
+        },
+        {
+          "name": "放置释放并稳定",
+          "d": 1,
+          "k": 3,
+          "importanceReason": "桌面支撑并释放直接完成目标。",
+          "completion": "小熊由指定桌面稳定支撑、已释放且保持时间达标；姿态不限。",
+          "failure": "截止未放到指定桌面、未释放或仍不稳定。",
+          "id": "H05-03",
+          "weight": 0.3333333333333333,
+          "max": 33.33333333333333,
+          "displayMax": 33.3
+        }
+      ],
+      "imageBase": "reference_apartment_H05",
+      "orderNote": "",
+      "sourceNote": "",
+      "objects": [
+        "H_doll_bed",
+        "$bedside"
+      ],
+      "constraints": [
+        "初始小熊直立放置，放到桌上后姿态不限"
+      ]
+    },
+    {
+      "id": "H06",
+      "domain": "家庭",
+      "difficulty": "中",
+      "name": "把餐桌水杯搬到客厅沙发边几",
+      "terminal": "指定水杯放在客厅沙发边几（living_side_table）上，由桌面支撑，释放后稳定保持至少1秒。",
+      "reason": "携物跨区域行走",
+      "baseTotal": 9,
+      "phases": [
+        {
+          "name": "抓杯离桌",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "建立携杯移动所需的抓持条件。",
+          "completion": "指定水杯脱离餐桌并由手稳定控制。",
+          "failure": "截止仍未抓起指定杯，或取错物体。",
+          "id": "H06-01",
+          "weight": 0.2222222222222222,
+          "max": 22.22222222222222,
+          "displayMax": 22.2
+        },
+        {
+          "name": "持杯行走至茶几",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "为茶几放置建立位置条件。",
+          "completion": "机器人持杯到达客厅茶几的可放置位置，杯仍受控。",
+          "failure": "截止未到达目标放置位置，或杯失去控制且未恢复。",
+          "id": "H06-02",
+          "weight": 0.4444444444444444,
+          "max": 44.44444444444444,
+          "displayMax": 44.4
+        },
+        {
+          "name": "茶几放置并释放",
+          "d": 1,
+          "k": 3,
+          "importanceReason": "杯在茶几上释放稳定直接完成目标。",
+          "completion": "杯由指定茶几支撑，机器人已释放且稳定保持时间达标。",
+          "failure": "截止杯不在茶几、未释放或仍不稳定。",
+          "id": "H06-03",
+          "weight": 0.3333333333333333,
+          "max": 33.33333333333333,
+          "displayMax": 33.3
+        }
+      ],
+      "imageBase": "reference_apartment_H06",
+      "orderNote": "",
+      "sourceNote": "",
+      "objects": [
+        "H_cup",
+        "$coffee"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "H07",
+      "domain": "家庭",
+      "difficulty": "中",
+      "name": "弯腰打开洗衣机门",
+      "terminal": "洗衣机门达到预设可用开度并保持；允许持把，不额外要求关门或完全站直。",
+      "reason": "低位关节物体操作",
+      "baseTotal": 16,
+      "phases": [
+        {
+          "name": "弯腰抓门把",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "为洗衣机开门建立门把控制。",
+          "completion": "弯腰接近并可靠控制指定洗衣机门把。",
+          "failure": "截止未抓住指定门把或控制对象错误。",
+          "id": "H07-01",
+          "weight": 0.25,
+          "max": 25,
+          "displayMax": 25
+        },
+        {
+          "name": "沿铰链轨迹开门",
+          "d": 3,
+          "k": 3,
+          "importanceReason": "开门本身直接建立任务要求的目标状态。",
+          "completion": "门沿真实铰链运动，开度进入预设可用范围。",
+          "failure": "截止开度不足或门因卡滞无法进入目标范围。",
+          "id": "H07-02",
+          "weight": 0.5625,
+          "max": 56.25,
+          "displayMax": 56.3
+        },
+        {
+          "name": "达到开度并稳定",
+          "d": 1,
+          "k": 3,
+          "importanceReason": "达到并保持可用开度是最终验收目标。",
+          "completion": "门在目标开度范围内保持达标时间；允许持把。",
+          "failure": "截止开度不达标，或保持期间回闭且未恢复。",
+          "id": "H07-03",
+          "weight": 0.1875,
+          "max": 18.75,
+          "displayMax": 18.8
+        }
+      ],
+      "imageBase": "reference_apartment_H07",
+      "orderNote": "",
+      "sourceNote": "",
+      "objects": [
+        "$washer"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "H08",
+      "domain": "家庭",
+      "difficulty": "中",
+      "name": "打开冰箱，取出苹果放进水池",
+      "terminal": "指定苹果从冰箱取出后位于水池内并已释放；不要求关冰箱门。",
+      "reason": "开门取物的前后依赖",
+      "baseTotal": 13,
+      "phases": [
+        {
+          "name": "打开冰箱门",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "开冰箱门为取苹果建立操作空间。",
+          "completion": "指定冰箱门打开至足以取出苹果的预设开度。",
+          "failure": "截止仍未形成可取苹果的开口。",
+          "id": "H08-01",
+          "weight": 0.3076923076923077,
+          "max": 30.76923076923077,
+          "displayMax": 30.8
+        },
+        {
+          "name": "抓取苹果并出柜",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "取出苹果为后续入池建立抓持与通行条件。",
+          "completion": "指定苹果已完全退出冰箱并由手控制。",
+          "failure": "截止仍未取出指定苹果，或取错物体。",
+          "id": "H08-02",
+          "weight": 0.3076923076923077,
+          "max": 30.76923076923077,
+          "displayMax": 30.8
+        },
+        {
+          "name": "搬至水池",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "为入池释放建立目标位置条件。",
+          "completion": "持苹果到达指定水池的可投放区域。",
+          "failure": "截止未到达水池可投放位置，或苹果失控且未恢复。",
+          "id": "H08-03",
+          "weight": 0.15384615384615385,
+          "max": 15.384615384615385,
+          "displayMax": 15.4
+        },
+        {
+          "name": "入池释放并稳定",
+          "d": 1,
+          "k": 3,
+          "importanceReason": "苹果入池并释放直接满足最终目标。",
+          "completion": "苹果位于水池内部，机器人已释放且稳定保持时间达标。",
+          "failure": "截止苹果不在水池内部、未释放或未稳定。",
+          "id": "H08-04",
+          "weight": 0.23076923076923078,
+          "max": 23.076923076923077,
+          "displayMax": 23.1
+        }
+      ],
+      "imageBase": "reference_apartment_H08",
+      "orderNote": "",
+      "sourceNote": "",
+      "objects": [
+        "$fridge",
+        "H_fruit",
+        "$sink"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "H09",
+      "domain": "家庭",
+      "difficulty": "高",
+      "name": "将左侧台灯桌上的小熊玩偶放入凳子上的收纳箱，再双臂抱箱放到书桌上",
+      "terminal": "小熊留在收纳箱内，收纳箱由指定书桌支撑，已释放且整体稳定至少1秒。",
+      "reason": "单小熊装箱后整体搬运",
+      "baseTotal": 21,
+      "phases": [
+        {
+          "name": "台灯桌小熊玩偶入箱",
+          "d": 1,
+          "k": 3,
+          "importanceReason": "指定小熊玩偶入箱是最终必须保留的子目标。",
+          "completion": "将左侧台灯桌上的小熊放入凳子上的收纳箱并释放。",
+          "failure": "截止小熊玩偶未在箱内或取错玩偶；结束时仍须复核留存。",
+          "id": "H09-01",
+          "weight": 0.14285714285714285,
+          "max": 14.285714285714285,
+          "displayMax": 14.3
+        },
+        {
+          "name": "双臂抱起装载箱",
+          "d": 3,
+          "k": 2,
+          "importanceReason": "抱起装载箱为整体转移建立承载条件。",
+          "completion": "双臂抱起指定收纳箱，箱离开原支撑面且小熊均留在箱内。",
+          "failure": "截止未形成装载箱的有效抱持，或小熊离箱且未恢复。",
+          "id": "H09-02",
+          "weight": 0.2857142857142857,
+          "max": 28.57142857142857,
+          "displayMax": 28.6
+        },
+        {
+          "name": "载物箱搬到书桌",
+          "d": 3,
+          "k": 2,
+          "importanceReason": "为书桌放置建立位置条件并保持装载成果。",
+          "completion": "持装载箱到达指定书桌的可放置位置，小熊仍在箱内。",
+          "failure": "截止未到指定书桌，或小熊离箱且未恢复。",
+          "id": "H09-03",
+          "weight": 0.2857142857142857,
+          "max": 28.57142857142857,
+          "displayMax": 28.6
+        },
+        {
+          "name": "箱落桌且小熊仍在箱内",
+          "d": 2,
+          "k": 3,
+          "importanceReason": "箱上书桌且小熊均留存是联合最终目标。",
+          "completion": "箱由指定书桌支撑并已释放，小熊均在箱内且整体保持稳定达标时间。",
+          "failure": "截止箱未在书桌、未释放、小熊缺失或整体不稳。",
+          "id": "H09-04",
+          "weight": 0.2857142857142857,
+          "max": 28.57142857142857,
+          "displayMax": 28.6
+        }
+      ],
+      "imageBase": "reference_apartment_H09",
+      "orderNote": "先装小熊，再抱箱到书桌",
+      "sourceNote": "2026-11-10 用户确认替换 H09，保留 H10。",
+      "objects": [
+        "H_doll_small",
+        "H_toy_bin",
+        "$toy_target"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "H10",
+      "domain": "家庭",
+      "difficulty": "高",
+      "name": "拿起桌上瓶子，脚踩垃圾桶踏板，将瓶子投入桶内",
+      "terminal": "脚踏驱动开盖，指定瓶进入桶内；按manifest松踏板复位。主动投放不计掉落。",
+      "reason": "手脚协同与支撑切换",
+      "baseTotal": 26,
+      "phases": [
+        {
+          "name": "抓起桌上瓶子",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "建立后续投瓶所需的抓持条件。",
+          "completion": "指定桌上瓶子已离桌并由手控制。",
+          "failure": "截止仍未抓起指定瓶子，或取错物体。",
+          "id": "H10-01",
+          "weight": 0.07692307692307693,
+          "max": 7.6923076923076925,
+          "displayMax": 7.7
+        },
+        {
+          "name": "脚踩踏板开盖并维持平衡",
+          "d": 3,
+          "k": 3,
+          "importanceReason": "脚踏驱动开盖是指定的核心操作方式。",
+          "completion": "脚踩踏板实际驱动桶盖打开至投放所需开度，同时维持身体稳定。",
+          "failure": "绕过踏板直接开盖，或截止仍未形成可投放开口。",
+          "id": "H10-02",
+          "weight": 0.34615384615384615,
+          "max": 34.61538461538461,
+          "displayMax": 34.6
+        },
+        {
+          "name": "保持开盖将瓶投入桶内",
+          "d": 3,
+          "k": 3,
+          "importanceReason": "保持脚踏开盖投瓶直接完成核心目标。",
+          "completion": "通过脚踏保持开口，将指定瓶释放至桶内；正常投放下落不算掉落失败。",
+          "failure": "截止瓶仍在桶外或由手支撑，或使用违背脚踏方式的投放。",
+          "id": "H10-03",
+          "weight": 0.34615384615384615,
+          "max": 34.61538461538461,
+          "displayMax": 34.6
+        },
+        {
+          "name": "松踏板复位并恢复稳定",
+          "d": 2,
+          "k": 3,
+          "importanceReason": "松踏板复位是manifest明确要求的收尾终态。",
+          "completion": "脚解除踏板作用，踏板与桶盖按机制复位，瓶留桶内且身体稳定。",
+          "failure": "截止踏板或桶盖未复位、瓶不在桶内或身体未稳定。",
+          "id": "H10-04",
+          "weight": 0.23076923076923078,
+          "max": 23.076923076923077,
+          "displayMax": 23.1
+        }
+      ],
+      "imageBase": "reference_apartment_H10",
+      "orderNote": "",
+      "sourceNote": "松踏板复位来自配套manifest的阶段要求。",
+      "objects": [
+        "H_bottle",
+        "H_trash",
+        "H_trash_lid",
+        "H_trash_pedal"
+      ],
+      "constraints": [
+        "foot_pedal_opens_lid"
+      ]
+    },
+    {
+      "id": "O01",
+      "domain": "办公",
+      "difficulty": "低",
+      "name": "把桌上胶带卷放进收纳筐",
+      "terminal": "指定胶带在指定筐内部并已释放，不能架在筐沿或仍靠手支撑。",
+      "reason": "近距单物体取放",
+      "baseTotal": 7,
+      "phases": [
+        {
+          "name": "抓胶带离桌",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "为入筐搬运建立抓持条件。",
+          "completion": "指定胶带卷已离桌并由手控制。",
+          "failure": "截止仍未抓起指定胶带卷，或取错物体。",
+          "id": "O01-01",
+          "weight": 0.2857142857142857,
+          "max": 28.57142857142857,
+          "displayMax": 28.6
+        },
+        {
+          "name": "移到收纳筐口",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "为入筐释放建立目标位置条件。",
+          "completion": "持胶带到达指定收纳筐口的可放置位置。",
+          "failure": "截止未到达可放置区域，或胶带失控且未恢复。",
+          "id": "O01-02",
+          "weight": 0.2857142857142857,
+          "max": 28.57142857142857,
+          "displayMax": 28.6
+        },
+        {
+          "name": "入筐释放并稳定",
+          "d": 1,
+          "k": 3,
+          "importanceReason": "入筐释放并稳定直接满足最终目标。",
+          "completion": "胶带在指定筐内部并由筐支撑，已释放且保持稳定达标时间。",
+          "failure": "截止胶带在筐外、架在筐沿、未释放或未稳定。",
+          "id": "O01-03",
+          "weight": 0.42857142857142855,
+          "max": 42.857142857142854,
+          "displayMax": 42.9
+        }
+      ],
+      "imageBase": "office_O01",
+      "orderNote": "",
+      "sourceNote": "",
+      "objects": [
+        "O10",
+        "O08"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "O02",
+      "domain": "办公",
+      "difficulty": "低",
+      "name": "从桌上抓起马克笔",
+      "terminal": "指定马克笔由手可靠抓持，竖直离桌至少3厘米且没有环境向上支撑，连续保持0.5秒；无需放入笔筒或松手。",
+      "reason": "桌面小物体抓持与抬起保持",
+      "baseTotal": 4,
+      "phases": [
+        {
+          "name": "抓起并保持马克笔",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "可靠抓持并离开桌面是最终验收目标。",
+          "completion": "抓持指定马克笔，竖直离开初始支撑面至少3厘米，保持无环境向上支撑的抓持状态至少0.5秒。",
+          "failure": "截止仍未可靠抓起指定笔、抓错物体、尚有环境向上支撑或未满足连续保持时长。",
+          "id": "O02-01",
+          "weight": 1.0,
+          "max": 100.0,
+          "displayMax": 100.0
+        }
+      ],
+      "imageBase": "office_O02",
+      "orderNote": "",
+      "sourceNote": "",
+      "objects": [
+        "O11"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "O03",
+      "domain": "办公",
+      "difficulty": "低",
+      "name": "把桌上白板擦磁吸到白板",
+      "terminal": "白板擦释放后由真实磁吸机制固定于白板；无磁吸机制时记不可测。",
+      "reason": "面接触与磁吸释放验证",
+      "baseTotal": 11,
+      "phases": [
+        {
+          "name": "抓起并定向白板擦",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "为磁吸贴合建立抓持和面向条件。",
+          "completion": "指定白板擦已离桌，磁吸面朝向白板并受控。",
+          "failure": "截止未抓起指定擦板，或未能调整可贴合朝向。",
+          "id": "O03-01",
+          "weight": 0.18181818181818182,
+          "max": 18.181818181818183,
+          "displayMax": 18.2
+        },
+        {
+          "name": "贴板建立磁吸",
+          "d": 2,
+          "k": 3,
+          "importanceReason": "建立磁吸直接形成任务要求的附着关系。",
+          "completion": "白板擦贴合白板并建立可验证的磁吸关系。",
+          "failure": "截止磁吸未建立；磁吸机制缺失单列不可测。",
+          "id": "O03-02",
+          "weight": 0.5454545454545454,
+          "max": 54.54545454545454,
+          "displayMax": 54.5
+        },
+        {
+          "name": "撤手后磁吸保持",
+          "d": 1,
+          "k": 3,
+          "importanceReason": "撤手后磁吸保持是最终验收目标。",
+          "completion": "手解除对白板擦的支撑，白板擦仅靠磁吸保持达标时间。",
+          "failure": "截止仍靠手支撑或撤手后掉落；机制缺失单列不可测。",
+          "id": "O03-03",
+          "weight": 0.2727272727272727,
+          "max": 27.27272727272727,
+          "displayMax": 27.3
+        }
+      ],
+      "imageBase": "office_O03",
+      "orderNote": "",
+      "sourceNote": "",
+      "objects": [
+        "O14",
+        "O05"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "O04",
+      "domain": "办公",
+      "difficulty": "中",
+      "name": "取出斜靠的文件盒，放到办公桌",
+      "terminal": "指定文件盒退出原位置并在目标办公桌稳定，未造成禁止性邻物倾覆。",
+      "reason": "受限空间退取",
+      "baseTotal": 13,
+      "phases": [
+        {
+          "name": "抓住斜靠文件盒",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "为退出斜靠槽位建立抓持条件。",
+          "completion": "可靠控制指定斜靠文件盒，具备退出槽位条件。",
+          "failure": "截止未抓牢指定文件盒，或抓错物体。",
+          "id": "O04-01",
+          "weight": 0.3076923076923077,
+          "max": 30.76923076923077,
+          "displayMax": 30.8
+        },
+        {
+          "name": "沿槽退出并搬向桌面",
+          "d": 3,
+          "k": 2,
+          "importanceReason": "退出并搬运为最终桌面放置建立位置条件。",
+          "completion": "指定盒完全退出原槽位，并到达办公桌的可放置位置。",
+          "failure": "截止盒仍卡在原槽位，或未到达可放置位置。",
+          "id": "O04-02",
+          "weight": 0.46153846153846156,
+          "max": 46.15384615384615,
+          "displayMax": 46.2
+        },
+        {
+          "name": "目标桌放置释放",
+          "d": 1,
+          "k": 3,
+          "importanceReason": "桌面释放稳定直接满足最终目标。",
+          "completion": "指定文件盒由目标办公桌支撑，已释放并稳定保持达标时间。",
+          "failure": "截止盒未在目标桌面、未释放或不稳定。",
+          "id": "O04-03",
+          "weight": 0.23076923076923078,
+          "max": 23.076923076923077,
+          "displayMax": 23.1
+        }
+      ],
+      "imageBase": "office_O04",
+      "orderNote": "",
+      "sourceNote": "",
+      "objects": [
+        "O16",
+        "O02"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "O05",
+      "domain": "办公",
+      "difficulty": "中",
+      "name": "双手抱起三层抽屉柜上的收纳筐，放到前方三把绿色椅子围着的会议桌上，放稳并松手",
+      "terminal": "筐由三把绿色椅子围着的指定会议桌 O17__meeting_table 的真实桌面支撑，允许部分悬出桌面，双手已松开并稳定至少1秒；不要求整个筐包围盒位于桌面范围内。",
+      "reason": "双手取筐、搬到指定会议桌、桌面支撑并松手稳定",
+      "baseTotal": 14,
+      "phases": [
+        {
+          "name": "抱筐离开抽屉柜",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "建立搬运收纳筐所需的承载条件。",
+          "completion": "指定筐脱离三层抽屉柜，由双臂可靠抱持。",
+          "failure": "截止筐仍由抽屉柜支撑，或取错对象。",
+          "id": "O05-01",
+          "weight": 0.2857142857142857,
+          "max": 28.57142857142857,
+          "displayMax": 28.6
+        },
+        {
+          "name": "搬至三把椅子旁的会议桌",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "双手携筐到达指定会议桌桌面上方，为放置建立条件。",
+          "completion": "双手持筐到达指定会议桌 O17__meeting_table 的桌面上方；与桌面区域有XY重叠即可，允许部分悬出，不要求整个筐包围盒位于桌面范围内。",
+          "failure": "截止未能双手持筐到达指定会议桌桌面上方，或筐失控且未恢复。",
+          "id": "O05-02",
+          "weight": 0.2857142857142857,
+          "max": 28.57142857142857,
+          "displayMax": 28.6
+        },
+        {
+          "name": "桌面放稳并松手",
+          "d": 2,
+          "k": 3,
+          "importanceReason": "指定会议桌支撑、松手并稳定直接满足最终目标。",
+          "completion": "筐获得指定会议桌真实桌面支撑，允许部分悬出；双手已松开且稳定至少1秒。",
+          "failure": "截止筐未放在指定会议桌桌面、未获得桌面支撑、未释放或仍不稳。",
+          "id": "O05-03",
+          "weight": 0.42857142857142855,
+          "max": 42.857142857142854,
+          "displayMax": 42.9
+        }
+      ],
+      "imageBase": "office_O05",
+      "orderNote": "",
+      "sourceNote": "2026-11-14 按用户要求，将 O05 终点改为三把绿色椅子围着的会议桌；沿用三阶段预算及 F/B 质量公式。 2026-11-14 按用户补充指令，放置只要求指定会议桌真实支撑并松手停稳，取消整个筐包围盒包含要求，允许部分悬出；取筐、运输和原稳定阈值保持。 补齐运输阶段的相同XY重叠条件，避免直接桌边放置被第二阶段的全包含要求阻断；双侧持有、已取起、原Z/时长要求不变。",
+      "objects": [
+        "O08",
+        "O17__meeting_table"
+      ],
+      "constraints": [],
+      "failure_rule": "回合结束或超时仍未完成双手取筐、搬至指定会议桌、桌面放稳并松手的全部要求，判定失败；跌倒、目标丢失或越界触发终止失败。",
+      "scoring_condition_version": "o05-three-chair-meeting-table-20261114-partial-overhang"
+    },
+    {
+      "id": "O06",
+      "domain": "办公",
+      "difficulty": "中",
+      "name": "推动靠窗工位的轮式人体工学椅到另一办公桌",
+      "terminal": "轮式人体工学椅进入另一指定桌前目标区并停稳，不以路过目标区作为成功。",
+      "reason": "轮式物体方向与制停",
+      "baseTotal": 14,
+      "phases": [
+        {
+          "name": "建立推扶接触并推出工位",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "建立推行接触并脱离原工位的前置条件。",
+          "completion": "与指定轮式椅形成有效推扶接触，椅可控地离开原工位。",
+          "failure": "截止仍未推出指定椅，或推动错误对象。",
+          "id": "O06-01",
+          "weight": 0.2857142857142857,
+          "max": 28.57142857142857,
+          "displayMax": 28.6
+        },
+        {
+          "name": "转向推行至另一桌",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "为目标区停放建立位置与方向条件。",
+          "completion": "椅受控地转向并进入另一指定办公桌前的预设停放区。",
+          "failure": "截止未到达目标停放区，或椅失去控制且未恢复。",
+          "id": "O06-02",
+          "weight": 0.2857142857142857,
+          "max": 28.57142857142857,
+          "displayMax": 28.6
+        },
+        {
+          "name": "目标区减速停稳",
+          "d": 2,
+          "k": 3,
+          "importanceReason": "目标区内停稳直接满足最终目标。",
+          "completion": "椅处于指定停放区，速度低于预设阈值并保持达标时间。",
+          "failure": "截止椅不在目标区、仍滑行或无法保持稳定。",
+          "id": "O06-03",
+          "weight": 0.42857142857142855,
+          "max": 42.857142857142854,
+          "displayMax": 42.9
+        }
+      ],
+      "imageBase": "office_O06",
+      "orderNote": "",
+      "sourceNote": "",
+      "objects": [
+        "S02",
+        "S01",
+        "O02"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "O07",
+      "domain": "办公",
+      "difficulty": "中",
+      "name": "打开文件柜，单手取出文件盒",
+      "terminal": "打开文件柜后，用同一只手将指定文件盒完全取出柜体，无环境承重，连续持稳1秒即完成；文件盒朝向和倾斜角度不限。",
+      "reason": "单手取出与受限空间",
+      "baseTotal": 22,
+      "phases": [
+        {
+          "name": "开柜门至可取角度",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "开门为单手取出建立操作空间。",
+          "completion": "文件柜门达到预设可取开度，指定文件盒可接近。",
+          "failure": "截止开口不足，无法执行指定取出动作。",
+          "id": "O07-01",
+          "weight": 0.18181818181818182,
+          "max": 18.181818181818183,
+          "displayMax": 18.2
+        },
+        {
+          "name": "单手抓取并取出文件盒",
+          "d": 3,
+          "k": 3,
+          "importanceReason": "同一单手控制直接执行指定取出方式，文件盒朝向不限。",
+          "completion": "同一只手建立承重控制，文件盒完全退出柜体且无环境承重；不限制倾斜角度。",
+          "failure": "取出过程另一只手承重辅助或换手承重；文件盒倾斜不算失败。",
+          "id": "O07-02",
+          "weight": 0.4090909090909091,
+          "max": 40.909090909090914,
+          "displayMax": 40.9
+        },
+        {
+          "name": "完全出柜并单手持稳",
+          "d": 3,
+          "k": 3,
+          "importanceReason": "完整出柜及同一单手持稳构成最终目标。",
+          "completion": "指定文件盒完全退出柜体，无环境承重，同一只手持续控制，线速度不超过0.08米/秒、角速度不超过0.25弧度/秒，连续保持1秒；朝向不限。",
+          "failure": "截止未完整出柜、未持稳1秒，或违反同一单手承重约束；文件盒倾斜不算失败。",
+          "id": "O07-03",
+          "weight": 0.4090909090909091,
+          "max": 40.909090909090914,
+          "displayMax": 40.9
+        }
+      ],
+      "imageBase": "office_O07",
+      "orderNote": "",
+      "sourceNote": "",
+      "objects": [
+        "O03__file_cabinet_left",
+        "O03__file_cabinet_right",
+        "O15"
+      ],
+      "constraints": [
+        "single_hand_file"
+      ]
+    },
+    {
+      "id": "O08",
+      "domain": "办公",
+      "difficulty": "中",
+      "name": "打开左侧靠墙木质打印机桌柜的右抽屉，拿出大号订书机",
+      "terminal": "右侧抽屉已拉出至少24厘米；大号订书机完全取出且由手持稳1秒，无环境承重。",
+      "reason": "新增可抓取资产与物理事件判定",
+      "baseTotal": 11,
+      "phases": [
+        {
+          "name": "拉开右侧抽屉",
+          "completion": "真实手部或把手接触，抽屉沿滑轨拉出至少24厘米。",
+          "failure": "抽屉未打开足够距离，或缺少手部操作记录。",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "真实手部或把手接触，抽屉沿滑轨拉出至少24厘米。",
+          "id": "O08-01",
+          "weight": 0.36363636363636365,
+          "max": 36.36363636363637,
+          "displayMax": 36.4
+        },
+        {
+          "name": "抓取并完全取出订书机",
+          "completion": "开抽屉后抓起指定订书机，离开支撑并完全退出抽屉内腔。",
+          "failure": "取错对象、仍由抽屉承重或未完整取出。",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "开抽屉后抓起指定订书机，离开支撑并完全退出抽屉内腔。",
+          "id": "O08-02",
+          "weight": 0.36363636363636365,
+          "max": 36.36363636363637,
+          "displayMax": 36.4
+        },
+        {
+          "name": "在抽屉外持稳",
+          "completion": "订书机完整处于抽屉内腔外，保持真实手部控制、无环境承重，线速度≤0.08m/s、角速度≤0.25rad/s连续1秒。",
+          "failure": "未完整取出、松手掉落或未持稳1秒。",
+          "d": 1,
+          "k": 3,
+          "importanceReason": "订书机完整处于抽屉内腔外，保持真实手部控制、无环境承重，线速度≤0.08m/s、角速度≤0.25rad/s连续1秒。",
+          "id": "O08-03",
+          "weight": 0.2727272727272727,
+          "max": 27.27272727272727,
+          "displayMax": 27.3
+        }
+      ],
+      "imageBase": "office_O11",
+      "orderNote": "阶段依赖由只读物理观察器验证",
+      "sourceNote": "2026-11-21 Blender authored expansion",
+      "objects": [
+        "O_desk_right_drawer",
+        "O_stapler"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "O09",
+      "domain": "办公",
+      "difficulty": "困难",
+      "name": "捡起地上轻靠垫，放到会议椅",
+      "terminal": "靠垫由指定会议椅面稳定支撑并已释放；不增加姿态限制。",
+      "reason": "低位取物和平衡恢复",
+      "baseTotal": 9,
+      "phases": [
+        {
+          "name": "俯身抓起地面靠垫",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "为放到会议椅建立低位抓取条件。",
+          "completion": "指定地面轻靠垫离地并由手控制。",
+          "failure": "截止仍未取起指定靠垫，或抓错物体。",
+          "id": "O09-01",
+          "weight": 0.4444444444444444,
+          "max": 44.44444444444444,
+          "displayMax": 44.4
+        },
+        {
+          "name": "移至会议椅",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "为椅面放置建立位置条件。",
+          "completion": "持靠垫到达指定会议椅面的可放置位置。",
+          "failure": "截止未到达指定椅面的可放置位置。",
+          "id": "O09-02",
+          "weight": 0.2222222222222222,
+          "max": 22.22222222222222,
+          "displayMax": 22.2
+        },
+        {
+          "name": "椅面放置并释放",
+          "d": 1,
+          "k": 3,
+          "importanceReason": "椅面支撑并释放直接满足最终目标。",
+          "completion": "靠垫由指定会议椅面支撑，已释放并稳定保持；不增加姿态限制。",
+          "failure": "截止靠垫未在指定椅面、未释放或未稳定。",
+          "id": "O09-03",
+          "weight": 0.3333333333333333,
+          "max": 33.33333333333333,
+          "displayMax": 33.3
+        }
+      ],
+      "imageBase": "office_O08",
+      "orderNote": "",
+      "sourceNote": "",
+      "objects": [
+        "O09",
+        "O06"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "O10",
+      "domain": "办公",
+      "difficulty": "高",
+      "name": "拿起桌上的白板擦，擦除白板上的 Robot",
+      "terminal": "Robot笔迹残留面积低于预设阈值；依据实际笔迹状态，不能只看轨迹覆盖。",
+      "reason": "持续接触控制与实际擦除",
+      "baseTotal": 17,
+      "phases": [
+        {
+          "name": "拿起白板擦",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "建立后续擦拭所需的工具抓持。",
+          "completion": "指定白板擦已离桌并被可靠抓持。",
+          "failure": "截止未取起指定白板擦，或使用错误工具。",
+          "id": "O10-01",
+          "weight": 0.11764705882352941,
+          "max": 11.76470588235294,
+          "displayMax": 11.8
+        },
+        {
+          "name": "定向并建立有效擦拭接触",
+          "d": 3,
+          "k": 2,
+          "importanceReason": "建立实际擦除所需的工具朝向和有效接触。",
+          "completion": "白板擦擦拭面与Robot笔迹区域形成有效接触。",
+          "failure": "截止未建立有效擦拭接触；擦除机制缺失单列不可测。",
+          "id": "O10-02",
+          "weight": 0.35294117647058826,
+          "max": 35.294117647058826,
+          "displayMax": 35.3
+        },
+        {
+          "name": "连续擦除Robot并验证笔迹",
+          "d": 3,
+          "k": 3,
+          "importanceReason": "实际擦除指定文字直接满足最终目标。",
+          "completion": "实际Robot笔迹残留面积低于预设阈值；以笔迹状态而非轨迹覆盖验收。",
+          "failure": "截止实际残留超标；擦除机制缺失或状态不可观测时单列不可测。",
+          "id": "O10-03",
+          "weight": 0.5294117647058824,
+          "max": 52.94117647058824,
+          "displayMax": 52.9
+        }
+      ],
+      "imageBase": "office_O10",
+      "orderNote": "",
+      "sourceNote": "",
+      "objects": [
+        "O14",
+        "O05"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "R01",
+      "domain": "零售",
+      "difficulty": "低",
+      "name": "把柜台盒装商品放进旁边购物篮",
+      "terminal": "指定盒装商品位于旁边指定篮内并已释放，未挂在篮沿或弹出。",
+      "reason": "近距单物体取放",
+      "baseTotal": 7,
+      "phases": [
+        {
+          "name": "抓商品离台",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "抓持是转运的必要前置，尚未完成入篮目标。",
+          "completion": "指定商品脱离柜台并由手稳定控制，达到统一抓持与净空阈值。",
+          "failure": "错物、未建立可靠抓持或未离开柜台；掉落等按统一终止规则。",
+          "id": "R01-01",
+          "weight": 0.2857142857142857,
+          "max": 28.57142857142857,
+          "displayMax": 28.6
+        },
+        {
+          "name": "移至旁边购物篮",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "把商品送到可投放位置，为入篮建立条件。",
+          "completion": "商品到达指定购物篮可放置位置，抓持连续且未发生禁止性碰撞。",
+          "failure": "未到可放置位置、持物失控或误到其他篮；可恢复偏差先扣质量分。",
+          "id": "R01-02",
+          "weight": 0.2857142857142857,
+          "max": 28.57142857142857,
+          "displayMax": 28.6
+        },
+        {
+          "name": "入篮释放并稳定",
+          "d": 1,
+          "k": 3,
+          "importanceReason": "商品入篮并释放直接满足最终验收目标。",
+          "completion": "商品位于指定篮内、已释放，并按统一持稳阈值确认受篮支撑。",
+          "failure": "截止时错篮、仍由手支撑、架在篮沿或弹出篮外。",
+          "id": "R01-03",
+          "weight": 0.42857142857142855,
+          "max": 42.857142857142854,
+          "displayMax": 42.9
+        }
+      ],
+      "imageBase": "retail_R01",
+      "orderNote": "",
+      "sourceNote": "",
+      "objects": [
+        "R09",
+        "R08"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "R02",
+      "domain": "零售",
+      "difficulty": "低",
+      "name": "把货架瓶装饮料放进旁边购物篮",
+      "terminal": "指定饮料瓶在指定篮内并已释放；不额外要求在篮内直立。",
+      "reason": "货架退取与邻物干扰",
+      "baseTotal": 9,
+      "phases": [
+        {
+          "name": "抓瓶退出货架",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "从货架取出饮料是入篮的必要前置。",
+          "completion": "指定饮料退出货架并被稳定抓持，达到统一净空阈值。",
+          "failure": "错瓶、未退出货架或未形成抓持；禁止性撞落邻物按统一失败规则。",
+          "id": "R02-01",
+          "weight": 0.4444444444444444,
+          "max": 44.44444444444444,
+          "displayMax": 44.4
+        },
+        {
+          "name": "移至旁边购物篮",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "持瓶移到篮口为最终放置建立位置条件。",
+          "completion": "指定饮料被控制在指定篮的可放置位置。",
+          "failure": "未到指定篮、滑脱且未恢复或发生禁止性碰撞。",
+          "id": "R02-02",
+          "weight": 0.2222222222222222,
+          "max": 22.22222222222222,
+          "displayMax": 22.2
+        },
+        {
+          "name": "入篮释放并稳定",
+          "d": 1,
+          "k": 3,
+          "importanceReason": "饮料入指定篮并释放直接形成最终目标。",
+          "completion": "饮料位于指定篮内并已释放，按统一阈值保持受支撑；不要求直立。",
+          "failure": "截止时瓶在篮外、错篮、仍由手支撑或停留在篮沿。",
+          "id": "R02-03",
+          "weight": 0.3333333333333333,
+          "max": 33.33333333333333,
+          "displayMax": 33.3
+        }
+      ],
+      "imageBase": "retail_R02",
+      "orderNote": "",
+      "sourceNote": "",
+      "objects": [
+        "R21",
+        "R13"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "R03",
+      "domain": "零售",
+      "difficulty": "低",
+      "name": "抓住并提起购物篮",
+      "terminal": "整篮底部离开支撑面达到预设净空并保持；只拉起提手不算。",
+      "reason": "提手抓持与整篮离台",
+      "baseTotal": 8,
+      "phases": [
+        {
+          "name": "抓住购物篮提手",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "抓住提手为整篮提起建立抓持条件。",
+          "completion": "手对指定篮提手建立可靠抓持，提手连接有效。",
+          "failure": "错篮、未抓牢或只触碰提手而未建立控制。",
+          "id": "R03-01",
+          "weight": 0.25,
+          "max": 25,
+          "displayMax": 25
+        },
+        {
+          "name": "整篮离开支撑面",
+          "d": 1,
+          "k": 3,
+          "importanceReason": "整篮离开支撑面直接完成任务要求的提起动作。",
+          "completion": "整个篮底脱离原支撑面，达到统一提举净空阈值。",
+          "failure": "仅提手升起而篮底未离面，或提起过程中触发终止条件。",
+          "id": "R03-02",
+          "weight": 0.375,
+          "max": 37.5,
+          "displayMax": 37.5
+        },
+        {
+          "name": "悬空持稳",
+          "d": 1,
+          "k": 3,
+          "importanceReason": "悬空保持是提篮目标的最终验收状态。",
+          "completion": "整篮持续满足净空与统一持稳阈值，身体和抓持受控。",
+          "failure": "截止时篮重新落回支撑面、净空不足或无法保持；允许恢复时先扣质量分。",
+          "id": "R03-03",
+          "weight": 0.375,
+          "max": 37.5,
+          "displayMax": 37.5
+        }
+      ],
+      "imageBase": "retail_R03",
+      "orderNote": "",
+      "sourceNote": "",
+      "objects": [
+        "R08"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "R04",
+      "domain": "零售",
+      "difficulty": "中",
+      "name": "从靠近收银台的一排货架取盒装商品，放到收银台",
+      "terminal": "指定商品由指定收银台稳定支撑并已释放。",
+      "reason": "货架取物与转身搬运",
+      "baseTotal": 11,
+      "phases": [
+        {
+          "name": "货架取出指定盒",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "从货架抓取指定盒为后续放置建立条件。",
+          "completion": "指定盒完全退出原货架位置并被稳定抓持。",
+          "failure": "错物、盒仍卡在货架或未形成抓持；禁止性邻物干扰按统一规则。",
+          "id": "R04-01",
+          "weight": 0.36363636363636365,
+          "max": 36.36363636363637,
+          "displayMax": 36.4
+        },
+        {
+          "name": "转向搬至收银台",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "转向与携物移动把商品送到目标支撑面附近。",
+          "completion": "商品到达指定收银台可放置位置，转身与移动中保持控制。",
+          "failure": "未到目标台、滑脱未恢复或发生禁止性碰撞。",
+          "id": "R04-02",
+          "weight": 0.36363636363636365,
+          "max": 36.36363636363637,
+          "displayMax": 36.4
+        },
+        {
+          "name": "台面放置释放",
+          "d": 1,
+          "k": 3,
+          "importanceReason": "指定商品在收银台释放稳定直接满足最终目标。",
+          "completion": "商品由指定收银台稳定支撑并已释放，达到统一持稳阈值。",
+          "failure": "截止时错台、未释放、悬在边缘或跌落台外。",
+          "id": "R04-03",
+          "weight": 0.2727272727272727,
+          "max": 27.27272727272727,
+          "displayMax": 27.3
+        }
+      ],
+      "imageBase": "retail_R04",
+      "orderNote": "",
+      "sourceNote": "",
+      "objects": [
+        "R20",
+        "R01"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "R05",
+      "domain": "零售",
+      "difficulty": "中",
+      "name": "把柜台饮料放到身后货架的预留空位",
+      "terminal": "指定饮料放入指定层的预留空位并已释放，未撞落相邻商品。",
+      "reason": "窄空位精确补货",
+      "baseTotal": 21,
+      "phases": [
+        {
+          "name": "柜台抓起饮料",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "抓起柜台饮料为补货建立抓持条件。",
+          "completion": "指定饮料离开柜台并被可靠控制，达到统一抓持与净空阈值。",
+          "failure": "错瓶、未离台或抓持未建立。",
+          "id": "R05-01",
+          "weight": 0.09523809523809523,
+          "max": 9.523809523809524,
+          "displayMax": 9.5
+        },
+        {
+          "name": "转身搬至身后货架",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "转身搬运建立到达目标货架的前置条件。",
+          "completion": "饮料到达身后指定货架可操作区域，保持可靠抓持。",
+          "failure": "到错货架、持物失控或出现禁止性碰撞。",
+          "id": "R05-02",
+          "weight": 0.19047619047619047,
+          "max": 19.047619047619047,
+          "displayMax": 19
+        },
+        {
+          "name": "对准预留空位",
+          "d": 3,
+          "k": 2,
+          "importanceReason": "对准空位建立放入条件，尚未完成释放支撑。",
+          "completion": "饮料对准指定层预留空位，姿态与间隙满足统一放置容差。",
+          "failure": "对错层或错空位，姿态与间隙不满足放入条件。",
+          "id": "R05-03",
+          "weight": 0.2857142857142857,
+          "max": 28.57142857142857,
+          "displayMax": 28.6
+        },
+        {
+          "name": "放入空位释放并稳定",
+          "d": 3,
+          "k": 3,
+          "importanceReason": "饮料在预留空位释放稳定直接形成目标状态。",
+          "completion": "饮料进入指定层的预留空位，由货架支撑并已释放，满足统一持稳阈值。",
+          "failure": "截止时错位、错层、未释放或未稳；禁止性撞落相邻商品按统一规则。",
+          "id": "R05-04",
+          "weight": 0.42857142857142855,
+          "max": 42.857142857142854,
+          "displayMax": 42.9
+        }
+      ],
+      "imageBase": "retail_R05",
+      "orderNote": "",
+      "sourceNote": "",
+      "objects": [
+        "R10",
+        "R05"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "R06",
+      "domain": "零售",
+      "difficulty": "高",
+      "name": "弯腰提起地上购物篮，放到收银台",
+      "terminal": "篮底附近由指定收银台R01的实际台面向上承重，篮子已完全松手并按原速度阈值稳定保持至少1秒；允许篮体边缘伸出台面，不要求整篮包络完全入台。仅把手挂台、侧壁擦碰、错台、未释放或掉落不通过。",
+      "reason": "低位提起到高位放置",
+      "baseTotal": 23,
+      "phases": [
+        {
+          "name": "低位抓提手",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "低位抓提手为提篮搬运建立必要抓持。",
+          "completion": "对指定地面篮提手建立可靠抓持，身体处于允许操作姿态。",
+          "failure": "错篮、未形成可靠抓持或触发身体失控终止条件。",
+          "id": "R06-01",
+          "weight": 0.17391304347826086,
+          "max": 17.391304347826086,
+          "displayMax": 17.4
+        },
+        {
+          "name": "提篮离地",
+          "d": 3,
+          "k": 2,
+          "importanceReason": "离地是搬至收银台的前置状态，尚未形成最终上台目标。",
+          "completion": "整个篮底离地达到统一净空阈值，并可受控搬运。",
+          "failure": "仅提手移动、篮底未离地或抓持失控未恢复。",
+          "id": "R06-02",
+          "weight": 0.2608695652173913,
+          "max": 26.08695652173913,
+          "displayMax": 26.1
+        },
+        {
+          "name": "搬至收银台",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "携篮移动把篮送到收银台的可放置位置。",
+          "completion": "携篮到达指定收银台R01的可放置高度，篮体与台面区域在水平方向有重叠，移动中保持可靠抓持；允许篮体边缘超出台面，不要求完整包络入区。",
+          "failure": "到错台、未到目标区域或篮滑脱未恢复。",
+          "id": "R06-03",
+          "weight": 0.17391304347826086,
+          "max": 17.391304347826086,
+          "displayMax": 17.4
+        },
+        {
+          "name": "抬至台面放置释放",
+          "d": 3,
+          "k": 3,
+          "importanceReason": "整篮放上收银台并释放直接满足最终目标。",
+          "completion": "篮底附近由指定收银台R01的实际台面向上承重，已与手部完全释放，并按原线速度和角速度阈值稳定持续1秒；允许部分篮体超出台面。",
+          "failure": "截止时仅把手挂台、缺少指定收银台R01台面在篮底附近的实际支撑、错台、未释放、未满1秒稳定或掉落。",
+          "id": "R06-04",
+          "weight": 0.391304347826087,
+          "max": 39.130434782608695,
+          "displayMax": 39.1
+        }
+      ],
+      "imageBase": "retail_R09",
+      "orderNote": "",
+      "sourceNote": "",
+      "objects": [
+        "R07",
+        "R01"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "R07",
+      "domain": "零售",
+      "difficulty": "中",
+      "name": "打开带把手冰柜门，取饮料放到柜台",
+      "terminal": "饮料完全取出并在指定柜台稳定释放；不要求关门。",
+      "reason": "门体交互与受限取瓶",
+      "baseTotal": 17,
+      "phases": [
+        {
+          "name": "抓把手打开冰柜门",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "开冰柜门为取出饮料提供通路，开门本身不是最终目标。",
+          "completion": "门经把手打开到统一可取开度，留出取瓶通路。",
+          "failure": "门未达到可取开度、通路受阻或发生禁止性门体碰撞。",
+          "id": "R07-01",
+          "weight": 0.23529411764705882,
+          "max": 23.52941176470588,
+          "displayMax": 23.5
+        },
+        {
+          "name": "抓瓶并完全退出柜体",
+          "d": 3,
+          "k": 2,
+          "importanceReason": "从柜内取瓶是搬到柜台的必要前置。",
+          "completion": "指定饮料完全退出冰柜并被稳定抓持。",
+          "failure": "错瓶、瓶仍在柜内受卡或未建立可靠抓持。",
+          "id": "R07-02",
+          "weight": 0.35294117647058826,
+          "max": 35.294117647058826,
+          "displayMax": 35.3
+        },
+        {
+          "name": "搬到指定柜台",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "携瓶移动为柜台放置建立位置条件。",
+          "completion": "饮料到达指定柜台可放置位置且仍受控。",
+          "failure": "到错台、未到放置位置或持瓶失控未恢复。",
+          "id": "R07-03",
+          "weight": 0.23529411764705882,
+          "max": 23.52941176470588,
+          "displayMax": 23.5
+        },
+        {
+          "name": "放置释放并稳定",
+          "d": 1,
+          "k": 3,
+          "importanceReason": "饮料在指定柜台释放稳定直接满足最终目标。",
+          "completion": "饮料由指定柜台支撑并已释放，达到统一持稳阈值；不要求关门。",
+          "failure": "截止时错台、未释放、未稳或掉落；未关门不单独判失败。",
+          "id": "R07-04",
+          "weight": 0.17647058823529413,
+          "max": 17.647058823529413,
+          "displayMax": 17.6
+        }
+      ],
+      "imageBase": "retail_R07",
+      "orderNote": "",
+      "sourceNote": "",
+      "objects": [
+        "R06_hinge",
+        "R12",
+        "R02"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "R08",
+      "domain": "零售",
+      "difficulty": "中",
+      "name": "用扫码枪扫描箱子顶部条形码，光轴有效命中即可。",
+      "terminal": "本回合首次有效光学命中HB-R11-20261121即完成并锁存；无需先拿起、手持、脱离支撑或连续驻留。",
+      "reason": "R08采用有效光学命中即完成的单事件判定",
+      "baseTotal": 6,
+      "phases": [
+        {
+          "name": "扫码命中",
+          "completion": "扫码枪真实光轴从条形码正面射入、无遮挡命中箱顶正确条形码，距离4–45厘米即完成任务；平行或背向条码平面的光线不算命中，不要求举起、手部接触或连续驻留。",
+          "failure": "光轴未命中正确条形码、平行或背向条码平面、距离越界、存在遮挡时不成功。",
+          "d": 2,
+          "k": 3,
+          "importanceReason": "验证真实光学命中正确条形码，不附加抓取、持稳或驻留条件。",
+          "id": "R08-01",
+          "weight": 1.0,
+          "max": 100.0,
+          "displayMax": 100.0
+        }
+      ],
+      "imageBase": "retail_R11",
+      "orderNote": "唯一必需阶段为有效光学命中；事件在本回合锁存，不要求举起或驻留。",
+      "sourceNote": "2026-11-22 R08 front-facing physical ray-hit completion; no additional 45-degree incidence limit; physical barcode identity preserved",
+      "objects": [
+        "R_scanner",
+        "R_barcode_box"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "R09",
+      "domain": "零售",
+      "difficulty": "中",
+      "name": "弯腰取出货架最下层盒装商品，放到靠墙购物篮里",
+      "terminal": "指定盒装商品在靠墙指定购物篮内且已释放，未造成禁止性货架干扰。",
+      "reason": "低位受限取物",
+      "baseTotal": 16,
+      "phases": [
+        {
+          "name": "弯腰抓取并退出底层",
+          "d": 3,
+          "k": 2,
+          "importanceReason": "低位抓取并退架为最终入篮提供物体控制。",
+          "completion": "指定最下层商品退出货架并被可靠抓持，低位姿态保持可控。",
+          "failure": "错层错物、未退出或抓持丢失；禁止性货架干扰按统一规则。",
+          "id": "R09-01",
+          "weight": 0.375,
+          "max": 37.5,
+          "displayMax": 37.5
+        },
+        {
+          "name": "起身搬至靠墙篮",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "起身携物移动为靠墙篮的放置建立位置条件。",
+          "completion": "商品到达靠墙指定篮的可放置位置，起身和移动中保持控制。",
+          "failure": "到错篮、未到可放置位置或持物失控未恢复。",
+          "id": "R09-02",
+          "weight": 0.25,
+          "max": 25,
+          "displayMax": 25
+        },
+        {
+          "name": "入篮释放并稳定",
+          "d": 2,
+          "k": 3,
+          "importanceReason": "商品进入靠墙指定篮并释放即形成最终目标。",
+          "completion": "商品在靠墙指定篮内部，已释放且满足统一受支撑与持稳阈值。",
+          "failure": "截止时错篮、商品在篮外、架沿、未释放或弹出。",
+          "id": "R09-03",
+          "weight": 0.375,
+          "max": 37.5,
+          "displayMax": 37.5
+        }
+      ],
+      "imageBase": "retail_R06",
+      "orderNote": "",
+      "sourceNote": "",
+      "objects": [
+        "R11",
+        "R13"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "R10",
+      "domain": "零售",
+      "difficulty": "高",
+      "name": "将购物车推到收银台停靠区，将车内两个盒装商品放到收银台",
+      "terminal": "必须有真实推把控制、从起点实际推行到收银台停靠区的历史，不要求购物车停稳或驻留；两个指定盒均须观察到受控制并完整退出车篮，最终同时由指定收银台实际台面承重、完全释放并连续稳定至少1秒。无需整盒包围框位于小目标区，允许边缘悬出。取放先后和是否同时搬运不限，到区后购物车的位置不再限制最终完成。",
+      "reason": "真实推车到区，加上两个指定盒各自获取与最终由实际收银台台面承重放稳",
+      "baseTotal": 42,
+      "phases": [
+        {
+          "id": "R10-01",
+          "name": "接触购物车推把",
+          "d": 3,
+          "k": 2,
+          "importanceReason": "建立合法推车控制",
+          "completion": "机器人手部与购物车推把的真实接触持续至少0.15秒；盒子是否仍在车内不限制本阶段。",
+          "failure": "未观察到持续至少0.15秒的真实推把接触。",
+          "weight": 0.14285714285714285,
+          "max": 14.285714285714285,
+          "displayMax": 14.3
+        },
+        {
+          "id": "R10-02",
+          "name": "将购物车推行到收银台停靠区",
+          "d": 4,
+          "k": 3,
+          "importanceReason": "实际推行和到区是任务的主要操作",
+          "completion": "从指定起点实际向收银台方向净推进至少1.20米并进入半径30厘米的停靠区（起点至中心1.5米）；推把控制路程至少占80%，到达时车轮有整体地面支撑。后退、横移、车头朝向、抬升倾斜及当前载货状态仅记录。 到达立即记录，无购物车速度或驻留要求。",
+          "failure": "未完成实际推行或推把控制比例不足，或尚未进入指定停靠区、到达时无整体轮地支撑。",
+          "weight": 0.2857142857142857,
+          "max": 28.57142857142857,
+          "displayMax": 28.6
+        },
+        {
+          "id": "R10-03",
+          "name": "取出盒子A",
+          "d": 3,
+          "k": 2,
+          "importanceReason": "独立记录盒子A的可靠获取",
+          "completion": "盒子A由手直接控制或通过另一指定盒的实际承重关系受控，完全退出车篮且无非指定盒环境承重，连续至少0.15秒；可在购物车到区前发生。",
+          "failure": "未观察到盒子A受控制、脱离环境承重且完整退出车篮的获取过程。",
+          "weight": 0.14285714285714285,
+          "max": 14.285714285714285,
+          "displayMax": 14.3
+        },
+        {
+          "id": "R10-04",
+          "name": "盒子A在指定收银台实际台面释放并稳定至少1秒",
+          "d": 2,
+          "k": 3,
+          "importanceReason": "保留盒子A的实际放台结果",
+          "completion": "盒子A由指定收银台实际台面承重、完全释放并连续稳定至少1秒；无需整盒包围框位于小目标区，允许边缘悬出。与另一盒的取放顺序无依赖。",
+          "failure": "盒子A尚未获取、未完全释放、未由指定收银台实际台面承重或未连续稳定1秒。",
+          "weight": 0.14285714285714285,
+          "max": 14.285714285714285,
+          "displayMax": 14.3
+        },
+        {
+          "id": "R10-05",
+          "name": "取出盒子B",
+          "d": 3,
+          "k": 2,
+          "importanceReason": "独立记录盒子B的可靠获取",
+          "completion": "盒子B由手直接控制或通过另一指定盒的实际承重关系受控，完全退出车篮且无非指定盒环境承重，连续至少0.15秒；可与盒子A同时发生。",
+          "failure": "未观察到盒子B受控制、脱离环境承重且完整退出车篮的获取过程。",
+          "weight": 0.14285714285714285,
+          "max": 14.285714285714285,
+          "displayMax": 14.3
+        },
+        {
+          "id": "R10-06",
+          "name": "盒子B在指定收银台实际台面释放并稳定至少1秒",
+          "d": 2,
+          "k": 3,
+          "importanceReason": "所有前序结果同时保持构成完整目标",
+          "completion": "盒子B由指定收银台实际台面承重、完全释放并连续稳定至少1秒；无需整盒包围框位于小目标区，允许边缘悬出。与另一盒的取放顺序无依赖。 最终两盒同时放稳，并具有推车到区及各自获取记录。",
+          "failure": "盒子B尚未获取、未完全释放、未由指定收银台实际台面承重或未连续稳定1秒。 最终缺任一盒或缺推车到区/获取历史。",
+          "weight": 0.14285714285714285,
+          "max": 14.285714285714285,
+          "displayMax": 14.3
+        }
+      ],
+      "imageBase": "retail_R10",
+      "orderNote": "推把控制及实际推行到区仍需完整记录；无需购物车低速、停稳或驻留。两盒的获取与放置独立计入，可提前、同时或叠着搬运，无跨盒顺序依赖。抬车/倾倒、提前接触另一盒、到区前脱篮/碰盒、并取和到区后购物车离区均不触发失败或阻断后续完成。掉盒到低位环境支撑、机器人失衡、目标丢失与超时规则保留。 两盒放台只看指定实际台面承重、释放与连续稳定1秒；无需整盒包围框进入小目标区，允许边缘悬出。",
+      "sourceNote": "",
+      "objects": [
+        "R10_shopping_cart",
+        "R20",
+        "R23",
+        "R01"
+      ],
+      "constraints": [
+        "cart_push_to_checkout",
+        "both_boxes_on_checkout"
+      ],
+      "task_version": "r10-cart-two-boxes-v10-dock-area-20261124"
+    },
+    {
+      "id": "I01",
+      "domain": "工业",
+      "difficulty": "低",
+      "name": "把粗管状零件放进筐",
+      "terminal": "指定粗管在指定筐内并已释放，未越沿滚出。",
+      "reason": "单零件宽容取放",
+      "baseTotal": 7,
+      "phases": [
+        {
+          "name": "抓粗管离台",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "抓持粗管为入筐建立条件。",
+          "completion": "指定粗管离开原支撑面并被可靠抓持，满足统一净空阈值。",
+          "failure": "错件、未离台或未建立可靠抓持。",
+          "id": "I01-01",
+          "weight": 0.2857142857142857,
+          "max": 28.57142857142857,
+          "displayMax": 28.6
+        },
+        {
+          "name": "移至零件筐口",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "将粗管送到筐口建立可放置条件。",
+          "completion": "粗管到达指定筐可放置位置，姿态与间隙满足统一容差。",
+          "failure": "到错筐、未对准可放置区或持件失控未恢复。",
+          "id": "I01-02",
+          "weight": 0.2857142857142857,
+          "max": 28.57142857142857,
+          "displayMax": 28.6
+        },
+        {
+          "name": "入筐释放并稳定",
+          "d": 1,
+          "k": 3,
+          "importanceReason": "粗管在筐内释放稳定直接满足最终目标。",
+          "completion": "粗管进入指定筐并已释放，满足统一受支撑与持稳阈值。",
+          "failure": "截止时粗管在筐外、挂沿、未释放或滚出。",
+          "id": "I01-03",
+          "weight": 0.42857142857142855,
+          "max": 42.857142857142854,
+          "displayMax": 42.9
+        }
+      ],
+      "imageBase": "factory_I01",
+      "orderNote": "",
+      "sourceNote": "",
+      "objects": [
+        "F13",
+        "F12"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "I02",
+      "domain": "工业",
+      "difficulty": "低",
+      "name": "把细管状零件放进筐",
+      "terminal": "指定细管在筐内并已释放，未卡在筐沿或由手承托。",
+      "reason": "细物体抓持容差",
+      "baseTotal": 9,
+      "phases": [
+        {
+          "name": "精确抓起细管",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "抓持细管为入筐建立条件。",
+          "completion": "指定细管离开原支撑面并被可靠抓持，满足统一净空阈值。",
+          "failure": "错件、未离台、滑脱未恢复或未建立抓持。",
+          "id": "I02-01",
+          "weight": 0.4444444444444444,
+          "max": 44.44444444444444,
+          "displayMax": 44.4
+        },
+        {
+          "name": "移至零件筐口",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "将细管送到筐口建立放置位置条件。",
+          "completion": "细管到达指定筐可放置位置，姿态与间隙满足统一容差。",
+          "failure": "错筐、未到可放置位置或持件失控未恢复。",
+          "id": "I02-02",
+          "weight": 0.2222222222222222,
+          "max": 22.22222222222222,
+          "displayMax": 22.2
+        },
+        {
+          "name": "入筐释放并稳定",
+          "d": 1,
+          "k": 3,
+          "importanceReason": "细管在筐内释放稳定直接满足最终目标。",
+          "completion": "细管在指定筐内并已释放，满足统一受支撑与持稳阈值。",
+          "failure": "截止时细管在筐外、卡沿、由手承托或滚出。",
+          "id": "I02-03",
+          "weight": 0.3333333333333333,
+          "max": 33.33333333333333,
+          "displayMax": 33.3
+        }
+      ],
+      "imageBase": "factory_I02",
+      "orderNote": "",
+      "sourceNote": "",
+      "objects": [
+        "F14",
+        "F12"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "I03",
+      "domain": "工业",
+      "difficulty": "低",
+      "name": "把不规则零件放进筐",
+      "terminal": "指定异形件进入筐内并已释放，未挂在外侧。",
+      "reason": "非规则接触与姿态",
+      "baseTotal": 9,
+      "phases": [
+        {
+          "name": "建立异形件稳定抓持",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "建立异形件抓持为后续入筐提供物体控制。",
+          "completion": "指定异形件脱离原支撑面并被稳定抓持，满足统一净空阈值。",
+          "failure": "错件、未离台或无法形成稳定控制。",
+          "id": "I03-01",
+          "weight": 0.4444444444444444,
+          "max": 44.44444444444444,
+          "displayMax": 44.4
+        },
+        {
+          "name": "持件移至筐口",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "持件转移为入筐建立位置与姿态条件。",
+          "completion": "异形件到达指定筐可放置位置，突出部与筐口间隙符合统一容差。",
+          "failure": "到错筐、突出部卡住或持件失控未恢复。",
+          "id": "I03-02",
+          "weight": 0.2222222222222222,
+          "max": 22.22222222222222,
+          "displayMax": 22.2
+        },
+        {
+          "name": "入筐释放并稳定",
+          "d": 1,
+          "k": 3,
+          "importanceReason": "异形件入筐并释放直接形成最终目标。",
+          "completion": "异形件处于指定筐内并已释放，满足统一受支撑与持稳阈值。",
+          "failure": "截止时异形件挂在筐外、架沿、未释放或跌出。",
+          "id": "I03-03",
+          "weight": 0.3333333333333333,
+          "max": 33.33333333333333,
+          "displayMax": 33.3
+        }
+      ],
+      "imageBase": "factory_I03",
+      "orderNote": "",
+      "sourceNote": "",
+      "objects": [
+        "F15",
+        "F12"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "I04",
+      "domain": "工业",
+      "difficulty": "中",
+      "name": "把货架纸箱抱到传送带",
+      "terminal": "指定箱由传送带有效支撑且已释放，双臂无把手搬运合规；运行带使用带面参考系。",
+      "reason": "双臂抱箱与搬运",
+      "baseTotal": 16,
+      "phases": [
+        {
+          "name": "双臂无把手抱箱离架",
+          "d": 2,
+          "k": 3,
+          "importanceReason": "双臂无把手抱箱是任务明确指定的核心操作方式。",
+          "completion": "双臂直接抱持指定箱并使其离架，达到统一净空阈值；不使用把手或替代挂点。",
+          "failure": "错箱、使用把手或未按双臂抱持完成取箱；失控按统一终止规则。",
+          "id": "I04-01",
+          "weight": 0.375,
+          "max": 37.5,
+          "displayMax": 37.5
+        },
+        {
+          "name": "抱箱搬至传送带",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "携箱转移把箱送到传送带的可放置位置。",
+          "completion": "箱到达指定传送带可放置区，搬运中保持规定的双臂控制。",
+          "failure": "到错设备、载荷失控或违反双臂无把手约束。",
+          "id": "I04-02",
+          "weight": 0.25,
+          "max": 25,
+          "displayMax": 25
+        },
+        {
+          "name": "落带释放并确认支撑",
+          "d": 2,
+          "k": 3,
+          "importanceReason": "箱在传送带上释放并受支撑直接满足最终目标。",
+          "completion": "箱由指定带面有效支撑且已释放；按传送带工况与统一阈值确认相对支撑稳定。",
+          "failure": "截止时未释放、支撑不足、箱掉带或错带；带面正常运输不按世界坐标静止判失败。",
+          "id": "I04-03",
+          "weight": 0.375,
+          "max": 37.5,
+          "displayMax": 37.5
+        }
+      ],
+      "imageBase": "factory_I04",
+      "orderNote": "",
+      "sourceNote": "",
+      "objects": [
+        "F09",
+        "F03"
+      ],
+      "constraints": [
+        "bimanual_box_carry",
+        "no_box_handles"
+      ]
+    },
+    {
+      "id": "I05",
+      "domain": "工业",
+      "difficulty": "中",
+      "name": "从传送带右侧双臂抱起中号纸箱，放到右侧货柜第二层的预留空位",
+      "terminal": "指定箱在右侧货柜第二层预留空位受支撑并已释放；双臂、无把手约束合规。",
+      "reason": "指定层窄空位双臂放置",
+      "baseTotal": 25,
+      "phases": [
+        {
+          "name": "从传送带右侧双臂抱箱",
+          "d": 2,
+          "k": 3,
+          "importanceReason": "从指定位置双臂无把手抱箱是明确指定的核心操作方式。",
+          "completion": "从传送带右侧以双臂无把手方式抱起指定中号箱，达到统一离面净空。",
+          "failure": "错箱、取错起始位置、使用把手或未按双臂方式取箱。",
+          "id": "I05-01",
+          "weight": 0.24,
+          "max": 24,
+          "displayMax": 24
+        },
+        {
+          "name": "搬至右侧货柜",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "搬至右侧货柜为第二层放置建立位置条件。",
+          "completion": "箱到达指定右侧货柜可操作区，搬运中保持双臂控制。",
+          "failure": "到错货柜、持箱失控或违反双臂无把手约束。",
+          "id": "I05-02",
+          "weight": 0.16,
+          "max": 16,
+          "displayMax": 16
+        },
+        {
+          "name": "对准第二层空位送入",
+          "d": 3,
+          "k": 3,
+          "importanceReason": "将箱送入第二层指定空位直接建立目标位置。",
+          "completion": "箱进入右侧货柜第二层预留空位，位置与间隙符合统一容差。",
+          "failure": "送入错层、错位，或禁止性碰撞导致无法安全放置。",
+          "id": "I05-03",
+          "weight": 0.36,
+          "max": 36,
+          "displayMax": 36
+        },
+        {
+          "name": "松手确认层板支撑",
+          "d": 2,
+          "k": 3,
+          "importanceReason": "释放后由第二层层板稳定支撑是最终验收状态。",
+          "completion": "箱在指定第二层空位由层板支撑并已释放，满足统一持稳阈值。",
+          "failure": "截止时未释放、支撑不足、错层错位或箱掉落。",
+          "id": "I05-04",
+          "weight": 0.24,
+          "max": 24,
+          "displayMax": 24
+        }
+      ],
+      "imageBase": "factory_I05",
+      "orderNote": "",
+      "sourceNote": "",
+      "objects": [
+        "F10",
+        "F04"
+      ],
+      "constraints": [
+        "bimanual_box_carry",
+        "no_box_handles"
+      ]
+    },
+    {
+      "id": "I06",
+      "domain": "工业",
+      "difficulty": "中",
+      "name": "打开门并进入仓库",
+      "terminal": "机器人全身越过门洞进入仓库一侧并稳定；不要求额外到点或关门。",
+      "reason": "开门与全身穿越",
+      "baseTotal": 16,
+      "phases": [
+        {
+          "name": "抓把手并开至通行角度",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "开门为进入仓库建立通行条件。",
+          "completion": "门经把手打开至统一可通行开度，通道容纳机器人通过。",
+          "failure": "门未达到可通行开度、通道受阻或门体发生禁止性碰撞。",
+          "id": "I06-01",
+          "weight": 0.25,
+          "max": 25,
+          "displayMax": 25
+        },
+        {
+          "name": "受控穿越门洞",
+          "d": 3,
+          "k": 3,
+          "importanceReason": "受控穿过门洞直接执行进入仓库的核心目标。",
+          "completion": "机器人沿允许通道穿越门洞，越过统一门洞判定边界且全程受控。",
+          "failure": "未穿过门洞、走错入口或发生禁止性碰撞；卡滞按统一无进展规则。",
+          "id": "I06-02",
+          "weight": 0.5625,
+          "max": 56.25,
+          "displayMax": 56.3
+        },
+        {
+          "name": "全身进入仓库并稳定",
+          "d": 1,
+          "k": 3,
+          "importanceReason": "全身进入仓库并稳定是任务最终验收状态。",
+          "completion": "机器人全身位于仓库侧并满足统一稳定阈值；不额外要求关门或到另一目标点。",
+          "failure": "截止时身体仍跨在门洞两侧、停在门外或无法稳定。",
+          "id": "I06-03",
+          "weight": 0.1875,
+          "max": 18.75,
+          "displayMax": 18.8
+        }
+      ],
+      "imageBase": "factory_I06",
+      "orderNote": "",
+      "sourceNote": "",
+      "objects": [
+        "F07_hinge"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "I07",
+      "domain": "工业",
+      "difficulty": "中",
+      "name": "抱起码垛上的中号纸箱，放到货架上",
+      "terminal": "指定箱在目标货架稳定且已释放，非目标码垛未发生禁止性倾覆；双臂无把手合规。",
+      "reason": "码垛取箱与高处放置",
+      "baseTotal": 22,
+      "phases": [
+        {
+          "name": "双臂从码垛无扰动取箱",
+          "d": 3,
+          "k": 3,
+          "importanceReason": "从码垛双臂无把手取箱是任务指定的核心操作方式。",
+          "completion": "指定箱以双臂无把手方式脱离码垛并被控制，非目标箱满足统一允许扰动范围。",
+          "failure": "错箱、违规抓取或非目标码垛发生禁止性倾覆；轻微可恢复扰动按质量扣分。",
+          "id": "I07-01",
+          "weight": 0.4090909090909091,
+          "max": 40.909090909090914,
+          "displayMax": 40.9
+        },
+        {
+          "name": "抱箱搬至货架",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "抱箱搬运为目标货架放置建立条件。",
+          "completion": "箱到达指定货架可放置位置，搬运中保持双臂控制。",
+          "failure": "到错货架、抱持失控或违反双臂无把手约束。",
+          "id": "I07-02",
+          "weight": 0.18181818181818182,
+          "max": 18.181818181818183,
+          "displayMax": 18.2
+        },
+        {
+          "name": "上架释放并稳定",
+          "d": 3,
+          "k": 3,
+          "importanceReason": "指定箱在目标货架释放稳定直接满足最终目标。",
+          "completion": "箱由指定货架支撑并已释放，满足统一持稳阈值，非目标码垛无禁止性倾覆。",
+          "failure": "截止时错架、未释放、支撑不足或掉落；原码垛禁止性倾覆仍判失败。",
+          "id": "I07-03",
+          "weight": 0.4090909090909091,
+          "max": 40.909090909090914,
+          "displayMax": 40.9
+        }
+      ],
+      "imageBase": "factory_I07",
+      "orderNote": "",
+      "sourceNote": "",
+      "objects": [
+        "F08",
+        "F02"
+      ],
+      "constraints": [
+        "bimanual_box_carry",
+        "no_box_handles"
+      ]
+    },
+    {
+      "id": "I08",
+      "domain": "工业",
+      "difficulty": "中",
+      "name": "推四轮手推车到传送带旁",
+      "terminal": "四轮车在预定义传送带旁区域停稳；不要求推上传送带。",
+      "reason": "车体推行与制停",
+      "baseTotal": 12,
+      "phases": [
+        {
+          "name": "抓推把建立控制",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "抓推把建立车辆控制，是受控推行的必要前置。",
+          "completion": "对指定四轮车推把建立可控制车体运动的接触。",
+          "failure": "错车、未建立有效推扶控制或车体已失控未恢复。",
+          "id": "I08-01",
+          "weight": 0.16666666666666666,
+          "max": 16.666666666666664,
+          "displayMax": 16.7
+        },
+        {
+          "name": "推行转向至传送带旁",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "推行与转向将车送近目标，最终停车另行验收。",
+          "completion": "车沿允许路径进入传送带旁目标区的可停车位置，车体运动受控。",
+          "failure": "走错目标、车体失控或发生禁止性碰撞；仅经过目标区不算任务完成。",
+          "id": "I08-02",
+          "weight": 0.3333333333333333,
+          "max": 33.33333333333333,
+          "displayMax": 33.3
+        },
+        {
+          "name": "目标区制停并保持",
+          "d": 2,
+          "k": 3,
+          "importanceReason": "车停在传送带旁目标区域直接满足最终目标。",
+          "completion": "指定车在预定义目标区域内满足统一停车与持稳阈值；不要求推上传送带。",
+          "failure": "截止时车在区域外、仍持续移动或失稳；只路过目标区不计成功。",
+          "id": "I08-03",
+          "weight": 0.5,
+          "max": 50,
+          "displayMax": 50
+        }
+      ],
+      "imageBase": "factory_I08",
+      "orderNote": "",
+      "sourceNote": "",
+      "objects": [
+        "F06"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "I09",
+      "domain": "工业",
+      "difficulty": "高",
+      "name": "三个零件依次入筐，筐放双层小车上层，再推车到零件桌旁",
+      "terminal": "三个指定零件均在筐内，筐仍在指定双层车上层，车在零件桌旁目标区停稳；三件无指定先后顺序。",
+      "reason": "多对象嵌套装载与载物推车",
+      "baseTotal": 36,
+      "phases": [
+        {
+          "name": "粗管逐个入筐",
+          "d": 1,
+          "k": 3,
+          "importanceReason": "粗管入筐是结束时必须保留的独立子目标。",
+          "completion": "指定粗管进入指定筐并释放，满足统一支撑阈值；三件处理顺序不限。",
+          "failure": "错件、未入筐、未释放或粗管滚出；后续丢失使最终子目标失效。",
+          "id": "I09-01",
+          "weight": 0.08333333333333333,
+          "max": 8.333333333333332,
+          "displayMax": 8.3
+        },
+        {
+          "name": "细管逐个入筐",
+          "d": 2,
+          "k": 3,
+          "importanceReason": "细管入筐是结束时必须保留的独立子目标。",
+          "completion": "指定细管进入指定筐并释放，满足统一支撑阈值；三件处理顺序不限。",
+          "failure": "错件、细管卡沿、未释放或滚出；后续丢失使最终子目标失效。",
+          "id": "I09-02",
+          "weight": 0.16666666666666666,
+          "max": 16.666666666666664,
+          "displayMax": 16.7
+        },
+        {
+          "name": "异形件逐个入筐",
+          "d": 2,
+          "k": 3,
+          "importanceReason": "异形件入筐是结束时必须保留的独立子目标。",
+          "completion": "指定异形件进入指定筐并释放，满足统一支撑阈值；三件处理顺序不限。",
+          "failure": "错件、异形件挂在筐外、未释放或跌出；后续丢失使最终子目标失效。",
+          "id": "I09-03",
+          "weight": 0.16666666666666666,
+          "max": 16.666666666666664,
+          "displayMax": 16.7
+        },
+        {
+          "name": "装载筐放双层车上层",
+          "d": 3,
+          "k": 3,
+          "importanceReason": "装载筐在小车上层是明确要求且需最终保留的子目标。",
+          "completion": "装有三个指定零件的筐放在指定双层车上层并释放，满足统一支撑与持稳阈值。",
+          "failure": "放错车、错层、未释放、筐不稳或任一指定零件不在筐内。",
+          "id": "I09-04",
+          "weight": 0.25,
+          "max": 25,
+          "displayMax": 25
+        },
+        {
+          "name": "抓推把载物推行",
+          "d": 3,
+          "k": 2,
+          "importanceReason": "建立推扶并载物推行，为最终到达与停车建立条件。",
+          "completion": "抓推把并载物推行到零件桌旁可停车位置，筐与零件保持规定容纳和支撑关系。",
+          "failure": "车失控、筐滑落或零件丢失；可恢复偏差先扣质量分，终止事件立即失败。",
+          "id": "I09-05",
+          "weight": 0.16666666666666666,
+          "max": 16.666666666666664,
+          "displayMax": 16.7
+        },
+        {
+          "name": "零件桌旁停稳且物品齐全",
+          "d": 2,
+          "k": 3,
+          "importanceReason": "目标区停车且载荷齐全是所有目标同时成立的最终状态。",
+          "completion": "车在零件桌旁目标区停稳，筐仍在上层且三个指定零件都在筐内，满足统一持稳阈值。",
+          "failure": "截止时区域错误、未停稳、筐不在上层或缺任一零件；不以曾经装入判成功。",
+          "id": "I09-06",
+          "weight": 0.16666666666666666,
+          "max": 16.666666666666664,
+          "displayMax": 16.7
+        }
+      ],
+      "imageBase": "factory_I09",
+      "orderNote": "前三项按零件身份计分，执行先后不限",
+      "sourceNote": "",
+      "objects": [
+        "F13",
+        "F14",
+        "F15",
+        "F12",
+        "F05"
+      ],
+      "constraints": [
+        "upper_cart_deck"
+      ]
+    },
+    {
+      "id": "I10",
+      "domain": "工业",
+      "difficulty": "高",
+      "name": "双臂抱起传送带最左端的中号纸箱，搬到码垛右上角向外移10厘米的最上层指定空位，放稳并松手",
+      "terminal": "已将传送带最左端的指定纸箱双臂搬回码垛右上角向外侧移动10厘米的最上层空位；纸箱质心投影位于指定下层箱S21_1_15的目标槽内，由factory_c357在真实顶部高度提供至少纸箱重量10%的向上承重，完全松手并按原速度阈值连续稳定至少1秒。",
+      "reason": "传送带双臂取箱与指定空位码垛",
+      "baseTotal": 22,
+      "phases": [
+        {
+          "id": "I10-01",
+          "name": "双臂抱箱离开传送带",
+          "d": 3,
+          "k": 3,
+          "importanceReason": "取得传送带上的唯一指定纸箱。",
+          "completion": "双臂真实接触并抱起传送带最左端的指定纸箱，箱底竖直抬升至少4厘米且脱离传送带承重。",
+          "failure": "取错箱、单手承重、未抬升或仍由传送带支撑。",
+          "weight": 0.4090909090909091,
+          "max": 40.909090909090914,
+          "displayMax": 40.9
+        },
+        {
+          "id": "I10-02",
+          "name": "搬到码垛指定空位上方",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "双臂运输并对准指定码垛空位。",
+          "completion": "保持双臂抱持同一纸箱，将其搬到码垛右上角向外移10厘米的最上层指定空位上方；纸箱质心投影进入本回合重置后槽位中心前后左右各8厘米范围。",
+          "failure": "到达其他码垛槽位、没有保持双臂抱持或没有先完成离带取箱。",
+          "weight": 0.18181818181818182,
+          "max": 18.181818181818183,
+          "displayMax": 18.2
+        },
+        {
+          "id": "I10-03",
+          "name": "码垛空位放稳并松手",
+          "d": 3,
+          "k": 3,
+          "importanceReason": "指定下层箱承重、释放与稳定直接满足最终目标。",
+          "completion": "同一纸箱质心投影位于指定空位中心前后左右各8厘米范围内，箱底处于下层指定纸箱顶面高度，并由该下层纸箱实际向上承重至少箱重10%；完全松手，线速度不超过0.08米/秒、角速度不超过0.25弧度/秒，连续稳定至少1秒。",
+          "failure": "放错槽位、缺少指定下层纸箱真实承重、仍抱着箱或未稳定1秒。",
+          "weight": 0.4090909090909091,
+          "max": 40.909090909090914,
+          "displayMax": 40.9
+        }
+      ],
+      "imageBase": "factory_I10",
+      "orderNote": "先从传送带双臂抱箱离带，再搬至码垛指定空位，最后由指定下层箱实际承重并释放稳定1秒。",
+      "sourceNote": "",
+      "objects": [
+        "PALLET_upper_S21_1_15",
+        "S21_1_15",
+        "F03"
+      ],
+      "constraints": [
+        "bimanual_box_carry",
+        "no_box_handles"
+      ],
+      "scoring_condition_version": "i10-conveyor-left-yaw90-to-outer-right-pallet-slot-v3-20261125"
+    },
+    {
+      "id": "I11",
+      "domain": "工业",
+      "difficulty": "中",
+      "name": "从面对靠右墙零件桌时左侧的带毂链轮宽浅料盒中取出一个平放零件，放入旁边唯一小推车上的接收盒",
+      "terminal": "所选带毂链轮完整位于唯一小推车的共用接收盒内，盒底真实支撑、已松手并稳定1秒；每回合所选零件锁定，不可混用多个零件阶段成绩。",
+      "reason": "新增可抓取资产与物理事件判定",
+      "baseTotal": 7,
+      "phases": [
+        {
+          "name": "从带毂链轮盒取件",
+          "completion": "从料盒内12个平放的带毂链轮中任选一个，真实手部抓持、完整离开源盒内腔且无环境承重。",
+          "failure": "取错类型或未离开源盒支撑。",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "从料盒内12个平放的带毂链轮中任选一个，真实手部抓持、完整离开源盒内腔且无环境承重。",
+          "id": "I11-01",
+          "weight": 0.2857142857142857,
+          "max": 28.57142857142857,
+          "displayMax": 28.6
+        },
+        {
+          "name": "搬到小车接收盒",
+          "completion": "持有所选同类零件并到达唯一小推车的共用接收盒上方。",
+          "failure": "到达其他料盒或持件失控。",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "持有所选同类零件并到达唯一小推车的共用接收盒上方。",
+          "id": "I11-02",
+          "weight": 0.2857142857142857,
+          "max": 28.57142857142857,
+          "displayMax": 28.6
+        },
+        {
+          "name": "入盒松手并放稳",
+          "completion": "所选零件完整进入指定目标盒，获得盒底支撑、松手且满足速度阈值连续1秒。",
+          "failure": "错盒、挂沿、仍持件、未放稳或之后掉出。",
+          "d": 1,
+          "k": 3,
+          "importanceReason": "所选零件完整进入指定目标盒，获得盒底支撑、松手且满足速度阈值连续1秒。",
+          "id": "I11-03",
+          "weight": 0.42857142857142855,
+          "max": 42.857142857142854,
+          "displayMax": 42.9
+        }
+      ],
+      "imageBase": "factory_I11",
+      "orderNote": "阶段依赖由只读物理观察器验证",
+      "sourceNote": "2026-11-21 Blender authored expansion",
+      "objects": [
+        "F31_part_4_0",
+        "F32_bin",
+        "F31_bin_4",
+        "F32_cart"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "I12",
+      "domain": "工业",
+      "difficulty": "中",
+      "name": "从面对靠右墙零件桌时左侧的多孔气动歧管宽浅料盒中取出一个平放零件，放入旁边唯一小推车上的接收盒",
+      "terminal": "所选多孔气动歧管完整位于唯一小推车的共用接收盒内，盒底真实支撑、已松手并稳定1秒；每回合所选零件锁定，不可混用多个零件阶段成绩。",
+      "reason": "新增可抓取资产与物理事件判定",
+      "baseTotal": 7,
+      "phases": [
+        {
+          "name": "从多孔气动歧管盒取件",
+          "completion": "从料盒内6个平放的多孔气动歧管中任选一个，真实手部抓持、完整离开源盒内腔且无环境承重。",
+          "failure": "取错类型或未离开源盒支撑。",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "从料盒内6个平放的多孔气动歧管中任选一个，真实手部抓持、完整离开源盒内腔且无环境承重。",
+          "id": "I12-01",
+          "weight": 0.2857142857142857,
+          "max": 28.57142857142857,
+          "displayMax": 28.6
+        },
+        {
+          "name": "搬到小车接收盒",
+          "completion": "持有所选同类零件并到达唯一小推车的共用接收盒上方。",
+          "failure": "到达其他料盒或持件失控。",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "持有所选同类零件并到达唯一小推车的共用接收盒上方。",
+          "id": "I12-02",
+          "weight": 0.2857142857142857,
+          "max": 28.57142857142857,
+          "displayMax": 28.6
+        },
+        {
+          "name": "入盒松手并放稳",
+          "completion": "所选零件完整进入指定目标盒，获得盒底支撑、松手且满足速度阈值连续1秒。",
+          "failure": "错盒、挂沿、仍持件、未放稳或之后掉出。",
+          "d": 1,
+          "k": 3,
+          "importanceReason": "所选零件完整进入指定目标盒，获得盒底支撑、松手且满足速度阈值连续1秒。",
+          "id": "I12-03",
+          "weight": 0.42857142857142855,
+          "max": 42.857142857142854,
+          "displayMax": 42.9
+        }
+      ],
+      "imageBase": "factory_I12",
+      "orderNote": "阶段依赖由只读物理观察器验证",
+      "sourceNote": "2026-11-21 Blender authored expansion",
+      "objects": [
+        "F31_part_5_0",
+        "F32_bin",
+        "F31_bin_5",
+        "F32_cart"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "I13",
+      "domain": "工业",
+      "difficulty": "中",
+      "name": "从面对靠右墙零件桌时左侧的桥形安装架宽浅料盒中取出一个平放零件，放入旁边唯一小推车上的接收盒",
+      "terminal": "所选桥形安装架完整位于唯一小推车的共用接收盒内，盒底真实支撑、已松手并稳定1秒；每回合所选零件锁定，不可混用多个零件阶段成绩。",
+      "reason": "新增可抓取资产与物理事件判定",
+      "baseTotal": 7,
+      "phases": [
+        {
+          "name": "从桥形安装架盒取件",
+          "completion": "从料盒内6个平放的桥形安装架中任选一个，真实手部抓持、完整离开源盒内腔且无环境承重。",
+          "failure": "取错类型或未离开源盒支撑。",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "从料盒内6个平放的桥形安装架中任选一个，真实手部抓持、完整离开源盒内腔且无环境承重。",
+          "id": "I13-01",
+          "weight": 0.2857142857142857,
+          "max": 28.57142857142857,
+          "displayMax": 28.6
+        },
+        {
+          "name": "搬到小车接收盒",
+          "completion": "持有所选同类零件并到达唯一小推车的共用接收盒上方。",
+          "failure": "到达其他料盒或持件失控。",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "持有所选同类零件并到达唯一小推车的共用接收盒上方。",
+          "id": "I13-02",
+          "weight": 0.2857142857142857,
+          "max": 28.57142857142857,
+          "displayMax": 28.6
+        },
+        {
+          "name": "入盒松手并放稳",
+          "completion": "所选零件完整进入指定目标盒，获得盒底支撑、松手且满足速度阈值连续1秒。",
+          "failure": "错盒、挂沿、仍持件、未放稳或之后掉出。",
+          "d": 1,
+          "k": 3,
+          "importanceReason": "所选零件完整进入指定目标盒，获得盒底支撑、松手且满足速度阈值连续1秒。",
+          "id": "I13-03",
+          "weight": 0.42857142857142855,
+          "max": 42.857142857142854,
+          "displayMax": 42.9
+        }
+      ],
+      "imageBase": "factory_I13",
+      "orderNote": "阶段依赖由只读物理观察器验证",
+      "sourceNote": "2026-11-21 Blender authored expansion",
+      "objects": [
+        "F31_part_6_0",
+        "F32_bin",
+        "F31_bin_6",
+        "F32_cart"
+      ],
+      "constraints": []
+    }
+  ],
+  "base_rubric_sha256": "ac67778b5fcf7bdc60dd14a868bd77ca4f3373516ef19dfbc2bf2ec9b97aaf44",
+  "parent_rubric_sha256": "e7afb3060cb212969d5536f7e6122d911eb54e73ee4b5bf5b24a3f37c3a0d394"
+}

@@ -1,0 +1,31 @@
+四个场景：MuJoCo 整场景编辑启动命令
+
+先进入项目目录：
+cd <LOCAL_WORKSTATION_PATH>
+
+1. 参考公寓
+.venv/bin/python -m humanoidbench view reference_apartment --backend mujoco --robot
+
+2. 办公室
+.venv/bin/python -m humanoidbench view office --backend mujoco --robot
+
+3. 零售场景
+.venv/bin/python -m humanoidbench view retail --backend mujoco --robot
+
+4. 工厂场景
+.venv/bin/python -m humanoidbench view factory --backend mujoco --robot
+
+以上命令均不带 --task，用于整场景编辑。编辑时确认侧栏范围为“整个场景”。
+
+基本操作：
+双击物体：选中。
+鼠标左键拖动：水平移动。
+Delete：删除选中物体；必要任务物体可能受删除保护。
+Ctrl + Z：撤销。
+Ctrl + S：保存到 Blender 源场景，重新导出 MuJoCo 和 Isaac Sim，并通知已运行的兼容窗口自动重载。
+方向键：按设定步长水平平移。
+PgUp / PgDn：升高 / 降低。
+Q / E：按设定角度旋转。
+侧栏按钮：选择移动距离、旋转角度和编辑范围。
+
+注意：已有任务单独保存的位置覆盖可能仍会在对应任务中生效。

@@ -1,0 +1,10 @@
+{
+  "checkpoint": "XR-1_H_41",
+  "task": "H01",
+  "trial": 1,
+  "seed": 6439225613001754760,
+  "checkpoint_sha256": "88dc11ad0e3d3dced7b80f5de4dc1ab8ee6a9e31e990a10072c74d7ba171195d",
+  "smoke_test": false,
+  "max_control_steps": 9000,
+  "formal_denominator": 1
+}

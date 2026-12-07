@@ -1,0 +1,39 @@
+零售任务物理范围（当前版本）
+
+R02、R04、R05、R07 已改为“任务目标动力学 + 附近物体动态启用碰撞”：
+
+R02：始终计算目标饮料 R21、购物篮 R13，共 2 个可动机构。
+R04：始终计算目标盒装商品 R20，共 1 个可动机构。
+R05：始终计算柜台饮料 R10，共 1 个可动机构。
+R07：始终计算冰柜门 R06_hinge、柜内饮料 R12，共 2 个可动机构。
+
+原操作区域内其余商品、非任务篮子和柜门固定在原位，不计算自由落体、转动或堆叠。
+这些邻近物体仍有碰撞候选体：机器人身体、手臂、手或任务物体靠近约 16 cm 时启用，远离约 24 cm 后关闭。
+通常将“目标机构 + 启用碰撞的邻近物体”控制在 4 个以内。
+邻居筛选每秒 50 次，使用实际运动速度预判接近距离；物理步长和 SONIC 500 Hz 通信保持不变。
+若多个物体同时处于 4 cm 安全距离内（高速运动会增加提前量），会临时多保留碰撞，避免为了数量上限而关闭近在眼前的障碍。
+非任务邻近物体是固定碰撞障碍，不能拿起、推移或撞倒；原操作区域外物体仍只显示。
+固定墙体、地面、货架、柜台保持碰撞及支撑，不计入上述物件数量。G1 的身体和关节也不计入。
+
+R01、R03、R06、R08、R09、R10 保持原操作区域规则。
+Blender 原始模型及 MuJoCo/Isaac 外观均不改动。物体位姿、启用碰撞名单通过场景状态传输同步，并随录制状态保存。
+
+原 SONIC 启动命令不变。重启相应任务后自动使用此规则。
+已启动的旧进程需重启才会载入 Python 修改；无需重新导出 Blender/MJCF/USD。
+启动日志会显示 Task compact physics。不会放宽物理预检或 250 ms 实时滞后保护。
+
+本机离线 CPU 预检（2026-11-16；含动态筛选，不含 DDS/RTX）：
+每 20 ms 仿真周期，修改前 -> 修改后平均耗时：
+R02：5.35 -> 4.42 ms；R04：5.50 -> 2.91 ms。
+R05：6.20 -> 2.97 ms；R07：5.39 -> 3.21 ms。
+这是当前机器负载下的预检结果，不是完整遥操作任务成功率。
+
+验证记录：
+artifacts/operation_region_audit/validation_retail_compact.json
+artifacts/operation_region_audit/retail_compact_performance.json
+artifacts/operation_region_audit/retail_proximity_validation.json
+artifacts/operation_region_audit/retail_proximity_regression.json
+artifacts/operation_region_audit/retail_proximity_recompile.json
+808 项回归检查通过，包含 120 次空间随机重置；其他 36 项任务完整配置保持一致。
+四项初态及 0.3 秒稳定性检查均未发现超过 2 mm 的穿透。
+自动接近碰撞测试验证了碰撞启停及反作用，但不等于完整遥操作任务已成功执行。

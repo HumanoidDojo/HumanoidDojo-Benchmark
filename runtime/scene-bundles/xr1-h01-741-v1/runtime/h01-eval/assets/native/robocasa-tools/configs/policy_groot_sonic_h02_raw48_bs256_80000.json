@@ -1,0 +1,36 @@
+{
+  "api_version": "g1-policy-v1",
+  "policy": {
+    "factory": "policy_adapters.groot_sonic:create",
+    "parameters": {
+      "host": "127.0.0.1",
+      "port": 16848,
+      "checkpoint": "/home/wbc/projects_5090/BenchMark/groot-sonic-local/models/H02_N1.7_SONIC_EN_head48_raw48_bs256_w8_80k_4GPU_20261110/checkpoint-80000",
+      "expected_global_step": 80000,
+      "require_model_info": true
+    }
+  },
+  "task_prompts": {
+    "H02": "Pick up the bowl from the table and place it in the kitchen sink."
+  },
+  "runtime": {
+    "humanoidbench_root": "/home/wbc/projects/humanoidbench",
+    "sonic_root": "/home/wbc/Psi0/third_party/GR00T-WholeBodyControl",
+    "isaac_python": "/home/wbc/projects/humanoidbench/.isaac-venv/bin/python",
+    "policy_python": "/home/wbc/BenchMark/groot-sonic-local/.venv/bin/python",
+    "python_paths": [
+      "/home/wbc/BenchMark/groot-sonic-local/Isaac-GR00T"
+    ],
+    "recorder_script": "/home/wbc/BenchMark/groot-sonic-local/scripts/record_ego_video.py",
+    "visualize": false,
+    "camera_fps": 10,
+    "render_hz": 30,
+    "inference_rate_hz": 3.3,
+    "ports": {
+      "camera": 17865,
+      "action": 17866,
+      "state": 17867,
+      "tactile": 17868
+    }
+  }
+}

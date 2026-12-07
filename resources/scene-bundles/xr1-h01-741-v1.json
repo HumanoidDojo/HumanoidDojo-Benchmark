@@ -1,0 +1,3937 @@
+{
+  "schema": "humanoiddojo-split-scene-v1",
+  "id": "xr1-h01-741-v1",
+  "legacy_archive": {
+    "id": "xr1-h01-741-v1",
+    "revision": "be60d0c331e70cd205d69b0ab9a60608a07cd012",
+    "url": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes/resolve/be60d0c331e70cd205d69b0ab9a60608a07cd012/reproductions/xr1-h01-741-v1/xr1-h01-741-v1.tar.gz",
+    "bytes": 691093677,
+    "sha256": "65ccd33bacb79a01b2cb4f86fb207f6b2d7dbbdb283fc6f0509fe86cdd295ea6",
+    "download_enabled": true,
+    "contains_model_weights": false,
+    "guide": "portable/xr1_h01/README.md",
+    "scope": "H01 / frozen initial 01; SONIC controllers downloaded separately; XR-1 checkpoint is user-provided"
+  },
+  "legacy_file_count": 617,
+  "asset_archive": {
+    "filename": "xr1-h01-741-v1-assets.tar.gz",
+    "bytes": 675573728,
+    "sha256": "e414d757f7e6a8ae3048395272701a72490dac98878835d9c099311fd8fc1173",
+    "asset_manifest_sha256": "47fd44de9b06446b6df07891b4e7ecfa5374d36262eceadfe07973f5666b8ae7"
+  },
+  "asset_files": [
+    {
+      "path": "runtime/h01-eval/assets/native/humanoidbench/scenes/office/interaction_catalog.json",
+      "bytes": 3400,
+      "sha256": "67005fefc2f586d0f7cfbcf7b33407bafd5669b31f199b7f10e215f6199ee4a4",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/humanoidbench/scenes/office/layout.json",
+      "bytes": 14224,
+      "sha256": "177eb735a698139c3c0079da2b5f8fde714c75906cdf6800abed06580ae3d1e3",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/humanoidbench/scenes/office/task40_authoring.json",
+      "bytes": 2691,
+      "sha256": "95c0603f8098d203baab4f59d7a59ad02529826def0fa83cae6dbcb2e00eb978",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/source_manifest.json",
+      "bytes": 45330,
+      "sha256": "eed1bddfef83c535235188451f52fe89d2b903846a48548cb69d83dae7d1a8c5",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/sonic/gear_sonic_deploy/g1/g1_29dof_with_hand.xml",
+      "bytes": 54387,
+      "sha256": "8b68d8f06674c5c10cd2cd89764b3cfba9fabba5080b55ea67ee1dd12cf630cd",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/sonic/gear_sonic_deploy/policy/SOURCE.json",
+      "bytes": 2191,
+      "sha256": "84b79c3d4ce4bec84611cc5d3ad3157d2251019c77512964283d26338fbacea5",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/sonic/native_controller_reference/SOURCE.json",
+      "bytes": 4154,
+      "sha256": "ccc7f51acdcfe36b49456a8986e48622953f0927f44e5a9f505f8d6080a2cab3",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/assets/full40/H01/initial-01.npz",
+      "bytes": 31181,
+      "sha256": "bef2b0f7015a945f01eeec9580c0fda830dcd31398464f291055d3b6b83949a9",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/assets/full40/H01/model.mjb",
+      "bytes": 347273919,
+      "sha256": "59ebac4b73969728eb6014932820c698a8ca7604841e6aaea5491a186ef8b660",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/_fixed_render/archive_color_management/agx_display.cube",
+      "bytes": 9062696,
+      "sha256": "4a8a608348e890f32c5e358ab86bd75c52fd27a28f0c5fe56e587006f5faf8af",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/_fixed_render/archive_color_management/isaac_agx.ocio",
+      "bytes": 851,
+      "sha256": "c5c48cfb9cd7209e384fe346a29b54d2b98f90a0e70680080bb204aeb1000ce5",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/Apartment.usdc",
+      "bytes": 108743422,
+      "sha256": "ad8fb5b2ccc6d4206f5380f2159976e4a9092146fcc2a915fd1eb1b307372f23",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/Apartment_fixed.usda",
+      "bytes": 3942,
+      "sha256": "b5c932f437b96c4b85d90ae54f5eed353dacb5f7d1e481bcf428cee03ee17ed9",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/benchmark_lighting/textures/world_environment.hdr",
+      "bytes": 1696269,
+      "sha256": "e67375321c7c2f413bc1a2855f9e4b391181a40fd6a34058bb7fac410d03b59e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/benchmark_replays/H01_replay.usda",
+      "bytes": 88322,
+      "sha256": "c02cf083e5cacacbacb2e4ad7a024c88605fdaeccb9bcffbb0c19a28dc9bb0ba",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/lighting/lighting.usda",
+      "bytes": 24136,
+      "sha256": "dce50aa8bf733fbcc1fcd54da78d4ad0ba634a4c9b445b86b1fe7280714fa81c",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/lighting/textures/autumn_park.hdr",
+      "bytes": 25165965,
+      "sha256": "ed63c9695a6d1f0b2b1eebe011fde39cc59f5897ebbcb9f38496037986e28d33",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/lighting/textures/clear_pane_alpha.png",
+      "bytes": 77,
+      "sha256": "ccc0c160477121b12d4f66da33b47f8ea2f1e970273e51a9b13b23d608b24d17",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/lighting/textures/linen_sheer_alpha.png",
+      "bytes": 78,
+      "sha256": "c6697d944753c2778eae58e3a8ccd7137eba264153c601534233826a1d026bcb",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/3DApple002_SQ-2K-JPG_Color.jpg",
+      "bytes": 2157382,
+      "sha256": "6fe64a71654489b514c65f759844c8b0c0669e0f222894620f4cfc7941752707",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/3DApple002_SQ-2K-JPG_NormalGL.jpg",
+      "bytes": 2189881,
+      "sha256": "5163ef2f0f1cb1a1bcd4f902eaac4338b1104afb0ca0ee4fab9fee0f31f7324e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/3DApple002_SQ-2K-JPG_Roughness.jpg",
+      "bytes": 470674,
+      "sha256": "5861a740049eee2802db18c534dc2a3dde0500247c75dc1700794c5b8f27aabf",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/3DLemon001_SQ-2K-JPG_Color.jpg",
+      "bytes": 1730105,
+      "sha256": "add3a7b652acee931366e7bff52a62176b34736a0036831f85808a729d0f3a49",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/3DLemon001_SQ-2K-JPG_NormalGL.jpg",
+      "bytes": 3169847,
+      "sha256": "e5c0650daf5886eb7c85d9d206f29146bd09d32efe6609a993f213cad720f4f7",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/3DLemon001_SQ-2K-JPG_Roughness.jpg",
+      "bytes": 784309,
+      "sha256": "47ba87ae1075534bc41842f025d5069acf8cf2f536ba95fc97c270bffd61f765",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/3DPear004_SQ-2K-JPG_Color.jpg",
+      "bytes": 2400144,
+      "sha256": "e9e510d91eb0d5736e94f804a21c53b3866a5323bcdc251cf5171772d57e7394",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/3DPear004_SQ-2K-JPG_NormalGL.jpg",
+      "bytes": 3541674,
+      "sha256": "4706bb3477ea5e46e353cee4d026e8dcf506a38faa3cd2821f3ee4191262c70c",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/3DPear004_SQ-2K-JPG_Roughness.jpg",
+      "bytes": 1261259,
+      "sha256": "8664051529c81830578c78dc48d4c44e8aa4283d794bea931d5ccafb6ea993fe",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/CreamCotton_Color.png",
+      "bytes": 3381398,
+      "sha256": "65d6968550066c6cfa7832d9866487cca942f7653926bda5a437fab8f66060b7",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/CreamCotton_NormalGL.png",
+      "bytes": 5348918,
+      "sha256": "56c6f229ea6ed2bd747c319e463f107ac43fe59bf80c79030ec66c0ced168337",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/CreamCotton_Roughness.png",
+      "bytes": 1049927,
+      "sha256": "87c242ffd5741e304b5c6186443439fd94de8c56829674fa69ce93c31886ba42",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/NV_computer_monitor_office_a01_T_Metal_Glossy_A_Albedo.png",
+      "bytes": 557245,
+      "sha256": "a0e03d20dacb06c0cecec3556a9f3b4e244e9eafc7ccfdb642a3378f27b68b11",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/NV_computer_monitor_office_a01_T_Metal_Glossy_A_Normal.png",
+      "bytes": 55140,
+      "sha256": "373048a01084fc7c0ad25f3fe6aadee1ef10972729c2555a15e36e796c0ef51f",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/NV_computer_monitor_office_a01_T_Metal_Glossy_A_ORM_b.png",
+      "bytes": 3157,
+      "sha256": "92d103ae3b35360d5c817ca0287ddaf222ce4889a230003c99128f0c56eef900",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/NV_computer_monitor_office_a01_T_Metal_Glossy_A_ORM_g.png",
+      "bytes": 399325,
+      "sha256": "3a759913f3d141d562af470546b04e17befda2a1afc129acb2a7c01b9fc8f069",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/NV_computer_monitor_office_a01_T_Plastic_Black_A_Albedo.png",
+      "bytes": 828439,
+      "sha256": "987e858d11243c969a07ceb9c572f60939432e3d15db1c1ee9d8021883da98f0",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/NV_computer_monitor_office_a01_T_Plastic_Black_A_Normal.png",
+      "bytes": 750474,
+      "sha256": "eefc1dff9cab551580975d7a29620c0d51f1bc844e334364146448685274a1a8",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/NV_computer_monitor_office_a01_T_Plastic_Black_A_ORM_b.png",
+      "bytes": 1097,
+      "sha256": "0f4b1668d119f77ceb6b86645573f088ab2341d7b284314d5df0be7226ea5d91",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/NV_computer_monitor_office_a01_T_Plastic_Black_A_ORM_g.png",
+      "bytes": 629352,
+      "sha256": "9ee1869914baa0fb5a4a2eb57276922544ab505f1b4f101f94ee3e0dbe22f555",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/NV_computer_monitor_office_a01_T_Plastic_Blue_A_Albedo.png",
+      "bytes": 823642,
+      "sha256": "f6fc7ed55e7d0e946265b70c9a5f215ba0a0bfe87896fc360cdca25107b3a794",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/NV_computer_monitor_office_a01_T_Plastic_Blue_A_Normal.png",
+      "bytes": 919717,
+      "sha256": "37cb7d2e823e15e5a3d72544f70e868d1f7c607b93c4b2a93d464a98dcd4d81d",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/NV_computer_monitor_office_a01_T_Plastic_Blue_A_ORM_b.png",
+      "bytes": 1097,
+      "sha256": "0f4b1668d119f77ceb6b86645573f088ab2341d7b284314d5df0be7226ea5d91",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/NV_computer_monitor_office_a01_T_Plastic_Blue_A_ORM_g.png",
+      "bytes": 567713,
+      "sha256": "d17218e80bc20fc3fffd38979b929a4eb99343fbeab046ffbf7b9f1d0fe173d8",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/NV_computer_monitor_office_a01_T_Plastic_Glossy_Black_A_Albedo.png",
+      "bytes": 5335,
+      "sha256": "32931496c7417dfb5421ec0af20603426f51a40e553f32fb0d33e926d10249ef",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/NV_computer_monitor_office_a01_T_Plastic_Glossy_Black_A_Normal.png",
+      "bytes": 554831,
+      "sha256": "4eed18652a77addb389dfd518e111a8dead345c539592e6e614717476153e2e5",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/NV_computer_monitor_office_a01_T_Plastic_Glossy_Black_A_ORM_b.png",
+      "bytes": 1097,
+      "sha256": "0f4b1668d119f77ceb6b86645573f088ab2341d7b284314d5df0be7226ea5d91",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/NV_computer_monitor_office_a01_T_Plastic_Glossy_Black_A_ORM_g.png",
+      "bytes": 454536,
+      "sha256": "58007296bfe471d0ff3b91302eeacea9d9bb6e5e09d9dacd74640e5963b709c3",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/NV_computer_monitor_office_a01_t_officemonitor_a01_decal_albedo.png",
+      "bytes": 142652,
+      "sha256": "6c3c88158d4412bd4b6179dc12b3e600db1d10adc98270b6f1a146eda1078a81",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/NV_computer_mouse_office_b01_T_Plastic_Glossy_Black_A_Albedo.png",
+      "bytes": 5335,
+      "sha256": "32931496c7417dfb5421ec0af20603426f51a40e553f32fb0d33e926d10249ef",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/NV_computer_mouse_office_b01_T_Plastic_Glossy_Black_A_Normal.png",
+      "bytes": 554831,
+      "sha256": "4eed18652a77addb389dfd518e111a8dead345c539592e6e614717476153e2e5",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/NV_computer_mouse_office_b01_T_Plastic_Glossy_Black_A_ORM_b.png",
+      "bytes": 1097,
+      "sha256": "0f4b1668d119f77ceb6b86645573f088ab2341d7b284314d5df0be7226ea5d91",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/NV_computer_mouse_office_b01_T_Plastic_Glossy_Black_A_ORM_g.png",
+      "bytes": 454536,
+      "sha256": "58007296bfe471d0ff3b91302eeacea9d9bb6e5e09d9dacd74640e5963b709c3",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/NV_computer_mouse_office_b01_T_Rubber_Black_Glossy_A_Albedo.png",
+      "bytes": 540143,
+      "sha256": "8818082260fa4cc4adeb93842c278957542d66d46e4463d2f2ff026db823faf3",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/NV_computer_mouse_office_b01_T_Rubber_Black_Glossy_A_Normal.png",
+      "bytes": 485042,
+      "sha256": "507873951ab6e76db6ff6c52f496d90ac3da89870a1ff05da84e6384e42cc006",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/NV_computer_mouse_office_b01_T_Rubber_Black_Glossy_A_ORM_b.png",
+      "bytes": 1097,
+      "sha256": "0f4b1668d119f77ceb6b86645573f088ab2341d7b284314d5df0be7226ea5d91",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/NV_computer_mouse_office_b01_T_Rubber_Black_Glossy_A_ORM_g.png",
+      "bytes": 553943,
+      "sha256": "9366f49853f08cfcda92fccb03f89fff8bdcf8f547f92c4133c4b94b507eeb79",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/Oat_Color.jpg",
+      "bytes": 578874,
+      "sha256": "42695ac6e2212530826f444cc1990eda905240f218adfe3083fc534a9e7d1d66",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/Olive_Color.jpg",
+      "bytes": 636631,
+      "sha256": "c08100a66aade9e809252e0ebe45b83497bf4a9309ba2b5783880fb08099c9ba",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/Weave_Normal.png",
+      "bytes": 2833956,
+      "sha256": "e577146d77bb2444d64e943a4c269ad376cab59f7913b1c98b354fac9cfd8514",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/Weave_Rough.png",
+      "bytes": 793671,
+      "sha256": "a943792e9017b45269551d709582410cd0a81cee3f1c2df31200eca824516b0e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/ap_living_tv_program.jpg",
+      "bytes": 529710,
+      "sha256": "ad18df08f61d2a0a767c246fbc59c177284ea64e8512902e50600dd74955e168",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_13b2de22ec_color.png",
+      "bytes": 1006961,
+      "sha256": "e25fc15bcdde48738a4b9cbcd2f4f8d59c33c5ccd77e8e247376960d5c0cfa6c",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_13b2de22ec_normal.png",
+      "bytes": 1652652,
+      "sha256": "5ba7963207ffb1ee3a34df39b34641f9640ff96fa0e7d5fd5a1399c7e03a6ffe",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_13b2de22ec_rough.png",
+      "bytes": 815322,
+      "sha256": "73ba24ba8aa02982de9c2de13a3df9600fc581b7e64bcb35b3b825fa297ba421",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_1cae6f485a_color.png",
+      "bytes": 2419570,
+      "sha256": "f870c080cb3477d29e63b3a03f97604cf7bac6777e374efee34aa6dff2018d61",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_1cae6f485a_normal.png",
+      "bytes": 5779562,
+      "sha256": "9d5f24db5bf00aa49fceb515d98efa8db2d9d6f7f525931d878efbf34012d8fb",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_1cae6f485a_rough.png",
+      "bytes": 106750,
+      "sha256": "24ce1ffeec731080bba2e2080ad4bec189143a6d1944d34df1482c3bad54d630",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_2a21cbec59_color.png",
+      "bytes": 980173,
+      "sha256": "3ce918eba7d43e1e9d3478fa9ca898a37c0f94ef644215888fde338c6df54066",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_2a21cbec59_normal.png",
+      "bytes": 830777,
+      "sha256": "dff8f37327c6e6ba577b345b45dc2b1b6883acb0f9eca29f54ef7a45ce673186",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_2a21cbec59_rough.png",
+      "bytes": 20687,
+      "sha256": "4bb5977aa4fcce759e61ccacc1ccf144a1542b2e7c9ed1e153263c5d9b637311",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_3e884ae4f1_color.png",
+      "bytes": 924241,
+      "sha256": "34a8b6913468c6c98ec61a0f4bc5225007a6b2b42c02ab505bb586d591c7588f",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_3e884ae4f1_normal.png",
+      "bytes": 1516402,
+      "sha256": "a0f0c79522fe1b5218204b8caef3d9c80b94e8a096678f6db7241a20b65b72d2",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_3e884ae4f1_rough.png",
+      "bytes": 756882,
+      "sha256": "dc554cb645d9de3c63c76975a64bf73b08ce79950e8e1fac2b4c77221e89d2f2",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_4bce419ea6_color.png",
+      "bytes": 20061,
+      "sha256": "33f81ac2c18a9a9509d375365a6756ea415a5dc65fc7e5c1dd81159ae8504a61",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_4bce419ea6_normal.png",
+      "bytes": 1004622,
+      "sha256": "78d25d71658e74fe040b4d337895dae891d5a4d1389ae963b377d9b218833c14",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_4bce419ea6_rough.png",
+      "bytes": 20388,
+      "sha256": "ec30389c1d4742581bb87d3c71c89a8045606f818e4b0a3101dcc82970092e12",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_5adca25043_color.png",
+      "bytes": 2945839,
+      "sha256": "325c7493d93e5e52b09915d492068021d538f561766b9057a935340be14144aa",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_5adca25043_normal.png",
+      "bytes": 1313460,
+      "sha256": "f492b595d39ea88c5a787f82d6202663bea20cee67281f3485c20c296afd5d8e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_5adca25043_rough.png",
+      "bytes": 121401,
+      "sha256": "ed612f419c21a02bba3305c2a72f45c09437988f187b37540b345aa8792ce1e2",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_5fb16c70f4_color.png",
+      "bytes": 1125675,
+      "sha256": "78deca476c818cc17a913ec5e82ca77d10f3ec7d8504fbb159fd2f1c695fe89d",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_5fb16c70f4_normal.png",
+      "bytes": 1908096,
+      "sha256": "a0d25899f830012a704c26ea42ffa04598d68320389cfce451b6f478d067fe3f",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_5fb16c70f4_rough.png",
+      "bytes": 939726,
+      "sha256": "3ef9c9d5ed3c41091fee998313eefa6c621eea21e6e6b338f89c66d2ebfaa4cf",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_6beb5326d3_color.png",
+      "bytes": 49860,
+      "sha256": "bd0c0b258a440957f5ec163851771b1a4c1dfb0cdf67dedba927bdd267da3dc6",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_6beb5326d3_normal.png",
+      "bytes": 1056611,
+      "sha256": "0071c8855285ab94df3ab35d14a71ff1f2ce45f53d5a58db8c55630fbf5a6baa",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_6beb5326d3_rough.png",
+      "bytes": 500009,
+      "sha256": "f2ace9d200c09b02f0a97dc611b7af1bc808bdcce49d5a53a733567b901c0d5b",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_74b308382d_color.png",
+      "bytes": 93487,
+      "sha256": "6dcf4a391b68ea3851695b61c9f01e36c2d6586cb8e028f2ffe5498d382e9275",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_74b308382d_normal.png",
+      "bytes": 844822,
+      "sha256": "b6f27356830020a8599ceed9d38304822481ddaf7cc2f55c0e149e54ce9a455a",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_74b308382d_rough.png",
+      "bytes": 398518,
+      "sha256": "7664773bb3567718524720d3e8dfc88802eaf3a97b06aa5891b0e3716f9cbcf4",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_79faa415eb_color.png",
+      "bytes": 972451,
+      "sha256": "e78e955f886517d6c85ffaa952f6fc62f4bc04295d7d8f570dff84196e2547c3",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_79faa415eb_normal.png",
+      "bytes": 820219,
+      "sha256": "584f5d7683603a6aabfcefadf49aa3d0c645b26a205fd98c07ec9bc854b39ce0",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_79faa415eb_rough.png",
+      "bytes": 20457,
+      "sha256": "0b21d346520842921228992f120925029382dd98d2e5a9fd7748c26654c43c8c",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_833d115cfb_color.png",
+      "bytes": 684679,
+      "sha256": "1ca2ef553cdc63173c422d538f020c1e75bbe7c7e148b448fb6ce558aa27c8fa",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_833d115cfb_normal.png",
+      "bytes": 19478,
+      "sha256": "9c16c58c4f0124493a3c05f45a0749b2a2a53017e304f9a2d04f952b8ba853e0",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_833d115cfb_rough.png",
+      "bytes": 20893,
+      "sha256": "f368cb21754fa656d851bcfed9cd7822cba81e776ea5a58685c797bf0b2bfc47",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_9ec3d1ef20_color.png",
+      "bytes": 46546,
+      "sha256": "28eb11f7973b604750ceb938de1f5e299ce5e74d2cca5a6d043bee99277f4252",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_9ec3d1ef20_normal.png",
+      "bytes": 354760,
+      "sha256": "be6b469adefe6689111e359f5a9ddd7efa4230ed8b9e92f0feb8776ac0bc452e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_9ec3d1ef20_rough.png",
+      "bytes": 671355,
+      "sha256": "453ea9b5dea7df402fd686d712e41d7bc6494f54e00de56a35c01b3496560960",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_a818d2dc73_color.png",
+      "bytes": 948282,
+      "sha256": "6a96b6ab697632820eb7598bee07087b40419dbc174e7ab1ea4f67baf9ed05ce",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_a818d2dc73_normal.png",
+      "bytes": 997625,
+      "sha256": "a86dd04e0375601d85b268c56a333e9e986a12c39ad05f83c44459d4191be2d2",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_a818d2dc73_rough.png",
+      "bytes": 28513,
+      "sha256": "bd2df6cab1b007495909b8c99f936afdeec14a128ed5a9bb157f0add8f2e3a45",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_a98c7b661b_color.png",
+      "bytes": 264962,
+      "sha256": "aba149fd24f73b8659457c9b0d1e28a6dedbd0627fb7788ef9190702e2a0e948",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_a98c7b661b_normal.png",
+      "bytes": 193203,
+      "sha256": "0cde9cec209a01193e68bc73a522dec35be8d5b78ae1de26ad6d72b441c271be",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_a98c7b661b_rough.png",
+      "bytes": 187946,
+      "sha256": "046e4241963e0171276a03f4851155cc1b2c1cc9eb2c23934cf4b6e4e84a334f",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_b86262f9bc_color.png",
+      "bytes": 63276,
+      "sha256": "d474a464670a6998984aff0fc5edd024bebb6753a2123a69d8f540ef3d72ea6e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_b86262f9bc_normal.png",
+      "bytes": 15960,
+      "sha256": "9d635534e475c7dc60f869767dbd9b0f37a94ddd7aa9a7b98642a6bd4febe8bc",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_b86262f9bc_rough.png",
+      "bytes": 134205,
+      "sha256": "58078fe710c98ca828fb9fbd5844c1d59824759ad9c3959454ab2fa248890a5d",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_bafc70625b_color.png",
+      "bytes": 1327866,
+      "sha256": "05a39538f71b0c10fe3d827a91532d20ec6a6557a1108e178695ffb95e9bd070",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_bafc70625b_normal.png",
+      "bytes": 1333091,
+      "sha256": "0e71079a6fdf01d01b9ddfca96dc96ba3ca0e9345ffa2077ecb76ab7ddeb995c",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_bafc70625b_rough.png",
+      "bytes": 75515,
+      "sha256": "62cdf9c9cdfcf32369ff9669a3c4cf6d60a301bd9067e494ecde5fe32b8ab452",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_c647ebb5d4_color.png",
+      "bytes": 12944669,
+      "sha256": "d348e6f1948c5f2b9a0e5928004089f2b85fa9c63157d75ad2e00efe0adb8457",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_c647ebb5d4_normal.png",
+      "bytes": 18617424,
+      "sha256": "1e2062d5e251e38ee53d9d287696118ae34cc6bce3be04bf7c5dadc75885f240",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_c647ebb5d4_rough.png",
+      "bytes": 10536794,
+      "sha256": "ed50f236cafbe31b36392c6e2a83636fb28f0dd1c510f7ad5f17b5717baae9a2",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_cbcb9c9e86_color.png",
+      "bytes": 12086215,
+      "sha256": "3eea674fd9e387eedc6ed44ebbfda7fd3dea0fe9ca3fa47b0ce41a9e29ae1421",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_cbcb9c9e86_normal.png",
+      "bytes": 17220956,
+      "sha256": "62eba554335d6c10c7365f66e26ec115f38a923ebf25dc5b2fb0c02e9b4a571d",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_cbcb9c9e86_rough.png",
+      "bytes": 9606329,
+      "sha256": "00a4dd2fa6070c00ef4a265b0056e905208fe672e06358c2fc3bb99f2c4d91b0",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_d6c5fe3e9f_color.png",
+      "bytes": 449489,
+      "sha256": "68c1fd34ee39518c2caf3485452ae5c5ac658dd9004575f51ed88af00ed798b4",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_d6c5fe3e9f_normal.png",
+      "bytes": 533975,
+      "sha256": "8aba98b15fa9056c0ae143fff1b068464d549b37331170c5ffaecaa32ea3dd85",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_d6c5fe3e9f_rough.png",
+      "bytes": 39970,
+      "sha256": "e45be3455270ff85e518087e9cc54ebd216b74d9ec731432b91ecce95cb31c7e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_df7ab8c4a0_color.png",
+      "bytes": 752495,
+      "sha256": "61e8ccce1d08bfdb637b30609edc78596fbc45afab4492d8a412ee18820e0b61",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_df7ab8c4a0_normal.png",
+      "bytes": 926456,
+      "sha256": "6b3b4bdf6c6a1979cd8bb5814c45732c5b36bf8fc7e3f0010e05584216606aff",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/baked_df7ab8c4a0_rough.png",
+      "bytes": 692059,
+      "sha256": "7ce37b8226b1ca5b5c945d745ade6fd0d8c2b640eaabae45384a4de1b434dbb3",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/banana_Color.png",
+      "bytes": 2993651,
+      "sha256": "c39278d1aed6190ae20546a50615e1c0310151c5be22cf248f2d512a30a336ee",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/banana_NormalGL.png",
+      "bytes": 5001670,
+      "sha256": "98b7afb4ef548da3bba8218fae5dcbe4120aaf2849fa6ede42c7c31a4d68908a",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/banana_Roughness.png",
+      "bytes": 264142,
+      "sha256": "b2cf120710cd8348d536a3e955852d6f125ebfbce38d36da62d680151f0b44c8",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/bath_satin_tile_color.png",
+      "bytes": 110515,
+      "sha256": "f75651b04ea2ba4e21b7a64ec84d87d77e025d88722ca9508fb08c3375cd105a",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/bath_satin_tile_normal.png",
+      "bytes": 239934,
+      "sha256": "3902f70fc6f0de9214400b457daec62626869d7376bf5eebe153307e28ac1e2d",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/bath_satin_tile_rough.png",
+      "bytes": 88113,
+      "sha256": "869bbc5cdb7dad24ac948c2728c221e09944e116bf9178287b0d20ff004d5891",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/bath_terry_color.png",
+      "bytes": 391602,
+      "sha256": "237eedbb2831c61557c1b64d46aa1b9a04c1a9fd0b805de97e9d484a1d4b99c7",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/bath_terry_normal.png",
+      "bytes": 2572028,
+      "sha256": "9986f1c04f642a773827a3a29b718fe9b0146e559f7df29646a9e53806273fd2",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/bath_terry_rough.png",
+      "bytes": 726264,
+      "sha256": "0515c3ebb989ad56c17e6a49d6cba0d5707816c7e8856120eaf09ab6ce09b767",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/bed_case_left_color.png",
+      "bytes": 976559,
+      "sha256": "ef7eb1e2513181fca725ead82ba28edb06ec9892b4fa66c82745ecfbd9190f60",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/bed_case_linen_normal.png",
+      "bytes": 3305696,
+      "sha256": "b2585146e45f27979b4e3a9a0d6302d6a9420260500dd548aa1d437809094aab",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/bed_case_linen_rough.png",
+      "bytes": 5047,
+      "sha256": "beccbd22c1b1ed74ad4b292a23077e926a6aab844780f6d9cf36f6396b805604",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/bed_case_right_color.png",
+      "bytes": 975796,
+      "sha256": "450fa8ac9f03d8bab3e48937c6a564ad5de725e96cf8753979267212d00c1315",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/black_plastic_color.png",
+      "bytes": 5337,
+      "sha256": "8fdf576a4fa17fd01147cebc5248b3120abf299807d44a3d4d0948fe7f16674b",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/black_plastic_normal.png",
+      "bytes": 691411,
+      "sha256": "caf1cc819538a02e93019a35049804f23c8366df8e2799d5de1904a51d93f04e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/black_plastic_rough.png",
+      "bytes": 302861,
+      "sha256": "5ca7bdc26b9dfbfc77f735c56e506ca9376b3b3a02a3d3b4714202afc886a7ef",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/brushed_steel_color.png",
+      "bytes": 5339,
+      "sha256": "90f09f205deb8cb7538cc42c602f14a4d489ca83ce50bb2332b66e37951fe0bb",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/brushed_steel_normal.png",
+      "bytes": 1823172,
+      "sha256": "03b6af9f4a7006fc0cc3a413ecffcfb5f841a0c75e8601d008cb73dd876a0e77",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/brushed_steel_rough.png",
+      "bytes": 246623,
+      "sha256": "a6bca8d60296adeeddd3a45cf02e8353cd89c410834d24c2f031a1c1cb5b1a92",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/cola_wrap_print.png",
+      "bytes": 179151,
+      "sha256": "048b831b4f7b55a54e5f4fad5b2292c7d1070772a5048b841a2a2f7ea5b1f756",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/desk_key_legends.png",
+      "bytes": 46165,
+      "sha256": "9a7febd75c2fddad98dc7f6c14ab3cce7f2bba5a523064952ccfb4fd3aa6ad4c",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/fabric_gray_color.png",
+      "bytes": 488495,
+      "sha256": "6db746fe7694a661fee24dd3cb4a4641845958898b817b52546faf2856027647",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/fabric_gray_normal.png",
+      "bytes": 2624160,
+      "sha256": "e2cf2708e06d65f4fa53d8f1f37f4e728deedf05958eea716ba0be00b884f0a8",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/fabric_gray_rough.png",
+      "bytes": 254831,
+      "sha256": "05fe77c4db6f21cdb4606ccdaee682e8cda47a3c7010415c3b41db30215d7a7c",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/fabric_taupe_color.png",
+      "bytes": 706918,
+      "sha256": "68eccffeea06e6398279a81c4817579c22f09aad408fae12607c6e10c9bdde9e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/fabric_taupe_normal.png",
+      "bytes": 2624160,
+      "sha256": "e2cf2708e06d65f4fa53d8f1f37f4e728deedf05958eea716ba0be00b884f0a8",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/fabric_taupe_rough.png",
+      "bytes": 254831,
+      "sha256": "05fe77c4db6f21cdb4606ccdaee682e8cda47a3c7010415c3b41db30215d7a7c",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/fabric_teal_color.png",
+      "bytes": 499592,
+      "sha256": "72a94ac456697bede8871ff3df34761b9b0047f86549e0a0fedeaf7347339122",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/fabric_teal_normal.png",
+      "bytes": 2624160,
+      "sha256": "e2cf2708e06d65f4fa53d8f1f37f4e728deedf05958eea716ba0be00b884f0a8",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/fabric_teal_rough.png",
+      "bytes": 254831,
+      "sha256": "05fe77c4db6f21cdb4606ccdaee682e8cda47a3c7010415c3b41db30215d7a7c",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/floor_tile_color.png",
+      "bytes": 469150,
+      "sha256": "026306d6e0f2d4d57b90bf4d5704a4dbac1b09ee27221bbc9dbfff9a73986e8b",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/floor_tile_normal.png",
+      "bytes": 715419,
+      "sha256": "528b5a27a37ba6bf100d2f9fab9e3750bcebb387bf07df4518f539119c264c44",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/floor_tile_rough.png",
+      "bytes": 152116,
+      "sha256": "d4237d60ff7a5a41d204c5233c6f2869117b0df3c18b9f5bc909e64c20b21f88",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/living_study_jacket.png",
+      "bytes": 22421,
+      "sha256": "19e50fd814ffac0cd6b24e51b78490147924585d590e6754b05d180852e7ee41",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/met_36490.jpg",
+      "bytes": 103306,
+      "sha256": "681728adc3d32bb3cd106b789b16b4ce8aca6c52d511afb74174021c0228017c",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/met_39798.jpg",
+      "bytes": 174603,
+      "sha256": "fdc699be0b89df85c75135979dde9ccac33fbbd5b9716f74780980a7d5ded070",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/oak_veneer_color.png",
+      "bytes": 1352987,
+      "sha256": "1f118d1fb6e3c6f7739f0457875deafdf5baa2a354c51116d07cfc3e55af840c",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/oak_veneer_normal.png",
+      "bytes": 1542520,
+      "sha256": "3efb21058df6c66db49c5a4994538af6cb5a4b1426c1584e0bef1105e7a08fb3",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/oak_veneer_rough.png",
+      "bytes": 240723,
+      "sha256": "9b1f91e8319dda3ec7fb9f272be20e58c7dd95f989994e82220dafee5ecc92c7",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/potted_plant_04_arm_2k.jpg",
+      "bytes": 1480527,
+      "sha256": "95fed5f61ce04485b9233f81459fa4f2c7e51ed93a96f8e4470a0db75ce16288",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/potted_plant_04_diff_2k.jpg",
+      "bytes": 1804144,
+      "sha256": "088004de42f405aaa5e14b22f9376e066d3b1ba58e957ad7a67a14697f086bcf",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/potted_plant_04_nor_gl_2k.jpg",
+      "bytes": 2723926,
+      "sha256": "d4ba8dce3a46ab10bf95cf643838222f50778c718fe16acf0f95cba9b599b8a7",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/room_fine_eggshell_color.png",
+      "bytes": 144653,
+      "sha256": "9e4f3ac364f5e2488c2d2df9dd41f4e6b66a346bdf7ca41d63c48c43cdfd35ff",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/room_fine_eggshell_normal.png",
+      "bytes": 474698,
+      "sha256": "a170b50a3308021fb79b47b9f1bfedff562ac9982f75b9b205274dfe338dd797",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/room_fine_eggshell_rough.png",
+      "bytes": 250743,
+      "sha256": "6709dad11a1d76477fc28de8df89d6f75a40f85ca038814809b386fed8eaac20",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/rug_color.png",
+      "bytes": 721543,
+      "sha256": "1a9c6555c3cd6b9ea953fd4f2b3bd8da6658ca26a23f4e32366915c94436015d",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/rug_normal.png",
+      "bytes": 2647561,
+      "sha256": "44394a8aa9cd3d73fe144767ba022283fb4d91469ea6d627013f6e6fdff11149",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/rug_rough.png",
+      "bytes": 237994,
+      "sha256": "b8b609f7b6ed631c666aa15ea967de6f6b37e55b97aee0a18e31640e9054b0ba",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/screen_desktop.png",
+      "bytes": 33206,
+      "sha256": "259b3ed0c61723716e8cd019a2ac6eca6eb05c65436b05fd59a75f20a6f08c7b",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/utility_glaze_albedo.png",
+      "bytes": 1665898,
+      "sha256": "548bc27077b320962ce26e074d543676684971c3347f396945a248c1d822ab25",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/utility_glaze_normal.png",
+      "bytes": 593648,
+      "sha256": "28953159dde47dfff8084a45bb3c4a42f660ab891d09a0f26b49df9615d9a3b0",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/utility_glaze_rough.png",
+      "bytes": 736424,
+      "sha256": "04fe05e1ea9155c5f4185e0e83eb1450e1f24a4f05c8ee70a31e8f50eb20fc16",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/white_satin_color.png",
+      "bytes": 5338,
+      "sha256": "65432b344a7a3669bf565ab58e74fcbfbadac6041098ac46106cb1dcb4e3bb2f",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/white_satin_normal.png",
+      "bytes": 318717,
+      "sha256": "9c48388dcc9291f04f6ace44757c99412f3c6f3890d441defff333dd603eed6c",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/white_satin_rough.png",
+      "bytes": 220742,
+      "sha256": "c6797b0326bfcbfb4065a61f8bbe304173b05e64e7aafa85b3a7f0ec262a2bec",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/wood_repeat_17f8021c_color.png",
+      "bytes": 4412514,
+      "sha256": "3adc7fddffa797eda1232d7c64af347c8ff0bcc3a253e0d0dad36390a46b6632",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/wood_repeat_17f8021c_normal.png",
+      "bytes": 83353,
+      "sha256": "eb0a2363acd4bd611f8614b7384b202e80c40cecc889716a514e335ca94f7679",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/wood_repeat_17f8021c_rough.png",
+      "bytes": 59579,
+      "sha256": "257587c3d29a1d9d272e3b347ae13ad01310b80ed78ba46f56af05e75372f02e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/wood_repeat_3633c0e2_color.png",
+      "bytes": 5721804,
+      "sha256": "1c91ab3ed03e52b669c54b9f9fd5e8b7f5334923ac7b85950e8cfe00d7f27141",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/wood_repeat_3633c0e2_normal.png",
+      "bytes": 2989993,
+      "sha256": "31c4b77ed01b9d0745945f02212f6f9ab426bc38b8856bd7f42bdeb0df946341",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/wood_repeat_3633c0e2_rough.png",
+      "bytes": 59578,
+      "sha256": "482c213ad06babe895f5064dad90674cee84d285a8c32b36ab6a32c7246a7b42",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/wood_repeat_4b25c94f_color.png",
+      "bytes": 6476960,
+      "sha256": "0a947bd7065c8ffebe3fa6d75740c578809614c213ce10bb34605bb039a3b42e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/wood_repeat_4b25c94f_normal.png",
+      "bytes": 4395965,
+      "sha256": "46883d050d01d1d542f38ec9ab97801c69f6105cd76ebce035a200200a1f424c",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/wood_repeat_4b25c94f_rough.png",
+      "bytes": 2538412,
+      "sha256": "843a800b4d28e4404617ca155ab02947330cb767dc86f6a8405e4593017752d5",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/wood_repeat_bb8cafdd_color.png",
+      "bytes": 5721804,
+      "sha256": "1c91ab3ed03e52b669c54b9f9fd5e8b7f5334923ac7b85950e8cfe00d7f27141",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/wood_repeat_bb8cafdd_normal.png",
+      "bytes": 59579,
+      "sha256": "123eadc1c58faf317e13bbb0a6e11d0526740a2f4c733c6b41d7f952a9f1c704",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/wood_repeat_bb8cafdd_rough.png",
+      "bytes": 59579,
+      "sha256": "257587c3d29a1d9d272e3b347ae13ad01310b80ed78ba46f56af05e75372f02e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/wood_repeat_d9bf71cd_color.png",
+      "bytes": 5721804,
+      "sha256": "1c91ab3ed03e52b669c54b9f9fd5e8b7f5334923ac7b85950e8cfe00d7f27141",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/wood_repeat_d9bf71cd_normal.png",
+      "bytes": 2989993,
+      "sha256": "31c4b77ed01b9d0745945f02212f6f9ab426bc38b8856bd7f42bdeb0df946341",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/look/textures/wood_repeat_d9bf71cd_rough.png",
+      "bytes": 59578,
+      "sha256": "482c213ad06babe895f5064dad90674cee84d285a8c32b36ab6a32c7246a7b42",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/0097a3818e7eee0e_a5fdf5c8beeb_albedo.png",
+      "bytes": 261,
+      "sha256": "0097a3818e7eee0e91b307a3082a11612d6d1cdd878313ce20871c8dd1136036",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/01f5fcd90e1c8ef3_5db1d05ef7c2_albedo.png",
+      "bytes": 262,
+      "sha256": "01f5fcd90e1c8ef37bec64d57a784b57413ae9441910af7280e3f9c4b8b14301",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/02128b0304d0e115_018fa96a4471_albedo.png",
+      "bytes": 262,
+      "sha256": "02128b0304d0e115f471c120b5df308ecf93fc78c582875fda56ed3bcf41cc27",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/04402064664bb987_2da41ab44e7f_albedo.png",
+      "bytes": 261,
+      "sha256": "04402064664bb9870324c8ac12b7cbf4adc1ec0882cf9e0f60f13160cd2498b1",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/069e45b6a5e80923_6e47308b6e93_albedo.png",
+      "bytes": 262,
+      "sha256": "069e45b6a5e809239d7e2d99b96ddfb3d5be3a71df4d33b874021886dc59831e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/08e5ee71b8c48009_0451f7d3ce20_normal.png",
+      "bytes": 475151,
+      "sha256": "08e5ee71b8c48009dd34ab3b6a295e5241324c68c04b3f34a81aac3a9f96a31e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/08e5ee71b8c48009_df8776454047_normal.png",
+      "bytes": 475151,
+      "sha256": "08e5ee71b8c48009dd34ab3b6a295e5241324c68c04b3f34a81aac3a9f96a31e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/0922c7edcdd04354_938f351d9373_albedo.png",
+      "bytes": 960599,
+      "sha256": "0922c7edcdd04354bff0e8c3daba1f48e716cb50504afb8264b3f59c9b7e4c17",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/0f0204f3dfc1bf6d_woven_rug.png",
+      "bytes": 804433,
+      "sha256": "0f0204f3dfc1bf6de2c7b5675ce36b88b7f43fcc2d12283d708ce1901f096e4e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/0f7c2919ecff8a50_094ba31d441e_albedo.png",
+      "bytes": 1070542,
+      "sha256": "0f7c2919ecff8a5099d4bd49f788152dc13a8f34ea8594d0c6229cb8e1c58869",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/0fcbcdb21b91dd50_plaster_soft.png",
+      "bytes": 737242,
+      "sha256": "0fcbcdb21b91dd503e86b947a09ab90f36db04a1b70faf73b1d6e9f78e81006f",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/12089677b8e81d80_01c91d402dcb_normal.png",
+      "bytes": 297082,
+      "sha256": "12089677b8e81d80a6d3a256219dcaad7ca2efd6c6917b7d3f9f57eb45a9ac64",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/12089677b8e81d80_07ad2ef1607d_normal.png",
+      "bytes": 297082,
+      "sha256": "12089677b8e81d80a6d3a256219dcaad7ca2efd6c6917b7d3f9f57eb45a9ac64",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/12089677b8e81d80_094ba31d441e_normal.png",
+      "bytes": 297082,
+      "sha256": "12089677b8e81d80a6d3a256219dcaad7ca2efd6c6917b7d3f9f57eb45a9ac64",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/12089677b8e81d80_1d97d0847780_normal.png",
+      "bytes": 297082,
+      "sha256": "12089677b8e81d80a6d3a256219dcaad7ca2efd6c6917b7d3f9f57eb45a9ac64",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/12089677b8e81d80_79faa415eb62_normal.png",
+      "bytes": 297082,
+      "sha256": "12089677b8e81d80a6d3a256219dcaad7ca2efd6c6917b7d3f9f57eb45a9ac64",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/12089677b8e81d80_8811b2d9e1ca_normal.png",
+      "bytes": 297082,
+      "sha256": "12089677b8e81d80a6d3a256219dcaad7ca2efd6c6917b7d3f9f57eb45a9ac64",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/12089677b8e81d80_bafc70625bfe_normal.png",
+      "bytes": 297082,
+      "sha256": "12089677b8e81d80a6d3a256219dcaad7ca2efd6c6917b7d3f9f57eb45a9ac64",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/12089677b8e81d80_bb504df04817_normal.png",
+      "bytes": 297082,
+      "sha256": "12089677b8e81d80a6d3a256219dcaad7ca2efd6c6917b7d3f9f57eb45a9ac64",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/13bc1841adc0c486_d425b1482ff3_albedo.png",
+      "bytes": 261,
+      "sha256": "13bc1841adc0c48610e9d146a60d1676ff7a368fa6383e950e64d6113e371d34",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/1d7313ac95ac4f2e_63ae3df786f2_normal.png",
+      "bytes": 1596816,
+      "sha256": "1d7313ac95ac4f2e674e5fb21a1a8e7bae420d3bae6bac102fcecd0b605cd1d6",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/21707c550fc1cdb5_limestone_tile.png",
+      "bytes": 734890,
+      "sha256": "21707c550fc1cdb5b31ddc9e2550b0c7965e5486aadf88b3a0a2bd8e80a0732e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/2280ae94060be7da_1d97d0847780_albedo.png",
+      "bytes": 756573,
+      "sha256": "2280ae94060be7da6a76b1e90bed8ce61b25839b3861396ffef7defb0b3daa29",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/2280ae94060be7da_8811b2d9e1ca_albedo.png",
+      "bytes": 756573,
+      "sha256": "2280ae94060be7da6a76b1e90bed8ce61b25839b3861396ffef7defb0b3daa29",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/272de926e4535fe8_938f351d9373_normal.png",
+      "bytes": 824357,
+      "sha256": "272de926e4535fe854f99886d3b4245fe37252b5b84a97218d29a65b297dd8ea",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/3055d562947da5bc_ddfcb6b4bf2a_albedo.png",
+      "bytes": 261,
+      "sha256": "3055d562947da5bc219d573e31775e9846913cdeb513e05d6e7c6c86dadfd0fc",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/330df840dd0b24e4_79faa415eb62_albedo.png",
+      "bytes": 1095968,
+      "sha256": "330df840dd0b24e450470577f7047465db58af2195e828907ccb833ff4386ae7",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/35554aa0e8d1c4a0_07ad2ef1607d_albedo.png",
+      "bytes": 1049334,
+      "sha256": "35554aa0e8d1c4a0e87ab045aa1ce53b862c29824d4cea1ec6031ff4df27dc87",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/3ac3b73ca29132a4_12613bbd055c_albedo.png",
+      "bytes": 262,
+      "sha256": "3ac3b73ca29132a48a66e498aaaac9c3f720634581c4d87f9032a91cddac8a5a",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/4061ad6b52122e38_c80738886c4a_albedo.png",
+      "bytes": 262,
+      "sha256": "4061ad6b52122e383461adb2744cba6b362792a4ef582e7fa08b315aa9cbb4ea",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/4706bb3477ea5e46_3DPear004_SQ-2K-JPG_NormalGL.jpg",
+      "bytes": 3541674,
+      "sha256": "4706bb3477ea5e46e353cee4d026e8dcf506a38faa3cd2821f3ee4191262c70c",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/47ba87ae1075534b_3DLemon001_SQ-2K-JPG_Roughness.jpg",
+      "bytes": 784309,
+      "sha256": "47ba87ae1075534bc41842f025d5069acf8cf2f536ba95fc97c270bffd61f765",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/4ad1e3e4b3a05a7f_c3b0e205dd02_albedo.png",
+      "bytes": 262,
+      "sha256": "4ad1e3e4b3a05a7fa171dfcacef9b5c4067b7a0e77125d3c5d22516eab05adcc",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/4c4bb5b9cc8f186b_4bce419ea67f_normal.png",
+      "bytes": 34666,
+      "sha256": "4c4bb5b9cc8f186bf8afa86c659aa40d8c89fc774e554469f7eb82322d6d11d2",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/4f34c951594d710c_c006c7e3ab14_albedo.png",
+      "bytes": 261,
+      "sha256": "4f34c951594d710cf410189005a5b15db8eb23c9c1773a2dd8a7346502d03c16",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/4f60c6a538a316ff_a79065e4ed77_albedo.png",
+      "bytes": 261,
+      "sha256": "4f60c6a538a316ffcf4af6997bc6d0c3d25949c7d6dac38e1dae073658dab27b",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/5163ef2f0f1cb1a1_3DApple002_SQ-2K-JPG_NormalGL.jpg",
+      "bytes": 2189881,
+      "sha256": "5163ef2f0f1cb1a1bcd4f902eaac4338b1104afb0ca0ee4fab9fee0f31f7324e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/566360b9b10b4fe3_oak_normal.png",
+      "bytes": 5984457,
+      "sha256": "566360b9b10b4fe333baa5ef6ecc1789c58912ead73f7a66e1663fba175031df",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/57d57b917e058270_2c2098446980_albedo.png",
+      "bytes": 701761,
+      "sha256": "57d57b917e058270355d21639f1836a9932481eed20c85a62e57734519643065",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/5861a740049eee28_3DApple002_SQ-2K-JPG_Roughness.jpg",
+      "bytes": 470674,
+      "sha256": "5861a740049eee2802db18c534dc2a3dde0500247c75dc1700794c5b8f27aabf",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/58dea0bc8df8a96f_2c2098446980_normal.png",
+      "bytes": 15967,
+      "sha256": "58dea0bc8df8a96ffc1520dd0e3f50179cad0a7c20d3191b17200d41d49d4010",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/5b69446ea307d53e_63ae3df786f2_albedo.png",
+      "bytes": 1218277,
+      "sha256": "5b69446ea307d53e720b6a7c6927164e6eb4dfa849f6129b97c6a2a522a18e91",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/61a3f75e2a90a5c4_f88517583028_albedo.png",
+      "bytes": 1512995,
+      "sha256": "61a3f75e2a90a5c43bc1fd7a9591f8285b53000450ee8ba13ae423f0594aaf3d",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/623f8bc267ef26ed_35aa2e75782f_albedo.png",
+      "bytes": 262,
+      "sha256": "623f8bc267ef26edadf12020b3ecedbef0b8484307c8b247122f499fafb6ba2a",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/65345920519e0da4_floor_oak.png",
+      "bytes": 1590823,
+      "sha256": "65345920519e0da4d57908107f88d2c6ae78b5b1ef0bd2deb533322b1c8e929f",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/6fe64a71654489b5_3DApple002_SQ-2K-JPG_Color.jpg",
+      "bytes": 2157382,
+      "sha256": "6fe64a71654489b514c65f759844c8b0c0669e0f222894620f4cfc7941752707",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/71add417a2fbf2f4_8b9c2aa0fbe8_albedo.png",
+      "bytes": 262,
+      "sha256": "71add417a2fbf2f4d6317bb959550f77b6ec47f58a255832c315e718d92d1ebc",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/7e9136bec2c6ba26_ebbf321f3a24_albedo.png",
+      "bytes": 262,
+      "sha256": "7e9136bec2c6ba2608913cce9b4de999575763b58abc9e559c1ed06952444852",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/7f5bb0782a98e81c_c2a5ca3329ef_albedo.png",
+      "bytes": 262,
+      "sha256": "7f5bb0782a98e81c0843630fb7f7d0ce24011b0923ba2ed451d9e1519dbb495e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/8664051529c81830_3DPear004_SQ-2K-JPG_Roughness.jpg",
+      "bytes": 1261259,
+      "sha256": "8664051529c81830578c78dc48d4c44e8aa4283d794bea931d5ccafb6ea993fe",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/8c3802d294a2b0c5_oak_color.png",
+      "bytes": 5721797,
+      "sha256": "8c3802d294a2b0c53720fbc26af83a648debc9ff005e0afb891b22082d1f1be7",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/8c3802d294a2b0c5_reference_apartment_details_oak_color_jpg.png",
+      "bytes": 5721797,
+      "sha256": "8c3802d294a2b0c53720fbc26af83a648debc9ff005e0afb891b22082d1f1be7",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/8d0339200c9e20da_02be9d1351e5_albedo.png",
+      "bytes": 262,
+      "sha256": "8d0339200c9e20da0371709fec748d5343cd1b8ed2060abdeff1c02fe259da4a",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/90a1fb09b1e8f100_7d210f3c5312_albedo.png",
+      "bytes": 262,
+      "sha256": "90a1fb09b1e8f100ca184fabeb1af2e8a02ef1313af328030689d76afff4a926",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/96d9f126663ab358_39be15b2b450_albedo.png",
+      "bytes": 261,
+      "sha256": "96d9f126663ab3589fd1b002eaa3a2e6541ade6833c39d737884e9f6e1f6da43",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/98b7afb4ef548da3_banana_NormalGL.png",
+      "bytes": 5001670,
+      "sha256": "98b7afb4ef548da3bba8218fae5dcbe4120aaf2849fa6ede42c7c31a4d68908a",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/9b479317365bf536_5cf4e1f8113d_normal.png",
+      "bytes": 15953,
+      "sha256": "9b479317365bf5366d4298ef32290e0a1dc9ffd4a0e0b13d54b0e057cb7ae491",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/aa7e8817847abea4_dfa2cf91f835_albedo.png",
+      "bytes": 1141229,
+      "sha256": "aa7e8817847abea405d0334baad713044d63a3cb0772902de52b9e58b92d6b81",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/add3a7b652acee93_3DLemon001_SQ-2K-JPG_Color.jpg",
+      "bytes": 1730105,
+      "sha256": "add3a7b652acee931366e7bff52a62176b34736a0036831f85808a729d0f3a49",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/af64e120538fcd0d_b86262f9bc89_albedo.png",
+      "bytes": 262,
+      "sha256": "af64e120538fcd0d3a6846a1fd7db07adcb30d4e03613e9f2a4af87a24a26665",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/b2cf120710cd8348_banana_Roughness.png",
+      "bytes": 264142,
+      "sha256": "b2cf120710cd8348d536a3e955852d6f125ebfbce38d36da62d680151f0b44c8",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/b7a86c69f759027d_0451f7d3ce20_albedo.png",
+      "bytes": 1534728,
+      "sha256": "b7a86c69f759027d7ac8d778eb63240202bb383189e116378934ec62ab2fc39e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/b7a86c69f759027d_385d15f360dd_albedo.png",
+      "bytes": 1534728,
+      "sha256": "b7a86c69f759027d7ac8d778eb63240202bb383189e116378934ec62ab2fc39e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/b7a86c69f759027d_df8776454047_albedo.png",
+      "bytes": 1534728,
+      "sha256": "b7a86c69f759027d7ac8d778eb63240202bb383189e116378934ec62ab2fc39e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/c17f873a265bd804_dbbaa083dcb5_albedo.png",
+      "bytes": 262,
+      "sha256": "c17f873a265bd804c44f1a38f642553a1a6c5c486d5a8f0e987d5d5e261c4a53",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/c39278d1aed6190a_banana_Color.png",
+      "bytes": 2993651,
+      "sha256": "c39278d1aed6190ae20546a50615e1c0310151c5be22cf248f2d512a30a336ee",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/c46e174c16d35e2d_bb504df04817_albedo.png",
+      "bytes": 1029066,
+      "sha256": "c46e174c16d35e2d982ce38ca24f58e6c1cf3777e27eee54cdf34f414f30c719",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/c5b7d97515c64dc8_0c8c3fae8659_albedo.png",
+      "bytes": 261,
+      "sha256": "c5b7d97515c64dc8e0d18f47e8324287fe74e46222515b2e6c934cf62b91cb1d",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/c653846a521ce05b_linen_neutral.png",
+      "bytes": 799631,
+      "sha256": "c653846a521ce05be40a6bba09c4d5c24738305243330a4dff57ccf4a3f8e4da",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/c6936d5801cb1ac9_dc3d50da8dac_albedo.png",
+      "bytes": 262,
+      "sha256": "c6936d5801cb1ac9d9e820f48e1d95874bd1ea973e747cd11fc582eb3d9dfdda",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/c7ce074a7505dc96_dfa2cf91f835_normal.png",
+      "bytes": 1285589,
+      "sha256": "c7ce074a7505dc96d595a34a468c02c55f24fd05b1570c29b659ddf7109fccd3",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/cbe42880ffbb474b_bafc70625bfe_albedo.png",
+      "bytes": 968659,
+      "sha256": "cbe42880ffbb474bc3caf7ffb23f25280cabc25238f6dd508a5807c775b5763f",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/cef208c50d4854ff_01c91d402dcb_albedo.png",
+      "bytes": 1080308,
+      "sha256": "cef208c50d4854ffa6ad6fd6b55f4458de40d21a250fe6b176ff673150b9a330",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/cf2196bf8e76e633_5edc9b637a2f_albedo.png",
+      "bytes": 261,
+      "sha256": "cf2196bf8e76e633b76b099c13e91a042a8f5b6faa3ee22462b4d2de3480abde",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/dbbf12ec180e74d7_7c60950dc2bf_albedo.png",
+      "bytes": 262,
+      "sha256": "dbbf12ec180e74d7ee145a534e2e33f7844520b2a30108b59ea2c92f44fef164",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/dec50cb1a44de241_69e2a20e6791_albedo.png",
+      "bytes": 262,
+      "sha256": "dec50cb1a44de241ffd268c78347fd683b06b7a88a254a703b16d88b2994de6c",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/df37a033443107e1_08f4982bca77_albedo.png",
+      "bytes": 262,
+      "sha256": "df37a033443107e1a50d3d7637da97478e6074e73f059d4a38722de992248211",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/e0b29b8a913b9033_c66a378caaae_albedo.png",
+      "bytes": 838820,
+      "sha256": "e0b29b8a913b903310ba6e10069a40b3a46f58fb4a4b521fef51cb81022eb6b1",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/e1f37e5af2a4a844_4bce419ea67f_albedo.png",
+      "bytes": 15955,
+      "sha256": "e1f37e5af2a4a844d450d6c116e156950373e0b4b0e05266a92dcbc69ecea24c",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/e2240eaf99bd6513_b88dec590b79_albedo.png",
+      "bytes": 261,
+      "sha256": "e2240eaf99bd65133d17fa398754ca2b8dd90e67f820301f1b8a4c17f3fc84d5",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/e5c0650daf5886eb_3DLemon001_SQ-2K-JPG_NormalGL.jpg",
+      "bytes": 3169847,
+      "sha256": "e5c0650daf5886eb7c85d9d206f29146bd09d32efe6609a993f213cad720f4f7",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/e74b0bc447dacdff_f88517583028_normal.png",
+      "bytes": 70790,
+      "sha256": "e74b0bc447dacdff7eccad77e1b988fb78586e8e2f6f64ad2be57d4363d93a68",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/e9e510d91eb0d573_3DPear004_SQ-2K-JPG_Color.jpg",
+      "bytes": 2400144,
+      "sha256": "e9e510d91eb0d5736e94f804a21c53b3866a5323bcdc251cf5171772d57e7394",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/ea1a0610186ece51_2d3b0eb3506d_albedo.png",
+      "bytes": 262,
+      "sha256": "ea1a0610186ece511caf60de97b16a4ce14e6ddb57be61f1bf474c3632d408b8",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/ee3ba7b869fd8c2b_ae7a0df89574301e4fd565388b52aa59b3a2c13a7042443b5a6649fb83e43a9.png",
+      "bytes": 9399390,
+      "sha256": "ee3ba7b869fd8c2baf473ca7f60fe7470ef787a481176dab929795248517ce8f",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/f04e1f6aa0494a23_4cd6c2914887_albedo.png",
+      "bytes": 261,
+      "sha256": "f04e1f6aa0494a23b3968ee696748f7dcf73241ddf1e7ed3e363f001fb343562",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/f8861a6cd64ea758_c66a378caaae_normal.png",
+      "bytes": 1156116,
+      "sha256": "f8861a6cd64ea758e5228712b09324a2ff9726065c22d8720461fa2c2946fad0",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/fe712dd3af1d16de_5cf4e1f8113d_albedo.png",
+      "bytes": 703885,
+      "sha256": "fe712dd3af1d16de5df0241f41b131718758fe7733a40fec5afbaf119ad11543",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/native_textures/ff1a3d3c96b54ea3_ff298e4c4f97_albedo.png",
+      "bytes": 2374607,
+      "sha256": "ff1a3d3c96b54ea36cc6a804ec4ac2d9615bcbc7c7f16349c9f1f1b30765eda8",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/rug/base_color.png",
+      "bytes": 5818302,
+      "sha256": "b218171d8c0399781e1cb4993ddd02bc4e2c2fc4696f5c4bf886a2063939454c",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/rug/base_normal.png",
+      "bytes": 9298011,
+      "sha256": "8707d011abbc2c1607d2396438701ce210d4d13e26da5bbe038ee87c5623e6e7",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/rug/base_rough.png",
+      "bytes": 1403731,
+      "sha256": "3cf403084d9f78a873fc893f0feef34e3270cd44939fc8d973e2eb35f1cb86db",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/rug/rug.usdc",
+      "bytes": 5103416,
+      "sha256": "207e3a9ad01f65a7e46ab054e5b7315499740a92ecdeeb9f23f7d013ef5de7d1",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/rug/yarn1_color.png",
+      "bytes": 25465,
+      "sha256": "c09e3e5d069f5d3b7bf535ce2b5055efdb58f5b7e37bb4344cb66b79171853fe",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/rug/yarn1_normal.png",
+      "bytes": 594491,
+      "sha256": "f311c6056244c7a42be0c6f65979b844ced00e2c01b6e206049862436d9b7798",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/rug/yarn1_rough.png",
+      "bytes": 22232,
+      "sha256": "839941271429791d8f7eff33ce6d63e9faf02e410adfcefc819756c6781d895b",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/rug/yarn2_color.png",
+      "bytes": 25404,
+      "sha256": "e7c438d6868b5f33464cdd5eb770305266d6cda97062b88161a0aa345689043a",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/rug/yarn2_normal.png",
+      "bytes": 594491,
+      "sha256": "efc85ce91d1e8f2dc6118ffc46b7d8581673994df3e44560a410fd0ae303d52b",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/rug/yarn2_rough.png",
+      "bytes": 22232,
+      "sha256": "839941271429791d8f7eff33ce6d63e9faf02e410adfcefc819756c6781d895b",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/rug/yarn3_color.png",
+      "bytes": 25940,
+      "sha256": "2716595dd5c47838c4c9d3db6c2f5f7cc1c543f6eac179ce858c843aaf1b8bda",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/rug/yarn3_normal.png",
+      "bytes": 594491,
+      "sha256": "efc85ce91d1e8f2dc6118ffc46b7d8581673994df3e44560a410fd0ae303d52b",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/公寓_IsaacSim_USD/rug/yarn3_rough.png",
+      "bytes": 22232,
+      "sha256": "839941271429791d8f7eff33ce6d63e9faf02e410adfcefc819756c6781d895b",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/releases/outcome_compact_v2_20261202/outcome_rules_v1/package_manifest.json",
+      "bytes": 1269,
+      "sha256": "d7a5e5b05e092da582170dd3badd1ca77fb25a3d97e1e3087bc254438f7435be",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/isaac_assets/reference_apartment/dual_render.json",
+      "bytes": 121007,
+      "sha256": "9e32411cd2ed7f89c2d2a3cd097acd6ab7050e3b632d3a3922d1e1a2cac9f542",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/isaac_assets/reference_apartment/dual_render.usdc",
+      "bytes": 23294237,
+      "sha256": "a3670c153c37c19b91dff1c93cca567a59599f0e9cee1dbab4cfa7c1c9a730a0",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/isaac_assets/reference_apartment/textures/3DApple002_SQ-2K-JPG_Color.jpg",
+      "bytes": 2157382,
+      "sha256": "6fe64a71654489b514c65f759844c8b0c0669e0f222894620f4cfc7941752707",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/isaac_assets/reference_apartment/textures/3DApple002_SQ-2K-JPG_NormalGL.jpg",
+      "bytes": 2189881,
+      "sha256": "5163ef2f0f1cb1a1bcd4f902eaac4338b1104afb0ca0ee4fab9fee0f31f7324e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/isaac_assets/reference_apartment/textures/3DApple002_SQ-2K-JPG_Roughness.jpg",
+      "bytes": 470674,
+      "sha256": "5861a740049eee2802db18c534dc2a3dde0500247c75dc1700794c5b8f27aabf",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/isaac_assets/reference_apartment/textures/3DLemon001_SQ-2K-JPG_Color.jpg",
+      "bytes": 1730105,
+      "sha256": "add3a7b652acee931366e7bff52a62176b34736a0036831f85808a729d0f3a49",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/isaac_assets/reference_apartment/textures/3DLemon001_SQ-2K-JPG_NormalGL.jpg",
+      "bytes": 3169847,
+      "sha256": "e5c0650daf5886eb7c85d9d206f29146bd09d32efe6609a993f213cad720f4f7",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/isaac_assets/reference_apartment/textures/3DLemon001_SQ-2K-JPG_Roughness.jpg",
+      "bytes": 784309,
+      "sha256": "47ba87ae1075534bc41842f025d5069acf8cf2f536ba95fc97c270bffd61f765",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/isaac_assets/reference_apartment/textures/3DPear004_SQ-2K-JPG_Color.jpg",
+      "bytes": 2400144,
+      "sha256": "e9e510d91eb0d5736e94f804a21c53b3866a5323bcdc251cf5171772d57e7394",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/isaac_assets/reference_apartment/textures/3DPear004_SQ-2K-JPG_NormalGL.jpg",
+      "bytes": 3541674,
+      "sha256": "4706bb3477ea5e46e353cee4d026e8dcf506a38faa3cd2821f3ee4191262c70c",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/isaac_assets/reference_apartment/textures/3DPear004_SQ-2K-JPG_Roughness.jpg",
+      "bytes": 1261259,
+      "sha256": "8664051529c81830578c78dc48d4c44e8aa4283d794bea931d5ccafb6ea993fe",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/isaac_assets/reference_apartment/textures/ae7a0df89574301e4fd565388b52aa59b3a2c13a7042443b5a6649fb83e43a9.png",
+      "bytes": 9399390,
+      "sha256": "ee3ba7b869fd8c2baf473ca7f60fe7470ef787a481176dab929795248517ce8f",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/isaac_assets/reference_apartment/textures/banana_Color.png",
+      "bytes": 2993651,
+      "sha256": "c39278d1aed6190ae20546a50615e1c0310151c5be22cf248f2d512a30a336ee",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/isaac_assets/reference_apartment/textures/banana_NormalGL.png",
+      "bytes": 5001670,
+      "sha256": "98b7afb4ef548da3bba8218fae5dcbe4120aaf2849fa6ede42c7c31a4d68908a",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/isaac_assets/reference_apartment/textures/banana_Roughness.png",
+      "bytes": 264142,
+      "sha256": "b2cf120710cd8348d536a3e955852d6f125ebfbce38d36da62d680151f0b44c8",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/isaac_assets/reference_apartment/textures/floor_oak.png",
+      "bytes": 1590823,
+      "sha256": "65345920519e0da4d57908107f88d2c6ae78b5b1ef0bd2deb533322b1c8e929f",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/isaac_assets/reference_apartment/textures/limestone_tile.png",
+      "bytes": 734890,
+      "sha256": "21707c550fc1cdb5b31ddc9e2550b0c7965e5486aadf88b3a0a2bd8e80a0732e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/isaac_assets/reference_apartment/textures/linen_neutral.png",
+      "bytes": 799631,
+      "sha256": "c653846a521ce05be40a6bba09c4d5c24738305243330a4dff57ccf4a3f8e4da",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/isaac_assets/reference_apartment/textures/oak_color.png",
+      "bytes": 5721797,
+      "sha256": "8c3802d294a2b0c53720fbc26af83a648debc9ff005e0afb891b22082d1f1be7",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/isaac_assets/reference_apartment/textures/oak_normal.png",
+      "bytes": 5984457,
+      "sha256": "566360b9b10b4fe333baa5ef6ecc1789c58912ead73f7a66e1663fba175031df",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/isaac_assets/reference_apartment/textures/plaster_soft.png",
+      "bytes": 737242,
+      "sha256": "0fcbcdb21b91dd503e86b947a09ab90f36db04a1b70faf73b1d6e9f78e81006f",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/isaac_assets/reference_apartment/textures/reference_apartment_details_oak_color_jpg.png",
+      "bytes": 5721797,
+      "sha256": "8c3802d294a2b0c53720fbc26af83a648debc9ff005e0afb891b22082d1f1be7",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/isaac_assets/reference_apartment/textures/woven_rug.png",
+      "bytes": 804433,
+      "sha256": "0f0204f3dfc1bf6de2c7b5675ce36b88b7f43fcc2d12283d708ce1901f096e4e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/source/blender_master/textures/reference_apartment/world_environment.hdr",
+      "bytes": 1696269,
+      "sha256": "e67375321c7c2f413bc1a2855f9e4b391181a40fd6a34058bb7fac410d03b59e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/018fa96a4471_albedo.png",
+      "bytes": 262,
+      "sha256": "02128b0304d0e115f471c120b5df308ecf93fc78c582875fda56ed3bcf41cc27",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/01c91d402dcb_albedo.png",
+      "bytes": 1080308,
+      "sha256": "cef208c50d4854ffa6ad6fd6b55f4458de40d21a250fe6b176ff673150b9a330",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/01c91d402dcb_normal.png",
+      "bytes": 297082,
+      "sha256": "12089677b8e81d80a6d3a256219dcaad7ca2efd6c6917b7d3f9f57eb45a9ac64",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/02be9d1351e5_albedo.png",
+      "bytes": 262,
+      "sha256": "8d0339200c9e20da0371709fec748d5343cd1b8ed2060abdeff1c02fe259da4a",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/0451f7d3ce20_albedo.png",
+      "bytes": 1534728,
+      "sha256": "b7a86c69f759027d7ac8d778eb63240202bb383189e116378934ec62ab2fc39e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/0451f7d3ce20_normal.png",
+      "bytes": 475151,
+      "sha256": "08e5ee71b8c48009dd34ab3b6a295e5241324c68c04b3f34a81aac3a9f96a31e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/07ad2ef1607d_albedo.png",
+      "bytes": 1049334,
+      "sha256": "35554aa0e8d1c4a0e87ab045aa1ce53b862c29824d4cea1ec6031ff4df27dc87",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/07ad2ef1607d_normal.png",
+      "bytes": 297082,
+      "sha256": "12089677b8e81d80a6d3a256219dcaad7ca2efd6c6917b7d3f9f57eb45a9ac64",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/08f4982bca77_albedo.png",
+      "bytes": 262,
+      "sha256": "df37a033443107e1a50d3d7637da97478e6074e73f059d4a38722de992248211",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/094ba31d441e_albedo.png",
+      "bytes": 1070542,
+      "sha256": "0f7c2919ecff8a5099d4bd49f788152dc13a8f34ea8594d0c6229cb8e1c58869",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/094ba31d441e_normal.png",
+      "bytes": 297082,
+      "sha256": "12089677b8e81d80a6d3a256219dcaad7ca2efd6c6917b7d3f9f57eb45a9ac64",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/0c8c3fae8659_albedo.png",
+      "bytes": 261,
+      "sha256": "c5b7d97515c64dc8e0d18f47e8324287fe74e46222515b2e6c934cf62b91cb1d",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/12613bbd055c_albedo.png",
+      "bytes": 262,
+      "sha256": "3ac3b73ca29132a48a66e498aaaac9c3f720634581c4d87f9032a91cddac8a5a",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/1d97d0847780_albedo.png",
+      "bytes": 756573,
+      "sha256": "2280ae94060be7da6a76b1e90bed8ce61b25839b3861396ffef7defb0b3daa29",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/1d97d0847780_normal.png",
+      "bytes": 297082,
+      "sha256": "12089677b8e81d80a6d3a256219dcaad7ca2efd6c6917b7d3f9f57eb45a9ac64",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/2c2098446980_albedo.png",
+      "bytes": 701761,
+      "sha256": "57d57b917e058270355d21639f1836a9932481eed20c85a62e57734519643065",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/2c2098446980_normal.png",
+      "bytes": 15967,
+      "sha256": "58dea0bc8df8a96ffc1520dd0e3f50179cad0a7c20d3191b17200d41d49d4010",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/2d3b0eb3506d_albedo.png",
+      "bytes": 262,
+      "sha256": "ea1a0610186ece511caf60de97b16a4ce14e6ddb57be61f1bf474c3632d408b8",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/2da41ab44e7f_albedo.png",
+      "bytes": 261,
+      "sha256": "04402064664bb9870324c8ac12b7cbf4adc1ec0882cf9e0f60f13160cd2498b1",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/35aa2e75782f_albedo.png",
+      "bytes": 262,
+      "sha256": "623f8bc267ef26edadf12020b3ecedbef0b8484307c8b247122f499fafb6ba2a",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/385d15f360dd_albedo.png",
+      "bytes": 1534728,
+      "sha256": "b7a86c69f759027d7ac8d778eb63240202bb383189e116378934ec62ab2fc39e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/39be15b2b450_albedo.png",
+      "bytes": 261,
+      "sha256": "96d9f126663ab3589fd1b002eaa3a2e6541ade6833c39d737884e9f6e1f6da43",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/4bce419ea67f_albedo.png",
+      "bytes": 15955,
+      "sha256": "e1f37e5af2a4a844d450d6c116e156950373e0b4b0e05266a92dcbc69ecea24c",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/4bce419ea67f_normal.png",
+      "bytes": 34666,
+      "sha256": "4c4bb5b9cc8f186bf8afa86c659aa40d8c89fc774e554469f7eb82322d6d11d2",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/4cd6c2914887_albedo.png",
+      "bytes": 261,
+      "sha256": "f04e1f6aa0494a23b3968ee696748f7dcf73241ddf1e7ed3e363f001fb343562",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/5cf4e1f8113d_albedo.png",
+      "bytes": 703885,
+      "sha256": "fe712dd3af1d16de5df0241f41b131718758fe7733a40fec5afbaf119ad11543",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/5cf4e1f8113d_normal.png",
+      "bytes": 15953,
+      "sha256": "9b479317365bf5366d4298ef32290e0a1dc9ffd4a0e0b13d54b0e057cb7ae491",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/5db1d05ef7c2_albedo.png",
+      "bytes": 262,
+      "sha256": "01f5fcd90e1c8ef37bec64d57a784b57413ae9441910af7280e3f9c4b8b14301",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/5edc9b637a2f_albedo.png",
+      "bytes": 261,
+      "sha256": "cf2196bf8e76e633b76b099c13e91a042a8f5b6faa3ee22462b4d2de3480abde",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/63ae3df786f2_albedo.png",
+      "bytes": 1218277,
+      "sha256": "5b69446ea307d53e720b6a7c6927164e6eb4dfa849f6129b97c6a2a522a18e91",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/63ae3df786f2_normal.png",
+      "bytes": 1596816,
+      "sha256": "1d7313ac95ac4f2e674e5fb21a1a8e7bae420d3bae6bac102fcecd0b605cd1d6",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/69e2a20e6791_albedo.png",
+      "bytes": 262,
+      "sha256": "dec50cb1a44de241ffd268c78347fd683b06b7a88a254a703b16d88b2994de6c",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/6e47308b6e93_albedo.png",
+      "bytes": 262,
+      "sha256": "069e45b6a5e809239d7e2d99b96ddfb3d5be3a71df4d33b874021886dc59831e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/79faa415eb62_albedo.png",
+      "bytes": 1095968,
+      "sha256": "330df840dd0b24e450470577f7047465db58af2195e828907ccb833ff4386ae7",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/79faa415eb62_normal.png",
+      "bytes": 297082,
+      "sha256": "12089677b8e81d80a6d3a256219dcaad7ca2efd6c6917b7d3f9f57eb45a9ac64",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/7c60950dc2bf_albedo.png",
+      "bytes": 262,
+      "sha256": "dbbf12ec180e74d7ee145a534e2e33f7844520b2a30108b59ea2c92f44fef164",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/7d210f3c5312_albedo.png",
+      "bytes": 262,
+      "sha256": "90a1fb09b1e8f100ca184fabeb1af2e8a02ef1313af328030689d76afff4a926",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/8811b2d9e1ca_albedo.png",
+      "bytes": 756573,
+      "sha256": "2280ae94060be7da6a76b1e90bed8ce61b25839b3861396ffef7defb0b3daa29",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/8811b2d9e1ca_normal.png",
+      "bytes": 297082,
+      "sha256": "12089677b8e81d80a6d3a256219dcaad7ca2efd6c6917b7d3f9f57eb45a9ac64",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/8b9c2aa0fbe8_albedo.png",
+      "bytes": 262,
+      "sha256": "71add417a2fbf2f4d6317bb959550f77b6ec47f58a255832c315e718d92d1ebc",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/938f351d9373_albedo.png",
+      "bytes": 960599,
+      "sha256": "0922c7edcdd04354bff0e8c3daba1f48e716cb50504afb8264b3f59c9b7e4c17",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/938f351d9373_normal.png",
+      "bytes": 824357,
+      "sha256": "272de926e4535fe854f99886d3b4245fe37252b5b84a97218d29a65b297dd8ea",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/a5fdf5c8beeb_albedo.png",
+      "bytes": 261,
+      "sha256": "0097a3818e7eee0e91b307a3082a11612d6d1cdd878313ce20871c8dd1136036",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/a79065e4ed77_albedo.png",
+      "bytes": 261,
+      "sha256": "4f60c6a538a316ffcf4af6997bc6d0c3d25949c7d6dac38e1dae073658dab27b",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/b86262f9bc89_albedo.png",
+      "bytes": 262,
+      "sha256": "af64e120538fcd0d3a6846a1fd7db07adcb30d4e03613e9f2a4af87a24a26665",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/b88dec590b79_albedo.png",
+      "bytes": 261,
+      "sha256": "e2240eaf99bd65133d17fa398754ca2b8dd90e67f820301f1b8a4c17f3fc84d5",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/bafc70625bfe_albedo.png",
+      "bytes": 968659,
+      "sha256": "cbe42880ffbb474bc3caf7ffb23f25280cabc25238f6dd508a5807c775b5763f",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/bafc70625bfe_normal.png",
+      "bytes": 297082,
+      "sha256": "12089677b8e81d80a6d3a256219dcaad7ca2efd6c6917b7d3f9f57eb45a9ac64",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/bb504df04817_albedo.png",
+      "bytes": 1029066,
+      "sha256": "c46e174c16d35e2d982ce38ca24f58e6c1cf3777e27eee54cdf34f414f30c719",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/bb504df04817_normal.png",
+      "bytes": 297082,
+      "sha256": "12089677b8e81d80a6d3a256219dcaad7ca2efd6c6917b7d3f9f57eb45a9ac64",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/c006c7e3ab14_albedo.png",
+      "bytes": 261,
+      "sha256": "4f34c951594d710cf410189005a5b15db8eb23c9c1773a2dd8a7346502d03c16",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/c2a5ca3329ef_albedo.png",
+      "bytes": 262,
+      "sha256": "7f5bb0782a98e81c0843630fb7f7d0ce24011b0923ba2ed451d9e1519dbb495e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/c3b0e205dd02_albedo.png",
+      "bytes": 262,
+      "sha256": "4ad1e3e4b3a05a7fa171dfcacef9b5c4067b7a0e77125d3c5d22516eab05adcc",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/c66a378caaae_albedo.png",
+      "bytes": 838820,
+      "sha256": "e0b29b8a913b903310ba6e10069a40b3a46f58fb4a4b521fef51cb81022eb6b1",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/c66a378caaae_normal.png",
+      "bytes": 1156116,
+      "sha256": "f8861a6cd64ea758e5228712b09324a2ff9726065c22d8720461fa2c2946fad0",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/c80738886c4a_albedo.png",
+      "bytes": 262,
+      "sha256": "4061ad6b52122e383461adb2744cba6b362792a4ef582e7fa08b315aa9cbb4ea",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/d425b1482ff3_albedo.png",
+      "bytes": 261,
+      "sha256": "13bc1841adc0c48610e9d146a60d1676ff7a368fa6383e950e64d6113e371d34",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/dbbaa083dcb5_albedo.png",
+      "bytes": 262,
+      "sha256": "c17f873a265bd804c44f1a38f642553a1a6c5c486d5a8f0e987d5d5e261c4a53",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/dc3d50da8dac_albedo.png",
+      "bytes": 262,
+      "sha256": "c6936d5801cb1ac9d9e820f48e1d95874bd1ea973e747cd11fc582eb3d9dfdda",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/ddfcb6b4bf2a_albedo.png",
+      "bytes": 261,
+      "sha256": "3055d562947da5bc219d573e31775e9846913cdeb513e05d6e7c6c86dadfd0fc",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/df8776454047_albedo.png",
+      "bytes": 1534728,
+      "sha256": "b7a86c69f759027d7ac8d778eb63240202bb383189e116378934ec62ab2fc39e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/df8776454047_normal.png",
+      "bytes": 475151,
+      "sha256": "08e5ee71b8c48009dd34ab3b6a295e5241324c68c04b3f34a81aac3a9f96a31e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/dfa2cf91f835_albedo.png",
+      "bytes": 1141229,
+      "sha256": "aa7e8817847abea405d0334baad713044d63a3cb0772902de52b9e58b92d6b81",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/dfa2cf91f835_normal.png",
+      "bytes": 1285589,
+      "sha256": "c7ce074a7505dc96d595a34a468c02c55f24fd05b1570c29b659ddf7109fccd3",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/ebbf321f3a24_albedo.png",
+      "bytes": 262,
+      "sha256": "7e9136bec2c6ba2608913cce9b4de999575763b58abc9e559c1ed06952444852",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/f88517583028_albedo.png",
+      "bytes": 1512995,
+      "sha256": "61a3f75e2a90a5c43bc1fd7a9591f8285b53000450ee8ba13ae423f0594aaf3d",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/f88517583028_normal.png",
+      "bytes": 70790,
+      "sha256": "e74b0bc447dacdff7eccad77e1b988fb78586e8e2f6f64ad2be57d4363d93a68",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/textures_baked/reference_apartment/ff298e4c4f97_albedo.png",
+      "bytes": 2374607,
+      "sha256": "ff1a3d3c96b54ea36cc6a804ec4ac2d9615bcbc7c7f16349c9f1f1b30765eda8",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/camera_mounts/wrist_cameras.json",
+      "bytes": 6185,
+      "sha256": "f8814b48f0a85bfb5a92a6b693a16dac098871d5bdd6dc2fe0c66b19c5eef2b5",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_o06_chair_collision_20261121_compact_handles.json",
+      "bytes": 4856700,
+      "sha256": "ff4047bcf627f51273a2e5a5c6c534d4931404e920ecce7f4c3558e9505c436f",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_o06_chair_collision_20261121_drawer_gap.json",
+      "bytes": 4856699,
+      "sha256": "3e0d51a90f48af24386d0b8944840b66438794076092cefac7adbd79fbfb4d28",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_o06_chair_collision_20261121_expansion.json",
+      "bytes": 1266244,
+      "sha256": "45ade231350be7f4fcf1debf64afbec7b599808e8e5a44fea19501c1c0aae181",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_o06_chair_collision_20261121_large_handle.json",
+      "bytes": 4856697,
+      "sha256": "ef0d31d28a3381fb0688eb6729bc264acdd238bd294bcff6c314ef3196badafd",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_o06_chair_collision_20261121_wood_desk.json",
+      "bytes": 1266280,
+      "sha256": "41c2377805a0169bdd078b359b441c765c40d35e4fc443d1e1b7e0907ef26f1d",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_o06_chair_collision_v2.json",
+      "bytes": 1265963,
+      "sha256": "afc4cccfd733d2d795c59fcafa07c0d973bf1bab685e7ff16dbfc7e78c5e2fd4",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/g1_locomotion/assets/SOURCES.json",
+      "bytes": 7868,
+      "sha256": "79985fbf3905c7ac1cd8ddbf8e4c22d380858e7fdc824c4db5a8323a4e181c12",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/policy-reference-banks/H01_box_lift_server_001_011_clean_f7df1ddd64478aa5b23aa6ad750e5b4a3fdb7b523c38383275a9f1461a4ffd17.json",
+      "bytes": 222507,
+      "sha256": "8aa9396c53c185f7f0b499af6fb02f34b002b687e38deaea4ec13eeb9a27d371",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/policy-reference-banks/H01_box_lift_server_clean_76cc01cd6ae0f9c99b69cdcc99ee236d513a0da314357aa830d5bdf17935c0ba.json",
+      "bytes": 402875,
+      "sha256": "4b5530c30391320ea52d29aca3a18764e89924430f953c6c3b4c7447b89ad79a",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/policy-reference-banks/H01_box_lift_server_clean_a98ccaa33caa72fd50f2c799fb01c6e5012d49482f832f905c18310a7037ae2f.json",
+      "bytes": 412119,
+      "sha256": "fea1f6dd801cc07f9f95e8804876329c946dd103f3ec9263f72622de87942277",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/policy-reference-banks/H01_box_lift_server_clean_af5efcabf6221b37c574cc5e52ad8b0fde1366e12b511239871cd00aaa378b7b.json",
+      "bytes": 402875,
+      "sha256": "c490046f6411c1a885d6cca4bcdf05c32eac570a2f280cca254d7951a7701407",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/policy-reference-banks/H02_bowl_to_sink_server_head48_clean_3be4e85f6ce1b55973bfe3322197715fdfc361e55967f9ce5f9ff9bc2e1ae6e1.json",
+      "bytes": 199650,
+      "sha256": "580e674142e33283a39ecf8a165cd287576bd3a26a7cc3b15394133a85c56169",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/policy-reference-banks/H02_bowl_to_sink_server_head48_clean_8917e57a068c430e9cfa4c4c684faf803327116dbc6e88db080d53a6ab6941b2.json",
+      "bytes": 199649,
+      "sha256": "c5cf2263cdb6321f87303f215ca43b5401b4248901d76868e1eda6576843ca46",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/policy-reference-banks/H02_bowl_to_sink_server_head48_clean_fe7ecfe92a71eaacfd12d5caddc8a24836713858ef99f2f1ea3094bb7daaea28.json",
+      "bytes": 199649,
+      "sha256": "0ec531e09d15ba14254a137d728aed7097cd743c9f950870e3ac02bb2e78ef0d",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/policy-reference-banks/H03_soap_upright_server_retained100_clean_88b4230f9ef4e0b0fd2282fe44f1df1b6a9559df93b9c1ef2d6cc88ad8ce0737.json",
+      "bytes": 288993,
+      "sha256": "ee14a651facefc164e7a30c7d6c459a35ca3fabfb77016bfbe74912ef534f635",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/policy-reference-banks/H03_soap_upright_server_retained100_clean_d389aa956122011a26e30e1c6adea46f946c88b09f79f21b3ea4b77ebaeccce4.json",
+      "bytes": 278550,
+      "sha256": "c73ec3a303a41bdc6267d67253a66ea0ecea8887b5e443d0b715ebda5906187b",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/policy-reference-banks/H03_soap_upright_server_success52_clean_92824d8fb5c7e54db4733f35b6f1513c8df199ffa3d2ecbdcaad1e5448e3bc8f.json",
+      "bytes": 222478,
+      "sha256": "f5541555bab2f13eb5bb8043a1bf6c7f9f6de04428ca10524ba1e2fd6dc74c4b",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/policy-reference-banks/dataset_2ed3032488e7fd552e611b9ff2b55631b80e804e3ac1083df95dd1c64ebff803.json",
+      "bytes": 25442,
+      "sha256": "b185a7bc5b9a7c1409697e414dd0d01223b51e25243b0ffca65a69c6b6161999",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/policy-reference-banks/dataset_53485bc94530f09b48037a28b3419c2c8b572587660efbbee24db2445cb69d0d.json",
+      "bytes": 24363,
+      "sha256": "ceb95877d109a8305023560cced35fafe51eb0cdcc7975abcbcbcb9fdd060a84",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/policy-reference-banks/dataset_60f5330d634e5e781ce32999da3ec4eede1bdccf6860a02db8442516d9e26da6.json",
+      "bytes": 21674,
+      "sha256": "5de21f44e26fad4f1989278fda82c0db11b01448510b30d33dc64344a8f0fc39",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/policy-reference-banks/dataset_9ef6154e70b62ef2feedd66d9ddd4b48b5ecea3290c5e41680806ab7be3ae2d3.json",
+      "bytes": 26191,
+      "sha256": "af50b9ab75b037d17fc61cd5c68c950725cc54ae5298f1d3eae8123e9055608e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/policy-reference-banks/dataset_e65d6dade7cd3f8a28909ec55faaf751c9f608c6f40aa68a2c895ced6a1cf3e6.json",
+      "bytes": 25972,
+      "sha256": "8f08563cfae886e2fad612ec27d2bdc807ecd69ee175a00fa5942984361c41e2",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/deployment/assets-manifest.json",
+      "bytes": 19786,
+      "sha256": "32e1e462dcdca516d6817c1c2111ad2ea8fc3ac2773911be114ae7148d1d19e3",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/reference/scored-start.npz",
+      "bytes": 65566,
+      "sha256": "2c58146e514321cc444af4130004b6ad7688a273710bfd0057cf56173dede8ba",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-assets/pretrained/paligemma-3b-pt-224/added_tokens.json",
+      "bytes": 24,
+      "sha256": "7d0bad90030d638a4bf89a82e91206e25f1fbe0012f14bca21666a64b643bc49",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-assets/pretrained/paligemma-3b-pt-224/config.json",
+      "bytes": 1027,
+      "sha256": "e00c72cdff16296bf1229c3267b99f5247d8c740cae84336866338d64fa7918f",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-assets/pretrained/paligemma-3b-pt-224/download_manifest.json",
+      "bytes": 3380,
+      "sha256": "81c106496a6610e52aee0c28f643b0251431cf488c563b20e92d12c42e8efa63",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-assets/pretrained/paligemma-3b-pt-224/preprocessor_config.json",
+      "bytes": 699,
+      "sha256": "ae5e5f748a642ae71344facf4012b1607852db13f080e42cd12b5db4e75ca7e8",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-assets/pretrained/paligemma-3b-pt-224/special_tokens_map.json",
+      "bytes": 607,
+      "sha256": "5ef37093ae4236587b6e8266acb815b46e2db8ce656c66552bfa574d32880405",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-assets/pretrained/paligemma-3b-pt-224/tokenizer.json",
+      "bytes": 17549604,
+      "sha256": "ef6773c135b77b834de1d13c75a4c98ab7a3684ffd602d1831e1f1bf5467c563",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-assets/pretrained/paligemma-3b-pt-224/tokenizer.model",
+      "bytes": 4264023,
+      "sha256": "8986bb4f423f07f8c7f70d0dbe3526fb2316056c17bae71b1ea975e77a168fc6",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-assets/pretrained/paligemma-3b-pt-224/tokenizer_config.json",
+      "bytes": 39968,
+      "sha256": "3259402b1d1802e02417d7bff75a889ec61d359d15be6050a957b307c48edbbe",
+      "mode": 436
+    }
+  ],
+  "code_files": [
+    {
+      "path": "PAYLOAD.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/PAYLOAD.json",
+      "bytes": 146994,
+      "sha256": "4948ed9c09f7d0e0137b468f25b63f43d79702abce679f74f8373bbfe5cdb34e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/humanoidbench/tasks/catalog40.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/humanoidbench/tasks/catalog40.json",
+      "bytes": 21875,
+      "sha256": "fdd2965e1c03d6d82fe68cd617acffdef44512a9d9ee56e7b16dfab15616fe23",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/robocasa-tools/configs/a05_benchmark_v1.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/a05_benchmark_v1.json",
+      "bytes": 2187,
+      "sha256": "3bf634f5dafee4a679d785ef001c1c640bf94041860a691dc247f07efd48e02a",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/robocasa-tools/configs/g1_motion_quality.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/g1_motion_quality.json",
+      "bytes": 62151,
+      "sha256": "3caa6c936886cd0f774e573531beeca01431a13906f141c2dd4dd96ddd6841c0",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/robocasa-tools/configs/g1_motion_quality_regrasp.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/g1_motion_quality_regrasp.json",
+      "bytes": 62058,
+      "sha256": "86f9191d2fa0df47c28b1622bcdcde8d354eed5cf18f008d2bdd591211d42ce5",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/robocasa-tools/configs/g1_motion_quality_tasks.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/g1_motion_quality_tasks.json",
+      "bytes": 297446,
+      "sha256": "29f80ae105ab96041c59e0354a724d6cab1b5b300c1fe1db18c0ca9217ceeea6",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/robocasa-tools/configs/g1_motion_quality_tasks_20261114.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/g1_motion_quality_tasks_20261114.json",
+      "bytes": 297486,
+      "sha256": "bfbf89365bdd5143bb7a6cd64f4eb21dde2c2a9012d7f379d300c223812dcc5b",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/robocasa-tools/configs/g1_motion_quality_tasks_20261114_partial_overhang.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/g1_motion_quality_tasks_20261114_partial_overhang.json",
+      "bytes": 297712,
+      "sha256": "0531df7c9d9dfd55294091ae9fd4440fcb52197039ae1436ddb86436c23f3ee6",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/robocasa-tools/configs/g1_motion_quality_tasks_20261114_partial_overhang_v2.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/g1_motion_quality_tasks_20261114_partial_overhang_v2.json",
+      "bytes": 297878,
+      "sha256": "281b8f200b6b0df9ab677a658161a707cad4140a1342723d25c81acc66b833b2",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/robocasa-tools/configs/g1_scene_appearance_profiles.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/g1_scene_appearance_profiles.json",
+      "bytes": 9265,
+      "sha256": "e09ee468937279505c3cca1796a5ddc799548f87130dce40aec245229f021d15",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/robocasa-tools/configs/g1_spatial_randomization.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/g1_spatial_randomization.json",
+      "bytes": 9218,
+      "sha256": "922b42546b2ac91cd69da73602fa56db88bdd3dd45db3a01fa5362d08431036a",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/robocasa-tools/configs/g1_task_scoring_penalty.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/g1_task_scoring_penalty.json",
+      "bytes": 616,
+      "sha256": "e6ad913e9dc100be8e82ba8bbceda322334efab7c1473505955eceaea8f3230e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/robocasa-tools/configs/g1_task_scoring_regrasp_policy.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/g1_task_scoring_regrasp_policy.json",
+      "bytes": 926,
+      "sha256": "1217e0e44db1fddc3f8bc3876923de5685aeb94b7164f9e5314e36dae05c83e5",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/robocasa-tools/configs/g1_task_scoring_rubric.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/g1_task_scoring_rubric.json",
+      "bytes": 89339,
+      "sha256": "ac67778b5fcf7bdc60dd14a868bd77ca4f3373516ef19dfbc2bf2ec9b97aaf44",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/robocasa-tools/configs/g1_task_scoring_rubric_20261114.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/g1_task_scoring_rubric_20261114.json",
+      "bytes": 90106,
+      "sha256": "e57be5e2b90134e8fe2346a6ee28b11d2d11bd8c6356d974ffa56793bdb0e395",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/robocasa-tools/configs/g1_task_scoring_rubric_20261114_partial_overhang.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/g1_task_scoring_rubric_20261114_partial_overhang.json",
+      "bytes": 90452,
+      "sha256": "4e92d4ecd4763c8007a24e04a1af35cc23d14c5dfcc41566e3f9d55bf6e0417b",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/robocasa-tools/configs/g1_task_scoring_rubric_20261114_partial_overhang_v2.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/g1_task_scoring_rubric_20261114_partial_overhang_v2.json",
+      "bytes": 90723,
+      "sha256": "9f6f651c5091eb0b365aa13ac8c1998c66c9bfad8f006ba87d2e0b741da5dfab",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/robocasa-tools/configs/g1_task_scoring_thresholds.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/g1_task_scoring_thresholds.json",
+      "bytes": 4646,
+      "sha256": "18b6c3dcd03b28aa1e5d180f24771b560eef265788a3c7583e64dd48403742ba",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/robocasa-tools/configs/humanoidbench_task_overrides.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/humanoidbench_task_overrides.json",
+      "bytes": 3239,
+      "sha256": "d74eff35e7d51fd344559ca22d62fdb8ed10d0d346f83a5580ea6731d447fd39",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_52eps_40000.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_52eps_40000.json",
+      "bytes": 1130,
+      "sha256": "569424486f536fb3d081a890eb4c87b6ad14d56d7f23ad6e2083af0b2269dcce",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_52eps_40000_rtc.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_52eps_40000_rtc.json",
+      "bytes": 1402,
+      "sha256": "0a6aa77230d1901368e214335cb49ce165cbf7e0550d48ce6e55262cb3246f3e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_52eps_80000.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_52eps_80000.json",
+      "bytes": 1130,
+      "sha256": "f89b04df2d31b0ff1d95f4b3d025d49ddc0b0e6338e64479995e3fb7272908fc",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_74000.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_74000.json",
+      "bytes": 989,
+      "sha256": "91e90f97f4c63c47891feae0df3adc7d9549e23ecd59d1308f79ff880de2e6e9",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_h02_head48_40000.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_h02_head48_40000.json",
+      "bytes": 1213,
+      "sha256": "ebc4bb3e1d49ae26d905e743777b16e98450311c68bb48a803a6a066f962dddb",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_h02_head48_40000_visual.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_h02_head48_40000_visual.json",
+      "bytes": 1212,
+      "sha256": "0a817819915fd963bc145bfb10a56947b3f2f4c33e7cefaeb75ca2df08a991d9",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_h02_head48_80000.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_h02_head48_80000.json",
+      "bytes": 1213,
+      "sha256": "f5b4b1738ff1f44bd965937662a668a5c51deee81a8a63b3f97c8cb70d5ff730",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_h02_head48_80000_visual.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_h02_head48_80000_visual.json",
+      "bytes": 1212,
+      "sha256": "3738531fd62a2264cf585c9bfeee32231271dc7f661c6912b62dedd24bde7405",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_h02_raw48_bs256_80000.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_h02_raw48_bs256_80000.json",
+      "bytes": 1212,
+      "sha256": "21d5279d795549d86ef56d6f77af698c31d819da2ce0c43258fa834a986397d1",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_h02_raw48_bs256_80000_visual.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_h02_raw48_bs256_80000_visual.json",
+      "bytes": 1211,
+      "sha256": "522d9a866f33527c95c4853cd889b8df57bfa4cbadbc0340c9d860ada4affcdc",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_h03_n17_40000_eval_h04.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_h03_n17_40000_eval_h04.json",
+      "bytes": 1336,
+      "sha256": "b6eada1efa288638aa8034160155b355c69b8c75ffeaa726ca59c0c2431b12d4",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_h03_n17_80000_eval_h04.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_h03_n17_80000_eval_h04.json",
+      "bytes": 1336,
+      "sha256": "b35d0010c0d44430296329d9fec50bfdca3d39f8ae14a12c9aaa95b1c481862b",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_h03_success52_40000_visual.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_h03_success52_40000_visual.json",
+      "bytes": 1252,
+      "sha256": "8464277167ca1957d64971f6c2daa723bad2e77ae7e15cea1ca29d03c8f13dc3",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_h03_success52_80000_visual.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_h03_success52_80000_visual.json",
+      "bytes": 1252,
+      "sha256": "ce2bd6bec92b98f41c309b6eccb9538b0e03ee97d005243c8c51cb05a9697f96",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/sonic/gear_sonic_deploy/policy/release/observation_config.yaml",
+      "source": "runtime/scene-bundles/fivefinger-cpu/control/sonic/observation_config.yaml",
+      "bytes": 2336,
+      "sha256": "466d05947c78af6c76388adfb86e3a2a77b2a1d921a64883ed3d085ebf58de1b",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/sonic/native_controller_reference/include/localmotion_kplanner.hpp",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/sonic/native_controller_reference/include/localmotion_kplanner.hpp",
+      "bytes": 29239,
+      "sha256": "2cd8fcd975e01017f3b3d9a32a2d0e6abc9bf4bdf4a0a9503f9bf4a9f080b34b",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/sonic/native_controller_reference/include/localmotion_kplanner_onnx.hpp",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/sonic/native_controller_reference/include/localmotion_kplanner_onnx.hpp",
+      "bytes": 17201,
+      "sha256": "c9b70e04c6a1ddff3be83700342c48810b641907aa26847ec15bcc5034fcd9ba",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/sonic/native_controller_reference/include/localmotion_kplanner_tensorrt.hpp",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/sonic/native_controller_reference/include/localmotion_kplanner_tensorrt.hpp",
+      "bytes": 27012,
+      "sha256": "969439193b8db5c352cd13efaba4cf6478fac69dc1305f93d22f1beb41d25c1a",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/sonic/native_controller_reference/include/math_utils.hpp",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/sonic/native_controller_reference/include/math_utils.hpp",
+      "bytes": 19188,
+      "sha256": "d85de60b9f2c6a4d26b1380264b172b3380200138173998f2a64660310f3c4d5",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/sonic/native_controller_reference/include/motion_data_reader.hpp",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/sonic/native_controller_reference/include/motion_data_reader.hpp",
+      "bytes": 42901,
+      "sha256": "0fa19bc0fff66087e0eb47e41a8f0dbd0913fbb76e9409d4d57e84a04a7572b3",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/sonic/native_controller_reference/include/observation_config.hpp",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/sonic/native_controller_reference/include/observation_config.hpp",
+      "bytes": 21830,
+      "sha256": "8085f7dcdd0f265001ab18663ace0353e7f07bfa2fa5f6c005b9c0c8e9c5c9d6",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/sonic/native_controller_reference/include/policy_parameters.hpp",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/sonic/native_controller_reference/include/policy_parameters.hpp",
+      "bytes": 11868,
+      "sha256": "b9332adf07c2c9b75c9b1e0756e57c7a1c2a890d8bb0aa53c3f1905fb739b791",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/sonic/native_controller_reference/src/g1_deploy_onnx_ref.cpp",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/sonic/native_controller_reference/src/g1_deploy_onnx_ref.cpp",
+      "bytes": 228497,
+      "sha256": "75cd7b102abc976c2e694d54d001c93c5a54014c708b232adacce062fb16e1bb",
+      "mode": 436
+    },
+    {
+      "path": "runtime/h01-eval/assets/sonic/native_controller_reference/src/state_logger.cpp",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/sonic/native_controller_reference/src/state_logger.cpp",
+      "bytes": 22571,
+      "sha256": "21532714aed16d7aa0faa5b4e27b5665a5022defe24daeb795b594e92c659dc0",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/assets/full40/H01/initial-01.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/assets/full40/H01/initial-01.json",
+      "bytes": 4260,
+      "sha256": "d9fcea23363ebaea056895fb36dd64eb08eb86ca32786a9b0a6eb636b90dd38f",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/figure_dojo/_fixed_render/scene_profiles/reference_apartment.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/figure_dojo/_fixed_render/scene_profiles/reference_apartment.json",
+      "bytes": 1679,
+      "sha256": "c94116379505e16090fc47bad1a8bd0d209cac03c6cd037fc56f16704c77875f",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/releases/outcome_compact_v2_20261202/libphysics_snapshot.build.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/libphysics_snapshot.build.json",
+      "bytes": 270,
+      "sha256": "090f53b2ebf29dc47eff51ea3b6d3f782e97a3d3ddb99700e62e9c526cb77a44",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/releases/outcome_compact_v2_20261202/machine.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/machine.json",
+      "bytes": 7594,
+      "sha256": "3f0d67a04aff6791d71b4676fe2371d230b173423048312cc777c2897bcb3559",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/releases/outcome_compact_v2_20261202/outcome_rules_v1/package_manifest.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/outcome_rules_v1/package_manifest.json",
+      "bytes": 1269,
+      "sha256": "d7a5e5b05e092da582170dd3badd1ca77fb25a3d97e1e3087bc254438f7435be",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/releases/outcome_compact_v2_20261202/outcome_rules_v1/source_task_bindings.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/outcome_rules_v1/source_task_bindings.json",
+      "bytes": 21823,
+      "sha256": "5a9886de148f82cc71cf57bceb4357937bc855aaa09f019464fecb8ff16b7690",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/releases/outcome_compact_v2_20261202/outcome_rules_v1/terminal_only_rules.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/outcome_rules_v1/terminal_only_rules.json",
+      "bytes": 90800,
+      "sha256": "7f37cc4862157fb5f0a7ccb2c47a450b569b4e48144ad8be9caba2c62f897875",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/releases/outcome_compact_v2_20261202/physics_snapshot.cc",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/physics_snapshot.cc",
+      "bytes": 5247,
+      "sha256": "f5649a733ae8d1b96ef0d18ccc333b0369c3f90e6752d5a13a590dea41c2db64",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/releases/outcome_compact_v2_20261202/pi05-industry.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/pi05-industry.json",
+      "bytes": 9104,
+      "sha256": "a36e06c2d37012a59eff9e17f8dd1917f12af9616d0f6cd81ab1c4d8b739024f",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/tasks/catalog40.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/humanoidbench/tasks/catalog40.json",
+      "bytes": 39367,
+      "sha256": "571aeaca9efb053264389101567ca429163eaae92dab32e1d4ee8c064dd19967",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/a05_benchmark_v1.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/a05_benchmark_v1.json",
+      "bytes": 2187,
+      "sha256": "3bf634f5dafee4a679d785ef001c1c640bf94041860a691dc247f07efd48e02a",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality.json",
+      "bytes": 65084,
+      "sha256": "7a94deb62592412884a94fa89ce8cff61fbfe761ea5f537ba280b0808358491e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261121_deep_bins.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261121_deep_bins.json",
+      "bytes": 68331,
+      "sha256": "05d03b9b9325c3a3992b0fb81d157b313b5df141e4e973afa16903f5d9fdaa2a",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261121_expansion.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261121_expansion.json",
+      "bytes": 72088,
+      "sha256": "599986eea40360721c3db64ec52e77ff5ce40b8fe174b5b48cee02e660f3b690",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261121_left_parts.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261121_left_parts.json",
+      "bytes": 68333,
+      "sha256": "a892243ac576fb3c32f44d8dd71f760411cdde74cc1ef82770d870e9947c425a",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261121_wide_flat_parts.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261121_wide_flat_parts.json",
+      "bytes": 68332,
+      "sha256": "0f060d3cdc72e967ddd503cfeb23695412b5169f9c0acc9263290102be280f88",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261122_office_renumber.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261122_office_renumber.json",
+      "bytes": 66729,
+      "sha256": "908b73c506164ccee76314680c7b742dd8d28f992ad9aaedc979ce9dc1438e0c",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261122_r08_instant_scan.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261122_r08_instant_scan.json",
+      "bytes": 65089,
+      "sha256": "50c7c49e3539af5b356ed3f0a383372dedae93f8dde5bf10f1cb1622ee56ed23",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261122_r08_ray_hit.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality.json",
+      "bytes": 65084,
+      "sha256": "7a94deb62592412884a94fa89ce8cff61fbfe761ea5f537ba280b0808358491e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261122_retail_renumber.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261122_retail_renumber.json",
+      "bytes": 65432,
+      "sha256": "596a731dea64f8967400df3e3fc3555a5cca353a061a74972e299293280cdbea",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261123_r10_cart.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261123_r10_cart.json",
+      "bytes": 66439,
+      "sha256": "8e6ca04dbe93e2151e682a0851def7c6144fde45123be03f98f57aa7f67056f5",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261123_r10_no_stop.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261123_r10_no_stop.json",
+      "bytes": 66347,
+      "sha256": "2a61357e5711a96f2c4ed72c9b5f10ac9b2dce73bd321072fe1051c0230ee746",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261123_r10_relaxed_handling.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261123_r10_relaxed_handling.json",
+      "bytes": 66596,
+      "sha256": "010cab28dff18e632a0b097e7c8719e7f97176d1dd2774c4c80e605fde1e74e8",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261123_r10_table_support.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261123_r10_table_support.json",
+      "bytes": 66578,
+      "sha256": "4f9eabaa99a9cf62dc30f16c7b82422dcc64a505c9e790ea9c21d13629a78572",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261124_i10_unload_conveyor.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261124_i10_unload_conveyor.json",
+      "bytes": 67829,
+      "sha256": "41cc83b39c026992d6fe40d23ee0a3213d4459dc996dc52eb06c3277d30385f1",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261124_r10_dock_area.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261124_r10_dock_area.json",
+      "bytes": 66619,
+      "sha256": "d44ea05024408280a0345135b4f2adebb6b9f173cd08ea2bded08db31b5b2088",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261124_r10_dock_tolerance.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261124_r10_dock_tolerance.json",
+      "bytes": 66605,
+      "sha256": "0de67e066a5f64e4f9df6696c29695f2ac254e9a5284f49064ef40cac59fe5f4",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261125_i10_conveyor_pallet.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261125_i10_conveyor_pallet.json",
+      "bytes": 65233,
+      "sha256": "e44aceee915579b3ae81faae7023bb457f4eb2b07fa014db74bb20bae74803a8",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261125_i10_outer_slot_reset_discard.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261125_i10_outer_slot_reset_discard.json",
+      "bytes": 65245,
+      "sha256": "da755d8032d9cf347019de364fd52b40d7d1e000043c0e783a230f9212c06acd",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261125_i10_right_slot_yaw90.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261125_i10_right_slot_yaw90.json",
+      "bytes": 65239,
+      "sha256": "0c8434d5504e72f45f03d09a3380e9d04bbb239306de155b065cd07441ff389c",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261125_i10_surface_support.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261125_i10_surface_support.json",
+      "bytes": 68169,
+      "sha256": "7f89dd2b127adcdc1ce0294a92dd2a935c734e8b234d6da2f02b270aa1889768",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261125_i10_upper_edge_manual_finish.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261125_i10_upper_edge_manual_finish.json",
+      "bytes": 65244,
+      "sha256": "761a9903f24bf56529f12cd01a8a297d14f9e57ad36e50483d70a9c04813943b",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261201_unified_equal_weights.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_20261201_unified_equal_weights.json",
+      "bytes": 61780,
+      "sha256": "a9c21333fcf0ded4e69f950aff7f000ce729aabb4fd8b9264d5b80eea0650d0d",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_regrasp.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/g1_motion_quality_regrasp.json",
+      "bytes": 62058,
+      "sha256": "86f9191d2fa0df47c28b1622bcdcde8d354eed5cf18f008d2bdd591211d42ce5",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_regrasp_20261123_r10_cart.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_regrasp_20261123_r10_cart.json",
+      "bytes": 63423,
+      "sha256": "4471070d98d20bd97101594aeb7c185e9f26862882512d3d3d50b6f85e162e7a",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks.json",
+      "bytes": 312201,
+      "sha256": "4216284a92922cacae349cbe7ca06a87570c953e5e71de25d1048f01b6bb2e6c",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261114.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/g1_motion_quality_tasks_20261114.json",
+      "bytes": 297486,
+      "sha256": "bfbf89365bdd5143bb7a6cd64f4eb21dde2c2a9012d7f379d300c223812dcc5b",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261114_o07_single_hand.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261114_o07_single_hand.json",
+      "bytes": 298019,
+      "sha256": "c8ab05d98b0aebb03733079be4dc28f1d63cb788ad7f8d883c97e853b5b54072",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261114_partial_overhang.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/g1_motion_quality_tasks_20261114_partial_overhang.json",
+      "bytes": 297712,
+      "sha256": "0531df7c9d9dfd55294091ae9fd4440fcb52197039ae1436ddb86436c23f3ee6",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261114_partial_overhang_v2.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/g1_motion_quality_tasks_20261114_partial_overhang_v2.json",
+      "bytes": 297878,
+      "sha256": "281b8f200b6b0df9ab677a658161a707cad4140a1342723d25c81acc66b833b2",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261121_deep_bins.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261121_deep_bins.json",
+      "bytes": 332487,
+      "sha256": "5f30027da4b6b6ef738bda14da9a29769438b1480be89b99d1ae9edce37ebe15",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261121_expansion.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261121_expansion.json",
+      "bytes": 353227,
+      "sha256": "b677a9cf6550da78ed1a2eca2b4c290b0f55c3cf0ed48eaf195988ee717ed84d",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261121_left_parts.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261121_left_parts.json",
+      "bytes": 332498,
+      "sha256": "50213d3a18eb65703f3f0f6618458cbffedf22932192960aace06ca469f2cf32",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261121_wide_flat_parts.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261121_wide_flat_parts.json",
+      "bytes": 332488,
+      "sha256": "2191bdee2e6fdbe471f4fb1feb2708f810b5045b105b7286d38a354d4e676b79",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261122_office_renumber.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261122_office_renumber.json",
+      "bytes": 323427,
+      "sha256": "ae56a30bbbd89f4585cc27c8ec0ad3516520c29c539920cefacc8cdac8401a45",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261122_r08_instant_scan.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261122_r08_instant_scan.json",
+      "bytes": 312206,
+      "sha256": "bbcaf84f743a7a940794ce326a898ea9753c3b18259fc7e65ddeeedec85c3fad",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261122_r08_ray_hit.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks.json",
+      "bytes": 312201,
+      "sha256": "4216284a92922cacae349cbe7ca06a87570c953e5e71de25d1048f01b6bb2e6c",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261122_retail_renumber.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261122_retail_renumber.json",
+      "bytes": 316549,
+      "sha256": "3850a7ea974e7f4a39b4914979174f70eb5284ed554a3e61921e772d96ca478a",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261123_r10_backward_allowed.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261123_r10_backward_allowed.json",
+      "bytes": 320172,
+      "sha256": "bdd6ac04c60ce7152f426b4157d574fd3a09e101fe807d054a7030285f99c16f",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261123_r10_cart.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261123_r10_cart.json",
+      "bytes": 320152,
+      "sha256": "951203b2c4fadf6909523cba26677131670a4269b8eae3e8d4c3645a49fdb015",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261123_r10_heading_allowed.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261123_r10_heading_allowed.json",
+      "bytes": 320237,
+      "sha256": "f5359da21fdc78f5c8f418c2423722abc1beb5da1a7072809a96378fa160c40f",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261123_r10_lateral_allowed.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261123_r10_lateral_allowed.json",
+      "bytes": 320218,
+      "sha256": "91952343ac984c50ba128531ecea84a6b1911d30959312b804c874f244271f46",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261123_r10_no_stop.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261123_r10_no_stop.json",
+      "bytes": 317751,
+      "sha256": "69c08d6cbf35de115a17c73013112791b9cf274d190114121a4ace40efc1466d",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261123_r10_relaxed_handling.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261123_r10_relaxed_handling.json",
+      "bytes": 319989,
+      "sha256": "4e5ecea7e914604836cabb9be9e3009d50f1be30c38db922edcd6ccf4087f00f",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261123_r10_table_support.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261123_r10_table_support.json",
+      "bytes": 317746,
+      "sha256": "a1df60b1dff128aeb361bdfe4465dfd3d979ba1c2a9d902b26ab41849ebdf231",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261123_r10_wheel_support_fix.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261123_r10_wheel_support_fix.json",
+      "bytes": 320199,
+      "sha256": "ec6efe572fc4f030a53a2531e3e1a620cb9f6f6cb694910c73871e54ccd98216",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261124_i10_unload_conveyor.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261124_i10_unload_conveyor.json",
+      "bytes": 322885,
+      "sha256": "1b320c2faa6dcc41e064a8857dcc2d9c3fdc1a4357d092673bd4137dbf3cba38",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261124_r10_dock_area.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261124_r10_dock_area.json",
+      "bytes": 318066,
+      "sha256": "d4914ebde509abf6b37b198767299988aa82e5d854eab4119baf7de0c3b10dc9",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261124_r10_dock_tolerance.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261124_r10_dock_tolerance.json",
+      "bytes": 317773,
+      "sha256": "48357686746ef03a9d3bfe9fca14437f32909b5ceeee926b52d4ba1a2e5387a6",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261125_i10_conveyor_pallet.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261125_i10_conveyor_pallet.json",
+      "bytes": 315684,
+      "sha256": "be81b8b828f1cb7aa95f88aae0ad04f06ad7737c32b5c5c0feea10258b622ba4",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261125_i10_outer_slot_reset_discard.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261125_i10_outer_slot_reset_discard.json",
+      "bytes": 315696,
+      "sha256": "6782efd55704f3e5af6514ce5c57f18f475092355fbcc5c42f8d747fb74c639a",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261125_i10_right_slot_yaw90.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261125_i10_right_slot_yaw90.json",
+      "bytes": 315690,
+      "sha256": "a12235d34bd3ca97e46cbfad57c779b13fa0a2963a039f143b2bc2e3bda05c35",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261125_i10_surface_support.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261125_i10_surface_support.json",
+      "bytes": 322914,
+      "sha256": "61a3580855736cd7411667e80f00f58bff0d1d8f68b4f1d6e041ad71e3e38e09",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261125_i10_upper_edge_manual_finish.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks_20261125_i10_upper_edge_manual_finish.json",
+      "bytes": 315695,
+      "sha256": "01f41a9e0478c45279c77249583ae31c345e607681347303fcd8629845486a78",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_scene_appearance_profiles.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/g1_scene_appearance_profiles.json",
+      "bytes": 9265,
+      "sha256": "e09ee468937279505c3cca1796a5ddc799548f87130dce40aec245229f021d15",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_spatial_randomization.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_spatial_randomization.json",
+      "bytes": 9524,
+      "sha256": "e05c640d805af16c26b11828ddb5b6764c98f3dd5a7308c1e4b53c0a205a7aaa",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_penalty.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/g1_task_scoring_penalty.json",
+      "bytes": 616,
+      "sha256": "e6ad913e9dc100be8e82ba8bbceda322334efab7c1473505955eceaea8f3230e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_regrasp_policy.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/g1_task_scoring_regrasp_policy.json",
+      "bytes": 926,
+      "sha256": "1217e0e44db1fddc3f8bc3876923de5685aeb94b7164f9e5314e36dae05c83e5",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric.json",
+      "bytes": 98721,
+      "sha256": "d421bc4fcb687ad97d6c6aae97f888523d05ed29e06440c98d0212d75e707025",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261114.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/g1_task_scoring_rubric_20261114.json",
+      "bytes": 90106,
+      "sha256": "e57be5e2b90134e8fe2346a6ee28b11d2d11bd8c6356d974ffa56793bdb0e395",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261114_o07_single_hand.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261114_o07_single_hand.json",
+      "bytes": 90934,
+      "sha256": "e90eab8ca6435e858c1af96dfd8433d8b192ca4ec32c20884ac64dbc8e751e63",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261114_partial_overhang.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/g1_task_scoring_rubric_20261114_partial_overhang.json",
+      "bytes": 90452,
+      "sha256": "4e92d4ecd4763c8007a24e04a1af35cc23d14c5dfcc41566e3f9d55bf6e0417b",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261114_partial_overhang_v2.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/g1_task_scoring_rubric_20261114_partial_overhang_v2.json",
+      "bytes": 90723,
+      "sha256": "9f6f651c5091eb0b365aa13ac8c1998c66c9bfad8f006ba87d2e0b741da5dfab",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261121_deep_bins.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261121_deep_bins.json",
+      "bytes": 103497,
+      "sha256": "8dc9e6ca2fd55bc4616981da991352f6e81ec0d888363e65fb9e6a5784dfb80a",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261121_expansion.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261121_expansion.json",
+      "bytes": 110672,
+      "sha256": "8dfcbf64cf3256683e9be4eec34c8b4533c1e616a5ff7c434a229660293d924a",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261121_left_parts.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261121_left_parts.json",
+      "bytes": 103330,
+      "sha256": "df649621b6e5117cc5a8216e7e7ae862f696e12ae5d12e14b88c69b0c583171d",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261121_wide_flat_parts.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261121_wide_flat_parts.json",
+      "bytes": 103685,
+      "sha256": "3005cb3c52496d6ecd3c4db8d79f42290cb6685c938c08a8a4cd6239b826ed40",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261122_office_renumber.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261122_office_renumber.json",
+      "bytes": 101112,
+      "sha256": "abfc75d45b4ea59f340353c5a67ec4cab0c84001781d1ccca7b82da23d5d09fa",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261122_r08_instant_scan.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261122_r08_instant_scan.json",
+      "bytes": 97982,
+      "sha256": "044678fa9aa852c685b451a7a95a349f0ab6beb90f4aa38e252ae4b8f25c4275",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261122_r08_ray_hit.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261122_r08_ray_hit.json",
+      "bytes": 98138,
+      "sha256": "8a8ced6fe9d67ebd3d85e1ae033f37895ec220c2805a52bcfa7fce3083422c95",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261122_retail_renumber.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261122_retail_renumber.json",
+      "bytes": 98969,
+      "sha256": "1dcc782f241a91e88d2cdc4b760444ea82a39096fafb835bb448cb825aa6d962",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261123_r06_stable_checkout.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric.json",
+      "bytes": 98721,
+      "sha256": "d421bc4fcb687ad97d6c6aae97f888523d05ed29e06440c98d0212d75e707025",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261123_r10_backward_allowed.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261123_r10_backward_allowed.json",
+      "bytes": 101858,
+      "sha256": "fbc67c17c71adeac6daec34a77593493ea463eaca83087cb6e418db26c4bf312",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261123_r10_cart.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261123_r10_cart.json",
+      "bytes": 101684,
+      "sha256": "34188f87dc965f3c50f681d6e6fa45c0e658c12f1f41b9f937f976f399d39569",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261123_r10_heading_allowed.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261123_r10_heading_allowed.json",
+      "bytes": 102704,
+      "sha256": "ecc25348b7ddcf48462204e9545f59bcf1a0e08dd2fd766d5b73dd3f42c29246",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261123_r10_lateral_allowed.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261123_r10_lateral_allowed.json",
+      "bytes": 102505,
+      "sha256": "5e19d1f3db3d334cb0d5f9f15e96c3c83760165c450bfe99e715b1e58dd09cc4",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261123_r10_no_stop.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261123_r10_no_stop.json",
+      "bytes": 101875,
+      "sha256": "29e1d25400a1e337ebb1f6f5a4d8372891383d0f80db418b543e0cb95346975d",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261123_r10_relaxed_handling.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261123_r10_relaxed_handling.json",
+      "bytes": 102153,
+      "sha256": "2e435a9d56c8084c30128d1f4f3e399b447a81cd588a041d45376c227e10a65c",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261123_r10_table_support.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261123_r10_table_support.json",
+      "bytes": 102534,
+      "sha256": "0214cf04416d19d19cf68e04831451c9c26a9a467eead50e28b6884b6ff9f26b",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261123_r10_wheel_support_fix.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261123_r10_wheel_support_fix.json",
+      "bytes": 102221,
+      "sha256": "85eabbbc6fcde1af25246e6e07561366304bcdd006df026682171ee46aa6e767",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261124_i10_unload_conveyor.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261124_i10_unload_conveyor.json",
+      "bytes": 104975,
+      "sha256": "643830c8aa626dcf8869ff1444630c8a6b6d7e4e634546b5d436f1b23756a1ed",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261124_r10_dock_area.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261124_r10_dock_area.json",
+      "bytes": 102910,
+      "sha256": "92abd530e01b0a221327fc4ec93f4d1b4249f92c58b08921e951ed81f586b7fe",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261124_r10_dock_tolerance.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261124_r10_dock_tolerance.json",
+      "bytes": 102821,
+      "sha256": "59c89a5db28863de5dd6148d97ca0d1b655cb7354a86e91ce5ec78f050431e17",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261125_i10_conveyor_pallet.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261125_i10_conveyor_pallet.json",
+      "bytes": 101845,
+      "sha256": "889f10a2e29e69918cf93fed29c6a26133ba0dbeda4761e6c04450f298cf4f03",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261125_i10_outer_slot_reset_discard.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261125_i10_outer_slot_reset_discard.json",
+      "bytes": 102032,
+      "sha256": "241c2ef2b82fa5b853659a373af64d99ba3931dce925bbc63a2fb9408c39e775",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261125_i10_right_slot_yaw90.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261125_i10_right_slot_yaw90.json",
+      "bytes": 101855,
+      "sha256": "e7afb3060cb212969d5536f7e6122d911eb54e73ee4b5bf5b24a3f37c3a0d394",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261125_i10_surface_support.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261125_i10_surface_support.json",
+      "bytes": 105925,
+      "sha256": "f935abf4ae63b1f79fff91f53f29d18f0786a47b627ca1a6524c00ae91d701d4",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261125_i10_upper_edge_manual_finish.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261125_i10_upper_edge_manual_finish.json",
+      "bytes": 102268,
+      "sha256": "a54e37bef2eca3f58e53722720b966203cd6378a4f2d1a639dbe0eae138fc341",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261201_unified_equal_weights.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261201_unified_equal_weights.json",
+      "bytes": 97032,
+      "sha256": "75663c503332795a8f341b0c9b6d155e417487d51aa34a8094dfe81b551def84",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds.json",
+      "bytes": 6467,
+      "sha256": "ce8d626f1059ba3262420e3a62133a309d35afddfea451b85eaf59d570336d93",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261120_r08_bending.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261120_r08_bending.json",
+      "bytes": 5889,
+      "sha256": "a711e2013df8dc5c4c20983510c3dc6dafc606b38a011e12e19873dd73d58202",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261121_deep_bins.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261121_deep_bins.json",
+      "bytes": 6007,
+      "sha256": "901d7a21dcc08ebc66aa1eb4699fa95a91ef910069fbd6f91097ced2d2007e7d",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261121_expansion.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261121_expansion.json",
+      "bytes": 6012,
+      "sha256": "aa9ea41dba8cf820f60365efe5b84ff0c8a865102137c505171265623b5ebb4a",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261121_left_parts.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261121_left_parts.json",
+      "bytes": 6009,
+      "sha256": "ae40d0649bd47fa5339a85c9ebcfc01f8ced2173afa62923aa4a8e2ecf499930",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261121_wide_flat_parts.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261121_wide_flat_parts.json",
+      "bytes": 6019,
+      "sha256": "649e7cec2af2167e9435607cce11a1325d8e167d2e0265ef6ac76e84a3060c2f",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261122_office_renumber.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261122_office_renumber.json",
+      "bytes": 6019,
+      "sha256": "75c6dcfb6239971ca6a9850c250a194e13299fd940c24370cbea9f22f4e3b3d5",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261122_r08_instant_scan.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261122_r08_instant_scan.json",
+      "bytes": 5774,
+      "sha256": "5c9ef31f91726bb32e2d8396f72ab1053721ad7c888982de9b90cee66cf7a274",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261122_r08_ray_hit.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261122_r08_ray_hit.json",
+      "bytes": 5918,
+      "sha256": "685ca202831036334ec40e02f291dd23227634daa1df080133e22c6d237d60fd",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261122_retail_renumber.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261122_retail_renumber.json",
+      "bytes": 5597,
+      "sha256": "6e11ba56ffdc111df9267ca70186c38d39ef9f46cac9360726f452646a1b0a3a",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261123_r06_stable_checkout.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds.json",
+      "bytes": 6467,
+      "sha256": "ce8d626f1059ba3262420e3a62133a309d35afddfea451b85eaf59d570336d93",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261123_r10_backward_allowed.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261123_r10_backward_allowed.json",
+      "bytes": 6633,
+      "sha256": "bf0a80e8bd99492da637869b3f99abf746b8e6566352a705ebc4ab20b564936c",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261123_r10_cart.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261123_r10_cart.json",
+      "bytes": 6593,
+      "sha256": "768ab0b163dc076c45459c7df365dcc8c0e6c46370fa2c89fcc9d58d1409c2ff",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261123_r10_heading_allowed.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261123_r10_heading_allowed.json",
+      "bytes": 6933,
+      "sha256": "5511a8c6a1abe4b89d631b6947f686d824d43937328d01ffec2d9088e7c0a2e2",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261123_r10_lateral_allowed.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261123_r10_lateral_allowed.json",
+      "bytes": 6807,
+      "sha256": "9387e97166b08249ad5cdcc98735bd8123c7fff23b24b9ced684706af9c0e7a0",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261123_r10_no_stop.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261123_r10_no_stop.json",
+      "bytes": 6977,
+      "sha256": "39f37e64b64ea7e370bbe700d43484a0235c2b14fec2cc0a157d5968117e2c38",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261123_r10_relaxed_handling.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261123_r10_relaxed_handling.json",
+      "bytes": 7180,
+      "sha256": "c6330dfc49398983904068bcaaac1d3c21f62647641287671e0d196b06afda47",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261123_r10_table_support.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261123_r10_table_support.json",
+      "bytes": 7217,
+      "sha256": "45086b954ea070339457cddeb5c090fc7119b81d02eb7b537a3eb5f7503bc616",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261123_r10_wheel_support_fix.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261123_r10_wheel_support_fix.json",
+      "bytes": 6687,
+      "sha256": "e782c325626fa3022b376d4391c9f77c30b40d449b3a10ef4cb49a62e796634e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261124_i10_unload_conveyor.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261124_i10_unload_conveyor.json",
+      "bytes": 7866,
+      "sha256": "f4057100e7e1fb7935f0c60c591ea4d1640585e2e11993f6cda00d52eee71a6b",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261124_r10_dock_area.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261124_r10_dock_area.json",
+      "bytes": 7637,
+      "sha256": "03dffe10ff5f9758643e78d34bb515e866a72f1f8cbe5f651221ef82be9bc2ca",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261124_r10_dock_tolerance.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261124_r10_dock_tolerance.json",
+      "bytes": 7530,
+      "sha256": "65af44a941e4be6d9f1dec8001e2bfdb331bee48a6e14870981a0b7e2cfa99d4",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261125_i10_conveyor_pallet.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261125_i10_conveyor_pallet.json",
+      "bytes": 5721,
+      "sha256": "733ba296ea46703b0b18108f695976c473f2f814242cc6cc09ce48e224db563e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261125_i10_outer_slot_reset_discard.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261125_i10_outer_slot_reset_discard.json",
+      "bytes": 5745,
+      "sha256": "9aabc2c6aa691259048fe224c665c1f5f7ad6963f696d26b6ba4039ee94fee1d",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261125_i10_right_slot_yaw90.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261125_i10_right_slot_yaw90.json",
+      "bytes": 5733,
+      "sha256": "5a2f81ef5bd586f2672adb85daf4c81a822544ca4d08011875134ab16f2fff5d",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261125_i10_surface_support.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261125_i10_surface_support.json",
+      "bytes": 8253,
+      "sha256": "222b71f8439b275dc3d8471b00dd7cfe8491efd7664e7db577613d98bcaf3e52",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261125_i10_upper_edge_manual_finish.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261125_i10_upper_edge_manual_finish.json",
+      "bytes": 5743,
+      "sha256": "78825411f1e828efe4e1a3651c9723b53c55ebd79738af494b0f049e39000490",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261201_unified_equal_weights.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261201_unified_equal_weights.json",
+      "bytes": 6275,
+      "sha256": "f2bee6d989a299f14a06000f2cb612c8b8687771e37580d36deb430d80570054",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/humanoidbench_scene_overrides.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/humanoidbench_scene_overrides.json",
+      "bytes": 747,
+      "sha256": "b9bef34195881257eae22709c2e76668504c43ea460e7ecbfce15ce93933c4be",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/humanoidbench_task_overrides.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/humanoidbench_task_overrides.json",
+      "bytes": 22463,
+      "sha256": "c62a8e27dfcba385fe13e70cd435612feeb99eccbf95697987c5d736ca27ff06",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/policy_groot_sonic_52eps_40000.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_52eps_40000.json",
+      "bytes": 1130,
+      "sha256": "569424486f536fb3d081a890eb4c87b6ad14d56d7f23ad6e2083af0b2269dcce",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/policy_groot_sonic_52eps_40000_rtc.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_52eps_40000_rtc.json",
+      "bytes": 1402,
+      "sha256": "0a6aa77230d1901368e214335cb49ce165cbf7e0550d48ce6e55262cb3246f3e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/policy_groot_sonic_52eps_80000.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_52eps_80000.json",
+      "bytes": 1130,
+      "sha256": "f89b04df2d31b0ff1d95f4b3d025d49ddc0b0e6338e64479995e3fb7272908fc",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/policy_groot_sonic_74000.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_74000.json",
+      "bytes": 989,
+      "sha256": "91e90f97f4c63c47891feae0df3adc7d9549e23ecd59d1308f79ff880de2e6e9",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/policy_groot_sonic_h02_head48_40000.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_h02_head48_40000.json",
+      "bytes": 1213,
+      "sha256": "ebc4bb3e1d49ae26d905e743777b16e98450311c68bb48a803a6a066f962dddb",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/policy_groot_sonic_h02_head48_40000_visual.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_h02_head48_40000_visual.json",
+      "bytes": 1212,
+      "sha256": "0a817819915fd963bc145bfb10a56947b3f2f4c33e7cefaeb75ca2df08a991d9",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/policy_groot_sonic_h02_head48_80000.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_h02_head48_80000.json",
+      "bytes": 1213,
+      "sha256": "f5b4b1738ff1f44bd965937662a668a5c51deee81a8a63b3f97c8cb70d5ff730",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/policy_groot_sonic_h02_head48_80000_visual.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_h02_head48_80000_visual.json",
+      "bytes": 1212,
+      "sha256": "3738531fd62a2264cf585c9bfeee32231271dc7f661c6912b62dedd24bde7405",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/policy_groot_sonic_h02_raw48_bs256_80000.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_h02_raw48_bs256_80000.json",
+      "bytes": 1212,
+      "sha256": "21d5279d795549d86ef56d6f77af698c31d819da2ce0c43258fa834a986397d1",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/policy_groot_sonic_h02_raw48_bs256_80000_visual.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_h02_raw48_bs256_80000_visual.json",
+      "bytes": 1211,
+      "sha256": "522d9a866f33527c95c4853cd889b8df57bfa4cbadbc0340c9d860ada4affcdc",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/policy_groot_sonic_h03_n17_40000_eval_h04.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_h03_n17_40000_eval_h04.json",
+      "bytes": 1336,
+      "sha256": "b6eada1efa288638aa8034160155b355c69b8c75ffeaa726ca59c0c2431b12d4",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/policy_groot_sonic_h03_n17_80000_eval_h04.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_h03_n17_80000_eval_h04.json",
+      "bytes": 1336,
+      "sha256": "b35d0010c0d44430296329d9fec50bfdca3d39f8ae14a12c9aaa95b1c481862b",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/policy_groot_sonic_h03_success52_40000_visual.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_h03_success52_40000_visual.json",
+      "bytes": 1252,
+      "sha256": "8464277167ca1957d64971f6c2daa723bad2e77ae7e15cea1ca29d03c8f13dc3",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/policy_groot_sonic_h03_success52_80000_visual.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/policy_groot_sonic_h03_success52_80000_visual.json",
+      "bytes": 1252,
+      "sha256": "ce2bd6bec92b98f41c309b6eccb9538b0e03ee97d005243c8c51cb05a9697f96",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/factory_scoring_20261123/configs/g1_motion_quality_20261122_r08_ray_hit.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality.json",
+      "bytes": 65084,
+      "sha256": "7a94deb62592412884a94fa89ce8cff61fbfe761ea5f537ba280b0808358491e",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/factory_scoring_20261123/configs/g1_motion_quality_regrasp.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/g1_motion_quality_regrasp.json",
+      "bytes": 62058,
+      "sha256": "86f9191d2fa0df47c28b1622bcdcde8d354eed5cf18f008d2bdd591211d42ce5",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/factory_scoring_20261123/configs/g1_motion_quality_tasks_20261122_r08_ray_hit.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_motion_quality_tasks.json",
+      "bytes": 312201,
+      "sha256": "4216284a92922cacae349cbe7ca06a87570c953e5e71de25d1048f01b6bb2e6c",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/factory_scoring_20261123/configs/g1_task_scoring_regrasp_policy.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/g1_task_scoring_regrasp_policy.json",
+      "bytes": 926,
+      "sha256": "1217e0e44db1fddc3f8bc3876923de5685aeb94b7164f9e5314e36dae05c83e5",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/factory_scoring_20261123/configs/g1_task_scoring_rubric_20261122_r08_ray_hit.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261122_r08_ray_hit.json",
+      "bytes": 98138,
+      "sha256": "8a8ced6fe9d67ebd3d85e1ae033f37895ec220c2805a52bcfa7fce3083422c95",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/active/runtime_assets/tools/factory_scoring_20261123/configs/g1_task_scoring_thresholds_20261122_r08_ray_hit.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261122_r08_ray_hit.json",
+      "bytes": 5918,
+      "sha256": "685ca202831036334ec40e02f291dd23227634daa1df080133e22c6d237d60fd",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/deployment/checkpoint.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/deployment/checkpoint.json",
+      "bytes": 5780,
+      "sha256": "d789b79ffa8ad532db1b87ec51419ba16a4a27f4b4a704ce7fbe14b1affa16a7",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/deployment/config.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/deployment/config.json",
+      "bytes": 22291,
+      "sha256": "f0a8d536485e2c4ec282817701713f328a6f2c72163d9e67912a247482acfb30",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-741/deployment/historical-identity.json",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/deployment/historical-identity.json",
+      "bytes": 263,
+      "sha256": "76eaae4452bb498e22e1f5f9e54ca12511c001081a9e0194665950ccfcd5470f",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-assets/source/.gitignore",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-assets/source/.gitignore",
+      "bytes": 55,
+      "sha256": "3d70b61d8eeacaf00d0b44372d235d3e469ca885a6f0ef3b41c710cf18ee9cb3",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-assets/source/lerobot/templates/visualize_dataset_homepage.html",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-assets/source/lerobot/templates/visualize_dataset_homepage.html",
+      "bytes": 3183,
+      "sha256": "f1d8a75a1ef757bd5ed6b265c26f8d44be0f9e83c7427c577e4c66045516b833",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-assets/source/lerobot/templates/visualize_dataset_template.html",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-assets/source/lerobot/templates/visualize_dataset_template.html",
+      "bytes": 23069,
+      "sha256": "f916007367ed2d05dc7f19624dcfe9ac8879278e0cbc821a11754fb597f68031",
+      "mode": 436
+    },
+    {
+      "path": "runtime/xr1-assets/source/poetry.lock",
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-assets/source/poetry.lock",
+      "bytes": 641749,
+      "sha256": "389763ff8988f99502c3096e9028453e624ecdc986310cd5f0e8984b483b79f6",
+      "mode": 436
+    }
+  ],
+  "reconstructed_inventory_paths": [
+    "PAYLOAD.json"
+  ],
+  "all_original_payload_hashes_preserved": true
+}

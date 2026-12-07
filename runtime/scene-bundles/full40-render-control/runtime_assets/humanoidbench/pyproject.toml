@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "humanoidbench-local"
+version = "0.1.0"
+description = "Five-scene G1 EDU / Dex3 MuJoCo workspace"
+requires-python = ">=3.10"
+dependencies = ["mujoco==3.3.1", "numpy>=1.26", "Pillow>=10"]
+
+[project.scripts]
+humanoidbench = "humanoidbench.cli:main"
+
+[tool.setuptools]
+packages = ["humanoidbench"]

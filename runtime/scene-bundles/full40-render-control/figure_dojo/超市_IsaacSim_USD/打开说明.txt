@@ -1,0 +1,15 @@
+﻿超市 · Isaac Sim 场景
+
+完整解压后，打开同一文件夹里的 Retail.usdc。保留 textures、materials 和 native_textures 三个子文件夹。需要转发时可以直接发送整个 ZIP。
+
+默认相机为卖场通道。Stage 的 /World/Lighting/Cameras 下还有 Shelf、TaskBottle、Checkout 三个相机，可查看货架纵深、柜台任务瓶和收银设备。用场景灯光查看。Blender 源文件使用 AgX、Medium High Contrast、曝光 +0.1；渲染器的色调映射会影响最终观感。
+
+入口内含原零售基准的 283 个刚体、1,468 个碰撞体和 6 个关节。5 个任务可乐瓶沿用原碰撞，外观采用和 118 个陈列瓶相同的等比模型，瓶高约 243.5 mm。模拟器任务脚本和机器人由使用方的基准环境提供。
+
+可乐资产 Coca cola Bottle，作者 datavis3d（oladoto），采用 CC BY 4.0。已等比缩放、重新制作标签、薄壁 PET 与饮料光学材质。
+https://sketchfab.com/3d-models/coca-cola-bottle-58063a61a7584b7f84b259e3f73b171f
+https://creativecommons.org/licenses/by/4.0/
+窗外街景 HDRI 为 Poly Haven 的 Urban Street 04（CC0）。
+https://polyhaven.com/a/urban_street_04
+
+使用 OpenUSD 独立验证碰撞、刚体、关节、材质解析及随动，使用 Blender Cycles 做同机位图像回读。未在 Isaac Sim 内回放机器人任务。

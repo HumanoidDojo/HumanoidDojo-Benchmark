@@ -1,0 +1,956 @@
+{
+  "entry": "Retail.usdc",
+  "reference_camera": "/World/Lighting/Cameras/Aisle",
+  "meters_per_unit": 1,
+  "up_axis": "Z",
+  "target": "Isaac Sim 5.1.0 / Kit 107.3.3",
+  "counts": {
+    "DomeLight": 1,
+    "RectLight": 16
+  },
+  "lights": [
+    {
+      "path": "/World/Lighting/DiffuseEnvironment",
+      "type": "DomeLight",
+      "transform_row_vector_world": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          4.0,
+          1.5499999523162842,
+          1.0
+        ]
+      ],
+      "intensity": 0.012000000104308128,
+      "light_exposure_ev": 0.0,
+      "normalize": false,
+      "color_linear": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "enable_color_temperature": false,
+      "color_temperature_K": 6500.0,
+      "diffuse": 1.0,
+      "specular": 0.0,
+      "visibleInPrimaryRay": false,
+      "effective_intensity": 0.012000000104308128,
+      "environment_asset": "textures/env_e67375321c7c2f41.hdr",
+      "format": "latlong",
+      "variant_selections": {}
+    },
+    {
+      "path": "/World/Lighting/RetailLight_00/RT___顶灯_0_001",
+      "type": "RectLight",
+      "transform_row_vector_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          2.5,
+          2.5,
+          3.0434999465942383,
+          1.0
+        ]
+      ],
+      "intensity": 49.33803176879883,
+      "light_exposure_ev": 0.0,
+      "normalize": true,
+      "color_linear": [
+        1.0,
+        0.8999999761581421,
+        0.7799999713897705
+      ],
+      "enable_color_temperature": false,
+      "color_temperature_K": 6500.0,
+      "diffuse": 1.0,
+      "specular": 1.0,
+      "visibleInPrimaryRay": false,
+      "effective_intensity": 49.33803176879883,
+      "position_m": [
+        2.5,
+        2.5,
+        3.0434999465942383
+      ],
+      "direction_world": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "width_m": 1.0,
+      "height_m": 0.04500000178813934
+    },
+    {
+      "path": "/World/Lighting/RetailLight_01/RT___顶灯_1_001",
+      "type": "RectLight",
+      "transform_row_vector_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          2.5,
+          5.5,
+          3.0434999465942383,
+          1.0
+        ]
+      ],
+      "intensity": 49.33803176879883,
+      "light_exposure_ev": 0.0,
+      "normalize": true,
+      "color_linear": [
+        1.0,
+        0.8999999761581421,
+        0.7799999713897705
+      ],
+      "enable_color_temperature": false,
+      "color_temperature_K": 6500.0,
+      "diffuse": 1.0,
+      "specular": 1.0,
+      "visibleInPrimaryRay": false,
+      "effective_intensity": 49.33803176879883,
+      "position_m": [
+        2.5,
+        5.5,
+        3.0434999465942383
+      ],
+      "direction_world": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "width_m": 1.0,
+      "height_m": 0.04500000178813934
+    },
+    {
+      "path": "/World/Lighting/RetailLight_02/RT___顶灯_2_001",
+      "type": "RectLight",
+      "transform_row_vector_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          5.0,
+          2.5,
+          3.0434999465942383,
+          1.0
+        ]
+      ],
+      "intensity": 49.33803176879883,
+      "light_exposure_ev": 0.0,
+      "normalize": true,
+      "color_linear": [
+        1.0,
+        0.8999999761581421,
+        0.7799999713897705
+      ],
+      "enable_color_temperature": false,
+      "color_temperature_K": 6500.0,
+      "diffuse": 1.0,
+      "specular": 1.0,
+      "visibleInPrimaryRay": false,
+      "effective_intensity": 49.33803176879883,
+      "position_m": [
+        5.0,
+        2.5,
+        3.0434999465942383
+      ],
+      "direction_world": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "width_m": 1.0,
+      "height_m": 0.04500000178813934
+    },
+    {
+      "path": "/World/Lighting/RetailLight_03/RT___顶灯_3_001",
+      "type": "RectLight",
+      "transform_row_vector_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          5.0,
+          5.5,
+          3.0434999465942383,
+          1.0
+        ]
+      ],
+      "intensity": 49.33803176879883,
+      "light_exposure_ev": 0.0,
+      "normalize": true,
+      "color_linear": [
+        1.0,
+        0.8999999761581421,
+        0.7799999713897705
+      ],
+      "enable_color_temperature": false,
+      "color_temperature_K": 6500.0,
+      "diffuse": 1.0,
+      "specular": 1.0,
+      "visibleInPrimaryRay": false,
+      "effective_intensity": 49.33803176879883,
+      "position_m": [
+        5.0,
+        5.5,
+        3.0434999465942383
+      ],
+      "direction_world": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "width_m": 1.0,
+      "height_m": 0.04500000178813934
+    },
+    {
+      "path": "/World/Lighting/RetailLight_04/RT___顶灯_4_001",
+      "type": "RectLight",
+      "transform_row_vector_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          7.5,
+          2.5,
+          3.0434999465942383,
+          1.0
+        ]
+      ],
+      "intensity": 49.33803176879883,
+      "light_exposure_ev": 0.0,
+      "normalize": true,
+      "color_linear": [
+        1.0,
+        0.8999999761581421,
+        0.7799999713897705
+      ],
+      "enable_color_temperature": false,
+      "color_temperature_K": 6500.0,
+      "diffuse": 1.0,
+      "specular": 1.0,
+      "visibleInPrimaryRay": false,
+      "effective_intensity": 49.33803176879883,
+      "position_m": [
+        7.5,
+        2.5,
+        3.0434999465942383
+      ],
+      "direction_world": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "width_m": 1.0,
+      "height_m": 0.04500000178813934
+    },
+    {
+      "path": "/World/Lighting/RetailLight_05/RT___顶灯_5_001",
+      "type": "RectLight",
+      "transform_row_vector_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          7.5,
+          5.5,
+          3.0434999465942383,
+          1.0
+        ]
+      ],
+      "intensity": 49.33803176879883,
+      "light_exposure_ev": 0.0,
+      "normalize": true,
+      "color_linear": [
+        1.0,
+        0.8999999761581421,
+        0.7799999713897705
+      ],
+      "enable_color_temperature": false,
+      "color_temperature_K": 6500.0,
+      "diffuse": 1.0,
+      "specular": 1.0,
+      "visibleInPrimaryRay": false,
+      "effective_intensity": 49.33803176879883,
+      "position_m": [
+        7.5,
+        5.5,
+        3.0434999465942383
+      ],
+      "direction_world": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "width_m": 1.0,
+      "height_m": 0.04500000178813934
+    },
+    {
+      "path": "/World/Lighting/RetailLight_06/公共廊道间接灯_006",
+      "type": "RectLight",
+      "transform_row_vector_world": [
+        [
+          -0.9999999999999976,
+          1.2246467991473502e-16,
+          -7.003774274993579e-08,
+          0.0
+        ],
+        [
+          -5.610993314060566e-08,
+          -0.5984789748113162,
+          0.8011385128108577,
+          0.0
+        ],
+        [
+          -4.191611638096909e-08,
+          0.8011385128108597,
+          0.5984789748113147,
+          0.0
+        ],
+        [
+          -7.0,
+          -3.450000047683716,
+          3.140000104904175,
+          1.0
+        ]
+      ],
+      "intensity": 76.39437103271484,
+      "light_exposure_ev": 0.0,
+      "normalize": true,
+      "color_linear": [
+        1.0,
+        0.9440000057220459,
+        0.8399999737739563
+      ],
+      "enable_color_temperature": false,
+      "color_temperature_K": 6500.0,
+      "diffuse": 1.0,
+      "specular": 1.0,
+      "visibleInPrimaryRay": false,
+      "effective_intensity": 76.39437103271484,
+      "position_m": [
+        -7.0,
+        -3.450000047683716,
+        3.140000104904175
+      ],
+      "direction_world": [
+        4.191611638096909e-08,
+        -0.8011385128108597,
+        -0.5984789748113147
+      ],
+      "width_m": 3.4000000953674316,
+      "height_m": 0.44999998807907104
+    },
+    {
+      "path": "/World/Lighting/RetailLight_07/公共廊道间接灯_007",
+      "type": "RectLight",
+      "transform_row_vector_world": [
+        [
+          -0.9999999999999976,
+          1.2246467991473502e-16,
+          -7.003774274993579e-08,
+          0.0
+        ],
+        [
+          -5.610993314060566e-08,
+          -0.5984789748113162,
+          0.8011385128108577,
+          0.0
+        ],
+        [
+          -4.191611638096909e-08,
+          0.8011385128108597,
+          0.5984789748113147,
+          0.0
+        ],
+        [
+          -1.0,
+          -3.450000047683716,
+          3.140000104904175,
+          1.0
+        ]
+      ],
+      "intensity": 76.39437103271484,
+      "light_exposure_ev": 0.0,
+      "normalize": true,
+      "color_linear": [
+        1.0,
+        0.9440000057220459,
+        0.8399999737739563
+      ],
+      "enable_color_temperature": false,
+      "color_temperature_K": 6500.0,
+      "diffuse": 1.0,
+      "specular": 1.0,
+      "visibleInPrimaryRay": false,
+      "effective_intensity": 76.39437103271484,
+      "position_m": [
+        -1.0,
+        -3.450000047683716,
+        3.140000104904175
+      ],
+      "direction_world": [
+        4.191611638096909e-08,
+        -0.8011385128108597,
+        -0.5984789748113147
+      ],
+      "width_m": 3.4000000953674316,
+      "height_m": 0.44999998807907104
+    },
+    {
+      "path": "/World/Lighting/RetailLight_08/公共廊道间接灯_008",
+      "type": "RectLight",
+      "transform_row_vector_world": [
+        [
+          -0.9999999999999976,
+          1.2246467991473502e-16,
+          -7.003774274993579e-08,
+          0.0
+        ],
+        [
+          -5.610993314060566e-08,
+          -0.5984789748113162,
+          0.8011385128108577,
+          0.0
+        ],
+        [
+          -4.191611638096909e-08,
+          0.8011385128108597,
+          0.5984789748113147,
+          0.0
+        ],
+        [
+          5.0,
+          -3.450000047683716,
+          3.140000104904175,
+          1.0
+        ]
+      ],
+      "intensity": 76.39437103271484,
+      "light_exposure_ev": 0.0,
+      "normalize": true,
+      "color_linear": [
+        1.0,
+        0.9440000057220459,
+        0.8399999737739563
+      ],
+      "enable_color_temperature": false,
+      "color_temperature_K": 6500.0,
+      "diffuse": 1.0,
+      "specular": 1.0,
+      "visibleInPrimaryRay": false,
+      "effective_intensity": 76.39437103271484,
+      "position_m": [
+        5.0,
+        -3.450000047683716,
+        3.140000104904175
+      ],
+      "direction_world": [
+        4.191611638096909e-08,
+        -0.8011385128108597,
+        -0.5984789748113147
+      ],
+      "width_m": 3.4000000953674316,
+      "height_m": 0.44999998807907104
+    },
+    {
+      "path": "/World/Lighting/RetailLight_09/公共廊道间接灯_009",
+      "type": "RectLight",
+      "transform_row_vector_world": [
+        [
+          -0.9999999999999976,
+          1.2246467991473502e-16,
+          -7.003774274993579e-08,
+          0.0
+        ],
+        [
+          -5.610993314060566e-08,
+          -0.5984789748113162,
+          0.8011385128108577,
+          0.0
+        ],
+        [
+          -4.191611638096909e-08,
+          0.8011385128108597,
+          0.5984789748113147,
+          0.0
+        ],
+        [
+          11.0,
+          -3.450000047683716,
+          3.140000104904175,
+          1.0
+        ]
+      ],
+      "intensity": 76.39437103271484,
+      "light_exposure_ev": 0.0,
+      "normalize": true,
+      "color_linear": [
+        1.0,
+        0.9440000057220459,
+        0.8399999737739563
+      ],
+      "enable_color_temperature": false,
+      "color_temperature_K": 6500.0,
+      "diffuse": 1.0,
+      "specular": 1.0,
+      "visibleInPrimaryRay": false,
+      "effective_intensity": 76.39437103271484,
+      "position_m": [
+        11.0,
+        -3.450000047683716,
+        3.140000104904175
+      ],
+      "direction_world": [
+        4.191611638096909e-08,
+        -0.8011385128108597,
+        -0.5984789748113147
+      ],
+      "width_m": 3.4000000953674316,
+      "height_m": 0.44999998807907104
+    },
+    {
+      "path": "/World/Lighting/RetailLight_10/公共廊道间接灯_010",
+      "type": "RectLight",
+      "transform_row_vector_world": [
+        [
+          -0.9999999999999976,
+          1.2246467991473502e-16,
+          -7.003774274993579e-08,
+          0.0
+        ],
+        [
+          -5.610993314060566e-08,
+          -0.5984789748113162,
+          0.8011385128108577,
+          0.0
+        ],
+        [
+          -4.191611638096909e-08,
+          0.8011385128108597,
+          0.5984789748113147,
+          0.0
+        ],
+        [
+          17.0,
+          -3.450000047683716,
+          3.140000104904175,
+          1.0
+        ]
+      ],
+      "intensity": 76.39437103271484,
+      "light_exposure_ev": 0.0,
+      "normalize": true,
+      "color_linear": [
+        1.0,
+        0.9440000057220459,
+        0.8399999737739563
+      ],
+      "enable_color_temperature": false,
+      "color_temperature_K": 6500.0,
+      "diffuse": 1.0,
+      "specular": 1.0,
+      "visibleInPrimaryRay": false,
+      "effective_intensity": 76.39437103271484,
+      "position_m": [
+        17.0,
+        -3.450000047683716,
+        3.140000104904175
+      ],
+      "direction_world": [
+        4.191611638096909e-08,
+        -0.8011385128108597,
+        -0.5984789748113147
+      ],
+      "width_m": 3.4000000953674316,
+      "height_m": 0.44999998807907104
+    },
+    {
+      "path": "/World/Lighting/RetailLight_11/公共廊道间接灯_011",
+      "type": "RectLight",
+      "transform_row_vector_world": [
+        [
+          -0.9999999999999976,
+          1.2246467991473502e-16,
+          -7.003774274993579e-08,
+          0.0
+        ],
+        [
+          -5.610993314060566e-08,
+          -0.5984789748113162,
+          0.8011385128108577,
+          0.0
+        ],
+        [
+          -4.191611638096909e-08,
+          0.8011385128108597,
+          0.5984789748113147,
+          0.0
+        ],
+        [
+          23.0,
+          -3.450000047683716,
+          3.140000104904175,
+          1.0
+        ]
+      ],
+      "intensity": 76.39437103271484,
+      "light_exposure_ev": 0.0,
+      "normalize": true,
+      "color_linear": [
+        1.0,
+        0.9440000057220459,
+        0.8399999737739563
+      ],
+      "enable_color_temperature": false,
+      "color_temperature_K": 6500.0,
+      "diffuse": 1.0,
+      "specular": 1.0,
+      "visibleInPrimaryRay": false,
+      "effective_intensity": 76.39437103271484,
+      "position_m": [
+        23.0,
+        -3.450000047683716,
+        3.140000104904175
+      ],
+      "direction_world": [
+        4.191611638096909e-08,
+        -0.8011385128108597,
+        -0.5984789748113147
+      ],
+      "width_m": 3.4000000953674316,
+      "height_m": 0.44999998807907104
+    },
+    {
+      "path": "/World/Lighting/RetailLight_12/窗景候选___天光_Window_glazing_004",
+      "type": "RectLight",
+      "transform_row_vector_world": [
+        [
+          -0.9999999999999962,
+          -1.2246467991473485e-16,
+          -8.731369252131791e-08,
+          0.0
+        ],
+        [
+          -8.720475588003857e-08,
+          -0.04993732731450018,
+          0.9987523533592684,
+          0.0
+        ],
+        [
+          -4.360212564786566e-09,
+          0.9987523533592721,
+          0.04993732731449999,
+          0.0
+        ],
+        [
+          1.25,
+          7.994577305958413,
+          2.6500000953674316,
+          1.0
+        ]
+      ],
+      "intensity": 73.4760971069336,
+      "light_exposure_ev": 0.0,
+      "normalize": true,
+      "color_linear": [
+        0.8600000143051147,
+        0.9200000166893005,
+        1.0
+      ],
+      "enable_color_temperature": false,
+      "color_temperature_K": 6500.0,
+      "diffuse": 1.0,
+      "specular": 0.0,
+      "visibleInPrimaryRay": false,
+      "effective_intensity": 73.4760971069336,
+      "position_m": [
+        1.25,
+        7.994577305958413,
+        2.6500000953674316
+      ],
+      "direction_world": [
+        4.360212564786567e-09,
+        -0.9987523533592724,
+        -0.049937327314500006
+      ],
+      "width_m": 2.1984000205993652,
+      "height_m": 0.5375999212265015
+    },
+    {
+      "path": "/World/Lighting/RetailLight_13/窗景候选___天光_Window_glazing_005",
+      "type": "RectLight",
+      "transform_row_vector_world": [
+        [
+          -0.9999999999999962,
+          -1.2246467991473485e-16,
+          -8.731369252131791e-08,
+          0.0
+        ],
+        [
+          -8.720475588003857e-08,
+          -0.04993732731450018,
+          0.9987523533592684,
+          0.0
+        ],
+        [
+          -4.360212564786566e-09,
+          0.9987523533592721,
+          0.04993732731449999,
+          0.0
+        ],
+        [
+          3.75,
+          7.994577305958413,
+          2.6500000953674316,
+          1.0
+        ]
+      ],
+      "intensity": 73.4760971069336,
+      "light_exposure_ev": 0.0,
+      "normalize": true,
+      "color_linear": [
+        0.8600000143051147,
+        0.9200000166893005,
+        1.0
+      ],
+      "enable_color_temperature": false,
+      "color_temperature_K": 6500.0,
+      "diffuse": 1.0,
+      "specular": 0.0,
+      "visibleInPrimaryRay": false,
+      "effective_intensity": 73.4760971069336,
+      "position_m": [
+        3.75,
+        7.994577305958413,
+        2.6500000953674316
+      ],
+      "direction_world": [
+        4.360212564786567e-09,
+        -0.9987523533592724,
+        -0.049937327314500006
+      ],
+      "width_m": 2.1984000205993652,
+      "height_m": 0.5375999212265015
+    },
+    {
+      "path": "/World/Lighting/RetailLight_14/窗景候选___天光_Window_glazing_006",
+      "type": "RectLight",
+      "transform_row_vector_world": [
+        [
+          -0.9999999999999962,
+          -1.2246467991473485e-16,
+          -8.731369252131791e-08,
+          0.0
+        ],
+        [
+          -8.720475588003857e-08,
+          -0.04993732731450018,
+          0.9987523533592684,
+          0.0
+        ],
+        [
+          -4.360212564786566e-09,
+          0.9987523533592721,
+          0.04993732731449999,
+          0.0
+        ],
+        [
+          6.25,
+          7.994577305958413,
+          2.6500000953674316,
+          1.0
+        ]
+      ],
+      "intensity": 73.4760971069336,
+      "light_exposure_ev": 0.0,
+      "normalize": true,
+      "color_linear": [
+        0.8600000143051147,
+        0.9200000166893005,
+        1.0
+      ],
+      "enable_color_temperature": false,
+      "color_temperature_K": 6500.0,
+      "diffuse": 1.0,
+      "specular": 0.0,
+      "visibleInPrimaryRay": false,
+      "effective_intensity": 73.4760971069336,
+      "position_m": [
+        6.25,
+        7.994577305958413,
+        2.6500000953674316
+      ],
+      "direction_world": [
+        4.360212564786567e-09,
+        -0.9987523533592724,
+        -0.049937327314500006
+      ],
+      "width_m": 2.1984000205993652,
+      "height_m": 0.5375999212265015
+    },
+    {
+      "path": "/World/Lighting/RetailLight_15/窗景候选___天光_Window_glazing_007",
+      "type": "RectLight",
+      "transform_row_vector_world": [
+        [
+          -0.9999999999999962,
+          -1.2246467991473485e-16,
+          -8.731369252131791e-08,
+          0.0
+        ],
+        [
+          -8.720475588003857e-08,
+          -0.04993732731450018,
+          0.9987523533592684,
+          0.0
+        ],
+        [
+          -4.360212564786566e-09,
+          0.9987523533592721,
+          0.04993732731449999,
+          0.0
+        ],
+        [
+          8.75,
+          7.994577305958413,
+          2.6500000953674316,
+          1.0
+        ]
+      ],
+      "intensity": 73.47611236572266,
+      "light_exposure_ev": 0.0,
+      "normalize": true,
+      "color_linear": [
+        0.8600000143051147,
+        0.9200000166893005,
+        1.0
+      ],
+      "enable_color_temperature": false,
+      "color_temperature_K": 6500.0,
+      "diffuse": 1.0,
+      "specular": 0.0,
+      "visibleInPrimaryRay": false,
+      "effective_intensity": 73.47611236572266,
+      "position_m": [
+        8.75,
+        7.994577305958413,
+        2.6500000953674316
+      ],
+      "direction_world": [
+        4.360212564786567e-09,
+        -0.9987523533592724,
+        -0.049937327314500006
+      ],
+      "width_m": 2.1984004974365234,
+      "height_m": 0.5375999212265015
+    }
+  ]
+}

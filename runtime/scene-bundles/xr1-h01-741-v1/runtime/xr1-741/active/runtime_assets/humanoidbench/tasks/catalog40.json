@@ -1,0 +1,1144 @@
+{
+  "count": 40,
+  "variants": 40,
+  "tasks": [
+    {
+      "id": "H01",
+      "domain": "家庭",
+      "difficulty": "低",
+      "category": "pick_and_place",
+      "instruction": "抱起桌面上的纸箱",
+      "objects": [
+        "H_carton",
+        "$table"
+      ],
+      "stages": [
+        "双臂抱持",
+        "离开桌面并保持"
+      ],
+      "scenes": [
+        "reference_apartment"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "H02",
+      "domain": "家庭",
+      "difficulty": "低",
+      "category": "pick_and_place",
+      "instruction": "把桌上的碗放进厨房水池",
+      "objects": [
+        "H_bowl",
+        "$sink"
+      ],
+      "stages": [
+        "抓碗",
+        "放入水池并释放"
+      ],
+      "scenes": [
+        "reference_apartment"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "H03",
+      "domain": "家庭",
+      "difficulty": "低",
+      "category": "pick_and_place",
+      "instruction": "握住灶台上平底锅的把手，将锅放到身后的餐桌上并松手",
+      "objects": [
+        "H_frying_pan",
+        "$table"
+      ],
+      "stages": [
+        "握住锅把并提起平底锅",
+        "搬到身后的餐桌",
+        "放稳并松手"
+      ],
+      "scenes": [
+        "reference_apartment"
+      ],
+      "constraints": [],
+      "terminal_description": "平底锅由指定餐桌支撑，已松手并稳定至少1秒；抓取必须通过锅把。"
+    },
+    {
+      "id": "H04",
+      "domain": "家庭",
+      "difficulty": "中",
+      "category": "long_horizon_or_wholebody",
+      "instruction": "扶正倾倒的洗手液瓶",
+      "objects": [
+        "H_soap"
+      ],
+      "stages": [
+        "抓握瓶身",
+        "扶正并释放"
+      ],
+      "scenes": [
+        "reference_apartment"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "H05",
+      "domain": "家庭",
+      "difficulty": "中",
+      "category": "long_horizon_or_wholebody",
+      "instruction": "抓起床上直立的小熊玩偶，放到旁边桌上",
+      "objects": [
+        "H_doll_bed",
+        "$bedside"
+      ],
+      "stages": [
+        "抓取床上直立的小熊玩偶",
+        "移至床边桌",
+        "放置释放"
+      ],
+      "scenes": [
+        "reference_apartment"
+      ],
+      "constraints": [
+        "初始小熊直立放置，放到桌上后姿态不限"
+      ]
+    },
+    {
+      "id": "H06",
+      "domain": "家庭",
+      "difficulty": "中",
+      "category": "long_horizon_or_wholebody",
+      "instruction": "把餐桌水杯搬到客厅沙发边几",
+      "objects": [
+        "H_cup",
+        "$coffee"
+      ],
+      "stages": [
+        "抓杯",
+        "行走至客厅",
+        "放到沙发边几"
+      ],
+      "scenes": [
+        "reference_apartment"
+      ],
+      "constraints": [],
+      "terminal_description": "指定水杯放在客厅沙发边几（living_side_table）上，由桌面支撑，释放后稳定保持至少1秒。"
+    },
+    {
+      "id": "H07",
+      "domain": "家庭",
+      "difficulty": "中",
+      "category": "long_horizon_or_wholebody",
+      "instruction": "弯腰打开洗衣机门",
+      "objects": [
+        "$washer"
+      ],
+      "stages": [
+        "用手接触洗衣机门体",
+        "沿铰链轨迹打开门",
+        "保持开度并稳定"
+      ],
+      "scenes": [
+        "reference_apartment"
+      ],
+      "constraints": [],
+      "terminal_description": "无把手洗衣机：手接触门体后，门打开至少0.65弧度（约37度），并稳定保持1秒。无需抓取把手。",
+      "scoring_condition_version": "h07-door-body-contact-v1",
+      "scoring_phase_descriptions": {
+        "H07-01": {
+          "name": "接触洗衣机门体",
+          "completion": "已记录手与洗衣机门体的真实接触，不要求门把手。",
+          "failure": "未记录手与门体接触。"
+        },
+        "H07-02": {
+          "name": "沿铰链轨迹打开门",
+          "completion": "已接触门体，开度至少0.65弧度，不要求在闭门时抓把手。",
+          "failure": "门的开度未达标，或未记录手部接触。"
+        },
+        "H07-03": {
+          "name": "达到开度并稳定",
+          "completion": "门保持要求开度，线速度和角速度达标并稳定保持1秒。",
+          "failure": "开度不足、门仍在运动或保持时间不足。"
+        }
+      }
+    },
+    {
+      "id": "H08",
+      "domain": "家庭",
+      "difficulty": "中",
+      "category": "long_horizon_or_wholebody",
+      "instruction": "打开冰箱，取出苹果放进水池",
+      "objects": [
+        "$fridge",
+        "H_fruit",
+        "$sink"
+      ],
+      "stages": [
+        "开冰箱门",
+        "取出苹果",
+        "将苹果搬到水池并放下"
+      ],
+      "scenes": [
+        "reference_apartment"
+      ],
+      "constraints": [],
+      "scene_overrides": {
+        "reference_apartment": {
+          "grasp_assist": {
+            "enabled": true,
+            "object": "H_fruit",
+            "close_threshold_rad": 0.35,
+            "open_threshold_rad": 0.12,
+            "contact_dwell_s": 0.04,
+            "release_cooldown_s": 0.25
+          }
+        }
+      }
+    },
+    {
+      "id": "H09",
+      "domain": "家庭",
+      "difficulty": "高",
+      "category": "long_horizon_and_wholebody",
+      "instruction": "将左侧台灯桌上的小熊玩偶放入凳子上的收纳箱，再双臂抱箱放到书桌上",
+      "objects": [
+        "H_doll_small",
+        "H_toy_bin",
+        "$toy_target"
+      ],
+      "stages": [
+        "小熊入箱并松手",
+        "双臂抱起装载箱",
+        "搬到书桌",
+        "箱落桌并松手，小熊留在箱内"
+      ],
+      "scenes": [
+        "reference_apartment"
+      ],
+      "constraints": [],
+      "terminal_description": "小熊留在收纳箱内，收纳箱由指定书桌支撑，已释放且整体稳定至少1秒。"
+    },
+    {
+      "id": "H10",
+      "domain": "家庭",
+      "difficulty": "高",
+      "category": "long_horizon_and_wholebody",
+      "instruction": "拿起桌上瓶子，脚踩垃圾桶踏板，将瓶子投入桶内",
+      "objects": [
+        "H_bottle",
+        "H_trash",
+        "H_trash_lid",
+        "H_trash_pedal"
+      ],
+      "stages": [
+        "抓瓶",
+        "脚踩踏板开盖",
+        "将瓶投入桶内",
+        "松踏板复位"
+      ],
+      "scenes": [
+        "reference_apartment"
+      ],
+      "constraints": [
+        "foot_pedal_opens_lid"
+      ]
+    },
+    {
+      "id": "O01",
+      "domain": "办公",
+      "difficulty": "低",
+      "category": "pick_and_place",
+      "instruction": "把桌上胶带卷放进收纳筐",
+      "objects": [
+        "O10",
+        "O08"
+      ],
+      "stages": [
+        "抓胶带",
+        "放入筐并释放"
+      ],
+      "scenes": [
+        "office"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "O02",
+      "domain": "办公",
+      "difficulty": "低",
+      "category": "pick_and_place",
+      "instruction": "抓起桌上的马克笔，离开桌面并保持",
+      "objects": [
+        "O11"
+      ],
+      "stages": [
+        "抓住并提起马克笔",
+        "离开桌面至少 3 厘米，保持抓握 0.5 秒"
+      ],
+      "scenes": [
+        "office"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "O03",
+      "domain": "办公",
+      "difficulty": "低",
+      "category": "pick_and_place",
+      "instruction": "把桌上白板擦磁吸到白板",
+      "objects": [
+        "O14",
+        "O05"
+      ],
+      "stages": [
+        "抓擦板",
+        "贴近板面",
+        "释放后磁吸保持"
+      ],
+      "scenes": [
+        "office"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "O04",
+      "domain": "办公",
+      "difficulty": "中",
+      "category": "long_horizon_or_wholebody",
+      "instruction": "取出斜靠的文件盒，放到旁边的 S01 办公桌并松手",
+      "objects": [
+        "O16",
+        "S01"
+      ],
+      "stages": [
+        "从倾斜槽位取盒",
+        "放到 S01 办公桌并释放"
+      ],
+      "scenes": [
+        "office"
+      ],
+      "constraints": [],
+      "terminal_description": "指定文件盒由旁边的 S01 办公桌支撑，已松手并稳定至少1秒，未造成禁止性邻物倾覆。",
+      "scoring_condition_version": "o04-s01-desk-20261113"
+    },
+    {
+      "id": "O05",
+      "domain": "办公",
+      "difficulty": "中",
+      "category": "long_horizon_or_wholebody",
+      "instruction": "双手抱起三层抽屉柜上的收纳筐，放到前方三把绿色椅子围着的会议桌上，放稳并松手",
+      "objects": [
+        "O08",
+        "O17__meeting_table"
+      ],
+      "stages": [
+        "双手抱筐离开抽屉柜",
+        "搬至三把椅子旁的会议桌",
+        "桌面放稳并松手"
+      ],
+      "scenes": [
+        "office"
+      ],
+      "constraints": [],
+      "terminal_description": "筐由三把绿色椅子围着的指定会议桌 O17__meeting_table 的真实桌面支撑，允许部分悬出桌面，双手已松开并稳定至少1秒；不要求整个筐包围盒位于桌面范围内。",
+      "scoring_condition_version": "o05-three-chair-meeting-table-20261114-partial-overhang",
+      "scoring_phase_descriptions": {
+        "O05-01": {
+          "name": "抱筐离开抽屉柜",
+          "completion": "指定筐脱离三层抽屉柜，由双臂可靠抱持。",
+          "failure": "截止筐仍由抽屉柜支撑，或取错对象。"
+        },
+        "O05-02": {
+          "name": "搬至三把椅子旁的会议桌",
+          "completion": "双手持筐到达指定会议桌 O17__meeting_table 的桌面上方；与桌面区域有XY重叠即可，允许部分悬出，不要求整个筐包围盒位于桌面范围内。",
+          "failure": "截止未能双手持筐到达指定会议桌桌面上方，或筐失控且未恢复。"
+        },
+        "O05-03": {
+          "name": "桌面放稳并松手",
+          "completion": "筐获得指定会议桌真实桌面支撑，允许部分悬出；双手已松开且稳定至少1秒。",
+          "failure": "截止筐未放在指定会议桌桌面、未获得桌面支撑、未释放或仍不稳。"
+        }
+      },
+      "failure_description": "回合结束或超时仍未完成双手取筐、搬至指定会议桌、桌面放稳并松手的全部要求，判定失败；跌倒、目标丢失或越界触发终止失败。"
+    },
+    {
+      "id": "O06",
+      "domain": "办公",
+      "difficulty": "中",
+      "category": "long_horizon_or_wholebody",
+      "instruction": "推动靠窗工位的轮式人体工学椅到另一办公桌",
+      "objects": [
+        "S02",
+        "S01",
+        "O02"
+      ],
+      "stages": [
+        "抓推椅",
+        "从 A 桌推行",
+        "停到 B 桌前"
+      ],
+      "scenes": [
+        "office"
+      ],
+      "constraints": [],
+      "terminal_description": "指定轮式椅 S02 进入 O02 办公桌前的目标停放区（距目标中心不超过50厘米），线速度不超过0.08米/秒、角速度不超过0.25弧度/秒并持续至少1秒。",
+      "scoring_condition_version": "o06-hand-push-radius50cm-20261114",
+      "scoring_phase_descriptions": {
+        "O06-01": {
+          "name": "手部推扶并推出原工位",
+          "completion": "手或腕与指定轮式椅 S02 建立真实接触，并将椅子推出原工位至少10厘米。",
+          "failure": "未通过手或腕推扶指定椅子并推出原工位；脚踢、身体碰撞或推动其他椅子不计完成。"
+        },
+        "O06-02": {
+          "name": "推行至 O02 桌前停放区",
+          "completion": "有真实手或腕推扶记录，指定椅子进入 O02 办公桌前距目标中心50厘米内的停放区。",
+          "failure": "未进入指定停放区或缺少有效推扶记录。"
+        },
+        "O06-03": {
+          "name": "目标区内停稳1秒",
+          "completion": "椅子在指定停放区内达到速度阈值并持续至少1秒。",
+          "failure": "椅子未在目标区停稳满1秒，仅路过、仍在滑行或停在目标区外不算完成。"
+        }
+      }
+    },
+    {
+      "id": "O07",
+      "domain": "办公",
+      "difficulty": "中",
+      "category": "long_horizon_or_wholebody",
+      "instruction": "打开文件柜，单手取出文件盒",
+      "objects": [
+        "O03__file_cabinet_left",
+        "O03__file_cabinet_right",
+        "O15"
+      ],
+      "stages": [
+        "开柜门",
+        "单手取出并持稳文件盒"
+      ],
+      "scenes": [
+        "office"
+      ],
+      "constraints": [
+        "single_hand_file"
+      ],
+      "scoring_condition_version": "o07-single-hand-any-orientation-20261114",
+      "terminal_description": "打开文件柜后，用同一只手将指定文件盒完全取出柜体，无环境承重，连续持稳1秒即完成；文件盒朝向和倾斜角度不限。",
+      "failure_description": "取出及持稳阶段改用另一只手承重或双手承重超过容许时长、目标物丢失或机器人失去平衡时失败；未完全出柜或未连续持稳1秒不算完成，倾斜本身不算失败。",
+      "scoring_phase_descriptions": {
+        "O07-01": {
+          "name": "开柜门至可取角度",
+          "importanceReason": "开门为单手取出建立操作空间。",
+          "completion": "文件柜门达到预设可取开度，指定文件盒可接近。",
+          "failure": "截止开口不足，无法执行指定取出动作。"
+        },
+        "O07-02": {
+          "name": "单手抓取并取出文件盒",
+          "importanceReason": "同一单手控制直接执行指定取出方式，文件盒朝向不限。",
+          "completion": "同一只手建立承重控制，文件盒完全退出柜体且无环境承重；不限制倾斜角度。",
+          "failure": "取出过程另一只手承重辅助或换手承重；文件盒倾斜不算失败。"
+        },
+        "O07-03": {
+          "name": "完全出柜并单手持稳",
+          "importanceReason": "完整出柜及同一单手持稳构成最终目标。",
+          "completion": "指定文件盒完全退出柜体，无环境承重，同一只手持续控制，线速度不超过0.08米/秒、角速度不超过0.25弧度/秒，连续保持1秒；朝向不限。",
+          "failure": "截止未完整出柜、未持稳1秒，或违反同一单手承重约束；文件盒倾斜不算失败。"
+        }
+      }
+    },
+    {
+      "id": "O08",
+      "domain": "办公",
+      "difficulty": "中",
+      "category": "long_horizon_or_wholebody",
+      "instruction": "打开左侧靠墙木质打印机桌柜的右抽屉，拿出大号订书机",
+      "objects": [
+        "O_desk_right_drawer",
+        "O_stapler"
+      ],
+      "stages": [
+        "拉开右侧抽屉",
+        "抓取并完全取出订书机",
+        "在抽屉外持稳"
+      ],
+      "scenes": [
+        "office"
+      ],
+      "constraints": [],
+      "terminal_description": "右侧抽屉已拉出至少24厘米；大号订书机完全取出且由手持稳1秒，无环境承重。",
+      "failure_description": "未完成全部必需阶段、放错目标或未满足真实接触和稳定条件时不成功；跌倒、目标丢失和越界沿用现有终止规则。",
+      "scoring_condition_version": "task-expansion-20261121",
+      "scoring_phase_descriptions": {
+        "O08-01": {
+          "name": "拉开右侧抽屉",
+          "completion": "真实手部或把手接触，抽屉沿滑轨拉出至少24厘米。",
+          "failure": "抽屉未打开足够距离，或缺少手部操作记录。",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "真实手部或把手接触，抽屉沿滑轨拉出至少24厘米。"
+        },
+        "O08-02": {
+          "name": "抓取并完全取出订书机",
+          "completion": "开抽屉后抓起指定订书机，离开支撑并完全退出抽屉内腔。",
+          "failure": "取错对象、仍由抽屉承重或未完整取出。",
+          "d": 2,
+          "k": 2,
+          "importanceReason": "开抽屉后抓起指定订书机，离开支撑并完全退出抽屉内腔。"
+        },
+        "O08-03": {
+          "name": "在抽屉外持稳",
+          "completion": "订书机完整处于抽屉内腔外，保持真实手部控制、无环境承重，线速度≤0.08m/s、角速度≤0.25rad/s连续1秒。",
+          "failure": "未完整取出、松手掉落或未持稳1秒。",
+          "d": 1,
+          "k": 3,
+          "importanceReason": "订书机完整处于抽屉内腔外，保持真实手部控制、无环境承重，线速度≤0.08m/s、角速度≤0.25rad/s连续1秒。"
+        }
+      }
+    },
+    {
+      "id": "O09",
+      "domain": "办公",
+      "difficulty": "困难",
+      "category": "long_horizon_or_wholebody",
+      "instruction": "捡起地上轻靠垫，放到会议椅",
+      "objects": [
+        "O09",
+        "O06"
+      ],
+      "stages": [
+        "弯腰捡靠垫",
+        "放上会议椅"
+      ],
+      "scenes": [
+        "office"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "O10",
+      "domain": "办公",
+      "difficulty": "高",
+      "category": "long_horizon_and_wholebody",
+      "instruction": "拿起桌上的白板擦，擦除白板上的 Robot",
+      "objects": [
+        "O14",
+        "O05"
+      ],
+      "stages": [
+        "拿白板擦",
+        "接触板面",
+        "擦除笔迹"
+      ],
+      "scenes": [
+        "office"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "R01",
+      "domain": "零售",
+      "difficulty": "低",
+      "category": "pick_and_place",
+      "instruction": "把柜台盒装商品放进旁边购物篮",
+      "objects": [
+        "R09",
+        "R08"
+      ],
+      "stages": [
+        "抓商品",
+        "放入近侧篮"
+      ],
+      "scenes": [
+        "retail"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "R02",
+      "domain": "零售",
+      "difficulty": "低",
+      "category": "pick_and_place",
+      "instruction": "把货架瓶装饮料放进旁边购物篮",
+      "objects": [
+        "R21",
+        "R13"
+      ],
+      "stages": [
+        "从货架取瓶",
+        "放入近侧篮"
+      ],
+      "scenes": [
+        "retail"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "R03",
+      "domain": "零售",
+      "difficulty": "低",
+      "category": "pick_and_place",
+      "instruction": "抓住并提起购物篮",
+      "objects": [
+        "R08"
+      ],
+      "stages": [
+        "抓提手",
+        "提篮并保持"
+      ],
+      "scenes": [
+        "retail"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "R04",
+      "domain": "零售",
+      "difficulty": "中",
+      "category": "long_horizon_or_wholebody",
+      "instruction": "从靠近收银台的一排货架取盒装商品，放到收银台",
+      "objects": [
+        "R20",
+        "R01"
+      ],
+      "stages": [
+        "从收银台旁货架抓取",
+        "搬到收银台",
+        "放下商品"
+      ],
+      "scenes": [
+        "retail"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "R05",
+      "domain": "零售",
+      "difficulty": "中",
+      "category": "long_horizon_or_wholebody",
+      "instruction": "把柜台饮料放到身后货架的预留空位",
+      "objects": [
+        "R10",
+        "R05"
+      ],
+      "stages": [
+        "柜台抓瓶",
+        "转身走到身后货架",
+        "放入预留空位"
+      ],
+      "scenes": [
+        "retail"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "R06",
+      "domain": "零售",
+      "difficulty": "高",
+      "category": "long_horizon_and_wholebody",
+      "instruction": "弯腰提起地上购物篮，放到收银台",
+      "objects": [
+        "R07",
+        "R01"
+      ],
+      "stages": [
+        "弯腰抓提手",
+        "提篮搬运",
+        "放到收银台"
+      ],
+      "scenes": [
+        "retail"
+      ],
+      "constraints": [],
+      "terminal_description": "篮底附近由指定收银台R01的实际台面向上承重，篮子已完全松手并按原速度阈值稳定保持至少1秒；允许篮体边缘伸出台面，不要求整篮包络完全入台。仅把手挂台、侧壁擦碰、错台、未释放或掉落不通过。"
+    },
+    {
+      "id": "R07",
+      "domain": "零售",
+      "difficulty": "中",
+      "category": "long_horizon_or_wholebody",
+      "instruction": "打开带把手冰柜门，取饮料放到柜台",
+      "objects": [
+        "R06_hinge",
+        "R12",
+        "R02"
+      ],
+      "stages": [
+        "抓把手开门",
+        "取瓶",
+        "搬至柜台放下"
+      ],
+      "scenes": [
+        "retail"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "R08",
+      "domain": "零售",
+      "difficulty": "中",
+      "category": "long_horizon_or_wholebody",
+      "instruction": "用扫码枪扫描箱子顶部条形码，光轴有效命中即可。",
+      "objects": [
+        "R_scanner",
+        "R_barcode_box"
+      ],
+      "stages": [
+        "扫码命中"
+      ],
+      "scenes": [
+        "retail"
+      ],
+      "constraints": [],
+      "terminal_description": "本回合首次有效光学命中HB-R11-20261121即完成并锁存；无需先拿起、手持、脱离支撑或连续驻留。",
+      "failure_description": "光轴未命中正确条形码、平行或背向条码平面、距离越界、存在遮挡时不成功。 跌倒、目标丢失和越界沿用现有通用终止规则。",
+      "scoring_condition_version": "2026-11-22-r08-ray-hit-v1",
+      "scoring_phase_descriptions": {
+        "R08-01": {
+          "name": "扫码命中",
+          "completion": "扫码枪真实光轴从条形码正面射入、无遮挡命中箱顶正确条形码，距离4–45厘米即完成任务；平行或背向条码平面的光线不算命中，不要求举起、手部接触或连续驻留。",
+          "failure": "光轴未命中正确条形码、平行或背向条码平面、距离越界、存在遮挡时不成功。",
+          "d": 2,
+          "k": 3,
+          "importanceReason": "验证真实光学命中正确条形码，不附加抓取、持稳或驻留条件。"
+        }
+      }
+    },
+    {
+      "id": "R09",
+      "domain": "零售",
+      "difficulty": "中",
+      "category": "long_horizon_or_wholebody",
+      "instruction": "弯腰取出货架最下层盒装商品，放到靠墙购物篮里",
+      "objects": [
+        "R11",
+        "R13"
+      ],
+      "stages": [
+        "弯腰抓取底层商品",
+        "搬到靠墙购物篮并放入"
+      ],
+      "scenes": [
+        "retail"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "R10",
+      "domain": "零售",
+      "difficulty": "高",
+      "category": "long_horizon_and_wholebody",
+      "instruction": "将购物车推到收银台停靠区，将车内两个盒装商品放到收银台",
+      "objects": [
+        "R10_shopping_cart",
+        "R20",
+        "R23",
+        "R01"
+      ],
+      "stages": [
+        "接触购物车推把",
+        "将购物车推行到收银台停靠区",
+        "取出盒子A",
+        "盒子A在指定收银台实际台面释放并稳定至少1秒",
+        "取出盒子B",
+        "盒子B在指定收银台实际台面释放并稳定至少1秒"
+      ],
+      "scenes": [
+        "retail"
+      ],
+      "constraints": [
+        "cart_push_to_checkout",
+        "both_boxes_on_checkout"
+      ],
+      "instruction_en": "Push the shopping cart to the checkout counter. Place both boxed products from the cart on the checkout counter.",
+      "task_prompt": "Push the shopping cart to the checkout counter. Place both boxed products from the cart on the checkout counter.",
+      "task_version": "r10-cart-two-boxes-v10-dock-area-20261124"
+    },
+    {
+      "id": "I01",
+      "domain": "工业",
+      "difficulty": "中",
+      "category": "long_horizon_or_wholebody",
+      "instruction": "从面对靠右墙零件桌时左侧的带毂链轮宽浅料盒中取出一个平放零件，放入旁边唯一小推车上的接收盒",
+      "objects": [
+        "F31_part_4_0",
+        "F32_bin",
+        "F31_bin_4",
+        "F32_cart"
+      ],
+      "stages": [
+        "从带毂链轮盒取件",
+        "搬到小车接收盒",
+        "入盒松手并放稳"
+      ],
+      "scenes": [
+        "factory"
+      ],
+      "constraints": [],
+      "terminal_description": "所选带毂链轮完整位于唯一小推车的共用接收盒内，盒底真实支撑、已松手并稳定1秒；每回合所选零件锁定，不可混用多个零件阶段成绩。",
+      "failure_description": "未完成全部必需阶段、放错目标或未满足真实接触和稳定条件时不成功；跌倒、目标丢失和越界沿用现有终止规则。",
+      "scoring_condition_version": "factory-wide-flat-real-parts-20261121-v1",
+      "scoring_phase_descriptions": {
+        "I01-01": {
+          "name": "从带毂链轮盒取件",
+          "completion": "从料盒内12个平放的带毂链轮中任选一个，真实手部抓持、完整离开源盒内腔且无环境承重。",
+          "failure": "取错类型或未离开源盒支撑。",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "从料盒内12个平放的带毂链轮中任选一个，真实手部抓持、完整离开源盒内腔且无环境承重。"
+        },
+        "I01-02": {
+          "name": "搬到小车接收盒",
+          "completion": "持有所选同类零件并到达唯一小推车的共用接收盒上方。",
+          "failure": "到达其他料盒或持件失控。",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "持有所选同类零件并到达唯一小推车的共用接收盒上方。"
+        },
+        "I01-03": {
+          "name": "入盒松手并放稳",
+          "completion": "所选零件完整进入指定目标盒，获得盒底支撑、松手且满足速度阈值连续1秒。",
+          "failure": "错盒、挂沿、仍持件、未放稳或之后掉出。",
+          "d": 1,
+          "k": 3,
+          "importanceReason": "所选零件完整进入指定目标盒，获得盒底支撑、松手且满足速度阈值连续1秒。"
+        }
+      },
+      "scoring_candidates": [
+        "F31_part_4_0",
+        "F31_part_4_1",
+        "F31_part_4_2",
+        "F31_part_4_3",
+        "F31_part_4_4",
+        "F31_part_4_5",
+        "F31_part_4_6",
+        "F31_part_4_7",
+        "F31_part_4_8",
+        "F31_part_4_9",
+        "F31_part_4_10",
+        "F31_part_4_11"
+      ],
+      "source_task_id": "I11",
+      "task_version": "industrial-parts-remap-20261126-v1"
+    },
+    {
+      "id": "I02",
+      "domain": "工业",
+      "difficulty": "中",
+      "category": "long_horizon_or_wholebody",
+      "instruction": "从面对靠右墙零件桌时左侧的多孔气动歧管宽浅料盒中取出一个平放零件，放入旁边唯一小推车上的接收盒",
+      "objects": [
+        "F31_part_5_0",
+        "F32_bin",
+        "F31_bin_5",
+        "F32_cart"
+      ],
+      "stages": [
+        "从多孔气动歧管盒取件",
+        "搬到小车接收盒",
+        "入盒松手并放稳"
+      ],
+      "scenes": [
+        "factory"
+      ],
+      "constraints": [],
+      "terminal_description": "所选多孔气动歧管完整位于唯一小推车的共用接收盒内，盒底真实支撑、已松手并稳定1秒；每回合所选零件锁定，不可混用多个零件阶段成绩。",
+      "failure_description": "未完成全部必需阶段、放错目标或未满足真实接触和稳定条件时不成功；跌倒、目标丢失和越界沿用现有终止规则。",
+      "scoring_condition_version": "factory-wide-flat-real-parts-20261121-v1",
+      "scoring_phase_descriptions": {
+        "I02-01": {
+          "name": "从多孔气动歧管盒取件",
+          "completion": "从料盒内6个平放的多孔气动歧管中任选一个，真实手部抓持、完整离开源盒内腔且无环境承重。",
+          "failure": "取错类型或未离开源盒支撑。",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "从料盒内6个平放的多孔气动歧管中任选一个，真实手部抓持、完整离开源盒内腔且无环境承重。"
+        },
+        "I02-02": {
+          "name": "搬到小车接收盒",
+          "completion": "持有所选同类零件并到达唯一小推车的共用接收盒上方。",
+          "failure": "到达其他料盒或持件失控。",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "持有所选同类零件并到达唯一小推车的共用接收盒上方。"
+        },
+        "I02-03": {
+          "name": "入盒松手并放稳",
+          "completion": "所选零件完整进入指定目标盒，获得盒底支撑、松手且满足速度阈值连续1秒。",
+          "failure": "错盒、挂沿、仍持件、未放稳或之后掉出。",
+          "d": 1,
+          "k": 3,
+          "importanceReason": "所选零件完整进入指定目标盒，获得盒底支撑、松手且满足速度阈值连续1秒。"
+        }
+      },
+      "scoring_candidates": [
+        "F31_part_5_0",
+        "F31_part_5_1",
+        "F31_part_5_2",
+        "F31_part_5_3",
+        "F31_part_5_4",
+        "F31_part_5_5"
+      ],
+      "source_task_id": "I12",
+      "task_version": "industrial-parts-remap-20261126-v1"
+    },
+    {
+      "id": "I03",
+      "domain": "工业",
+      "difficulty": "中",
+      "category": "long_horizon_or_wholebody",
+      "instruction": "从面对靠右墙零件桌时左侧的桥形安装架宽浅料盒中取出一个平放零件，放入旁边唯一小推车上的接收盒",
+      "objects": [
+        "F31_part_6_0",
+        "F32_bin",
+        "F31_bin_6",
+        "F32_cart"
+      ],
+      "stages": [
+        "从桥形安装架盒取件",
+        "搬到小车接收盒",
+        "入盒松手并放稳"
+      ],
+      "scenes": [
+        "factory"
+      ],
+      "constraints": [],
+      "terminal_description": "所选桥形安装架完整位于唯一小推车的共用接收盒内，盒底真实支撑、已松手并稳定1秒；每回合所选零件锁定，不可混用多个零件阶段成绩。",
+      "failure_description": "未完成全部必需阶段、放错目标或未满足真实接触和稳定条件时不成功；跌倒、目标丢失和越界沿用现有终止规则。",
+      "scoring_condition_version": "factory-wide-flat-real-parts-20261121-v1",
+      "scoring_phase_descriptions": {
+        "I03-01": {
+          "name": "从桥形安装架盒取件",
+          "completion": "从料盒内6个平放的桥形安装架中任选一个，真实手部抓持、完整离开源盒内腔且无环境承重。",
+          "failure": "取错类型或未离开源盒支撑。",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "从料盒内6个平放的桥形安装架中任选一个，真实手部抓持、完整离开源盒内腔且无环境承重。"
+        },
+        "I03-02": {
+          "name": "搬到小车接收盒",
+          "completion": "持有所选同类零件并到达唯一小推车的共用接收盒上方。",
+          "failure": "到达其他料盒或持件失控。",
+          "d": 1,
+          "k": 2,
+          "importanceReason": "持有所选同类零件并到达唯一小推车的共用接收盒上方。"
+        },
+        "I03-03": {
+          "name": "入盒松手并放稳",
+          "completion": "所选零件完整进入指定目标盒，获得盒底支撑、松手且满足速度阈值连续1秒。",
+          "failure": "错盒、挂沿、仍持件、未放稳或之后掉出。",
+          "d": 1,
+          "k": 3,
+          "importanceReason": "所选零件完整进入指定目标盒，获得盒底支撑、松手且满足速度阈值连续1秒。"
+        }
+      },
+      "scoring_candidates": [
+        "F31_part_6_0",
+        "F31_part_6_1",
+        "F31_part_6_2",
+        "F31_part_6_3",
+        "F31_part_6_4",
+        "F31_part_6_5"
+      ],
+      "source_task_id": "I13",
+      "task_version": "industrial-parts-remap-20261126-v1"
+    },
+    {
+      "id": "I04",
+      "domain": "工业",
+      "difficulty": "中",
+      "category": "long_horizon_or_wholebody",
+      "instruction": "把货架纸箱抱到传送带",
+      "objects": [
+        "F09",
+        "F03"
+      ],
+      "stages": [
+        "双臂抱箱",
+        "搬运",
+        "放到传送带"
+      ],
+      "scenes": [
+        "factory"
+      ],
+      "constraints": [
+        "bimanual_box_carry",
+        "no_box_handles"
+      ]
+    },
+    {
+      "id": "I05",
+      "domain": "工业",
+      "difficulty": "中",
+      "category": "long_horizon_or_wholebody",
+      "instruction": "从传送带右侧双臂抱起中号纸箱，放到右侧货柜第二层的预留空位",
+      "objects": [
+        "F10",
+        "F04"
+      ],
+      "stages": [
+        "从传送带右侧双臂抱起纸箱",
+        "搬运到右侧货柜",
+        "放入第二层预留空位并松手"
+      ],
+      "scenes": [
+        "factory"
+      ],
+      "constraints": [
+        "bimanual_box_carry",
+        "no_box_handles"
+      ]
+    },
+    {
+      "id": "I06",
+      "domain": "工业",
+      "difficulty": "中",
+      "category": "long_horizon_or_wholebody",
+      "instruction": "打开门并进入仓库",
+      "objects": [
+        "F07_hinge"
+      ],
+      "stages": [
+        "开仓库门",
+        "机器人穿过门洞"
+      ],
+      "scenes": [
+        "factory"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "I07",
+      "domain": "工业",
+      "difficulty": "中",
+      "category": "long_horizon_or_wholebody",
+      "instruction": "双臂抱起码垛上层靠机器人一排右侧的中号纸箱，放到货架上",
+      "objects": [
+        "PALLET_upper_S21_0_6",
+        "F02"
+      ],
+      "stages": [
+        "从码垛双臂抱箱",
+        "搬运",
+        "放上货架"
+      ],
+      "scenes": [
+        "factory"
+      ],
+      "constraints": [
+        "bimanual_box_carry",
+        "no_box_handles"
+      ]
+    },
+    {
+      "id": "I08",
+      "domain": "工业",
+      "difficulty": "中",
+      "category": "long_horizon_or_wholebody",
+      "instruction": "推四轮手推车到传送带旁",
+      "objects": [
+        "F06"
+      ],
+      "stages": [
+        "抓推把",
+        "朝传送带推车",
+        "停在传送带旁目标区域"
+      ],
+      "scenes": [
+        "factory"
+      ],
+      "constraints": []
+    },
+    {
+      "id": "I09",
+      "domain": "工业",
+      "difficulty": "高",
+      "category": "long_horizon_and_wholebody",
+      "instruction": "三个零件依次入筐，筐放双层小车上层，再推车到零件桌旁",
+      "objects": [
+        "F13",
+        "F14",
+        "F15",
+        "F12",
+        "F05"
+      ],
+      "stages": [
+        "三个零件依次入筐",
+        "抱筐放到上层台面",
+        "抓推把",
+        "推车到零件桌旁目标区域"
+      ],
+      "scenes": [
+        "factory"
+      ],
+      "constraints": [
+        "upper_cart_deck"
+      ]
+    },
+    {
+      "id": "I10",
+      "domain": "工业",
+      "difficulty": "高",
+      "category": "long_horizon_and_wholebody",
+      "instruction": "双臂抱起传送带最左端的中号纸箱，搬到码垛右上角朝俯视图上方边缘外移10厘米的最上层指定空位，放稳并松手",
+      "objects": [
+        "PALLET_upper_S21_1_15",
+        "S21_1_15",
+        "F03"
+      ],
+      "stages": [
+        "双臂抱箱离开传送带",
+        "搬到码垛指定空位上方",
+        "码垛空位放稳并松手"
+      ],
+      "scenes": [
+        "factory"
+      ],
+      "constraints": [
+        "bimanual_box_carry",
+        "no_box_handles",
+        "designated_pallet_slot"
+      ],
+      "terminal_description": "同一纸箱质心投影位于指定空位中心前后左右各8厘米范围内，箱底处于下层指定纸箱顶面高度，并由该下层纸箱实际向上承重至少箱重10%；完全松手，线速度不超过0.08米/秒、角速度不超过0.25弧度/秒，连续稳定至少1秒。",
+      "scoring_condition_version": "i10-conveyor-left-yaw90-to-upper-edge-pallet-slot-v4-20261125",
+      "task_version": "i10-conveyor-left-yaw90-to-upper-edge-pallet-slot-v4-20261125",
+      "instruction_en": "Use both arms to lift the medium cardboard box from the far left end of the conveyor, carry it to the designated empty top-layer slot at the upper-right of the pallet stack, shifted 10 cm outward toward the upper edge of the pallet in the top view, and release it securely.",
+      "scoring_phase_descriptions": {
+        "I10-01": {
+          "name": "双臂抱箱离开传送带",
+          "completion": "双臂真实接触并抱起传送带最左端的指定纸箱，箱底竖直抬升至少4厘米且脱离传送带承重。",
+          "failure": "取错箱、单手承重、未抬升或仍由传送带支撑。"
+        },
+        "I10-02": {
+          "name": "搬到码垛指定空位上方",
+          "completion": "保持双臂抱持同一纸箱，将其搬到码垛右上角朝俯视图上方边缘外移10厘米的最上层指定空位上方；纸箱质心投影进入本回合重置后槽位中心前后左右各8厘米范围。",
+          "failure": "到达其他码垛槽位、没有保持双臂抱持或没有先完成离带取箱。"
+        },
+        "I10-03": {
+          "name": "码垛空位放稳并松手",
+          "completion": "同一纸箱质心投影位于指定空位中心前后左右各8厘米范围内，箱底处于下层指定纸箱顶面高度，并由该下层纸箱实际向上承重至少箱重10%；完全松手，线速度不超过0.08米/秒、角速度不超过0.25弧度/秒，连续稳定至少1秒。",
+          "failure": "放错槽位、缺少指定下层纸箱真实承重、仍抱着箱或未稳定1秒。"
+        }
+      },
+      "task_prompt": "Use both arms to lift the medium cardboard box from the far left end of the conveyor, carry it to the designated empty top-layer slot at the upper-right of the pallet stack, shifted 10 cm outward toward the upper edge of the pallet in the top view, and release it securely.",
+      "failure_description": "必须完成指定箱子的双臂离带、搬运及指定空位放稳；取错箱、错槽位、未释放或未获得指定下层箱真实承重不算完成。",
+      "pallet_placement": {
+        "support_geoms": [
+          "factory_c357"
+        ],
+        "center_tolerance_m": 0.08,
+        "slot_center_local_m": [
+          0.012,
+          0.012,
+          0.26
+        ],
+        "outward_offset_world_m": [
+          0,
+          0.1,
+          0
+        ]
+      },
+      "auto_finish_on_success": false,
+      "success_completion_policy": "目标达标仅更新评分；控制与采集继续运行，保存、重置或结束由操作者手动选择。"
+    }
+  ],
+  "scope": "Asset-ready scenes and task initial states, not trained autonomous policies.",
+  "revision": "2026-11-25-i10-surface-support-v2"
+}

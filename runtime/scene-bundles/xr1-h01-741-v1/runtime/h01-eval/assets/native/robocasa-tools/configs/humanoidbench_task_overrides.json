@@ -1,0 +1,111 @@
+{
+  "office": {
+    "O02": {
+      "source_sha256": "944fff21d38bae6383769ba3d90442ecd8c4d7d21b7d9463935c6cc0eb55604e",
+      "description": "Increase O02 marker contact friction to reduce slipping during grasp and lift.",
+      "object_friction": {
+        "O11": [
+          4.0,
+          0.06,
+          0.008
+        ]
+      },
+      "reset": {}
+    },
+    "O05": {
+      "source_sha256": "944fff21d38bae6383769ba3d90442ecd8c4d7d21b7d9463935c6cc0eb55604e",
+      "description": "Double O05 storage-basket sliding, torsional and rolling contact friction to improve sustained bimanual grasp during carry.",
+      "object_friction": {
+        "O08": [8.0, 0.12, 0.016]
+      },
+      "reset": {}
+    },
+    "O04": {
+      "source_sha256": "6f1ce629884fe08267d2ae456550a8fc6b7e971b429770bb68cd5e66bd25cf87",
+      "description": "Reduce the target shelf's file boxes from ten to five by removing the five farthest from O16; retain O16 and its four nearest support boxes, keeping the cabinet unchanged.",
+      "disabled_free_bodies": [
+        "O04_file_00",
+        "O04_file_01",
+        "O04_file_02",
+        "O04_file_03",
+        "O04_file_04"
+      ],
+      "reset": {}
+    }
+  },
+  "reference_apartment": {
+    "H05": {
+      "source_sha256": "251e84e7a08aa3f88c6eb9cf7564ef6890bd2e82b28dd3c20bf366af10c083a8",
+      "description": "H05 assisted cup grasp: contact-triggered weld holds the cup until the hand opens; increased contact friction and motor-limited hand servo remain enabled.",
+      "grasp_assist": {
+        "enabled": true,
+        "object": "H_cup",
+        "close_threshold_rad": 0.35,
+        "open_threshold_rad": 0.12,
+        "contact_dwell_s": 0.04,
+        "release_cooldown_s": 0.25
+      },
+      "object_friction": {
+        "H_cup": [4.0, 0.06, 0.008]
+      },
+      "hand_servo": {
+        "kp": 8.0,
+        "kd": 0.2,
+        "max_effort_nm": 0.7
+      },
+      "reset": {}
+    },
+    "H06": {
+      "source_sha256": "8d8fbb99b342c4d6e08086522514a12a0b1f41720a2f8df17df7689170a77e61",
+      "description": "Double the floor doll dimensions and keep it upright facing G1 at its original horizontal center for grasping, with proportionally enlarged collision-only soles on the floor.",
+      "object_scales": {
+        "H_doll_floor": 2.0
+      },
+      "support_geoms": {
+        "H_doll_floor": [
+          {
+            "name": "hb_support_floor_doll_left_sole",
+            "pos": [
+              -0.092,
+              -0.03,
+              0.004
+            ],
+            "size": [
+              0.05,
+              0.0625,
+              0.002
+            ]
+          },
+          {
+            "name": "hb_support_floor_doll_right_sole",
+            "pos": [
+              0.092,
+              -0.03,
+              0.004
+            ],
+            "size": [
+              0.05,
+              0.0625,
+              0.002
+            ]
+          }
+        ]
+      },
+      "reset": {
+        "H_doll_floor": {
+          "position": [
+            2.900004585559967,
+            7.41632715414552,
+            -0.002029999
+          ],
+          "quaternion": [
+            -5.192397477897605e-06,
+            0,
+            0,
+            0.9999999999865194
+          ]
+        }
+      }
+    }
+  }
+}

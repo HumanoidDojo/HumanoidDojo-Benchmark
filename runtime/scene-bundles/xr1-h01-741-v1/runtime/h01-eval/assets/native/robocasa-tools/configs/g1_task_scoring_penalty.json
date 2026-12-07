@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "policy_version": "recoverable-5-per-occurrence-v1",
+  "source": "user_confirmed_existing_quality_base_plus_fixed_event_deduction",
+  "points_per_event": 5,
+  "scope": "aggregate_once",
+  "base_score": "existing_phase_budgets_and_F_B_quality",
+  "score_min": 0,
+  "score_max": 100,
+  "deduplication": "first_stable_event_id_wins_per_TaskScorer_episode",
+  "persistent_condition": "producer_reuses_event_id_until_physical_recovery_and_rearm",
+  "failed_official_score": 0,
+  "missing_quality": "null_remains_null",
+  "review_policy": "automatic_event_ledger_cannot_be_erased_or_replaced"
+}

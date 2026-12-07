@@ -1,0 +1,337 @@
+{
+  "schema_version": 2,
+  "description": "Original is untouched. Midday (12:00) and evening (18:30) are illustrative time-of-day lighting presets, not geolocated solar simulations. Fixed exposure; primarily luminance contrast, near-neutral illuminants. New SVG-authored albedo designs and surface roughness, including furniture and product labels. Geometry, layout and physics unchanged.",
+  "scene_materials": {
+    "office": {
+      "wall": "wall",
+      "tile": "tile",
+      "concrete": "concrete",
+      "oak": "wood",
+      "fabric": "fabric",
+      "sage": "painted",
+      "Wilkhahn AT charcoal fabric": "fabric",
+      "Wilkhahn AT graphite polymer": "accent",
+      "REV29_ivory": "painted",
+      "blue": "accent"
+    },
+    "retail": {
+      "wall": "wall",
+      "tile": "tile",
+      "concrete": "concrete",
+      "oak": "wood",
+      "white": "painted",
+      "sage": "painted",
+      "orange": "accent",
+      "Cereal_reference_print": "cereal",
+      "REV29_cola_red": "bottle_label",
+      "REV29_cola_PET": "bottle_pet"
+    },
+    "factory": {
+      "wall": "wall",
+      "concrete": "concrete",
+      "oak": "wood",
+      "blue": "painted",
+      "orange": "accent",
+      "green": "painted",
+      "kraft": "kraft"
+    },
+    "reference_apartment": {
+      "plaster": "wall",
+      "floor_tile": "tile",
+      "floor_wood": "wood_floor",
+      "oak": "wood",
+      "r_oak": "wood",
+      "reference_apartment_details_oak": "wood",
+      "gray_fabric": "fabric",
+      "blue_fabric": "fabric",
+      "linen": "fabric",
+      "r_linen": "fabric",
+      "r_taupe": "fabric",
+      "r_blue": "fabric",
+      "r_white": "painted",
+      "stone": "stone",
+      "reference_apartment_details_white": "painted"
+    }
+  },
+  "profiles": {
+    "original": {
+      "label": "原版基准／保留现有光照与材质",
+      "strict_noop": true,
+      "time_of_day": "existing authored baseline (unchanged)"
+    },
+    "midday": {
+      "label": "正午 12:00／明亮日光／浅木与绿色涂装",
+      "time_of_day": "12:00",
+      "time_model": "illustrative preset; fixed authored light directions",
+      "mujoco_lighting": {
+        "intensity_scale": 1.35,
+        "ambient_scale": 1.1,
+        "headlight_scale": 1.05,
+        "color": [
+          1,
+          1,
+          1
+        ]
+      },
+      "lights": {
+        "daylight": {
+          "intensity_scale": 1.9,
+          "color": [
+            1,
+            1,
+            1
+          ]
+        },
+        "sun": {
+          "intensity_scale": 1.6,
+          "color": [
+            1,
+            1,
+            1
+          ]
+        },
+        "ceiling": {
+          "intensity_scale": 0.65,
+          "color": [
+            1,
+            1,
+            1
+          ]
+        },
+        "environment": {
+          "intensity_scale": 1.35,
+          "color": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "surfaces": {
+        "wall": {
+          "texture_file": "assets/scene_appearances/midday/wall.png",
+          "roughness": 0.78
+        },
+        "painted": {
+          "texture_file": "assets/scene_appearances/midday/painted.png",
+          "roughness": 0.5
+        },
+        "accent": {
+          "texture_file": "assets/scene_appearances/midday/accent.png",
+          "roughness": 0.5
+        },
+        "concrete": {
+          "texture_file": "assets/scene_appearances/midday/concrete.png",
+          "roughness": 0.5
+        },
+        "stone": {
+          "texture_file": "assets/scene_appearances/midday/stone.png",
+          "roughness": 0.5
+        },
+        "bottle_pet": {
+          "texture_file": "assets/scene_appearances/midday/bottle_pet.png",
+          "roughness": 0.22
+        },
+        "wood": {
+          "texture_file": "assets/scene_appearances/midday/wood.png",
+          "roughness": 0.62,
+          "uv_mode": "box_faces"
+        },
+        "wood_floor": {
+          "texture_file": "assets/scene_appearances/midday/wood.png",
+          "roughness": 0.48,
+          "uv_mode": "box_faces"
+        },
+        "fabric": {
+          "texture_file": "assets/scene_appearances/midday/fabric.png",
+          "roughness": 0.91,
+          "uv_mode": "box_faces"
+        },
+        "tile": {
+          "texture_file": "assets/scene_appearances/midday/tile.png",
+          "roughness": 0.65,
+          "uv_mode": "box_faces"
+        },
+        "kraft": {
+          "texture_file": "assets/scene_appearances/midday/kraft.png",
+          "roughness": 0.88,
+          "uv_mode": "box_faces"
+        },
+        "cereal": {
+          "texture_file": "assets/scene_appearances/midday/cereal.png",
+          "roughness": 0.68,
+          "uv_mode": "box_faces"
+        },
+        "bottle_label": {
+          "texture_file": "assets/scene_appearances/midday/cap.png",
+          "roughness": 0.38,
+          "label_texture_file": "assets/scene_appearances/midday/bottle_label.png",
+          "uv_mode": "bottle_label"
+        }
+      }
+    },
+    "evening": {
+      "label": "傍晚 18:30／弱天光与室内灯／胡桃木与陶土涂装",
+      "time_of_day": "18:30",
+      "time_model": "illustrative preset; fixed authored light directions",
+      "mujoco_lighting": {
+        "intensity_scale": 0.34,
+        "ambient_scale": 0.16,
+        "headlight_scale": 0.22,
+        "color": [
+          1,
+          0.98,
+          0.95
+        ]
+      },
+      "lights": {
+        "daylight": {
+          "intensity_scale": 0.035,
+          "color": [
+            1,
+            0.98,
+            0.95
+          ]
+        },
+        "sun": {
+          "intensity_scale": 0.015,
+          "color": [
+            1,
+            0.98,
+            0.95
+          ]
+        },
+        "ceiling": {
+          "intensity_scale": 0.48,
+          "color": [
+            1,
+            0.98,
+            0.95
+          ]
+        },
+        "environment": {
+          "intensity_scale": 0.08,
+          "color": [
+            1,
+            0.98,
+            0.95
+          ]
+        }
+      },
+      "surfaces": {
+        "wall": {
+          "texture_file": "assets/scene_appearances/evening/wall.png",
+          "roughness": 0.78
+        },
+        "painted": {
+          "texture_file": "assets/scene_appearances/evening/painted.png",
+          "roughness": 0.5
+        },
+        "accent": {
+          "texture_file": "assets/scene_appearances/evening/accent.png",
+          "roughness": 0.5
+        },
+        "concrete": {
+          "texture_file": "assets/scene_appearances/evening/concrete.png",
+          "roughness": 0.5
+        },
+        "stone": {
+          "texture_file": "assets/scene_appearances/evening/stone.png",
+          "roughness": 0.5
+        },
+        "bottle_pet": {
+          "texture_file": "assets/scene_appearances/evening/bottle_pet.png",
+          "roughness": 0.3
+        },
+        "wood": {
+          "texture_file": "assets/scene_appearances/evening/wood.png",
+          "roughness": 0.32,
+          "uv_mode": "box_faces"
+        },
+        "wood_floor": {
+          "texture_file": "assets/scene_appearances/evening/wood.png",
+          "roughness": 0.38,
+          "uv_mode": "box_faces"
+        },
+        "fabric": {
+          "texture_file": "assets/scene_appearances/evening/fabric.png",
+          "roughness": 0.91,
+          "uv_mode": "box_faces"
+        },
+        "tile": {
+          "texture_file": "assets/scene_appearances/evening/tile.png",
+          "roughness": 0.42,
+          "uv_mode": "box_faces"
+        },
+        "kraft": {
+          "texture_file": "assets/scene_appearances/evening/kraft.png",
+          "roughness": 0.88,
+          "uv_mode": "box_faces"
+        },
+        "cereal": {
+          "texture_file": "assets/scene_appearances/evening/cereal.png",
+          "roughness": 0.68,
+          "uv_mode": "box_faces"
+        },
+        "bottle_label": {
+          "texture_file": "assets/scene_appearances/evening/cap.png",
+          "roughness": 0.38,
+          "label_texture_file": "assets/scene_appearances/evening/bottle_label.png",
+          "uv_mode": "bottle_label"
+        }
+      },
+      "scene_overrides": {
+        "reference_apartment": {
+          "mujoco_lighting": {
+            "intensity_scale": 0.7,
+            "ambient_scale": 0.55,
+            "headlight_scale": 0.65,
+            "color": [
+              1,
+              0.98,
+              0.95
+            ]
+          },
+          "lights": {
+            "daylight": {
+              "intensity_scale": 0.12,
+              "color": [
+                1,
+                0.98,
+                0.95
+              ]
+            },
+            "sun": {
+              "intensity_scale": 0.04,
+              "color": [
+                1,
+                0.98,
+                0.95
+              ]
+            },
+            "ceiling": {
+              "intensity_scale": 0.48,
+              "color": [
+                1,
+                0.98,
+                0.95
+              ]
+            },
+            "environment": {
+              "intensity_scale": 0.25,
+              "color": [
+                1,
+                0.98,
+                0.95
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "aliases": {
+    "cool_daylight": "midday",
+    "warm_indoor": "evening"
+  }
+}

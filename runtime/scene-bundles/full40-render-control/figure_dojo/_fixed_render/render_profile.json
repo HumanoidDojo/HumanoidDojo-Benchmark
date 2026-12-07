@@ -1,0 +1,45 @@
+{
+  "resolution": [
+    1440,
+    900
+  ],
+  "resolution_scale": 1.0,
+  "lens": {
+    "focalLength": 20.0,
+    "horizontalAperture": 36.0,
+    "verticalAperture": 22.5,
+    "fStop": 0.0,
+    "clippingRange": [
+      0.03,
+      1000.0
+    ]
+  },
+  "settings": {
+    "/rtx/rendermode": "PathTracing",
+    "/rtx/pathtracing/spp": 4,
+    "/rtx/pathtracing/totalSpp": 4,
+    "/rtx/pathtracing/optixDenoiser/enabled": true,
+    "/rtx/pathtracing/dlss/enabled": false,
+    "/rtx/pathtracing/dynamicResolution/ratio": 1.0,
+    "/rtx/post/scaling/staticRatio": 1.0,
+    "/rtx/post/dof/enabled": false,
+    "/rtx/post/histogram/enabled": false,
+    "/rtx/post/tonemap/op": 6,
+    "/rtx/post/tonemap/filmIso": 64.0,
+    "/rtx/post/tonemap/fNumber": 5.0,
+    "/rtx/post/tonemap/cameraShutter": 50.0,
+    "/rtx/post/tonemap/exposureTime": 0.019999999552965164,
+    "/rtx/post/tonemap/ocio/enabled": false,
+    "/rtx/ambientOcclusion/enabled": true
+  },
+  "render_product_attributes": {
+    "omni:rtx:pt:samplesPerPixel": 4,
+    "omni:rtx:pt:samplesPerIteration": 4,
+    "omni:rtx:pt:denoising:enabled": true,
+    "disableDepthOfField": true,
+    "omni:rtx:post:tonemap:filmIso": 64.0,
+    "omni:rtx:ambientOcclusion:enabled": true
+  },
+  "profile": "figure_dojo_ISO64_AO_on_4spp_20261128",
+  "reference": "Archive Isaac USD lights, existing local object materials, exposure (ISO 64, f/5, 1/50s)."
+}

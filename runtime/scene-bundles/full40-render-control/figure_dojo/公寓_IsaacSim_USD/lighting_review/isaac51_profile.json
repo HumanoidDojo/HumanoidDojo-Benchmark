@@ -1,0 +1,40 @@
+{
+  "target": {
+    "application": "Isaac Sim",
+    "version": "5.1.0-rc.19+release.26219.9c81211b.gl",
+    "kit": "107.3.3",
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "headless": true
+  },
+  "settings": {
+    "/rtx/rendermode": "PathTracing",
+    "/rtx/pathtracing/optixDenoiser/enabled": true,
+    "/rtx/useViewLightingMode": false,
+    "/rtx/raytracing/showLights": 0,
+    "/rtx/post/histogram/enabled": false,
+    "/rtx/pathtracing/spp": 16,
+    "/rtx/pathtracing/totalSpp": 256
+  },
+  "record_only": [
+    "/rtx/post/tonemap/op",
+    "/rtx/post/tonemap/filmIso",
+    "/rtx/post/tonemap/exposureTime",
+    "/rtx/post/tonemap/fNumber",
+    "/rtx/post/tonemap/whitepoint",
+    "/rtx/raytracing/invisLightRoughnessThreshold",
+    "/rtx/raytracing/invisLightReflectionsRoughnessThreshold",
+    "/rtx/pathtracing/maxBounces",
+    "/rtx/pathtracing/maxSpecularAndTransmissionBounces"
+  ],
+  "camera_by_entry": {
+    "Apartment.usdc": "/World/ReviewCameras/LivingRug",
+    "Office.usdc": "/World/ReviewCameras/Overview",
+    "Factory.usdc": "/World/SourceCamera",
+    "Retail.usdc": "/World/Lighting/Cameras/Aisle"
+  },
+  "resolution": [
+    1280,
+    720
+  ]
+}
+

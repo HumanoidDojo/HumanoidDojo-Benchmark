@@ -1,0 +1,9 @@
+{
+  "package": "humanoiddojo-fivefinger-cpu",
+  "version": "20261204.1",
+  "mujoco": "3.3.1",
+  "python": "3.12",
+  "platform": "Linux x86_64",
+  "image": "python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+  "validation_scope": "CPU only; no renderer, SONIC rollout, training or scoring acceptance"
+}

@@ -17,21 +17,28 @@ def install(archive,workspace,controllers=None):
  for row in catalog['controllers']:
   source=controllers/row['filename']
   if source.stat().st_size!=row['bytes'] or digest(source)!=row['sha256']:raise ValueError('Upstream controller identity mismatch: '+row['filename'])
- workspace.mkdir(parents=True)
- with tarfile.open(archive,'r:gz') as tar:
-  entries=tar.getmembers();names=set()
-  for entry in entries:
-   p=PurePosixPath(entry.name)
-   if not entry.isfile() or p.is_absolute() or '..' in p.parts or entry.name in names:raise ValueError('Unsafe archive member')
-   names.add(entry.name)
-  for entry in entries:
-   target=workspace/entry.name;target.parent.mkdir(parents=True,exist_ok=True)
-   with tar.extractfile(entry) as src,target.open('xb') as dst:shutil.copyfileobj(src,dst)
- manifest=json.loads((workspace/'PAYLOAD.json').read_text())
- if names!={x['path'] for x in manifest['files']}|{'PAYLOAD.json'}:raise ValueError('Payload file set mismatch')
- for row in manifest['files']:
-  p=workspace/row['path']
-  if p.stat().st_size!=row['bytes'] or digest(p)!=row['sha256']:raise ValueError('Payload integrity mismatch: '+row['path'])
+ if artifact.get('assets_only'):
+  import importlib.util
+  module_spec=importlib.util.spec_from_file_location('assemble_scene_bundle',repo/'tools/assemble_scene_bundle.py')
+  module=importlib.util.module_from_spec(module_spec);module_spec.loader.exec_module(module)
+  module.assemble(artifact['bundle_id'],archive,workspace,repo=repo)
+  manifest=json.loads((workspace/'PAYLOAD.json').read_text())
+ else:
+  workspace.mkdir(parents=True)
+  with tarfile.open(archive,'r:gz') as tar:
+   entries=tar.getmembers();names=set()
+   for entry in entries:
+    p=PurePosixPath(entry.name)
+    if not entry.isfile() or p.is_absolute() or '..' in p.parts or entry.name in names:raise ValueError('Unsafe archive member')
+    names.add(entry.name)
+   for entry in entries:
+    target=workspace/entry.name;target.parent.mkdir(parents=True,exist_ok=True)
+    with tar.extractfile(entry) as src,target.open('xb') as dst:shutil.copyfileobj(src,dst)
+  manifest=json.loads((workspace/'PAYLOAD.json').read_text())
+  if names!={x['path'] for x in manifest['files']}|{'PAYLOAD.json'}:raise ValueError('Payload file set mismatch')
+  for row in manifest['files']:
+   p=workspace/row['path']
+   if p.stat().st_size!=row['bytes'] or digest(p)!=row['sha256']:raise ValueError('Payload integrity mismatch: '+row['path'])
  for row in catalog['controllers']:
   target=workspace/row['path'];target.parent.mkdir(parents=True,exist_ok=True)
   if target.exists():raise ValueError('Controller must remain external to scene archive')

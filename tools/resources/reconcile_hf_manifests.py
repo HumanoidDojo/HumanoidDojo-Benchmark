@@ -40,6 +40,11 @@ def classify(path):
         return 'HF', 'scene_robot_data_or_media_asset'
     if suffix in {'.tar','.gz','.zip','.7z','.zst'}:
         return 'REVIEW', 'nested_archive_requires_member_audit'
+    if suffix == '.json' and (any(part in path for part in [
+        '/source/blender_master/robots/', '/asset_library/', '/isaac_assets/',
+        '/source/external/', '/models/assets/', '/camera_mounts/'
+    ]) or name.startswith('g1_o06_chair_collision') or name == 'assets-manifest.json'):
+        return 'HF', 'static_geometry_collision_or_asset_metadata_content_reviewed'
     if '/tactile_assets/' in low:
         return 'HF', 'static_tactile_layout_and_calibration'
     if '/pretrained/' in low or '/policy-reference-banks/' in low:

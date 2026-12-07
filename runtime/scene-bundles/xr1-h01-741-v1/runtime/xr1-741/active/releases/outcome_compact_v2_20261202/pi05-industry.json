@@ -1,0 +1,200 @@
+{
+  "id": "pi05_IndustryV3_I01_I10_50hz_40000",
+  "backend": "pi05",
+  "spec": {
+    "source": "@WORKSPACE@/runtime/xr1-741/active/side_runs/pi05_I01_I08_20261202_01/runtime/native/external/openpi",
+    "python": "@WORKSPACE@/runtime/xr1-741/active/side_runs/pi05_I01_I08_20261202_01/runtime/inference/bin/python",
+    "native_runtime": "@WORKSPACE@/runtime/xr1-741/active/side_runs/pi05_I01_I08_20261202_01/runtime/native",
+    "run_directory": "@WORKSPACE@/runtime/xr1-741/active/assets/industry_v3_50hz/pi05",
+    "checkpoint": "@WORKSPACE@/runtime/xr1-741/active/assets/industry_v3_50hz/pi05/checkpoints/40000",
+    "checkpoint_step": 40000,
+    "state_metadata": "@WORKSPACE@/runtime/xr1-741/active/side_runs/pi05_I01_I08_20261202_01/runtime/native/data/native/I01_I10/meta/info.json",
+    "native_rate_hz": 50,
+    "action_horizon": 16,
+    "raw_state_dim": 43,
+    "model_state_dim": 80,
+    "model_action_dim": 80,
+    "inference_steps": 10,
+    "train_config": "pi05_office_o01_o10_50hz",
+    "training_asset_id": "I01_I10",
+    "max_token_len": 256,
+    "normalization": "Industry V3 checkpoint assets/I01_I10/norm_stats.json",
+    "restore_dtype": "bfloat16",
+    "parameter_set": "EMA"
+  },
+  "joint_names": [
+    "left_hip_pitch_joint",
+    "left_hip_roll_joint",
+    "left_hip_yaw_joint",
+    "left_knee_joint",
+    "left_ankle_pitch_joint",
+    "left_ankle_roll_joint",
+    "right_hip_pitch_joint",
+    "right_hip_roll_joint",
+    "right_hip_yaw_joint",
+    "right_knee_joint",
+    "right_ankle_pitch_joint",
+    "right_ankle_roll_joint",
+    "waist_yaw_joint",
+    "waist_roll_joint",
+    "waist_pitch_joint",
+    "left_shoulder_pitch_joint",
+    "left_shoulder_roll_joint",
+    "left_shoulder_yaw_joint",
+    "left_elbow_joint",
+    "left_wrist_roll_joint",
+    "left_wrist_pitch_joint",
+    "left_wrist_yaw_joint",
+    "left_hand_index_0_joint",
+    "left_hand_index_1_joint",
+    "left_hand_middle_0_joint",
+    "left_hand_middle_1_joint",
+    "left_hand_thumb_0_joint",
+    "left_hand_thumb_1_joint",
+    "left_hand_thumb_2_joint",
+    "right_shoulder_pitch_joint",
+    "right_shoulder_roll_joint",
+    "right_shoulder_yaw_joint",
+    "right_elbow_joint",
+    "right_wrist_roll_joint",
+    "right_wrist_pitch_joint",
+    "right_wrist_yaw_joint",
+    "right_hand_index_0_joint",
+    "right_hand_index_1_joint",
+    "right_hand_middle_0_joint",
+    "right_hand_middle_1_joint",
+    "right_hand_thumb_0_joint",
+    "right_hand_thumb_1_joint",
+    "right_hand_thumb_2_joint"
+  ],
+  "checkpoint_sha256": "5d9928fa22b9ff10671a48d7a5ea087ecad1ccb052da7d74a55b26a8ff68c4e5",
+  "checkpoint_sha256_definition": "SHA-256 of canonical JSON [relative params path, byte count, SHA-256] rows",
+  "required_files": [
+    {
+      "path": "@WORKSPACE@/runtime/xr1-741/active/assets/industry_v3_50hz/pi05/checkpoints/40000/_CHECKPOINT_METADATA",
+      "bytes": 327,
+      "sha256": "e4d11130f0cec5d87498f8db7e889c4be18bea8de3a334f55e59770fddbce0a2"
+    },
+    {
+      "path": "@WORKSPACE@/runtime/xr1-741/active/assets/industry_v3_50hz/pi05/checkpoints/40000/integrity.json",
+      "bytes": 108,
+      "sha256": "aba426ab273674fec3b5575dce0a0ba2f8e1af8e7c871b6b34859adaf522e1ac"
+    },
+    {
+      "path": "@WORKSPACE@/runtime/xr1-741/active/assets/industry_v3_50hz/pi05/checkpoints/40000/params/_sharding",
+      "bytes": 17952,
+      "sha256": "63f4c57ba6ff10f4132a639b9942eabcc26942eb34081be1d93bf7ddab816501"
+    },
+    {
+      "path": "@WORKSPACE@/runtime/xr1-741/active/assets/industry_v3_50hz/pi05/checkpoints/40000/params/_METADATA",
+      "bytes": 23495,
+      "sha256": "242e37d92af6ad9c5c5d975a2d8000ef241efd1b7ddfd43547dc8ebc870e9ec9"
+    },
+    {
+      "path": "@WORKSPACE@/runtime/xr1-741/active/assets/industry_v3_50hz/pi05/checkpoints/40000/params/manifest.ocdbt",
+      "bytes": 120,
+      "sha256": "ab5e0e4fd498a83fe2ab82fa24570561e833991b1f62b77f4da8d67a78b61684"
+    },
+    {
+      "path": "@WORKSPACE@/runtime/xr1-741/active/assets/industry_v3_50hz/pi05/checkpoints/40000/params/array_metadatas/process_0",
+      "bytes": 9066,
+      "sha256": "55d33092bd75e18bf0c38ca84cb9bb769b726224bcce50f317d2fd63a967a1be"
+    },
+    {
+      "path": "@WORKSPACE@/runtime/xr1-741/active/assets/industry_v3_50hz/pi05/checkpoints/40000/params/d/f1e796afc245394e9f9f4dafa96cc3d0",
+      "bytes": 41594,
+      "sha256": "62506c2eef9a37c9411d4bd29ede2114879d9d0a15c867c4326002fb5150a07a"
+    },
+    {
+      "path": "@WORKSPACE@/runtime/xr1-741/active/assets/industry_v3_50hz/pi05/checkpoints/40000/params/ocdbt.process_0/manifest.ocdbt",
+      "bytes": 515,
+      "sha256": "126aac20cc3fb522b7c6f481035d1dddb44fa56babf34998876f7fea31340aaa"
+    },
+    {
+      "path": "@WORKSPACE@/runtime/xr1-741/active/assets/industry_v3_50hz/pi05/checkpoints/40000/params/ocdbt.process_0/d/01afa2ecfb867c2197519e0d17685df6",
+      "bytes": 1080,
+      "sha256": "2e90a1e178be8bd4ba06daed7c4b325024fa2251892367093724cb067a72091a"
+    },
+    {
+      "path": "@WORKSPACE@/runtime/xr1-741/active/assets/industry_v3_50hz/pi05/checkpoints/40000/params/ocdbt.process_0/d/3e902c3ce4f1e1f9857079002e159e7d",
+      "bytes": 1679912862,
+      "sha256": "272966971275c19b1d44ddbd5326fb31b14a550a2460fac55db640f28136ceaf"
+    },
+    {
+      "path": "@WORKSPACE@/runtime/xr1-741/active/assets/industry_v3_50hz/pi05/checkpoints/40000/params/ocdbt.process_0/d/0be32742ce3c4ca37ea77df742b80260",
+      "bytes": 940777385,
+      "sha256": "7fb3d2f397c7e2644589d1aabcaa79df4bb95fd13687afdb6cfefbba2e82d6a3"
+    },
+    {
+      "path": "@WORKSPACE@/runtime/xr1-741/active/assets/industry_v3_50hz/pi05/checkpoints/40000/params/ocdbt.process_0/d/f7f277ee8165a90896c7ccba9c12eb79",
+      "bytes": 2272351409,
+      "sha256": "5ccb046624836d508d80aff49d4bc4ce26db71bf8144153dae861bfda678fccb"
+    },
+    {
+      "path": "@WORKSPACE@/runtime/xr1-741/active/assets/industry_v3_50hz/pi05/checkpoints/40000/params/ocdbt.process_0/d/4f52e33a4a5408054d229f2b81d08bb3",
+      "bytes": 661662,
+      "sha256": "1d583b85777449ca32aa5d4888b16dae91fbbb795d0a729f4c7e7801ce1ed724"
+    },
+    {
+      "path": "@WORKSPACE@/runtime/xr1-741/active/assets/industry_v3_50hz/pi05/checkpoints/40000/params/ocdbt.process_0/d/e87716bbd26d54afa239f665a2533f2f",
+      "bytes": 540978465,
+      "sha256": "4b811ad5320c0d0fe778b8aa2f8578562d81bd7162f7f5909fe9caa7394ba9bc"
+    },
+    {
+      "path": "@WORKSPACE@/runtime/xr1-741/active/assets/industry_v3_50hz/pi05/checkpoints/40000/params/ocdbt.process_0/d/11816da74d047a2c7bee40cbe985875d",
+      "bytes": 2484532238,
+      "sha256": "eeca828f3d1b229023cb218fc9b6356c982c357e31335eb7f41e48d6321bebf5"
+    },
+    {
+      "path": "@WORKSPACE@/runtime/xr1-741/active/assets/industry_v3_50hz/pi05/checkpoints/40000/params/ocdbt.process_0/d/3d3da615ec40b38798e2bf4ae8b4abe5",
+      "bytes": 708054839,
+      "sha256": "cc8e0be63dc802ebcf0686d49159150604eb094e879a44a15f56e46922ce9c62"
+    },
+    {
+      "path": "@WORKSPACE@/runtime/xr1-741/active/assets/industry_v3_50hz/pi05/checkpoints/40000/params/ocdbt.process_0/d/43113df53ab6bcd2fea043335f66a798",
+      "bytes": 1571378752,
+      "sha256": "415a61db53d152c5756e4d0d6926e2a5d9388cb9c70bf6f136858a66aa4b4fb3"
+    },
+    {
+      "path": "@WORKSPACE@/runtime/xr1-741/active/assets/industry_v3_50hz/pi05/checkpoints/40000/params/ocdbt.process_0/d/192a2ded31376568158e2f0d0be94e9b",
+      "bytes": 2239836074,
+      "sha256": "41fdc3af21bc5f55a3bb91bc414eb2e472267ecd77726753b857e130e0f0b24a"
+    },
+    {
+      "path": "@WORKSPACE@/runtime/xr1-741/active/assets/industry_v3_50hz/pi05/checkpoints/40000/params/ocdbt.process_0/d/f918d681e53fb98259c05e6034fc6945",
+      "bytes": 319,
+      "sha256": "3d681cca825dc8e5ab832a4bf00da6cae73be186765f320fc698dc94a607767a"
+    },
+    {
+      "path": "@WORKSPACE@/runtime/xr1-741/active/assets/industry_v3_50hz/pi05/checkpoints/40000/assets/I01_I10/norm_stats.json",
+      "bytes": 12124,
+      "sha256": "42f90b8b935b352076982de35e79650905b95281216b69c48443e2522d4a98c7"
+    },
+    {
+      "path": "@WORKSPACE@/runtime/xr1-741/active/assets/industry_v3_50hz/pi05/run_status.json",
+      "bytes": 963,
+      "sha256": "6808f3014ef8216d20a05ece21fbcaf653b2a15601a3a85c20d59e9df533f50c"
+    },
+    {
+      "path": "@WORKSPACE@/runtime/xr1-741/active/assets/industry_v3_50hz/pi05/launch_plan.json",
+      "bytes": 1849,
+      "sha256": "f782e25cf3f984a2d47944bc1e8d45dcc55114dee92cd737b32a0b69560ec236"
+    },
+    {
+      "path": "@WORKSPACE@/runtime/xr1-741/active/assets/industry_v3_50hz/pi05/completion_validation.json",
+      "bytes": 309,
+      "sha256": "cc3c435002ac37864027f811c922f81bee057a6756b788bd1064115afddecd98"
+    },
+    {
+      "path": "@WORKSPACE@/runtime/xr1-741/active/assets/industry_v3_50hz/pi05/startup_validation.json",
+      "bytes": 280,
+      "sha256": "40fad570b4d4cf932d071e446d9a262b71812d4f6a0c9a88fa4bdd10474d94ff"
+    },
+    {
+      "path": "@WORKSPACE@/runtime/xr1-741/active/assets/industry_v3_50hz/pi05/io_runtime.json",
+      "bytes": 124,
+      "sha256": "444379a55eff98e1640891d0e45f19abacbebe0f9b96bcea8f812f91c789cf73"
+    }
+  ],
+  "display_name": "pi0.5 Industry I01-I10 50Hz 40k"
+}

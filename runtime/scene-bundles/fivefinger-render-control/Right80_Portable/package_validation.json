@@ -1,0 +1,20 @@
+{
+  "dependency_checks": [
+    {
+      "entry": "Open_MovingCamera.usdc",
+      "layers": 8,
+      "assets": 187,
+      "unresolved": []
+    },
+    {
+      "entry": "Store_Right80/Store_Right80.usda",
+      "layers": 6,
+      "assets": 179,
+      "unresolved": []
+    }
+  ],
+  "camera_time_samples": 60,
+  "fps": 30,
+  "robot_geometry_embedded": true,
+  "runtime_scope": "Original 2-second capture verified locally on Isaac Sim 6.2 / RTX5060; portable copy structurally checked, not yet runtime-tested on recipient PC."
+}

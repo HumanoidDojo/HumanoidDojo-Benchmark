@@ -1,0 +1,28 @@
+{
+  "schema": "wuji_margin_aware_contact_depth_v1",
+  "dataset": "Dataset.v4/Humanoid-Tac/five-finger",
+  "original_contracts_modified": false,
+  "native_layout": {
+    "full_hand_tactile_v5.json": "6bce8411190b3e78224e7b9a6222f946c3688ffd77dd3b8f795a6e390b568b7a",
+    "LICENSE_DexTaG": "c7e120676bda1f197f8091f3414763793433b937d3401ab5df731fb9b48a0851",
+    "README.md": "f62b5c731f1e26f95b8608f2efc75ffe4b9bc5e9e1b0e9ecd8ebb28f0bbc45c3",
+    "SOURCE.json": "ba06336b4e7598ae56ca6fca980a0083f463d0c86312db79b58e2d40c9a792a5",
+    "source_hand.urdf": "6f041685a0fba7294a9a13476639141ef52f0a2a6d9f859fee57b19b7b7c0383",
+    "tactile_pixel_mapping_v5.json": "88174f9b081dc7085a221837029f5f11ca31bb0ab4c36ecf10383d934cd11108"
+  },
+  "contracts": {
+    "contracts/S01/30hz.json": "0e9fe7e3634934fa12c4c9ff2d62c7cd69f2d8d5d1002a1e8a6fdc62fc33e7bb",
+    "contracts/S01/50hz.json": "d7e107e2817a533a8bc149df9ea909243e9cc61925f6b0bf3224f566cc9b782e",
+    "contracts/S02/30hz.json": "0e9fe7e3634934fa12c4c9ff2d62c7cd69f2d8d5d1002a1e8a6fdc62fc33e7bb",
+    "contracts/S02/50hz.json": "d7e107e2817a533a8bc149df9ea909243e9cc61925f6b0bf3224f566cc9b782e",
+    "contracts/S03/30hz.json": "0e9fe7e3634934fa12c4c9ff2d62c7cd69f2d8d5d1002a1e8a6fdc62fc33e7bb",
+    "contracts/S03/50hz.json": "d7e107e2817a533a8bc149df9ea909243e9cc61925f6b0bf3224f566cc9b782e",
+    "contracts/S04/30hz.json": "0e9fe7e3634934fa12c4c9ff2d62c7cd69f2d8d5d1002a1e8a6fdc62fc33e7bb",
+    "contracts/S04/50hz.json": "d7e107e2817a533a8bc149df9ea909243e9cc61925f6b0bf3224f566cc9b782e"
+  },
+  "runtime": {
+    "python/g1_wuji/tactile.py": "d6dde8b1887cdfd564680beda3c2781c8818e48bfcc18b1a3e05a03bc568a9aa",
+    "python/contact_depth.py": "8abb310b412eb8a971edd0cdf9aa3cf7f5e069706eab89ce6630d002eb74b186"
+  },
+  "note": "Binding is external to the original dataset; its null native_layout_sha256 is not modified"
+}

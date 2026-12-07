@@ -1,0 +1,622 @@
+{
+  "suite": "Humanoid-Tac-five-finger",
+  "schema_version": 1,
+  "tasks": [
+    {
+      "id": "S01",
+      "native_id": "ODEN",
+      "prompt": "Walk forward to the oden cooker and turn left. Pinch the bamboo stick of the beef meatball skewer in the lower-right corner of the target compartment and lift it. Place it into the red paper tube on the right-hand side",
+      "model": "scenes/S01/model.mjb",
+      "model_sha256": "7bc1182b980073227ddc2d8dff3e8b7df62f0e58254921dad341657f70fc68b7",
+      "xml": "scenes/S01/scene.xml",
+      "cases": [
+        {
+          "trial": 0,
+          "initial": "scenes/S01/initial-00.npz",
+          "initial_sha256": "6887a8f15b8909a7bd646f25f81282e6338c0d25c4ca68143ab111a1efca486b",
+          "case": "scenes/S01/case-00.json",
+          "seed": 1383044826552900600
+        },
+        {
+          "trial": 1,
+          "initial": "scenes/S01/initial-01.npz",
+          "initial_sha256": "e587f4848645bb73b337dff8bad0c84a4e7c705550f7488707c2bdb0496f6cc9",
+          "case": "scenes/S01/case-01.json",
+          "seed": 747294528252495843
+        },
+        {
+          "trial": 2,
+          "initial": "scenes/S01/initial-02.npz",
+          "initial_sha256": "11b49b9f6f9cf72ab1e991766ea40e36a2e9c455def5a535f091186a8d1882b9",
+          "case": "scenes/S01/case-02.json",
+          "seed": 3965889507363359347
+        },
+        {
+          "trial": 3,
+          "initial": "scenes/S01/initial-03.npz",
+          "initial_sha256": "ed6e363b074396de2f3ed9f7d70624301a5a0a5c954a20ea1a015379d58e4a25",
+          "case": "scenes/S01/case-03.json",
+          "seed": 1029466576392038486
+        },
+        {
+          "trial": 4,
+          "initial": "scenes/S01/initial-04.npz",
+          "initial_sha256": "0b1d26a82c5cdf6fcf9a75af203253346eb6505cab6857307bde37e39d28ccf3",
+          "case": "scenes/S01/case-04.json",
+          "seed": 5610225531762250181
+        },
+        {
+          "trial": 5,
+          "initial": "scenes/S01/initial-05.npz",
+          "initial_sha256": "aab1ed59d9998684526ee032157f5fde6371dfad0e852a4d4db506aa2b74793e",
+          "case": "scenes/S01/case-05.json",
+          "seed": 6806143785521459388
+        },
+        {
+          "trial": 6,
+          "initial": "scenes/S01/initial-06.npz",
+          "initial_sha256": "5e749516f4ff219da862d80c6c512ac96aded31e023d433aac1b2a026641da4a",
+          "case": "scenes/S01/case-06.json",
+          "seed": 1958492218270382740
+        },
+        {
+          "trial": 7,
+          "initial": "scenes/S01/initial-07.npz",
+          "initial_sha256": "ed6e363b074396de2f3ed9f7d70624301a5a0a5c954a20ea1a015379d58e4a25",
+          "case": "scenes/S01/case-07.json",
+          "seed": 9163945055274976004
+        },
+        {
+          "trial": 8,
+          "initial": "scenes/S01/initial-08.npz",
+          "initial_sha256": "8be7de389118e4b2b17d1524521e463bde6f939946fbd3dae8eb4d6d2bbf7f93",
+          "case": "scenes/S01/case-08.json",
+          "seed": 3795852920199582946
+        },
+        {
+          "trial": 9,
+          "initial": "scenes/S01/initial-09.npz",
+          "initial_sha256": "8c8d0e494e6e18646879375fc0cda3af130093a2121220d53e1b1af0b8075b18",
+          "case": "scenes/S01/case-09.json",
+          "seed": 4038970490698056715
+        },
+        {
+          "trial": 10,
+          "initial": "scenes/S01/initial-10.npz",
+          "initial_sha256": "5e749516f4ff219da862d80c6c512ac96aded31e023d433aac1b2a026641da4a",
+          "case": "scenes/S01/case-10.json",
+          "seed": 5537575924232534301
+        },
+        {
+          "trial": 11,
+          "initial": "scenes/S01/initial-11.npz",
+          "initial_sha256": "11b49b9f6f9cf72ab1e991766ea40e36a2e9c455def5a535f091186a8d1882b9",
+          "case": "scenes/S01/case-11.json",
+          "seed": 4703195774880248227
+        },
+        {
+          "trial": 12,
+          "initial": "scenes/S01/initial-12.npz",
+          "initial_sha256": "6887a8f15b8909a7bd646f25f81282e6338c0d25c4ca68143ab111a1efca486b",
+          "case": "scenes/S01/case-12.json",
+          "seed": 5066067261380206612
+        },
+        {
+          "trial": 13,
+          "initial": "scenes/S01/initial-13.npz",
+          "initial_sha256": "76b39bf9700d7db3a533ebc2dc5dedfa9d5229ea60725df63392b4113d07f329",
+          "case": "scenes/S01/case-13.json",
+          "seed": 3241855763622483397
+        },
+        {
+          "trial": 14,
+          "initial": "scenes/S01/initial-14.npz",
+          "initial_sha256": "c682c644f9252ef8c9e68f82ae7902b66585d281f63b6641e3f700f078e08ce3",
+          "case": "scenes/S01/case-14.json",
+          "seed": 3874206915439064284
+        },
+        {
+          "trial": 15,
+          "initial": "scenes/S01/initial-15.npz",
+          "initial_sha256": "07b8580950a3c97c35457f1f362ee2f4dd9b2e111d60935c2768b301c281c949",
+          "case": "scenes/S01/case-15.json",
+          "seed": 6254682825241160703
+        },
+        {
+          "trial": 16,
+          "initial": "scenes/S01/initial-16.npz",
+          "initial_sha256": "76b39bf9700d7db3a533ebc2dc5dedfa9d5229ea60725df63392b4113d07f329",
+          "case": "scenes/S01/case-16.json",
+          "seed": 8557629447298174834
+        },
+        {
+          "trial": 17,
+          "initial": "scenes/S01/initial-17.npz",
+          "initial_sha256": "c682c644f9252ef8c9e68f82ae7902b66585d281f63b6641e3f700f078e08ce3",
+          "case": "scenes/S01/case-17.json",
+          "seed": 3480674160630402676
+        },
+        {
+          "trial": 18,
+          "initial": "scenes/S01/initial-18.npz",
+          "initial_sha256": "07b8580950a3c97c35457f1f362ee2f4dd9b2e111d60935c2768b301c281c949",
+          "case": "scenes/S01/case-18.json",
+          "seed": 2124593744255459580
+        },
+        {
+          "trial": 19,
+          "initial": "scenes/S01/initial-19.npz",
+          "initial_sha256": "aab1ed59d9998684526ee032157f5fde6371dfad0e852a4d4db506aa2b74793e",
+          "case": "scenes/S01/case-19.json",
+          "seed": 1708270998405250286
+        }
+      ],
+      "tactile_contracts": {
+        "30": "contracts/S01/30hz.json",
+        "50": "contracts/S01/50hz.json"
+      }
+    },
+    {
+      "id": "S02",
+      "native_id": "S02",
+      "prompt": "Walk forward to the grill and turn left. Grasp the bamboo stick of the rightmost sausage skewer. Lift the skewer off the sausage grill and place it in the tray on the right.",
+      "model": "scenes/S02/model.mjb",
+      "model_sha256": "7dda73c4fafe5e7731daa1f4cad4b088b811e47e5872dc22aa957df83bf86575",
+      "xml": "scenes/S02/scene.xml",
+      "cases": [
+        {
+          "trial": 0,
+          "initial": "scenes/S02/initial-00.npz",
+          "initial_sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "case": "scenes/S02/case-00.json",
+          "seed": 8817964452668348959
+        },
+        {
+          "trial": 1,
+          "initial": "scenes/S02/initial-01.npz",
+          "initial_sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "case": "scenes/S02/case-01.json",
+          "seed": 2657049385744504881
+        },
+        {
+          "trial": 2,
+          "initial": "scenes/S02/initial-02.npz",
+          "initial_sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "case": "scenes/S02/case-02.json",
+          "seed": 1600517813815335827
+        },
+        {
+          "trial": 3,
+          "initial": "scenes/S02/initial-03.npz",
+          "initial_sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "case": "scenes/S02/case-03.json",
+          "seed": 8020282288849291684
+        },
+        {
+          "trial": 4,
+          "initial": "scenes/S02/initial-04.npz",
+          "initial_sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "case": "scenes/S02/case-04.json",
+          "seed": 4224613048804899040
+        },
+        {
+          "trial": 5,
+          "initial": "scenes/S02/initial-05.npz",
+          "initial_sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "case": "scenes/S02/case-05.json",
+          "seed": 8673632498195428083
+        },
+        {
+          "trial": 6,
+          "initial": "scenes/S02/initial-06.npz",
+          "initial_sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "case": "scenes/S02/case-06.json",
+          "seed": 2448456627205539350
+        },
+        {
+          "trial": 7,
+          "initial": "scenes/S02/initial-07.npz",
+          "initial_sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "case": "scenes/S02/case-07.json",
+          "seed": 1742822200037396196
+        },
+        {
+          "trial": 8,
+          "initial": "scenes/S02/initial-08.npz",
+          "initial_sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "case": "scenes/S02/case-08.json",
+          "seed": 9146819902923872708
+        },
+        {
+          "trial": 9,
+          "initial": "scenes/S02/initial-09.npz",
+          "initial_sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "case": "scenes/S02/case-09.json",
+          "seed": 3334727885436357450
+        },
+        {
+          "trial": 10,
+          "initial": "scenes/S02/initial-10.npz",
+          "initial_sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "case": "scenes/S02/case-10.json",
+          "seed": 8793830731591513579
+        },
+        {
+          "trial": 11,
+          "initial": "scenes/S02/initial-11.npz",
+          "initial_sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "case": "scenes/S02/case-11.json",
+          "seed": 7627259200353349569
+        },
+        {
+          "trial": 12,
+          "initial": "scenes/S02/initial-12.npz",
+          "initial_sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "case": "scenes/S02/case-12.json",
+          "seed": 2889732346882948676
+        },
+        {
+          "trial": 13,
+          "initial": "scenes/S02/initial-13.npz",
+          "initial_sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "case": "scenes/S02/case-13.json",
+          "seed": 8349890478434556471
+        },
+        {
+          "trial": 14,
+          "initial": "scenes/S02/initial-14.npz",
+          "initial_sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "case": "scenes/S02/case-14.json",
+          "seed": 5221396176430169698
+        },
+        {
+          "trial": 15,
+          "initial": "scenes/S02/initial-15.npz",
+          "initial_sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "case": "scenes/S02/case-15.json",
+          "seed": 4429180341430888862
+        },
+        {
+          "trial": 16,
+          "initial": "scenes/S02/initial-16.npz",
+          "initial_sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "case": "scenes/S02/case-16.json",
+          "seed": 6520320131029068824
+        },
+        {
+          "trial": 17,
+          "initial": "scenes/S02/initial-17.npz",
+          "initial_sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "case": "scenes/S02/case-17.json",
+          "seed": 7076289018208509988
+        },
+        {
+          "trial": 18,
+          "initial": "scenes/S02/initial-18.npz",
+          "initial_sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "case": "scenes/S02/case-18.json",
+          "seed": 7300941736383633462
+        },
+        {
+          "trial": 19,
+          "initial": "scenes/S02/initial-19.npz",
+          "initial_sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "case": "scenes/S02/case-19.json",
+          "seed": 3417606563328236605
+        }
+      ],
+      "tactile_contracts": {
+        "30": "contracts/S02/30hz.json",
+        "50": "contracts/S02/50hz.json"
+      }
+    },
+    {
+      "id": "S03",
+      "native_id": "S03",
+      "prompt": "Start in front of the short side of the counter. Pick up the dustpan with your left hand and the broom with your right hand. Turn around to your right and walk to the white table to the right of your initial facing direction. Sweep the white paper ball into the dustpan.",
+      "model": "scenes/S03/model.mjb",
+      "model_sha256": "df473f2cb6eba5cd47c9ebbb5f3cb0bf119c094fb2157b11e3f4714ba77d8e81",
+      "xml": "scenes/S03/scene.xml",
+      "cases": [
+        {
+          "trial": 0,
+          "initial": "scenes/S03/initial-00.npz",
+          "initial_sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "case": "scenes/S03/case-00.json",
+          "seed": 114672298752377539
+        },
+        {
+          "trial": 1,
+          "initial": "scenes/S03/initial-01.npz",
+          "initial_sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "case": "scenes/S03/case-01.json",
+          "seed": 1424810677997597740
+        },
+        {
+          "trial": 2,
+          "initial": "scenes/S03/initial-02.npz",
+          "initial_sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "case": "scenes/S03/case-02.json",
+          "seed": 2695452498750074298
+        },
+        {
+          "trial": 3,
+          "initial": "scenes/S03/initial-03.npz",
+          "initial_sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "case": "scenes/S03/case-03.json",
+          "seed": 1601558606795783316
+        },
+        {
+          "trial": 4,
+          "initial": "scenes/S03/initial-04.npz",
+          "initial_sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "case": "scenes/S03/case-04.json",
+          "seed": 1382416016884900760
+        },
+        {
+          "trial": 5,
+          "initial": "scenes/S03/initial-05.npz",
+          "initial_sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "case": "scenes/S03/case-05.json",
+          "seed": 3529025295555291536
+        },
+        {
+          "trial": 6,
+          "initial": "scenes/S03/initial-06.npz",
+          "initial_sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "case": "scenes/S03/case-06.json",
+          "seed": 8012357144880032086
+        },
+        {
+          "trial": 7,
+          "initial": "scenes/S03/initial-07.npz",
+          "initial_sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "case": "scenes/S03/case-07.json",
+          "seed": 1483601252912111433
+        },
+        {
+          "trial": 8,
+          "initial": "scenes/S03/initial-08.npz",
+          "initial_sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "case": "scenes/S03/case-08.json",
+          "seed": 4955797841411532709
+        },
+        {
+          "trial": 9,
+          "initial": "scenes/S03/initial-09.npz",
+          "initial_sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "case": "scenes/S03/case-09.json",
+          "seed": 4983322299312866245
+        },
+        {
+          "trial": 10,
+          "initial": "scenes/S03/initial-10.npz",
+          "initial_sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "case": "scenes/S03/case-10.json",
+          "seed": 1744788659868634856
+        },
+        {
+          "trial": 11,
+          "initial": "scenes/S03/initial-11.npz",
+          "initial_sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "case": "scenes/S03/case-11.json",
+          "seed": 4448362415194896045
+        },
+        {
+          "trial": 12,
+          "initial": "scenes/S03/initial-12.npz",
+          "initial_sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "case": "scenes/S03/case-12.json",
+          "seed": 3670286613197145544
+        },
+        {
+          "trial": 13,
+          "initial": "scenes/S03/initial-13.npz",
+          "initial_sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "case": "scenes/S03/case-13.json",
+          "seed": 4735999034231976310
+        },
+        {
+          "trial": 14,
+          "initial": "scenes/S03/initial-14.npz",
+          "initial_sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "case": "scenes/S03/case-14.json",
+          "seed": 2402365863701041809
+        },
+        {
+          "trial": 15,
+          "initial": "scenes/S03/initial-15.npz",
+          "initial_sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "case": "scenes/S03/case-15.json",
+          "seed": 7239937984726108455
+        },
+        {
+          "trial": 16,
+          "initial": "scenes/S03/initial-16.npz",
+          "initial_sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "case": "scenes/S03/case-16.json",
+          "seed": 2507352106538948360
+        },
+        {
+          "trial": 17,
+          "initial": "scenes/S03/initial-17.npz",
+          "initial_sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "case": "scenes/S03/case-17.json",
+          "seed": 1465566590685453282
+        },
+        {
+          "trial": 18,
+          "initial": "scenes/S03/initial-18.npz",
+          "initial_sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "case": "scenes/S03/case-18.json",
+          "seed": 555702120768851535
+        },
+        {
+          "trial": 19,
+          "initial": "scenes/S03/initial-19.npz",
+          "initial_sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "case": "scenes/S03/case-19.json",
+          "seed": 1162812609949159262
+        }
+      ],
+      "tactile_contracts": {
+        "30": "contracts/S03/30hz.json",
+        "50": "contracts/S03/50hz.json"
+      }
+    },
+    {
+      "id": "S04",
+      "native_id": "COFFEE",
+      "prompt": "Walk forward to the coffee machine and turn left. Pinch a sugar cube from the bowl with your thumb and index finger, place it into the cup containing coffee, and release it.",
+      "model": "scenes/S04/model.mjb",
+      "model_sha256": "85893f252078e2c774591bb71ca97b787d11476d152b26a58b21fd747b5cdd6d",
+      "xml": "scenes/S04/scene.xml",
+      "cases": [
+        {
+          "trial": 0,
+          "initial": "scenes/S04/initial-00.npz",
+          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "case": "scenes/S04/case-00.json",
+          "seed": 4667903950017028520
+        },
+        {
+          "trial": 1,
+          "initial": "scenes/S04/initial-01.npz",
+          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "case": "scenes/S04/case-01.json",
+          "seed": 8939764826565820510
+        },
+        {
+          "trial": 2,
+          "initial": "scenes/S04/initial-02.npz",
+          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "case": "scenes/S04/case-02.json",
+          "seed": 7988582012646025807
+        },
+        {
+          "trial": 3,
+          "initial": "scenes/S04/initial-03.npz",
+          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "case": "scenes/S04/case-03.json",
+          "seed": 1769452152873944788
+        },
+        {
+          "trial": 4,
+          "initial": "scenes/S04/initial-04.npz",
+          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "case": "scenes/S04/case-04.json",
+          "seed": 7258613087587420062
+        },
+        {
+          "trial": 5,
+          "initial": "scenes/S04/initial-05.npz",
+          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "case": "scenes/S04/case-05.json",
+          "seed": 126265787523076377
+        },
+        {
+          "trial": 6,
+          "initial": "scenes/S04/initial-06.npz",
+          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "case": "scenes/S04/case-06.json",
+          "seed": 3643946555887855090
+        },
+        {
+          "trial": 7,
+          "initial": "scenes/S04/initial-07.npz",
+          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "case": "scenes/S04/case-07.json",
+          "seed": 309169246208716311
+        },
+        {
+          "trial": 8,
+          "initial": "scenes/S04/initial-08.npz",
+          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "case": "scenes/S04/case-08.json",
+          "seed": 6663415192778966523
+        },
+        {
+          "trial": 9,
+          "initial": "scenes/S04/initial-09.npz",
+          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "case": "scenes/S04/case-09.json",
+          "seed": 7474069929233556667
+        },
+        {
+          "trial": 10,
+          "initial": "scenes/S04/initial-10.npz",
+          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "case": "scenes/S04/case-10.json",
+          "seed": 1029238607796600787
+        },
+        {
+          "trial": 11,
+          "initial": "scenes/S04/initial-11.npz",
+          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "case": "scenes/S04/case-11.json",
+          "seed": 3378722808457484167
+        },
+        {
+          "trial": 12,
+          "initial": "scenes/S04/initial-12.npz",
+          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "case": "scenes/S04/case-12.json",
+          "seed": 7157093205309002433
+        },
+        {
+          "trial": 13,
+          "initial": "scenes/S04/initial-13.npz",
+          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "case": "scenes/S04/case-13.json",
+          "seed": 7266400412238858782
+        },
+        {
+          "trial": 14,
+          "initial": "scenes/S04/initial-14.npz",
+          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "case": "scenes/S04/case-14.json",
+          "seed": 5243902537861046669
+        },
+        {
+          "trial": 15,
+          "initial": "scenes/S04/initial-15.npz",
+          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "case": "scenes/S04/case-15.json",
+          "seed": 3418579074359802214
+        },
+        {
+          "trial": 16,
+          "initial": "scenes/S04/initial-16.npz",
+          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "case": "scenes/S04/case-16.json",
+          "seed": 3153797169694094738
+        },
+        {
+          "trial": 17,
+          "initial": "scenes/S04/initial-17.npz",
+          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "case": "scenes/S04/case-17.json",
+          "seed": 8923647952784078626
+        },
+        {
+          "trial": 18,
+          "initial": "scenes/S04/initial-18.npz",
+          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "case": "scenes/S04/case-18.json",
+          "seed": 9139810849115311956
+        },
+        {
+          "trial": 19,
+          "initial": "scenes/S04/initial-19.npz",
+          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "case": "scenes/S04/case-19.json",
+          "seed": 6865115677520896576
+        }
+      ],
+      "tactile_contracts": {
+        "30": "contracts/S04/30hz.json",
+        "50": "contracts/S04/50hz.json"
+      }
+    }
+  ]
+}

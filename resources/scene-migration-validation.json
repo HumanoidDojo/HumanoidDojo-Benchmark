@@ -1,0 +1,155 @@
+{
+  "schema": "humanoiddojo-scene-migration-validation-v1",
+  "status": "passed",
+  "resources": [
+    {
+      "id": "fivefinger-cpu",
+      "assets": 847,
+      "code_runtime_paths": 32,
+      "asset_archive": {
+        "filename": "fivefinger-cpu-assets.tar.gz",
+        "bytes": 1000548451,
+        "sha256": "8dc971527ebfc3490e5d8b35983a33f91e21d9c0058a78564e5ca5a909c1c434",
+        "asset_manifest_sha256": "93343b66e48c508c16e4fa0f5a45cfb8b9add104c312a5a3e3d0f2b93eef24e2"
+      },
+      "assembly": {
+        "schema": "humanoiddojo-scene-install-v1",
+        "bundle_id": "fivefinger-cpu",
+        "asset_archive_sha256": "8dc971527ebfc3490e5d8b35983a33f91e21d9c0058a78564e5ca5a909c1c434",
+        "code_inventory_sha256": "8cb372ab409bcdaad0bbc3f6baf840fb9ad05d7844f45757cf462fcc4fbfd789",
+        "asset_files": 847,
+        "code_runtime_paths": 32,
+        "algorithms_copied_without_changes": true,
+        "generated_runtime_manifests": [
+          "bundle/manifests/files.json",
+          "DELIVERY.json"
+        ]
+      },
+      "verification": {
+        "status": "passed",
+        "scope": "weight-free file integrity",
+        "files": 866,
+        "external_dependency_files": 2
+      }
+    },
+    {
+      "id": "fivefinger-render-control",
+      "assets": 323,
+      "code_runtime_paths": 77,
+      "asset_archive": {
+        "filename": "fivefinger-render-control-assets.tar.gz",
+        "bytes": 558181650,
+        "sha256": "666164433341ebfcd529eead123355430be308502c7bf45f5e63ded9dd35d569",
+        "asset_manifest_sha256": "db8ce6364c9b88aef07bcefc0684f5753e0a5064f8619b37691345d2a79545fe"
+      },
+      "assembly": {
+        "schema": "humanoiddojo-scene-install-v1",
+        "bundle_id": "fivefinger-render-control",
+        "asset_archive_sha256": "666164433341ebfcd529eead123355430be308502c7bf45f5e63ded9dd35d569",
+        "code_inventory_sha256": "d094d60f1e41b63cb99dba9f04bf5070f804ddf7caff80de75ebdfde83f4a32b",
+        "asset_files": 323,
+        "code_runtime_paths": 77,
+        "algorithms_copied_without_changes": true,
+        "generated_runtime_manifests": [
+          "DELIVERY.json",
+          "bundle/files.json"
+        ]
+      },
+      "verification": {
+        "status": "passed",
+        "scope": "weight-free file integrity",
+        "files": 369,
+        "external_dependency_files": 2
+      }
+    },
+    {
+      "id": "xr1-h01-741-v1",
+      "assets": 419,
+      "code_runtime_paths": 199,
+      "asset_archive": {
+        "filename": "xr1-h01-741-v1-assets.tar.gz",
+        "bytes": 675573728,
+        "sha256": "e414d757f7e6a8ae3048395272701a72490dac98878835d9c099311fd8fc1173",
+        "asset_manifest_sha256": "47fd44de9b06446b6df07891b4e7ecfa5374d36262eceadfe07973f5666b8ae7"
+      },
+      "assembly": {
+        "schema": "humanoiddojo-scene-install-v1",
+        "bundle_id": "xr1-h01-741-v1",
+        "asset_archive_sha256": "e414d757f7e6a8ae3048395272701a72490dac98878835d9c099311fd8fc1173",
+        "code_inventory_sha256": "8b268c9e0cd0d821815ea103ae408c92bda3ffb4d4c46d932b08ce8ad837c7be",
+        "asset_files": 419,
+        "code_runtime_paths": 199,
+        "algorithms_copied_without_changes": true,
+        "generated_runtime_manifests": [
+          "PAYLOAD.json"
+        ]
+      },
+      "verification": {
+        "status": "passed",
+        "scope": "H01 assets/code assembly and installer template/configuration target compatibility; external controllers and policy inference not executed",
+        "runtime_template_files": 606,
+        "configuration_targets": 4
+      }
+    },
+    {
+      "id": "full40-render-control",
+      "assets": 5430,
+      "code_runtime_paths": 1114,
+      "asset_archive": {
+        "filename": "full40-render-control-assets.tar.gz",
+        "bytes": 2923795107,
+        "sha256": "7c1e07ccd9601244c59e3aa9b1853854797e6b23ef99c5851cc9bb64e67580b9",
+        "asset_manifest_sha256": "47ac7d60851cbfd7fde5b2bcec9709fb227002ecb36760ea4882876a7de31d55"
+      },
+      "assembly": {
+        "schema": "humanoiddojo-scene-install-v1",
+        "bundle_id": "full40-render-control",
+        "asset_archive_sha256": "7c1e07ccd9601244c59e3aa9b1853854797e6b23ef99c5851cc9bb64e67580b9",
+        "code_inventory_sha256": "00924fe4abb417c49ee7cec1d6d458b4fc3a05186727b038c847d94b83d1e6c7",
+        "asset_files": 5430,
+        "code_runtime_paths": 1114,
+        "algorithms_copied_without_changes": true,
+        "generated_runtime_manifests": [
+          "bundle/files.json",
+          "DELIVERY.json"
+        ]
+      },
+      "verification": {
+        "status": "passed",
+        "scope": "weight-free file integrity",
+        "files": 6525,
+        "external_dependency_files": 8
+      }
+    }
+  ],
+  "unique_git_source_files": 1200,
+  "source_algorithm_and_asset_bytes_preserved": true,
+  "no_executable_source_files_in_hf_asset_archives": true,
+  "nested_full40_members_verified": 1680,
+  "nested_manifest_root": "full40/",
+  "cpu_verification": {
+    "status": "passed",
+    "tasks": 4,
+    "initial_states": 80,
+    "formats": [
+      "XML",
+      "MJB"
+    ],
+    "restored_cases": 160,
+    "tactile_sampling": true
+  },
+  "automated_tests": {
+    "split_installation": 5,
+    "manifest_regressions": 5,
+    "existing_cli": 6,
+    "existing_conversion_boundaries": 6
+  },
+  "not_executed": [
+    "GPU rendering",
+    "policy inference",
+    "external controller acquisition"
+  ],
+  "publication": "pending",
+  "algorithm_updates_without_hf_repack_verified": true,
+  "classification_refinements": "resources/scene-classification-refinements.json"
+}

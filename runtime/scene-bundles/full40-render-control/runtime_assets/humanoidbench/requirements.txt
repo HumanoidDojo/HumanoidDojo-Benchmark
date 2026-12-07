@@ -1,0 +1,13 @@
+mujoco==3.3.1
+numpy>=1.26
+Pillow>=10
+
+# Offline Blender display-transform LUT generation
+opencolorio>=2.3,<3
+
+# Scripted manipulation checks and execution reports
+scipy>=1.11,<2
+matplotlib>=3.8,<4
+
+# CPU inference for the simulation-only G1 whole-body controller
+onnxruntime>=1.20,<2

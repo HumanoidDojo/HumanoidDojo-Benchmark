@@ -1,0 +1,58 @@
+{
+  "profile": "COFFEE_Ego_NoHandCameraGeometry_50Hz",
+  "target_isaac_sim": "5.1.0",
+  "renderer": "RTX Real-Time (Legacy)",
+  "render_mode": "RaytracedLighting",
+  "default_resolution": [
+    640,
+    480
+  ],
+  "capture_hz": 50,
+  "camera_exposure": {
+    "exposure": -0.65,
+    "exposure:iso": 1200.0,
+    "exposure:time": 0.016666666666666666,
+    "exposure:fStop": 2.8,
+    "exposure:responsivity": 1.0,
+    "fStop": 0.0
+  },
+  "tone_mapping": "ACES (op 6)",
+  "fixed_white_point_linear_rgb": [
+    1,
+    1,
+    1
+  ],
+  "camera_light": false,
+  "auto_exposure": false,
+  "motion_blur": false,
+  "depth_of_field": false,
+  "intrinsics_and_extrinsics": "Keep the robot camera calibration and mount transform. If calibrated resolution differs, use calibrated resolution or explicitly rescale K; do not silently resize.",
+  "camera_paths_in_scene": [
+    "/World/TeleopCameras/ego_view"
+  ],
+  "robot_camera_paths": [
+    "/World/TeleopCameras/ego_view"
+  ],
+  "capture_clock": "Exact original retained dataset physics_step_index selection; no new sampling",
+  "output": "RGB frames encoded to H264 for review; first/middle/last JPEG previews.",
+  "rtx_settings": {
+    "rtx/post/dlss/execMode": 0,
+    "rtx/post/histogram/enabled": false,
+    "rtx/post/motionblur/enabled": false,
+    "rtx/post/tonemap/exposureTime": 0.016666666666666666,
+    "rtx/post/tonemap/fNumber": 2.8,
+    "rtx/post/tonemap/filmIso": 1200.0,
+    "rtx/post/tonemap/op": 6,
+    "rtx/rendermode": "RaytracedLighting",
+    "rtx/useViewLightingMode": false,
+    "rtx/viewLighting/intensity": 100.0,
+    "rtx/post/tonemap/whitepoint": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "rtx/translucency/worldEps": 0.0
+  },
+  "validation": "Runtime checks enforce real-time mode and fixed exposure for every capture.",
+  "brightness_change": "Fixed ISO 600 to 1200 (+1 stop); shutter, exposure f-number and compensation unchanged."
+}

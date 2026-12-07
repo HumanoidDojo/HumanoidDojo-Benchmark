@@ -1,0 +1,607 @@
+{
+  "scene": "reference_apartment",
+  "blend": "source/blender_master/reference_apartment.blend",
+  "blend_sha256": "1eb9ae7ad6de1d6e34c308ff9fb4a2181b8efce33461cb592fcf4f73d92212e8",
+  "method": "Cycles EMIT albedo and tangent NORMAL on UV tiles; subtle normal-to-color relief; no world shadow bake",
+  "mapping": {
+    "reference_apartment_black": "black",
+    "reference_apartment_blue_fabric": "blue_fabric",
+    "reference_apartment_concrete": "concrete",
+    "reference_apartment_floor_tile": "floor_tile",
+    "reference_apartment_floor_wood": "floor_wood",
+    "reference_apartment_FruitRefined_banana": "FruitRefined_banana",
+    "reference_apartment_FruitRefined_orange": "FruitRefined_orange",
+    "reference_apartment_FruitScan_apple": "FruitScan_apple",
+    "reference_apartment_FruitScan_lemon": "FruitScan_lemon",
+    "reference_apartment_FruitScan_pear": "FruitScan_pear",
+    "reference_apartment_FruitStem_brown": "FruitStem_brown",
+    "reference_apartment_glass": "glass",
+    "reference_apartment_gray_fabric": "gray_fabric",
+    "reference_apartment_H06_recessed_base": "H06_recessed_base",
+    "reference_apartment_H06_warm_grey_fabric": "H06_warm_grey_fabric",
+    "reference_apartment_linen": "linen",
+    "reference_apartment_oak": "oak",
+    "reference_apartment_plaster": "plaster",
+    "reference_apartment_Puppy_caramel_velour": "Puppy_caramel_velour",
+    "reference_apartment_Puppy_cream_velour": "Puppy_cream_velour",
+    "reference_apartment_Puppy_glass_eyes": "Puppy_glass_eyes",
+    "reference_apartment_Puppy_ivory_velour": "Puppy_ivory_velour",
+    "reference_apartment_Puppy_soft_nose": "Puppy_soft_nose",
+    "reference_apartment_Puppy_stitched_dark": "Puppy_stitched_dark",
+    "reference_apartment_r_blue": "r_blue",
+    "reference_apartment_r_brass": "r_brass",
+    "reference_apartment_r_dark": "r_dark",
+    "reference_apartment_r_linen": "r_linen",
+    "reference_apartment_r_metal": "r_metal",
+    "reference_apartment_r_oak": "r_oak",
+    "reference_apartment_r_taupe": "r_taupe",
+    "reference_apartment_r_white": "r_white",
+    "reference_apartment_reference_apartment_details_aluminum": "reference_apartment_details_aluminum",
+    "reference_apartment_reference_apartment_details_dark": "reference_apartment_details_dark",
+    "reference_apartment_reference_apartment_details_glass": "reference_apartment_details_glass",
+    "reference_apartment_reference_apartment_details_lamp": "reference_apartment_details_lamp",
+    "reference_apartment_reference_apartment_details_oak": "reference_apartment_details_oak",
+    "reference_apartment_reference_apartment_details_paper": "reference_apartment_details_paper",
+    "reference_apartment_reference_apartment_details_rubber": "reference_apartment_details_rubber",
+    "reference_apartment_reference_apartment_details_screen": "reference_apartment_details_screen",
+    "reference_apartment_reference_apartment_details_steel": "reference_apartment_details_steel",
+    "reference_apartment_reference_apartment_details_white": "reference_apartment_details_white",
+    "reference_apartment_REV29_brushed_steel": "REV29_brushed_steel",
+    "reference_apartment_REV29_cola_PET": "REV29_cola_PET",
+    "reference_apartment_REV29_cola_red": "REV29_cola_red",
+    "reference_apartment_REV29_graphite": "REV29_graphite",
+    "reference_apartment_REV29_label_cream": "REV29_label_cream",
+    "reference_apartment_REV29_rubber": "REV29_rubber",
+    "reference_apartment_REV29_smoke_glass": "REV29_smoke_glass",
+    "reference_apartment_screen": "screen",
+    "reference_apartment_steel": "steel",
+    "reference_apartment_stone": "stone",
+    "reference_apartment_striped_rug": "striped_rug",
+    "reference_apartment_TASK_black": "TASK_black",
+    "reference_apartment_TASK_blue": "TASK_blue",
+    "reference_apartment_TASK_cream": "TASK_cream",
+    "reference_apartment_TASK_green": "TASK_green",
+    "reference_apartment_TASK_kraft": "TASK_kraft",
+    "reference_apartment_TASK_toy": "TASK_toy",
+    "reference_apartment_TASK_white": "TASK_white",
+    "reference_apartment_wavy_rug": "wavy_rug",
+    "reference_apartment_white": "white"
+  },
+  "materials": {
+    "FruitRefined_banana": {
+      "albedo": "textures_baked/reference_apartment/63ae3df786f2_albedo.png",
+      "normal": "textures_baked/reference_apartment/63ae3df786f2_normal.png",
+      "texture": "textures_baked/reference_apartment/63ae3df786f2_mujoco.png",
+      "resolution": 1024,
+      "roughness": 0.5199999809265137,
+      "roughness_map": true,
+      "metallic": 0.0
+    },
+    "FruitRefined_orange": {
+      "albedo": "textures_baked/reference_apartment/701ba87eed2d_albedo.png",
+      "normal": "textures_baked/reference_apartment/701ba87eed2d_normal.png",
+      "texture": "textures_baked/reference_apartment/701ba87eed2d_mujoco.png",
+      "resolution": 1024,
+      "roughness": 0.5199999809265137,
+      "roughness_map": true,
+      "metallic": 0.0
+    },
+    "FruitScan_apple": {
+      "albedo": "textures_baked/reference_apartment/938f351d9373_albedo.png",
+      "normal": "textures_baked/reference_apartment/938f351d9373_normal.png",
+      "texture": "textures_baked/reference_apartment/938f351d9373_mujoco.png",
+      "resolution": 1024,
+      "roughness": 0.5199999809265137,
+      "roughness_map": true,
+      "metallic": 0.0
+    },
+    "FruitScan_lemon": {
+      "albedo": "textures_baked/reference_apartment/c66a378caaae_albedo.png",
+      "normal": "textures_baked/reference_apartment/c66a378caaae_normal.png",
+      "texture": "textures_baked/reference_apartment/c66a378caaae_mujoco.png",
+      "resolution": 1024,
+      "roughness": 0.5199999809265137,
+      "roughness_map": true,
+      "metallic": 0.0
+    },
+    "FruitScan_pear": {
+      "albedo": "textures_baked/reference_apartment/dfa2cf91f835_albedo.png",
+      "normal": "textures_baked/reference_apartment/dfa2cf91f835_normal.png",
+      "texture": "textures_baked/reference_apartment/dfa2cf91f835_mujoco.png",
+      "resolution": 1024,
+      "roughness": 0.5199999809265137,
+      "roughness_map": true,
+      "metallic": 0.0
+    },
+    "FruitStem_brown": {
+      "albedo": "textures_baked/reference_apartment/5edc9b637a2f_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/5edc9b637a2f_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.5,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "H06_recessed_base": {
+      "albedo": "textures_baked/reference_apartment/dfd6e582dc50_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/dfd6e582dc50_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.5,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "H06_warm_grey_fabric": {
+      "albedo": "textures_baked/reference_apartment/4bce419ea67f_albedo.png",
+      "normal": "textures_baked/reference_apartment/4bce419ea67f_normal.png",
+      "texture": "textures_baked/reference_apartment/4bce419ea67f_mujoco.png",
+      "resolution": 1024,
+      "roughness": 0.949999988079071,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "Puppy_caramel_velour": {
+      "albedo": "textures_baked/reference_apartment/36c65c95735b_albedo.png",
+      "normal": "textures_baked/reference_apartment/36c65c95735b_normal.png",
+      "texture": "textures_baked/reference_apartment/36c65c95735b_mujoco.png",
+      "resolution": 1024,
+      "roughness": 0.8299999833106995,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "Puppy_cream_velour": {
+      "albedo": "textures_baked/reference_apartment/c385b1dc15ce_albedo.png",
+      "normal": "textures_baked/reference_apartment/c385b1dc15ce_normal.png",
+      "texture": "textures_baked/reference_apartment/c385b1dc15ce_mujoco.png",
+      "resolution": 1024,
+      "roughness": 0.8299999833106995,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "Puppy_glass_eyes": {
+      "skipped": "transparent material retained in MuJoCo"
+    },
+    "Puppy_ivory_velour": {
+      "albedo": "textures_baked/reference_apartment/cecafec71eea_albedo.png",
+      "normal": "textures_baked/reference_apartment/cecafec71eea_normal.png",
+      "texture": "textures_baked/reference_apartment/cecafec71eea_mujoco.png",
+      "resolution": 1024,
+      "roughness": 0.8299999833106995,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "Puppy_soft_nose": {
+      "albedo": "textures_baked/reference_apartment/26705096e1de_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/26705096e1de_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.3400000035762787,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "Puppy_stitched_dark": {
+      "albedo": "textures_baked/reference_apartment/b481a67d9571_albedo.png",
+      "normal": "textures_baked/reference_apartment/b481a67d9571_normal.png",
+      "texture": "textures_baked/reference_apartment/b481a67d9571_mujoco.png",
+      "resolution": 1024,
+      "roughness": 0.8299999833106995,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "REV29_brushed_steel": {
+      "albedo": "textures_baked/reference_apartment/ebbf321f3a24_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/ebbf321f3a24_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.2800000011920929,
+      "roughness_map": false,
+      "metallic": 0.8500000238418579
+    },
+    "REV29_cola_PET": {
+      "albedo": "textures_baked/reference_apartment/b88dec590b79_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/b88dec590b79_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.23999999463558197,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "REV29_cola_red": {
+      "albedo": "textures_baked/reference_apartment/5db1d05ef7c2_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/5db1d05ef7c2_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.3799999952316284,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "REV29_graphite": {
+      "albedo": "textures_baked/reference_apartment/ddfcb6b4bf2a_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/ddfcb6b4bf2a_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.6499999761581421,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "REV29_label_cream": {
+      "albedo": "textures_baked/reference_apartment/f1bc42e0e0c2_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/f1bc42e0e0c2_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.699999988079071,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "REV29_rubber": {
+      "albedo": "textures_baked/reference_apartment/2da41ab44e7f_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/2da41ab44e7f_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.8600000143051147,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "REV29_smoke_glass": {
+      "skipped": "transparent material retained in MuJoCo"
+    },
+    "TASK_black": {
+      "albedo": "textures_baked/reference_apartment/0c8c3fae8659_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/0c8c3fae8659_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.6000000238418579,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "TASK_blue": {
+      "albedo": "textures_baked/reference_apartment/02be9d1351e5_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/02be9d1351e5_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.699999988079071,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "TASK_cream": {
+      "albedo": "textures_baked/reference_apartment/6e47308b6e93_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/6e47308b6e93_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.800000011920929,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "TASK_green": {
+      "albedo": "textures_baked/reference_apartment/c3b0e205dd02_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/c3b0e205dd02_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.5,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "TASK_kraft": {
+      "albedo": "textures_baked/reference_apartment/2d3b0eb3506d_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/2d3b0eb3506d_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.8500000238418579,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "TASK_toy": {
+      "albedo": "textures_baked/reference_apartment/8b9c2aa0fbe8_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/8b9c2aa0fbe8_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.949999988079071,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "TASK_white": {
+      "albedo": "textures_baked/reference_apartment/08f4982bca77_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/08f4982bca77_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.4000000059604645,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "black": {
+      "albedo": "textures_baked/reference_apartment/c006c7e3ab14_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/c006c7e3ab14_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.6499999761581421,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "blue_fabric": {
+      "albedo": "textures_baked/reference_apartment/01c91d402dcb_albedo.png",
+      "normal": "textures_baked/reference_apartment/01c91d402dcb_normal.png",
+      "texture": "textures_baked/reference_apartment/01c91d402dcb_mujoco.png",
+      "resolution": 1024,
+      "roughness": 0.9200000166893005,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "concrete": {
+      "albedo": "textures_baked/reference_apartment/ff298e4c4f97_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/ff298e4c4f97_mujoco.png",
+      "resolution": 1024,
+      "roughness": 0.6499999761581421,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "floor_tile": {
+      "albedo": "textures_baked/reference_apartment/2c2098446980_albedo.png",
+      "normal": "textures_baked/reference_apartment/2c2098446980_normal.png",
+      "texture": "textures_baked/reference_apartment/2c2098446980_mujoco.png",
+      "resolution": 1024,
+      "roughness": 0.6499999761581421,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "floor_wood": {
+      "albedo": "textures_baked/reference_apartment/f88517583028_albedo.png",
+      "normal": "textures_baked/reference_apartment/f88517583028_normal.png",
+      "texture": "textures_baked/reference_apartment/f88517583028_mujoco.png",
+      "resolution": 1024,
+      "roughness": 0.6499999761581421,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "glass": {
+      "skipped": "transparent material retained in MuJoCo"
+    },
+    "gray_fabric": {
+      "albedo": "textures_baked/reference_apartment/bb504df04817_albedo.png",
+      "normal": "textures_baked/reference_apartment/bb504df04817_normal.png",
+      "texture": "textures_baked/reference_apartment/bb504df04817_mujoco.png",
+      "resolution": 1024,
+      "roughness": 0.9200000166893005,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "linen": {
+      "albedo": "textures_baked/reference_apartment/07ad2ef1607d_albedo.png",
+      "normal": "textures_baked/reference_apartment/07ad2ef1607d_normal.png",
+      "texture": "textures_baked/reference_apartment/07ad2ef1607d_mujoco.png",
+      "resolution": 1024,
+      "roughness": 0.9200000166893005,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "oak": {
+      "albedo": "textures_baked/reference_apartment/df8776454047_albedo.png",
+      "normal": "textures_baked/reference_apartment/df8776454047_normal.png",
+      "texture": "textures_baked/reference_apartment/df8776454047_mujoco.png",
+      "resolution": 1024,
+      "roughness": 0.47999998927116394,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "plaster": {
+      "albedo": "textures_baked/reference_apartment/5cf4e1f8113d_albedo.png",
+      "normal": "textures_baked/reference_apartment/5cf4e1f8113d_normal.png",
+      "texture": "textures_baked/reference_apartment/5cf4e1f8113d_mujoco.png",
+      "resolution": 1024,
+      "roughness": 0.6499999761581421,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "r_blue": {
+      "albedo": "textures_baked/reference_apartment/094ba31d441e_albedo.png",
+      "normal": "textures_baked/reference_apartment/094ba31d441e_normal.png",
+      "texture": "textures_baked/reference_apartment/094ba31d441e_mujoco.png",
+      "resolution": 1024,
+      "roughness": 0.9200000166893005,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "r_brass": {
+      "albedo": "textures_baked/reference_apartment/35aa2e75782f_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/35aa2e75782f_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.30000001192092896,
+      "roughness_map": false,
+      "metallic": 0.800000011920929
+    },
+    "r_dark": {
+      "albedo": "textures_baked/reference_apartment/39be15b2b450_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/39be15b2b450_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.6499999761581421,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "r_linen": {
+      "albedo": "textures_baked/reference_apartment/bafc70625bfe_albedo.png",
+      "normal": "textures_baked/reference_apartment/bafc70625bfe_normal.png",
+      "texture": "textures_baked/reference_apartment/bafc70625bfe_mujoco.png",
+      "resolution": 1024,
+      "roughness": 0.9200000166893005,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "r_metal": {
+      "albedo": "textures_baked/reference_apartment/69e2a20e6791_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/69e2a20e6791_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.30000001192092896,
+      "roughness_map": false,
+      "metallic": 0.800000011920929
+    },
+    "r_oak": {
+      "albedo": "textures_baked/reference_apartment/0451f7d3ce20_albedo.png",
+      "normal": "textures_baked/reference_apartment/0451f7d3ce20_normal.png",
+      "texture": "textures_baked/reference_apartment/0451f7d3ce20_mujoco.png",
+      "resolution": 1024,
+      "roughness": 0.47999998927116394,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "r_taupe": {
+      "albedo": "textures_baked/reference_apartment/79faa415eb62_albedo.png",
+      "normal": "textures_baked/reference_apartment/79faa415eb62_normal.png",
+      "texture": "textures_baked/reference_apartment/79faa415eb62_mujoco.png",
+      "resolution": 1024,
+      "roughness": 0.9200000166893005,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "r_white": {
+      "albedo": "textures_baked/reference_apartment/12613bbd055c_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/12613bbd055c_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.6499999761581421,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "reference_apartment_details_aluminum": {
+      "albedo": "textures_baked/reference_apartment/7d210f3c5312_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/7d210f3c5312_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.25,
+      "roughness_map": false,
+      "metallic": 0.8500000238418579
+    },
+    "reference_apartment_details_dark": {
+      "albedo": "textures_baked/reference_apartment/a79065e4ed77_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/a79065e4ed77_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.6499999761581421,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "reference_apartment_details_glass": {
+      "skipped": "transparent material retained in MuJoCo"
+    },
+    "reference_apartment_details_lamp": {
+      "albedo": "textures_baked/reference_apartment/c2a5ca3329ef_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/c2a5ca3329ef_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.6499999761581421,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "reference_apartment_details_oak": {
+      "albedo": "textures_baked/reference_apartment/385d15f360dd_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/385d15f360dd_mujoco.png",
+      "resolution": 1024,
+      "roughness": 0.6499999761581421,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "reference_apartment_details_paper": {
+      "albedo": "textures_baked/reference_apartment/c80738886c4a_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/c80738886c4a_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.6499999761581421,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "reference_apartment_details_rubber": {
+      "albedo": "textures_baked/reference_apartment/d425b1482ff3_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/d425b1482ff3_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.8500000238418579,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "reference_apartment_details_screen": {
+      "albedo": "textures_baked/reference_apartment/a5fdf5c8beeb_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/a5fdf5c8beeb_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.2199999988079071,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "reference_apartment_details_steel": {
+      "albedo": "textures_baked/reference_apartment/7c60950dc2bf_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/7c60950dc2bf_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.25,
+      "roughness_map": false,
+      "metallic": 0.8500000238418579
+    },
+    "reference_apartment_details_white": {
+      "albedo": "textures_baked/reference_apartment/dbbaa083dcb5_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/dbbaa083dcb5_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.6499999761581421,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "screen": {
+      "albedo": "textures_baked/reference_apartment/4cd6c2914887_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/4cd6c2914887_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.2199999988079071,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "steel": {
+      "albedo": "textures_baked/reference_apartment/b86262f9bc89_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/b86262f9bc89_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.30000001192092896,
+      "roughness_map": false,
+      "metallic": 0.800000011920929
+    },
+    "stone": {
+      "albedo": "textures_baked/reference_apartment/dc3d50da8dac_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/dc3d50da8dac_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.6499999761581421,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "striped_rug": {
+      "albedo": "textures_baked/reference_apartment/1d97d0847780_albedo.png",
+      "normal": "textures_baked/reference_apartment/1d97d0847780_normal.png",
+      "texture": "textures_baked/reference_apartment/1d97d0847780_mujoco.png",
+      "resolution": 1024,
+      "roughness": 0.9200000166893005,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "wavy_rug": {
+      "albedo": "textures_baked/reference_apartment/8811b2d9e1ca_albedo.png",
+      "normal": "textures_baked/reference_apartment/8811b2d9e1ca_normal.png",
+      "texture": "textures_baked/reference_apartment/8811b2d9e1ca_mujoco.png",
+      "resolution": 1024,
+      "roughness": 0.9200000166893005,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "white": {
+      "albedo": "textures_baked/reference_apartment/018fa96a4471_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/reference_apartment/018fa96a4471_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.6499999761581421,
+      "roughness_map": false,
+      "metallic": 0.0
+    }
+  },
+  "errors": []
+}

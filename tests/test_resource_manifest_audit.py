@@ -85,6 +85,8 @@ class AuditTests(unittest.TestCase):
         self.assertEqual(classify('bundle/Right80_Portable/open_preview_in_isaac.py')[0],'GitHub')
         self.assertEqual(classify('bundle/python/g1_wuji/tactile_assets/full_hand_tactile_v5.json')[0],'HF')
         self.assertEqual(classify('runtime/pretrained/tokenizer.json')[0],'HF')
+        self.assertEqual(classify('bundle/runtime_assets/humanoidbench/source/blender_master/robots/g1_dex3_import.json')[0],'HF')
+        self.assertEqual(classify('runtime/tools/configs/g1_o06_chair_collision_v2.json')[0],'HF')
         self.assertEqual(classify('bundle/runtime/wheels/library.whl')[0],'EXTERNAL_DEPENDENCY')
 
 

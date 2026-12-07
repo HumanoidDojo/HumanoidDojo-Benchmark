@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "enabled": true,
+  "master_seed": 987882161443505794,
+  "episode_index": 1,
+  "episode_seed": 6088284593327200504,
+  "case_id": "reference_apartment-H01-000001-6088284593327200504",
+  "scene": "reference_apartment",
+  "task": "H01",
+  "config_sha256": "e05c640d805af16c26b11828ddb5b6764c98f3dd5a7308c1e4b53c0a205a7aaa",
+  "config_revision": "2026-11-22-retail-renumber",
+  "sampling_limits": {
+    "robot": {
+      "radius_m": 0.3,
+      "yaw_deg": 20.0
+    },
+    "profiles": {
+      "ordinary": {
+        "xy_m": 0.06,
+        "yaw_deg": 20.0
+      },
+      "basket_fixed_pose": {
+        "xy_m": 0.0,
+        "yaw_deg": 0.0
+      },
+      "soft": {
+        "xy_m": 0.04,
+        "yaw_deg": 10.0
+      },
+      "fallen": {
+        "xy_m": 0.04,
+        "yaw_deg": 20.0
+      },
+      "soap_front_rim": {
+        "xy_m": 0.025,
+        "xy_axis_limits_m": [
+          0.002,
+          0.025
+        ],
+        "yaw_deg": 2.0
+      },
+      "cart": {
+        "xy_m": 0.1,
+        "yaw_deg": 0.0
+      },
+      "chair": {
+        "xy_m": 0.1,
+        "yaw_deg": 10.0
+      }
+    }
+  },
+  "source_sha256": "9f1bbda6c1d44688afdcc95ba42f1e8110cb24b1bb94c9f184e1d791c0f945a2",
+  "profile": "bimanual_box",
+  "rule": {
+    "scene": "reference_apartment",
+    "classification": "bimanual_box",
+    "groups": [
+      {
+        "anchor": "H_carton",
+        "profile": "ordinary"
+      }
+    ]
+  },
+  "rejections": [
+    {
+      "attempt": 1,
+      "reason": "new_or_deeper_collision",
+      "pair": [
+        [
+          "geom",
+          308
+        ],
+        [
+          "geom",
+          1270
+        ]
+      ],
+      "distance_m": -0.006191847588967179,
+      "baseline_distance_m": null,
+      "allowed_distance_m": -0.001
+    }
+  ],
+  "attempt_count": 2,
+  "source_xml_sha256": "4b7ad8a89308c03ab3e826c3605407b5d1d2776aceeedd8eca5995db8df7ccdf",
+  "model_dimensions": {
+    "nq": 99,
+    "nv": 91,
+    "nbody": 223,
+    "nflex": 0
+  },
+  "nominal": {
+    "qpos_sha256": "a3c8fdae6048a8d64eca1f8c281df9c8d94d6d9620d58b43a0951099508ed87d",
+    "qvel_sha256": "e6ff459ebc86a128b3e37b46d41efd52eedbe5c955acf3d20dfbf99a33fb2557",
+    "poses": {
+      "H_carton": {
+        "position": [
+          6.1199999,
+          4.3499999,
+          0.75998294
+        ],
+        "quaternion": [
+          1.0,
+          1.7366894e-17,
+          -1.4907588e-20,
+          2.7560204e-34
+        ]
+      },
+      "g1_pelvis": {
+        "position": [
+          6.85,
+          4.35,
+          0.7599974887960349
+        ],
+        "quaternion": [
+          6.849314077589724e-08,
+          0.0,
+          0.0,
+          -0.9999999999999977
+        ]
+      }
+    }
+  },
+  "groups": [
+    {
+      "anchor": "H_carton",
+      "profile": "ordinary",
+      "members": [
+        "H_carton"
+      ],
+      "flexes": [],
+      "support_geoms": [
+        "dining_table_top_collision"
+      ]
+    }
+  ],
+  "status": "accepted",
+  "resolved": {
+    "qpos_sha256": "e9f3df5085785c020e9896c30b4d4585d8f34e56965b9af6065cd0f7fde76189",
+    "qvel_sha256": "e6ff459ebc86a128b3e37b46d41efd52eedbe5c955acf3d20dfbf99a33fb2557",
+    "poses": {
+      "H_carton": {
+        "position": [
+          6.108054020015533,
+          4.3598947645219575,
+          0.75998294
+        ],
+        "quaternion": [
+          0.9979602012542705,
+          1.733051734369717e-17,
+          -1.1235648816279553e-18,
+          -0.06383914717895207
+        ]
+      },
+      "g1_pelvis": {
+        "position": [
+          6.9626241730379395,
+          4.257695482037025,
+          0.7599974887960349
+        ],
+        "quaternion": [
+          -0.1534470109479975,
+          0.0,
+          0.0,
+          -0.9881568776419689
+        ]
+      }
+    }
+  },
+  "validation": {
+    "reason": "accepted",
+    "checked_affected_bodies": 45,
+    "support_groups": 2,
+    "contact_policy": "pairwise_baseline_with_bounded_extra_penetration"
+  },
+  "robot_delta": {
+    "dx_m": 0.11262417303793981,
+    "dy_m": -0.09230451796297431,
+    "yaw_rad": -0.3081114552933052
+  },
+  "group_deltas": [
+    {
+      "dx_m": -0.011945879984466931,
+      "dy_m": 0.00989486452195712,
+      "yaw_rad": -0.12776517792693196,
+      "pivot": [
+        6.1199999,
+        4.3499999,
+        0.75998294
+      ]
+    }
+  ]
+}

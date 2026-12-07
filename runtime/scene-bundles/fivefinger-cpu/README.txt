@@ -1,0 +1,1 @@
+Weight-free scene delivery. Verify and assemble with tools/prepare_scene_bundle.py from the matching HumanoidDojo candidate. Runtime dependencies are external; original bundle README describes the assembled private runtime. Do not publish the assembled runtime. Licenses remain subject to review.

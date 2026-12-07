@@ -1,8 +1,9 @@
 # HF resource inventory and code boundary
 
 The inventory was rebuilt from verified archive bytes, rather than copied from
-historical delivery manifests. This change reconciles metadata and records a
-file-level destination plan; it does not migrate scene assets or algorithms.
+historical delivery manifests. The initial audit reconciled metadata and recorded a file-level destination plan.
+The subsequent migration is documented in [Scene Asset Installation](SCENE-ASSET-INSTALLATION.md);
+current mappings are in `resources/scene-bundles/`.
 
 ## Verified scope
 
@@ -27,13 +28,11 @@ extensionless repository files. No standalone scripts or nested archives were
 found in that tree. Dataset contents were not downloaded or independently hashed;
 LFS hashes and Git blob IDs in the plan are remote metadata, not local validation.
 
-The nested `bundle/resources/full40.tar.zst` was itself hashed as a parent
-archive member. Its SHA256 matches the existing `main40-physics` identity and
-1,680-entry scene inventory (40 MJB models, 800 NPZ states, 840 JSON records).
-These entries are classified as HF assets using that version-bound inventory.
-A second download for fresh nested decompression failed with HF timeouts and TLS
-errors; these nested members are explicitly marked `members_verified: false`.
-This limitation does not affect the completed outer-archive file/hash audit.
+The nested `bundle/resources/full40.tar.zst` has now also been decompressed and
+all 1,680 member hashes verified (40 MJB models, 800 NPZ states, 840 JSON records).
+Its archive paths begin with `full40/`; the canonical physics inventory is relative
+to that root. After normalizing this prefix, all entries match. The earlier
+network-related verification limitation was resolved during migration.
 
 ## Corrections
 
@@ -85,17 +84,20 @@ recorded policy-reference data, layouts and scene resources remain on HF.
 
 | Archive | HF | GitHub | Metadata/licenses in both |
 | --- | ---: | ---: | ---: |
-| Full40 render/control | 5,365 | 1,138 | 24 |
-| Five-finger render/control | 293 | 47 | 31 |
+| Full40 render/control | 5,413 | 1,095 | 19 |
+| Five-finger render/control | 294 | 46 | 31 |
 | Five-finger CPU | 836 | 19 | 13 |
-| H01 reproduction | 409 | 205 | 3 |
+| H01 reproduction | 418 | 197 | 2 |
 
 These counts include archive-level wrapper files. Nested members are listed
 separately and must not be added to outer-archive counts as unique physical files.
-The 1,409 GitHub entries include configuration and documentation, not only source.
-All 11,467 dataset repository files remain on HF. Classification does not move or
-delete anything; migrations must update resource loading paths and deduplicate
-shared code while preserving licenses and the verified asset identities.
+The GitHub entries include configuration and documentation, not only source.
+Content review during migration reclassified 58 JSON files containing geometry,
+collision shapes and asset metadata as HF scene data; see
+`resources/scene-classification-refinements.json`.
+All 11,467 dataset repository files remain on HF. The migration uses these decisions to move code to GitHub, deduplicate identical
+Git sources, and assemble the original runtime paths while preserving licenses
+and asset identities.
 
 See `resources/file-destinations.json` for each file's path, identity, destination
 and reason, and `resources/manifest-reconciliation.json` for additions, removals,
@@ -109,5 +111,5 @@ tree at a fixed revision. `reconcile_hf_manifests.py` consumes those audit recor
 and the checked HF sidecars to regenerate inventories and the destination plan.
 The audit scripts require `requests` and `huggingface_hub` for network access;
 archive inspection and canonical inventory validation use the standard library.
-`audit_nested_archive.py` can retry the outstanding nested-member check using the
+`audit_nested_archive.py` can repeat the nested-member check using the
 verified parent audit; it additionally requires the `zstd` executable.
