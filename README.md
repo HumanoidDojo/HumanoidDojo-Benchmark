@@ -6,6 +6,7 @@
 
 <h3 align="center">
   <a href="https://humanoiddojo.github.io/">Webpage</a> |
+  <a href="https://humanoiddojo.github.io/docs/">Document</a> |
   <a href="https://huggingface.co/datasets/HumanoidLab/HumanoidDojo">Dataset</a> |
   <a href="https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes">Scenes</a> |
   <a href="#-citation">Paper (arXiv:2612.xxxxx)</a> |
