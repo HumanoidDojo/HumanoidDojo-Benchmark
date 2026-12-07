@@ -17034,8 +17034,8 @@
     },
     {
       "path": "resources/catalog.json",
-      "bytes": 13127,
-      "sha256": "ecc35a3621d066f360dfdeb7a2cc6ee1ba688b74f7e7ef2f03dfc8a557b2ea2e"
+      "bytes": 12968,
+      "sha256": "f81209b72f504ff25029afa05e10080b3118072e17a3677d9d8465459098dcb0"
     },
     {
       "path": "resources/command-status.json",
@@ -17119,8 +17119,8 @@
     },
     {
       "path": "resources/scene-downloads.json",
-      "bytes": 2175,
-      "sha256": "77359417c6e881e53196923c1c52dfd68e61749f77ce8c6e95cff04bfcd534d7"
+      "bytes": 1858,
+      "sha256": "24aae8cb101bd0c6112b8d845e1728a5771ef12e98161a668aa4d743a81f87f9"
     },
     {
       "path": "resources/weight-exclusions.json",
