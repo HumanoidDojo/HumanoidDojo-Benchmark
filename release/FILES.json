@@ -34,13 +34,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 10944,
-      "sha256": "f01d91490ca2aed52c22b170952f156d602f8d2f18cb2cd4bfff578be3de1fe9"
+      "bytes": 11111,
+      "sha256": "108b588804af3c55782b26912b99aa2cf26cce5d4d1f3cebc62cc94d91a029fe"
     },
     {
       "path": "THIRD_PARTY.md",
-      "bytes": 6490,
-      "sha256": "cd60bf106dba0d57cbe418e15ca4f5b26f08094983e74197a9a221d803465255"
+      "bytes": 6458,
+      "sha256": "07306e63a085309b0083704b6b3326fd03dd7c60eafc12a982667eb904bbcfd0"
     },
     {
       "path": "benchmark/README.md",
@@ -17034,8 +17034,8 @@
     },
     {
       "path": "resources/catalog.json",
-      "bytes": 12968,
-      "sha256": "f81209b72f504ff25029afa05e10080b3118072e17a3677d9d8465459098dcb0"
+      "bytes": 12751,
+      "sha256": "5466a23504e12c921849a7cd798462dee1d17e77994277034a008aa4dc3cc086"
     },
     {
       "path": "resources/command-status.json",

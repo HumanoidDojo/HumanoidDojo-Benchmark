@@ -33,7 +33,7 @@ Psi0 与 CLIP 权重的精确来源、版本、下载方法及全文件校验已
 
 `portable/native/sources/` 保存 FastWAM、GR00T、小米的逐文件固定快照；第三方许可证保留在各源码目录，不能用主包 MIT 许可替代。对应依赖环境、基础权重、Cosmos/Wan/Qwen 及二进制均由使用者自行按原条款取得，本包不附带。
 
-场景包已上传到所有者指定的私有资源仓库，上传不代表再分发依据齐全。IPD 现有说明及 Wilkhahn 办公椅、ShareTextures 石灰石纹理的未发送询问草稿见 `docs/asset-license-review/`。办公椅和纹理问题尚未取得新的书面授权；不能把整个资产包统一授权为 MIT。
+场景包托管于 `HumanoidLab/HumanoidDojo-Scenes`（`scenes/v1.0/`），采用组件级混合许可（原创场景、配置与脚本为 Apache-2.0，第三方资产保留各自原许可），不能把整个资产包统一授权为 MIT；相关资产核查说明见 `docs/asset-license-review/`。
 
 ## 办公椅与地面最新核查状态
 

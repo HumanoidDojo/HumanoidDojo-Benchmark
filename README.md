@@ -37,11 +37,12 @@
 
 ## 📊 Benchmark Suites
 
-| Suite | Tasks | Stages | Robot & Sensors | Description |
-| :--- | :---: | :---: | :--- | :--- |
-| **HumanoidDojo-Main** | 40 | 129 | Unitree G1 + Dex3-1 (`3×11` TacMaps) | 4 core environments: Apartment (Home), Office, Retail, and Factory (Industry) |
-| **HumanoidDojo-Dex** | 12 | 23 | Unitree G1 + Dex3-1 / Wuji Hand (`24×32` TacMaps) | Dexterous-hand & tactile manipulation protocols (`Store_Right80`) |
-| **HumanoidDojo-Real** | 4 | 12 | Physical Unitree G1 + ZED Mini + SONIC WBC | Real-world evaluation across RW1–RW4 (200 real demonstrations) |
+| Suite | Tasks | Verifiable Stages | Demos | Robot & Sensors | Description |
+| :--- | :---: | :---: | :---: | :--- | :--- |
+| **HumanoidDojo-Main** | 40 | 129 | 2,000 | Unitree G1 + Dex3-1 | 4 core environments: Apartment (Home), Office, Retail, and Factory (Industry) |
+| **HumanoidDojo-Dex** | 4 | 12 | 200 | Unitree G1 + 20-DoF Wuji Hand v1 | Dexterous five-finger manipulation in `Store_Right80` |
+| **HumanoidDojo-Tac** | 8 | 23 | 400 | Unitree G1 + Dex3-1 (`3×11`) & Wuji (`24×32` TacMaps) | Contact-depth tactile manipulation suite |
+| **HumanoidDojo-Real** | 4 | Binary SR | 200 | Physical Unitree G1 + ZED Mini + SONIC WBC | Real-world evaluation across RW1–RW4 |
 
 ## 🚀 Quick Start
 
@@ -128,7 +129,8 @@ If you find **HumanoidDojo** useful in your research, please consider citing our
   title   = {HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks},
   author  = {Guo, Erxin and Kang, Jiaxu and Huang, Yucheng and Pei, Jiangbo and Wen, Feifan and Chen, Senrong and Sun, Maosheng and Wei, Yujie and Guan, Zerong and Li, Kaiyang and Song, Xuhua and Zheng, Wenxun and Zhou, Shangchen and Cao, Guiping and Guan, Weili and Zhang, Ruiheng and Su, Xiu and Long, Xiaoxiao and Zhang, Qiang and Zhao, Sicheng and Xia, Xiaobo and Yang, Jufeng and Zhao, Bo and Liu, Tongliang and Lin, Liang and Lu, Cewu and Gong, Yihong and Wang, Tianmiao and Yang, Shuo},
   journal = {arXiv preprint arXiv:2612.xxxxx},
-  year    = {2026}
+  year    = {2026},
+  url     = {https://humanoiddojo.github.io/}
 }
 ```
 
