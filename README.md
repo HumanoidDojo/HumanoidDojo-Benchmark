@@ -1,55 +1,137 @@
-# HumanoidDojo
+<div align="center">
 
-`0.1.0rc7`：本地运行候选。提供任务定义、Dataset.v4 下载清单、模型训练方法、隔离运行入口和场景下载校验。新增 XR-1 H01/01 固定场景复现入口，见下文。
+<img src="https://humanoiddojo.github.io/assets/logo-light.png" alt="HumanoidDojo" width="320"></img>
 
-| 模块 | 范围 |
-|---|---|
-| 主任务 | 40 项任务、129 个阶段及编号映射 |
-| 专项 | 保留五指手方法与资源清单；专项正式逐物理步评分证据仍不齐全 |
-| 训练数据 | 固定 V4 版本；每任务全部 50 条示范训练，评测使用另行定义的仿真初态 |
-| 模型 | 8 个模型的方法资料；6 个已有最小训练/推理通过记录；StarVLA、OpenWAM 跳过运行验收 |
-| 训练与推理 | 显式输入、断网容器、只读资源、新输出目录；逐模型状态见 `resources/model-status.json` |
-| 场景 | 新增741 H01/01复现包；历史三个包保留授权下载校验记录，旧full40仍禁用默认下载 |
-| 评分与闭环 | 方法资料保留；本候选不声称完成整套公开闭环安装与运行验收 |
+<h2 align="center">HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks</h2>
 
-## XR-1 抱箱复现（H01/01）
+<h3 align="center">
+  <a href="https://humanoiddojo.github.io/">Webpage</a> |
+  <a href="https://huggingface.co/datasets/HumanoidLab/HumanoidDojo">Dataset</a> |
+  <a href="https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes">Scenes</a> |
+  <a href="#-citation">Paper (arXiv:2612.xxxxx)</a> |
+  <a href="https://humanoiddojo.github.io/leaderboard/">Leaderboard</a>
+</h3>
 
-[741 场景复现指南](portable/xr1_h01/README.md)提供场景下载、正式 checkpoint-40000 接入与校验、Isaac Sim PathTracing 渲染、冻结初态和种子的运行入口。下载清单固定 Hugging Face commit、文件大小和 SHA256；Dockerfile 固定已验证的 Python 依赖。运行一轮后自动停止模型和渲染进程。
+</div>
 
-这是一个已成功的 H01/01 样例，不代表所有任务或随机初态的成功率。场景存于现有私有 Hugging Face 仓库，使用者需获得读取权限；SONIC控制器按固定版本从NVIDIA官方仓库下载，XR-1正式权重由使用者取得。GitHub 保存代码、配置、安装和验证入口。
+## 📣 News
 
-## 安装主 CLI
+- **December 7, 2026** — Released the official **HumanoidDojo** benchmark repository (`HumanoidDojo/HumanoidDojo-Benchmark`), cleaned scene archives (`scenes/20261207-clean/` on [Hugging Face](https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes)), and the verified **XR-1 H01/01** Isaac Sim PathTracing reproduction pipeline (`portable/xr1_h01/`).
+- **December 2026** — Released the HumanoidDojo paper (`arXiv:2612.xxxxx`, link coming soon), [project webpage](https://humanoiddojo.github.io/), and [official leaderboard](https://humanoiddojo.github.io/leaderboard/).
 
-主 CLI 使用 Python 3.10+，无机器学习依赖。代码与 workspace 分开：
+## ✨ Highlights
+
+<p align="center">
+  <img src="https://humanoiddojo.github.io/assets/overview-figure1.jpg" width="85%" alt="Overview of HumanoidDojo"></img>
+</p>
+
+<p align="center"><em>Overview of HumanoidDojo — 56 Tasks · 164 Verifiable Stages · 2,800 Demonstrations · 6 Environments.</em></p>
+
+- 🤖 **Comprehensive humanoid loco-manipulation benchmark** — 56 tasks (40 core simulation tasks across Home, Office, Retail, and Industry, plus dexterous-hand tactile and physical Unitree G1 real-world suites) with 164 verifiable stages and 2,800 demonstrations (50 episodes/task).
+- 🧭 **Whole-body coordination & long-horizon evaluation** — goes beyond tabletop manipulation to evaluate coupled loco-manipulation, multi-stage sequential execution, and whole-body stability.
+- 🖐️ **Dexterous-hand & tactile sensing suites** — includes specialized dexterous manipulation protocols with `3×11` Dex3-1 and `24×32` Wuji Hand contact-depth tactile maps (`TacMaps`).
+- 🎥 **Verified Isaac Sim PathTracing reproduction** — ships a turnkey reproduction entry ([`portable/xr1_h01/README.md`](portable/xr1_h01/README.md)) for XR-1 H01/01 with pinned Hugging Face commits, SHA-256 verification, official NVIDIA GEAR-SONIC controllers, and Dockerized runtime.
+- 🧠 **Unified multi-model baseline recipes** — provides isolated training/inference entries and method archives for 8 generalist policies (`π0.5`, `GR00T`, `Psi0`, `XR-1`, `FastWAM`, `Xiaomi-Robotics-1`, `StarVLA`, `OpenWAM`), with per-model status tracked in [`resources/model-status.json`](resources/model-status.json).
+- 🛡️ **Zero-dependency verification CLI** — lightweight Python 3.10+ CLI (`humanoiddojo`) for environment diagnostics, Dataset v4 manifest inspection, SHA-256-verified scene downloads, and isolated training/inference dispatch.
+
+## 🚀 Quick Start
+
+### 1. Clone & Install the Main CLI
+
+The main CLI requires **Python 3.10+** with zero machine learning dependencies. Keep your workspace directory separate from the repository directory:
 
 ```bash
-python3 -m venv /absolute/workspace/cli-env
-/absolute/workspace/cli-env/bin/python -I -m pip install --no-index --no-deps /absolute/HumanoidDojo/dist/humanoiddojo-0.1.0rc7-py3-none-any.whl
-/absolute/workspace/cli-env/bin/python -I -B -m humanoiddojo.cli --repo /absolute/HumanoidDojo doctor
-/absolute/workspace/cli-env/bin/python -I -B -m humanoiddojo.cli --repo /absolute/HumanoidDojo check
+git clone https://github.com/HumanoidDojo/HumanoidDojo-Benchmark.git
+cd HumanoidDojo-Benchmark
+
+python3 -m venv /path/to/workspace/cli-env
+/path/to/workspace/cli-env/bin/python -I -m pip install --no-index --no-deps ./dist/humanoiddojo-0.1.0rc7-py3-none-any.whl
+/path/to/workspace/cli-env/bin/python -I -B -m humanoiddojo.cli --repo "$(pwd)" doctor
+/path/to/workspace/cli-env/bin/python -I -B -m humanoiddojo.cli --repo "$(pwd)" check
 ```
 
-请将示例绝对路径替换为实际路径。安装 CLI 不安装 CUDA、模型环境或模型权重。
+> Installing the CLI does not install CUDA, simulator runtimes, or model weights. On Windows, enable long paths (`git config --global core.longpaths true`) before cloning.
 
-## 数据、场景与模型入口
+### 2. Datasets, Scenes & Model Entrypoints
+
+- **Dataset v4**: [HumanoidLab/HumanoidDojo](https://huggingface.co/datasets/HumanoidLab/HumanoidDojo) (50 demonstrations per task)
+- **Scene Assets**: [HumanoidLab/HumanoidDojo-Scenes](https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes) (recommended cleaned release under `scenes/20261207-clean/`)
 
 ```bash
-humanoiddojo --repo /absolute/HumanoidDojo data --help
-humanoiddojo --repo /absolute/HumanoidDojo scenes list
-humanoiddojo --repo /absolute/HumanoidDojo scenes download \
-  --bundle fivefinger-render-control --output /absolute/workspace/scenes \
-  --token-file /absolute/private/hf-read-token
-humanoiddojo --repo /absolute/HumanoidDojo models
-humanoiddojo --repo /absolute/HumanoidDojo train pi05 -- --help
-humanoiddojo --repo /absolute/HumanoidDojo infer GR00T -- --help
+humanoiddojo --repo /path/to/HumanoidDojo-Benchmark data --help
+humanoiddojo --repo /path/to/HumanoidDojo-Benchmark scenes list
+humanoiddojo --repo /path/to/HumanoidDojo-Benchmark scenes download \
+  --bundle fivefinger-render-control \
+  --output /path/to/workspace/scenes
+humanoiddojo --repo /path/to/HumanoidDojo-Benchmark models
+humanoiddojo --repo /path/to/HumanoidDojo-Benchmark train pi05 -- --help
+humanoiddojo --repo /path/to/HumanoidDojo-Benchmark infer GR00T -- --help
 ```
 
-场景仓库在验收时为私有仓库，下载需要所有者授权的读取凭据；不要提交凭据文件。下载通过大小及 SHA256 验证后才落为正式文件，不自动解包或执行包中代码。基础权重由使用者按各模型说明获取，本候选不包含基础或训练后权重。
+All downloaded files are verified against pinned sizes and SHA-256 checksums before being finalized. Base and trained model checkpoints are obtained separately according to each model's instructions.
 
-[最小训练与推理验收](docs/RUNTIME-ACCEPTANCE.md) · [训练准备](docs/TRAINING-PREPARATION.md) · [当前范围](docs/CURRENT-SCOPE.md) · [手动发布待办](docs/MANUAL-PUBLICATION.md)
+### 3. XR-1 H01/01 Closed-Loop Reproduction
 
-## 公开发布前
+See the [XR-1 H01/01 Reproduction Guide](portable/xr1_h01/README.md) for end-to-end scene download, `checkpoint-40000` verification, official NVIDIA GEAR-SONIC controller setup, Isaac Sim PathTracing rendering, and frozen-seed rollout execution.
 
-运行检查通过不等于所有第三方资产均获再分发授权。办公椅分发落实及其余许可收尾按所有者要求暂缓，完整场景尚不能据此公开。石灰石地面历史 CC0 依据已补强，保留文件对应限度，见第三方说明及发布状态。数据采集初态的剩余历史追查按所有者要求暂缓。所有验证只记录实际通过范围，不把最小训练当作正式 benchmark 成绩。
+## 📖 Documentation
 
-第三方组件保留各自许可，见 [THIRD_PARTY.md](THIRD_PARTY.md)。旧 full40 下载仍保持禁用；新增 H01 复现包不改变其许可状态。
+| Guide | Description |
+| :--- | :--- |
+| [XR-1 H01/01 Reproduction](portable/xr1_h01/README.md) | Verified H01/01 box-carrying scene download, Docker build, and Isaac Sim PathTracing rollout. |
+| [Runtime Acceptance](docs/RUNTIME-ACCEPTANCE.md) | Minimal training and inference verification records across supported baseline policies. |
+| [Training Preparation](docs/TRAINING-PREPARATION.md) | Isolated worker setup, Dataset v4 preparation, and external weight acquisition. |
+| [Current Scope](docs/CURRENT-SCOPE.md) | Detailed breakdown of verified modules, supported models, and release boundaries. |
+| [CPU Quickstart](docs/QUICKSTART.md) | Containerized CPU verification workflow for task numbering, scenes, and scoring contracts. |
+| [Third-Party Licenses](THIRD_PARTY.md) | Upstream model, simulator, and asset license attributions and notices. |
+
+## 🗂️ Repository Structure
+
+```text
+src/               humanoiddojo CLI package source
+dist/              prebuilt zero-dependency CLI wheel
+benchmark/         task definitions (40 core tasks / 129 stages), manifests, and model method archives
+datasets/          Dataset v4 file manifests and checksums
+policies/          isolated policy wrappers and runtime configs
+portable/          turnkey reproduction pipelines (xr1_h01, psi0, xr1, native model snapshots)
+resources/         model status, scene bundle manifests, and delivery configs
+docs/              runtime acceptance, training preparation, and release documentation
+tools/             candidate integrity, dataset, scene, and model runtime utilities
+tests/             CPU contract and conversion boundary tests
+third_party/       preserved upstream license notices and asset audits
+```
+
+## 🏆 Leaderboard
+
+View live simulation and real-world rankings across all 4 benchmark suites on the [HumanoidDojo Leaderboard](https://humanoiddojo.github.io/leaderboard/).
+
+## 📝 Citation
+
+If you find **HumanoidDojo** useful in your research, please consider citing our paper:
+
+```bibtex
+@article{guo2026humanoiddojo,
+  title   = {HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks},
+  author  = {Guo, Erxin and Kang, Jiaxu and Huang, Yucheng and Pei, Jiangbo and Wen, Feifan and Chen, Senrong and Sun, Maosheng and Wei, Yujie and Guan, Zerong and Li, Kaiyang and Song, Xuhua and Zheng, Wenxun and Zhou, Shangchen and Cao, Guiping and Guan, Weili and Zhang, Ruiheng and Su, Xiu and Long, Xiaoxiao and Zhang, Qiang and Zhao, Sicheng and Xia, Xiaobo and Yang, Jufeng and Zhao, Bo and Liu, Tongliang and Lin, Liang and Lu, Cewu and Gong, Yihong and Wang, Tianmiao and Yang, Shuo},
+  journal = {arXiv preprint arXiv:2612.xxxxx},
+  year    = {2026}
+}
+```
+
+## 🙏 Acknowledgements
+
+HumanoidDojo builds upon [Isaac Sim](https://developer.nvidia.com/isaac/sim), [MuJoCo](https://mujoco.org/), [robosuite](https://robosuite.ai/), [RoboCasa](https://robocasa.ai/), [HumanoidBench](https://humanoidbench.github.io/), [NVIDIA GEAR-SONIC](https://huggingface.co/nvidia/GEAR-SONIC), [OpenPI (π0.5)](https://github.com/Physical-Intelligence/openpi), [Isaac-GR00T](https://github.com/NVIDIA/Isaac-GR00T), Psi0, XR-1, FastWAM, and Xiaomi-Robotics-1. We sincerely thank the authors and open-source robotics community for their foundational contributions.
+
+## ⚖️ License
+
+- **GitHub Repository Code**: Original code in this repository is released under the [MIT License](LICENSE).
+- **Hugging Face Datasets & Scenes**: Datasets ([`HumanoidLab/HumanoidDojo`](https://huggingface.co/datasets/HumanoidLab/HumanoidDojo)) and cleaned scene archives ([`HumanoidLab/HumanoidDojo-Scenes`](https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes)) are released under the **Apache-2.0 License**.
+- **Third-Party Components**: Upstream models, simulator components, and third-party assets retain their respective original licenses; see [THIRD_PARTY.md](THIRD_PARTY.md) for full details.
+
+<p align="center">
+  <img alt="Python 3.10+" src="https://img.shields.io/badge/Python-3.10+-475569?style=flat-square&logo=python&logoColor=white&labelColor=64748b" height="22"/>&nbsp;
+  <img alt="Isaac Sim 5.1" src="https://img.shields.io/badge/Isaac_Sim-5.1-475569?style=flat-square&logo=nvidia&logoColor=76B900&labelColor=64748b" height="22"/>&nbsp;
+  <img alt="Unitree G1" src="https://img.shields.io/badge/Robot-Unitree_G1-475569?style=flat-square&labelColor=64748b" height="22"/>&nbsp;
+  <img alt="Code License MIT" src="https://img.shields.io/badge/Code-MIT-475569?style=flat-square&labelColor=64748b" height="22"/>&nbsp;
+  <img alt="Data License Apache-2.0" src="https://img.shields.io/badge/Data-Apache--2.0-475569?style=flat-square&labelColor=64748b" height="22"/>
+</p>

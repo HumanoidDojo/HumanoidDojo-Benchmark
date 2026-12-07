@@ -14,15 +14,15 @@
 
 ```bash
 # 公开访问可用后：
-GIT_LFS_SKIP_SMUDGE=1 git clone https://github.com/GuoErXing/HumanoidDojo.git
-cd HumanoidDojo
+GIT_LFS_SKIP_SMUDGE=1 git clone https://github.com/HumanoidDojo/HumanoidDojo-Benchmark.git
+cd HumanoidDojo-Benchmark
 git lfs install --local
 git lfs pull origin main
 git lfs fsck
 git rev-parse HEAD
 
 # 已有 SSH 访问权限时，也可使用以下地址执行 clone：
-# git@github.com:GuoErXing/HumanoidDojo.git
+# git@github.com:HumanoidDojo/HumanoidDojo-Benchmark.git
 ```
 
 源码 ZIP 不保证包含 LFS 实体。只有小体积指针文件时不能运行；验收入口会明确提示先补下载。不要从本机其他项目复制同名文件来绕过校验。

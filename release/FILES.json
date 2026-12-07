@@ -19,8 +19,8 @@
     },
     {
       "path": "LICENSE",
-      "bytes": 1066,
-      "sha256": "39a3b488d3bc2c6726f1b717bf4830ec72fe1ba2035f08b7a07096fb28da2e38"
+      "bytes": 1069,
+      "sha256": "33bc684d409a311d6e13efec25325b4ec629c946e82be847e317e26f0489a3b8"
     },
     {
       "path": "MODULES.json",
@@ -34,8 +34,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 3992,
-      "sha256": "6234462796e51e02b91a2e0ec97cbaf2d568b29f518b9354a8639c30a7749ea8"
+      "bytes": 10025,
+      "sha256": "f8932b5dc9f1595751812949bd628e5afa535ab53a15a508a3d77fef1051ee52"
     },
     {
       "path": "THIRD_PARTY.md",
@@ -7843,16 +7843,6 @@
       "sha256": "d858752aa05753d2a82459e1d6820e2143bdc4786868da79e1fa61b41bb1abfa"
     },
     {
-      "path": "docs/MANUAL-PUBLICATION.md",
-      "bytes": 2115,
-      "sha256": "37e69a7e3ed7df844be611e49a6cc674cf61d686f4c6b30de335db73fbba43af"
-    },
-    {
-      "path": "docs/MANUAL-PUBLISH.md",
-      "bytes": 940,
-      "sha256": "3d9c33122c4f2e2dc8edf4f6e372540aeaefceed46922500a715e6a0a50db5af"
-    },
-    {
       "path": "docs/PATH-BOUNDARIES.md",
       "bytes": 1605,
       "sha256": "82a14bd0234301c09ef6f6f3e3dcb382ae03b4e93b569dc3b85fa86feac1e889"
@@ -7874,8 +7864,8 @@
     },
     {
       "path": "docs/QUICKSTART.md",
-      "bytes": 4544,
-      "sha256": "a7557be3e1af7810a2a0be75b4d81bb81a31b4bee0ab0ced050520038a3a8f5e"
+      "bytes": 4580,
+      "sha256": "ff800d81d2073a2ceee293624adc8a8b66281f8c0ff11b1adf0b22b42e38edd3"
     },
     {
       "path": "docs/RC7-HANDOFF.md",
@@ -7928,24 +7918,9 @@
       "sha256": "e22ef0d075a2c23be2a7dc084027343b1278e6db3313be3a72701ebdcc88dab4"
     },
     {
-      "path": "docs/asset-license-review/IPD-许可差异询问稿.txt",
-      "bytes": 1347,
-      "sha256": "ae3736f829c74efc2a853ea41f38188018dd81157747c4a989518b5a7e68e6e8"
-    },
-    {
       "path": "docs/asset-license-review/OFFICE-CHAIR-ACQUISITION.md",
       "bytes": 2487,
       "sha256": "0bf659e3f16a96597fdb90ac5ac048b092bf602a313f2ccec94f500489ffc904"
-    },
-    {
-      "path": "docs/asset-license-review/ShareTextures-许可澄清询问稿.txt",
-      "bytes": 2189,
-      "sha256": "706f0de3071c9c2db5cd31c51ea159a2d2daef357279421dc5eed00a0eafe2b4"
-    },
-    {
-      "path": "docs/asset-license-review/Wilkhahn-授权询问稿.txt",
-      "bytes": 2037,
-      "sha256": "17036ae3f59b1a0013d330e9a84609194114e998505e5790bf5e9e7d15a0b531"
     },
     {
       "path": "extensions/scoring/README.md",
@@ -13269,8 +13244,8 @@
     },
     {
       "path": "portable/psi0/dependency-build/LICENSE",
-      "bytes": 1066,
-      "sha256": "39a3b488d3bc2c6726f1b717bf4830ec72fe1ba2035f08b7a07096fb28da2e38"
+      "bytes": 1069,
+      "sha256": "33bc684d409a311d6e13efec25325b4ec629c946e82be847e317e26f0489a3b8"
     },
     {
       "path": "portable/psi0/dependency-build/LICENSE-SOURCES.json",
@@ -17213,12 +17188,7 @@
       "sha256": "6c98221efb8827e8e716ed795a7406fcc333fbae8259a8a83d4fa685b44949c5"
     },
     {
-      "path": "third_party/audits/chair-20261206/授权询问草稿.txt",
-      "bytes": 2217,
-      "sha256": "795f5302b6b7e274c032201cda2951b8aedccd9adf96d633e71c55d18937e3a2"
-    },
-    {
-      "path": "third_party/audits/chair-20261206/核查结论与处理方案.md",
+      "path": "third_party/audits/chair-20261206/\u6838\u67e5\u7ed3\u8bba\u4e0e\u5904\u7406\u65b9\u6848.md",
       "bytes": 3574,
       "sha256": "77fe04077ed931d7a1e163175a5e52b8038741e8c9d6beabb02664a019234672"
     },
@@ -17353,12 +17323,12 @@
       "sha256": "c7e120676bda1f197f8091f3414763793433b937d3401ab5df731fb9b48a0851"
     },
     {
-      "path": "third_party/audits/general-20261206/notices/full40-render-control/figure_dojo/工厂_IsaacSim_USD/assets/licenses/IPD_ATTRIBUTION.txt",
+      "path": "third_party/audits/general-20261206/notices/full40-render-control/figure_dojo/\u5de5\u5382_IsaacSim_USD/assets/licenses/IPD_ATTRIBUTION.txt",
       "bytes": 773,
       "sha256": "298e8b8425ff7c7ba5788b7c4498593ac6851f37d87cb626ea53f075dadab5e1"
     },
     {
-      "path": "third_party/audits/general-20261206/notices/full40-render-control/figure_dojo/工厂_IsaacSim_USD/assets/licenses/NVIDIA_LICENSE.txt",
+      "path": "third_party/audits/general-20261206/notices/full40-render-control/figure_dojo/\u5de5\u5382_IsaacSim_USD/assets/licenses/NVIDIA_LICENSE.txt",
       "bytes": 18657,
       "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
     },
@@ -17448,7 +17418,7 @@
       "sha256": "1497092748a798a3bff82879aa3c77346bb7258cceed87dc86c48bb28e03aa1c"
     },
     {
-      "path": "third_party/audits/general-20261206/核对结果.md",
+      "path": "third_party/audits/general-20261206/\u6838\u5bf9\u7ed3\u679c.md",
       "bytes": 5403,
       "sha256": "1166751b6abacb206c54ce9900953173baadcb0a9dd702624f506a67f97c58e9"
     },
@@ -17798,12 +17768,12 @@
       "sha256": "c7e120676bda1f197f8091f3414763793433b937d3401ab5df731fb9b48a0851"
     },
     {
-      "path": "third_party/scene-notices/full40-render-control/figure_dojo/工厂_IsaacSim_USD/assets/licenses/IPD_ATTRIBUTION.txt",
+      "path": "third_party/scene-notices/full40-render-control/figure_dojo/\u5de5\u5382_IsaacSim_USD/assets/licenses/IPD_ATTRIBUTION.txt",
       "bytes": 773,
       "sha256": "298e8b8425ff7c7ba5788b7c4498593ac6851f37d87cb626ea53f075dadab5e1"
     },
     {
-      "path": "third_party/scene-notices/full40-render-control/figure_dojo/工厂_IsaacSim_USD/assets/licenses/NVIDIA_LICENSE.txt",
+      "path": "third_party/scene-notices/full40-render-control/figure_dojo/\u5de5\u5382_IsaacSim_USD/assets/licenses/NVIDIA_LICENSE.txt",
       "bytes": 18657,
       "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
     },
