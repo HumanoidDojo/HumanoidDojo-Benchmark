@@ -1,0 +1,14 @@
+{
+  "project": "HumanoidDojo",
+  "source_manifest_sha256": "3fe735bec12a368c397f06ca50a9fb2f5208708b71ee19948f2d177004dd1c54",
+  "source_transfer": {
+    "files": 6926,
+    "bytes": 5113197673,
+    "status": "passed"
+  },
+  "scene_archive_sha256": "97a0fef8a481023afeb2f9cf04f1b3e6ce738ef9119325db8ad9e24ed4d5c1eb",
+  "task_numbering_sha256": "bc96b3429ddd2d65b7344699998536e6eb167132107bb583eb821caf877c3aee",
+  "path_migration_sha256": "17cbeeabad3970402c567b0c4e2be7707ee76d8cd92b925045be4ce4556e338e",
+  "physics_changes": false,
+  "source_dataset_modified": false
+}

@@ -1,0 +1,2418 @@
+{
+  "version": "2026-11-22-r08-ray-hit-v1",
+  "status": "candidate_unvalidated",
+  "calibrated": false,
+  "description": "Candidate automatic motion-quality anchors. They do not change physics, control, functional success thresholds or the atlas F/B weights. SPARC validity for these humanoid phases requires calibration. Retail task labels follow the 2026-11-22 migration; original scanner barcode and physical object identities remain unchanged. R08 has one instantaneous optical verification phase; movement smoothness/reference path/time and holding relation are fixed NA. Actual continuity, balance and contact remain measured without filling unknown quality.",
+  "sample_hz": 100.0,
+  "max_sample_gap_s": 0.05,
+  "snapshot_recompute_s": 0.2,
+  "recoverable_events": {
+    "policy_version": "regrasp-repickup-only-v2",
+    "grasp_confirm_s": 0.15,
+    "loss_confirm_s": 0.15,
+    "reacquire_confirm_s": 0.25,
+    "support_confirm_s": 0.15,
+    "minimum_contact_force_n": 0.5,
+    "minimum_relift_m": 0.02,
+    "minimum_support_weight_fraction": 0.15,
+    "event_fee_waivers": [
+      {
+        "task_id": "H04",
+        "phase_id": "H04-03",
+        "code": "repickup",
+        "reason": "用户设置：瓶子放置阶段重新拿起免额外5分，接触等质量项仍按原规则计分。"
+      }
+    ]
+  },
+  "weights": {
+    "fluency": {
+      "smoothness": 0.4,
+      "continuity": 0.25,
+      "pathEconomy": 0.2,
+      "timeEfficiency": 0.15
+    },
+    "stability": {
+      "balance": 0.4,
+      "objectRelation": 0.35,
+      "contact": 0.25
+    }
+  },
+  "smoothness": {
+    "padlevel": 4,
+    "max_frequency_hz": 10.0,
+    "amplitude_threshold": 0.05,
+    "good_sparc": -1.6,
+    "bad_sparc": -5.0,
+    "minimum_duration_s": 0.25,
+    "minimum_samples": 20,
+    "minimum_path_m": 0.01,
+    "movement_speed_mps": 0.015,
+    "stationary_split_s": 0.5,
+    "maximum_segment_samples": 20000,
+    "segment_penalty_weight": 0.5
+  },
+  "continuity": {
+    "pause_grace_s": 0.5,
+    "speed_mps": 0.015,
+    "progress_epsilon_m": 0.003,
+    "penalty_points_per_s": 8.0
+  },
+  "reference": {
+    "robot_position_tolerance_m": 0.08,
+    "robot_yaw_tolerance_rad": 0.17453292519943295,
+    "object_position_tolerance_m": 0.04,
+    "object_rotation_tolerance_rad": 0.17453292519943295,
+    "goal_position_tolerance_m": 1e-06,
+    "goal_rotation_tolerance_rad": 1e-06,
+    "joint_rms_tolerance_rad": 0.08,
+    "minimum_path_m": 0.01,
+    "minimum_duration_s": 0.1,
+    "path_free_ratio": 1.05,
+    "path_zero_ratio": 2.0,
+    "time_free_ratio": 1.1,
+    "time_zero_ratio": 3.0,
+    "transform_rule": "identity_only; same actual task/phase and comparable recorded initial state; no straight-line or obstacle-agnostic translation"
+  },
+  "balance": {
+    "quasi_static_com_speed_mps": 0.15,
+    "minimum_support_margin_m": 0.015,
+    "support_margin_zero_m": -0.08,
+    "maximum_tilt_rad": 0.25,
+    "tilt_zero_rad": 0.65,
+    "foot_slip_speed_mps": 0.04,
+    "foot_slip_zero_mps": 0.25,
+    "penalty_points_per_s": 12.0,
+    "initial_landing_grace_s": 0.1,
+    "support_loss_grace_s": 0.04,
+    "dynamic_flight_grace_s": 0.35
+  },
+  "objectRelation": {
+    "linear_speed_mps": 0.04,
+    "linear_zero_mps": 0.25,
+    "angular_speed_rps": 0.3,
+    "angular_zero_rps": 1.5,
+    "position_drift_m": 0.025,
+    "position_drift_zero_m": 0.12,
+    "rotation_drift_rad": 0.15,
+    "rotation_drift_zero_rad": 0.8,
+    "penalty_points_per_s": 12.0,
+    "separation_grace_s": 0.1,
+    "separation_penalty_points_per_s": 20.0
+  },
+  "contact": {
+    "peak_force_n": 180.0,
+    "peak_force_zero_n": 600.0,
+    "unexpected_impulse_ns": 1.0,
+    "unexpected_impulse_zero_ns": 8.0,
+    "peak_event_penalty_points": 8.0,
+    "unexpected_event_penalty_points": 12.0,
+    "force_fluctuation_ratio": 1.0,
+    "fluctuation_penalty_points_per_s": 3.0,
+    "force_normalizer_n": 20.0,
+    "expected_categories": [
+      "grasp",
+      "support",
+      "foot_support",
+      "hand_object",
+      "task",
+      "wipe",
+      "handle",
+      "push"
+    ],
+    "unexpected_categories": [
+      "unexpected",
+      "forbidden",
+      "collision"
+    ],
+    "load_support_categories": [
+      "foot_support",
+      "support"
+    ],
+    "load_support_policy": "No shared hand-impact peak/fluctuation penalty; support load and walking weight transfer require calibrated load baselines. Stance slip is scored separately.",
+    "loss_confirm_s": 0.08,
+    "recovery_confirm_s": 0.05,
+    "minimum_hand_force_n": 0.5,
+    "loss_event_penalty_points": 5.0,
+    "loss_budget_points": 30.0,
+    "instability_budget_points": 30.0,
+    "impact_budget_points": 40.0,
+    "impact_release_s": 0.08
+  },
+  "na_by_task_phase": {
+    "H10": {
+      "H10-02": [
+        "objectRelation"
+      ],
+      "H10-04": [
+        "objectRelation",
+        "smoothness",
+        "pathEconomy",
+        "timeEfficiency"
+      ]
+    },
+    "I06": {
+      "I06-02": [
+        "objectRelation"
+      ],
+      "I06-03": [
+        "objectRelation",
+        "smoothness",
+        "pathEconomy",
+        "timeEfficiency"
+      ]
+    },
+    "H01": {
+      "H01-01": [
+        "objectRelation"
+      ],
+      "H01-03": [
+        "smoothness",
+        "pathEconomy",
+        "timeEfficiency"
+      ]
+    },
+    "H04": {
+      "H04-01": [
+        "objectRelation"
+      ],
+      "H04-03": [
+        "smoothness",
+        "pathEconomy",
+        "timeEfficiency"
+      ]
+    },
+    "H07": {
+      "H07-01": [
+        "objectRelation"
+      ],
+      "H07-03": [
+        "smoothness",
+        "pathEconomy",
+        "timeEfficiency"
+      ]
+    },
+    "O03": {
+      "O03-03": [
+        "smoothness",
+        "pathEconomy",
+        "timeEfficiency"
+      ]
+    },
+    "O04": {
+      "O04-01": [
+        "objectRelation"
+      ]
+    },
+    "O06": {
+      "O06-01": [
+        "objectRelation"
+      ]
+    },
+    "O07": {
+      "O07-03": [
+        "smoothness",
+        "pathEconomy",
+        "timeEfficiency"
+      ]
+    },
+    "O08": {
+      "O08-03": [
+        "smoothness"
+      ]
+    },
+    "R03": {
+      "R03-01": [
+        "objectRelation"
+      ],
+      "R03-03": [
+        "smoothness",
+        "pathEconomy",
+        "timeEfficiency"
+      ]
+    },
+    "R06": {
+      "R06-01": [
+        "objectRelation"
+      ]
+    },
+    "I08": {
+      "I08-01": [
+        "objectRelation"
+      ]
+    },
+    "R08": {
+      "R08-01": [
+        "smoothness",
+        "pathEconomy",
+        "timeEfficiency",
+        "objectRelation"
+      ]
+    }
+  },
+  "task_phase_profiles": {
+    "H01": {
+      "H01-01": {
+        "kind": "contact",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "H01-02": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "H01-03": {
+        "kind": "hold",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": false,
+        "balance_mode": "task_posture"
+      }
+    },
+    "H02": {
+      "H02-01": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "H02-02": {
+        "kind": "above",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "H02-03": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      }
+    },
+    "H04": {
+      "H04-01": {
+        "kind": "contact",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "H04-02": {
+        "kind": "upright",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "H04-03": {
+        "kind": "upright_release",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      }
+    },
+    "H05": {
+      "H05-01": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "H05-02": {
+        "kind": "above",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "H05-03": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      }
+    },
+    "H07": {
+      "H07-01": {
+        "kind": "handle",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "H07-02": {
+        "kind": "open",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "H07-03": {
+        "kind": "open",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": false,
+        "balance_mode": "task_posture"
+      }
+    },
+    "H08": {
+      "H08-01": {
+        "kind": "open",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "H08-02": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "H08-03": {
+        "kind": "above",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "H08-04": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      }
+    },
+    "H09": {
+      "H09-01": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "H09-02": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "H09-03": {
+        "kind": "above",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "H09-04": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      }
+    },
+    "H10": {
+      "H10-01": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "H10-02": {
+        "kind": "pedal",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "H10-03": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "H10-04": {
+        "kind": "pedal_release",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": false,
+        "balance_mode": "task_posture"
+      }
+    },
+    "O01": {
+      "O01-01": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "O01-02": {
+        "kind": "above",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "O01-03": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      }
+    },
+    "O02": {
+      "O02-01": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      }
+    },
+    "O03": {
+      "O03-01": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "O03-02": {
+        "kind": "board_contact",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "O03-03": {
+        "kind": "magnet",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": false,
+        "balance_mode": "task_posture"
+      }
+    },
+    "O04": {
+      "O04-01": {
+        "kind": "contact",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "O04-02": {
+        "kind": "above",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "O04-03": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      }
+    },
+    "O05": {
+      "O05-01": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "O05-02": {
+        "kind": "above",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "O05-03": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      }
+    },
+    "O06": {
+      "O06-01": {
+        "kind": "push_contact",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "O06-02": {
+        "kind": "push_enter",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "dynamic"
+      },
+      "O06-03": {
+        "kind": "park",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "dynamic"
+      }
+    },
+    "O07": {
+      "O07-01": {
+        "kind": "open_any",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "O07-02": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "O07-03": {
+        "kind": "hold",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": false,
+        "balance_mode": "task_posture"
+      }
+    },
+    "O09": {
+      "O09-01": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "O09-02": {
+        "kind": "above",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "O09-03": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      }
+    },
+    "O10": {
+      "O10-01": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "O10-02": {
+        "kind": "board_contact",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "O10-03": {
+        "kind": "wipe",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      }
+    },
+    "R01": {
+      "R01-01": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "R01-02": {
+        "kind": "above",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "R01-03": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      }
+    },
+    "R02": {
+      "R02-01": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "R02-02": {
+        "kind": "above",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "R02-03": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      }
+    },
+    "R03": {
+      "R03-01": {
+        "kind": "handle",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "R03-02": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "R03-03": {
+        "kind": "hold",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": false,
+        "balance_mode": "task_posture"
+      }
+    },
+    "R04": {
+      "R04-01": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "R04-02": {
+        "kind": "above",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "R04-03": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      }
+    },
+    "R05": {
+      "R05-01": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "R05-02": {
+        "kind": "near",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "R05-03": {
+        "kind": "above",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "R05-04": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      }
+    },
+    "R09": {
+      "R09-01": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "R09-02": {
+        "kind": "above",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "R09-03": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      }
+    },
+    "R07": {
+      "R07-01": {
+        "kind": "open",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "R07-02": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "R07-03": {
+        "kind": "above",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "R07-04": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      }
+    },
+    "R06": {
+      "R06-01": {
+        "kind": "handle",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "R06-02": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "R06-03": {
+        "kind": "above",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "R06-04": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      }
+    },
+    "R10": {
+      "R10-01": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "R10-02": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "R10-03": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "R10-04": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      }
+    },
+    "I01": {
+      "I01-01": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "I01-02": {
+        "kind": "above",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "I01-03": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      }
+    },
+    "I02": {
+      "I02-01": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "I02-02": {
+        "kind": "above",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "I02-03": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      }
+    },
+    "I03": {
+      "I03-01": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "I03-02": {
+        "kind": "above",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "I03-03": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      }
+    },
+    "I04": {
+      "I04-01": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "I04-02": {
+        "kind": "above",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "I04-03": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      }
+    },
+    "I05": {
+      "I05-01": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "I05-02": {
+        "kind": "near",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "I05-03": {
+        "kind": "above",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "I05-04": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      }
+    },
+    "I06": {
+      "I06-01": {
+        "kind": "open",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "I06-02": {
+        "kind": "cross",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "dynamic"
+      },
+      "I06-03": {
+        "kind": "cross_stable",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": false,
+        "balance_mode": "dynamic"
+      }
+    },
+    "I07": {
+      "I07-01": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "I07-02": {
+        "kind": "above",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "I07-03": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      }
+    },
+    "I08": {
+      "I08-01": {
+        "kind": "push_contact",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "I08-02": {
+        "kind": "push_enter",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "dynamic"
+      },
+      "I08-03": {
+        "kind": "park",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "dynamic"
+      }
+    },
+    "I09": {
+      "I09-01": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "I09-02": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "I09-03": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "I09-04": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "I09-05": {
+        "kind": "push_enter",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "dynamic"
+      },
+      "I09-06": {
+        "kind": "park",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "dynamic"
+      }
+    },
+    "I10": {
+      "I10-01": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "I10-02": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "I10-03": {
+        "kind": "push_enter",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "dynamic"
+      },
+      "I10-04": {
+        "kind": "park",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "dynamic"
+      }
+    },
+    "H03": {
+      "H03-01": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "H03-02": {
+        "kind": "above",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "H03-03": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      }
+    },
+    "H06": {
+      "H06-01": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "H06-02": {
+        "kind": "above",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "H06-03": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      }
+    },
+    "O08": {
+      "O08-01": {
+        "kind": "drawer_open",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "O08-02": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "O08-03": {
+        "kind": "hold",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": false,
+        "balance_mode": "task_posture"
+      }
+    },
+    "R08": {
+      "R08-01": {
+        "kind": "scan_read",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Instant optical verification: no required movement trajectory or holding relation. Keep actual continuity, balance and contact measurements; missing measurements remain unknown.",
+        "motion_expected": false,
+        "balance_mode": "task_posture"
+      }
+    },
+    "I11": {
+      "I11-01": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "I11-02": {
+        "kind": "above",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "I11-03": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      }
+    },
+    "I12": {
+      "I12-01": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "I12-02": {
+        "kind": "above",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "I12-03": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      }
+    },
+    "I13": {
+      "I13-01": {
+        "kind": "acquire",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "I13-02": {
+        "kind": "above",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      },
+      "I13-03": {
+        "kind": "place",
+        "metrics": [
+          "smoothness",
+          "continuity",
+          "pathEconomy",
+          "timeEfficiency",
+          "balance",
+          "objectRelation",
+          "contact"
+        ],
+        "measurement_policy": "Only available declared signals; missing is not NA.",
+        "motion_expected": true,
+        "balance_mode": "task_posture"
+      }
+    }
+  },
+  "reference_sources": [
+    {
+      "title": "On the analysis of movement smoothness (2015)",
+      "doi": "10.1186/s12984-015-0090-9",
+      "url": "https://link.springer.com/article/10.1186/s12984-015-0090-9"
+    },
+    {
+      "title": "SPARC author implementation (ISC)",
+      "url": "https://github.com/siva82kb/SPARC/blob/master/scripts/smoothness.py"
+    }
+  ],
+  "limitations": [
+    "All anchors are candidate and uncalibrated; finite CPU/scene coverage is not validation of performance scores.",
+    "SPARC is computed on meaningful task-point speed movement segments, not a full session of arbitrary motion; jerk is diagnostic only.",
+    "Quasi-static support margin is not a dynamic fall prediction; torso tilt and stance foot slip are separate diagnostics.",
+    "Missing expected frame, contact classification or reliable soft-body orientation is not a passing score.",
+    "Only complete successful phases wholly covered by a saved non-discarded collection interval may be reference phases.",
+    "Accumulated penalties persist over retries and after a phase completes while retained relationships are monitored."
+  ],
+  "teleop_settling": {
+    "startup_s": 2.0,
+    "follow_entry_s": 2.0
+  }
+}

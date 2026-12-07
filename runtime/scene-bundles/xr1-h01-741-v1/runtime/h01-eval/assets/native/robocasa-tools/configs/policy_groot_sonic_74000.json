@@ -1,0 +1,25 @@
+{
+  "api_version": "g1-policy-v1",
+  "policy": {
+    "factory": "policy_adapters.groot_sonic:create",
+    "parameters": {
+      "host": "127.0.0.1",
+      "port": 16650,
+      "checkpoint": "/home/wbc/桌面/H01_N1.7_SONIC_EN_80k/checkpoint-74000"
+    }
+  },
+  "task_prompts": {"H01": "Pick up the cardboard box from the table."},
+  "runtime": {
+    "humanoidbench_root": "/home/wbc/projects/humanoidbench",
+    "sonic_root": "/home/wbc/Psi0/third_party/GR00T-WholeBodyControl",
+    "isaac_python": "/home/wbc/projects/humanoidbench/.isaac-venv/bin/python",
+    "policy_python": "/home/wbc/BenchMark/groot-sonic-local/.venv/bin/python",
+    "python_paths": ["/home/wbc/BenchMark/groot-sonic-local/Isaac-GR00T"],
+    "recorder_script": "/home/wbc/BenchMark/groot-sonic-local/scripts/record_ego_video.py",
+    "visualize": false,
+    "camera_fps": 10,
+    "render_hz": 30,
+    "inference_rate_hz": 3.3,
+    "ports": {"camera": 17655, "action": 17656, "state": 17657, "tactile": 17658}
+  }
+}

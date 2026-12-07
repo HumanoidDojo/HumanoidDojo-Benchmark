@@ -1,0 +1,411 @@
+{
+  "reason": "Content review found geometry/collision/asset metadata in JSON; keep these scene data on HF instead of classifying by extension alone.",
+  "changes": [
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/assets-manifest.json",
+      "previous": "HF_AND_GITHUB",
+      "destination": "HF",
+      "bytes": 2084811
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/asset_library/compliant_plush/index.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 5754
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/asset_library/deformable_plush/surface.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 280188
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/asset_library/deformable_plush/volume.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 581425
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/asset_library/factory_ipd_parts/index.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 4510
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/asset_library/factory_ipd_parts/ipd_000008.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 1078558
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/asset_library/factory_ipd_parts/ipd_000011.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 1759699
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/asset_library/factory_ipd_parts/ipd_000020.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 145216
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/asset_library/factory_medium_cartons/index.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 17640
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/asset_library/factory_original_picking_bin/lineage.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 520
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/asset_library/fruits/index.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 1190
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/asset_library/low_fabric_ottoman/index.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 258
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/asset_library/prone_puppy/index.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 299
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/factory/authoring_manifest.json",
+      "previous": "HF_AND_GITHUB",
+      "destination": "HF",
+      "bytes": 3699108
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/factory/dual_render.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 139645
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/factory/look_restoration.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 774
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/factory/native_interactions.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 31013
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/factory/source_objects.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 202715
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/authoring_manifest.json",
+      "previous": "HF_AND_GITHUB",
+      "destination": "HF",
+      "bytes": 330222
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/dual_render.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 97447
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/look_restoration.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 799
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/native_interactions.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 9636
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/office/source_objects.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 155753
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/reference_apartment/authoring_manifest.json",
+      "previous": "HF_AND_GITHUB",
+      "destination": "HF",
+      "bytes": 560038
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/reference_apartment/dual_render.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 120951
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/reference_apartment/look_restoration.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 1833
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/reference_apartment/native_interactions.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 12556
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/reference_apartment/source_objects.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 92350
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/retail/authoring_manifest.json",
+      "previous": "HF_AND_GITHUB",
+      "destination": "HF",
+      "bytes": 856983
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/retail/dual_render.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 217143
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/retail/look_restoration.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 795
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/retail/native_interactions.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 42580
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/retail/source_objects.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 599828
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/isaac_assets/source_looks.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 199587
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/source/blender_master/robots/g1_dex3_import.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 63241547
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/source/blender_master/robots/scene_spawns.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 380
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/source/external/fruit_scans/provenance.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 1103
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/source/external/ipd/models_info.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 5571
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/humanoidbench/source/external/ipd/provenance.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 1419
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/robosuite/robosuite/models/assets/grippers/dex3_1_tactile_layout.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 6455
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/camera_mounts/cad_measurements.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 1198
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/camera_mounts/wrist_cameras.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 6184
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/tools/configs/g1_o06_chair_collision_20261121_compact_handles.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 4856700
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/tools/configs/g1_o06_chair_collision_20261121_drawer_gap.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 4856699
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/tools/configs/g1_o06_chair_collision_20261121_expansion.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 1266244
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/tools/configs/g1_o06_chair_collision_20261121_large_handle.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 4856697
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/tools/configs/g1_o06_chair_collision_20261121_wood_desk.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 1266280
+    },
+    {
+      "resource": "full40-render-control",
+      "path": "bundle/runtime_assets/tools/configs/g1_o06_chair_collision_v2.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 1265963
+    },
+    {
+      "resource": "fivefinger-render-control",
+      "path": "bundle/robosuite/robosuite/models/assets/robots/g1_dex3/camera_mounts/wrist_cameras.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 6383
+    },
+    {
+      "resource": "xr1-h01-741-v1",
+      "path": "runtime/xr1-741/active/runtime_assets/humanoidbench/isaac_assets/reference_apartment/dual_render.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 121007
+    },
+    {
+      "resource": "xr1-h01-741-v1",
+      "path": "runtime/xr1-741/active/runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/camera_mounts/wrist_cameras.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 6185
+    },
+    {
+      "resource": "xr1-h01-741-v1",
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_o06_chair_collision_20261121_compact_handles.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 4856700
+    },
+    {
+      "resource": "xr1-h01-741-v1",
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_o06_chair_collision_20261121_drawer_gap.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 4856699
+    },
+    {
+      "resource": "xr1-h01-741-v1",
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_o06_chair_collision_20261121_expansion.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 1266244
+    },
+    {
+      "resource": "xr1-h01-741-v1",
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_o06_chair_collision_20261121_large_handle.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 4856697
+    },
+    {
+      "resource": "xr1-h01-741-v1",
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_o06_chair_collision_20261121_wood_desk.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 1266280
+    },
+    {
+      "resource": "xr1-h01-741-v1",
+      "path": "runtime/xr1-741/active/runtime_assets/tools/configs/g1_o06_chair_collision_v2.json",
+      "previous": "GitHub",
+      "destination": "HF",
+      "bytes": 1265963
+    },
+    {
+      "resource": "xr1-h01-741-v1",
+      "path": "runtime/xr1-741/deployment/assets-manifest.json",
+      "previous": "HF_AND_GITHUB",
+      "destination": "HF",
+      "bytes": 19786
+    }
+  ]
+}

@@ -1,12 +1,14 @@
 {
-  "id": "xr1-h01-741-v1",
+  "id": "xr1-h01-741-v2-assets",
   "repository": "HumanoidLab/HumanoidDojo-Scenes",
-  "revision": "be60d0c331e70cd205d69b0ab9a60608a07cd012",
+  "revision": "bb906c0f6f9b40966800a56ba08ab7184f2747cd",
   "scene": {
-    "hub_path": "reproductions/xr1-h01-741-v1/xr1-h01-741-v1.tar.gz",
-    "filename": "xr1-h01-741-v1.tar.gz",
-    "bytes": 691093677,
-    "sha256": "65ccd33bacb79a01b2cb4f86fb207f6b2d7dbbdb283fc6f0509fe86cdd295ea6"
+    "hub_path": "scenes/v1.1/xr1-h01-741-v1-assets.tar.gz",
+    "filename": "xr1-h01-741-v1-assets.tar.gz",
+    "bytes": 675573728,
+    "sha256": "e414d757f7e6a8ae3048395272701a72490dac98878835d9c099311fd8fc1173",
+    "assets_only": true,
+    "bundle_id": "xr1-h01-741-v1"
   },
   "checkpoint": {
     "step": 40000,

@@ -1,0 +1,8 @@
+{
+  "current_renderer": "PathTracing",
+  "spp": 4,
+  "retail_material_fix": "<LOCAL_WORKSTATION_PATH>",
+  "batch_status": "<LOCAL_WORKSTATION_PATH>",
+  "verified_exo_reports": "<LOCAL_WORKSTATION_PATH>",
+  "verified_observation_reports": "<LOCAL_WORKSTATION_PATH>"
+}

@@ -1,0 +1,8 @@
+{
+  "isaac_version": "5.1.0.0",
+  "isaac_materials_manifest_sha256": "441af78dbaec845e14cf31eec116409d12610c93b17a6390451bc31cd10ff1e1",
+  "isaac_environment_manifest_sha256": "1b4b8a95976e9dce744f26f45654355c6b5aab2488a6fe2e1ec8c1575d6d62ed",
+  "materials_package": "fivefinger_render_control_20261204/isaac-runtime",
+  "environment_origin": "independent offline installation from locked wheels; never original host environment",
+  "reuse": "explicit read-only input, full hash verification required"
+}

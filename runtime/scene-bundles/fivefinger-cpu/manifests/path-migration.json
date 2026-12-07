@@ -1,0 +1,30 @@
+[
+  {
+    "task": "S01",
+    "original_sha256": "1e31f53fced18cf64a8c74673462ffba90298723a221e78d499299c8333873a2",
+    "portable_sha256": "3b7394ab6549959be8aebb639593574b85e1d4c3c50da59adb8c70c8c214bcd6",
+    "only_file_attributes_changed": true,
+    "references": 686
+  },
+  {
+    "task": "S02",
+    "original_sha256": "ba6e439843e091d097085250e664d7e1a0ff9de16d1c5b6d7bc1c67d2c9b1b0c",
+    "portable_sha256": "faa5d4d689d5ae1c56e4c5cdfda522c74b3277bc47aabf32b3aaf92c4e2ac6b8",
+    "only_file_attributes_changed": true,
+    "references": 686
+  },
+  {
+    "task": "S03",
+    "original_sha256": "bb013d81ef84bfb38ce3947d14e9d98f0a243894abb24c2796cc4a346ef40a64",
+    "portable_sha256": "23cbbd905f0a5e7ff4c8e118817dca4015195db85c77b191d608167b2ee83682",
+    "only_file_attributes_changed": true,
+    "references": 686
+  },
+  {
+    "task": "S04",
+    "original_sha256": "874ca5b26f9550cb0381870c6676be9544c2dbd39e67fd97d6a12ca70af5f053",
+    "portable_sha256": "1a2689b4058788a3b4cc6f4ed4c53f9229e20403caf777a8f042b07b5d03a176",
+    "only_file_attributes_changed": true,
+    "references": 686
+  }
+]

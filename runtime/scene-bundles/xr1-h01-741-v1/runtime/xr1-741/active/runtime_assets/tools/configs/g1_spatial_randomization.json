@@ -1,0 +1,404 @@
+{
+  "schema_version": 1,
+  "revision": "2026-11-22-retail-renumber",
+  "description": "Spatial initial states only. Furniture, destinations, authored goals, cameras, geometry and physical parameters stay fixed; carts in I09/I10 are movable carriers with fixed world push goals.",
+  "robot": {
+    "radius_m": 0.3,
+    "yaw_deg": 20.0
+  },
+  "profiles": {
+    "ordinary": {
+      "xy_m": 0.06,
+      "yaw_deg": 20.0
+    },
+    "basket_fixed_pose": {
+      "xy_m": 0.0,
+      "yaw_deg": 0.0
+    },
+    "soft": {
+      "xy_m": 0.04,
+      "yaw_deg": 10.0
+    },
+    "fallen": {
+      "xy_m": 0.04,
+      "yaw_deg": 20.0
+    },
+    "soap_front_rim": {
+      "xy_m": 0.025,
+      "xy_axis_limits_m": [
+        0.002,
+        0.025
+      ],
+      "yaw_deg": 2.0
+    },
+    "cart": {
+      "xy_m": 0.1,
+      "yaw_deg": 0.0
+    },
+    "chair": {
+      "xy_m": 0.1,
+      "yaw_deg": 10.0
+    }
+  },
+  "validation": {
+    "max_attempts": 256,
+    "new_penetration_m": 0.001,
+    "existing_penetration_extra_m": 0.001,
+    "support_height_tolerance_m": 0.008,
+    "support_horizontal_margin_m": 0.001,
+    "support_max_gap_m": 0.1,
+    "contents_margin_m": 0.015
+  },
+  "tasks": {
+    "H01": {
+      "scene": "reference_apartment",
+      "classification": "bimanual_box",
+      "groups": [
+        {
+          "anchor": "H_carton",
+          "profile": "ordinary"
+        }
+      ]
+    },
+    "H02": {
+      "scene": "reference_apartment",
+      "classification": "ordinary",
+      "groups": [
+        {
+          "anchor": "H_bowl",
+          "profile": "ordinary"
+        }
+      ]
+    },
+    "H03": {
+      "scene": "reference_apartment",
+      "classification": "pan_on_stove_preserve_support",
+      "groups": [
+        {
+          "anchor": "H_frying_pan",
+          "profile": "soft"
+        }
+      ]
+    },
+    "H04": {
+      "scene": "reference_apartment",
+      "classification": "fallen_bottle_preserve_tilt",
+      "groups": [
+        {
+          "anchor": "H_soap",
+          "profile": "soap_front_rim",
+          "safe_support": {
+            "geom": "left_bath_sink_counter_end0_collision",
+            "footprint_margin_m": 0.008,
+            "com_margin_m": 0.02,
+            "height_tolerance_m": 0.002,
+            "max_bottom_gap_m": 0.002,
+            "head_axis_local": [
+              0,
+              0,
+              1
+            ],
+            "head_direction_world": [
+              0,
+              -1,
+              0
+            ],
+            "head_alignment_min": 0.99
+          }
+        }
+      ]
+    },
+    "H05": {
+      "scene": "reference_apartment",
+      "classification": "soft_upright_preserved",
+      "groups": [
+        {
+          "anchor": "H_doll_bed",
+          "profile": "soft"
+        }
+      ]
+    },
+    "H06": {
+      "scene": "reference_apartment",
+      "classification": "ordinary",
+      "groups": [
+        {
+          "anchor": "H_cup",
+          "profile": "ordinary"
+        }
+      ]
+    },
+    "H07": {
+      "scene": "reference_apartment",
+      "classification": "mechanism_robot_only",
+      "groups": []
+    },
+    "H08": {
+      "scene": "reference_apartment",
+      "classification": "narrow_fridge_robot_only",
+      "groups": []
+    },
+    "H09": {
+      "scene": "reference_apartment",
+      "classification": "soft_sources_fixed_destination_bin",
+      "groups": [
+        {
+          "anchor": "H_doll_small",
+          "profile": "soft"
+        }
+      ]
+    },
+    "H10": {
+      "scene": "reference_apartment",
+      "classification": "ordinary_source_fixed_pedal_mechanism",
+      "groups": [
+        {
+          "anchor": "H_bottle",
+          "profile": "ordinary"
+        }
+      ]
+    },
+    "O01": {
+      "scene": "office",
+      "classification": "ordinary",
+      "groups": [
+        {
+          "anchor": "O10",
+          "profile": "ordinary"
+        }
+      ]
+    },
+    "O02": {
+      "scene": "office",
+      "classification": "fine_pen_robot_only",
+      "groups": []
+    },
+    "O03": {
+      "scene": "office",
+      "classification": "ordinary_source_fixed_magnetic_board",
+      "groups": [
+        {
+          "anchor": "O14",
+          "profile": "ordinary"
+        }
+      ]
+    },
+    "O04": {
+      "scene": "office",
+      "classification": "dense_leaning_files_robot_only",
+      "groups": []
+    },
+    "O05": {
+      "scene": "office",
+      "classification": "basket_group",
+      "groups": [
+        {
+          "anchor": "O08",
+          "profile": "basket_fixed_pose",
+          "include_contents": true
+        }
+      ]
+    },
+    "O06": {
+      "scene": "office",
+      "classification": "chair",
+      "groups": [
+        {
+          "anchor": "S02",
+          "profile": "chair"
+        }
+      ]
+    },
+    "O07": {
+      "scene": "office",
+      "classification": "single_hand_vertical_files_robot_only",
+      "groups": []
+    },
+    "O09": {
+      "scene": "office",
+      "classification": "soft_cushion",
+      "groups": [
+        {
+          "anchor": "O09",
+          "profile": "soft"
+        }
+      ]
+    },
+    "O10": {
+      "scene": "office",
+      "classification": "ordinary_source_fixed_ink_and_board",
+      "groups": [
+        {
+          "anchor": "O14",
+          "profile": "ordinary"
+        }
+      ]
+    },
+    "R01": {
+      "scene": "retail",
+      "classification": "ordinary",
+      "groups": [
+        {
+          "anchor": "R09",
+          "profile": "ordinary"
+        }
+      ]
+    },
+    "R02": {
+      "scene": "retail",
+      "classification": "dense_shelf_robot_only",
+      "groups": []
+    },
+    "R03": {
+      "scene": "retail",
+      "classification": "basket_group",
+      "groups": [
+        {
+          "anchor": "R08",
+          "profile": "ordinary",
+          "include_contents": true
+        }
+      ]
+    },
+    "R04": {
+      "scene": "retail",
+      "classification": "dense_shelf_robot_only",
+      "groups": []
+    },
+    "R05": {
+      "scene": "retail",
+      "classification": "reserved_shelf_slot_robot_only",
+      "groups": []
+    },
+    "R09": {
+      "scene": "retail",
+      "classification": "dense_low_shelf_robot_only",
+      "groups": []
+    },
+    "R07": {
+      "scene": "retail",
+      "classification": "narrow_freezer_robot_only",
+      "groups": []
+    },
+    "R06": {
+      "scene": "retail",
+      "classification": "basket_group",
+      "groups": [
+        {
+          "anchor": "R07",
+          "profile": "ordinary",
+          "include_contents": true
+        }
+      ]
+    },
+    "R10": {
+      "scene": "retail",
+      "classification": "loaded_cart_fixed_straight_lane_robot_only",
+      "groups": [
+        {
+          "anchor": "R10_shopping_cart",
+          "profile": "basket_fixed_pose",
+          "include_contents": true
+        }
+      ],
+      "reason": "Keep the loaded cart and both snack boxes aligned to the 1.50 m straight checkout lane; randomize only the robot approach."
+    },
+    "I01": {
+      "scene": "factory",
+      "classification": "fixed_station",
+      "groups": [],
+      "description": "零件源盒、滑轨与条码光学使用同源固定工位；机器人沿用有界空间随机化。"
+    },
+    "I02": {
+      "scene": "factory",
+      "classification": "fixed_station",
+      "groups": [],
+      "description": "零件源盒、滑轨与条码光学使用同源固定工位；机器人沿用有界空间随机化。"
+    },
+    "I03": {
+      "scene": "factory",
+      "classification": "fixed_station",
+      "groups": [],
+      "description": "零件源盒、滑轨与条码光学使用同源固定工位；机器人沿用有界空间随机化。"
+    },
+    "I04": {
+      "scene": "factory",
+      "classification": "bimanual_box",
+      "groups": [
+        {
+          "anchor": "F09",
+          "profile": "ordinary"
+        }
+      ]
+    },
+    "I05": {
+      "scene": "factory",
+      "classification": "reserved_shelf_slot_robot_only",
+      "groups": []
+    },
+    "I06": {
+      "scene": "factory",
+      "classification": "door_crossing_robot_only",
+      "groups": []
+    },
+    "I07": {
+      "scene": "factory",
+      "classification": "dense_pallet_reserved_slot_robot_only",
+      "groups": []
+    },
+    "I08": {
+      "scene": "factory",
+      "classification": "cart",
+      "groups": [
+        {
+          "anchor": "F06",
+          "profile": "cart",
+          "include_contents": true
+        }
+      ]
+    },
+    "I09": {
+      "scene": "factory",
+      "classification": "ordinary_sources_and_movable_carrier",
+      "groups": [
+        {
+          "anchor": "F13",
+          "profile": "ordinary"
+        },
+        {
+          "anchor": "F14",
+          "profile": "ordinary"
+        },
+        {
+          "anchor": "F15",
+          "profile": "ordinary"
+        },
+        {
+          "anchor": "F05",
+          "profile": "cart",
+          "include_contents": true
+        }
+      ]
+    },
+    "I10": {
+      "scene": "factory",
+      "classification": "bimanual_conveyor_to_designated_pallet_slot",
+      "groups": []
+    },
+    "O08": {
+      "scene": "office",
+      "classification": "fixed_station",
+      "groups": [],
+      "description": "零件源盒、滑轨与条码光学使用同源固定工位；机器人沿用有界空间随机化。"
+    },
+    "R08": {
+      "scene": "retail",
+      "classification": "fixed_station",
+      "groups": [],
+      "description": "零件源盒、滑轨与条码光学使用同源固定工位；机器人沿用有界空间随机化。"
+    }
+  },
+  "scene_revisions": {
+    "factory": "2026-11-22-retail-renumber"
+  }
+}

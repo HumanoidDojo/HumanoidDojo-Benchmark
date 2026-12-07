@@ -1,0 +1,18 @@
+{
+  "upstream": "https://github.com/NVlabs/GR00T-WholeBodyControl",
+  "commit": "c374bae5b9039cd0ee71377e654d11ce1bc69e1d",
+  "models": [
+    {
+      "name": "GR00T-WholeBodyControl-Balance.onnx",
+      "sha256": "f645da599d4ca3d29ed273c8f4712620bb680d34977469ca3aeabe5bb9631c18",
+      "source": "https://media.githubusercontent.com/media/NVlabs/GR00T-WholeBodyControl/c374bae5b9039cd0ee71377e654d11ce1bc69e1d/decoupled_wbc/sim2mujoco/resources/robots/g1/policy/GR00T-WholeBodyControl-Balance.onnx",
+      "bytes": 1886682
+    },
+    {
+      "name": "GR00T-WholeBodyControl-Walk.onnx",
+      "sha256": "7c82255b6905ffcc4468fa7f8ddcf7b70db168cf1042107ccab887cb6a8e5407",
+      "source": "https://media.githubusercontent.com/media/NVlabs/GR00T-WholeBodyControl/c374bae5b9039cd0ee71377e654d11ce1bc69e1d/decoupled_wbc/sim2mujoco/resources/robots/g1/policy/GR00T-WholeBodyControl-Walk.onnx",
+      "bytes": 1886682
+    }
+  ]
+}

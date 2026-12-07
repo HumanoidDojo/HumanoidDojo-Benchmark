@@ -1,0 +1,202 @@
+{
+  "I01": {
+    "main_scene": "<LOCAL_WORKSTATION_PATH>",
+    "variant": "I01",
+    "task_entry": "<LOCAL_WORKSTATION_PATH>",
+    "reference_batch_stage": "<LOCAL_WORKSTATION_PATH>",
+    "inputs": {
+      "states": {
+        "path": "<LOCAL_WORKSTATION_PATH>",
+        "sha256": "2d78b741ea68eba34204d7c5c6096f9147a2d35f2aaa03e4686348e08a6667f8"
+      },
+      "exo_camera": {
+        "path": "<LOCAL_WORKSTATION_PATH>",
+        "sha256": "f3f73cc30c34e24d4558bd714148653613aa366d7ad8f2143b389f556b06c900"
+      },
+      "bindings": {
+        "path": "<LOCAL_WORKSTATION_PATH>",
+        "sha256": "a37205539cfd566cd5752432639bb06988beb372150123e2cbd6c642dcb5e4f4"
+      }
+    }
+  },
+  "I02": {
+    "main_scene": "<LOCAL_WORKSTATION_PATH>",
+    "variant": "I02",
+    "task_entry": "<LOCAL_WORKSTATION_PATH>",
+    "reference_batch_stage": "<LOCAL_WORKSTATION_PATH>",
+    "inputs": {
+      "states": {
+        "path": "<LOCAL_WORKSTATION_PATH>",
+        "sha256": "3b7e686210322d2056d21b94bcf0fbc17ff8a94aa65b0216587446d760d4ca9b"
+      },
+      "exo_camera": {
+        "path": "<LOCAL_WORKSTATION_PATH>",
+        "sha256": "8ff4dfa6ac16ca90d5b219f54ed268cc6b63f8f6f5750dbbf455a524f96edd90"
+      },
+      "bindings": {
+        "path": "<LOCAL_WORKSTATION_PATH>",
+        "sha256": "a37205539cfd566cd5752432639bb06988beb372150123e2cbd6c642dcb5e4f4"
+      }
+    }
+  },
+  "I03": {
+    "main_scene": "<LOCAL_WORKSTATION_PATH>",
+    "variant": "I03",
+    "task_entry": "<LOCAL_WORKSTATION_PATH>",
+    "reference_batch_stage": "<LOCAL_WORKSTATION_PATH>",
+    "inputs": {
+      "states": {
+        "path": "<LOCAL_WORKSTATION_PATH>",
+        "sha256": "63b3ad41f0bf3df71c5f2e0519dbbd95cb723e140f52f0a0e1c562df77a70e3e"
+      },
+      "exo_camera": {
+        "path": "<LOCAL_WORKSTATION_PATH>",
+        "sha256": "03ba33de25675eb7a965cf350f4b81f85c83b2ace66eb20fedee6ba0dc2e8bbb"
+      },
+      "bindings": {
+        "path": "<LOCAL_WORKSTATION_PATH>",
+        "sha256": "a37205539cfd566cd5752432639bb06988beb372150123e2cbd6c642dcb5e4f4"
+      }
+    }
+  },
+  "I04": {
+    "main_scene": "<LOCAL_WORKSTATION_PATH>",
+    "variant": "I04",
+    "task_entry": "<LOCAL_WORKSTATION_PATH>",
+    "reference_batch_stage": "<LOCAL_WORKSTATION_PATH>",
+    "inputs": {
+      "states": {
+        "path": "<LOCAL_WORKSTATION_PATH>",
+        "sha256": "f03cd7025aec2c2d69a0c86abc9bd0510d48a562188971bac011d07957cdd3fc"
+      },
+      "exo_camera": {
+        "path": "<LOCAL_WORKSTATION_PATH>",
+        "sha256": "6df2ae967fef98dd53bea8032a00c17d2da6005a850626f7e374d71ca9417481"
+      },
+      "bindings": {
+        "path": "<LOCAL_WORKSTATION_PATH>",
+        "sha256": "33092897cf0113472ab11119ffb018bd9fd9310eacc62befc019ab8b58f1d7d4"
+      }
+    }
+  },
+  "I05": {
+    "main_scene": "<LOCAL_WORKSTATION_PATH>",
+    "variant": "I05",
+    "task_entry": "<LOCAL_WORKSTATION_PATH>",
+    "reference_batch_stage": "<LOCAL_WORKSTATION_PATH>",
+    "inputs": {
+      "states": {
+        "path": "<LOCAL_WORKSTATION_PATH>",
+        "sha256": "b967b8e7b2026da2085a66388618dd9731b278ca7d13023bc1ad431ae951178b"
+      },
+      "exo_camera": {
+        "path": "<LOCAL_WORKSTATION_PATH>",
+        "sha256": "7dc66af43c2d04f1b66a07e859f8e4d44dcf713b3c8aa41c77b6425783a9fa66"
+      },
+      "bindings": {
+        "path": "<LOCAL_WORKSTATION_PATH>",
+        "sha256": "4341e5e48257ae2a0414c4fd19253dbec5a56d6c2c587045fcf3a3695a9d7489"
+      }
+    }
+  },
+  "I06": {
+    "main_scene": "<LOCAL_WORKSTATION_PATH>",
+    "variant": "I06",
+    "task_entry": "<LOCAL_WORKSTATION_PATH>",
+    "reference_batch_stage": "<LOCAL_WORKSTATION_PATH>",
+    "inputs": {
+      "states": {
+        "path": "<LOCAL_WORKSTATION_PATH>",
+        "sha256": "7cc8468a4baf0f989ef614bd08477e8c93f52749c60b28341d08d350cba16389"
+      },
+      "exo_camera": {
+        "path": "<LOCAL_WORKSTATION_PATH>",
+        "sha256": "da5832e4574fce66698744bd74f3216642bb0bcd21c80f20cf56bcf944a72c1c"
+      },
+      "bindings": {
+        "path": "<LOCAL_WORKSTATION_PATH>",
+        "sha256": "33092897cf0113472ab11119ffb018bd9fd9310eacc62befc019ab8b58f1d7d4"
+      }
+    }
+  },
+  "I07": {
+    "main_scene": "<LOCAL_WORKSTATION_PATH>",
+    "variant": "I07",
+    "task_entry": "<LOCAL_WORKSTATION_PATH>",
+    "reference_batch_stage": "<LOCAL_WORKSTATION_PATH>",
+    "inputs": {
+      "states": {
+        "path": "<LOCAL_WORKSTATION_PATH>",
+        "sha256": "07243aad9ad1295e88af670919308a3642f76feae1ad1bd43df441ca095536b4"
+      },
+      "exo_camera": {
+        "path": "<LOCAL_WORKSTATION_PATH>",
+        "sha256": "8d621be68663508e9d3a9971824a1041f9f004a993cf649928d662641b612a69"
+      },
+      "bindings": {
+        "path": "<LOCAL_WORKSTATION_PATH>",
+        "sha256": "e3c74afec3db06a5bcb15ed2ac7db3a267abe2384157a297f1748061a58b15cd"
+      }
+    }
+  },
+  "I08": {
+    "main_scene": "<LOCAL_WORKSTATION_PATH>",
+    "variant": "I08",
+    "task_entry": "<LOCAL_WORKSTATION_PATH>",
+    "reference_batch_stage": "<LOCAL_WORKSTATION_PATH>",
+    "inputs": {
+      "states": {
+        "path": "<LOCAL_WORKSTATION_PATH>",
+        "sha256": "3dcebf46141baf9ba6997b851dfc6d5f82525995c5e2e5ddfd0b73c8228e9068"
+      },
+      "exo_camera": {
+        "path": "<LOCAL_WORKSTATION_PATH>",
+        "sha256": "f5f8c74a891f4924c815e5f25e66e4d6d68b77d4bc25d090f76353156847a8ac"
+      },
+      "bindings": {
+        "path": "<LOCAL_WORKSTATION_PATH>",
+        "sha256": "33092897cf0113472ab11119ffb018bd9fd9310eacc62befc019ab8b58f1d7d4"
+      }
+    }
+  },
+  "I09": {
+    "main_scene": "<LOCAL_WORKSTATION_PATH>",
+    "variant": "I09",
+    "task_entry": "<LOCAL_WORKSTATION_PATH>",
+    "reference_batch_stage": "<LOCAL_WORKSTATION_PATH>",
+    "inputs": {
+      "states": {
+        "path": "<LOCAL_WORKSTATION_PATH>",
+        "sha256": "8266c793549d71c486442b81fcac7c387545a812d7cef6653885c2fdc73b3672"
+      },
+      "exo_camera": {
+        "path": "<LOCAL_WORKSTATION_PATH>",
+        "sha256": "3e5552d9eafa6c9fd126bf14438f8b88bce96e7bc4b90cd8a3b5b41c1ea6975e"
+      },
+      "bindings": {
+        "path": "<LOCAL_WORKSTATION_PATH>",
+        "sha256": "a37205539cfd566cd5752432639bb06988beb372150123e2cbd6c642dcb5e4f4"
+      }
+    }
+  },
+  "I10": {
+    "main_scene": "<LOCAL_WORKSTATION_PATH>",
+    "variant": "I10",
+    "task_entry": "<LOCAL_WORKSTATION_PATH>",
+    "reference_batch_stage": "<LOCAL_WORKSTATION_PATH>",
+    "inputs": {
+      "states": {
+        "path": "<LOCAL_WORKSTATION_PATH>",
+        "sha256": "03a99c24b22d3fbecec60ef6a7d86538ccd948fd75daa688f7d3a44b847ca3f4"
+      },
+      "exo_camera": {
+        "path": "<LOCAL_WORKSTATION_PATH>",
+        "sha256": "bbbe3ac3d678a49029357cb65cf4400217388c1ffe6096f6f1a6fcb9d5f1bb0c"
+      },
+      "bindings": {
+        "path": "<LOCAL_WORKSTATION_PATH>",
+        "sha256": "a37205539cfd566cd5752432639bb06988beb372150123e2cbd6c642dcb5e4f4"
+      }
+    }
+  }
+}

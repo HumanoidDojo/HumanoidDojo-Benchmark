@@ -1,0 +1,853 @@
+{
+  "H01": {
+    "objects": [
+      "H_carton",
+      "dining_table"
+    ],
+    "goals": {},
+    "scoring_candidates": null,
+    "constraints": [],
+    "source_sha256": "9f1bbda6c1d44688afdcc95ba42f1e8110cb24b1bb94c9f184e1d791c0f945a2",
+    "instruction": "抱起桌面上的纸箱",
+    "scene": "reference_apartment"
+  },
+  "H02": {
+    "objects": [
+      "H_bowl",
+      "kitchen_sink"
+    ],
+    "goals": {},
+    "scoring_candidates": null,
+    "constraints": [],
+    "source_sha256": "9f1bbda6c1d44688afdcc95ba42f1e8110cb24b1bb94c9f184e1d791c0f945a2",
+    "instruction": "把桌上的碗放进厨房水池",
+    "scene": "reference_apartment"
+  },
+  "H03": {
+    "objects": [
+      "H_frying_pan",
+      "dining_table"
+    ],
+    "goals": {},
+    "scoring_candidates": null,
+    "constraints": [],
+    "source_sha256": "9f1bbda6c1d44688afdcc95ba42f1e8110cb24b1bb94c9f184e1d791c0f945a2",
+    "instruction": "握住灶台上平底锅的把手，将锅放到身后的餐桌上并松手",
+    "scene": "reference_apartment"
+  },
+  "H04": {
+    "objects": [
+      "H_soap"
+    ],
+    "goals": {},
+    "scoring_candidates": null,
+    "constraints": [],
+    "source_sha256": "9f1bbda6c1d44688afdcc95ba42f1e8110cb24b1bb94c9f184e1d791c0f945a2",
+    "instruction": "扶正倾倒的洗手液瓶",
+    "scene": "reference_apartment"
+  },
+  "H05": {
+    "objects": [
+      "H_doll_bed",
+      "left_desk"
+    ],
+    "goals": {},
+    "scoring_candidates": null,
+    "constraints": [
+      "初始小熊直立放置，放到桌上后姿态不限"
+    ],
+    "source_sha256": "9f1bbda6c1d44688afdcc95ba42f1e8110cb24b1bb94c9f184e1d791c0f945a2",
+    "instruction": "抓起床上直立的小熊玩偶，放到旁边桌上",
+    "scene": "reference_apartment"
+  },
+  "H06": {
+    "objects": [
+      "H_cup",
+      "coffee_table"
+    ],
+    "goals": {},
+    "scoring_candidates": null,
+    "constraints": [],
+    "source_sha256": "9f1bbda6c1d44688afdcc95ba42f1e8110cb24b1bb94c9f184e1d791c0f945a2",
+    "instruction": "把餐桌水杯搬到客厅沙发边几",
+    "scene": "reference_apartment"
+  },
+  "H07": {
+    "objects": [
+      "washer_door_0"
+    ],
+    "goals": {},
+    "scoring_candidates": null,
+    "constraints": [],
+    "source_sha256": "9f1bbda6c1d44688afdcc95ba42f1e8110cb24b1bb94c9f184e1d791c0f945a2",
+    "instruction": "弯腰打开洗衣机门",
+    "scene": "reference_apartment"
+  },
+  "H08": {
+    "objects": [
+      "fridge_door_0",
+      "H_fruit",
+      "kitchen_sink"
+    ],
+    "goals": {},
+    "scoring_candidates": null,
+    "constraints": [],
+    "source_sha256": "9f1bbda6c1d44688afdcc95ba42f1e8110cb24b1bb94c9f184e1d791c0f945a2",
+    "instruction": "打开冰箱，取出苹果放进水池",
+    "scene": "reference_apartment"
+  },
+  "H09": {
+    "objects": [
+      "H_doll_small",
+      "H_toy_bin",
+      "left_desk"
+    ],
+    "goals": {},
+    "scoring_candidates": null,
+    "constraints": [],
+    "source_sha256": "9f1bbda6c1d44688afdcc95ba42f1e8110cb24b1bb94c9f184e1d791c0f945a2",
+    "instruction": "将左侧台灯桌上的小熊玩偶放入凳子上的收纳箱，再双臂抱箱放到书桌上",
+    "scene": "reference_apartment"
+  },
+  "H10": {
+    "objects": [
+      "H_bottle",
+      "H_trash",
+      "H_trash_lid",
+      "H_trash_pedal"
+    ],
+    "goals": {},
+    "scoring_candidates": null,
+    "constraints": [
+      "foot_pedal_opens_lid"
+    ],
+    "source_sha256": "9f1bbda6c1d44688afdcc95ba42f1e8110cb24b1bb94c9f184e1d791c0f945a2",
+    "instruction": "拿起桌上瓶子，脚踩垃圾桶踏板，将瓶子投入桶内",
+    "scene": "reference_apartment"
+  },
+  "O01": {
+    "objects": [
+      "O10",
+      "O08"
+    ],
+    "goals": {},
+    "scoring_candidates": null,
+    "constraints": [],
+    "source_sha256": "140d4482ac4326a3d8a08130653b9674a347b05ab37198efecf5dd48e57daeeb",
+    "instruction": "把桌上胶带卷放进收纳筐",
+    "scene": "office"
+  },
+  "O02": {
+    "objects": [
+      "O11"
+    ],
+    "goals": {},
+    "scoring_candidates": null,
+    "constraints": [],
+    "source_sha256": "140d4482ac4326a3d8a08130653b9674a347b05ab37198efecf5dd48e57daeeb",
+    "instruction": "抓起桌上的马克笔，离开桌面并保持",
+    "scene": "office"
+  },
+  "O03": {
+    "objects": [
+      "O14",
+      "O05"
+    ],
+    "goals": {},
+    "scoring_candidates": null,
+    "constraints": [],
+    "source_sha256": "140d4482ac4326a3d8a08130653b9674a347b05ab37198efecf5dd48e57daeeb",
+    "instruction": "把桌上白板擦磁吸到白板",
+    "scene": "office"
+  },
+  "O04": {
+    "objects": [
+      "O16",
+      "S01"
+    ],
+    "goals": {},
+    "scoring_candidates": null,
+    "constraints": [],
+    "source_sha256": "140d4482ac4326a3d8a08130653b9674a347b05ab37198efecf5dd48e57daeeb",
+    "instruction": "取出斜靠的文件盒，放到旁边的 S01 办公桌并松手",
+    "scene": "office"
+  },
+  "O05": {
+    "objects": [
+      "O08",
+      "O17__meeting_table"
+    ],
+    "goals": {
+      "placement": {
+        "O17__meeting_table": {
+          "local_min": [
+            -0.70500002,
+            -0.40500001,
+            0.74000002
+          ],
+          "local_max": [
+            0.70500002,
+            0.40500001,
+            1.34000002
+          ],
+          "support_geom": "office_c268",
+          "description": "三把绿色椅子 O06、S03、S04 围着的会议桌桌面；距桌面边缘留2厘米，桌面约0.74米高。"
+        }
+      }
+    },
+    "scoring_candidates": null,
+    "constraints": [],
+    "source_sha256": "140d4482ac4326a3d8a08130653b9674a347b05ab37198efecf5dd48e57daeeb",
+    "instruction": "双手抱起三层抽屉柜上的收纳筐，放到前方三把绿色椅子围着的会议桌上，放稳并松手",
+    "scene": "office"
+  },
+  "O06": {
+    "objects": [
+      "S02",
+      "S01",
+      "O02"
+    ],
+    "goals": {},
+    "scoring_candidates": null,
+    "constraints": [],
+    "source_sha256": "140d4482ac4326a3d8a08130653b9674a347b05ab37198efecf5dd48e57daeeb",
+    "instruction": "推动靠窗工位的轮式人体工学椅到另一办公桌",
+    "scene": "office"
+  },
+  "O07": {
+    "objects": [
+      "O03__file_cabinet_left",
+      "O03__file_cabinet_right",
+      "O15"
+    ],
+    "goals": {},
+    "scoring_candidates": null,
+    "constraints": [
+      "single_hand_file"
+    ],
+    "source_sha256": "140d4482ac4326a3d8a08130653b9674a347b05ab37198efecf5dd48e57daeeb",
+    "instruction": "打开文件柜，单手取出文件盒",
+    "scene": "office"
+  },
+  "O08": {
+    "objects": [
+      "O_desk_right_drawer",
+      "O_stapler"
+    ],
+    "goals": {
+      "drawer_extract": {
+        "drawer": "O_desk_right_drawer",
+        "object": "O_stapler",
+        "open_distance_m": 0.24,
+        "local_min": [
+          -0.273,
+          -0.242,
+          0.006
+        ],
+        "local_max": [
+          0.273,
+          0.198,
+          0.17
+        ],
+        "lift_distance_m": 0.04,
+        "stable_hold_s": 1.0,
+        "fixture": "Printer_credenza",
+        "description": "Original right oak drawer in the LEFT WALL wooden printer credenza; pull toward east/+X, fully extract enlarged stapler."
+      }
+    },
+    "scoring_candidates": null,
+    "constraints": [],
+    "source_sha256": "140d4482ac4326a3d8a08130653b9674a347b05ab37198efecf5dd48e57daeeb",
+    "instruction": "打开左侧靠墙木质打印机桌柜的右抽屉，拿出大号订书机",
+    "scene": "office"
+  },
+  "O09": {
+    "objects": [
+      "O09",
+      "O06"
+    ],
+    "goals": {},
+    "scoring_candidates": null,
+    "constraints": [],
+    "source_sha256": "140d4482ac4326a3d8a08130653b9674a347b05ab37198efecf5dd48e57daeeb",
+    "instruction": "捡起地上轻靠垫，放到会议椅",
+    "scene": "office"
+  },
+  "O10": {
+    "objects": [
+      "O14",
+      "O05"
+    ],
+    "goals": {},
+    "scoring_candidates": null,
+    "constraints": [],
+    "source_sha256": "140d4482ac4326a3d8a08130653b9674a347b05ab37198efecf5dd48e57daeeb",
+    "instruction": "拿起桌上的白板擦，擦除白板上的 Robot",
+    "scene": "office"
+  },
+  "R01": {
+    "objects": [
+      "R09",
+      "R08"
+    ],
+    "goals": {},
+    "scoring_candidates": null,
+    "constraints": [],
+    "source_sha256": "b15f854072d14e8a48848240f660e64af5b9e95a034fa5fcc069d54d7453f7da",
+    "instruction": "把柜台盒装商品放进旁边购物篮",
+    "scene": "retail"
+  },
+  "R02": {
+    "objects": [
+      "R21",
+      "R13"
+    ],
+    "goals": {},
+    "scoring_candidates": null,
+    "constraints": [],
+    "source_sha256": "b15f854072d14e8a48848240f660e64af5b9e95a034fa5fcc069d54d7453f7da",
+    "instruction": "把货架瓶装饮料放进旁边购物篮",
+    "scene": "retail"
+  },
+  "R03": {
+    "objects": [
+      "R08"
+    ],
+    "goals": {},
+    "scoring_candidates": null,
+    "constraints": [],
+    "source_sha256": "b15f854072d14e8a48848240f660e64af5b9e95a034fa5fcc069d54d7453f7da",
+    "instruction": "抓住并提起购物篮",
+    "scene": "retail"
+  },
+  "R04": {
+    "objects": [
+      "R20",
+      "R01"
+    ],
+    "goals": {},
+    "scoring_candidates": null,
+    "constraints": [],
+    "source_sha256": "b15f854072d14e8a48848240f660e64af5b9e95a034fa5fcc069d54d7453f7da",
+    "instruction": "从靠近收银台的一排货架取盒装商品，放到收银台",
+    "scene": "retail"
+  },
+  "R05": {
+    "objects": [
+      "R10",
+      "R05"
+    ],
+    "goals": {
+      "placement": {
+        "R05": {
+          "local_min": [
+            -1.2874990949270417,
+            -0.45000056274689326,
+            0.669999958
+          ],
+          "local_max": [
+            1.2875012329270417,
+            -0.012500850639696756,
+            1.124999952
+          ]
+        }
+      }
+    },
+    "scoring_candidates": null,
+    "constraints": [],
+    "source_sha256": "b15f854072d14e8a48848240f660e64af5b9e95a034fa5fcc069d54d7453f7da",
+    "instruction": "把柜台饮料瓶竖直放在身后指定货架的目标空层，松手并保持稳定。",
+    "scene": "retail"
+  },
+  "R06": {
+    "objects": [
+      "R07",
+      "R01"
+    ],
+    "goals": {},
+    "scoring_candidates": null,
+    "constraints": [],
+    "source_sha256": "b15f854072d14e8a48848240f660e64af5b9e95a034fa5fcc069d54d7453f7da",
+    "instruction": "弯腰提起地上购物篮，放到收银台",
+    "scene": "retail"
+  },
+  "R07": {
+    "objects": [
+      "R06_hinge",
+      "R12",
+      "R01"
+    ],
+    "goals": {
+      "placement": {
+        "R01": {
+          "local_min": [
+            -1.0,
+            -0.39999996,
+            0.909999997
+          ],
+          "local_max": [
+            1.0,
+            0.39999996,
+            1.509999997
+          ],
+          "support_geom": "retail_c252"
+        }
+      }
+    },
+    "scoring_candidates": null,
+    "constraints": [],
+    "source_sha256": "b15f854072d14e8a48848240f660e64af5b9e95a034fa5fcc069d54d7453f7da",
+    "instruction": "抓把手打开冰柜门，取出指定饮料瓶，放到R01收银台上，松手并保持稳定。",
+    "scene": "retail"
+  },
+  "R08": {
+    "objects": [
+      "R_scanner",
+      "R_barcode_box"
+    ],
+    "goals": {
+      "barcode_scan": {
+        "scanner": "R_scanner",
+        "box": "R_barcode_box",
+        "optical_origin": [
+          0.115,
+          0,
+          0.195
+        ],
+        "optical_axis": [
+          1,
+          0,
+          0
+        ],
+        "barcode_center": [
+          0,
+          0,
+          0.1306
+        ],
+        "barcode_normal": [
+          0,
+          0,
+          1
+        ],
+        "barcode_u": [
+          1,
+          0,
+          0
+        ],
+        "barcode_v": [
+          0,
+          1,
+          0
+        ],
+        "barcode_size": [
+          0.2,
+          0.13
+        ],
+        "min_distance_m": 0.04,
+        "max_distance_m": 0.45,
+        "max_incidence_deg": 90.0,
+        "dwell_s": 0.0,
+        "barcode_value": "HB-R11-20261121",
+        "completion_policy": "optical_hit"
+      }
+    },
+    "scoring_candidates": null,
+    "constraints": [],
+    "source_sha256": "b15f854072d14e8a48848240f660e64af5b9e95a034fa5fcc069d54d7453f7da",
+    "instruction": "用扫码枪扫描箱子顶部条形码，光轴有效命中即可。",
+    "scene": "retail"
+  },
+  "R09": {
+    "objects": [
+      "R11",
+      "R13"
+    ],
+    "goals": {},
+    "scoring_candidates": [
+      "SHOP_STOCK_008",
+      "R11"
+    ],
+    "constraints": [],
+    "source_sha256": "b15f854072d14e8a48848240f660e64af5b9e95a034fa5fcc069d54d7453f7da",
+    "instruction": "从货架最下层两侧可乐区域之间正中间的2个盒装商品中任选一个，放到靠墙购物篮里。",
+    "scene": "retail"
+  },
+  "R10": {
+    "objects": [
+      "R10_shopping_cart",
+      "R20",
+      "R23",
+      "R01"
+    ],
+    "goals": {
+      "push": {
+        "R10_shopping_cart": {
+          "position_xy": [
+            3.18,
+            1.5
+          ],
+          "radius": 0.3,
+          "min_distance_m": 1.2
+        }
+      },
+      "placement": {
+        "R01": {
+          "local_min": [
+            -1.02,
+            -0.42,
+            0.91
+          ],
+          "local_max": [
+            1.02,
+            0.42,
+            1.35
+          ],
+          "support_geom": "retail_c252",
+          "region_role": "navigation_reference_only"
+        },
+        "R10_shopping_cart": {
+          "local_min": [
+            -0.23,
+            -0.215,
+            0.55
+          ],
+          "local_max": [
+            0.31,
+            0.215,
+            0.82
+          ]
+        }
+      },
+      "r10_cart": {
+        "version": "r10-cart-two-boxes-v10-dock-area-20261124",
+        "cart": "R10_shopping_cart",
+        "start_xy": [
+          4.68,
+          1.5
+        ],
+        "dock_xy": [
+          3.18,
+          1.5
+        ],
+        "push_axis_xy": [
+          -1.0,
+          0.0
+        ],
+        "push_distance_m": 1.5,
+        "handle_site": "R10_shopping_cart_push_handle",
+        "handle_geom": "R10_cart_handle_bar",
+        "ground_body": "Architecture",
+        "cargo_region_local": [
+          [
+            -0.3,
+            -0.24,
+            0.55
+          ],
+          [
+            0.34,
+            0.24,
+            0.82
+          ]
+        ],
+        "basket_rim_local_z": 0.82,
+        "checkout_body": "R01",
+        "checkout_support_geom": "retail_c252",
+        "dock_radius_m": 0.3,
+        "lateral_motion_policy": "telemetry_only",
+        "start_radius_m": 0.12,
+        "cart_handling_policy": "telemetry_only",
+        "heading_motion_policy": "telemetry_only",
+        "backward_motion_policy": "allowed",
+        "cargo_transport_policy": "telemetry_only",
+        "driven_path_fraction_min": 0.8,
+        "push_contact_gap_s": 0.15,
+        "wheel_support_policy": "aggregate_ground_load",
+        "minimum_push_progress_m": 1.2,
+        "cargo_ids": [
+          "R20",
+          "R23"
+        ],
+        "one_item_at_a_time": false,
+        "unload_order_policy": "independent_boxes",
+        "unloading_requires_docked_cart": false,
+        "instruction_en": "Push the shopping cart to the checkout counter. Place both boxed products from the cart on the checkout counter.",
+        "cart_stop_policy": "not_required",
+        "stop_required": false,
+        "post_arrival_cart_policy": "unrestricted",
+        "placement_policy": "actual_checkout_surface_support"
+      }
+    },
+    "scoring_candidates": null,
+    "constraints": [
+      "cart_push_to_checkout",
+      "both_boxes_on_checkout"
+    ],
+    "source_sha256": "b15f854072d14e8a48848240f660e64af5b9e95a034fa5fcc069d54d7453f7da",
+    "instruction": "将购物车推到收银台停靠区，将车内两个盒装商品放到收银台",
+    "scene": "retail"
+  },
+  "I01": {
+    "objects": [
+      "F31_part_4_0",
+      "F32_bin",
+      "F31_bin_4",
+      "F32_cart"
+    ],
+    "goals": {
+      "placement": {
+        "F32_bin": {
+          "local_min": [
+            -0.171,
+            -0.286,
+            0.006
+          ],
+          "local_max": [
+            0.171,
+            0.286,
+            0.07100000000000001
+          ]
+        }
+      }
+    },
+    "scoring_candidates": [
+      "F31_part_4_0",
+      "F31_part_4_1"
+    ],
+    "constraints": [],
+    "source_sha256": "ef33fe4596360e53631a4c9cd533615c3c77d458dc8dfe6b4f800869fb21042f",
+    "instruction": "从面对靠右墙零件桌时左侧的带毂链轮宽浅料盒中取出一个平放零件，放入旁边唯一小推车上的接收盒",
+    "scene": "factory"
+  },
+  "I02": {
+    "objects": [
+      "F31_part_5_0",
+      "F32_bin",
+      "F31_bin_5",
+      "F32_cart"
+    ],
+    "goals": {
+      "placement": {
+        "F32_bin": {
+          "local_min": [
+            -0.171,
+            -0.286,
+            0.006
+          ],
+          "local_max": [
+            0.171,
+            0.286,
+            0.07100000000000001
+          ]
+        }
+      }
+    },
+    "scoring_candidates": [
+      "F31_part_5_0",
+      "F31_part_5_1"
+    ],
+    "constraints": [],
+    "source_sha256": "ef33fe4596360e53631a4c9cd533615c3c77d458dc8dfe6b4f800869fb21042f",
+    "instruction": "从面对靠右墙零件桌时左侧的多孔气动歧管宽浅料盒中取出一个平放零件，放入旁边唯一小推车上的接收盒",
+    "scene": "factory"
+  },
+  "I03": {
+    "objects": [
+      "F31_part_6_0",
+      "F32_bin",
+      "F31_bin_6",
+      "F32_cart"
+    ],
+    "goals": {
+      "placement": {
+        "F32_bin": {
+          "local_min": [
+            -0.171,
+            -0.286,
+            0.006
+          ],
+          "local_max": [
+            0.171,
+            0.286,
+            0.07100000000000001
+          ]
+        }
+      }
+    },
+    "scoring_candidates": [
+      "F31_part_6_0",
+      "F31_part_6_1"
+    ],
+    "constraints": [],
+    "source_sha256": "ef33fe4596360e53631a4c9cd533615c3c77d458dc8dfe6b4f800869fb21042f",
+    "instruction": "从面对靠右墙零件桌时左侧的桥形安装架宽浅料盒中取出一个平放零件，放入旁边唯一小推车上的接收盒",
+    "scene": "factory"
+  },
+  "I04": {
+    "objects": [
+      "F09",
+      "F03"
+    ],
+    "goals": {},
+    "scoring_candidates": null,
+    "constraints": [
+      "bimanual_box_carry",
+      "no_box_handles"
+    ],
+    "source_sha256": "ef33fe4596360e53631a4c9cd533615c3c77d458dc8dfe6b4f800869fb21042f",
+    "instruction": "把货架纸箱抱到传送带",
+    "scene": "factory"
+  },
+  "I05": {
+    "objects": [
+      "F10",
+      "F04"
+    ],
+    "goals": {
+      "placement": {
+        "F04": {
+          "local_min": [
+            1.03,
+            -0.36,
+            0.75
+          ],
+          "local_max": [
+            1.47,
+            0.36,
+            1.15
+          ]
+        }
+      }
+    },
+    "scoring_candidates": null,
+    "constraints": [
+      "bimanual_box_carry",
+      "no_box_handles"
+    ],
+    "source_sha256": "ef33fe4596360e53631a4c9cd533615c3c77d458dc8dfe6b4f800869fb21042f",
+    "instruction": "从传送带右侧双臂抱起中号纸箱，放到右侧货柜第二层的预留空位",
+    "scene": "factory"
+  },
+  "I06": {
+    "objects": [
+      "F07_hinge"
+    ],
+    "goals": {},
+    "scoring_candidates": null,
+    "constraints": [],
+    "source_sha256": "ef33fe4596360e53631a4c9cd533615c3c77d458dc8dfe6b4f800869fb21042f",
+    "instruction": "打开门并进入仓库",
+    "scene": "factory"
+  },
+  "I07": {
+    "objects": [
+      "PALLET_upper_S21_0_6",
+      "F02"
+    ],
+    "goals": {
+      "placement": {
+        "F02": {
+          "local_min": [
+            -1.5,
+            -0.4,
+            0.75
+          ],
+          "local_max": [
+            -0.8,
+            0.2,
+            1.3
+          ]
+        }
+      }
+    },
+    "scoring_candidates": null,
+    "constraints": [
+      "bimanual_box_carry",
+      "no_box_handles"
+    ],
+    "source_sha256": "ef33fe4596360e53631a4c9cd533615c3c77d458dc8dfe6b4f800869fb21042f",
+    "instruction": "双臂抱起码垛上层靠机器人一排右侧的中号纸箱，放到货架上",
+    "scene": "factory"
+  },
+  "I08": {
+    "objects": [
+      "F06"
+    ],
+    "goals": {
+      "push": {
+        "F06": {
+          "position_xy": [
+            5.4,
+            5.6
+          ],
+          "destination": "F03"
+        }
+      }
+    },
+    "scoring_candidates": null,
+    "constraints": [],
+    "source_sha256": "ef33fe4596360e53631a4c9cd533615c3c77d458dc8dfe6b4f800869fb21042f",
+    "instruction": "推四轮手推车到传送带旁",
+    "scene": "factory"
+  },
+  "I09": {
+    "objects": [
+      "F13",
+      "F14",
+      "F15",
+      "F12",
+      "F05"
+    ],
+    "goals": {
+      "push": {
+        "F05": {
+          "position_xy": [
+            8.021904635995835,
+            1.2823500148103446
+          ]
+        }
+      }
+    },
+    "scoring_candidates": null,
+    "constraints": [
+      "upper_cart_deck"
+    ],
+    "source_sha256": "ef33fe4596360e53631a4c9cd533615c3c77d458dc8dfe6b4f800869fb21042f",
+    "instruction": "三个零件依次入筐，筐放双层小车上层，再推车到零件桌旁",
+    "scene": "factory"
+  },
+  "I10": {
+    "objects": [
+      "PALLET_upper_S21_1_15",
+      "S21_1_15",
+      "F03"
+    ],
+    "goals": {
+      "placement": {
+        "S21_1_15": {
+          "local_min": [
+            -0.068,
+            -0.068,
+            0.26
+          ],
+          "local_max": [
+            0.092,
+            0.092,
+            0.6
+          ],
+          "support_geoms": [
+            "factory_c357"
+          ]
+        }
+      }
+    },
+    "scoring_candidates": null,
+    "constraints": [
+      "bimanual_box_carry",
+      "no_box_handles",
+      "designated_pallet_slot"
+    ],
+    "source_sha256": "ef33fe4596360e53631a4c9cd533615c3c77d458dc8dfe6b4f800869fb21042f",
+    "instruction": "双臂抱起传送带最左端的中号纸箱，搬到码垛右上角朝俯视图上方边缘外移10厘米的最上层指定空位，放稳并松手",
+    "scene": "factory"
+  }
+}

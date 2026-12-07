@@ -1,0 +1,12 @@
+{
+  "repository": "HumanoidLab/HumanoidDojo-Scenes",
+  "previous_revision": "b2ba8695bb72b1552d02c438b3d5685657590fc2",
+  "revision": "9a4300c44755ea0e873b09584b054265ef746cec",
+  "commit_url": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes/commit/9a4300c44755ea0e873b09584b054265ef746cec",
+  "changed_paths": [
+    "scenes/v1.0/manifests/full40-render-files.json"
+  ],
+  "sha256": "98ececb896eeb1982814c788f4324ffeeed015c09567b932853d90705fc9b17c",
+  "remote_bytes_verified": true,
+  "archive_payload_changed": false
+}

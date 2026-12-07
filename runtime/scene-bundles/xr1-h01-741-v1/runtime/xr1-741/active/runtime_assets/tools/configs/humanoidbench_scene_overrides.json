@@ -1,0 +1,19 @@
+{
+  "retail": {
+    "source_sha256": "b15f854072d14e8a48848240f660e64af5b9e95a034fa5fcc069d54d7453f7da",
+    "description": "Shared retail checkout geometry: rotate scanner counterclockwise 90 degrees; halve carton height with unchanged bottom, and move carton 180 mm toward the R08 authored robot spawn. Task goals and scanner aiming aid remain task-specific.",
+    "reset": {
+      "R_scanner": {
+        "position": [1.77, 1.22, 0.912],
+        "quaternion": [0.7071067811865476, 0.0, 0.0, 0.7071067811865476]
+      },
+      "R_barcode_box": {
+        "position": [2.287605761496626, 1.4799650367530612, 0.912],
+        "quaternion": [1.0, 0.0, 0.0, 0.0]
+      }
+    },
+    "object_scales": {
+      "R_barcode_box": [1.0, 1.0, 0.5]
+    }
+  }
+}

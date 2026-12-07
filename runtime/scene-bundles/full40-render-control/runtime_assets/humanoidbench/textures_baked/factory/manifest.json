@@ -1,0 +1,215 @@
+{
+  "scene": "factory",
+  "blend": "source/blender_master/factory.blend",
+  "blend_sha256": "f30cd8f320d0d1bbad93b1c9ff40c67c6eeea420ddcebda4411f6d93fa9925c2",
+  "method": "Cycles EMIT albedo and tangent NORMAL on UV tiles; subtle normal-to-color relief; no world shadow bake",
+  "mapping": {
+    "factory_aluminum": "aluminum",
+    "factory_black": "black",
+    "factory_blue": "blue",
+    "factory_concrete": "concrete",
+    "factory_dark": "dark",
+    "factory_glass": "glass",
+    "factory_green": "green",
+    "factory_kraft": "kraft",
+    "factory_lamp": "lamp",
+    "factory_oak": "oak",
+    "factory_orange": "orange",
+    "factory_paper": "paper",
+    "factory_red": "red",
+    "factory_rubber": "rubber",
+    "factory_ship": "ship",
+    "factory_steel": "steel",
+    "factory_TASK_cream": "TASK_cream",
+    "factory_TASK_kraft": "TASK_kraft",
+    "factory_wall": "wall",
+    "factory_white": "white",
+    "factory_yellow": "yellow"
+  },
+  "materials": {
+    "TASK_cream": {
+      "albedo": "textures_baked/factory/6e47308b6e93_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/factory/6e47308b6e93_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.800000011920929,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "TASK_kraft": {
+      "albedo": "textures_baked/factory/2d3b0eb3506d_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/factory/2d3b0eb3506d_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.8500000238418579,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "aluminum": {
+      "albedo": "textures_baked/factory/faaa92f6df65_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/factory/faaa92f6df65_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.25,
+      "roughness_map": false,
+      "metallic": 0.75
+    },
+    "black": {
+      "albedo": "textures_baked/factory/c006c7e3ab14_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/factory/c006c7e3ab14_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.3799999952316284,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "blue": {
+      "albedo": "textures_baked/factory/16477688c0e0_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/factory/16477688c0e0_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.41999998688697815,
+      "roughness_map": false,
+      "metallic": 0.30000001192092896
+    },
+    "concrete": {
+      "albedo": "textures_baked/factory/ff298e4c4f97_albedo.png",
+      "normal": "textures_baked/factory/ff298e4c4f97_normal.png",
+      "texture": "textures_baked/factory/ff298e4c4f97_mujoco.png",
+      "resolution": 1024,
+      "roughness": 0.7200000286102295,
+      "roughness_map": true,
+      "metallic": 0.0
+    },
+    "dark": {
+      "albedo": "textures_baked/factory/e6bb5689beec_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/factory/e6bb5689beec_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.44999998807907104,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "glass": {
+      "skipped": "transparent material retained in MuJoCo"
+    },
+    "green": {
+      "albedo": "textures_baked/factory/ba4788b226aa_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/factory/ba4788b226aa_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.44999998807907104,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "kraft": {
+      "albedo": "textures_baked/factory/9686e554a587_albedo.png",
+      "normal": "textures_baked/factory/9686e554a587_normal.png",
+      "texture": "textures_baked/factory/9686e554a587_mujoco.png",
+      "resolution": 1024,
+      "roughness": 0.800000011920929,
+      "roughness_map": true,
+      "metallic": 0.0
+    },
+    "lamp": {
+      "albedo": "textures_baked/factory/c98e85f24900_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/factory/c98e85f24900_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.30000001192092896,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "oak": {
+      "albedo": "textures_baked/factory/df8776454047_albedo.png",
+      "normal": "textures_baked/factory/df8776454047_normal.png",
+      "texture": "textures_baked/factory/df8776454047_mujoco.png",
+      "resolution": 1024,
+      "roughness": 0.41999998688697815,
+      "roughness_map": true,
+      "metallic": 0.0
+    },
+    "orange": {
+      "albedo": "textures_baked/factory/1b4c9133da73_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/factory/1b4c9133da73_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.47999998927116394,
+      "roughness_map": false,
+      "metallic": 0.15000000596046448
+    },
+    "paper": {
+      "albedo": "textures_baked/factory/382635c9325b_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/factory/382635c9325b_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.8500000238418579,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "red": {
+      "albedo": "textures_baked/factory/b1f51a511f1d_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/factory/b1f51a511f1d_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.4000000059604645,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "rubber": {
+      "albedo": "textures_baked/factory/058ce9bd95f5_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/factory/058ce9bd95f5_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.8600000143051147,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "ship": {
+      "albedo": "textures_baked/factory/e5d5b971139e_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/factory/e5d5b971139e_mujoco.png",
+      "resolution": 1024,
+      "roughness": 0.6000000238418579,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "steel": {
+      "albedo": "textures_baked/factory/b86262f9bc89_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/factory/b86262f9bc89_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.25999999046325684,
+      "roughness_map": false,
+      "metallic": 0.8500000238418579
+    },
+    "wall": {
+      "albedo": "textures_baked/factory/4d8aaa64f685_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/factory/4d8aaa64f685_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.8199999928474426,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "white": {
+      "albedo": "textures_baked/factory/018fa96a4471_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/factory/018fa96a4471_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.47999998927116394,
+      "roughness_map": false,
+      "metallic": 0.0
+    },
+    "yellow": {
+      "albedo": "textures_baked/factory/c685a2c9bab2_albedo.png",
+      "normal": null,
+      "texture": "textures_baked/factory/c685a2c9bab2_mujoco.png",
+      "resolution": 16,
+      "roughness": 0.5,
+      "roughness_map": false,
+      "metallic": 0.0
+    }
+  },
+  "errors": []
+}

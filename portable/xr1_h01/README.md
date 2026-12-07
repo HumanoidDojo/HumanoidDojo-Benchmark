@@ -28,11 +28,11 @@ python3.11 -m venv /absolute/isaac-env
 
 ## 下载与安装
 
-`release.json`固定场景包及SONIC控制器快照的revision、大小与SHA256，并记录正式checkpoint三份文件的大小与SHA256。场景包不包含模型权重。场景仓库维持现有可见性；私有仓库需要具有读取权限的token文件。不要把token加入Git或命令行参数值。
+`release.json`固定场景包及SONIC控制器快照的revision、大小与SHA256，并记录正式checkpoint三份文件的大小与SHA256。场景包仅保留资源，不包含运行算法代码或模型权重；install.py 会验证资源并从当前 Git 仓库组装运行代码。场景仓库维持现有可见性；私有仓库需要具有读取权限的token文件。不要把token加入Git或命令行参数值。
 
 ```bash
 python3 -I -B fetch.py --output /absolute/downloads/xr1-h01 --token-file /absolute/private/hf-token
-python3 -I -B install.py --archive /absolute/downloads/xr1-h01/xr1-h01-741-v1.tar.gz --workspace /absolute/workspaces/xr1-h01
+python3 -I -B install.py --archive /absolute/downloads/xr1-h01/xr1-h01-741-v1-assets.tar.gz --workspace /absolute/workspaces/xr1-h01
 ```
 
 安装目录必须不存在，且位于Git检出目录之外。安装器先验证归档与每个文件，再安装代码模板并替换工作目录前缀。USD引用均在包内相对解析。SONIC的两个ONNX文件直接从NVIDIA官方仓库的固定commit下载；清单保留官方URL与哈希，安装器独立校验后复制。XR-1正式权重遵循项目不分发XR-1 checkpoint的约定，由使用者向权重所有者取得，单独放置；不要用checkpoint-50替代。

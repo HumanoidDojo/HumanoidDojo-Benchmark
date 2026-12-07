@@ -1,0 +1,566 @@
+{
+  "entry": "Office.usdc",
+  "reference_camera": "/World/ReviewCameras/Overview",
+  "meters_per_unit": 1,
+  "up_axis": "Z",
+  "target": "Isaac Sim 5.1.0 / Kit 107.3.3",
+  "counts": {
+    "DomeLight": 1,
+    "RectLight": 9
+  },
+  "lights": [
+    {
+      "path": "/World/Lighting/Exterior",
+      "type": "DomeLight",
+      "transform_row_vector_world": [
+        [
+          0.9848077514785853,
+          -0.173648186364537,
+          0.0,
+          0.0
+        ],
+        [
+          0.17364818636453702,
+          0.9848077514785856,
+          -2.220446049250313e-16,
+          0.0
+        ],
+        [
+          3.8557642937261825e-17,
+          2.186712481041709e-16,
+          1.0000000000000002,
+          0.0
+        ],
+        [
+          4.0,
+          3.0,
+          1.5499999523162842,
+          1.0
+        ]
+      ],
+      "intensity": 0.8500000238418579,
+      "light_exposure_ev": 0.0,
+      "normalize": false,
+      "color_linear": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "enable_color_temperature": false,
+      "color_temperature_K": 6500.0,
+      "diffuse": 0.0,
+      "specular": 1.0,
+      "visibleInPrimaryRay": true,
+      "effective_intensity": 0.8500000238418579,
+      "environment_asset": "textures/urban_courtyard_02.hdr",
+      "format": "latlong",
+      "variant_selections": {
+        "panoramaConvention": "kit107"
+      }
+    },
+    {
+      "path": "/World/Lighting/L01/Emitter",
+      "type": "RectLight",
+      "transform_row_vector_world": [
+        [
+          -0.9999999999999962,
+          -1.2246467991473485e-16,
+          -8.731369252131791e-08,
+          0.0
+        ],
+        [
+          -8.720475588003857e-08,
+          -0.04993732731450018,
+          0.9987523533592684,
+          0.0
+        ],
+        [
+          -4.360212564786566e-09,
+          0.9987523533592721,
+          0.04993732731449999,
+          0.0
+        ],
+        [
+          1.3333333730697632,
+          5.917003917960541,
+          1.9000000953674316,
+          1.0
+        ]
+      ],
+      "intensity": 154.12852478027344,
+      "light_exposure_ev": 0.0,
+      "normalize": true,
+      "color_linear": [
+        0.8600000143051147,
+        0.9200000166893005,
+        1.0
+      ],
+      "enable_color_temperature": false,
+      "color_temperature_K": 6500.0,
+      "diffuse": 1.0,
+      "specular": 0.0,
+      "visibleInPrimaryRay": false,
+      "effective_intensity": 154.12852478027344,
+      "position_m": [
+        1.3333333730697632,
+        5.917003917960541,
+        1.9000000953674316
+      ],
+      "direction_world": [
+        4.360212564786567e-09,
+        -0.9987523533592724,
+        -0.049937327314500006
+      ],
+      "width_m": 2.3584001064300537,
+      "height_m": 1.4016001224517822
+    },
+    {
+      "path": "/World/Lighting/L02/Emitter_001",
+      "type": "RectLight",
+      "transform_row_vector_world": [
+        [
+          -0.9999999999999962,
+          -1.2246467991473485e-16,
+          -8.731369252131791e-08,
+          0.0
+        ],
+        [
+          -8.720475588003857e-08,
+          -0.04993732731450018,
+          0.9987523533592684,
+          0.0
+        ],
+        [
+          -4.360212564786566e-09,
+          0.9987523533592721,
+          0.04993732731449999,
+          0.0
+        ],
+        [
+          4.0,
+          5.917003917960541,
+          1.9000000953674316,
+          1.0
+        ]
+      ],
+      "intensity": 154.1285400390625,
+      "light_exposure_ev": 0.0,
+      "normalize": true,
+      "color_linear": [
+        0.8600000143051147,
+        0.9200000166893005,
+        1.0
+      ],
+      "enable_color_temperature": false,
+      "color_temperature_K": 6500.0,
+      "diffuse": 1.0,
+      "specular": 0.0,
+      "visibleInPrimaryRay": false,
+      "effective_intensity": 154.1285400390625,
+      "position_m": [
+        4.0,
+        5.917003917960541,
+        1.9000000953674316
+      ],
+      "direction_world": [
+        4.360212564786567e-09,
+        -0.9987523533592724,
+        -0.049937327314500006
+      ],
+      "width_m": 2.358400344848633,
+      "height_m": 1.4016001224517822
+    },
+    {
+      "path": "/World/Lighting/L03/Emitter_002",
+      "type": "RectLight",
+      "transform_row_vector_world": [
+        [
+          -0.9999999999999962,
+          -1.2246467991473485e-16,
+          -8.731369252131791e-08,
+          0.0
+        ],
+        [
+          -8.720475588003857e-08,
+          -0.04993732731450018,
+          0.9987523533592684,
+          0.0
+        ],
+        [
+          -4.360212564786566e-09,
+          0.9987523533592721,
+          0.04993732731449999,
+          0.0
+        ],
+        [
+          6.666666507720947,
+          5.917003917960541,
+          1.9000000953674316,
+          1.0
+        ]
+      ],
+      "intensity": 154.1285400390625,
+      "light_exposure_ev": 0.0,
+      "normalize": true,
+      "color_linear": [
+        0.8600000143051147,
+        0.9200000166893005,
+        1.0
+      ],
+      "enable_color_temperature": false,
+      "color_temperature_K": 6500.0,
+      "diffuse": 1.0,
+      "specular": 0.0,
+      "visibleInPrimaryRay": false,
+      "effective_intensity": 154.1285400390625,
+      "position_m": [
+        6.666666507720947,
+        5.917003917960541,
+        1.9000000953674316
+      ],
+      "direction_world": [
+        4.360212564786567e-09,
+        -0.9987523533592724,
+        -0.049937327314500006
+      ],
+      "width_m": 2.358400344848633,
+      "height_m": 1.4016001224517822
+    },
+    {
+      "path": "/World/Lighting/L04/Emitter_003",
+      "type": "RectLight",
+      "transform_row_vector_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          2.0,
+          2.0,
+          2.8399999141693115,
+          1.0
+        ]
+      ],
+      "intensity": 27.692960739135742,
+      "light_exposure_ev": 0.0,
+      "normalize": true,
+      "color_linear": [
+        1.0,
+        0.9200000166893005,
+        0.8199999928474426
+      ],
+      "enable_color_temperature": false,
+      "color_temperature_K": 6500.0,
+      "diffuse": 1.0,
+      "specular": 1.0,
+      "visibleInPrimaryRay": false,
+      "effective_intensity": 27.692960739135742,
+      "position_m": [
+        2.0,
+        2.0,
+        2.8399999141693115
+      ],
+      "direction_world": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "width_m": 1.0,
+      "height_m": 0.06199999898672104
+    },
+    {
+      "path": "/World/Lighting/L05/Emitter_004",
+      "type": "RectLight",
+      "transform_row_vector_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          2.0,
+          4.5,
+          2.8399999141693115,
+          1.0
+        ]
+      ],
+      "intensity": 27.692960739135742,
+      "light_exposure_ev": 0.0,
+      "normalize": true,
+      "color_linear": [
+        1.0,
+        0.9200000166893005,
+        0.8199999928474426
+      ],
+      "enable_color_temperature": false,
+      "color_temperature_K": 6500.0,
+      "diffuse": 1.0,
+      "specular": 1.0,
+      "visibleInPrimaryRay": false,
+      "effective_intensity": 27.692960739135742,
+      "position_m": [
+        2.0,
+        4.5,
+        2.8399999141693115
+      ],
+      "direction_world": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "width_m": 1.0,
+      "height_m": 0.06199999898672104
+    },
+    {
+      "path": "/World/Lighting/L06/Emitter_005",
+      "type": "RectLight",
+      "transform_row_vector_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          4.0,
+          2.0,
+          2.8399999141693115,
+          1.0
+        ]
+      ],
+      "intensity": 27.692960739135742,
+      "light_exposure_ev": 0.0,
+      "normalize": true,
+      "color_linear": [
+        1.0,
+        0.9200000166893005,
+        0.8199999928474426
+      ],
+      "enable_color_temperature": false,
+      "color_temperature_K": 6500.0,
+      "diffuse": 1.0,
+      "specular": 1.0,
+      "visibleInPrimaryRay": false,
+      "effective_intensity": 27.692960739135742,
+      "position_m": [
+        4.0,
+        2.0,
+        2.8399999141693115
+      ],
+      "direction_world": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "width_m": 1.0,
+      "height_m": 0.06199999898672104
+    },
+    {
+      "path": "/World/Lighting/L07/Emitter_006",
+      "type": "RectLight",
+      "transform_row_vector_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          4.0,
+          4.5,
+          2.8399999141693115,
+          1.0
+        ]
+      ],
+      "intensity": 27.692960739135742,
+      "light_exposure_ev": 0.0,
+      "normalize": true,
+      "color_linear": [
+        1.0,
+        0.9200000166893005,
+        0.8199999928474426
+      ],
+      "enable_color_temperature": false,
+      "color_temperature_K": 6500.0,
+      "diffuse": 1.0,
+      "specular": 1.0,
+      "visibleInPrimaryRay": false,
+      "effective_intensity": 27.692960739135742,
+      "position_m": [
+        4.0,
+        4.5,
+        2.8399999141693115
+      ],
+      "direction_world": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "width_m": 1.0,
+      "height_m": 0.06199999898672104
+    },
+    {
+      "path": "/World/Lighting/L08/Emitter_007",
+      "type": "RectLight",
+      "transform_row_vector_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          6.0,
+          2.0,
+          2.8399999141693115,
+          1.0
+        ]
+      ],
+      "intensity": 27.692960739135742,
+      "light_exposure_ev": 0.0,
+      "normalize": true,
+      "color_linear": [
+        1.0,
+        0.9200000166893005,
+        0.8199999928474426
+      ],
+      "enable_color_temperature": false,
+      "color_temperature_K": 6500.0,
+      "diffuse": 1.0,
+      "specular": 1.0,
+      "visibleInPrimaryRay": false,
+      "effective_intensity": 27.692960739135742,
+      "position_m": [
+        6.0,
+        2.0,
+        2.8399999141693115
+      ],
+      "direction_world": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "width_m": 1.0,
+      "height_m": 0.06199999898672104
+    },
+    {
+      "path": "/World/Lighting/L09/Emitter_008",
+      "type": "RectLight",
+      "transform_row_vector_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          6.0,
+          4.5,
+          2.8399999141693115,
+          1.0
+        ]
+      ],
+      "intensity": 27.692960739135742,
+      "light_exposure_ev": 0.0,
+      "normalize": true,
+      "color_linear": [
+        1.0,
+        0.9200000166893005,
+        0.8199999928474426
+      ],
+      "enable_color_temperature": false,
+      "color_temperature_K": 6500.0,
+      "diffuse": 1.0,
+      "specular": 1.0,
+      "visibleInPrimaryRay": false,
+      "effective_intensity": 27.692960739135742,
+      "position_m": [
+        6.0,
+        4.5,
+        2.8399999141693115
+      ],
+      "direction_world": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "width_m": 1.0,
+      "height_m": 0.06199999898672104
+    }
+  ]
+}

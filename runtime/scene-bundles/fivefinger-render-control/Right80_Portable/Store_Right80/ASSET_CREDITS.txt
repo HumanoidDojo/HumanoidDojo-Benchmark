@@ -1,0 +1,18 @@
+# Asset Sources
+
+NVIDIA SimReady Assets provide display products and equipment.
+- Author: NVIDIA.
+- Dataset: https://huggingface.co/datasets/nvidia/simready-assets
+- Pinned revision: 99bb6c7c1247ff3a1f63e484996336e9e35b9cf8
+- License: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/
+- Adaptations include USD-to-Blender import, uniform scaling, repeated placement, glass-material adaptation, and working-texture resizing.
+
+Historical authoring records list asset names, instance counts, and replacements in replacement_report.json. Original per-asset license records were stored under ../realism_work/nvidia_assets/<asset-name>/.metadata/LICENSE.txt, with downloads in ../realism_work/asset_download_manifest.json. These are historical authoring paths, not a promise that the authoring workspace is included in this archive. Delivered provenance records are under provenance/.
+
+Initial surface work used Poly Haven CC0 PBR textures. Kitchen Wood (https://polyhaven.com/a/kitchen_wood) used a 600 mm scan width with saturation adjustment. Smooth Concrete Floor (https://polyhaven.com/a/smooth_concrete_floor) supplied low-contrast grayscale, roughness, and normals, with additional 600 mm tile joints. Historical download URLs, sizes, and hashes are in ../realism_work/surface_pbr/download_manifest.json. Working textures were packed into the authoring Blender file.
+
+The 2026-11-29 surface study added Poly Haven CC0 textures: Floor Tiles 06 (https://polyhaven.com/a/floor_tiles_06), Marble 01 (https://polyhaven.com/a/marble_01), Laminate Floor 02 (https://polyhaven.com/a/laminate_floor_02), and Wood Table 001 (https://polyhaven.com/a/wood_table_001). F1 balanced tile brightness while retaining stone detail and normals. F2/F3/T1 adjusted color and roughness. T2 quartz was procedural. T3 extracted one stone tile, adjusted it to low-contrast charcoal, and retained matching roughness and normals. Historical records are in ../realism_work/surface_options/manifest.json. These F/T candidates preceded the final material selection.
+
+The approved color/material/finish selection was applied on 2026-11-29. Walnut Veneer (https://polyhaven.com/a/walnut_veneer), by Jenelle van Heerden, is CC0. Its 8K color and 4K height/roughness were calibrated and processed for thick-board appearance, with distinct countertop and backsplash finishes. Limestone 1 (https://www.sharetextures.com/textures/floor/limestone_1), by M. Tolga Arslan at ShareTextures, is CC0. Its 4K color and roughness, plus extracted microrelief, were sampled, staggered, color-calibrated, and lightly varied. Historical records are in ../realism_work/approved_cmf/; delivered approved parameters are in provenance/approved_cmf.json.
+
+A subsequent reference-driven revision emphasized broad floor-color variation and mineral mottling, reducing continuous bedding strength to 35% of its previous setting. Countertop and matching backsplash switched to Poly Haven Natural Walnut Veneer (https://polyhaven.com/a/natural_walnut_veneer), using 4K color, height, and roughness, with the selected walnut base color and enhanced open-pore relief. Historical downloads and hashes are in ../realism_work/approved_cmf/natural_walnut_download.json.

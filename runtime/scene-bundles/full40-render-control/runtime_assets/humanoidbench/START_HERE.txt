@@ -1,0 +1,4 @@
+当前仅保留参考公寓、办公室、零售、工厂四套最新环境，共40个任务。
+运行：.venv/bin/python launch.py
+汇总：artifacts/scenes_tasks_atlas/index.html
+V10备份：<LOCAL_WORKSTATION_PATH>

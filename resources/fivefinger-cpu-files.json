@@ -1,13 +1,18 @@
 [
   {
     "path": "README.md",
-    "bytes": 4639,
-    "sha256": "6f25111f97c455f8b68da8a4a8d79f7defc1b758a66abf56de270b8c1293eff5"
+    "bytes": 5668,
+    "sha256": "bd0e0df59a0247f4cb71a9c8640616a3edac8dc34ec93b9a25f7bea5d753a33d"
+  },
+  {
+    "path": "README.txt",
+    "bytes": 297,
+    "sha256": "b5c4b47c26a605d3e67e67ec07dba8719f1fef52807fbc9526f7e95908b33c1e"
   },
   {
     "path": "THIRD_PARTY.md",
-    "bytes": 1422,
-    "sha256": "0046f46445b74966ba3cbc7e178aed281a2918cef1e193d04ea9cca12740c237"
+    "bytes": 1591,
+    "sha256": "0997635802750df1a47b1f2ddd5df8a9be39f4321922b5ff2adbf6b635f1ffaf"
   },
   {
     "path": "assets/002fa04afa43099079d9a44aa09ff2be8abc1028035f859ee47bc4123fbf090c.obj",
@@ -3370,16 +3375,6 @@
     "sha256": "8b68d8f06674c5c10cd2cd89764b3cfba9fabba5080b55ea67ee1dd12cf630cd"
   },
   {
-    "path": "control/sonic/model_decoder.onnx",
-    "bytes": 40900688,
-    "sha256": "c7241a123eaa36b5d64bad19540efde93cac1ad443bd4572fd12ca99898118ed"
-  },
-  {
-    "path": "control/sonic/model_encoder.onnx",
-    "bytes": 50100513,
-    "sha256": "013ab0287236aa2721e13f1e936d699db982302d0de0bfcdae76d5c3245362d3"
-  },
-  {
     "path": "control/sonic/observation_config.yaml",
     "bytes": 2336,
     "sha256": "466d05947c78af6c76388adfb86e3a2a77b2a1d921a64883ed3d085ebf58de1b"
@@ -3391,8 +3386,8 @@
   },
   {
     "path": "manifests/source-lock.json",
-    "bytes": 262485,
-    "sha256": "6f28780ec0b6c0a6092fbc94cb0d7a589c16ff8038e6005afe0df456ff4e787e"
+    "bytes": 262644,
+    "sha256": "2983b05ab36a36c1dd5c69a5a031fd754edb5f2f3985c8061636935b71670e77"
   },
   {
     "path": "manifests/tactile-binding.json",
@@ -3475,54 +3470,9 @@
     "sha256": "2c244530add2c51fedd7d456bd621f3943014a5df52d5b22e4c4c71426c69b2b"
   },
   {
-    "path": "runtime/wheels/absl_py-2.5.1-py3-none-any.whl",
-    "bytes": 137673,
-    "sha256": "721200f2f0e9960f2ca9dc3a2a706b201f5f75d812c158f059cbbe29eeafbdb8"
-  },
-  {
-    "path": "runtime/wheels/etils-1.15.0-py3-none-any.whl",
-    "bytes": 177402,
-    "sha256": "b9e7f3d7ab980c564245cd54e2b928e6abcb0521d6042ad3fdb13eea725309f0"
-  },
-  {
-    "path": "runtime/wheels/fsspec-2026.9.0-py3-none-any.whl",
-    "bytes": 221738,
-    "sha256": "8dd6e646e99ea382bd85f97a45e6b526a442d79423a7dc673f1e2756d05fcb5f"
-  },
-  {
-    "path": "runtime/wheels/glfw-2.11.0-py2.py3-none-manylinux_2_28_x86_64.whl",
-    "bytes": 248539,
-    "sha256": "76484fae4a4ef0f778a05e02422ecbe6960ae23039087fe2e0ad9742ab8c7bbe"
-  },
-  {
-    "path": "runtime/wheels/mujoco-3.3.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
-    "bytes": 6685576,
-    "sha256": "4e7381d186402cc7591de49078f3c911b1fea2a9f7b5156db0e1aa934d7bcd24"
-  },
-  {
-    "path": "runtime/wheels/numpy-2.2.5-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
-    "bytes": 16135742,
-    "sha256": "3a801fef99668f309b88640e28d261991bfad9617c27beda4a3aec4f217ea073"
-  },
-  {
-    "path": "runtime/wheels/pyopengl-3.1.10-py3-none-any.whl",
-    "bytes": 3194996,
-    "sha256": "794a943daced39300879e4e47bd94525280685f42dbb5a998d336cfff151d74f"
-  },
-  {
-    "path": "runtime/wheels/scipy-1.15.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
-    "bytes": 37309455,
-    "sha256": "271e3713e645149ea5ea3e97b57fdab61ce61333f97cfae392c28ba786f9bb49"
-  },
-  {
-    "path": "runtime/wheels/typing_extensions-4.16.0-py3-none-any.whl",
-    "bytes": 45571,
-    "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8"
-  },
-  {
-    "path": "runtime/wheels/zipp-4.1.2-py3-none-any.whl",
-    "bytes": 10581,
-    "sha256": "b30cb6cd253122169c47de245ca24a86bac2a5d3802ba15bf7ba6414eb9e144d"
+    "path": "runtime/requirements.lock.txt",
+    "bytes": 804,
+    "sha256": "ca119a68e35d70668c4ab65b00ad0ae9754f8b375610f5b5e4fffad68f8b7fb1"
   },
   {
     "path": "scenes/S01/case-00.json",

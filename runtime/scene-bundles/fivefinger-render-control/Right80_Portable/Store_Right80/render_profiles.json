@@ -1,0 +1,28 @@
+{
+  "runtime_verified_6_2": {
+    "rtx/post/dlss/execMode": 0,
+    "rtx/post/histogram/enabled": false,
+    "rtx/post/motionblur/enabled": false,
+    "rtx/post/tonemap/exposureTime": 0.016666666666666666,
+    "rtx/post/tonemap/fNumber": 2.8,
+    "rtx/post/tonemap/filmIso": 600.0,
+    "rtx/post/tonemap/op": 6,
+    "rtx/rendermode": "RealTimePathTracing",
+    "rtx/useViewLightingMode": false,
+    "rtx/viewLighting/intensity": 100.0,
+    "rtx/post/tonemap/whitepoint": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "camera_exposure": {
+    "exposure": -0.65,
+    "exposure:iso": 600.0,
+    "exposure:time": 0.016666666666666666,
+    "exposure:fStop": 2.8,
+    "exposure:responsivity": 1.0,
+    "fStop": 0.0
+  },
+  "pathtracing": "Not runtime validated in this revision; do not assume preview equivalence."
+}

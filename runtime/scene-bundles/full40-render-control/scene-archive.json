@@ -1,0 +1,9 @@
+{
+  "path": "resources/scenes/full40.tar.zst",
+  "bytes": 528445761,
+  "sha256": "97a0fef8a481023afeb2f9cf04f1b3e6ce738ef9119325db8ad9e24ed4d5c1eb",
+  "status": "downloaded",
+  "format": "tar.zst",
+  "zstd_window_log": 30,
+  "source_manifest": "build/scene_inventory.json"
+}

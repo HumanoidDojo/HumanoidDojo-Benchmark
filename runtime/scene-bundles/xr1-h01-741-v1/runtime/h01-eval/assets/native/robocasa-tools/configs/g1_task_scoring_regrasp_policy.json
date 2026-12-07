@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "policy_version": "regrasp-repickup-only-v2",
+  "source": "user_confirmed_existing_quality_base_plus_regrasp_or_repickup_only",
+  "points_per_event": 5,
+  "allowed_event_codes": ["regrasp", "repickup"],
+  "scope": "aggregate_once",
+  "base_score": "existing_phase_budgets_and_F_B_quality",
+  "score_min": 0,
+  "score_max": 100,
+  "deduplication": "first_stable_event_id_wins_per_TaskScorer_episode",
+  "physical_occurrence": "confirmed_loss_followed_by_reacquisition_not_loss_alone",
+  "bimanual_policy": "one_object_reacquisition_has_one_event_id_across_hands_and_phases",
+  "other_event_codes": "not_charged_and_do_not_consume_event_id",
+  "failed_official_score": 0,
+  "missing_quality": "null_remains_null",
+  "review_policy": "automatic_event_ledger_and_recorded_policy_cannot_be_erased_or_replaced",
+  "historical_policy": "sealed_v1_ledgers_keep_their_original_codes_policy_and_deductions"
+}

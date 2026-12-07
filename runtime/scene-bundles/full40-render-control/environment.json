@@ -1,0 +1,19 @@
+{
+  "python": "3.11.18",
+  "versions": {
+    "mujoco": "3.3.1",
+    "numpy": "1.26.0",
+    "onnxruntime": "1.21.0",
+    "scipy": "1.15.3",
+    "Pillow": "11.3.0",
+    "usd-core": "25.5.1"
+  },
+  "modules": {
+    "mujoco": "/opt/control/mujoco/__init__.py",
+    "numpy": "/opt/control/numpy/__init__.py",
+    "onnxruntime": "/opt/control/onnxruntime/__init__.py",
+    "scipy": "/opt/control/scipy/__init__.py",
+    "PIL": "/opt/control/PIL/__init__.py",
+    "pxr.Usd": "/opt/control/pxr/Usd/__init__.py"
+  }
+}

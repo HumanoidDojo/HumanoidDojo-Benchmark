@@ -1,0 +1,143 @@
+{
+  "version": "g1-task-scoring-thresholds-20261121-left-parts",
+  "status": "candidate_unvalidated",
+  "calibrated": false,
+  "description": "候选物理判定阈值，尚未完成四场景标定；正式评测前必须校准并冻结。图鉴未提供这些数值。评分状态机不据此自动计算F/B。 新增抽屉24cm和光学扫码条件由同源任务goals冻结；扫码连续0.5s，其他新增终态持续1s。",
+  "rubric_version": "2026-11-21-left-parts-v1",
+  "values": {
+    "sample_hz": 20.0,
+    "hold_s": 1.0,
+    "grasp_hold_s": 0.15,
+    "contact_force_n": 0.05,
+    "lift_m": 0.04,
+    "linear_speed_mps": 0.08,
+    "angular_speed_rps": 0.25,
+    "upright_cos": 0.92,
+    "placement_xy_tol_m": 0.025,
+    "placement_z_tol_m": 0.04,
+    "placement_above_m": 0.35,
+    "placement_approach_m": 0.35,
+    "open_angle_rad": 0.65,
+    "open_handle_precontact_max_rad": 0.15,
+    "insertion_depth_m": 0.04,
+    "bottom_contact_tol_m": 0.025,
+    "pedal_reset_tol_rad": 0.04,
+    "support_normal_z_min": 0.3,
+    "auxiliary_support_load_fraction": 0.1,
+    "pedal_open_angle_rad": 0.35,
+    "pedal_closed_angle_rad": 0.12,
+    "handle_radius_m": 0.12,
+    "waist_radius_m": 0.13,
+    "constraint_grace_s": 0.25,
+    "push_goal_radius_m": 0.2,
+    "push_motion_m": 0.1,
+    "door_cross_margin_m": 0.08,
+    "door_aperture_tol_m": 0.08,
+    "fall_pelvis_m": 0.35,
+    "fall_up_cos": 0.65,
+    "target_lost_below_floor_m": -0.15,
+    "target_outside_margin_m": 0.5,
+    "h03_drop_height_m": 0.12,
+    "h03_drop_hold_s": 0.2,
+    "neighbour_topple_cos": 0.45,
+    "neighbour_drop_m": 0.2,
+    "neighbour_confirm_s": 0.5,
+    "ink_remaining_fraction": 0.05,
+    "magnetic_force_n": 0.1,
+    "forbidden_contact_force_n": null,
+    "forbidden_contact_hold_s": 0.06,
+    "neighbour_xy_margin_m": 0.6,
+    "neighbour_z_margin_m": 0.6,
+    "h03_transport_contact_gap_s": 0.08,
+    "h03_pan_min_table_coverage": 0.9,
+    "h03_pan_min_table_load_fraction": 0.1
+  },
+  "task_overrides": {
+    "O02": {
+      "description": "抓起桌上马克笔即完成：真实手部接触、笔底相对初始桌面抬升至少3厘米、无环境承重，并持续0.5秒；不要求插入笔筒或松手。",
+      "values": {
+        "lift_m": 0.03,
+        "hold_s": 0.5
+      }
+    },
+    "O06": {
+      "description": "O06椅子停放目标区半径设为50厘米，目标中心、速度阈值与连续停稳1秒的要求不变。",
+      "values": {
+        "push_goal_radius_m": 0.5
+      }
+    },
+    "O08": {
+      "policy_version": "O08-kneeling-fall-limits-20261115",
+      "description": "O08允许跪下、深蹲和前倾取地上靠垫：骨盆最低高度20厘米，骨盆竖直方向余弦下限0.20（倾斜约78.46度）。评分观察器与SONIC物理失衡保护共用此任务配置；低于该高度或倾斜超过该范围仍判失败并冻结。其他任务保持原失衡阈值。",
+      "values": {
+        "fall_pelvis_m": 0.2,
+        "fall_up_cos": 0.2
+      }
+    },
+    "R08": {
+      "policy_version": "R08-bending-fall-limits-20261120",
+      "description": "R08允许弯腰、深蹲和前倾提起地上购物篮：骨盆最低高度20厘米，骨盆竖直方向余弦下限0.20（倾斜约78.46度）。评分观察器与SONIC物理失衡保护共用此任务配置；低于该高度或倾斜超过该范围仍判失败并冻结。整篮离地、提手接触和悬空持稳的成功条件保持不变。",
+      "values": {
+        "fall_pelvis_m": 0.2,
+        "fall_up_cos": 0.2
+      }
+    }
+  },
+  "units": {
+    "sample_hz": "Hz",
+    "hold_s": "s",
+    "grasp_hold_s": "s",
+    "contact_force_n": "N",
+    "lift_m": "m",
+    "linear_speed_mps": "m/s",
+    "angular_speed_rps": "rad/s",
+    "upright_cos": "cos(angle)",
+    "placement_xy_tol_m": "m",
+    "placement_z_tol_m": "m",
+    "placement_above_m": "m",
+    "placement_approach_m": "m",
+    "open_angle_rad": "rad",
+    "open_handle_precontact_max_rad": "rad",
+    "insertion_depth_m": "m",
+    "bottom_contact_tol_m": "m",
+    "pedal_reset_tol_rad": "rad",
+    "support_normal_z_min": "unit contact-normal component",
+    "auxiliary_support_load_fraction": "fraction of target weight",
+    "pedal_open_angle_rad": "rad",
+    "pedal_closed_angle_rad": "rad",
+    "handle_radius_m": "m",
+    "waist_radius_m": "m",
+    "constraint_grace_s": "s",
+    "push_goal_radius_m": "m",
+    "push_motion_m": "m",
+    "door_cross_margin_m": "m",
+    "door_aperture_tol_m": "m",
+    "fall_pelvis_m": "m",
+    "fall_up_cos": "cos(angle)",
+    "target_lost_below_floor_m": "m",
+    "target_outside_margin_m": "m",
+    "h03_drop_height_m": "m (H03 COM or supported-bottom drop and lower-support height)",
+    "h03_drop_hold_s": "s (H03 released lower-support confirmation)",
+    "neighbour_topple_cos": "cos(angle)",
+    "neighbour_drop_m": "m",
+    "neighbour_confirm_s": "s",
+    "ink_remaining_fraction": "fraction",
+    "magnetic_force_n": "N",
+    "forbidden_contact_force_n": "N (null: disabled pending task-specific calibration)",
+    "forbidden_contact_hold_s": "s",
+    "neighbour_xy_margin_m": "m",
+    "neighbour_z_margin_m": "m",
+    "h03_transport_contact_gap_s": "s (H03 transport only; missing contact preserves prior evidence but adds no hold time)",
+    "h03_pan_min_table_coverage": "fraction of pan base projected onto actual tabletop collision surface",
+    "h03_pan_min_table_load_fraction": "fraction of pan weight carried upward by the destination table"
+  },
+  "calibration_required": [
+    "每任务目标区域、物体与支撑体绑定及容差",
+    "接触力、抬升净空、稳定保持时间与速度阈值",
+    "柜门可操作开度、竖直与单手/双手约束范围",
+    "磁吸机制、Robot字迹残留面积、踏板与盖体复位",
+    "每任务截止时限及超时策略",
+    "跌倒、不可恢复掉落、邻物倾覆与机构卡死终止边界"
+  ],
+  "quality_policy": "F/B及其分项仅接受有来源的人工评定；未提供或未完成时保持null，不默认满分。"
+}

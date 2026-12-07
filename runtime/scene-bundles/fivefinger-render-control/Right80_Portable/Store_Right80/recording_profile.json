@@ -1,0 +1,63 @@
+{
+  "profile": "StoreRight80_Preview_EvaluationLighting_Fixed_20261207",
+  "target_isaac_sim": "5.1.0",
+  "renderer": "RTX Real-Time (Legacy)",
+  "render_mode": "RaytracedLighting",
+  "default_resolution": [
+    1280,
+    720
+  ],
+  "capture_hz": 30,
+  "camera_exposure": {
+    "exposure": -0.65,
+    "exposure:iso": 1200.0,
+    "exposure:time": 0.016666666666666666,
+    "exposure:fStop": 2.8,
+    "exposure:responsivity": 1.0,
+    "fStop": 0.0
+  },
+  "tone_mapping": "ACES (op 6)",
+  "fixed_white_point_linear_rgb": [
+    1,
+    1,
+    1
+  ],
+  "camera_light": false,
+  "auto_exposure": false,
+  "motion_blur": false,
+  "depth_of_field": false,
+  "intrinsics_and_extrinsics": "Keep the robot camera calibration and mount transform. If calibrated resolution differs, use calibrated resolution or explicitly rescale K; do not silently resize.",
+  "camera_paths_in_scene": [
+    "/World/Review_Counter/Review_Counter",
+    "/World/Review_Overview/Review_Overview",
+    "/World/Review_Operations/Review_Operations",
+    "/World/Review_Rack_Clearance/Review_Rack_Clearance",
+    "/World/Review_Oden_Detail/Review_Oden_Detail",
+    "/World/Choice_Floor_Detail/Choice_Floor_Detail",
+    "/World/Choice_Table_Scene/Choice_Table_Scene",
+    "/World/Choice_Table_Detail/Choice_Table_Detail",
+    "/World/Choice_Floor_Scene/Choice_Floor_Scene"
+  ],
+  "robot_camera_paths": [],
+  "capture_clock": "Simulation timestamps, 1/30s per RGB frame. Rendering may run slower than wall clock; wait for each render before writing and never duplicate/drop frames to fake 30fps.",
+  "output": "lossless RGB PNG + simulation timestamp + K/distortion + camera-to-world pose per frame; H264 only for review",
+  "rtx_settings": {
+    "rtx/post/dlss/execMode": 0,
+    "rtx/post/histogram/enabled": false,
+    "rtx/post/motionblur/enabled": false,
+    "rtx/post/tonemap/exposureTime": 0.016666666666666666,
+    "rtx/post/tonemap/fNumber": 2.8,
+    "rtx/post/tonemap/filmIso": 1200.0,
+    "rtx/post/tonemap/op": 6,
+    "rtx/rendermode": "RaytracedLighting",
+    "rtx/useViewLightingMode": false,
+    "rtx/viewLighting/intensity": 100.0,
+    "rtx/post/tonemap/whitepoint": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "rtx/translucency/worldEps": 0.0
+  },
+  "validation": "Evaluation lighting/exposure settings. Preview camera poses, 1280x720 resolution and 30 Hz preview timing retained. Runtime validates renderer, exposure and refraction epsilon; no silent renderer fallback."
+}

@@ -1,0 +1,13 @@
+# Auto-exported from removed runtime/wheels/ (binary wheels excluded from public bundle).
+# Install Python dependencies online via PyPI / official wheels.
+
+absl-py==2.5.1  # absl_py-2.5.1-py3-none-any.whl
+etils==1.15.0  # etils-1.15.0-py3-none-any.whl
+fsspec==2026.9.0  # fsspec-2026.9.0-py3-none-any.whl
+glfw==2.11.0  # glfw-2.11.0-py2.py3-none-manylinux_2_28_x86_64.whl
+mujoco==3.3.1  # mujoco-3.3.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+numpy==2.2.5  # numpy-2.2.5-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+pyopengl==3.1.10  # pyopengl-3.1.10-py3-none-any.whl
+scipy==1.15.3  # scipy-1.15.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+typing-extensions==4.16.0  # typing_extensions-4.16.0-py3-none-any.whl
+zipp==4.1.2  # zipp-4.1.2-py3-none-any.whl
