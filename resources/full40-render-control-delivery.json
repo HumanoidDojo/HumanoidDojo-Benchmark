@@ -3,9 +3,14 @@
   "resource_id": "full40-render-control",
   "included_files": [
     {
+      "path": "G1-URDF-MESH-FIX.json",
+      "bytes": 16982,
+      "sha256": "e8a9fbb9971adbdfb561b361b8f72648065af64e2d78adc555ec1925c2d88c00"
+    },
+    {
       "path": "README.md",
-      "bytes": 4575,
-      "sha256": "698eff6e8a0ddf8ecca2924e44341ae8eddaae9188f0484c4270934e031f8d2a"
+      "bytes": 4664,
+      "sha256": "1232d246e2c92901f5eed91ca148f0e37520313160651a96ecd0604a1d4dd640"
     },
     {
       "path": "THIRD_PARTY.md",
@@ -14,8 +19,8 @@
     },
     {
       "path": "assets-manifest.json",
-      "bytes": 2148771,
-      "sha256": "e3f8dea72a6ba4677f1e4bd46c7dff86f705b8b25b922ad79184cb30b1bc2dc4"
+      "bytes": 2084811,
+      "sha256": "225a49f44a39b04be074a8f486097890722c4d34e7f3e18d8af0341d800feda2"
     },
     {
       "path": "bootstrap.py",
@@ -39,8 +44,8 @@
     },
     {
       "path": "figure_dojo/_fixed_render/iso64_ao_verification.json",
-      "bytes": 5359,
-      "sha256": "5498d73d8d85f6a09cdaadd13ae444237cca88752195d40393bed6b5bd5f1e4b"
+      "bytes": 2858,
+      "sha256": "290d4d59d02ed346df5c329793818e4f77a87fa18b0919917f73f4e306c27ffc"
     },
     {
       "path": "figure_dojo/_fixed_render/open_scene.py",
@@ -79,8 +84,8 @@
     },
     {
       "path": "figure_dojo/_fixed_render/scenes.json",
-      "bytes": 5546,
-      "sha256": "99e53581286a313da3dcd2e37128f3723d9ccc49bfcb364572029e0de86c95ae"
+      "bytes": 4709,
+      "sha256": "122b889e642b97f46f075b9eb47a522fd66b303bb67a0185a64db2544a3cf08f"
     },
     {
       "path": "figure_dojo/_fixed_render/task_entries/factory/I01_replay.usda",
@@ -134,13 +139,13 @@
     },
     {
       "path": "figure_dojo/_fixed_render/task_entries/factory/任务加载来源.json",
-      "bytes": 9682,
-      "sha256": "13802f51bb8479fb66ea97132a5c8cc96d609760c3b19069f6fc082bbd8506bb"
+      "bytes": 6822,
+      "sha256": "97ba74fe03fee3119d3fe9eaf7dcb6c7705cebe104653c3a977e442b1c8a2f79"
     },
     {
       "path": "figure_dojo/_fixed_render/task_entries/factory/按任务加载说明.txt",
-      "bytes": 1720,
-      "sha256": "27f7a6a1e46fa54296ccb5e75e3302bda98c37f3d81ecc15717a03ef771863a7"
+      "bytes": 1506,
+      "sha256": "8062f5924a14cff6658911a887bd517394d46ac74d32d162a8bc58bfd5a35901"
     },
     {
       "path": "figure_dojo/_fixed_render/task_entries/factory/统一主场景说明.txt",
@@ -159,13 +164,13 @@
     },
     {
       "path": "figure_dojo/_fixed_render/task_runtime.py",
-      "bytes": 4513,
-      "sha256": "3e9433165c8102915e20a15f4d1d7ba453b16be6bbafa8280b87442d03aff3e7"
+      "bytes": 4557,
+      "sha256": "7cb60595fca1a9300e0b42e7db67abd498225116ad1028165ad49b88997bb4bf"
     },
     {
       "path": "figure_dojo/_fixed_render/verification.json",
-      "bytes": 558,
-      "sha256": "1cec3e2121e67a4d93fdf3875fb43eced648e1f7635971464d62d635a46f2ede"
+      "bytes": 266,
+      "sha256": "96cd5ef0c2e97a82ca31d648d7321a9f8e50a0e340102b90fb6af9c24982e191"
     },
     {
       "path": "figure_dojo/_fixed_render/固定配置说明.txt",
@@ -3268,24 +3273,9 @@
       "sha256": "b0ddd7f808a69a53cd1434c59a2f862a4728a71cd6dc3a15ef8663578c603286"
     },
     {
-      "path": "figure_dojo/超市_IsaacSim_USD/.Retail_fixed_render_snapshot_20261127_104704.usda",
-      "bytes": 5774,
-      "sha256": "eeb2908bb6b619c64566c7da50262daf9ba8f6d625dc6f53da91b9a67f5ebf72"
-    },
-    {
-      "path": "figure_dojo/超市_IsaacSim_USD/.Retail_render_snapshot_20261127_104704.usdc",
-      "bytes": 50248939,
-      "sha256": "f8f50720b279efd7852c34a55b4cb9eccfad7a38af31a29555c3ff7aeba6db2c"
-    },
-    {
       "path": "figure_dojo/超市_IsaacSim_USD/Retail.usdc",
       "bytes": 50775311,
       "sha256": "9139aca1e188aefba765745f454d5f5e51922c7ce362d697edc3743213fc188d"
-    },
-    {
-      "path": "figure_dojo/超市_IsaacSim_USD/Retail_before_cola_fix_20261127.usdc",
-      "bytes": 50148871,
-      "sha256": "87175e0e5eb8cb8f0b51c5d3a1a7f279adebcc785063c6ac7785365b4ce5522e"
     },
     {
       "path": "figure_dojo/超市_IsaacSim_USD/Retail_fixed.usda",
@@ -3354,8 +3344,8 @@
     },
     {
       "path": "figure_dojo/超市_IsaacSim_USD/benchmark_replays/对齐说明.txt",
-      "bytes": 2896,
-      "sha256": "9d1149b2155e11304f2375813cf00d3b7fb7e7d95b2fe7032318e2d96a2b4ea3"
+      "bytes": 2779,
+      "sha256": "e366fc91f447155a8efdc3f23c6b790136d65159527106ad85af425092819148"
     },
     {
       "path": "figure_dojo/超市_IsaacSim_USD/lighting_review/check_lighting.py",
@@ -3759,13 +3749,13 @@
     },
     {
       "path": "figure_dojo/超市_IsaacSim_USD/收银台箱子统一说明.txt",
-      "bytes": 1295,
-      "sha256": "5125692b51784a1205c04ea52fc495c0a1d6040740791ff198710430dc2653f3"
+      "bytes": 1230,
+      "sha256": "681c9960df2e170d8102462d87db2231eda2cbde8abaa7ee24f83439019d00f8"
     },
     {
       "path": "figure_dojo/超市_IsaacSim_USD/篮子与扫码箱对齐说明.txt",
-      "bytes": 2969,
-      "sha256": "43961e764fc9711ffdb8b4ad9bc9db9e09a28d84c76450c092c3aa6cd35d5dba"
+      "bytes": 2750,
+      "sha256": "6b3049308fe1134fe5c094fef2b37a6309ff4331be182a4d1f808806bde6c728"
     },
     {
       "path": "figure_dojo/超市_IsaacSim_USD/统一主场景说明.txt",
@@ -3773,14 +3763,14 @@
       "sha256": "c2fc9281da3534326a34c997ca53d049ffe38e8428a2fd112059589db3ea5b48"
     },
     {
+      "path": "files.json",
+      "bytes": 1261742,
+      "sha256": "6c9489cfdc5f688a3ad6e5fda489cb9cf27725bacf94b92fe49dff4ba0fe8d41"
+    },
+    {
       "path": "original-files.json",
       "bytes": 1346416,
       "sha256": "3fe735bec12a368c397f06ca50a9fb2f5208708b71ee19948f2d177004dd1c54"
-    },
-    {
-      "path": "path-migration.json",
-      "bytes": 384227,
-      "sha256": "17cbeeabad3970402c567b0c4e2be7707ee76d8cd92b925045be4ce4556e338e"
     },
     {
       "path": "prepare_scenes.py",
@@ -3828,349 +3818,24 @@
       "sha256": "76fb32d8af53716043e89ce7d5f978ffd09e7453dc041d4885e82c78a201d6d2"
     },
     {
+      "path": "runtime-components.json",
+      "bytes": 503,
+      "sha256": "65ef21c9be79cefeafac13801d56ff21a236d9d5476b4c9cc9d2972ceb416a48"
+    },
+    {
       "path": "runtime/Dockerfile",
       "bytes": 628,
       "sha256": "7d2048fa85f465e586786c61e596c2787c26f868b9eff08d32ca75209e775e77"
     },
     {
+      "path": "runtime/apt-packages.txt",
+      "bytes": 4350,
+      "sha256": "74af6f853a83b79867ebd303eed30306ec5aab136a2e86a2c1af7f77e86b4921"
+    },
+    {
       "path": "runtime/base-image.txt",
       "bytes": 79,
       "sha256": "9a7dbf35200570579951322a8837b6c47fc674bcb1a09612ebb0e45a73b3ea64"
-    },
-    {
-      "path": "runtime/control-image.txt",
-      "bytes": 72,
-      "sha256": "d16944eac0c039d0825cc8a6622dcc96178179a74dd22a2926a2e21abb1131f9"
-    },
-    {
-      "path": "runtime/debs/alsa-topology-conf_1.2.5.1-3_all.deb",
-      "bytes": 15276,
-      "sha256": "10795db61688404bb3aaee34fd0dc3827dd90703851ed3fb2106ef42ed3abdf8"
-    },
-    {
-      "path": "runtime/debs/alsa-ucm-conf_1.2.14-1_all.deb",
-      "bytes": 92476,
-      "sha256": "bbf96c1597e8cfad375b3045715adc1db46819996a3fe760ce042dbde8701655"
-    },
-    {
-      "path": "runtime/debs/libasound2-data_1.2.14-1+deb13u1_all.deb",
-      "bytes": 21188,
-      "sha256": "04688afdff3769c0f685541daed7b2f6f0cb946799ddf1d5847ddf11fe245559"
-    },
-    {
-      "path": "runtime/debs/libasound2t64_1.2.14-1+deb13u1_amd64.deb",
-      "bytes": 380896,
-      "sha256": "5495496142d57e5ad6d581ac5456ec3c87f872c109a2bfb815d154b673eebc67"
-    },
-    {
-      "path": "runtime/debs/libatomic1_14.2.0-19_amd64.deb",
-      "bytes": 9308,
-      "sha256": "212b399aae2f7299203d261a57e49372e09565a9a5ea971905f94a3960366c05"
-    },
-    {
-      "path": "runtime/debs/libdrm-amdgpu1_2.4.124-2_amd64.deb",
-      "bytes": 22632,
-      "sha256": "c1d97a5e32e2bc68e833b8abeae026b6306198e87ee4396a7ffecd4779caefbf"
-    },
-    {
-      "path": "runtime/debs/libdrm-common_2.4.124-2_all.deb",
-      "bytes": 8288,
-      "sha256": "9a8a6c65c165e9964f106fb4ac710959b5d33e0790227e3ab6b27c4742d1254a"
-    },
-    {
-      "path": "runtime/debs/libdrm-intel1_2.4.124-2_amd64.deb",
-      "bytes": 64104,
-      "sha256": "188ab1fd74c838b3c8055d62107351e16a4bb7a25d39c30bbb9aac30ddd37238"
-    },
-    {
-      "path": "runtime/debs/libdrm2_2.4.124-2_amd64.deb",
-      "bytes": 39032,
-      "sha256": "fe2276901c7cd7b8079de63072d37fe1cbeb4eb001a3bc1f1d662ad89aa0890e"
-    },
-    {
-      "path": "runtime/debs/libedit2_3.1-20250104-1_amd64.deb",
-      "bytes": 93832,
-      "sha256": "b002ea172b9c1e34a67bc497c523c67bb74c3f0a4e98113cb083990a1f1d3bfe"
-    },
-    {
-      "path": "runtime/debs/libegl-mesa0_25.0.7-2+deb13u1_amd64.deb",
-      "bytes": 128456,
-      "sha256": "0ddebd7e91b048aac812611d6bd008343386cb140b51e5e66df74c6b6263be65"
-    },
-    {
-      "path": "runtime/debs/libegl1_1.7.0-1+b2_amd64.deb",
-      "bytes": 34588,
-      "sha256": "62e7bc8ccd47a60e55aad17f83d8d474310d782eb8589bbce2ab714c31712406"
-    },
-    {
-      "path": "runtime/debs/libelf1t64_0.192-4_amd64.deb",
-      "bytes": 189408,
-      "sha256": "94497b7e17b6f574a0605b380d454e20d3f01a9c63b70c2a2263f679d30053e1"
-    },
-    {
-      "path": "runtime/debs/libexpat1_2.9.0-1~deb13u1_amd64.deb",
-      "bytes": 125744,
-      "sha256": "feff874772cae904ae4d24e917b35664952bec4b4ae9100a4edda5a7fa746832"
-    },
-    {
-      "path": "runtime/debs/libgbm1_25.0.7-2+deb13u1_amd64.deb",
-      "bytes": 44592,
-      "sha256": "31fb6d76b9ceaf13848fa617df53f85f62626b4fe7464a93811c720af6d5f2dd"
-    },
-    {
-      "path": "runtime/debs/libgl1-mesa-dri_25.0.7-2+deb13u1_amd64.deb",
-      "bytes": 46240,
-      "sha256": "722fad9944bdfd29eb6421576331a2697f83bc4b3551d693edb7aefdde6bb198"
-    },
-    {
-      "path": "runtime/debs/libgl1_1.7.0-1+b2_amd64.deb",
-      "bytes": 89504,
-      "sha256": "87fa2f6e5abaed4ed385fac879c8dd735af719ee2300222d901793c66e041678"
-    },
-    {
-      "path": "runtime/debs/libgles2_1.7.0-1+b2_amd64.deb",
-      "bytes": 17256,
-      "sha256": "e12c18aa77939d122ee1dea520ba0440b97dc19200b7396e03dff03a3ece74c1"
-    },
-    {
-      "path": "runtime/debs/libglib2.0-0t64_2.84.4-3~deb13u5_amd64.deb",
-      "bytes": 1521120,
-      "sha256": "e2baf92c57d1db1753e5781a61450d9a01e7833c7bd2dfe87776a6811c11ecc2"
-    },
-    {
-      "path": "runtime/debs/libglib2.0-data_2.84.4-3~deb13u5_all.deb",
-      "bytes": 1286548,
-      "sha256": "11c671d0a21dd99215bc62fc0219a1fcbb1482f36329ab6b85732e09ddff9e1c"
-    },
-    {
-      "path": "runtime/debs/libglvnd0_1.7.0-1+b2_amd64.deb",
-      "bytes": 51960,
-      "sha256": "887f74008166549ce9e100c906aa937e95d6e5ce1c8d86efe8c95fd953359b9c"
-    },
-    {
-      "path": "runtime/debs/libglx-mesa0_25.0.7-2+deb13u1_amd64.deb",
-      "bytes": 143408,
-      "sha256": "2e6ab57de9931e890621d3ade04213b06e7142a4ae8a72a1756c44d0271aaeb7"
-    },
-    {
-      "path": "runtime/debs/libglx0_1.7.0-1+b2_amd64.deb",
-      "bytes": 34892,
-      "sha256": "2721fdca0fe3bd963cb39482eabc253af52b88f4a7f6dbb69e475549daf5af3b"
-    },
-    {
-      "path": "runtime/debs/libgomp1_14.2.0-19_amd64.deb",
-      "bytes": 137148,
-      "sha256": "72b7a1a33c48f3195efeb044111b34ae684b1e640bb6495c832443b798601cd5"
-    },
-    {
-      "path": "runtime/debs/libice6_2%3a1.1.1-1_amd64.deb",
-      "bytes": 65376,
-      "sha256": "38185997162793b5dfb768644badc57852879784a2f9d83c6c4e47efa5e36698"
-    },
-    {
-      "path": "runtime/debs/libllvm19_1%3a19.1.7-3+b1_amd64.deb",
-      "bytes": 25978316,
-      "sha256": "db0d614d61345ca710fb73e75105f1ec6e38898fa7b3aa99fa7eb7d8b0a11d57"
-    },
-    {
-      "path": "runtime/debs/libnspr4_2%3a4.36-1_amd64.deb",
-      "bytes": 109800,
-      "sha256": "87fc2039ee89cff2b8010fa9535706b1def40031acfc52bf12197dcb3cb7b064"
-    },
-    {
-      "path": "runtime/debs/libnss3_2%3a3.110-1+deb13u5_amd64.deb",
-      "bytes": 1392784,
-      "sha256": "7059839165c39e734ff59c712fde83ef5ea01328872819dfbabd1c08e75f3116"
-    },
-    {
-      "path": "runtime/debs/libopengl0_1.7.0-1+b2_amd64.deb",
-      "bytes": 30940,
-      "sha256": "50ea65a1141cbf6b02e41492963656ad0ba71d257cc4066ee9756bca7a6c1ac3"
-    },
-    {
-      "path": "runtime/debs/libpciaccess0_0.17-3+b3_amd64.deb",
-      "bytes": 51920,
-      "sha256": "d9a0091071635a84e837051e4813005ac445071731becea28fba4d9806df5252"
-    },
-    {
-      "path": "runtime/debs/libsensors-config_1%3a3.6.2-2_all.deb",
-      "bytes": 16236,
-      "sha256": "3056da80c7d963af795dab480ab6f6f4b154ad4ac39f522dc52d17c834fea253"
-    },
-    {
-      "path": "runtime/debs/libsensors5_1%3a3.6.2-2_amd64.deb",
-      "bytes": 37492,
-      "sha256": "f0a994a6d7cfa695dea5343d0d1ba7eed796c0ad920c7282998b95f60049c4f6"
-    },
-    {
-      "path": "runtime/debs/libsm6_2%3a1.2.6-1_amd64.deb",
-      "bytes": 37264,
-      "sha256": "03038b3002e6f44322554e335d60d8ff87acfcf2e21c904b6866610a9913ee00"
-    },
-    {
-      "path": "runtime/debs/libvulkan1_1.4.309.0-1_amd64.deb",
-      "bytes": 130128,
-      "sha256": "f47da79cd140264fe21cceb08bc87a71bc7fec05819e4a421f3f518d21101a37"
-    },
-    {
-      "path": "runtime/debs/libwayland-client0_1.23.1-3_amd64.deb",
-      "bytes": 26816,
-      "sha256": "d1607e1db1a7c5378a2e5c6ae7b20f64dc6acf134f953d84a7f5204b74339f33"
-    },
-    {
-      "path": "runtime/debs/libwayland-server0_1.23.1-3_amd64.deb",
-      "bytes": 34432,
-      "sha256": "2967212bd582e0dffca443fdc44f4c660e7368d41f7ee3a7f6314e0c3abfe9ea"
-    },
-    {
-      "path": "runtime/debs/libx11-6_2%3a1.8.12-1_amd64.deb",
-      "bytes": 815292,
-      "sha256": "b5a3fd3bf8c8fd0364bfb9bea00dcba7fc301229bd02dded084632d31f5b0fb3"
-    },
-    {
-      "path": "runtime/debs/libx11-data_2%3a1.8.12-1_all.deb",
-      "bytes": 343072,
-      "sha256": "c54f87069888f80ba4da586da6147d74c7598ccdd8b90906dbc4271fa414c738"
-    },
-    {
-      "path": "runtime/debs/libx11-xcb1_2%3a1.8.12-1_amd64.deb",
-      "bytes": 247128,
-      "sha256": "e05f94d21a932fba5b09b9b13d99df776b155d3bc792c0e294451df9ffe1ba25"
-    },
-    {
-      "path": "runtime/debs/libxau6_1%3a1.0.11-1_amd64.deb",
-      "bytes": 20392,
-      "sha256": "689a9f0e0ba3e2c65431f864871e303ee904de69dd28abfc462663fae030227f"
-    },
-    {
-      "path": "runtime/debs/libxcb-dri3-0_1.17.0-2+b1_amd64.deb",
-      "bytes": 106892,
-      "sha256": "f446d42fb5fcebbb3e347368ba83616769fdb271d85b2f49048e337f3163d267"
-    },
-    {
-      "path": "runtime/debs/libxcb-glx0_1.17.0-2+b1_amd64.deb",
-      "bytes": 122380,
-      "sha256": "cc59a3fa1c4ce376c3a32798179950810bd7b9be9a35bc76de1f5b5e7cc3925e"
-    },
-    {
-      "path": "runtime/debs/libxcb-present0_1.17.0-2+b1_amd64.deb",
-      "bytes": 105612,
-      "sha256": "db95ea4630c55bd7f3281cb60ccf75b1627ef2f4399e1939f8f6161e584a92fb"
-    },
-    {
-      "path": "runtime/debs/libxcb-randr0_1.17.0-2+b1_amd64.deb",
-      "bytes": 116736,
-      "sha256": "f5d9fe5fdf797918f81f0abf6cfd4270bd54659540cddb4da709ab7154523214"
-    },
-    {
-      "path": "runtime/debs/libxcb-shm0_1.17.0-2+b1_amd64.deb",
-      "bytes": 105284,
-      "sha256": "d1777a813f484e89f3dcaadd1d5f2b1a13e9313b6bf70eded16d8ce743208fef"
-    },
-    {
-      "path": "runtime/debs/libxcb-sync1_1.17.0-2+b1_amd64.deb",
-      "bytes": 108688,
-      "sha256": "0ce4770ed1505be9ddc6473045e4662d062aff2f3077ee684265f01cfb543559"
-    },
-    {
-      "path": "runtime/debs/libxcb-xfixes0_1.17.0-2+b1_amd64.deb",
-      "bytes": 109288,
-      "sha256": "f9c1aafc18bf9e4662e34bbaf3bb00f1f4e8c2fc1dd786fdfb6cb9cb6c64fae7"
-    },
-    {
-      "path": "runtime/debs/libxcb1_1.17.0-2+b1_amd64.deb",
-      "bytes": 144340,
-      "sha256": "5c222a72d11b866447da31693254f738430726e3e065a384e82687b2fd2f978b"
-    },
-    {
-      "path": "runtime/debs/libxcursor1_1%3a1.2.3-1_amd64.deb",
-      "bytes": 39732,
-      "sha256": "bb0dbf58b804faaa74ed9efdae61c4b14bb0b4855680798f63e5ca6a4954976b"
-    },
-    {
-      "path": "runtime/debs/libxdmcp6_1%3a1.1.5-1_amd64.deb",
-      "bytes": 27756,
-      "sha256": "0740dc760916b2008b45417a42a8fd7dd5de370fb57d31373f15034cda8acf0b"
-    },
-    {
-      "path": "runtime/debs/libxext6_2%3a1.3.4-1+b3_amd64.deb",
-      "bytes": 50448,
-      "sha256": "fc618ec40465e5ce48622606299cb47833efc3fb235ba15543b81f850722f443"
-    },
-    {
-      "path": "runtime/debs/libxfixes3_1%3a6.0.0-2+b4_amd64.deb",
-      "bytes": 20228,
-      "sha256": "3fdd95d86d8e9d63e11f52070935c8f9f912c36aa3b17338d969f7685f3ed4fb"
-    },
-    {
-      "path": "runtime/debs/libxi6_2%3a1.8.2-1_amd64.deb",
-      "bytes": 78896,
-      "sha256": "093d0903f35bb7a9f6815180ee040e6951fecf9b66c128cd72f064710210606e"
-    },
-    {
-      "path": "runtime/debs/libxinerama1_2%3a1.1.4-3+b4_amd64.deb",
-      "bytes": 15992,
-      "sha256": "49d4e1628960407b8be2880a42428e7629801715a8a5697d42c0b0ca0a479911"
-    },
-    {
-      "path": "runtime/debs/libxml2_2.12.7+dfsg+really2.9.14-2.1+deb13u3_amd64.deb",
-      "bytes": 699724,
-      "sha256": "e0c6b63ce4602a036a526f60fe5e6c1586710688058d98fc1001b9b3147b7efd"
-    },
-    {
-      "path": "runtime/debs/libxrandr2_2%3a1.5.4-1+b3_amd64.deb",
-      "bytes": 36312,
-      "sha256": "11e3490de93a8bbee3daba719cb8e1325a26fb3c125525c34bdcb7deb05eb9b2"
-    },
-    {
-      "path": "runtime/debs/libxrender1_1%3a0.9.12-1_amd64.deb",
-      "bytes": 27896,
-      "sha256": "9d042dfd5e613be1e02e6ddd0c5c4adef19c5eb08f6db838c2eba672c496dca4"
-    },
-    {
-      "path": "runtime/debs/libxshmfence1_1.3.3-1_amd64.deb",
-      "bytes": 10884,
-      "sha256": "7b339e9e5b2349723d35af4df89bcc7aa456bbdf8ba1754358f9b44c3fe1f964"
-    },
-    {
-      "path": "runtime/debs/libxt6t64_1%3a1.2.1-1.2+b2_amd64.deb",
-      "bytes": 188232,
-      "sha256": "a1f4557c03113681ee24863495adc244cecec95fe3ab7256ce76e87320157300"
-    },
-    {
-      "path": "runtime/debs/libxxf86vm1_1%3a1.1.4-1+b4_amd64.deb",
-      "bytes": 19320,
-      "sha256": "f9f8487e536293e7ecf91fe7feb14e97e02a3aa652e207c661442dce775d3b14"
-    },
-    {
-      "path": "runtime/debs/libz3-4_4.13.3-1_amd64.deb",
-      "bytes": 8560036,
-      "sha256": "71383373523ef62d47eccf660cf6535c3febcbb3f88e54cb7a43124014b57359"
-    },
-    {
-      "path": "runtime/debs/mesa-libgallium_25.0.7-2+deb13u1_amd64.deb",
-      "bytes": 9630224,
-      "sha256": "3e610f29321cdcc61337c86e6b4031ff60f0c9915fe19e6a862ac06480620ff4"
-    },
-    {
-      "path": "runtime/debs/mesa-vulkan-drivers_25.0.7-2+deb13u1_amd64.deb",
-      "bytes": 14185752,
-      "sha256": "caf2f7d296b7522efe74e40a74bce762a3ce84c33b53b5e54e1248ac2e0a13a5"
-    },
-    {
-      "path": "runtime/debs/shared-mime-info_2.4-5+b2_amd64.deb",
-      "bytes": 759952,
-      "sha256": "d7d061df29326b0ca6b273ac9332168659ff1562659f0a33609657a143dd7881"
-    },
-    {
-      "path": "runtime/debs/x11-common_1%3a7.7+24+deb13u1_all.deb",
-      "bytes": 216864,
-      "sha256": "57a981938506b26dc552f19cafeaa8c04e9b59dc7508509151f8507a9d4e5f24"
-    },
-    {
-      "path": "runtime/debs/xdg-user-dirs_0.18-2_amd64.deb",
-      "bytes": 53244,
-      "sha256": "d3be3c7315722fe58921839f8bbf962e638540f2936627acc29464e63feded95"
     },
     {
       "path": "runtime/driver-data/COPYRIGHT",
@@ -4188,11 +3853,6 @@
       "sha256": "84ee6b4070f50fa76cb866f999624ab9d54d1b3f8945a7a9d9bf5d2c110e6ece"
     },
     {
-      "path": "runtime/isaac-image.txt",
-      "bytes": 71,
-      "sha256": "22ffcea36f2eb8e7d1347cbf5da9c1204f7a19f7d114a5c1ae2fae2e1dd45557"
-    },
-    {
       "path": "runtime/nvidia-egl.json",
       "bytes": 76,
       "sha256": "eb7ddd829aa36278b38cef9a96a21c634d1da208f83ab86fb0f68162cbde3915"
@@ -4208,119 +3868,14 @@
       "sha256": "4b27ea06e7d719fcc635e9dde822ee3d4d081194366011946cf11efb8e4b9a45"
     },
     {
-      "path": "runtime/wheels/PyYAML-6.0.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
-      "bytes": 762952,
-      "sha256": "3ad2a3decf9aaba3d29c8f537ac4b243e36bef957511b4766cb0057d32b0be85"
-    },
-    {
-      "path": "runtime/wheels/absl_py-2.5.1-py3-none-any.whl",
-      "bytes": 137673,
-      "sha256": "721200f2f0e9960f2ca9dc3a2a706b201f5f75d812c158f059cbbe29eeafbdb8"
-    },
-    {
-      "path": "runtime/wheels/coloredlogs-15.0.1-py2.py3-none-any.whl",
-      "bytes": 46018,
-      "sha256": "612ee75c546f53e92e70049c9dbfcc18c935a2b9a53b66085ce9ef6a6e5c0934"
-    },
-    {
-      "path": "runtime/wheels/etils-1.15.0-py3-none-any.whl",
-      "bytes": 177402,
-      "sha256": "b9e7f3d7ab980c564245cd54e2b928e6abcb0521d6042ad3fdb13eea725309f0"
-    },
-    {
-      "path": "runtime/wheels/flatbuffers-25.12.19-py2.py3-none-any.whl",
-      "bytes": 26661,
-      "sha256": "7634f50c427838bb021c2d66a3d1168e9d199b0607e6329399f04846d42e20b4"
-    },
-    {
-      "path": "runtime/wheels/fsspec-2026.9.0-py3-none-any.whl",
-      "bytes": 221738,
-      "sha256": "8dd6e646e99ea382bd85f97a45e6b526a442d79423a7dc673f1e2756d05fcb5f"
-    },
-    {
-      "path": "runtime/wheels/glfw-2.11.0-py2.py3-none-manylinux_2_28_x86_64.whl",
-      "bytes": 248539,
-      "sha256": "76484fae4a4ef0f778a05e02422ecbe6960ae23039087fe2e0ad9742ab8c7bbe"
-    },
-    {
-      "path": "runtime/wheels/humanfriendly-10.0-py2.py3-none-any.whl",
-      "bytes": 86794,
-      "sha256": "1697e1a8a8f550fd43c2865cd84542fc175a61dcb779b6fee18cf6b6ccba1477"
-    },
-    {
-      "path": "runtime/wheels/mpmath-1.3.0-py3-none-any.whl",
-      "bytes": 536198,
-      "sha256": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c"
-    },
-    {
-      "path": "runtime/wheels/mujoco-3.3.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
-      "bytes": 6609570,
-      "sha256": "1100f9c2f490392c5f31dcfe6f45ca52e6d517f7397117e5401108860416d086"
-    },
-    {
-      "path": "runtime/wheels/numpy-1.26.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
-      "bytes": 18178118,
-      "sha256": "e062aa24638bb5018b7841977c360d2f5917268d125c833a686b7cbabbec496c"
-    },
-    {
-      "path": "runtime/wheels/onnxruntime-1.21.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
-      "bytes": 16001965,
-      "sha256": "8a5d09815a9e209fa0cb20c2985b34ab4daeba7aea94d0f96b8751eb10403201"
-    },
-    {
-      "path": "runtime/wheels/packaging-26.4-py3-none-any.whl",
-      "bytes": 140049,
-      "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2"
-    },
-    {
-      "path": "runtime/wheels/pillow-11.3.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
-      "bytes": 6640273,
-      "sha256": "106064daa23a745510dabce1d84f29137a37224831d88eb4ce94bb187b1d7e5f"
-    },
-    {
-      "path": "runtime/wheels/protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl",
-      "bytes": 343223,
-      "sha256": "89f23aa53c24553a2416fd4fd1ec06f74fa42b14b546d8883128813f775bbfd2"
-    },
-    {
-      "path": "runtime/wheels/pyopengl-3.1.10-py3-none-any.whl",
-      "bytes": 3194996,
-      "sha256": "794a943daced39300879e4e47bd94525280685f42dbb5a998d336cfff151d74f"
-    },
-    {
-      "path": "runtime/wheels/scipy-1.15.3-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
-      "bytes": 37652622,
-      "sha256": "39cb9c62e471b1bb3750066ecc3a3f3052b37751c7c3dfd0fd7e48900ed52982"
-    },
-    {
-      "path": "runtime/wheels/sympy-1.14.0-py3-none-any.whl",
-      "bytes": 6299353,
-      "sha256": "e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5"
-    },
-    {
-      "path": "runtime/wheels/typing_extensions-4.16.0-py3-none-any.whl",
-      "bytes": 45571,
-      "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8"
-    },
-    {
-      "path": "runtime/wheels/usd_core-25.5.1-cp311-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
-      "bytes": 26909443,
-      "sha256": "cb6e893f255478885da3598f340a1245b42afc789c55b8499162772a1d50262a"
-    },
-    {
-      "path": "runtime/wheels/zipp-4.1.2-py3-none-any.whl",
-      "bytes": 10581,
-      "sha256": "b30cb6cd253122169c47de245ca24a86bac2a5d3802ba15bf7ba6414eb9e144d"
+      "path": "runtime/requirements.lock.txt",
+      "bytes": 1593,
+      "sha256": "09b3309781630ecd79efc03b0940c354a27c84d5bd0ca844c6444e2c47dcdacc"
     },
     {
       "path": "runtime/wheels.json",
       "bytes": 4253,
       "sha256": "8760bd505ff57e5a83f3f0ea6dcd01d911fb85f8a70c79bc6cea7d3507e90cb8"
-    },
-    {
-      "path": "runtime-components.json",
-      "bytes": 503,
-      "sha256": "65ef21c9be79cefeafac13801d56ff21a236d9d5476b4c9cc9d2972ceb416a48"
     },
     {
       "path": "runtime_assets/humanoidbench/.gitignore",
@@ -4329,28 +3884,23 @@
     },
     {
       "path": "runtime_assets/humanoidbench/LAYOUT_EDITOR.md",
-      "bytes": 2408,
-      "sha256": "d368c0963dd6e43ac343d64fb444e97d6cbb86546f038379ce11660eef434d3f"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/MUJOCO_LOG.TXT",
-      "bytes": 6317,
-      "sha256": "ae2aca25f6bcca9e77c038d6fb151357b7def2f426f1503505e7120960be8567"
+      "bytes": 2392,
+      "sha256": "fc6b56c533f190cf1f25883a5a75090fbb8652475fc53b4f4a45d271d08f0641"
     },
     {
       "path": "runtime_assets/humanoidbench/PROJECT_MIGRATION_HANDOFF_20261121.md",
-      "bytes": 37448,
-      "sha256": "271ab4144d9d04ae60ce7b6c1325611124200eafcb546f8878d772f6fb0088d3"
+      "bytes": 36639,
+      "sha256": "bf4cef086195efaf11e8dda0558edd0deace598bb6fec0fb9bb1e5d9d351fb5f"
     },
     {
       "path": "runtime_assets/humanoidbench/README.md",
-      "bytes": 3860,
-      "sha256": "7b8d57ea5a1dd8c56f00d751e4c61ac5cbabe0475eaa9397e63c71e6f3990f01"
+      "bytes": 3489,
+      "sha256": "2d89977410879bfd7969b67d3d54255ac3ed8958a1f7a5a6960a7726c0230f0d"
     },
     {
       "path": "runtime_assets/humanoidbench/START_HERE.txt",
-      "bytes": 271,
-      "sha256": "bb4a5eb5e70ca20ab2738f52388346f18a9136ad4ada386f0e09b3eb742af0e8"
+      "bytes": 218,
+      "sha256": "d3bc45ead8a5c9a92e890a14a2c2a41e8a4dc1b05901dd7e413b6c5dd6433c4a"
     },
     {
       "path": "runtime_assets/humanoidbench/START_VIEWER.bat",
@@ -4419,8 +3969,8 @@
     },
     {
       "path": "runtime_assets/humanoidbench/asset_library/factory_original_picking_bin/lineage.json",
-      "bytes": 603,
-      "sha256": "2fbb195ae609e6528c22b7f4046059a9699a483d0d99f3e0d5c29fc1a341bee4"
+      "bytes": 520,
+      "sha256": "4c3355eb890231aacadb5956e8c0156d378b18da9aa9515c66884be4020a44b1"
     },
     {
       "path": "runtime_assets/humanoidbench/asset_library/factory_original_picking_bin/picking_bin.blend",
@@ -23834,18 +23384,18 @@
     },
     {
       "path": "runtime_assets/humanoidbench/docs/BLENDER_AUTHORING.md",
-      "bytes": 6575,
-      "sha256": "a3fe20d4354d78b622678b5fdd7a6ce2080ef4ff76834dd00926a404877ebacf"
+      "bytes": 6567,
+      "sha256": "528965a2680a254ecbe7bfec50f16bb93490a8073715c5b2fcea8be9167809f2"
     },
     {
       "path": "runtime_assets/humanoidbench/docs/DUAL_ENGINE.md",
-      "bytes": 3441,
-      "sha256": "e1782735436236b18833bb6d41263188831ff8549a365d5228e6bbbb44071bb8"
+      "bytes": 3433,
+      "sha256": "26aa08240d0885af0d789a86305f6f01ba4ecdc637851bf8ea9e31ca3773e0b3"
     },
     {
       "path": "runtime_assets/humanoidbench/docs/TASK40_EXECUTION.md",
-      "bytes": 4444,
-      "sha256": "b43b1595202db08a0d27beb2d89b15da9ed01d10125b145c56696c4dca6cc544"
+      "bytes": 4436,
+      "sha256": "0e7332ae0e71117cbf4c96481410a983e83e73ba4230091621c48e1854cf471d"
     },
     {
       "path": "runtime_assets/humanoidbench/dual_engine_view.py",
@@ -24014,8 +23564,8 @@
     },
     {
       "path": "runtime_assets/humanoidbench/isaac_assets/factory/dual_render.json",
-      "bytes": 139689,
-      "sha256": "5b8d79200d457a4761e2eaeb3e2ee27598c12257c96da579f971e8df3004e91f"
+      "bytes": 139645,
+      "sha256": "fbde10cb0b6b51e913a52176be1b220b144750501c426c06ec289c91ee030857"
     },
     {
       "path": "runtime_assets/humanoidbench/isaac_assets/factory/dual_render.usdc",
@@ -24024,8 +23574,8 @@
     },
     {
       "path": "runtime_assets/humanoidbench/isaac_assets/factory/look_restoration.json",
-      "bytes": 865,
-      "sha256": "34d48587ba214a253517d04ae19a38f20be2e26be70f6481985645022ec1376f"
+      "bytes": 774,
+      "sha256": "80df6d1024ef82fae71c4118b2f8d281b12189fa54341d3a55ecdb0aed457fe0"
     },
     {
       "path": "runtime_assets/humanoidbench/isaac_assets/factory/native.usdc",
@@ -24139,8 +23689,8 @@
     },
     {
       "path": "runtime_assets/humanoidbench/isaac_assets/office/dual_render.json",
-      "bytes": 97490,
-      "sha256": "c6981c12ec777a38c4e3b2c48fb934efa5609661f7f55b2fd952965889c69feb"
+      "bytes": 97447,
+      "sha256": "b80f9a0a46d5e25fe8abc0c4928329b52c73fe24694f4ebae5bcd8b93b3930dc"
     },
     {
       "path": "runtime_assets/humanoidbench/isaac_assets/office/dual_render.usdc",
@@ -24149,8 +23699,8 @@
     },
     {
       "path": "runtime_assets/humanoidbench/isaac_assets/office/look_restoration.json",
-      "bytes": 890,
-      "sha256": "76029a16b70202091bba0f460bdc96cf64b9fe23a732119c1395bec77890fee8"
+      "bytes": 799,
+      "sha256": "f912e58631d1cb9b17c8ac448734bf57e3da02cb89f77166a3335ed4c8ece499"
     },
     {
       "path": "runtime_assets/humanoidbench/isaac_assets/office/native.usdc",
@@ -24334,8 +23884,8 @@
     },
     {
       "path": "runtime_assets/humanoidbench/isaac_assets/reference_apartment/dual_render.json",
-      "bytes": 121007,
-      "sha256": "9e32411cd2ed7f89c2d2a3cd097acd6ab7050e3b632d3a3922d1e1a2cac9f542"
+      "bytes": 120951,
+      "sha256": "8371375caed944cb7f946edf20136557f7dacd268d337e1b5a442ae4e27f9b75"
     },
     {
       "path": "runtime_assets/humanoidbench/isaac_assets/reference_apartment/dual_render.usdc",
@@ -24344,8 +23894,8 @@
     },
     {
       "path": "runtime_assets/humanoidbench/isaac_assets/reference_apartment/look_restoration.json",
-      "bytes": 1914,
-      "sha256": "9c1b1abfe8631897e4170295d959e07475cec49c4bcc30df24fd555e6fd68ddc"
+      "bytes": 1833,
+      "sha256": "4ebcf1cca4022947bf6d8977740445e428070825b45cca4322b297df6eb9d679"
     },
     {
       "path": "runtime_assets/humanoidbench/isaac_assets/reference_apartment/native.usdc",
@@ -24539,8 +24089,8 @@
     },
     {
       "path": "runtime_assets/humanoidbench/isaac_assets/retail/dual_render.json",
-      "bytes": 217186,
-      "sha256": "342f11179639d827a5f2969565c434235155fac76b71ff68b837751c11d5bb22"
+      "bytes": 217143,
+      "sha256": "099ec62b4d89beee14cfb23bf4ee0a023fd15cda9609990a9ed31b66815d3d2b"
     },
     {
       "path": "runtime_assets/humanoidbench/isaac_assets/retail/dual_render.usdc",
@@ -24549,8 +24099,8 @@
     },
     {
       "path": "runtime_assets/humanoidbench/isaac_assets/retail/look_restoration.json",
-      "bytes": 886,
-      "sha256": "c29043b4deb90412becf7f65f35454ffbad427e88b3945f3467b238040c5655f"
+      "bytes": 795,
+      "sha256": "2fcb2586466c49c299f555778b24079ca15895fb80e7b3bb712f3c5c38736cd0"
     },
     {
       "path": "runtime_assets/humanoidbench/isaac_assets/retail/native.usdc",
@@ -24679,8 +24229,8 @@
     },
     {
       "path": "runtime_assets/humanoidbench/isaac_assets/source_looks.json",
-      "bytes": 204017,
-      "sha256": "c457f2f65677537f99e291a3c5f304f212ee585faad4f66965376e7bc1f95042"
+      "bytes": 199587,
+      "sha256": "2efce0ad39cd794426e711b599a521b240bed9d4aeb8082bdd0ca60c9fb286cb"
     },
     {
       "path": "runtime_assets/humanoidbench/isaac_native_view.py",
@@ -24716,16 +24266,6 @@
       "path": "runtime_assets/humanoidbench/layouts/retail_layout.png",
       "bytes": 48143,
       "sha256": "3089c05ec931e1b8227de9f7260af8c620c7806cccad3ad7e7e303dfef520fa3"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/licenses/Hunyuan3D_LICENSE",
-      "bytes": 17914,
-      "sha256": "b79ac5e11ce063b6c6570dbe9686a45a03ba08bd248aa6aa82fb342a23a81c0c"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/licenses/ReplicaCAD_LICENSE.txt",
-      "bytes": 1421,
-      "sha256": "25940e79f7b3bce9419a98bd862c75d35d589c2c560165876340b5245ff7f036"
     },
     {
       "path": "runtime_assets/humanoidbench/licenses/RoboCasa_LICENSE",
@@ -25009,8 +24549,8 @@
     },
     {
       "path": "runtime_assets/humanoidbench/scenes/reference_apartment/scene_spec.json",
-      "bytes": 26670,
-      "sha256": "452245c419fff65c8edd7211fb0bc595a69c91ef37a9a5e719cbec40414751fd"
+      "bytes": 26658,
+      "sha256": "7bb65f66c9a32829f16e6b82fa8e6cc4c6b1c09ad9b070ff2126918e2680a70b"
     },
     {
       "path": "runtime_assets/humanoidbench/scenes/reference_apartment/task40_authoring.json",
@@ -25473,19 +25013,9 @@
       "sha256": "ef33fe4596360e53631a4c9cd533615c3c77d458dc8dfe6b4f800869fb21042f"
     },
     {
-      "path": "runtime_assets/humanoidbench/source/blender_master/factory.blend1",
-      "bytes": 70521052,
-      "sha256": "6d92be76b5266c5a2ca0d75383091e146f2aaaeee68533700b1f1d471a2f4cb1"
-    },
-    {
       "path": "runtime_assets/humanoidbench/source/blender_master/office.blend",
       "bytes": 45628780,
       "sha256": "140d4482ac4326a3d8a08130653b9674a347b05ab37198efecf5dd48e57daeeb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/blender_master/office.blend1",
-      "bytes": 45613960,
-      "sha256": "24aeee567c462f08af06f595e79c71285f0c1414b1172d61c3cc1b55c8a16d6a"
     },
     {
       "path": "runtime_assets/humanoidbench/source/blender_master/reference_apartment.blend",
@@ -25493,19 +25023,9 @@
       "sha256": "9f1bbda6c1d44688afdcc95ba42f1e8110cb24b1bb94c9f184e1d791c0f945a2"
     },
     {
-      "path": "runtime_assets/humanoidbench/source/blender_master/reference_apartment.blend1",
-      "bytes": 67474076,
-      "sha256": "0dd6d5913fe2f319cf481162b578efd638f0fa4da68dc9f0ce0a756fe777d9e7"
-    },
-    {
       "path": "runtime_assets/humanoidbench/source/blender_master/retail.blend",
       "bytes": 78465508,
       "sha256": "b15f854072d14e8a48848240f660e64af5b9e95a034fa5fcc069d54d7453f7da"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/blender_master/retail.blend1",
-      "bytes": 78459552,
-      "sha256": "d06ba56676dabf4fc247dceb559aa2bce2c244ca1fa4fe9b66de7ecc5db0792d"
     },
     {
       "path": "runtime_assets/humanoidbench/source/blender_master/robots/g1_dex3.blend",
@@ -25813,11 +25333,6 @@
       "sha256": "5861a740049eee2802db18c534dc2a3dde0500247c75dc1700794c5b8f27aabf"
     },
     {
-      "path": "runtime_assets/humanoidbench/source/external/fruit_scans/apple.zip",
-      "bytes": 9641473,
-      "sha256": "e84cadd901ed14473e518f945820256b2898979e894ff1f94dc4f6c1566decb2"
-    },
-    {
       "path": "runtime_assets/humanoidbench/source/external/fruit_scans/lemon/3DLemon001.png",
       "bytes": 158414,
       "sha256": "b56d4154be346441591ff7cbdae7770e7d1e8128d332cf2cf62cbe489d37f98e"
@@ -25866,11 +25381,6 @@
       "path": "runtime_assets/humanoidbench/source/external/fruit_scans/lemon/3DLemon001_SQ-2K-JPG_Roughness.jpg",
       "bytes": 784309,
       "sha256": "47ba87ae1075534bc41842f025d5069acf8cf2f536ba95fc97c270bffd61f765"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/fruit_scans/lemon.zip",
-      "bytes": 10675496,
-      "sha256": "0a436a61185f16bacac7bca468486135d603c6744264774c405f9e9affcaed40"
     },
     {
       "path": "runtime_assets/humanoidbench/source/external/fruit_scans/pear/3DPear004.png",
@@ -25923,11 +25433,6 @@
       "sha256": "8664051529c81830578c78dc48d4c44e8aa4283d794bea931d5ccafb6ea993fe"
     },
     {
-      "path": "runtime_assets/humanoidbench/source/external/fruit_scans/pear.zip",
-      "bytes": 12712874,
-      "sha256": "1c09c844e7ad83b5b39f855e9be78c17def22d7f07c38e0111bde38ea8f5ef79"
-    },
-    {
       "path": "runtime_assets/humanoidbench/source/external/fruit_scans/provenance.json",
       "bytes": 1103,
       "sha256": "49b194a5defa4e6da856c1a390c4c8a0be8c9b34b3263947c4b472f9ca05da1e"
@@ -25971,181 +25476,6 @@
       "path": "runtime_assets/humanoidbench/source/external/ipd/provenance.json",
       "bytes": 1419,
       "sha256": "7e848de31281a9a870b3435c316aeec0a851d9350e80ad656a405b3d206e584e"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018701-AT-fabric-3ds-metric.3ds",
-      "bytes": 1788580,
-      "sha256": "c46cee3241fdfa1cb16c52e5f4c86fb1c12f8d319c734bea14d7c60fa010dac0"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018701-AT-leather-3ds-metric.3ds",
-      "bytes": 1886340,
-      "sha256": "83c9cf11349d6cf3b5f5fd9d26a56e6d38204ee78f1e80250d8adcd49ffc5d3e"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018701-AT-seat-depth-adjust-fabric-3ds-metric.3ds",
-      "bytes": 1861030,
-      "sha256": "a15a5324dc61d4f53839deda69e4852ed53fffa538144843f47c0fe7a509abd3"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018701-AT-seat-depth-adjust-leather-3ds-metric.3ds",
-      "bytes": 1958790,
-      "sha256": "ec9fc9afa4c948be1286c2156c3e8b045408fa124700eef570e88562a9b45bc1"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018707-AT-fabric-3ds-metric.3ds",
-      "bytes": 1676126,
-      "sha256": "2c5b33a7af4aeb718eff4b0670da762679918df340f8f235d7f209d4a5a3d600"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018707-AT-leather-3ds-metric.3ds",
-      "bytes": 1773888,
-      "sha256": "cdcadd487ba3aa9506179a6f2a3df58fff6c59fea6b93ea04ef5f88cb9879f43"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018707-AT-seat-depth-adjust-fabric-3ds-metric.3ds",
-      "bytes": 1748576,
-      "sha256": "a45a1e91a47e47f10d6542527ae3eaed3cf73e3dc5e6523951fcff2356952829"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018707-AT-seat-depth-adjust-leather-3ds-metric.3ds",
-      "bytes": 1846338,
-      "sha256": "a1ad9910e6fb2486f95b663f75c45177c480ea78cff1c31330c8f498fbfcd9a7"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018708-AT-fabric-3ds-metric.3ds",
-      "bytes": 1965017,
-      "sha256": "572502b4b9c0e7536d2fa162bec45e832e661aaa82a55ad85ad39b63d5bf80da"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018708-AT-leather-3ds-metric.3ds",
-      "bytes": 1914423,
-      "sha256": "73ea7cad3b59256933887a376a02a7029ce68ba66cc248984447025e059a3f17"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018708-AT-seat-depth-adjust-fabric-3ds-metric.3ds",
-      "bytes": 2024295,
-      "sha256": "7f2f8b88c1b16476c3d303ca31411771b90d5245c9d1ecb4ecf5bd891845b9f7"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018708-AT-seat-depth-adjust-leather-3ds-metric.3ds",
-      "bytes": 1973701,
-      "sha256": "837cb252a7d191287a87cbc47cd12d37b5ca2c49c05934d31298ad1130f8c283"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018709-AT-fabric-3ds-metric.3ds",
-      "bytes": 2043087,
-      "sha256": "b8be76475acb21002434dc01ec97178192f58a314fd27332c8fc489e52de9136"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018709-AT-leather-3ds-metric.3ds",
-      "bytes": 1976745,
-      "sha256": "81285cf19996d6699fde1ed266066d0c76e2ad345b39f61d370f7fbe79eac5f6"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018709-AT-seat-depth-adjust-fabric-3ds-metric.3ds",
-      "bytes": 2115537,
-      "sha256": "6ebaa88c7f24d3158e745d468000cf36e976336c7855f44f0e15de603737aa1d"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018709-AT-seat-depth-adjust-leather-3ds-metric.3ds",
-      "bytes": 2049195,
-      "sha256": "7182e7b53540264a9979b91418c6e25ac4387f0043a8ed42f295f3d2d59acb55"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018711-AT-fabric-3ds-metric.3ds",
-      "bytes": 2309018,
-      "sha256": "c22a9f0572cf9a45c97719141bafa627cb75cb299f419a9c693d406196fdce03"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018711-AT-leather-3ds-metric.3ds",
-      "bytes": 2364739,
-      "sha256": "8fecb00ae01a20ca540e38f80c8a5b74eaed555f1c679eebbcbb0870a12e009c"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018711-AT-seat-depth-adjust-fabric-3ds-metric.3ds",
-      "bytes": 2381464,
-      "sha256": "c0be616368e22016c642c6f559b17bcddc10b65c034b85014a127328d8b5a0e0"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018711-AT-seat-depth-adjust-leather-3ds-metric.3ds",
-      "bytes": 2437187,
-      "sha256": "9589c8c0966088d185590223e9e8b3f99993bce0f20a11914196c2e51c6b1cb6"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018771-AT-fabric-3ds-metric.3ds",
-      "bytes": 2196564,
-      "sha256": "7a58c51cb253e4f5ee91c8525ec25eac7652946f3a05d6be00270e9977e96210"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018771-AT-leather-3ds-metric.3ds",
-      "bytes": 2252287,
-      "sha256": "3fc11b7f6486228ba7426b87dbf4754cea7a0dd51c4fdfeea706d3c0a9617beb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018771-AT-seat-depth-adjust-fabric-3ds-metric.3ds",
-      "bytes": 2269018,
-      "sha256": "258f1285277142983e3b174f67c62f550e99207fad1124782cbdd64bc47c8206"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018771-AT-seat-depth-adjust-leather-3ds-metric.3ds",
-      "bytes": 2324739,
-      "sha256": "94d10e75de68a85fc108b082472f35205d8d37f4b3795f75b993ea59afd4947c"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018772-AT-fabric-3ds-metric.3ds",
-      "bytes": 1676126,
-      "sha256": "ac5284af82026b205ad5bf40813569ecc1bc6fb1f25a79c3889c6ba9b1e7817e"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018772-AT-leather-3ds-metric.3ds",
-      "bytes": 1773888,
-      "sha256": "40f8bf573e384614977715f7d26f66fad0aa0a4c7640232bc83099ecfc4d45ec"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018772-AT-seat-depth-adjust-fabric-3ds-metric.3ds",
-      "bytes": 1748576,
-      "sha256": "044bd0c5944176129192fcb90c91c1fa2735d888feb34c4de029abeac26e5632"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018772-AT-seat-depth-adjust-leather-3ds-metric.3ds",
-      "bytes": 1846338,
-      "sha256": "6571e1c1dc9da3ca870b264d66ee99bca48b92acafcccce81dc2dc11abac77fa"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018773-AT-fabric-3ds-metric.3ds",
-      "bytes": 2196564,
-      "sha256": "404e409a985c52409c8ffb317219661522e672a7fd2028639fd175877d11503a"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018773-AT-leather-3ds-metric.3ds",
-      "bytes": 2252287,
-      "sha256": "38a2a56b9e4c6eea37f745b530659f81627975be9635f309cc195fccbd631f1e"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018773-AT-seat-depth-adjust-fabric-3ds-metric.3ds",
-      "bytes": 2269018,
-      "sha256": "30423523546d6ac9a72a403db6f448e1bb74b1048aeff9a3b769b6d315677594"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/Wilkhahn-187-AT-3ds-metric/Wilkhahn-0018773-AT-seat-depth-adjust-leather-3ds-metric.3ds",
-      "bytes": 2324739,
-      "sha256": "83c4026a9e2745adc9220132398e0a2127dea2623009784ceb61769d3ba917b8"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/meshes.json",
-      "bytes": 16599576,
-      "sha256": "e42580d3b523615d8a3e98937eccf136d9816bf9a56437d5acd6d28039c44534"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/original.zip",
-      "bytes": 29604676,
-      "sha256": "319267a5588d15ba30a6a8a1b75ae1af94675a8336ef7e5ddad3b906154d1262"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/source/external/wilkhahn_at/source.json",
-      "bytes": 865,
-      "sha256": "c5a90bbe688f7147f328f7bfff904bdd82e922c76e176d8460af69aae8725e6f"
     },
     {
       "path": "runtime_assets/humanoidbench/source/references/cereal_carton.png",
@@ -27703,2156 +27033,6 @@
       "sha256": "fdeff5b37a22fabd484f808fa3b76991c7c9e616b8685738d623a3816812eee5"
     },
     {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/.dockerignore",
-      "bytes": 596,
-      "sha256": "b194c5f87f8eb3b7a5e72606da3eb7f149a322c51ab79ff740bad558a34d9b34"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/.env.sample",
-      "bytes": 236,
-      "sha256": "bf03d4f3f44ca0c2b5d8ec84b2e3573f415e08be5e27459a3cf95ecc9de9bd11"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/.envrc",
-      "bytes": 86,
-      "sha256": "fccdc423ad4cc689b73ef803152385ad2b0bbd9ac33800d41c7c3901ec5fa5f5"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/.gitattributes",
-      "bytes": 1043,
-      "sha256": "04d7f6c558ec74002e92aa9c108aaa8a5505d1a2dc0be00413317a002e696bc4"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/.gitignore",
-      "bytes": 1548,
-      "sha256": "c7b018f051a7266d4a77b9510f496a80190c296609b81e9d554cceebc8cb0c10"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/.gitmodules",
-      "bytes": 1272,
-      "sha256": "d16d6ba693492e823c367d96b33b4ad3ad7a5c3403fd6359045fea3d8964c7a2"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/.pre-commit-config.yaml",
-      "bytes": 1001,
-      "sha256": "59a9dc22b286553af5c43f76c59f5eafff51e3b79bdad5d6d230f97e2edd01ef"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/.python-version",
-      "bytes": 5,
-      "sha256": "7a41a41354ab8049091ef1a00253ca00567f5a1d3f9aef5502c0b4b5ce9ae707"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/.vscode/launch.json",
-      "bytes": 28024,
-      "sha256": "67ccbe3c2fd1c182dabdaf4b58ac7ef859350221f79411371e2268ade33d4532"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/.vscode/settings.json",
-      "bytes": 64454,
-      "sha256": "a680f5b2d598ba48eb50696aa01ed7d52a08291325f13e0ad363026a87bbcc48"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/.vscode/tasks.json",
-      "bytes": 646,
-      "sha256": "f4ffbbb3072ef6aa0c6bb2bf69e15fc19d36dff2ca2f50bded24bdab6c919233"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/Dockerfile",
-      "bytes": 9876,
-      "sha256": "e48d6fe248ba542212bc11c54b83e4bf0048e2a1f1d15d199d3c8b8c81102d59"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/Makefile",
-      "bytes": 340,
-      "sha256": "5ffe70974ac87950669eb994e85b9e7245f0913ecbb5a9a56e497b5de1ce2e1e"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/README.md",
-      "bytes": 16349,
-      "sha256": "91ea94a57833e8d279ab84301bdba97ce12a86ce93a40979b381a714591c739d"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/assets/img/Required_Hardware.jpg",
-      "bytes": 196033,
-      "sha256": "176268277e3440b4c07365670ac23cf4e01f63b183af00cdfa6b4dda0c5a2b32"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/assets/img/Xtoolrobokit_pc.png",
-      "bytes": 40906,
-      "sha256": "72d1447643d802775944d728942aa1e2f9cc984e6287ead0488ffd9b220d7302"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/assets/img/class_diagram.png",
-      "bytes": 146568,
-      "sha256": "61a8424ccbcdb0c5fd79a1d1231936f460f7ae2320605488d20ed3cc89663ff7"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/assets/img/pico_calibrate.jpg",
-      "bytes": 24788,
-      "sha256": "5f7b45ce93c1323d026f67ec2bcdf5d6c66945904e39962174aeb75069507ee2"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/assets/img/pico_motion_tracker.png",
-      "bytes": 349379,
-      "sha256": "0fa5086f8b431d6433100a559250bd63a4c1aac2df727186080a8beef30041ba"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/assets/img/sequence_diagram.png",
-      "bytes": 82523,
-      "sha256": "8a501fa54adf0eceb3032cb3030f02702c8c785d0f184171167dc5e70142ae9c"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/assets/img/system_diagram.png",
-      "bytes": 33983,
-      "sha256": "f13ad90ddd5648cb04eb1d7be39b18a2eddb108e4c2611ddc735784026e93713"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/assets/img/teleop_one_view.jpg",
-      "bytes": 41304,
-      "sha256": "03c0fb2be50763d3cf38bb1ab03fee1b2874a45a6dd0fab82f48d3614ac2dda6"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/assets/img/teleop_two_camera.jpg",
-      "bytes": 85013,
-      "sha256": "6990b1a4f7761ca3d79bd4b75f769d29e94375060e629ff97531a667a58ad21e"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/assets/img/xrobotoolkit.jpg",
-      "bytes": 8068,
-      "sha256": "4d6639273dffdfb0d67f383315a549a02932931c9e841b005b38849b0736a46c"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/assets/img/xrobotoolkit_config.jpg",
-      "bytes": 44357,
-      "sha256": "a7960ab969ceab57394f9a76a03ab53558d8c3f58faccbb1ab2e0ac26ab5afb0"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/assets/img/xrobotoolkit_ip.jpg",
-      "bytes": 29918,
-      "sha256": "e74c4cc39cf51105ccb0084c699de601bbd77601f4778b36601c86101d226e41"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/assets/img/xrobotoolkit_pico.png",
-      "bytes": 24837,
-      "sha256": "ede5b1a431f129cbf97a2984ef13346789ee5d3c42af457e92364b6239b939bb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/assets/teaser.webp",
-      "bytes": 252736,
-      "sha256": "bd74a68085e56592e23a1a2c76b83702a9ac537cb679bc6e7ea3559a6517abde"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/assets/video/tasks.gif",
-      "bytes": 8090785,
-      "sha256": "454f084e3d973b35c9989cfb765642ec6bc0592d1271dbd1461519f66b594ae7"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/data/README.md",
-      "bytes": 24,
-      "sha256": "c04768d0c6811ba9e609a69d3a91373be0439d4d41c76f434968ba8a6f4d8c40"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/data/_download.sh",
-      "bytes": 14194,
-      "sha256": "ca5f21d42aa6cfbdcbb72b908ea24cacdbf644a6dbf42c2be063e61e13c45fbc"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docker-compose.yml",
-      "bytes": 3330,
-      "sha256": "8ffb2ded0fcf4691faf112ab5d9fa095f13f13c7dd1387858bf2e759c652a595"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/releases/sonic-wholebody-control.md",
-      "bytes": 13477,
-      "sha256": "9c456e2e05427c4e6369e545cc5cdf7e6dd9e2357c9e645ac974270e40d675f1"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/_static/.gitkeep",
-      "bytes": 0,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/citation.md",
-      "bytes": 896,
-      "sha256": "5fe854d6f59eb5d9e6422f7cf47cadcc6c4786cd9f849b26bca2cf89fa337c1c"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/conf.py",
-      "bytes": 2414,
-      "sha256": "42d6db11b4d45c34018d78bf195397e43d8609a1394bb2ec30be7dbe26cca5d9"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/core/architecture.md",
-      "bytes": 3073,
-      "sha256": "117968ee4534829f55f5a8fc5ca9900736ce30716403e031791822fbf13f9cf0"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/core/index.md",
-      "bytes": 1059,
-      "sha256": "1485b79f4c74d22bf1f5d4f2a4d8710708821d914df95d9433c9406937551f4b"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/core/robot.md",
-      "bytes": 1816,
-      "sha256": "980a879885c7184ce13b655c8abc43b8553eea665bc08bc29f385baa8abe8d33"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/core/task.md",
-      "bytes": 1452,
-      "sha256": "9939a835d60005a7297a8ce1cb6f0b721f9760335615d3e4eb030be77a5440f8"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/data_gen_mp.md",
-      "bytes": 3722,
-      "sha256": "a071c6adcf97500fc0527f93ae000df1c453e76ee5225fc42779f0d1ee763f8d"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/decoupled-wbc/evaluation.md",
-      "bytes": 2601,
-      "sha256": "8571e2a7b3a4d6cc9b41bc1c1e8cfa094fa5693ad29312964f7157e3c0d4bb87"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/decoupled-wbc/index.md",
-      "bytes": 202,
-      "sha256": "67364242f2d7496394c30fe881d5e0e8789b4da7a1b601dae35ec07ea7680a1a"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/decoupled-wbc/replay_render.md",
-      "bytes": 1965,
-      "sha256": "8b1c6471b8dff860a8053b45893fe2e327c429984cbfe2f23cb841e433a3cf8a"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/decoupled-wbc/teleop_decoupled_setup.md",
-      "bytes": 10445,
-      "sha256": "2eb80c0dd59b210b34ab26a4a129e7a99a1c40716ef5938c62533bf9866b00af"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/decoupled-wbc/teleoperation.md",
-      "bytes": 1970,
-      "sha256": "e5a590654b26254e9649a754fd7780f5e565a2d881ff9f75ce1422e1945e0836"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/developer.md",
-      "bytes": 3599,
-      "sha256": "07aa8822a7701a498ca8e8c54f796b067bf03e455f45d94b737e1b494a942cf6"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/docker.md",
-      "bytes": 7879,
-      "sha256": "48da21d17302c617077c61e9de959e0cb9636ba19e569dafca0638feee2c2613"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/dr/index.md",
-      "bytes": 5412,
-      "sha256": "da5c1be8e277cb835e026ea1048e99444f4dcadf0c611dc4ed01022cb2c94349"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/index.md",
-      "bytes": 1576,
-      "sha256": "b4a888229ba80b29dd49543b92cc01cc3d95e5588b7a497a00fc58331309ef95"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/license.md",
-      "bytes": 1117,
-      "sha256": "8a31b4c478adcb1d71bc26a99f2f4339d1b544cd80795893ecb1a6f8053afcd2"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/nix-runtime.md",
-      "bytes": 7882,
-      "sha256": "e8e628267b80d852a29c4f31ef6964a3a09185bcabc39390acf25f49d53da295"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/nix-setup/index.md",
-      "bytes": 155,
-      "sha256": "f72dfed749122f35827108b1960cfa38d65f0a56fc587cb66d133b7b784f8b60"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/nix-setup/installation.md",
-      "bytes": 2521,
-      "sha256": "400be90828b3c5f144d1a2ee672d09184190ab7e192f07d4632cdc4000931056"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/nix-setup/runtime.md",
-      "bytes": 8398,
-      "sha256": "09b4ab4aaf9db2d90150f086192c10562386d3c434228945602ab5ebfcb43eeb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/robo-nix.md",
-      "bytes": 797,
-      "sha256": "f5108b339c320d4084d4e1915806a8bd9f74e28a8663ce46ddf20039a66f03f3"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/sonic-wbc/evaluation.md",
-      "bytes": 4062,
-      "sha256": "8a48bf036ad62a24175c0bfe95bd03f6d895e0217cbfd167dc51316d371698a1"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/sonic-wbc/index.md",
-      "bytes": 417,
-      "sha256": "6915614847fabf50d6d52e7af497b22489c90f4f571f231eb526545b6629e66b"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/sonic-wbc/replay_render.md",
-      "bytes": 2796,
-      "sha256": "eb5ba4f00c19c0b9208f64cd8149936484dcfb870cdb489d86db2539121a86c8"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/sonic-wbc/setup.md",
-      "bytes": 2834,
-      "sha256": "f21aef9b91d3133bb091b3f325850986e31c6a3f8671e6fbab587c1f1635e70d"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/sonic-wbc/teleoperation.md",
-      "bytes": 3670,
-      "sha256": "910a3334d1442e7eb2869dc5353508a232dd33997db71c9c0d56152583a786a5"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/tasks/aloha_tabletop_grasp.md",
-      "bytes": 817,
-      "sha256": "4d369b7add0a4adde69e883297ac7903b4550737cd96624a2994dcc476f2ec41"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/tasks/franka_tabletop_grasp.md",
-      "bytes": 944,
-      "sha256": "9ea120979666dc8606d84fd7cc1fa2e34f3ebba966d0c5e74d240382377f5e53"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/tasks/g1_decoupled.md",
-      "bytes": 1362,
-      "sha256": "48bf2842d1288250da1873003eaa19f05ea6c9caa2f7116e2cb040d0921854a9"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/tasks/g1_mp_amo.md",
-      "bytes": 1037,
-      "sha256": "a42cc6c105c451767a965e8a9bab3f5179d82fd1a08f0f70ebe7859538e0be3d"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/tasks/g1_sonic.md",
-      "bytes": 470,
-      "sha256": "7cea3ab59279f7f323759f6addb9afaa1d0e9bae485e97e2e52cbdcc489793a6"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/tasks/index.md",
-      "bytes": 1394,
-      "sha256": "779301e75e548fa3ce0435745dba4e278ef1e2e9f546e5733019cd63569ccb25"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/troubleshooting.md",
-      "bytes": 8200,
-      "sha256": "2a93a76e88bc88a3407239b101309496b6e403ed47be20c8e109f0c8336b6add"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/tutorials/eval.md",
-      "bytes": 1659,
-      "sha256": "c3ee614306e338c131508b386794dbbfaad614c6ab8d8eec4321224984f45051"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/tutorials/index.md",
-      "bytes": 122,
-      "sha256": "2bb57ebe8cfede0a9eb30bef0435fd40279b66533baa81821c745071f94bc06e"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/tutorials/installation.md",
-      "bytes": 2695,
-      "sha256": "23d72c3af34ef3dd38735e678a41985ff785a1c7b19d912af382610c1627c50b"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/tutorials/replay.md",
-      "bytes": 3233,
-      "sha256": "f67affddeb32a418b8fa293e2bb8558393a8672516bfdf86fd540fae1a3814f9"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/tutorials/run_env.md",
-      "bytes": 3477,
-      "sha256": "84b89d54644e691fd42ae06dceefd8df1e005ac485d555650961fb58b90c7dd5"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/tutorials/teleop.old.md",
-      "bytes": 1219,
-      "sha256": "a261f18ed310ff8065bb5c847e1f5478f5f38a2ac80c1b7f5595d4885d5856a8"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/tutorials/wholebody_loco_manipulation.md",
-      "bytes": 11709,
-      "sha256": "89aa85890a0ad21437507039df7d46b3c9876d08613f9a9b204ebd0d40b001a2"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/user-guides/index.md",
-      "bytes": 44,
-      "sha256": "c2206808c704bec6c273b79f569c02c6c18769da9767371e360508eff4727995"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/examples/active_perception.py",
-      "bytes": 5338,
-      "sha256": "66f19e8ba786914e417bd70f190079c9c8300a85ba5e2fa4fb37f2fdf96ba788"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/examples/active_perception_test.py",
-      "bytes": 4440,
-      "sha256": "d5512e5d4bcfb4e6fe48adf8b8932d0807763c81a9611156501231ceaaa78727"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/examples/demo_task_state_dict.json",
-      "bytes": 40224,
-      "sha256": "db2fa6beba055a68a9dacb481196c801119ea6c522f006b2788aa444db5bd325"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/examples/lerobot.ipynb",
-      "bytes": 918583,
-      "sha256": "90f4a5defd7814a23d8d990df5b3cb661fc2ea57e4d3dfc946cbccada052ffea"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/examples/motion_gen_reacher.py",
-      "bytes": 23494,
-      "sha256": "e48a9def5edc8a32c807c51a8f34a9d0d8eeb9548190fbfd7b4abe9ce1f7b09b"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/examples/multi_arm_reacher.py",
-      "bytes": 19408,
-      "sha256": "66e36e47e82067f8bb3bee181b2fdf0f8d58ff9a08b8709d9c97ff130137b2bb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/examples/multi_target_mp.py",
-      "bytes": 3905,
-      "sha256": "35b358a82f98205ff1f1528bdb4470eacbf97459d794959a48aa41b691df81b4"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/examples/rlds.ipynb",
-      "bytes": 449373,
-      "sha256": "3a6dd30aee1aebbd5a802e8928f42090293f7b02a9456d9b9e14c3a92711e85d"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/flake.lock",
-      "bytes": 1058,
-      "sha256": "a83d2edc296e358f5852d2ab1e17cfd5dfb50c4dc3588d773d1949caf2edb054"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/flake.nix",
-      "bytes": 2578,
-      "sha256": "33247bd820ce63aef701972ba42ceeddf84c026929ba8924de5422f5ac247595"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/license.md",
-      "bytes": 1045,
-      "sha256": "9d9e250c9e7e509c17754287646f6f99a958aba45bbabdeadb3e3c4f76350d98"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/make.bat",
-      "bytes": 814,
-      "sha256": "27809319b5a313fba0b2311b5868af1aa3a47a24b4c680696755750f469c4c25"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/nix/lib/runtime.nix",
-      "bytes": 1732,
-      "sha256": "97c6df5b31bd9f48622f7661afa16336ef3c0f758a7418a93240b81405f244ea"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/nix/runtime-base.nix",
-      "bytes": 3857,
-      "sha256": "8ff562eaa8473e43393874aefe0a5e6e03b6af7f83e01b7f6bf753e4fa67023f"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/nix/runtime-host-gpu.nix",
-      "bytes": 216,
-      "sha256": "4bd66ec1efe5fa2f86c32bbf3d0d3e2a7e7066a0e42ee13aa1e0aaccbb634113"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/nix/runtime.nix",
-      "bytes": 292,
-      "sha256": "74f61610f5abdf61ea3ff977fec673261430bd7f73204faccd7c2f491dc0ef16"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/pyproject.toml",
-      "bytes": 4233,
-      "sha256": "86a2b5a6a448c0f3ed27e84702d9fe761f3b730be4969553e9ef31d85ec6d36f"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/pyrightconfig.json",
-      "bytes": 346,
-      "sha256": "d955185d1febfba2c0e08c749ebc01520dd28d3c4bb178231113be3f645f52a7"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/robo.nix",
-      "bytes": 2439,
-      "sha256": "d25bb881738b2c0875856e47599a07d25ebc1467fe0c149502a5409e3cc84c7b"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/build_sonic_controller.sh",
-      "bytes": 8011,
-      "sha256": "6007896a5d295840dbc512df1e1f989e86b993666ba1f2393fff7171eb2f26be"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/change_urdf_and_mesh_dir.py",
-      "bytes": 5487,
-      "sha256": "dc0b0e19f6499331d07cbf1088d6d660dbdeda75e111e90ded0b841553628340"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/collect_data.py",
-      "bytes": 123,
-      "sha256": "29061aad4749521d393a1a6b7d7758d9420eb6b22c7bc53988382820737ff9d4"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/control.ipynb",
-      "bytes": 927969,
-      "sha256": "25279ba9b0be8c6f74975ec83050b328f5d86199db19d82a6f162c9b2dca9511"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/dataset_converter.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/download.py",
-      "bytes": 2113,
-      "sha256": "fc04c0e31255c99589c79b783b9e8885b0278f92c3416a8a1884ddb3f8484623"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/download_data.sh",
-      "bytes": 383,
-      "sha256": "fe26eeabd7001b653ae132605ac046e7ecfb6fd6c1af4b584692e46218c71746"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/eval-simple-batch.sh",
-      "bytes": 8340,
-      "sha256": "3db5af96090c483c9d57a16b388379ce0652961e59c29630d09b39b81ea00984"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/eval_remote_policy.sh",
-      "bytes": 1773,
-      "sha256": "5b31b2c563c8602f101f353967031694c73adb9644250bcc3e0ea4b2f0a37d68"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/export_obj_usd.py",
-      "bytes": 2860,
-      "sha256": "6713b1ba497afe828807bfc8cd5d31b558c09c42b31484283b80c5c66365b04f"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/export_urdf_to_usd.py",
-      "bytes": 4705,
-      "sha256": "5788c594ad374f50f00df559cbb5426f34686891716b618d0a1c8dc9fd33072e"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/install_curobo.py",
-      "bytes": 1169,
-      "sha256": "f5d2e3656c0d31bb5a25daf01704f0e17d72fc03a9a7b2a72a40098d9dd9e32a"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/install_curobo.sh",
-      "bytes": 3749,
-      "sha256": "72104f361ea38a8f94c57e8b883d7cb5da3b661cd9cf970c3262d2336626846e"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/install_curobo_docker.sh",
-      "bytes": 5976,
-      "sha256": "bdaad6440f707fa13e7314547763c484f707ff03a7c2af5c6f01796d8dfaf443"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/install_isaaclab.sh",
-      "bytes": 1135,
-      "sha256": "47d9997aa5ad5c60cdc90ef2011c38b2d608466ee81f355f1f8e5ae4760ce5ed"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/keyboard_ctrl.py",
-      "bytes": 6856,
-      "sha256": "4bca96a01addca56006dc9f592a34f6d7767434983c8a45ed6f67231e3559660"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/list_env.py",
-      "bytes": 224,
-      "sha256": "f1ab3dbabdd62fbee2a5cf2cf6c06c887b3ba18e44a2778b317aeac48b21c643"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/nix/bootstrap-gpu.sh",
-      "bytes": 3583,
-      "sha256": "2f030ac50d51da8b0ed150295eaa914584e35aa6d2e21ee354c439f64da75a96"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/nix/bootstrap-python.sh",
-      "bytes": 4592,
-      "sha256": "2c60f4fc37ea4cab7dcf08e1e1b673d7964de531abb18c20f1602efd0df977c3"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/nix/bootstrap.sh",
-      "bytes": 400,
-      "sha256": "b12f61ef3c04e61173ba737a3a2193cc9fad77b09ba3ac1d232afcb62df98f95"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/nix/common.sh",
-      "bytes": 11873,
-      "sha256": "e3962e63ac09df43663c79e31f36308ba76806804cec5bfe07cbec4ddc28d6f5"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/nix/prereq-check.sh",
-      "bytes": 5031,
-      "sha256": "517e817f75f0d746f286c466b628e9b85413f547728c505e4cd1e883fc175ddc"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/nix/shell-init.sh",
-      "bytes": 3550,
-      "sha256": "47511961d05534b89c50723ea4c70a04ebd8efbcc6d4a2b1a4fc7c950778c8ad"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/postprocess_psi0.py",
-      "bytes": 20567,
-      "sha256": "b8ce7f8fe5e6e19be134a0faa974f8317709e2e94681fa64dd77e158d93f399c"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/postprocess_psi0_sonic.py",
-      "bytes": 22138,
-      "sha256": "eb9fad6044b9eac47e655d509d01f6c44fd5151e3fc1d7bd70144dbea5aeb681"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/pre-minimal-download.sh",
-      "bytes": 5432,
-      "sha256": "18be43b0d79a5dfe5ae1c7f356cc5ee8964475288a462d7389e5c438b7728205"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/process_articulated_asset.sh",
-      "bytes": 5578,
-      "sha256": "07feec196c41ced29dcc081c5fc9b8b0e01bf30c518c4706192bc3ecb99ff042"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/process_articulated_mjcf.py",
-      "bytes": 11217,
-      "sha256": "9638514af5027639853cdd25037efeab2a1fd14791683d307295f2307034b201"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/render_sync_check.py",
-      "bytes": 19374,
-      "sha256": "77fcb6f24440ea188d1d1633b16d2ed5e69b2522f4917d6c324126973b05fb03"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/run_eval.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/run_eval_wbc.sh",
-      "bytes": 4296,
-      "sha256": "0148014420268b071692f7c5c1aaa649b73125d7081683dd034afcb20b62033b"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/run_replay_wbc.sh",
-      "bytes": 10153,
-      "sha256": "73e5dc434365ef7052401b06ed38fc55dd9dd4e75522ddf48ccb190948281678"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/run_teleop_wbc.sh",
-      "bytes": 10406,
-      "sha256": "e8da926bd22396bd96dc7f7d023775a4b00ff57e910b2de2ab0ba21ee794b105"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/setup_project.sh",
-      "bytes": 1321,
-      "sha256": "7791dde6c7f1ac7aa36f03d9ca58b2098e8a8b0025704f547af87fd449abbd30"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/setup_python_env.sh",
-      "bytes": 375,
-      "sha256": "fafa9ad2dfec614db92f63d2be848c02c7557103f814a2cfbcc9afbd0014d8d1"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/setup_teleop_wbc.sh",
-      "bytes": 7579,
-      "sha256": "b76cd4b76c90fa5493445d4fbe7871fd62ccc31ecd6048c75330ee03dcc00e50"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/simple_for_psi0.ipynb",
-      "bytes": 1782667,
-      "sha256": "3f948fdce40ae77f86568ed2ef655f35d952a11fc8a06845ff32ddc8872da5c1"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/sync.sh",
-      "bytes": 6600,
-      "sha256": "b9d408c9a89f5d988d17a40c687e9f303512420cf6d7e3ac99d48a81016d9a9a"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/system_identification.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/test _teleport.py",
-      "bytes": 2482,
-      "sha256": "8c2242d5048a633bd90e938048f1d74a385affe806a27e37376d27723dea5a50"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/test_env.py",
-      "bytes": 2744,
-      "sha256": "6edfef057c336e5ad6460dcba765764e16bb792caad13814a7f4a3fc849cf8de"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/test_objaverse.ipynb",
-      "bytes": 2502876,
-      "sha256": "c2a602c7065848f00b4d0fbd1f33400d9be8e0638c0857057494b948f87664c7"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/test_objaverse.py",
-      "bytes": 2871,
-      "sha256": "ea0e9e98a3175472aead1f799a41d26c7fe116cc9abb86e3b618cad1b4dcc6db"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/test_regression.py",
-      "bytes": 30543,
-      "sha256": "a74162ad8e01d07a1a95bb145e14cd3d346329e61b7901956a2afbd469683d71"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/test_streaming.py",
-      "bytes": 7875,
-      "sha256": "6797e3e2dd64fff5acc7545a5bdfbafda66194f4fd92f4091bb22cb0504e9c9d"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/test_task.py",
-      "bytes": 1120,
-      "sha256": "7c9fc71ed72624018a9bde11a39e0109751e65c7be3452b32761ae00e90647f9"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/tests/check_curobo_build.sh",
-      "bytes": 2347,
-      "sha256": "2dc8cfd6d503306f428426df09a68d36b6362afe356403b4f78f0e7078ff7b29"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/tests/check_datagen.sh",
-      "bytes": 1297,
-      "sha256": "cdbb50b5a0c40e013962bb0f711b5c48bd5f3f9f95841bb6ba2f4432c08b5e33"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/tests/check_env_clean.sh",
-      "bytes": 3963,
-      "sha256": "d3cdb20186fcd12e4d47aac01fcb7e6aaab530949d9c34aacb2c874a927e076d"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/tests/check_eval.sh",
-      "bytes": 2878,
-      "sha256": "576ae86f95adc6eb9d4fb95a67ae8daf2e4884731b19e3228069deb3e1c3bf37"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/tests/check_xrobotoolkit_build.sh",
-      "bytes": 2237,
-      "sha256": "6675ecebfb714d1b0eb41c36d321fe327d3c077497c1f52a042219547ee89589"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/tests/replay_policy_server.py",
-      "bytes": 4519,
-      "sha256": "4bd6299c4fca361e6ee298556506a2c7a229a2ace034a920e071aa325c8e8e43"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/scripts/visualization.py",
-      "bytes": 26141,
-      "sha256": "c94ae872fe6fd1ac6ab40167bba8bd9d6416c9f60266a268c85b7129452c161b"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/__init__.py",
-      "bytes": 957,
-      "sha256": "09066eb5c2946bf068edf9e3910a666a29692e73033736d9eb5611b695f6869c"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/agents/__init__.py",
-      "bytes": 402,
-      "sha256": "2e26c4137d422e088c77af899602a3ea95960ad59c392e9361b25d5785aa607f"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/agents/base_agent.py",
-      "bytes": 4200,
-      "sha256": "cfba313c4e563feb653c4bd26ff751d82d9fc6492ceea158173683801dced188"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/agents/client.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/agents/datagen_agent.py",
-      "bytes": 1688,
-      "sha256": "87e76b204739ee76eff34f9128f0fefbb106dfe049e1ad6ddcfd3f515196581e"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/agents/keyboard_agent.py",
-      "bytes": 18468,
-      "sha256": "c010ba0ab9c3dfd0ca939e6406f160b67d3539dd2530e16f409dd09cfc037f5d"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/agents/local_policy_agent.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/agents/lockstep.py",
-      "bytes": 13261,
-      "sha256": "8b7b5d8731ca4188fe46251a83d0cd220dd82dca7768130c18bdd8b1694ae74e"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/agents/lockstep_unitree_bridge.py",
-      "bytes": 6645,
-      "sha256": "cc99c351d3da881691744157aed3cb52637365c18004805a67810266a72d7b08"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/agents/mp.py",
-      "bytes": 30606,
-      "sha256": "16fc824f7b689eeba6a93f1623b5c953e73145f52b0f0ee06c8a6a325ec241e3"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/agents/mp_agent.py",
-      "bytes": 2075,
-      "sha256": "2d48ff8a89413ab03f251849e5fe794d0a7e4f3815fc388b8bf5abf15c5898aa"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/agents/ompl_agent.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/agents/pico_decoupled_agent.py",
-      "bytes": 25263,
-      "sha256": "ea0391fcc96be5bf7d5d327781fdd4aad453c34716a091bd913a0fd2f5a0b81d"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/agents/pico_sonic_agent.py",
-      "bytes": 9809,
-      "sha256": "ca64ceeca292d9f244f9ffed8d5af4357686f0f4024910d78577f41cc5b9fdfc"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/agents/pico_wbc_agent.py",
-      "bytes": 30520,
-      "sha256": "0faa183ab0f7d259ad5d700453544353f0d7bff3c6f16bba5d69313f29d73a67"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/agents/policy_agent.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/agents/primitive_agent.py",
-      "bytes": 4185,
-      "sha256": "ffdd5786784cec3f261b802a1108c66ac1f19d1817ae6d87c6aa80cde7d946e4"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/agents/random_agent.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/agents/remote_policy_agent.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/agents/replay_agent.py",
-      "bytes": 8203,
-      "sha256": "d092363debb818609bb8ee9a29206440c37b4f4f2d15140b8195357bba973ec4"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/agents/replay_decoupled_agent.py",
-      "bytes": 15128,
-      "sha256": "aeabb5ab11e8d410ff033de78dea4e6ab5f81c1f9d6ead27464d2850bfb8aa6e"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/agents/replay_wbc_agent.py",
-      "bytes": 17682,
-      "sha256": "ef015244dace43455cfa03893adae6a4d0333e5608b7203a1713054662f38161"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/agents/scripted_agent.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/agents/sonic_decoupled_wbc_agent.py",
-      "bytes": 8122,
-      "sha256": "59a6a21fef6876ae0c82abbaa02484c27d3ec61b90db6ca24f40861c23ebb393"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/agents/sonic_eval_agent.py",
-      "bytes": 15444,
-      "sha256": "aecaaaa5022a4e8021a3dd651ae6e47839da5dc3e45958efece61e211061440a"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/agents/sonic_wbc_agent.py",
-      "bytes": 1643,
-      "sha256": "7f21b2e3d599c303008b719671059448ead4ce07a49c850f81bb990390eb554f"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/agents/vlm_agent.py",
-      "bytes": 18286,
-      "sha256": "a4fd00c3a12321dab435922fbaef7aed867a465179776925948caae9bf2b9dc6"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/agents/wbc_agent.py",
-      "bytes": 327,
-      "sha256": "99f39312357a9f45500ccf82606b290d1a6e7c7cae39d81c63fd938bbfe54a9c"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/agents/wbc_debug_subscriber.py",
-      "bytes": 9704,
-      "sha256": "ac980385c6247d98c97de8687c141ffb742b714367aae0680390ffb7cb19c6b3"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/args.py",
-      "bytes": 1543,
-      "sha256": "79a3e7b5deefef68ea2313000b901762c6a1a04e27b19fdec8fafec5d76db2c0"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/assets/__init__.py",
-      "bytes": 357,
-      "sha256": "72068bc6cf532d40e2b3429b970d91da75f6d6e4ea6d462c19beede0d4fe9922"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/assets/articulate.py",
-      "bytes": 3385,
-      "sha256": "9445ab013580fd4fb7dbf550954a2616c3dc1d956df0abcab78354e1f5b3e09c"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/assets/asset_manager.py",
-      "bytes": 2281,
-      "sha256": "0cd003bb7a2d75cd7c8848ece5938d1036bf4e8a27469620a35a220fc47b1edc"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/assets/graspnet.py",
-      "bytes": 8977,
-      "sha256": "1ae066f91b8980a8aa729b2fb96201a46dceb85b34772117b58317b868b40bab"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/assets/objaverse.py",
-      "bytes": 6469,
-      "sha256": "236c965a23804deddf0c96dffa625028eba97fcee04964b434e4ac9a7d8cafcc"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/assets/objects.py",
-      "bytes": 5557,
-      "sha256": "0523c32abb92758cf1399b3849f365beb8ae1bcf663cb4023c2b2397e5723a77"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/assets/primitive.py",
-      "bytes": 3397,
-      "sha256": "4d0f77699390b5a428e628de937e38f3bc07bd8ca280d47d72f65ba02c2cbef9"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/act.py",
-      "bytes": 4536,
-      "sha256": "ab10f3d3d5b44d41b35928b61b61438b4bcb38dd77558150c75453b30d94c95b"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/act_decoupled_wbc.py",
-      "bytes": 6822,
-      "sha256": "21261414de9b97986cac357d5fb889a2e3f4670b8f52c55c95366c4a2b936d8a"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/act_g1.py",
-      "bytes": 6170,
-      "sha256": "57ed9c2c4790446cbe9c687d82497eb648cdc30c10cfd01fd4d37823e18d799a"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/bresenham_line.py",
-      "bytes": 6334,
-      "sha256": "5f9fdc8b35c6330406e1e9a2a245b2de35ddb51b7c4c5fa7e244fda61246eeb5"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/client.py",
-      "bytes": 6722,
-      "sha256": "090d199e9b615e345f7487a38d9f25c9b74977f2805009ab54e05541b5ab00df"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/cosmos3.py",
-      "bytes": 6749,
-      "sha256": "b95e23c27e4445329baa393601310171fe488b64bba543a2cfd0c0971cc2076e"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/cosmos3_decoupled_wbc.py",
-      "bytes": 9050,
-      "sha256": "7b2e414a286f0f776a74f7292635ce01ef5ee3246446b1f6ac04f1e4d0759e67"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/dit_policy.py",
-      "bytes": 4449,
-      "sha256": "55766f8166ffe7494b6694254be47766489819e8436cd8dcdc10ef37d7cb0dad"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/dp.py",
-      "bytes": 4535,
-      "sha256": "19ba436d8f9af8599586fbc9bd4eda9188296b87dd010ef14552e24026ddd0e0"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/dp3.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/dp_decoupled_wbc.py",
-      "bytes": 6821,
-      "sha256": "3e355fe031836194644a8605d612cb8a0cfcca203158050221b251676f584128"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/dp_g1.py",
-      "bytes": 6168,
-      "sha256": "692a37fc1cb1c38d25c1cd31bf98d78ff07eb1e88b6ccd9e7616d2caa673e1a8"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/dreamzero.py",
-      "bytes": 13610,
-      "sha256": "03d2961e1fe8182775c75d68622ecf84494005d7de26c93162dd16a2aceb832c"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/dreamzero_decoupled_wbc.py",
-      "bytes": 12357,
-      "sha256": "57aad204d8330a1ecb9e3d20fdeaf24261b07e504fe8920feaca3089ea3fd316"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/egovla.py",
-      "bytes": 162,
-      "sha256": "6c77b7a8d097c1fb95dad1765a62d838b09a15ca46671b5d51cd3265a3054ce2"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/egovla_decoupled_wbc.py",
-      "bytes": 212,
-      "sha256": "c05413ea277daac529cb1646f7adcf5c767489e953fe90f5bf34dd2684ba7533"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/gr00t_n16.py",
-      "bytes": 5579,
-      "sha256": "f1054a4dc8db78c1987477af4d073feeccf4e49286dd5b9a1ea40cf008ce853b"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/gr00t_n16_decoupled_wbc.py",
-      "bytes": 6927,
-      "sha256": "8d2a6414e1ea7234a6d621da7c73a0342dd10cf1a4336a5b7068ce41da2b5400"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/hfm_action.py",
-      "bytes": 4541,
-      "sha256": "e378465ff57657f6ee0a6cd5a4c71d2ee962cca72ae95fc5529438670dfac9a6"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/hrdt.py",
-      "bytes": 160,
-      "sha256": "464f344e54df9734e6e490fe211f91264340c9c2966384dab4d7ce83b79b0f79"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/hrdt_decoupled_wbc.py",
-      "bytes": 210,
-      "sha256": "b65052e70868009c230a234340848ae597683b29dd30e00de56eb035e1981781"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/intervla_decoupled_wbc.py",
-      "bytes": 6545,
-      "sha256": "a618f6cab0360d95c1bc7acff8fdeb135bf56cf167f5e4abc6daf3c72445ff78"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/intervla_m1_g1.py",
-      "bytes": 6285,
-      "sha256": "09b68eb07939cef80227c2c8e020216925405b49837876f544091dd43b829ba1"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/octo.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/openvla.py",
-      "bytes": 4496,
-      "sha256": "9c632d1c3e2c226b80c9d0a636a491b0a7399f70f38c7a2b50b131fc84a929ab"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/pi05.py",
-      "bytes": 5375,
-      "sha256": "937331ceb5512c08a4338db97a5e26cc32d7f32d81944702f5c2e5a6b560c1e6"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/pi05_decoupled_wbc.py",
-      "bytes": 6863,
-      "sha256": "c3a7f0e162380ea4283ba36987eea3a890aca2c2c647cfaff37144ac7c3902ec"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/pi_0.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/psi0.py",
-      "bytes": 6270,
-      "sha256": "114b54f304158331bd3357fe451aaa16992e38def2ed95e2cf7a395aa20cf1c7"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/psi0_decoupled_wbc.py",
-      "bytes": 6471,
-      "sha256": "a06e002572b7291d38a0da329546fa10b0412351904f9f6c889eaf8b4d0d1ba7"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/psix.py",
-      "bytes": 6263,
-      "sha256": "75651eeebbb2c772869c285f1fa624c30874e1c987a950dc7ffaa0b1a87702d4"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/psix_decoupled_wbc.py",
-      "bytes": 6581,
-      "sha256": "94abdde74d7773d4c58e4f9a1ad852196f4ecb1c8b5cc2fae45db7142382b410"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/qwen3vl_7d.py",
-      "bytes": 4516,
-      "sha256": "69ba2f415085454fd26392ca3bf5b42da3c5f1412265fec832877c5e2480a58b"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/rdt.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/replay_policy.py",
-      "bytes": 3092,
-      "sha256": "4f46789fa654ae18d01af9961abe3e975376b5f05ac0d74ae357d411768c62c4"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/baselines/vlt.py",
-      "bytes": 17032,
-      "sha256": "e886be9c570ecbabd51ee81a429eaf5184538a63e61d925e16b70a7dccf9d78c"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/benchmarks/leaderboard.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/cli/_decoupled_wbc_recording.py",
-      "bytes": 4133,
-      "sha256": "9243bc31f882cbe8a3830d4704e65439a485bc183227701b89438905d5a8d94a"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/cli/_sonic_collection_control.py",
-      "bytes": 3284,
-      "sha256": "b2b3c58f9098ad45d85017f533579c58cd0dcfa4ab3646b8313de94edb7150b5"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/cli/collect_sonic_motion.py",
-      "bytes": 29215,
-      "sha256": "e6e038f1be558b225c0ef18d2aa3e332d132c4918ce9571bd7dcbd6663a08c0b"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/cli/compare_datasets.py",
-      "bytes": 7591,
-      "sha256": "ba45514c63f3e4d710e7bcc162edcb9d62be4b5d23248abb0599b99af9faad5e"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/cli/control.py",
-      "bytes": 14067,
-      "sha256": "926458e8124e72b245c6acca1375e61c25d5c630539e4b7bb5c3e53aa30eb55e"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/cli/datagen.py",
-      "bytes": 6150,
-      "sha256": "cc9245213efd435ccf94697fbbbe88e74ac3e29b89eb6ea91aedeee5393891b1"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/cli/dr.py",
-      "bytes": 5293,
-      "sha256": "16487068087571904f6904553c4f5b67b9a8e240aed5816839b843f83d78fc15"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/cli/dr_decoupled_wbc.py",
-      "bytes": 9725,
-      "sha256": "a8a56b5c87c7294e221be9cee3df742196d5d01f65ff46a87a06547b3d75f9e0"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/cli/eval.py",
-      "bytes": 26906,
-      "sha256": "af5d7c2ec07ba1b456f017de7000213ec04ab34175430f5abdf08d2ba013dc92"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/cli/eval_decoupled_wbc.py",
-      "bytes": 29991,
-      "sha256": "d3c57ea0202fbb80544a1e86b3d1d7110342daa082b96dfca5405820108f5c55"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/cli/eval_wbc.py",
-      "bytes": 2040,
-      "sha256": "b88af5c96f4ebdfa42f717037466d83010da7544aed999261eb6087e401cc996"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/cli/plan.py",
-      "bytes": 5393,
-      "sha256": "5f4772e69140deee7d7991ae06bc5f8bab65cfcebf354e1906d5654d08fea9a1"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/cli/render.py",
-      "bytes": 18708,
-      "sha256": "e0de29451d91ac11ab5aca9bb7c8caa83e685ff614a9ef8d830a337c1e05dec9"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/cli/render_decoupled_wbc.py",
-      "bytes": 19165,
-      "sha256": "87686e7bf4042aa65cc5f9486241bfb396dbc3a3a6d7517320a8ac5c52f56c13"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/cli/render_replay_wbc.py",
-      "bytes": 4204,
-      "sha256": "7021d93d2dbb04c921dd0f04f2aceaa9aabe1a05e3635c3eb3abc9c74591713d"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/cli/replay.py",
-      "bytes": 7502,
-      "sha256": "012ab482e01e20519b1501c01ea43265c56b4dce8aa85842e295aa418f246e6c"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/cli/replay_decoupled_wbc.py",
-      "bytes": 33542,
-      "sha256": "a7acc447000b8e5ccb808674188f3bae871b32ab6bef641a04cc4e58d3fee596"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/cli/replay_wbc.py",
-      "bytes": 32553,
-      "sha256": "c8216722f2e0302cbebd3a99c44473d52e2036c22c8bf0eee0bdee69e5bfe0d2"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/cli/teleop.py",
-      "bytes": 3972,
-      "sha256": "1ad8c9a39fe763e7f19b5a2e7a3dd4e3e7311b89cc45006c2a5c2356725bbe0e"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/cli/teleop_decoupled_wbc.py",
-      "bytes": 19861,
-      "sha256": "e34d2e6b6dd4b6b20483f583b57afddb89aa435d3aee618cd8bb61a888cf963b"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/cli/teleop_wbc.py",
-      "bytes": 35339,
-      "sha256": "f5f1b81504bc8565ff7a2ca1438a0e7b344542098520ff03f13daa14897e493f"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/constants.py",
-      "bytes": 2816,
-      "sha256": "5f0680ea42cbb7ff8633aca33577ce1079e445c450eb45020b209eaf980ccc73"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/core/__init__.py",
-      "bytes": 483,
-      "sha256": "260b7403d4f20c09818aaa70cfe80b0aa7fb6efda460672af58a4b0557a24a5b"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/core/action.py",
-      "bytes": 759,
-      "sha256": "b7fb45f4f472d68f1f08f704b4d8491ae03ad7f2f3d9d73c527e024c9e14e4df"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/core/actor.py",
-      "bytes": 8894,
-      "sha256": "40ddd58d521385ce90917ff04d355f8951daeb589056d21df4536402cff30f61"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/core/asset.py",
-      "bytes": 1030,
-      "sha256": "2f9d9182061bc8c9f9ffe799c1d59b7924f83e67ecfed0057036ed8dd454db8b"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/core/controller.py",
-      "bytes": 1254,
-      "sha256": "62b9c97576df034547bf3b12ebfd5ed2ede2252aa14bd4fb1d1a927ae54a70f7"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/core/layout.py",
-      "bytes": 5512,
-      "sha256": "9ceaad5e828f4c01c2481f0eb309eebea43eda91fd0c491086aa83580f6f77ba"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/core/object.py",
-      "bytes": 954,
-      "sha256": "78609a4690dc8b514256fdffb1f4676a5d0af60c6e4a1d16713b96e56fbcb628"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/core/randomizer.py",
-      "bytes": 2577,
-      "sha256": "f98b4007037dc0386dbd328803e7960bbc7829f43a938afdfe5a6a9bfb79823a"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/core/registry.py",
-      "bytes": 1026,
-      "sha256": "b379d38c543d8002b2ab7c100026a65506b7f82501fbc98245eeb22b600dda81"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/core/robot.py",
-      "bytes": 1801,
-      "sha256": "09283c74b7f31088b1afa037ad9164568c1f1c6a6459d03f409309e6daaf6e93"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/core/scene.py",
-      "bytes": 778,
-      "sha256": "a301005444bbe4d4064ff2d09bb905d2253aed4b4d5dedadbeb8196db751638a"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/core/sensor.py",
-      "bytes": 130,
-      "sha256": "6f2536d9f9e4868a05754fc23d9a78f24160ae6a8855735043f0ae666a1d6551"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/core/simulator.py",
-      "bytes": 1640,
-      "sha256": "e3ea7677891ad94e16110407e058686407f4dc5eb292a0bf0c818a73d7c6da31"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/core/task.py",
-      "bytes": 11368,
-      "sha256": "e85dd0949e66cd5aa6764e84aec43aad78da5b9347dc36bba563e798253339e5"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/core/types.py",
-      "bytes": 3070,
-      "sha256": "7bdf7151907062ea06925ebf33925696f2b4b52dfc2522529ecc4f420e10932d"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/datagen/action_converter.bak.py",
-      "bytes": 7946,
-      "sha256": "7bac1c30148b9506c8e64beb1ee9b0bd72ef6de04f5b2d8060290e6d3fe2e687"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/datagen/agents.bak/__init__.py",
-      "bytes": 193,
-      "sha256": "5422dda2adcb0f75edfdc59e894bd5031c5a8832ae88a469912976001032a333"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/datagen/agents.bak/base_agent.py",
-      "bytes": 12315,
-      "sha256": "14d975804393df7bf28471d5a6f69191f7b07d1f3ff944bb4d020e6bf31e4c29"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/datagen/agents.bak/plan_agent.py",
-      "bytes": 3233,
-      "sha256": "520c7e9a3fb737967985eb32d1e2acff8e5d44de3b50259a1b00effcb2fa5e24"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/datagen/scripted.bak/scripting.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/datagen/subtask_spec.py",
-      "bytes": 1153,
-      "sha256": "4c0863ec86f94abf4d101515382ee72e5d1a57209644d9b64af450eab10de401"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/datagen/timer.bak.py",
-      "bytes": 1563,
-      "sha256": "707c24e4b424f6921a8a648885811f16bb29640847ba0f38e2067155f0727e5d"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/datasets/lerobot.py",
-      "bytes": 908,
-      "sha256": "dedc9812cf01f6366d5139c9671cae2d7682eb35dee1abcce8058b940d0b3cde"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/datasets/rlds.py",
-      "bytes": 5550,
-      "sha256": "21c0fe38cf43aca50dfe6737860c613b10f8a183432ec3a3cd6827040111d349"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/download.py",
-      "bytes": 2302,
-      "sha256": "113d4f3cfe5f7f3e264e464c09491ed67ed4dc83f33133cb359e9295575fd911"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/dr/__init__.py",
-      "bytes": 543,
-      "sha256": "5a00bba635ee33e89b5c6917acb6156ea2f2ca7adf72b78cf3d3da39717f2b51"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/dr/articulate_object.py",
-      "bytes": 1887,
-      "sha256": "f2fbf93874f3caad6ba064d498bbf99f2bc4c76cb2287f5b586bd5b0557848d7"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/dr/behavior.py",
-      "bytes": 151,
-      "sha256": "5c98342b69f0d674af0b28ca096d89c5bdccf76f9a07c416a0c24f60d841cb3d"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/dr/camera.py",
-      "bytes": 757,
-      "sha256": "e3d458039260849ce5ac9fbde5959d393c610513ae0751414d94ed9894929ddb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/dr/control.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/dr/distractor.py",
-      "bytes": 3007,
-      "sha256": "d66bcce9a16e735616ccb4f71fcf4d0a2665331dfed4b57c019530bdc298ed88"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/dr/language.py",
-      "bytes": 650,
-      "sha256": "052302c1203c0dc5e652b82a279da943e785c2a9d425bdb9d81ee4550b5fbfdb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/dr/lighting.py",
-      "bytes": 5221,
-      "sha256": "dd6a669affb09913d8b525140b92f440e649d4bae72367a2e6177118222ec26c"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/dr/manager.py",
-      "bytes": 26107,
-      "sha256": "135cba32af220c6383c11e3834fba3f725825944a12bdaf5c106d526ea510893"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/dr/material.py",
-      "bytes": 5671,
-      "sha256": "a7779f778aec15bd0ef7a42aff9254fc40fa8aa4e5bbb184d957bf066ebd22ff"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/dr/physics.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/dr/robot.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/dr/scene.py",
-      "bytes": 9636,
-      "sha256": "26bc9750b547a994b333bbe5765ef28d55c36a628c0d294e957016ebb50d7dbf"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/dr/spatial.py",
-      "bytes": 15559,
-      "sha256": "51b5f168ff98870d27fad9819b9bcb53cf7fb05c46215d126d72d7a7c3dbcb0e"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/dr/target.py",
-      "bytes": 2704,
-      "sha256": "fc095dc3cc5226177cbdda931496607ea8b6d76abfe89e77ec19fb0228d31d21"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/dr/types.py",
-      "bytes": 1031,
-      "sha256": "80f9373623baff9bae418e51fdf4dbe6163568f4278728a4a0660ebff95928c2"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/engines/__init__.py",
-      "bytes": 224,
-      "sha256": "e810846e783ba550d722fba6278b752b6f276daa4c9e1e0423d762bee7a06b88"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/engines/isaac_app.py",
-      "bytes": 4285,
-      "sha256": "794021e0ec63c870ac29f00858e52e812a8f87b6c2fb2bb2ebd3ca1ac96e1b11"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/engines/isaacsim.py",
-      "bytes": 51750,
-      "sha256": "6919cff4283efb520c48b68b4341dae140fd763e920af02b0eb907b40ca278bf"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/engines/mujoco.py",
-      "bytes": 33912,
-      "sha256": "7f1c02c2ed6b1efff8f55e5197242f1f3b6882f064545765b2a757da180e4e4f"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/envs/__init__.py",
-      "bytes": 6239,
-      "sha256": "eec9a45dcd094f19b1ed9b08dd9e8c7b8d0bfc904bd83b57a783128fb864c64c"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/envs/base_dual_env.py",
-      "bytes": 4863,
-      "sha256": "685a164306f7109070a84dc62373ebaa83eb5e9e73fd1baf8107c437cc375fd3"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/envs/lerobot.py",
-      "bytes": 12322,
-      "sha256": "94d0b9cfdc4354c39e11c026f4f7a89bcaf414e4f38b5f3ffaa8f3335a43c05e"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/envs/loco_manipulation.py",
-      "bytes": 3775,
-      "sha256": "0a27299f1cd96adefc320a2c44be729348b58b702521f72545019a37a93a1187"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/envs/sonic_loco_manip.py",
-      "bytes": 8963,
-      "sha256": "9be7e865c18e01d3e5f79550eb84a89115d84678d48bf1c5f2c159e1a8098161"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/envs/tabletop_grasp.py",
-      "bytes": 6957,
-      "sha256": "7726f52f0293cd60a43e296f6bc6153c1fa299dd401b3c076e31918d01f5bb30"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/envs/video_writer.py",
-      "bytes": 2648,
-      "sha256": "a1932c5f112ffe3e4be40ce7eaeb7687f8eebed93f039d9c4e3c0dcba599d81a"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/envs/wrappers/__init__.py",
-      "bytes": 309,
-      "sha256": "849ca45aad20c1ae8c9d63cf3161281cb1ebf3cb8b44dba2c3d461b417dbce7e"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/envs/wrappers/data_recoder.py",
-      "bytes": 3929,
-      "sha256": "978fad0b81e335fd700d59b6f2df8ee9b602b526c3432c40ff256a4015be4050"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/envs/wrappers/episode_extractor.py",
-      "bytes": 8352,
-      "sha256": "886a9339c894cc08a577798303fd73b5b4d3ce4dbbaca359cbf81f35536d949c"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/envs/wrappers/policy_debugger.py",
-      "bytes": 18553,
-      "sha256": "d7dc08144284fd48b874a04aa32de790410d1bced344f3816055da7dab7ac37e"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/envs/wrappers/stand_stabilization.py",
-      "bytes": 2805,
-      "sha256": "285cd58b08ed7d9257143ca37d1438c3d5b37c6aa21740fe4a21311cd1100b6c"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/envs/wrappers/video_recorder.py",
-      "bytes": 4027,
-      "sha256": "649befe38714261c70b0bcde9b2d522cbeafbf8ad2c10f44e5a4778383b6f197"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/evals/__init__.py",
-      "bytes": 366,
-      "sha256": "386d49940d8a54e004c19b7ed4d2cee7c8a0fb618e028885c621e96c17771102"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/evals/api.py",
-      "bytes": 2081,
-      "sha256": "6e03963f04457b34245a5104302e64e52a98cad8194c5e2ef25f910103f4f280"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/evals/env_runner.py",
-      "bytes": 19733,
-      "sha256": "c8a2cb5e79555aa242cdc427fd06dd59beb439e24e3c6645d69c62bd244a4d99"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/evals/metrics.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/evals/monitor.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/evals/sonic_wbc.py",
-      "bytes": 15864,
-      "sha256": "eb7b08aaf0a03ebc453089e8d2e841e299227960c27e169aff8b7fd5b0e35e77"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/evals/tui.py",
-      "bytes": 11926,
-      "sha256": "54fb5d43b160c3364a3f055e57368aa1185cbe1bc35f832e1c3e9711ff248850"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/grasps/bodex.py",
-      "bytes": 13773,
-      "sha256": "4159e8476b428046acfdd76c8f076ad9d64290f03358b5e0705b3b654863362f"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/grasps/gsnet.py",
-      "bytes": 8895,
-      "sha256": "df1ad20a54b6e2191944d91d50ba9e362b8e5addec3f5079150374bee4cabb47"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/mp/__init__.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/mp/curobo.py",
-      "bytes": 55138,
-      "sha256": "fb152997787a2b7013cbcdac6d593ec260cbfc3983e34ad85b65eb4a9aa0f57b"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/mp/planner.py",
-      "bytes": 1543,
-      "sha256": "5f9a585677d39f2630e4245a834c5df86efd32c05d43d26463b8f57727d28b5c"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/objects/articulated.py",
-      "bytes": 186,
-      "sha256": "aa6b51a0ae1ab1485c4fa5b5b7c8a9e7a6eaea9d420610c13f44515fb62cbe63"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/objects/asset_manager.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/objects/deformable.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/objects/fluid.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/objects/primitives.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/objects/protocols.py",
-      "bytes": 194,
-      "sha256": "5f6143e4e8682689767281e8030b1fbc20ffcd5de1157028b06494e641f17276"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/objects/rigid_object.py",
-      "bytes": 207,
-      "sha256": "aae01e88a956469098abf3809f3600aa8bf7c217a437e1808c3a5e7a016be8c2"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/observation/axis.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/observation/bbox.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/observation/flow.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/observation/heatmap.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/observation/keypoint.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/observation/observation_manager.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/observation/trace.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/resources/hssd-scenes/config.yaml",
-      "bytes": 32288,
-      "sha256": "66163d09858e5c402e42eb9399e0add7aa4110ef1c10c402df5d3d03c9dce353"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/resources/vMaterials_2/material_split.npy",
-      "bytes": 99228,
-      "sha256": "72feaafd08b55e2004a47385b48e92d221ee9b99f488c5c693b8674b5ac93eee"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/resources.json",
-      "bytes": 165,
-      "sha256": "c92acf4fec0100694b4eb11b5a878de92edbd73a5d3bbce77028947375ba2674"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/robots/__init__.py",
-      "bytes": 585,
-      "sha256": "5558f3898762191cabc37be8e2972905365bd8f6ca4179cf61a70cb8ba3d330a"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/robots/aloha.py",
-      "bytes": 20491,
-      "sha256": "94f272943ed4ef464719a200e79ec95b522ecd70a7fdeabb3e4ab123db9059cf"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/robots/controllers/__init__.py",
-      "bytes": 202,
-      "sha256": "f2b4b6581107f4f28b7118095a927054982029d8bfd2d19162c317d6744f88ec"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/robots/controllers/arm.py",
-      "bytes": 179,
-      "sha256": "e5729de6a6587c63a99f5df0424efb482520c11d0f198cd101662a460f5ad777"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/robots/controllers/base.py",
-      "bytes": 348,
-      "sha256": "0106246e5f3078bf99cfd6fd98bc4f900ee3c600722807ed1f0f57d56926feee"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/robots/controllers/combo.py",
-      "bytes": 13327,
-      "sha256": "a191d843410eba826e8a5d8c28ede3d7278b22658c86375a5842100cc0b0d3e5"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/robots/controllers/config.py",
-      "bytes": 470,
-      "sha256": "63064944e6b38bf67c1c3e239dbb71b664684e1a5ac9bb200e4c5768b4508611"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/robots/controllers/eef.py",
-      "bytes": 4491,
-      "sha256": "758c8a3fb3d2553225bf65214afd16e06f980c1170fbea668c84621ec9f07100"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/robots/controllers/qpos.py",
-      "bytes": 3523,
-      "sha256": "d22adf9c4e072cf8e6fd05b74e8b84381fe938399af53234db5124e3f5e8a79c"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/robots/franka.py",
-      "bytes": 9271,
-      "sha256": "b562aab06933668769cff47fcd95936e9f7a4c0486c74561a5432b966d0c6c27"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/robots/franka_alt_fingers.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/robots/franka_ext_fingers.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/robots/franka_fr3.py",
-      "bytes": 5083,
-      "sha256": "b90d96a8ad99190428341dab14222c85ae8c8994e284150644544e707211f133"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/robots/franka_panda.py",
-      "bytes": 76,
-      "sha256": "d6e9c3b521cd693d2769a2b29e565faea16e339f8eb736e087beb4a17fca9efb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/robots/g1.py",
-      "bytes": 18620,
-      "sha256": "b548431828cdbbe50f83dfaa90fd0902ecb6b19eb6202a3f59ad961aa8faa6d2"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/robots/g1_inspire.py",
-      "bytes": 23631,
-      "sha256": "2dfe3680b8b834ed2c41b695d0a9c5366a90916b39a1803e01f88492c9b5b9e0"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/robots/g1_inspire_wholebody.py",
-      "bytes": 31382,
-      "sha256": "3f30adb54b9e068540c6f5a34c4d8e24b4fc7aa3b4aff7295c76f6d18dd80da4"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/robots/g1_sonic.py",
-      "bytes": 23979,
-      "sha256": "c110410e826262c51de17f5e19066095ab59f1c005f48e931770fbc20404e159"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/robots/g1_wholebody.py",
-      "bytes": 30787,
-      "sha256": "bba8b3d305ad4787eed136915fe2e55ddf1aa7fce9d43209bb11b3bc7824d8b2"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/robots/mixin.py",
-      "bytes": 8138,
-      "sha256": "b0d047d11822d7b776250e7886cce049486748ad75680bd48f24a1778fa71b3e"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/robots/policy/AMO_Policy.py",
-      "bytes": 23160,
-      "sha256": "86c18b8e8b1e7d83777ec44412228ef5cd37c3b426b413951ae3cb29dab91ef4"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/robots/protocols.py",
-      "bytes": 6403,
-      "sha256": "f086cce383100f5786444ce694f262849f13066eacae38bd76286c72c811c5b0"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/robots/registry.py",
-      "bytes": 1278,
-      "sha256": "c54fbbd57ccf81ec264c4d087f556ee044cd454c1e88296c4aac2358af42365d"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/robots/vega.py",
-      "bytes": 17105,
-      "sha256": "48e3da54a0965345576cd873103802e7c4d8f40f46da7b751f3bc92b8decd232"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/scenes/__init__.py",
-      "bytes": 179,
-      "sha256": "701718c1c2d0a4a55bd5a23ca2112f5c8330d7da258e85b5c483915783f9d50b"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/scenes/hssd.py",
-      "bytes": 5365,
-      "sha256": "96d3481d96e6949103a94007c8ab76ca52af4454c07d8d207ae30c3f82eeafca"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/scenes/scene_manager.py",
-      "bytes": 2300,
-      "sha256": "862d06218585584c84e2c57a820fc7abb1c5827a7687f640d92ee227fb94d120"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/scenes/show_house.py",
-      "bytes": 296,
-      "sha256": "313b91ea643b25aa781f54b1b3b9ae93dbbe0cec5439d2f961f51ff037e3d276"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/sensors/__init__.py",
-      "bytes": 135,
-      "sha256": "101de27661e8f7f6e1528977a15471431f3b00c6bd22f3ca4dbfd75fa1c4cc01"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/sensors/config.py",
-      "bytes": 2598,
-      "sha256": "191e21ccec78945a3df2b5550849a642e8451384401106d2dfab9d9020276a0b"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/tasks/__init__.py",
-      "bytes": 2774,
-      "sha256": "d4f7a6512ad5d5142f766f078d65fdb5beb42b4a613ad67cfec56bd502336dca"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/tasks/aloha_tabletop_find_n_grasp_mp.py",
-      "bytes": 11328,
-      "sha256": "07d53779ce5f4544f970a88dcb046d5fe87d3aa10476deb074d6452aea7a84df"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/tasks/aloha_tabletop_grasp_mp.py",
-      "bytes": 11662,
-      "sha256": "dd3734ae69a3af1aac47bced9ebad77e4af5070dc1507610973f5293846429d7"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/tasks/aloha_tabletop_handover_mp.py",
-      "bytes": 15331,
-      "sha256": "3e8c1945396874f2fc0430f20cb5dd2478b3912ae854105e5078f72626c30439"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/tasks/franka_tabletop_grasp_mp.py",
-      "bytes": 11974,
-      "sha256": "3b35c940733067327072c5707fb45c0db6b7337abbe7d4aa20a05e72a72d1f05"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/tasks/franka_tabletop_pick_n_place_mp.py",
-      "bytes": 15755,
-      "sha256": "c431ad2d76ed85bf01ceae2d172b464c866ba350f079d9a9ad14c98a486a6174"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/tasks/g1_inspire_tabletop_grasp_mp.py",
-      "bytes": 12424,
-      "sha256": "4cf3db48ab373b1f61e64ff0dd15807b4e54cf9b54261173db862d8ad65ec5b6"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/tasks/g1_inspire_wholebody_locomotion_mp.py",
-      "bytes": 13151,
-      "sha256": "0131589396e8f632d3445eae7a7cc5f17d11cd1b425508a9ad4d00f5c5457780"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/tasks/g1_inspire_wholebody_pick_n_place_mp.py",
-      "bytes": 15084,
-      "sha256": "73df837e85ecb654067d3254d4c83b9f07e56a30d24e712f930a58794bf93f0f"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/tasks/g1_tabletop_grasp_mp.py",
-      "bytes": 13147,
-      "sha256": "1c51b2fa6310036b4f50657e8ceb9ee1e98f4c8e3afc8e928de027418443632f"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/tasks/g1_tabletop_handover_mp.py",
-      "bytes": 18954,
-      "sha256": "0b01ee94cc5d38e68c250b9485a957afe50af916429b2e67e3bcbcb8fd28a3f4"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/tasks/g1_tabletop_pick_n_place_mp.py",
-      "bytes": 16282,
-      "sha256": "165b186429321540cf24ba8b17d6582f63157759537bdb8bb76ed71676b0ea0c"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/tasks/g1_wholebody_bend_handover_teleop.py",
-      "bytes": 16545,
-      "sha256": "904de6f7c7f722587d9dfaf8ae01fc0b154c35d7d8fb99bcdf622b40a55beac2"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/tasks/g1_wholebody_bend_pick_and_place_on_sofa_mp.py",
-      "bytes": 16137,
-      "sha256": "35480a2915df4dadc662188eeff52390e77349ea7a299f2c9dff856e35e2e12c"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/tasks/g1_wholebody_bend_pick_and_place_teleop.py",
-      "bytes": 15703,
-      "sha256": "9c4389a34d7fed07aff0b482af26687c1aca3b0f5a8ad5f92e5c4aadf49578c7"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/tasks/g1_wholebody_bend_pick_mp.py",
-      "bytes": 12480,
-      "sha256": "0bebe2cd098eff7f8e8aa6523582b45ce65809b19baec2d1f38ac7759df3417b"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/tasks/g1_wholebody_bend_pick_teleop.py",
-      "bytes": 13125,
-      "sha256": "00176973c6f77f2107336332066534704025be684898f5c9f699211006591880"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/tasks/g1_wholebody_close_door_teleop.py",
-      "bytes": 11450,
-      "sha256": "c51b336ba18b85d05f7051584d3db5ae60e1d0c52a163f8612d56d26534f5042"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/tasks/g1_wholebody_handover_teleop.py",
-      "bytes": 15627,
-      "sha256": "5d954aaf7fc4b20a0a22fb38d380df60eb68c64f55f450332f91fa987f682d82"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/tasks/g1_wholebody_locomotion_pick_between_tables_teleop.py",
-      "bytes": 16977,
-      "sha256": "07775c0d1a14a4217f1e54cb5cff42741f517903e5f5797bcce12ee8e8e27109"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/tasks/g1_wholebody_open_faucet_teleop.py",
-      "bytes": 11219,
-      "sha256": "d79920522f435b945c7ce8ec4e10b8ef2c29522ad0770b3553686fae03cb141c"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/tasks/g1_wholebody_open_oven_teleop.py",
-      "bytes": 11112,
-      "sha256": "8885c90c0db0dfcc22a5d63f42add9d3e33511175ec5fbf4dd5e574993374375"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/tasks/g1_wholebody_open_trash_can_teleop.py",
-      "bytes": 11197,
-      "sha256": "671a2ce8e59882a0acab954fb165bdd57f29fc16c07bc1225126e18259e7083c"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/tasks/g1_wholebody_pick_and_bend_place_mp.py",
-      "bytes": 18652,
-      "sha256": "db4612803b7a656711f154b18c2cca92e260a1dbce2f4d1a1655c6f211f16a49"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/tasks/g1_wholebody_pick_and_place_and_hug_container_teleop.py",
-      "bytes": 19662,
-      "sha256": "dcbdef70e350d06c65291e3ce4c06c259a2a8e919be0723b7995e92a0f4452ef"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/tasks/g1_wholebody_push_office_chair_teleop.py",
-      "bytes": 11532,
-      "sha256": "1a7d9fd7a3a482ab933f0838ea0177b0e3c3f0c87104e7ebcf3f3d56ffe44a3a"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/tasks/g1_wholebody_tabletop_grasp_mp.py",
-      "bytes": 14976,
-      "sha256": "0901c17ce38d25713f765c514310de4a56a0df151fc1c955a479940ad6c5cde7"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/tasks/g1_wholebody_tabletop_handover_mp.py",
-      "bytes": 16875,
-      "sha256": "8a4570c06e4cfdd9e43dcaf2208b1ce7a1c71199977ec67bc5d7700057546013"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/tasks/g1_wholebody_xmove_bend_carry_box_sonic.py",
-      "bytes": 15547,
-      "sha256": "066f256acff87a1b788b43354a2af52edb6110b55e12ee12297e16a08a689b50"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/tasks/g1_wholebody_xmove_pick_teleop.py",
-      "bytes": 10845,
-      "sha256": "43ccd6b7d5d3c01e2ddc4157451dbbfe0b0dcd6d7c58acc732fd1535a919c5cb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/tasks/registry.py",
-      "bytes": 295,
-      "sha256": "4091ad2480279d5a8ecc832448cb85ff2b5ebd3058cdadc65247d1e8ae4991fe"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/tasks/vega_tabletop_find_n_grasp_mp.py",
-      "bytes": 11274,
-      "sha256": "3e3cf5cc99fd055b0b4c4ce353fe2f32df9a8cab3c94a8dba8c4772276795b1a"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/tasks/vega_tabletop_grasp_mp.py",
-      "bytes": 11717,
-      "sha256": "0c11c0cfa7b5afde9472d6e0a5c931b0566d9775c5e7f5d8c14fb5b23825fd17"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/teleop/pico/protocol.py",
-      "bytes": 3474,
-      "sha256": "62de5e236c1b2edb2428e7a95f264212c5b941b8aae605ef590a888c017d8c11"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/teleop/pico/streaming.py",
-      "bytes": 3376,
-      "sha256": "51be7b0f2309dee8014a0e1347c634dfebcacd9acd8e540c4f52307466fc4ff9"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/teleop/pico/tcp_server.py",
-      "bytes": 6818,
-      "sha256": "d8dc5883e8f03211c515ec73fb09a6a921cdbbd1694620c35ed4558479d191bb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/teleop/pico/tcp_video_sender.py",
-      "bytes": 4628,
-      "sha256": "23d6b98245d467cd2ac89c842a4784c30472be8edf99a7dca6af4e1ed6c4b00e"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/src/simple/utils.py",
-      "bytes": 8350,
-      "sha256": "fa0f0f6efcd34f9487ba39bd327d077f5a20efe3a17c7d8c7308f3f73d258b30"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/third_party/evdev/LICENSE",
-      "bytes": 1507,
-      "sha256": "d4554960d6496150c88c1fd02d7973121a9a57b961ea58fe349fbf8ada3816b2"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/third_party/evdev/MANIFEST.in",
-      "bytes": 232,
-      "sha256": "c0bd45d64c69233be3f91d59b79623d8aec4d7c7aa25d0bd3670578353212a1c"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/third_party/evdev/PKG-INFO",
-      "bytes": 3700,
-      "sha256": "485949d8fa0b8f2d7ba5d5b0a187c81b836e36f8d1572b920c36b58de3a9cfc6"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/third_party/evdev/README.md",
-      "bytes": 1171,
-      "sha256": "8c8da4c9e8f519a2f9bfb90f47615a5d127d88448a76fd6bc9f23c9cd1a7fb8e"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/third_party/evdev/pyproject.toml",
-      "bytes": 1348,
-      "sha256": "d81cb653b4adf11de54ec3230fc77d01fd33bf8f790187c0df517c4a820d3b95"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/third_party/evdev/setup.cfg",
-      "bytes": 38,
-      "sha256": "1c473cbaee8da5fc46e7f0158794af5cea4414c34a3cf3f180c2001f5e38bd3e"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/third_party/evdev/setup.py",
-      "bytes": 5360,
-      "sha256": "eb24560b25ce347d368e7ba5acf0981ee411697f64c25cdef856fac316cdeaab"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/third_party/evdev/src/evdev/__init__.py",
-      "bytes": 1011,
-      "sha256": "72ed10bb708ae25a2b78729e7c5aae74c98740ff8ffab9174a3af38f11d409bc"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/third_party/evdev/src/evdev/device.py",
-      "bytes": 12959,
-      "sha256": "f2c2871a6661dc3175949a6c232d2917547d2f9a86cdacc51ab7ad6b2b2ed4eb"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/third_party/evdev/src/evdev/ecodes.c",
-      "bytes": 36524,
-      "sha256": "0eba61e3d8d7e9a95c5458386545b99ed852c7f35d361a633f433d3af227b3cf"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/third_party/evdev/src/evdev/ecodes.py",
-      "bytes": 235,
-      "sha256": "53c1a1ec9a08d8ecf4361c99916e54913a32c18e3921ccb234b4f8a7662b14e9"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/third_party/evdev/src/evdev/ecodes_runtime.py",
-      "bytes": 2838,
-      "sha256": "fd04776928d7de96f0ae4d1fd5d03eb578e21022ad57fb8fa54b57a563ff7132"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/third_party/evdev/src/evdev/eventio.py",
-      "bytes": 4422,
-      "sha256": "e129c820d8cf25a7500a1504cbfd656d3cee4ce46cc9d0c2ef32f6aa47a04c86"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/third_party/evdev/src/evdev/eventio_async.py",
-      "bytes": 3078,
-      "sha256": "075a9a10a6288a2a29f18a46d0015fd25bb6226dc2bd6e747513cbba0e34c560"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/third_party/evdev/src/evdev/events.py",
-      "bytes": 5905,
-      "sha256": "ff4bd7ce3bfcc85b4947d76b7f086605997dc386667f0421802a3759cad68be4"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/third_party/evdev/src/evdev/evtest.py",
-      "bytes": 5543,
-      "sha256": "bb4ba624857f1d050395b0612ef5c4299f3b519a8d2219345c945c9b95582338"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/third_party/evdev/src/evdev/ff.py",
-      "bytes": 4961,
-      "sha256": "d41d5527c4c9fc2a49d35422e2d5329b5a7ca992bf1ca41266fbe103c44ea096"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/third_party/evdev/src/evdev/genecodes_c.py",
-      "bytes": 3618,
-      "sha256": "fc084c2b588e42593290e4b391b09b0897d94e4fdd0d4fa32ec2ffec585852a3"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/third_party/evdev/src/evdev/genecodes_py.py",
-      "bytes": 1996,
-      "sha256": "f85b94faacb8f82feaef1912c09202c0c6c2980c72bdecf0494e0bd9246ac00b"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/third_party/evdev/src/evdev/input.c",
-      "bytes": 16061,
-      "sha256": "a26c8e7485b9d59c266dc10660ee7fd2f898f77057e4061a4383d04bbb37cf51"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/third_party/evdev/src/evdev/py.typed",
-      "bytes": 0,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/third_party/evdev/src/evdev/uinput.c",
-      "bytes": 10188,
-      "sha256": "f4291d2702f9ed1faac5a052dd3eaf089abdac2d8aad140aec14c77e8acae172"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/third_party/evdev/src/evdev/uinput.py",
-      "bytes": 13363,
-      "sha256": "bc96f91344e1a6d0e8e87781d2673be33157921dffa16edae5a9a7fa3856a3d5"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/third_party/evdev/src/evdev/util.py",
-      "bytes": 4409,
-      "sha256": "5b3831c208c1b82136e67e9434f93dd41836fe3eb078652fd553b7bdfc97f315"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/third_party/evdev/tests/test_ecodes.py",
-      "bytes": 1021,
-      "sha256": "126cb98ba2576a9fc861ceec419c16da9bd27bb875a4fa591628a2e2408753ad"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/third_party/evdev/tests/test_events.py",
-      "bytes": 860,
-      "sha256": "1a598ba723ee74655d937eaeb73a0c0d10a947fe0523d760425683f380a9a771"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/third_party/evdev/tests/test_uinput.py",
-      "bytes": 4306,
-      "sha256": "56932e45027b108b87e16984411a91af87a3a386b162ef149210d8cfecdbf428"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/third_party/evdev/tests/test_util.py",
-      "bytes": 642,
-      "sha256": "98ffc50d82d8ba33b5447c0b28d660f71c93db8555b8b6673931569760f899df"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/uv.lock",
-      "bytes": 692333,
-      "sha256": "079e4b3865ab4f2d125184fecd64b1edcaf114ea3f34ea4ea1a355dfe4c50d61"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/video_gen.sh",
-      "bytes": 3826,
-      "sha256": "ac0900d8d4f10473cc5638280494c4b81c03f55ea2574d7ac3a1de26a59128b6"
-    },
-    {
-      "path": "runtime_assets/humanoidbench/third_party/SIMPLE/visualize.sh",
-      "bytes": 992,
-      "sha256": "bbdcd75543bce7a92621aaa6f1f5b0e3b12b4926bfe9ab813b6ce816f9cc77b5"
-    },
-    {
       "path": "runtime_assets/humanoidbench/tools/audit_fixed_scene_intersections.py",
       "bytes": 2246,
       "sha256": "909075089d136f7122059182b73c590603770cfad3798ef3fa2feebc0a001114"
@@ -31019,13 +28199,13 @@
     },
     {
       "path": "runtime_assets/humanoidbench/任务操作区域物理范围.txt",
-      "bytes": 2166,
-      "sha256": "f05a274aba53b59c97c279c1b4c8eb79226500b4b2e110fbcb9608fec930ccfd"
+      "bytes": 2119,
+      "sha256": "10fef1dc94590044dae1ca9f79740c439a10dcdf69d8e3df467c40a666ed7956"
     },
     {
       "path": "runtime_assets/humanoidbench/四个场景_MuJoCo整场景编辑命令.txt",
-      "bytes": 1147,
-      "sha256": "a83e1fa5ddb377cf946b8bbd2dd7d6ac04985a46cacb10f6bf9ab98177f5cc20"
+      "bytes": 1139,
+      "sha256": "843f1bd9167f47db2949465002b1f300c9c1ab1867418f3ae1d5a6afcb43bc1e"
     },
     {
       "path": "runtime_assets/humanoidbench/工业任务物理范围.txt",
@@ -31949,8 +29129,8 @@
     },
     {
       "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/SOURCES.json",
-      "bytes": 19301,
-      "sha256": "08fd1981e98e8ed5940812721bbb6c0c5d186367ccf8c448bedaf79d6bc820a6"
+      "bytes": 15063,
+      "sha256": "8754ce0cd12bc89771f4e576077a884dd7c48f7cd478e848c08563a41c1ab532"
     },
     {
       "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/camera_mounts/cad_measurements.json",
@@ -31991,6 +29171,266 @@
       "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/g1_29dof_with_hand.urdf",
       "bytes": 50047,
       "sha256": "553bf05fe09513d374d2133421ef3e122b41aba1a6a4781477c3926d88406fd7"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/head_link.STL",
+      "bytes": 337584,
+      "sha256": "d297328b3569fc85074355e76cba6c889d19de5361224bcd3c5b8ce82e13b9b6"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/left_ankle_pitch_link.STL",
+      "bytes": 71184,
+      "sha256": "d49e3abc6f5b12e532062cd575b87b5ef40cd2a3fc18f54a1ca5bba4f773d51d"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/left_ankle_roll_link.STL",
+      "bytes": 653384,
+      "sha256": "c4092af943141d4d9f74232f3cfa345afc6565f46a077793b8ae0e68b39dc33f"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/left_elbow_link.STL",
+      "bytes": 88784,
+      "sha256": "fa752198accd104d5c4c3a01382e45165b944fbbc5acce085059223324e5bed3"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/left_hand_index_0_link.STL",
+      "bytes": 475984,
+      "sha256": "6b35f2f77211d5a366f0b9a4e47c4ee35e536731266f1a34e9efa12db579b892"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/left_hand_index_1_link.STL",
+      "bytes": 1521784,
+      "sha256": "9e315ebc8a7a0cb98e033985b586b20d81cf8aa761181ae61ce56fcb14077a06"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/left_hand_middle_0_link.STL",
+      "bytes": 475984,
+      "sha256": "6b35f2f77211d5a366f0b9a4e47c4ee35e536731266f1a34e9efa12db579b892"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/left_hand_middle_1_link.STL",
+      "bytes": 1521784,
+      "sha256": "9e315ebc8a7a0cb98e033985b586b20d81cf8aa761181ae61ce56fcb14077a06"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/left_hand_palm_link.STL",
+      "bytes": 2140184,
+      "sha256": "23a486b75bd78a9bf03cec25d84d87f97f3dae038cf21a743b6d469b337e4004"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/left_hand_thumb_0_link.STL",
+      "bytes": 8884,
+      "sha256": "a90c721661c0622685488a3c74d1e122c7da89242d3a1daef75edb83422d05e0"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/left_hand_thumb_1_link.STL",
+      "bytes": 475984,
+      "sha256": "445c54a45bc13ce36001556f66bc0f49c83cb40321205ae4d676bb2874325684"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/left_hand_thumb_2_link.STL",
+      "bytes": 1521784,
+      "sha256": "3d8dbe5085acfc213d21aa8b0782e89cd79084e9678f3a85fc7b04a86b029db5"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/left_hip_pitch_link.STL",
+      "bytes": 181684,
+      "sha256": "4725168105ee768ee31638ef22b53f6be2d7641bfd7cfefe803488d884776fa4"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/left_hip_roll_link.STL",
+      "bytes": 192184,
+      "sha256": "91f25922ee8a7c3152790051bebad17b4d9cd243569c38fe340285ff93a97acf"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/left_hip_yaw_link.STL",
+      "bytes": 296284,
+      "sha256": "a16d88aa6ddac8083aa7ad55ed317bea44b1fa003d314fba88965b7ed0f3b55b"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/left_knee_link.STL",
+      "bytes": 854884,
+      "sha256": "8d92b9e3d3a636761150bb8025e32514c4602b91c7028d523ee42b3e632de477"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/left_rubber_hand.STL",
+      "bytes": 2287484,
+      "sha256": "cff2221a690fa69303f61fce68f2d155c1517b52efb6ca9262dd56e0bc6e70fe"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/left_shoulder_pitch_link.STL",
+      "bytes": 176784,
+      "sha256": "f0d1cfd02fcf0d42f95e678eeca33da3afbcc366ffba5c052847773ec4f31d52"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/left_shoulder_roll_link.STL",
+      "bytes": 400284,
+      "sha256": "fb9df21687773522598dc384f1a2945c7519f11cbc8bd372a49170316d6eee88"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/left_shoulder_yaw_link.STL",
+      "bytes": 249184,
+      "sha256": "1aa97e9748e924336567992181f78c7cd0652fd52a4afcca3df6b2ef6f9e712e"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/left_wrist_pitch_link.STL",
+      "bytes": 85984,
+      "sha256": "b251d8e05047f695d0f536cd78c11973cfa4e78d08cfe82759336cc3471de3a9"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/left_wrist_roll_link.STL",
+      "bytes": 356184,
+      "sha256": "edc387c9a0ba8c2237e9b296d32531426fabeb6f53e58df45c76106bca74148c"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/left_wrist_yaw_link.STL",
+      "bytes": 318684,
+      "sha256": "83f8fb3a726bf9613d65dd14f0f447cb918c3c95b3938042a0c9c09749267d3b"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/logo_link.STL",
+      "bytes": 243384,
+      "sha256": "8571a0a19bc4916fa55f91449f51d5fdefd751000054865a842449429d5f155b"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/pelvis.STL",
+      "bytes": 1060884,
+      "sha256": "5ba6bbc888e630550140d3c26763f10206da8c8bd30ed886b8ede41c61f57a31"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/pelvis_contour_link.STL",
+      "bytes": 1805184,
+      "sha256": "5cc5c2c7a312329e3feeb2b03d3fc09fc29705bd01864f6767e51be959662420"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/right_ankle_pitch_link.STL",
+      "bytes": 71184,
+      "sha256": "15be426539ec1be70246d4d82a168806db64a41301af8b35c197a33348c787a9"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/right_ankle_roll_link.STL",
+      "bytes": 653784,
+      "sha256": "4b66222ea56653e627711b56d0a8949b4920da5df091da0ceb343f54e884e3a5"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/right_elbow_link.STL",
+      "bytes": 88784,
+      "sha256": "1be925d7aa268bb8fddf5362b9173066890c7d32092c05638608126e59d1e2ab"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/right_hand_index_0_link.STL",
+      "bytes": 475984,
+      "sha256": "12ab4300c95e437e834f9aef772b3b431c671bf34338930b52ad11aef73bbd0d"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/right_hand_index_1_link.STL",
+      "bytes": 1521784,
+      "sha256": "c9c34efce4563cacdcfd29fc838a982976d40f5442c71219811dcbbf3923a33d"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/right_hand_middle_0_link.STL",
+      "bytes": 475984,
+      "sha256": "12ab4300c95e437e834f9aef772b3b431c671bf34338930b52ad11aef73bbd0d"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/right_hand_middle_1_link.STL",
+      "bytes": 1521784,
+      "sha256": "c9c34efce4563cacdcfd29fc838a982976d40f5442c71219811dcbbf3923a33d"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/right_hand_palm_link.STL",
+      "bytes": 2140184,
+      "sha256": "86c0b231cc44477d64a6493e5a427ba16617a00738112dd187c652675b086fb9"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/right_hand_thumb_0_link.STL",
+      "bytes": 8884,
+      "sha256": "544298d0ea1088f5b276a10cc6a6a9e533efdd91594955fdc956c46211d07f83"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/right_hand_thumb_1_link.STL",
+      "bytes": 475984,
+      "sha256": "0a9a820da8dd10f298778b714f1364216e8a5976f4fd3a05689ea26327d44bf6"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/right_hand_thumb_2_link.STL",
+      "bytes": 1521784,
+      "sha256": "3f1bfb37668e8f61801c8d25f171fa1949e08666be86c67acad7e0079937cc45"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/right_hip_pitch_link.STL",
+      "bytes": 181284,
+      "sha256": "e4f3c99d7f4a7d34eadbef9461fc66e3486cb5442db1ec50c86317d459f1a9c6"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/right_hip_roll_link.STL",
+      "bytes": 192684,
+      "sha256": "4c254ef66a356f492947f360dd931965477b631e3fcc841f91ccc46d945d54f6"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/right_hip_yaw_link.STL",
+      "bytes": 296284,
+      "sha256": "e479c2936ca2057e9eb2f7dff6c189b7419d7b8484dea0b298cbb36a2a6aa668"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/right_knee_link.STL",
+      "bytes": 852284,
+      "sha256": "63c4008449c9bbe701a6e2b557b7a252e90cf3a5abcf54cee46862b9a69f8ec8"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/right_rubber_hand.STL",
+      "bytes": 2192684,
+      "sha256": "99533b778bca6246144fa511bb9d4e555e075c641f2a0251e04372869cd99d67"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/right_shoulder_pitch_link.STL",
+      "bytes": 176784,
+      "sha256": "24cdb387e0128dfe602770a81c56cdce3a0181d34d039a11d1aaf8819b7b8c02"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/right_shoulder_roll_link.STL",
+      "bytes": 401884,
+      "sha256": "962b97c48f9ce9e8399f45dd9522e0865d19aa9fd299406b2d475a8fc4a53e81"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/right_shoulder_yaw_link.STL",
+      "bytes": 249984,
+      "sha256": "a0b76489271da0c72461a344c9ffb0f0c6e64f019ea5014c1624886c442a2fe5"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/right_wrist_pitch_link.STL",
+      "bytes": 79584,
+      "sha256": "d22f8f3b3127f15a63e5be1ee273cd5075786c3142f1c3d9f76cbf43d2a26477"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/right_wrist_roll_link.STL",
+      "bytes": 356084,
+      "sha256": "a7ee9212ff5b94d6cb7f52bb1bbf3f352194d5b598acff74f4c77d340c5b344f"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/right_wrist_yaw_link.STL",
+      "bytes": 341484,
+      "sha256": "bc9dece2d12509707e0057ba2e48df8f3d56db0c79410212963a25e8a50f61a6"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/torso_link.STL",
+      "bytes": 2232984,
+      "sha256": "e96d023f0368a4e3450b86ca5d4f10227d8141156a373e7da8cb3c93266523e0"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/waist_roll_link.STL",
+      "bytes": 24184,
+      "sha256": "34f0aa73f41131230be4d25876c944fdf6c24d62553f199ff8b980c15e8913df"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/waist_support_link.STL",
+      "bytes": 150484,
+      "sha256": "1fae9e1bb609848a1667d32eed8d6083ae443538a306843056a2a660f1b2926a"
+    },
+    {
+      "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/meshes/waist_yaw_link.STL",
+      "bytes": 336284,
+      "sha256": "2883f20e03f09b669b5b4ce10677ee6b5191c0934b584d7cbaef2d0662856ffb"
     },
     {
       "path": "runtime_assets/robosuite/robosuite/models/assets/robots/g1_dex3/robot.xml",
@@ -32819,8 +30259,8 @@
     },
     {
       "path": "runtime_assets/source_manifest.json",
-      "bytes": 1732904,
-      "sha256": "1e183d627d6f0eb0a2d00b79704e94065d810a5ac6408cbb4097c3b393ab7211"
+      "bytes": 1454471,
+      "sha256": "543c622f76556640782bd6316d73b17fd6adf3ba5b3dd97fc388f0dd1f35c314"
     },
     {
       "path": "runtime_assets/tools/analyze_g1_pose_trace.py",
@@ -34189,73 +31629,73 @@
     },
     {
       "path": "runtime_assets/tools/configs/policy_groot_sonic_52eps_40000.json",
-      "bytes": 1130,
-      "sha256": "569424486f536fb3d081a890eb4c87b6ad14d56d7f23ad6e2083af0b2269dcce"
+      "bytes": 919,
+      "sha256": "521f99cd22ce18b8ba65fd3c79ba7194bb252921475ad09cf5c3482dc2ef4aeb"
     },
     {
       "path": "runtime_assets/tools/configs/policy_groot_sonic_52eps_40000_rtc.json",
-      "bytes": 1402,
-      "sha256": "0a6aa77230d1901368e214335cb49ce165cbf7e0550d48ce6e55262cb3246f3e"
+      "bytes": 1191,
+      "sha256": "63c0c99da237b5d63b88cf06b5fcf46413fdf75d8f2b81a664cb5a1a9c2c29f0"
     },
     {
       "path": "runtime_assets/tools/configs/policy_groot_sonic_52eps_80000.json",
-      "bytes": 1130,
-      "sha256": "f89b04df2d31b0ff1d95f4b3d025d49ddc0b0e6338e64479995e3fb7272908fc"
+      "bytes": 919,
+      "sha256": "51f5963c150a6d83990cfb64d9e11ce608bc8b08b1452291aaa3e78c2d6fb084"
     },
     {
       "path": "runtime_assets/tools/configs/policy_groot_sonic_74000.json",
-      "bytes": 989,
-      "sha256": "91e90f97f4c63c47891feae0df3adc7d9549e23ecd59d1308f79ff880de2e6e9"
+      "bytes": 798,
+      "sha256": "f96b5d2778520bc1d437285a0a61b3face86b6cc2d418a1c10927209938576c9"
     },
     {
       "path": "runtime_assets/tools/configs/policy_groot_sonic_h02_head48_40000.json",
-      "bytes": 1213,
-      "sha256": "ebc4bb3e1d49ae26d905e743777b16e98450311c68bb48a803a6a066f962dddb"
+      "bytes": 943,
+      "sha256": "dedfe29e734dd60fe5e6d3af260066afabc6b8d8fa14874e81653748a4c99340"
     },
     {
       "path": "runtime_assets/tools/configs/policy_groot_sonic_h02_head48_40000_visual.json",
-      "bytes": 1212,
-      "sha256": "0a817819915fd963bc145bfb10a56947b3f2f4c33e7cefaeb75ca2df08a991d9"
+      "bytes": 942,
+      "sha256": "eb8a0fddc0bc404357d0a6a86534aa1aab00ce5cedb58e7133fc5d1787265c1e"
     },
     {
       "path": "runtime_assets/tools/configs/policy_groot_sonic_h02_head48_80000.json",
-      "bytes": 1213,
-      "sha256": "f5b4b1738ff1f44bd965937662a668a5c51deee81a8a63b3f97c8cb70d5ff730"
+      "bytes": 943,
+      "sha256": "63e649147e33b45e2f703080fa058ffc3d8f5c897fb4745ce36e1da3df12b736"
     },
     {
       "path": "runtime_assets/tools/configs/policy_groot_sonic_h02_head48_80000_visual.json",
-      "bytes": 1212,
-      "sha256": "3738531fd62a2264cf585c9bfeee32231271dc7f661c6912b62dedd24bde7405"
+      "bytes": 942,
+      "sha256": "bef523c9e6c7f85c50ce870ac7d6494ebfe6f5f346804e044654d2c1116458af"
     },
     {
       "path": "runtime_assets/tools/configs/policy_groot_sonic_h02_raw48_bs256_80000.json",
-      "bytes": 1212,
-      "sha256": "21d5279d795549d86ef56d6f77af698c31d819da2ce0c43258fa834a986397d1"
+      "bytes": 943,
+      "sha256": "997452f98fc2096fe9a424c7fc8712fecca8c721040f25bc52154c5839746251"
     },
     {
       "path": "runtime_assets/tools/configs/policy_groot_sonic_h02_raw48_bs256_80000_visual.json",
-      "bytes": 1211,
-      "sha256": "522d9a866f33527c95c4853cd889b8df57bfa4cbadbc0340c9d860ada4affcdc"
+      "bytes": 942,
+      "sha256": "0acfeecbe3a46eb329d17ad4d3ce0894e7f0c7424f72720cb19a08abf698ea2e"
     },
     {
       "path": "runtime_assets/tools/configs/policy_groot_sonic_h03_n17_40000_eval_h04.json",
-      "bytes": 1336,
-      "sha256": "b6eada1efa288638aa8034160155b355c69b8c75ffeaa726ca59c0c2431b12d4"
+      "bytes": 976,
+      "sha256": "67f82bd7d57ade6b7d4652b82447291cae6d93a523d47a9de3c149dbf1ea76c1"
     },
     {
       "path": "runtime_assets/tools/configs/policy_groot_sonic_h03_n17_80000_eval_h04.json",
-      "bytes": 1336,
-      "sha256": "b35d0010c0d44430296329d9fec50bfdca3d39f8ae14a12c9aaa95b1c481862b"
+      "bytes": 976,
+      "sha256": "5376c09c1ed4713bbc91856d77f83dcf118c8d99f3c3c6e9c8d132d477e6ea5d"
     },
     {
       "path": "runtime_assets/tools/configs/policy_groot_sonic_h03_success52_40000_visual.json",
-      "bytes": 1252,
-      "sha256": "8464277167ca1957d64971f6c2daa723bad2e77ae7e15cea1ca29d03c8f13dc3"
+      "bytes": 976,
+      "sha256": "690045a4e0050db6737ce14545fbf3f496bbdb24fc66354f7ea19e308323851e"
     },
     {
       "path": "runtime_assets/tools/configs/policy_groot_sonic_h03_success52_80000_visual.json",
-      "bytes": 1252,
-      "sha256": "ce2bd6bec92b98f41c309b6eccb9538b0e03ee97d005243c8c51cb05a9697f96"
+      "bytes": 976,
+      "sha256": "357ff1ce28fc7146d578a5d866b9a91c0a9b68ba52d95310316f9bd12336a673"
     },
     {
       "path": "runtime_assets/tools/curate_H01_clean.py",
@@ -34939,78 +32379,78 @@
     },
     {
       "path": "runtime_assets/tools/policy-reference-banks/H01_box_lift_server_001_011_clean_f7df1ddd64478aa5b23aa6ad750e5b4a3fdb7b523c38383275a9f1461a4ffd17.json",
-      "bytes": 222507,
-      "sha256": "8aa9396c53c185f7f0b499af6fb02f34b002b687e38deaea4ec13eeb9a27d371"
+      "bytes": 222341,
+      "sha256": "e8c45ec609ce7e7a579d64c1d7ee92fef7d48e96ad4148c04037dde557c0536f"
     },
     {
       "path": "runtime_assets/tools/policy-reference-banks/H01_box_lift_server_clean_76cc01cd6ae0f9c99b69cdcc99ee236d513a0da314357aa830d5bdf17935c0ba.json",
-      "bytes": 402875,
-      "sha256": "4b5530c30391320ea52d29aca3a18764e89924430f953c6c3b4c7447b89ad79a"
+      "bytes": 402725,
+      "sha256": "b5204c598823685abbcf3e2a8c500e92860a0a00374536d51ec0c25f1bf9c526"
     },
     {
       "path": "runtime_assets/tools/policy-reference-banks/H01_box_lift_server_clean_a98ccaa33caa72fd50f2c799fb01c6e5012d49482f832f905c18310a7037ae2f.json",
-      "bytes": 412119,
-      "sha256": "fea1f6dd801cc07f9f95e8804876329c946dd103f3ec9263f72622de87942277"
+      "bytes": 411969,
+      "sha256": "163cf7e06408eb420903373ea4ea4bc277037c86378b57ee86d1aed8eba978cb"
     },
     {
       "path": "runtime_assets/tools/policy-reference-banks/H01_box_lift_server_clean_af5efcabf6221b37c574cc5e52ad8b0fde1366e12b511239871cd00aaa378b7b.json",
-      "bytes": 402875,
-      "sha256": "c490046f6411c1a885d6cca4bcdf05c32eac570a2f280cca254d7951a7701407"
+      "bytes": 402725,
+      "sha256": "05bb4d462b9dfa014cd2fc04c9a70e3d12f10b6627feaf7a245056791c670559"
     },
     {
       "path": "runtime_assets/tools/policy-reference-banks/H02_bowl_to_sink_server_head48_clean_3be4e85f6ce1b55973bfe3322197715fdfc361e55967f9ce5f9ff9bc2e1ae6e1.json",
-      "bytes": 199650,
-      "sha256": "580e674142e33283a39ecf8a165cd287576bd3a26a7cc3b15394133a85c56169"
+      "bytes": 199478,
+      "sha256": "f8da94d68ec7d61b78768a3ec2cee5e35170e667daea53d79ac6bf3b16d19b21"
     },
     {
       "path": "runtime_assets/tools/policy-reference-banks/H02_bowl_to_sink_server_head48_clean_8917e57a068c430e9cfa4c4c684faf803327116dbc6e88db080d53a6ab6941b2.json",
-      "bytes": 199649,
-      "sha256": "c5cf2263cdb6321f87303f215ca43b5401b4248901d76868e1eda6576843ca46"
+      "bytes": 199477,
+      "sha256": "ce6ba2ec2b42ba450b1e46d8d3cc34b03c6e483652c90c29506f4ade5de6c62b"
     },
     {
       "path": "runtime_assets/tools/policy-reference-banks/H02_bowl_to_sink_server_head48_clean_fe7ecfe92a71eaacfd12d5caddc8a24836713858ef99f2f1ea3094bb7daaea28.json",
-      "bytes": 199649,
-      "sha256": "0ec531e09d15ba14254a137d728aed7097cd743c9f950870e3ac02bb2e78ef0d"
+      "bytes": 199477,
+      "sha256": "7cedae3140997d37275f45e0a86e76bf7e10a0bc3f903228a05e04318c53980c"
     },
     {
       "path": "runtime_assets/tools/policy-reference-banks/H03_soap_upright_server_retained100_clean_88b4230f9ef4e0b0fd2282fe44f1df1b6a9559df93b9c1ef2d6cc88ad8ce0737.json",
-      "bytes": 288993,
-      "sha256": "ee14a651facefc164e7a30c7d6c459a35ca3fabfb77016bfbe74912ef534f635"
+      "bytes": 288811,
+      "sha256": "e630941b3ac34b976b77c2e8c71f0f2ca1735ccef06dc1038ddcec6b3acbe228"
     },
     {
       "path": "runtime_assets/tools/policy-reference-banks/H03_soap_upright_server_retained100_clean_d389aa956122011a26e30e1c6adea46f946c88b09f79f21b3ea4b77ebaeccce4.json",
-      "bytes": 278550,
-      "sha256": "c73ec3a303a41bdc6267d67253a66ea0ecea8887b5e443d0b715ebda5906187b"
+      "bytes": 278368,
+      "sha256": "0abf737246c433cb2a46de15efb418f2c85ea2fd1f6df549c7da9396a2d54561"
     },
     {
       "path": "runtime_assets/tools/policy-reference-banks/H03_soap_upright_server_success52_clean_92824d8fb5c7e54db4733f35b6f1513c8df199ffa3d2ecbdcaad1e5448e3bc8f.json",
-      "bytes": 222478,
-      "sha256": "f5541555bab2f13eb5bb8043a1bf6c7f9f6de04428ca10524ba1e2fd6dc74c4b"
+      "bytes": 222300,
+      "sha256": "2883f7c5ef624ac37a1e0d73b50f909791371e4b667292e8064ce1a041d564bf"
     },
     {
       "path": "runtime_assets/tools/policy-reference-banks/dataset_2ed3032488e7fd552e611b9ff2b55631b80e804e3ac1083df95dd1c64ebff803.json",
-      "bytes": 25442,
-      "sha256": "b185a7bc5b9a7c1409697e414dd0d01223b51e25243b0ffca65a69c6b6161999"
+      "bytes": 25358,
+      "sha256": "dd78f05f8c02c955cdac7de44d70de2b2aeb9e6a4e36a8e9027cb26e9cdc6936"
     },
     {
       "path": "runtime_assets/tools/policy-reference-banks/dataset_53485bc94530f09b48037a28b3419c2c8b572587660efbbee24db2445cb69d0d.json",
-      "bytes": 24363,
-      "sha256": "ceb95877d109a8305023560cced35fafe51eb0cdcc7975abcbcbcb9fdd060a84"
+      "bytes": 24279,
+      "sha256": "50c8d5e79702fd358972c4b81e8bfe73e67811c9c217cf7280dcc8bff921022e"
     },
     {
       "path": "runtime_assets/tools/policy-reference-banks/dataset_60f5330d634e5e781ce32999da3ec4eede1bdccf6860a02db8442516d9e26da6.json",
-      "bytes": 21674,
-      "sha256": "5de21f44e26fad4f1989278fda82c0db11b01448510b30d33dc64344a8f0fc39"
+      "bytes": 21590,
+      "sha256": "5a68cbc62771ce510f2f335e4bc1992317502479e9d44ffbf4d979136c3bf1cc"
     },
     {
       "path": "runtime_assets/tools/policy-reference-banks/dataset_9ef6154e70b62ef2feedd66d9ddd4b48b5ecea3290c5e41680806ab7be3ae2d3.json",
-      "bytes": 26191,
-      "sha256": "af50b9ab75b037d17fc61cd5c68c950725cc54ae5298f1d3eae8123e9055608e"
+      "bytes": 26085,
+      "sha256": "66035f14a7b63820744dab7d457b169b88d3e91b5080a7102961b2c4c5c4dd39"
     },
     {
       "path": "runtime_assets/tools/policy-reference-banks/dataset_e65d6dade7cd3f8a28909ec55faaf751c9f608c6f40aa68a2c895ced6a1cf3e6.json",
-      "bytes": 25972,
-      "sha256": "8f08563cfae886e2fad612ec27d2bdc807ecd69ee175a00fa5942984361c41e2"
+      "bytes": 25888,
+      "sha256": "b77733ddd69f410a85c0af7e65b53a9362d759cec4d7aef7f3931dd6a902b92d"
     },
     {
       "path": "runtime_assets/tools/policy_adapters/__init__.py",
@@ -35186,11 +32626,6 @@
       "path": "tasks.json",
       "bytes": 63410,
       "sha256": "3ab6fcced15a1e0e01991720e70dd6155c34175108daa5471d2b0f6527d1dc20"
-    },
-    {
-      "path": "files.json",
-      "bytes": 1366507,
-      "sha256": "e78d24fc661c1aa7246791d9a3e04be9986a59373b430a7d03c434a9586802f5"
     }
   ],
   "external_dependencies": [
@@ -35237,10 +32672,55 @@
   ],
   "original_manifest_file": {
     "path": "files.json",
-    "bytes": 1366507,
-    "sha256": "e78d24fc661c1aa7246791d9a3e04be9986a59373b430a7d03c434a9586802f5"
+    "bytes": 1378171,
+    "sha256": "c6d644039f842cdf8180a68a37b47d4a9445199bc598c3d0664c0a1f326f6983"
   },
   "weights_distributed": false,
   "redistribution_license_review_complete": false,
-  "acquisition_note": "External dependency paths are relative to a user-supplied directory. Exact hashes are mandatory. Upstream acquisition instructions are in the candidate docs; missing historical sources remain explicit limitations."
+  "acquisition_note": "External dependency paths are relative to a user-supplied directory. Exact hashes are mandatory. Upstream acquisition instructions are in the candidate docs; missing historical sources remain explicit limitations.",
+  "g1_urdf_fix": {
+    "base_revision": "ba730e1c225575a87115750410f9f1b967721f04",
+    "added_meshes": 52,
+    "urdf_bytes_unchanged": true
+  },
+  "compliance_cleanup": {
+    "date": "2026-12-07",
+    "removed_categories": [
+      "dir:runtime/debs",
+      "dir:runtime/wheels",
+      "dir:runtime_assets/humanoidbench/source/external/wilkhahn_at",
+      "dir:runtime_assets/humanoidbench/third_party/SIMPLE",
+      "file:figure_dojo/超市_IsaacSim_USD/.Retail_fixed_render_snapshot_20261127_104704.usda",
+      "file:figure_dojo/超市_IsaacSim_USD/.Retail_render_snapshot_20261127_104704.usdc",
+      "file:figure_dojo/超市_IsaacSim_USD/Retail_before_cola_fix_20261127.usdc",
+      "file:path-migration.json",
+      "file:runtime/control-image.txt",
+      "file:runtime/isaac-image.txt",
+      "file:runtime_assets/humanoidbench/MUJOCO_LOG.TXT",
+      "file:runtime_assets/humanoidbench/licenses/Hunyuan3D_LICENSE",
+      "file:runtime_assets/humanoidbench/licenses/ReplicaCAD_LICENSE.txt",
+      "file:runtime_assets/humanoidbench/source/blender_master/factory.blend1",
+      "file:runtime_assets/humanoidbench/source/blender_master/office.blend1",
+      "file:runtime_assets/humanoidbench/source/blender_master/reference_apartment.blend1",
+      "file:runtime_assets/humanoidbench/source/blender_master/retail.blend1",
+      "file:runtime_assets/humanoidbench/source/external/fruit_scans/apple.zip",
+      "file:runtime_assets/humanoidbench/source/external/fruit_scans/lemon.zip",
+      "file:runtime_assets/humanoidbench/source/external/fruit_scans/pear.zip"
+    ],
+    "online_dependency_lists_added": [
+      "runtime/apt-packages.txt",
+      "runtime/requirements.lock.txt"
+    ]
+  },
+  "current_manifest_file": {
+    "path": "files.json",
+    "bytes": 1261742,
+    "sha256": "6c9489cfdc5f688a3ad6e5fda489cb9cf27725bacf94b92fe49dff4ba0fe8d41"
+  },
+  "audit_source": {
+    "repository": "HumanoidLab/HumanoidDojo-Scenes",
+    "revision": "b2ba8695bb72b1552d02c438b3d5685657590fc2",
+    "archive_sha256": "24288d2f79b8a10ffaea9d7e275b70acfaded8aada12318aa76a25499b1c0da2"
+  },
+  "embedded_manifest_consistent": false
 }

@@ -39,8 +39,10 @@ def check_file(root, row):
     return path
 
 
-def verify_delivery(delivery):
-    spec = json.loads((delivery / 'DELIVERY.json').read_text())
+def verify_delivery(delivery, delivery_manifest=None, file_manifest=None):
+    if (delivery_manifest is None) != (file_manifest is None):
+        raise ValueError('Supply both canonical delivery and file manifests')
+    spec = json.loads((delivery_manifest or delivery / 'DELIVERY.json').read_text())
     bundle = delivery / 'bundle'
     rows = spec['included_files']
     names = [r['path'] for r in rows]
@@ -51,13 +53,16 @@ def verify_delivery(delivery):
         raise ValueError('Delivery file set differs from manifest')
     for row in rows:
         check_file(bundle, row)
-    manifest = check_file(bundle, spec['original_manifest_file'])
-    original = json.loads(manifest.read_text())
+    manifest_row = spec.get('current_manifest_file', spec['original_manifest_file'])
+    manifest = check_file(bundle, manifest_row)
+    original = json.loads((file_manifest or manifest).read_text())
     expected = {x['path']: x for x in original}
-    expected[spec['original_manifest_file']['path']] = spec['original_manifest_file']
-    combined = rows + spec['external_dependencies']
+    expected[manifest_row['path']] = manifest_row
+    # Current inventories describe delivered files only. Historical inventories
+    # also listed intentionally external weights, which are acquired separately.
+    combined = rows if file_manifest or 'current_manifest_file' in spec else rows + spec['external_dependencies']
     if len(combined) != len(expected) or {x['path']: x for x in combined} != expected:
-        raise ValueError('Included and external files do not reconstruct original manifest')
+        raise ValueError('Included and external files do not reconstruct current manifest')
     return spec
 
 
@@ -67,9 +72,13 @@ def main():
     parser.add_argument('--delivery', required=True, type=Path)
     parser.add_argument('--dependencies', type=Path)
     parser.add_argument('--output', type=Path)
+    parser.add_argument('--delivery-manifest', type=Path,
+                        help='Explicit corrected delivery inventory for legacy archives')
+    parser.add_argument('--file-manifest', type=Path,
+                        help='Matching corrected file inventory; required with --delivery-manifest')
     args = parser.parse_args()
     delivery = args.delivery.resolve()
-    spec = verify_delivery(delivery)
+    spec = verify_delivery(delivery, args.delivery_manifest, args.file_manifest)
     if args.mode == 'verify':
         print(json.dumps({'status': 'passed', 'scope': 'weight-free file integrity',
                           'files': len(spec['included_files']),
@@ -95,7 +104,7 @@ def main():
             shutil.copyfile(source, target)
             check_file(out, row)
     print(json.dumps({'status': 'passed', 'scope': 'private assembled runtime; do not publish',
-                      'original_manifest_sha256': spec['original_manifest_file']['sha256'],
+                      'current_manifest_sha256': spec.get('current_manifest_file', spec['original_manifest_file'])['sha256'],
                       'files': len(spec['included_files']) + len(spec['external_dependencies'])}))
 
 

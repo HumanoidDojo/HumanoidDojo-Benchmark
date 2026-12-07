@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "scope": "Archive identity and inventory consistency; no simulation or payload migration",
+  "archive_payloads_verified": 4,
+  "classification_counts": {
+    "full40-render-control": {
+      "HF_AND_GITHUB": 24,
+      "GitHub": 1138,
+      "HF": 5365
+    },
+    "fivefinger-render-control": {
+      "HF_AND_GITHUB": 31,
+      "HF": 293,
+      "GitHub": 47
+    },
+    "fivefinger-cpu": {
+      "HF_AND_GITHUB": 13,
+      "HF": 836,
+      "GitHub": 19
+    },
+    "xr1-h01-741-v1": {
+      "HF_AND_GITHUB": 3,
+      "HF": 409,
+      "GitHub": 205
+    },
+    "full40-render-control::bundle/resources/full40.tar.zst": {
+      "HF": 1680
+    },
+    "HumanoidLab/HumanoidDojo": {
+      "HF": 11467
+    }
+  },
+  "unclassified_files": 0,
+  "focused_regression_tests_passed": 5,
+  "existing_cli_and_boundary_tests_passed": 12,
+  "real_fivefinger_deliveries_verified": [
+    "fivefinger-cpu",
+    "fivefinger-render-control"
+  ],
+  "catalog_binding_check": "passed",
+  "nested_member_verification": "Existing hash-bound inventory; fresh decompression not completed due to network errors",
+  "dataset_verification": "Complete pinned tree metadata; no full dataset payload download"
+}

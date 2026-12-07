@@ -94,6 +94,7 @@ See the [XR-1 H01/01 Reproduction Guide](portable/xr1_h01/README.md) for end-to-
 | Guide | Description |
 | :--- | :--- |
 | [XR-1 H01/01 Reproduction](portable/xr1_h01/README.md) | Verified H01/01 box-carrying scene download, Docker build, and Isaac Sim PathTracing rollout. |
+| [HF Resource Boundary](docs/HF-RESOURCE-BOUNDARY.md) | Verified scene inventories, manifest corrections, and file-level HF/GitHub separation plan. |
 | [Runtime Acceptance](docs/RUNTIME-ACCEPTANCE.md) | Minimal training and inference verification records across supported baseline policies. |
 | [Training Preparation](docs/TRAINING-PREPARATION.md) | Isolated worker setup, Dataset v4 preparation, and external weight acquisition. |
 | [Current Scope](docs/CURRENT-SCOPE.md) | Detailed breakdown of verified modules, supported models, and release boundaries. |

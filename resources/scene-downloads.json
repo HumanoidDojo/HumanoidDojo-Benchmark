@@ -1,27 +1,27 @@
 {
   "repository": "HumanoidLab/HumanoidDojo-Scenes",
-  "revision": "6d5e15ce66befb429903fdc6b61867e03672df1b",
+  "revision": "b2ba8695bb72b1552d02c438b3d5685657590fc2",
   "private": true,
   "resources": [
     {
       "id": "full40-render-control",
-      "url": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes/resolve/6d5e15ce66befb429903fdc6b61867e03672df1b/scenes/v1.0/full40-render-control.tar.gz",
+      "url": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes/resolve/b2ba8695bb72b1552d02c438b3d5685657590fc2/scenes/v1.0/full40-render-control.tar.gz",
       "bytes": 2932693602,
       "sha256": "24288d2f79b8a10ffaea9d7e275b70acfaded8aada12318aa76a25499b1c0da2",
       "download_enabled": true
     },
     {
       "id": "fivefinger-render-control",
-      "url": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes/resolve/6d5e15ce66befb429903fdc6b61867e03672df1b/scenes/v1.0/fivefinger-render-control.tar.gz",
-      "bytes": 559396189,
-      "sha256": "6d9398d7be835e4e25bd0dfede72dc999b0fd3240a6ac7d20480a29e01a133f5",
+      "url": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes/resolve/b2ba8695bb72b1552d02c438b3d5685657590fc2/scenes/v1.0/fivefinger-render-control.tar.gz",
+      "bytes": 558266325,
+      "sha256": "1df6f1b931bacdfbef2f2eaef40b12202e9e091ffee0bb814be3756978b2fc47",
       "download_enabled": true
     },
     {
       "id": "fivefinger-cpu",
-      "url": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes/resolve/6d5e15ce66befb429903fdc6b61867e03672df1b/scenes/v1.0/fivefinger-cpu.tar.gz",
-      "bytes": 1007809591,
-      "sha256": "9ae8f03da3caeeea0245b1b321e2238b3269ce6d567f836088745a2bce66c989",
+      "url": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes/resolve/b2ba8695bb72b1552d02c438b3d5685657590fc2/scenes/v1.0/fivefinger-cpu.tar.gz",
+      "bytes": 1000592294,
+      "sha256": "d6d488a8312d5b9939e53696b7914d158b6800fd5d3ea48ad6902cac4f069c85",
       "download_enabled": true
     },
     {
