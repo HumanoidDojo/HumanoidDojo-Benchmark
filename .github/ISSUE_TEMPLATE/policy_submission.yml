@@ -1,0 +1,32 @@
+name: Policy / Leaderboard Submission
+description: Submit a new generalist policy evaluation for the HumanoidDojo Leaderboard
+labels: ["leaderboard"]
+body:
+  - type: input
+    id: policy_name
+    attributes:
+      label: Policy / Method Name
+      placeholder: e.g., MyHumanoidPolicy-v1
+    validations:
+      required: true
+  - type: checkboxes
+    id: suites
+    attributes:
+      label: Evaluated Benchmark Suites
+      options:
+        - label: HumanoidDojo-Main (40 tasks / 129 stages)
+        - label: HumanoidDojo-Dex (4 tasks / 12 stages)
+        - label: HumanoidDojo-Tac (8 tasks / 23 stages)
+        - label: HumanoidDojo-Real (4 tasks)
+  - type: input
+    id: links
+    attributes:
+      label: Paper / Code / Checkpoint URL
+      placeholder: https://...
+  - type: textarea
+    id: results
+    attributes:
+      label: Evaluation Summary (SR / PS)
+      description: Provide per-suite Success Rate (SR) and Progress Score (PS) along with hardware and control frequency notes.
+    validations:
+      required: true

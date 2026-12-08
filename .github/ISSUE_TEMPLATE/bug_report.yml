@@ -1,0 +1,44 @@
+name: Bug Report
+description: Report a bug in the CLI, scene assembly, documentation, or reproduction scripts
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - Main CLI (humanoiddojo)
+        - Dataset v4 / Scene Assets (v1.0)
+        - XR-1 H01/01 Reproduction
+        - Policy Training / Inference
+        - Documentation / Website
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to Reproduce
+      description: Exact commands run and relevant log output.
+      render: bash
+    validations:
+      required: true
+  - type: textarea
+    id: env
+    attributes:
+      label: Environment
+      placeholder: |
+        - OS: Ubuntu 24.04
+        - GPU & Driver: RTX 4090 / 570.xx
+        - Python: 3.12
+        - Isaac Sim / MuJoCo: 5.1.0.0 / 3.3.1
+        - Commit SHA:
+    validations:
+      required: true

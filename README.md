@@ -13,6 +13,12 @@
   <a href="https://humanoiddojo.github.io/leaderboard/">Leaderboard</a>
 </h3>
 
+<p align="center">
+  <a href="https://github.com/HumanoidDojo/HumanoidDojo-Benchmark/releases/download/v1.0.0/HumanoidDojo_Promo_English_V3_Final_1080p.mp4">
+    <img src="https://img.shields.io/badge/%E2%96%B6%20Watch_Official_Promo_Video_(1080p)-2D5FD9?style=for-the-badge" alt="Watch Official Promo Video (1080p)" height="32"/>
+  </a>
+</p>
+
 </div>
 
 ## 📣 News
@@ -142,7 +148,7 @@ If you find **HumanoidDojo** useful in your research, please consider citing our
 
 HumanoidDojo builds upon [Isaac Sim](https://developer.nvidia.com/isaac/sim), [MuJoCo](https://mujoco.org/), [robosuite](https://robosuite.ai/), [RoboCasa](https://robocasa.ai/), [HumanoidBench](https://humanoidbench.github.io/), [NVIDIA GEAR-SONIC](https://huggingface.co/nvidia/GEAR-SONIC), [OpenPI (π0.5)](https://github.com/Physical-Intelligence/openpi), [Isaac-GR00T](https://github.com/NVIDIA/Isaac-GR00T), Psi0, XR-1, FastWAM, and Xiaomi-Robotics-1. We sincerely thank the authors and open-source robotics community for their foundational contributions.
 
-For questions, bug reports, or collaboration inquiries, please open an issue on [GitHub Issues](https://github.com/HumanoidDojo/HumanoidDojo-Benchmark/issues).
+For questions, bug reports, or collaboration inquiries, please open an issue on [GitHub Issues](https://github.com/HumanoidDojo/HumanoidDojo-Benchmark/issues) or see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## ⚖️ License
 

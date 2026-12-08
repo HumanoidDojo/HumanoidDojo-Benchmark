@@ -8,6 +8,21 @@
       "sha256": "69d7f0646ce5a8b7b9c4bc2b3b9250c751500d99d01ad1e9f6e22e3037ccaedf"
     },
     {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
+      "bytes": 1145,
+      "sha256": "8b1a946b1a90ce925ace88146a74cf0675ff801058dc0b78319280904fad165b"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "bytes": 362,
+      "sha256": "7a6b9ba91016a8248bab0b0df6e19413cd8b8fa796e86338822e7267072ffd8a"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/policy_submission.yml",
+      "bytes": 1027,
+      "sha256": "49e08c4ac42a75378e38c0f4c048906c442bec503262385d6cd4ea419087dca3"
+    },
+    {
       "path": ".github/workflows/cpu-contracts.yml",
       "bytes": 916,
       "sha256": "3098f2fe9b5076ae75f3cef74e968f14265fca1ecc50c7af11da266d5165fee9"
@@ -16,6 +31,11 @@
       "path": ".gitignore",
       "bytes": 50,
       "sha256": "07a19f035ff53a0a3db4ed4e7eadc1440026093d5e04c97977d72349fed3b3f8"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 1840,
+      "sha256": "aa50232c3bd2996b44a286f2c8327426c114a078ed1e196fbef0726c092ce2b0"
     },
     {
       "path": "LICENSE",
@@ -34,8 +54,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 12430,
-      "sha256": "e1e911e2936da6ee6644ec2bbed8e2f048c8e23d30c5fbd7c52cd55dfc7a6aa6"
+      "bytes": 12816,
+      "sha256": "3c8a57ee64801a99eb6f55dce6f9096031ff5308affff36afa0d6efc97b52011"
     },
     {
       "path": "THIRD_PARTY.md",

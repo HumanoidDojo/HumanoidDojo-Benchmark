@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Official Documentation
+    url: https://humanoiddojo.github.io/docs/
+    about: Installation, dataset/scene downloads, XR-1 H01/01 rollout, and FAQ.
+  - name: Official Leaderboard
+    url: https://humanoiddojo.github.io/leaderboard/
+    about: View live simulation and real-world rankings across all 4 suites.
