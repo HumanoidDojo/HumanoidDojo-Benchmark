@@ -24,7 +24,7 @@
 ## ✨ Highlights
 
 <p align="center">
-  <img src="https://humanoiddojo.github.io/assets/overview-figure1.jpg?v=20261208c" width="85%" alt="Overview of HumanoidDojo"></img>
+  <img src="https://humanoiddojo.github.io/assets/overview-figure1.jpg?v=20261208d" width="85%" alt="Overview of HumanoidDojo"></img>
 </p>
 
 <p align="center"><em>Overview of HumanoidDojo — 56 Tasks · 164 Verifiable Stages · 2,800 Demonstrations · 6 Environments.</em></p>
