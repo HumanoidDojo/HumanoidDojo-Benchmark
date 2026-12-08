@@ -13,12 +13,6 @@
   <a href="https://humanoiddojo.github.io/leaderboard/">Leaderboard</a>
 </h3>
 
-<p align="center">
-  <a href="https://github.com/HumanoidDojo/HumanoidDojo-Benchmark/releases/download/v1.0.0/HumanoidDojo_Promo_English_V3_Final_1080p.mp4">
-    <img src="https://img.shields.io/badge/%E2%96%B6%20Watch_Official_Promo_Video_(1080p)-2D5FD9?style=for-the-badge" alt="Watch Official Promo Video (1080p)" height="32"/>
-  </a>
-</p>
-
 </div>
 
 ## 📣 News
