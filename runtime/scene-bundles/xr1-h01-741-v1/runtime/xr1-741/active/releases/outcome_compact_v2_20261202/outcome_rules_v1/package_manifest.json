@@ -1,5 +1,5 @@
 {
-  "ruleset_id": "humanoiddojo-outcome-only-40-v1-20261202",
+  "ruleset_id": "humanoiddojo-outcome-only-40-v1-h03-o04-stable-table-20261208",
   "local_benchmark_deployed": false,
   "task_count": 40,
   "logic_tests_passed": 28,
@@ -8,7 +8,7 @@
     "build_rules.py": "1e022b98bd897b7fdacba93abc58e83d0f1e185888f930e128cdc5a98d04707b",
     "local_source_hashes_after.json": "cae8091533cd0379299c93e26b2904fe0814d03627dd57618563f2e06aec23ed",
     "verdict_reference.py": "9d15889b283b54131e9bac31bcdb1d0588d15bd13a1295b420ecf2c4baeda91b",
-    "terminal_only_rules.json": "7f37cc4862157fb5f0a7ccb2c47a450b569b4e48144ad8be9caba2c62f897875",
+    "terminal_only_rules.json": "48336beb68bc2951af511b15a8aeebecd03e9fe9e38043c550f6db85674c7be5",
     "validation.log": "b4c5fe88efcde2ff49ca61188987b448f713eb07d645231fe9a71c63ebe94f81",
     "test_rules.py": "1e9c65c51120baa4fbff6904f367909c1ef0f8719ff47e11baed52fd174b9f25",
     "validation_report.json": "8bfba4b36bfc4bb4e4d345893bd450b7b0628dadc14f9eb4abf2f4ca9918b03a",
@@ -16,5 +16,6 @@
     "source_task_bindings.json": "5a9886de148f82cc71cf57bceb4357937bc855aaa09f019464fecb8ff16b7690",
     "README.txt": "84b97aea91cb13a47672e63b451b27847ef566b0abc42d4fec81c1e2d20946c1",
     "评分规则_仅最终结果_v1.txt": "74a65cedf56cc01480c79a5791159bd1d552c2fa83a4d16ac47bb305d26ffb5f"
-  }
+  },
+  "revision_scope": "H03 accepts indirect tabletop support; prior O04 relaxation retained"
 }

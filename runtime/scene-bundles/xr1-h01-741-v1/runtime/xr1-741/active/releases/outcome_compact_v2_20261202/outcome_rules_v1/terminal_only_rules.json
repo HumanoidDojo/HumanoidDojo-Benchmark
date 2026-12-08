@@ -1,5 +1,5 @@
 {
-  "ruleset_id": "humanoiddojo-outcome-only-40-v1-20261202",
+  "ruleset_id": "humanoiddojo-outcome-only-40-v1-h03-o04-stable-table-20261208",
   "created_date": "2026-12-02",
   "status": "standalone_proposal_not_deployed",
   "scope": "40 tasks; outcome verdicts only; no phase or quality scoring",
@@ -203,7 +203,7 @@
     {
       "id": "H03",
       "name": "握住灶台上平底锅的把手，将锅放到身后的餐桌上并松手",
-      "outcome_summary": "平底锅在指定餐桌上受支撑、释放并稳定。",
+      "outcome_summary": "平底锅位于指定餐桌区域，松手后稳定保持 1 秒且未掉落；允许放在桌上其他物体上，由其间接或共同承托。",
       "bindings": {
         "object_ids": [
           "H_frying_pan",
@@ -231,8 +231,13 @@
         {
           "id": "support",
           "kind": "state",
-          "requirement": "指定餐桌的实际承载部分提供稳定支撑；侧壁擦碰、挂沿或其他物体托住不算。",
-          "parameters": {}
+          "requirement": "允许指定餐桌直接支撑，或餐桌上的其他物体间接、共同支撑；锅的最低碰撞点不得低于桌面（容许 2 mm 接触误差），且有非机器人向上承托。仍单独检查指定桌面区域、松手和稳定。",
+          "parameters": {
+            "allow_other_object_support": true,
+            "below_table_tolerance_m": 0.002,
+            "min_non_robot_upward_load_fraction": 0.1,
+            "min_non_robot_upward_load_N": 0.01
+          }
         },
         {
           "id": "released",
@@ -249,7 +254,7 @@
       ],
       "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
       "safety_guards": [],
-      "notes": "取消锅把抓取历史门槛；锅柄允许悬出，验收锅底承载与质心稳定。"
+      "notes": "不要求锅底直接接触餐桌；允许锅放在桌上其他物体上，锅柄允许悬出。保留指定桌面区域、松手与稳定 1 秒；取消锅把抓取历史门槛。"
     },
     {
       "id": "H04",
@@ -774,7 +779,7 @@
     {
       "id": "O04",
       "name": "取出斜靠的文件盒，放到办公桌",
-      "outcome_summary": "指定文件盒已退出原位置，在指定办公桌上受支撑、释放并稳定。",
+      "outcome_summary": "指定文件盒位于指定办公桌区域，松手后稳定保持 1 秒且未掉落；允许由桌上的文件或其他物品共同承托。",
       "bindings": {
         "object_ids": [
           "O16",
@@ -802,8 +807,13 @@
         {
           "id": "support",
           "kind": "state",
-          "requirement": "本回合明确绑定的目标办公桌的实际承载部分提供稳定支撑；侧壁擦碰、挂沿或其他物体托住不算。",
-          "parameters": {}
+          "requirement": "允许桌面直接支撑或桌上物品间接、共同支撑；物体最低碰撞点不得低于桌面（容许 2 mm 接触误差），且有非机器人接触向上承托。稳定性和松手仍单独判定。",
+          "parameters": {
+            "allow_other_object_support": true,
+            "below_table_tolerance_m": 0.002,
+            "min_non_robot_upward_load_fraction": 0.1,
+            "min_non_robot_upward_load_N": 0.01
+          }
         },
         {
           "id": "released",
@@ -2429,5 +2439,15 @@
       "safety_guards": [],
       "notes": "取消双臂抱起、4厘米抬升和目标上方阶段门槛；至少10%箱重的真实向上载荷可作为直接支撑证据，编号factory_c357只作当前资产映射，不作跨版本永久身份。"
     }
-  ]
+  ],
+  "revision": {
+    "parent_rules_sha256": "105ff4ec3458afe500dc1ce600c0731d6c6844656f09e354fc9b6eab216fa81c",
+    "changed_tasks": [
+      "H03"
+    ],
+    "retained_prior_overrides": [
+      "O04"
+    ],
+    "reason": "Accept stable released placement on dining table, including support by objects on the tabletop."
+  }
 }

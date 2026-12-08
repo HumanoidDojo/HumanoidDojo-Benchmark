@@ -92,7 +92,6 @@ def policy_setup(config,ck,tasks,plan,component,cache,gpu):
     spec=ck["spec"];backend=ck["backend"]
     cfg=dict(settings=dict(groups={"scene":list(tasks)},models={backend:{**spec,"groups":{"scene":spec}}}),
              tasks={k:{"prompt":v["prompt"]} for k,v in tasks.items()},sources=[],metadata=[],weights=[])
-    if "H06" in cfg["tasks"]:cfg["tasks"]["H06"]["prompt"]="Place the cup on the living room side table."
     by_path={r["path"]:r for r in plan["inputs"]}
     for item in ck["required_files"]:
         path=item["path"] if isinstance(item,dict) else item

@@ -2868,8 +2868,8 @@
     {
       "path": "runtime/xr1-741/active/releases/outcome_compact_v2_20261202/outcome_rules_v1/package_manifest.json",
       "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/outcome_rules_v1/package_manifest.json",
-      "bytes": 1269,
-      "sha256": "d7a5e5b05e092da582170dd3badd1ca77fb25a3d97e1e3087bc254438f7435be",
+      "bytes": 1382,
+      "sha256": "ecc568545f7fa7841c01649709fc23726fdf4d53835fff1c3c91884c7c764346",
       "mode": 436
     },
     {
@@ -2882,8 +2882,8 @@
     {
       "path": "runtime/xr1-741/active/releases/outcome_compact_v2_20261202/outcome_rules_v1/terminal_only_rules.json",
       "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/releases/outcome_compact_v2_20261202/outcome_rules_v1/terminal_only_rules.json",
-      "bytes": 90800,
-      "sha256": "7f37cc4862157fb5f0a7ccb2c47a450b569b4e48144ad8be9caba2c62f897875",
+      "bytes": 92007,
+      "sha256": "48336beb68bc2951af511b15a8aeebecd03e9fe9e38043c550f6db85674c7be5",
       "mode": 436
     },
     {
@@ -3933,5 +3933,13 @@
   "reconstructed_inventory_paths": [
     "PAYLOAD.json"
   ],
-  "all_original_payload_hashes_preserved": true
+  "all_original_payload_hashes_preserved": true,
+  "git_metadata_overrides": [
+    {
+      "path": "runtime/xr1-741/active/releases/outcome_compact_v2_20261202/outcome_rules_v1/package_manifest.json",
+      "asset_sha256": "d7a5e5b05e092da582170dd3badd1ca77fb25a3d97e1e3087bc254438f7435be",
+      "code_sha256": "ecc568545f7fa7841c01649709fc23726fdf4d53835fff1c3c91884c7c764346",
+      "reason": "Git-owned scoring package metadata supersedes the historical duplicate in the asset archive"
+    }
+  ]
 }

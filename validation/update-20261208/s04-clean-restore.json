@@ -1,0 +1,12 @@
+[
+  {
+    "format": "mjb",
+    "cases": 20,
+    "passed": true
+  },
+  {
+    "format": "xml",
+    "cases": 20,
+    "passed": true
+  }
+]

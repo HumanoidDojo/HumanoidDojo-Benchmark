@@ -1,0 +1,15 @@
+{
+  "schema": "humanoiddojo-scene-install-v1",
+  "bundle_id": "fivefinger-cpu",
+  "asset_archive_sha256": "8edafa3756115fa48d05d3e3f4a9f3b7ff149ee59d6403b8e927111828f8ece5",
+  "code_inventory_sha256": "201d75bc57ea671192d1c3c22f3456cbc10d49f84d09172ee0de21eb85ce12db",
+  "asset_files": 847,
+  "original_release_code_inventory_sha256": "201d75bc57ea671192d1c3c22f3456cbc10d49f84d09172ee0de21eb85ce12db",
+  "code_runtime_paths": 32,
+  "algorithms_copied_without_changes": true,
+  "generated_runtime_manifests": [
+    "bundle/manifests/files.json",
+    "DELIVERY.json"
+  ],
+  "git_metadata_overrides": []
+}

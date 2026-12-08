@@ -159,3 +159,7 @@ For questions, bug reports, or collaboration inquiries, please open an issue on 
 </p>
 
 Office, Retail and Factory now use the unchanged 741 visual assets through all compatibility entries. See [visual asset integration](docs/SCENE-VISUALS.md) for task mapping and validation boundaries.
+
+## 2026-12-08 更新
+
+S04 初态、五指手首帧预热、按任务显示隐藏、HF 提示词对齐和 H03/O04 最终评分已更新。请使用当前下载清单重新组装场景。见 [更新与运行说明](docs/LOCAL-CHANGES-20261208.md) 和 [44 项任务条件清单](docs/task-catalog/index.html)。

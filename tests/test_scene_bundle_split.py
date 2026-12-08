@@ -76,6 +76,16 @@ class SplitTests(unittest.TestCase):
             self.assertEqual((base/'updated/bundle/python/algorithm.py').read_bytes(),data)
             self.assertEqual(module.digest(archive),before)
 
+    def test_invalid_metadata_override_rejected_before_output(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base=Path(tmp);repo,archive,_=self.fixture(base)
+            index=repo/'resources/scene-bundles/fixture.json';plan=json.loads(index.read_text())
+            plan['git_metadata_overrides']=[dict(path='bundle/missing.json',asset_sha256='0'*64,code_sha256='1'*64)]
+            index.write_bytes(encoded(plan));destination=base/'installed'
+            with self.assertRaisesRegex(ValueError,'Invalid explicit Git metadata override'):
+                module.assemble('fixture',archive,destination,repo=repo)
+            self.assertFalse(destination.exists())
+
     def test_unsafe_path_and_symlink_rejected(self):
         with tempfile.TemporaryDirectory() as tmp:
             base=Path(tmp);(base/'link').symlink_to('/tmp',target_is_directory=True)

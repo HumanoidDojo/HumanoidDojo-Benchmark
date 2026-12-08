@@ -1,0 +1,1787 @@
+{
+  "schema": "guobench-wuji-four-native-v1",
+  "tasks": {
+    "S01": {
+      "id": "S01",
+      "native_id": "ODEN",
+      "scene": "D",
+      "prompt": "Walk forward to the oden cooker and turn left. Pinch the bamboo stick of the beef meatball skewer in the lower-right corner of the target compartment and lift it. Place it into the red paper tube on the right-hand side",
+      "model": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/model.mjb",
+      "model_sha256": "7bc1182b980073227ddc2d8dff3e8b7df62f0e58254921dad341657f70fc68b7",
+      "cases": [
+        {
+          "task": "S01",
+          "trial": 0,
+          "seed": 1383044826552900600,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/initial-00.npz",
+          "sha256": "6887a8f15b8909a7bd646f25f81282e6338c0d25c4ca68143ab111a1efca486b",
+          "randomization": {
+            "layout_index": 6,
+            "seed": 46840832900209596182867177164417203206,
+            "reset_number": 1,
+            "reserved_body": "oden_meat_balls_11",
+            "well_id": "1-2",
+            "reserved_grip_world": [
+              0.7019757484892765,
+              0.2929294430543512,
+              1.1090626618566113
+            ],
+            "grip_clearance_m": 0.06,
+            "exclusive_corner": {
+              "clear": true,
+              "intruders": [],
+              "minimum_horizontal_gap_m": 0.016786247758850653,
+              "nearest_skewer": "oden_surimi_balls_18",
+              "reserved_body": "oden_meat_balls_11",
+              "zone_world_x_max": 0.7649999999999999,
+              "zone_world_y_min": 0.19369999999999998
+            }
+          },
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/case-00.json"
+        },
+        {
+          "task": "S01",
+          "trial": 1,
+          "seed": 747294528252495843,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/initial-01.npz",
+          "sha256": "e587f4848645bb73b337dff8bad0c84a4e7c705550f7488707c2bdb0496f6cc9",
+          "randomization": {
+            "layout_index": 10,
+            "seed": 747294528252495843,
+            "reset_number": 2,
+            "reserved_body": "oden_meat_balls_11",
+            "well_id": "1-2",
+            "reserved_grip_world": [
+              0.7019755848179403,
+              0.2929299069481006,
+              1.1090623742037744
+            ],
+            "grip_clearance_m": 0.06,
+            "exclusive_corner": {
+              "clear": true,
+              "intruders": [],
+              "minimum_horizontal_gap_m": 0.016629750559750828,
+              "nearest_skewer": "oden_surimi_balls_18",
+              "reserved_body": "oden_meat_balls_11",
+              "zone_world_x_max": 0.7649999999999999,
+              "zone_world_y_min": 0.19369999999999998
+            }
+          },
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/case-01.json"
+        },
+        {
+          "task": "S01",
+          "trial": 2,
+          "seed": 3965889507363359347,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/initial-02.npz",
+          "sha256": "11b49b9f6f9cf72ab1e991766ea40e36a2e9c455def5a535f091186a8d1882b9",
+          "randomization": {
+            "layout_index": 7,
+            "seed": 3965889507363359347,
+            "reset_number": 3,
+            "reserved_body": "oden_meat_balls_11",
+            "well_id": "1-2",
+            "reserved_grip_world": [
+              0.7019754764435894,
+              0.2929301019155554,
+              1.1090622237509726
+            ],
+            "grip_clearance_m": 0.06,
+            "exclusive_corner": {
+              "clear": true,
+              "intruders": [],
+              "minimum_horizontal_gap_m": 0.01572957474628267,
+              "nearest_skewer": "oden_surimi_balls_18",
+              "reserved_body": "oden_meat_balls_11",
+              "zone_world_x_max": 0.7649999999999999,
+              "zone_world_y_min": 0.19369999999999998
+            }
+          },
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/case-02.json"
+        },
+        {
+          "task": "S01",
+          "trial": 3,
+          "seed": 1029466576392038486,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/initial-03.npz",
+          "sha256": "ed6e363b074396de2f3ed9f7d70624301a5a0a5c954a20ea1a015379d58e4a25",
+          "randomization": {
+            "layout_index": 9,
+            "seed": 1029466576392038486,
+            "reset_number": 4,
+            "reserved_body": "oden_meat_balls_11",
+            "well_id": "1-2",
+            "reserved_grip_world": [
+              0.7019755980353821,
+              0.29292988630395334,
+              1.109062381731145
+            ],
+            "grip_clearance_m": 0.06,
+            "exclusive_corner": {
+              "clear": true,
+              "intruders": [],
+              "minimum_horizontal_gap_m": 0.0177188186671888,
+              "nearest_skewer": "oden_surimi_balls_18",
+              "reserved_body": "oden_meat_balls_11",
+              "zone_world_x_max": 0.7649999999999999,
+              "zone_world_y_min": 0.19369999999999998
+            }
+          },
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/case-03.json"
+        },
+        {
+          "task": "S01",
+          "trial": 4,
+          "seed": 5610225531762250181,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/initial-04.npz",
+          "sha256": "0b1d26a82c5cdf6fcf9a75af203253346eb6505cab6857307bde37e39d28ccf3",
+          "randomization": {
+            "layout_index": 2,
+            "seed": 5610225531762250181,
+            "reset_number": 5,
+            "reserved_body": "oden_meat_balls_11",
+            "well_id": "1-2",
+            "reserved_grip_world": [
+              0.7019754569752696,
+              0.29293009522895846,
+              1.1090622237283823
+            ],
+            "grip_clearance_m": 0.06,
+            "exclusive_corner": {
+              "clear": true,
+              "intruders": [],
+              "minimum_horizontal_gap_m": 0.016334239171621467,
+              "nearest_skewer": "oden_surimi_balls_18",
+              "reserved_body": "oden_meat_balls_11",
+              "zone_world_x_max": 0.7649999999999999,
+              "zone_world_y_min": 0.19369999999999998
+            }
+          },
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/case-04.json"
+        },
+        {
+          "task": "S01",
+          "trial": 5,
+          "seed": 6806143785521459388,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/initial-05.npz",
+          "sha256": "aab1ed59d9998684526ee032157f5fde6371dfad0e852a4d4db506aa2b74793e",
+          "randomization": {
+            "layout_index": 12,
+            "seed": 6806143785521459388,
+            "reset_number": 6,
+            "reserved_body": "oden_meat_balls_11",
+            "well_id": "1-2",
+            "reserved_grip_world": [
+              0.7019757668705937,
+              0.2929298101440088,
+              1.1090624828344395
+            ],
+            "grip_clearance_m": 0.06,
+            "exclusive_corner": {
+              "clear": true,
+              "intruders": [],
+              "minimum_horizontal_gap_m": 0.015530173294210914,
+              "nearest_skewer": "oden_meat_balls_08",
+              "reserved_body": "oden_meat_balls_11",
+              "zone_world_x_max": 0.7649999999999999,
+              "zone_world_y_min": 0.19369999999999998
+            }
+          },
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/case-05.json"
+        },
+        {
+          "task": "S01",
+          "trial": 6,
+          "seed": 1958492218270382740,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/initial-06.npz",
+          "sha256": "5e749516f4ff219da862d80c6c512ac96aded31e023d433aac1b2a026641da4a",
+          "randomization": {
+            "layout_index": 3,
+            "seed": 1958492218270382740,
+            "reset_number": 7,
+            "reserved_body": "oden_meat_balls_11",
+            "well_id": "1-2",
+            "reserved_grip_world": [
+              0.7019754594902662,
+              0.292930089192715,
+              1.1090622265298868
+            ],
+            "grip_clearance_m": 0.06,
+            "exclusive_corner": {
+              "clear": true,
+              "intruders": [],
+              "minimum_horizontal_gap_m": 0.01625230668073696,
+              "nearest_skewer": "oden_meat_balls_08",
+              "reserved_body": "oden_meat_balls_11",
+              "zone_world_x_max": 0.7649999999999999,
+              "zone_world_y_min": 0.19369999999999998
+            }
+          },
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/case-06.json"
+        },
+        {
+          "task": "S01",
+          "trial": 7,
+          "seed": 9163945055274976004,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/initial-07.npz",
+          "sha256": "ed6e363b074396de2f3ed9f7d70624301a5a0a5c954a20ea1a015379d58e4a25",
+          "randomization": {
+            "layout_index": 9,
+            "seed": 9163945055274976004,
+            "reset_number": 8,
+            "reserved_body": "oden_meat_balls_11",
+            "well_id": "1-2",
+            "reserved_grip_world": [
+              0.7019755980353821,
+              0.29292988630395334,
+              1.109062381731145
+            ],
+            "grip_clearance_m": 0.06,
+            "exclusive_corner": {
+              "clear": true,
+              "intruders": [],
+              "minimum_horizontal_gap_m": 0.0177188186671888,
+              "nearest_skewer": "oden_surimi_balls_18",
+              "reserved_body": "oden_meat_balls_11",
+              "zone_world_x_max": 0.7649999999999999,
+              "zone_world_y_min": 0.19369999999999998
+            }
+          },
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/case-07.json"
+        },
+        {
+          "task": "S01",
+          "trial": 8,
+          "seed": 3795852920199582946,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/initial-08.npz",
+          "sha256": "8be7de389118e4b2b17d1524521e463bde6f939946fbd3dae8eb4d6d2bbf7f93",
+          "randomization": {
+            "layout_index": 1,
+            "seed": 3795852920199582946,
+            "reset_number": 9,
+            "reserved_body": "oden_meat_balls_11",
+            "well_id": "1-2",
+            "reserved_grip_world": [
+              0.7019755341749798,
+              0.29293011495891386,
+              1.1090622146204336
+            ],
+            "grip_clearance_m": 0.06,
+            "exclusive_corner": {
+              "clear": true,
+              "intruders": [],
+              "minimum_horizontal_gap_m": 0.017822487875497228,
+              "nearest_skewer": "oden_meat_balls_08",
+              "reserved_body": "oden_meat_balls_11",
+              "zone_world_x_max": 0.7649999999999999,
+              "zone_world_y_min": 0.19369999999999998
+            }
+          },
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/case-08.json"
+        },
+        {
+          "task": "S01",
+          "trial": 9,
+          "seed": 4038970490698056715,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/initial-09.npz",
+          "sha256": "8c8d0e494e6e18646879375fc0cda3af130093a2121220d53e1b1af0b8075b18",
+          "randomization": {
+            "layout_index": 11,
+            "seed": 4038970490698056715,
+            "reset_number": 10,
+            "reserved_body": "oden_meat_balls_11",
+            "well_id": "1-2",
+            "reserved_grip_world": [
+              0.7019755983743934,
+              0.2929300389610539,
+              1.1090622856257297
+            ],
+            "grip_clearance_m": 0.06,
+            "exclusive_corner": {
+              "clear": true,
+              "intruders": [],
+              "minimum_horizontal_gap_m": 0.01679268749865681,
+              "nearest_skewer": "oden_meat_balls_08",
+              "reserved_body": "oden_meat_balls_11",
+              "zone_world_x_max": 0.7649999999999999,
+              "zone_world_y_min": 0.19369999999999998
+            }
+          },
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/case-09.json"
+        },
+        {
+          "task": "S01",
+          "trial": 10,
+          "seed": 5537575924232534301,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/initial-10.npz",
+          "sha256": "5e749516f4ff219da862d80c6c512ac96aded31e023d433aac1b2a026641da4a",
+          "randomization": {
+            "layout_index": 3,
+            "seed": 5537575924232534301,
+            "reset_number": 11,
+            "reserved_body": "oden_meat_balls_11",
+            "well_id": "1-2",
+            "reserved_grip_world": [
+              0.7019754594902662,
+              0.292930089192715,
+              1.1090622265298868
+            ],
+            "grip_clearance_m": 0.06,
+            "exclusive_corner": {
+              "clear": true,
+              "intruders": [],
+              "minimum_horizontal_gap_m": 0.01625230668073696,
+              "nearest_skewer": "oden_meat_balls_08",
+              "reserved_body": "oden_meat_balls_11",
+              "zone_world_x_max": 0.7649999999999999,
+              "zone_world_y_min": 0.19369999999999998
+            }
+          },
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/case-10.json"
+        },
+        {
+          "task": "S01",
+          "trial": 11,
+          "seed": 4703195774880248227,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/initial-11.npz",
+          "sha256": "11b49b9f6f9cf72ab1e991766ea40e36a2e9c455def5a535f091186a8d1882b9",
+          "randomization": {
+            "layout_index": 7,
+            "seed": 4703195774880248227,
+            "reset_number": 12,
+            "reserved_body": "oden_meat_balls_11",
+            "well_id": "1-2",
+            "reserved_grip_world": [
+              0.7019754764435894,
+              0.2929301019155554,
+              1.1090622237509726
+            ],
+            "grip_clearance_m": 0.06,
+            "exclusive_corner": {
+              "clear": true,
+              "intruders": [],
+              "minimum_horizontal_gap_m": 0.01572957474628267,
+              "nearest_skewer": "oden_surimi_balls_18",
+              "reserved_body": "oden_meat_balls_11",
+              "zone_world_x_max": 0.7649999999999999,
+              "zone_world_y_min": 0.19369999999999998
+            }
+          },
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/case-11.json"
+        },
+        {
+          "task": "S01",
+          "trial": 12,
+          "seed": 5066067261380206612,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/initial-12.npz",
+          "sha256": "6887a8f15b8909a7bd646f25f81282e6338c0d25c4ca68143ab111a1efca486b",
+          "randomization": {
+            "layout_index": 6,
+            "seed": 5066067261380206612,
+            "reset_number": 13,
+            "reserved_body": "oden_meat_balls_11",
+            "well_id": "1-2",
+            "reserved_grip_world": [
+              0.7019757484892765,
+              0.2929294430543512,
+              1.1090626618566113
+            ],
+            "grip_clearance_m": 0.06,
+            "exclusive_corner": {
+              "clear": true,
+              "intruders": [],
+              "minimum_horizontal_gap_m": 0.016786247758850653,
+              "nearest_skewer": "oden_surimi_balls_18",
+              "reserved_body": "oden_meat_balls_11",
+              "zone_world_x_max": 0.7649999999999999,
+              "zone_world_y_min": 0.19369999999999998
+            }
+          },
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/case-12.json"
+        },
+        {
+          "task": "S01",
+          "trial": 13,
+          "seed": 3241855763622483397,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/initial-13.npz",
+          "sha256": "76b39bf9700d7db3a533ebc2dc5dedfa9d5229ea60725df63392b4113d07f329",
+          "randomization": {
+            "layout_index": 0,
+            "seed": 3241855763622483397,
+            "reset_number": 14,
+            "reserved_body": "oden_meat_balls_11",
+            "well_id": "1-2",
+            "reserved_grip_world": [
+              0.7019755010387265,
+              0.29293007999552945,
+              1.109062224117409
+            ],
+            "grip_clearance_m": 0.06,
+            "exclusive_corner": {
+              "clear": true,
+              "intruders": [],
+              "minimum_horizontal_gap_m": 0.01579975290359789,
+              "nearest_skewer": "oden_surimi_balls_18",
+              "reserved_body": "oden_meat_balls_11",
+              "zone_world_x_max": 0.7649999999999999,
+              "zone_world_y_min": 0.19369999999999998
+            }
+          },
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/case-13.json"
+        },
+        {
+          "task": "S01",
+          "trial": 14,
+          "seed": 3874206915439064284,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/initial-14.npz",
+          "sha256": "c682c644f9252ef8c9e68f82ae7902b66585d281f63b6641e3f700f078e08ce3",
+          "randomization": {
+            "layout_index": 15,
+            "seed": 3874206915439064284,
+            "reset_number": 15,
+            "reserved_body": "oden_meat_balls_11",
+            "well_id": "1-2",
+            "reserved_grip_world": [
+              0.7019754605504823,
+              0.29293008908143303,
+              1.1090622266361834
+            ],
+            "grip_clearance_m": 0.06,
+            "exclusive_corner": {
+              "clear": true,
+              "intruders": [],
+              "minimum_horizontal_gap_m": 0.017377282931364868,
+              "nearest_skewer": "oden_meat_balls_08",
+              "reserved_body": "oden_meat_balls_11",
+              "zone_world_x_max": 0.7649999999999999,
+              "zone_world_y_min": 0.19369999999999998
+            }
+          },
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/case-14.json"
+        },
+        {
+          "task": "S01",
+          "trial": 15,
+          "seed": 6254682825241160703,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/initial-15.npz",
+          "sha256": "07b8580950a3c97c35457f1f362ee2f4dd9b2e111d60935c2768b301c281c949",
+          "randomization": {
+            "layout_index": 4,
+            "seed": 6254682825241160703,
+            "reset_number": 16,
+            "reserved_body": "oden_meat_balls_11",
+            "well_id": "1-2",
+            "reserved_grip_world": [
+              0.7019755077696153,
+              0.29293012502829985,
+              1.109062219068982
+            ],
+            "grip_clearance_m": 0.06,
+            "exclusive_corner": {
+              "clear": true,
+              "intruders": [],
+              "minimum_horizontal_gap_m": 0.018444880563742355,
+              "nearest_skewer": "oden_surimi_balls_18",
+              "reserved_body": "oden_meat_balls_11",
+              "zone_world_x_max": 0.7649999999999999,
+              "zone_world_y_min": 0.19369999999999998
+            }
+          },
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/case-15.json"
+        },
+        {
+          "task": "S01",
+          "trial": 16,
+          "seed": 8557629447298174834,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/initial-16.npz",
+          "sha256": "76b39bf9700d7db3a533ebc2dc5dedfa9d5229ea60725df63392b4113d07f329",
+          "randomization": {
+            "layout_index": 0,
+            "seed": 8557629447298174834,
+            "reset_number": 17,
+            "reserved_body": "oden_meat_balls_11",
+            "well_id": "1-2",
+            "reserved_grip_world": [
+              0.7019755010387265,
+              0.29293007999552945,
+              1.109062224117409
+            ],
+            "grip_clearance_m": 0.06,
+            "exclusive_corner": {
+              "clear": true,
+              "intruders": [],
+              "minimum_horizontal_gap_m": 0.01579975290359789,
+              "nearest_skewer": "oden_surimi_balls_18",
+              "reserved_body": "oden_meat_balls_11",
+              "zone_world_x_max": 0.7649999999999999,
+              "zone_world_y_min": 0.19369999999999998
+            }
+          },
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/case-16.json"
+        },
+        {
+          "task": "S01",
+          "trial": 17,
+          "seed": 3480674160630402676,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/initial-17.npz",
+          "sha256": "c682c644f9252ef8c9e68f82ae7902b66585d281f63b6641e3f700f078e08ce3",
+          "randomization": {
+            "layout_index": 15,
+            "seed": 3480674160630402676,
+            "reset_number": 18,
+            "reserved_body": "oden_meat_balls_11",
+            "well_id": "1-2",
+            "reserved_grip_world": [
+              0.7019754605504823,
+              0.29293008908143303,
+              1.1090622266361834
+            ],
+            "grip_clearance_m": 0.06,
+            "exclusive_corner": {
+              "clear": true,
+              "intruders": [],
+              "minimum_horizontal_gap_m": 0.017377282931364868,
+              "nearest_skewer": "oden_meat_balls_08",
+              "reserved_body": "oden_meat_balls_11",
+              "zone_world_x_max": 0.7649999999999999,
+              "zone_world_y_min": 0.19369999999999998
+            }
+          },
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/case-17.json"
+        },
+        {
+          "task": "S01",
+          "trial": 18,
+          "seed": 2124593744255459580,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/initial-18.npz",
+          "sha256": "07b8580950a3c97c35457f1f362ee2f4dd9b2e111d60935c2768b301c281c949",
+          "randomization": {
+            "layout_index": 4,
+            "seed": 2124593744255459580,
+            "reset_number": 19,
+            "reserved_body": "oden_meat_balls_11",
+            "well_id": "1-2",
+            "reserved_grip_world": [
+              0.7019755077696153,
+              0.29293012502829985,
+              1.109062219068982
+            ],
+            "grip_clearance_m": 0.06,
+            "exclusive_corner": {
+              "clear": true,
+              "intruders": [],
+              "minimum_horizontal_gap_m": 0.018444880563742355,
+              "nearest_skewer": "oden_surimi_balls_18",
+              "reserved_body": "oden_meat_balls_11",
+              "zone_world_x_max": 0.7649999999999999,
+              "zone_world_y_min": 0.19369999999999998
+            }
+          },
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/case-18.json"
+        },
+        {
+          "task": "S01",
+          "trial": 19,
+          "seed": 1708270998405250286,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/initial-19.npz",
+          "sha256": "aab1ed59d9998684526ee032157f5fde6371dfad0e852a4d4db506aa2b74793e",
+          "randomization": {
+            "layout_index": 12,
+            "seed": 1708270998405250286,
+            "reset_number": 20,
+            "reserved_body": "oden_meat_balls_11",
+            "well_id": "1-2",
+            "reserved_grip_world": [
+              0.7019757668705937,
+              0.2929298101440088,
+              1.1090624828344395
+            ],
+            "grip_clearance_m": 0.06,
+            "exclusive_corner": {
+              "clear": true,
+              "intruders": [],
+              "minimum_horizontal_gap_m": 0.015530173294210914,
+              "nearest_skewer": "oden_meat_balls_08",
+              "reserved_body": "oden_meat_balls_11",
+              "zone_world_x_max": 0.7649999999999999,
+              "zone_world_y_min": 0.19369999999999998
+            }
+          },
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S01/case-19.json"
+        }
+      ],
+      "physics_dt": 0.001,
+      "body_joint_names": [
+        "left_hip_pitch_joint",
+        "left_hip_roll_joint",
+        "left_hip_yaw_joint",
+        "left_knee_joint",
+        "left_ankle_pitch_joint",
+        "left_ankle_roll_joint",
+        "right_hip_pitch_joint",
+        "right_hip_roll_joint",
+        "right_hip_yaw_joint",
+        "right_knee_joint",
+        "right_ankle_pitch_joint",
+        "right_ankle_roll_joint",
+        "waist_yaw_joint",
+        "waist_roll_joint",
+        "waist_pitch_joint",
+        "left_shoulder_pitch_joint",
+        "left_shoulder_roll_joint",
+        "left_shoulder_yaw_joint",
+        "left_elbow_joint",
+        "left_wrist_roll_joint",
+        "left_wrist_pitch_joint",
+        "left_wrist_yaw_joint",
+        "right_shoulder_pitch_joint",
+        "right_shoulder_roll_joint",
+        "right_shoulder_yaw_joint",
+        "right_elbow_joint",
+        "right_wrist_roll_joint",
+        "right_wrist_pitch_joint",
+        "right_wrist_yaw_joint"
+      ],
+      "hand_joint_names": [
+        "left_finger1_joint1",
+        "left_finger1_joint2",
+        "left_finger1_joint3",
+        "left_finger1_joint4",
+        "left_finger2_joint1",
+        "left_finger2_joint2",
+        "left_finger2_joint3",
+        "left_finger2_joint4",
+        "left_finger3_joint1",
+        "left_finger3_joint2",
+        "left_finger3_joint3",
+        "left_finger3_joint4",
+        "left_finger4_joint1",
+        "left_finger4_joint2",
+        "left_finger4_joint3",
+        "left_finger4_joint4",
+        "left_finger5_joint1",
+        "left_finger5_joint2",
+        "left_finger5_joint3",
+        "left_finger5_joint4",
+        "right_finger1_joint1",
+        "right_finger1_joint2",
+        "right_finger1_joint3",
+        "right_finger1_joint4",
+        "right_finger2_joint1",
+        "right_finger2_joint2",
+        "right_finger2_joint3",
+        "right_finger2_joint4",
+        "right_finger3_joint1",
+        "right_finger3_joint2",
+        "right_finger3_joint3",
+        "right_finger3_joint4",
+        "right_finger4_joint1",
+        "right_finger4_joint2",
+        "right_finger4_joint3",
+        "right_finger4_joint4",
+        "right_finger5_joint1",
+        "right_finger5_joint2",
+        "right_finger5_joint3",
+        "right_finger5_joint4"
+      ],
+      "training_source": "/gaozt-test1/guoerxin/guobench/Dataset.v3/dex/five-finger",
+      "training_collection_info": {
+        "task": "S01",
+        "tactile_schema": "wuji_margin_aware_contact_depth_v1",
+        "tactile_algorithm": "max(0,contact.includemargin-contact.dist) with native layout depth mapping",
+        "source_selection": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/ODEN_new_keep50_isaac30_no_wrist_20261203/selection.json",
+        "source_dataset": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/ODEN_new_keep50_isaac30_no_wrist_20261203",
+        "visual_policy": {
+          "policy": "ego_only_no_hand_camera_geometry_v1",
+          "hidden_hand_camera_geoms": 24,
+          "hand_camera_render_products": 0,
+          "ego_resolution": [
+            640,
+            480
+          ],
+          "renderer_sha256": "e1fa968f927ba6258998e136aa84eed1654fdb73949a611ba8dae66cef08209d",
+          "render_plan_sha256": "a666a9114706a996740a8f0acb3a71feb6132c04c32368a3b1cbaf62ea9043c6",
+          "physics_modified": false,
+          "tacmap_modified": false
+        },
+        "source_batch": "ODEN_new_keep50_20261203",
+        "state_action_sampling": "Original recorded rows selected by RGB source_row_index; no interpolation"
+      }
+    },
+    "S02": {
+      "id": "S02",
+      "native_id": "S02",
+      "scene": "D",
+      "prompt": "Walk forward to the grill and turn left. Grasp the bamboo stick of the rightmost sausage skewer. Lift the skewer off the sausage grill and place it in the tray on the right.",
+      "model": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/model.mjb",
+      "model_sha256": "7dda73c4fafe5e7731daa1f4cad4b088b811e47e5872dc22aa957df83bf86575",
+      "cases": [
+        {
+          "task": "S02",
+          "trial": 0,
+          "seed": 8817964452668348959,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/initial-00.npz",
+          "sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/case-00.json"
+        },
+        {
+          "task": "S02",
+          "trial": 1,
+          "seed": 2657049385744504881,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/initial-01.npz",
+          "sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/case-01.json"
+        },
+        {
+          "task": "S02",
+          "trial": 2,
+          "seed": 1600517813815335827,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/initial-02.npz",
+          "sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/case-02.json"
+        },
+        {
+          "task": "S02",
+          "trial": 3,
+          "seed": 8020282288849291684,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/initial-03.npz",
+          "sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/case-03.json"
+        },
+        {
+          "task": "S02",
+          "trial": 4,
+          "seed": 4224613048804899040,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/initial-04.npz",
+          "sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/case-04.json"
+        },
+        {
+          "task": "S02",
+          "trial": 5,
+          "seed": 8673632498195428083,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/initial-05.npz",
+          "sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/case-05.json"
+        },
+        {
+          "task": "S02",
+          "trial": 6,
+          "seed": 2448456627205539350,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/initial-06.npz",
+          "sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/case-06.json"
+        },
+        {
+          "task": "S02",
+          "trial": 7,
+          "seed": 1742822200037396196,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/initial-07.npz",
+          "sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/case-07.json"
+        },
+        {
+          "task": "S02",
+          "trial": 8,
+          "seed": 9146819902923872708,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/initial-08.npz",
+          "sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/case-08.json"
+        },
+        {
+          "task": "S02",
+          "trial": 9,
+          "seed": 3334727885436357450,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/initial-09.npz",
+          "sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/case-09.json"
+        },
+        {
+          "task": "S02",
+          "trial": 10,
+          "seed": 8793830731591513579,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/initial-10.npz",
+          "sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/case-10.json"
+        },
+        {
+          "task": "S02",
+          "trial": 11,
+          "seed": 7627259200353349569,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/initial-11.npz",
+          "sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/case-11.json"
+        },
+        {
+          "task": "S02",
+          "trial": 12,
+          "seed": 2889732346882948676,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/initial-12.npz",
+          "sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/case-12.json"
+        },
+        {
+          "task": "S02",
+          "trial": 13,
+          "seed": 8349890478434556471,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/initial-13.npz",
+          "sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/case-13.json"
+        },
+        {
+          "task": "S02",
+          "trial": 14,
+          "seed": 5221396176430169698,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/initial-14.npz",
+          "sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/case-14.json"
+        },
+        {
+          "task": "S02",
+          "trial": 15,
+          "seed": 4429180341430888862,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/initial-15.npz",
+          "sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/case-15.json"
+        },
+        {
+          "task": "S02",
+          "trial": 16,
+          "seed": 6520320131029068824,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/initial-16.npz",
+          "sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/case-16.json"
+        },
+        {
+          "task": "S02",
+          "trial": 17,
+          "seed": 7076289018208509988,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/initial-17.npz",
+          "sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/case-17.json"
+        },
+        {
+          "task": "S02",
+          "trial": 18,
+          "seed": 7300941736383633462,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/initial-18.npz",
+          "sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/case-18.json"
+        },
+        {
+          "task": "S02",
+          "trial": 19,
+          "seed": 3417606563328236605,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/initial-19.npz",
+          "sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S02/case-19.json"
+        }
+      ],
+      "physics_dt": 0.001,
+      "body_joint_names": [
+        "left_hip_pitch_joint",
+        "left_hip_roll_joint",
+        "left_hip_yaw_joint",
+        "left_knee_joint",
+        "left_ankle_pitch_joint",
+        "left_ankle_roll_joint",
+        "right_hip_pitch_joint",
+        "right_hip_roll_joint",
+        "right_hip_yaw_joint",
+        "right_knee_joint",
+        "right_ankle_pitch_joint",
+        "right_ankle_roll_joint",
+        "waist_yaw_joint",
+        "waist_roll_joint",
+        "waist_pitch_joint",
+        "left_shoulder_pitch_joint",
+        "left_shoulder_roll_joint",
+        "left_shoulder_yaw_joint",
+        "left_elbow_joint",
+        "left_wrist_roll_joint",
+        "left_wrist_pitch_joint",
+        "left_wrist_yaw_joint",
+        "right_shoulder_pitch_joint",
+        "right_shoulder_roll_joint",
+        "right_shoulder_yaw_joint",
+        "right_elbow_joint",
+        "right_wrist_roll_joint",
+        "right_wrist_pitch_joint",
+        "right_wrist_yaw_joint"
+      ],
+      "hand_joint_names": [
+        "left_finger1_joint1",
+        "left_finger1_joint2",
+        "left_finger1_joint3",
+        "left_finger1_joint4",
+        "left_finger2_joint1",
+        "left_finger2_joint2",
+        "left_finger2_joint3",
+        "left_finger2_joint4",
+        "left_finger3_joint1",
+        "left_finger3_joint2",
+        "left_finger3_joint3",
+        "left_finger3_joint4",
+        "left_finger4_joint1",
+        "left_finger4_joint2",
+        "left_finger4_joint3",
+        "left_finger4_joint4",
+        "left_finger5_joint1",
+        "left_finger5_joint2",
+        "left_finger5_joint3",
+        "left_finger5_joint4",
+        "right_finger1_joint1",
+        "right_finger1_joint2",
+        "right_finger1_joint3",
+        "right_finger1_joint4",
+        "right_finger2_joint1",
+        "right_finger2_joint2",
+        "right_finger2_joint3",
+        "right_finger2_joint4",
+        "right_finger3_joint1",
+        "right_finger3_joint2",
+        "right_finger3_joint3",
+        "right_finger3_joint4",
+        "right_finger4_joint1",
+        "right_finger4_joint2",
+        "right_finger4_joint3",
+        "right_finger4_joint4",
+        "right_finger5_joint1",
+        "right_finger5_joint2",
+        "right_finger5_joint3",
+        "right_finger5_joint4"
+      ],
+      "training_source": "/gaozt-test1/guoerxin/guobench/Dataset.v3/dex/five-finger",
+      "training_collection_info": {
+        "task": "S02",
+        "tactile_schema": "wuji_margin_aware_contact_depth_v1",
+        "tactile_algorithm": "max(0,contact.includemargin-contact.dist) with native layout depth mapping",
+        "source_selection": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/four_tasks_dexhuman_tactile_20261201/.work/selection.json",
+        "source_dataset": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/four_tasks_dexhuman_tactile_20261201/S02/30hz",
+        "visual_policy": {
+          "policy": "ego_only_no_hand_camera_geometry_v1",
+          "hidden_hand_camera_geoms": 24,
+          "hand_camera_render_products": 0,
+          "ego_resolution": [
+            640,
+            480
+          ],
+          "renderer_sha256": "723e381bce72c6cdf30d571578df1d76ebf439919def98864a66d2fbbd255d4b",
+          "render_plan_sha256": "4ebc7a78e4be2f3ceefc9d2e70a4f1b0a8ea9f24bfb5edc2c5b961a8fd315bdb",
+          "physics_modified": false,
+          "tacmap_modified": false
+        }
+      }
+    },
+    "S03": {
+      "id": "S03",
+      "native_id": "S03",
+      "scene": "D",
+      "prompt": "Start in front of the short side of the counter. Pick up the dustpan with your left hand and the broom with your right hand. Turn around to your right and walk to the white table to the right of your initial facing direction. Sweep the white paper ball into the dustpan.",
+      "model": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/model.mjb",
+      "model_sha256": "df473f2cb6eba5cd47c9ebbb5f3cb0bf119c094fb2157b11e3f4714ba77d8e81",
+      "cases": [
+        {
+          "task": "S03",
+          "trial": 0,
+          "seed": 114672298752377539,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/initial-00.npz",
+          "sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/case-00.json"
+        },
+        {
+          "task": "S03",
+          "trial": 1,
+          "seed": 1424810677997597740,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/initial-01.npz",
+          "sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/case-01.json"
+        },
+        {
+          "task": "S03",
+          "trial": 2,
+          "seed": 2695452498750074298,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/initial-02.npz",
+          "sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/case-02.json"
+        },
+        {
+          "task": "S03",
+          "trial": 3,
+          "seed": 1601558606795783316,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/initial-03.npz",
+          "sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/case-03.json"
+        },
+        {
+          "task": "S03",
+          "trial": 4,
+          "seed": 1382416016884900760,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/initial-04.npz",
+          "sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/case-04.json"
+        },
+        {
+          "task": "S03",
+          "trial": 5,
+          "seed": 3529025295555291536,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/initial-05.npz",
+          "sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/case-05.json"
+        },
+        {
+          "task": "S03",
+          "trial": 6,
+          "seed": 8012357144880032086,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/initial-06.npz",
+          "sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/case-06.json"
+        },
+        {
+          "task": "S03",
+          "trial": 7,
+          "seed": 1483601252912111433,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/initial-07.npz",
+          "sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/case-07.json"
+        },
+        {
+          "task": "S03",
+          "trial": 8,
+          "seed": 4955797841411532709,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/initial-08.npz",
+          "sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/case-08.json"
+        },
+        {
+          "task": "S03",
+          "trial": 9,
+          "seed": 4983322299312866245,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/initial-09.npz",
+          "sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/case-09.json"
+        },
+        {
+          "task": "S03",
+          "trial": 10,
+          "seed": 1744788659868634856,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/initial-10.npz",
+          "sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/case-10.json"
+        },
+        {
+          "task": "S03",
+          "trial": 11,
+          "seed": 4448362415194896045,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/initial-11.npz",
+          "sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/case-11.json"
+        },
+        {
+          "task": "S03",
+          "trial": 12,
+          "seed": 3670286613197145544,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/initial-12.npz",
+          "sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/case-12.json"
+        },
+        {
+          "task": "S03",
+          "trial": 13,
+          "seed": 4735999034231976310,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/initial-13.npz",
+          "sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/case-13.json"
+        },
+        {
+          "task": "S03",
+          "trial": 14,
+          "seed": 2402365863701041809,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/initial-14.npz",
+          "sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/case-14.json"
+        },
+        {
+          "task": "S03",
+          "trial": 15,
+          "seed": 7239937984726108455,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/initial-15.npz",
+          "sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/case-15.json"
+        },
+        {
+          "task": "S03",
+          "trial": 16,
+          "seed": 2507352106538948360,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/initial-16.npz",
+          "sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/case-16.json"
+        },
+        {
+          "task": "S03",
+          "trial": 17,
+          "seed": 1465566590685453282,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/initial-17.npz",
+          "sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/case-17.json"
+        },
+        {
+          "task": "S03",
+          "trial": 18,
+          "seed": 555702120768851535,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/initial-18.npz",
+          "sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/case-18.json"
+        },
+        {
+          "task": "S03",
+          "trial": 19,
+          "seed": 1162812609949159262,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/initial-19.npz",
+          "sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S03/case-19.json"
+        }
+      ],
+      "physics_dt": 0.001,
+      "body_joint_names": [
+        "left_hip_pitch_joint",
+        "left_hip_roll_joint",
+        "left_hip_yaw_joint",
+        "left_knee_joint",
+        "left_ankle_pitch_joint",
+        "left_ankle_roll_joint",
+        "right_hip_pitch_joint",
+        "right_hip_roll_joint",
+        "right_hip_yaw_joint",
+        "right_knee_joint",
+        "right_ankle_pitch_joint",
+        "right_ankle_roll_joint",
+        "waist_yaw_joint",
+        "waist_roll_joint",
+        "waist_pitch_joint",
+        "left_shoulder_pitch_joint",
+        "left_shoulder_roll_joint",
+        "left_shoulder_yaw_joint",
+        "left_elbow_joint",
+        "left_wrist_roll_joint",
+        "left_wrist_pitch_joint",
+        "left_wrist_yaw_joint",
+        "right_shoulder_pitch_joint",
+        "right_shoulder_roll_joint",
+        "right_shoulder_yaw_joint",
+        "right_elbow_joint",
+        "right_wrist_roll_joint",
+        "right_wrist_pitch_joint",
+        "right_wrist_yaw_joint"
+      ],
+      "hand_joint_names": [
+        "left_finger1_joint1",
+        "left_finger1_joint2",
+        "left_finger1_joint3",
+        "left_finger1_joint4",
+        "left_finger2_joint1",
+        "left_finger2_joint2",
+        "left_finger2_joint3",
+        "left_finger2_joint4",
+        "left_finger3_joint1",
+        "left_finger3_joint2",
+        "left_finger3_joint3",
+        "left_finger3_joint4",
+        "left_finger4_joint1",
+        "left_finger4_joint2",
+        "left_finger4_joint3",
+        "left_finger4_joint4",
+        "left_finger5_joint1",
+        "left_finger5_joint2",
+        "left_finger5_joint3",
+        "left_finger5_joint4",
+        "right_finger1_joint1",
+        "right_finger1_joint2",
+        "right_finger1_joint3",
+        "right_finger1_joint4",
+        "right_finger2_joint1",
+        "right_finger2_joint2",
+        "right_finger2_joint3",
+        "right_finger2_joint4",
+        "right_finger3_joint1",
+        "right_finger3_joint2",
+        "right_finger3_joint3",
+        "right_finger3_joint4",
+        "right_finger4_joint1",
+        "right_finger4_joint2",
+        "right_finger4_joint3",
+        "right_finger4_joint4",
+        "right_finger5_joint1",
+        "right_finger5_joint2",
+        "right_finger5_joint3",
+        "right_finger5_joint4"
+      ],
+      "training_source": "/gaozt-test1/guoerxin/guobench/Dataset.v3/dex/five-finger",
+      "training_collection_info": {
+        "task": "S03",
+        "tactile_schema": "wuji_margin_aware_contact_depth_v1",
+        "tactile_algorithm": "max(0,contact.includemargin-contact.dist) with native layout depth mapping",
+        "source_selection": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/four_tasks_dexhuman_tactile_20261201/.work/selection.json",
+        "source_dataset": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/four_tasks_dexhuman_tactile_20261201/S03/30hz",
+        "visual_policy": {
+          "policy": "ego_only_no_hand_camera_geometry_v1",
+          "hidden_hand_camera_geoms": 24,
+          "hand_camera_render_products": 0,
+          "ego_resolution": [
+            640,
+            480
+          ],
+          "renderer_sha256": "723e381bce72c6cdf30d571578df1d76ebf439919def98864a66d2fbbd255d4b",
+          "render_plan_sha256": "5cfb19d5c790df8f0458aae1d5a1ce1ab8db967c1b415ceb89de6eee797dff33",
+          "physics_modified": false,
+          "tacmap_modified": false
+        }
+      }
+    },
+    "S04": {
+      "id": "S04",
+      "native_id": "COFFEE",
+      "scene": "D",
+      "prompt": "Walk forward to the coffee machine and turn left. Pinch a sugar cube from the bowl with your thumb and index finger, place it into the cup containing coffee, and release it.",
+      "model": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/model.mjb",
+      "model_sha256": "85893f252078e2c774591bb71ca97b787d11476d152b26a58b21fd747b5cdd6d",
+      "cases": [
+        {
+          "task": "S04",
+          "trial": 0,
+          "seed": 4667903950017028520,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/initial-00.npz",
+          "sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/case-00.json",
+          "pose_override": {
+            "source_document": "S04_initial_pose_randomization_migration.md",
+            "xy_m": [
+              -1.16,
+              0.85
+            ],
+            "yaw_rad": 0.8208443036561631,
+            "foot_clearance_m": 0.003,
+            "randomization": "unchanged; no additional pose sampling",
+            "original_initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67"
+          }
+        },
+        {
+          "task": "S04",
+          "trial": 1,
+          "seed": 8939764826565820510,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/initial-01.npz",
+          "sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/case-01.json",
+          "pose_override": {
+            "source_document": "S04_initial_pose_randomization_migration.md",
+            "xy_m": [
+              -1.16,
+              0.85
+            ],
+            "yaw_rad": 0.8208443036561631,
+            "foot_clearance_m": 0.003,
+            "randomization": "unchanged; no additional pose sampling",
+            "original_initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67"
+          }
+        },
+        {
+          "task": "S04",
+          "trial": 2,
+          "seed": 7988582012646025807,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/initial-02.npz",
+          "sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/case-02.json",
+          "pose_override": {
+            "source_document": "S04_initial_pose_randomization_migration.md",
+            "xy_m": [
+              -1.16,
+              0.85
+            ],
+            "yaw_rad": 0.8208443036561631,
+            "foot_clearance_m": 0.003,
+            "randomization": "unchanged; no additional pose sampling",
+            "original_initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67"
+          }
+        },
+        {
+          "task": "S04",
+          "trial": 3,
+          "seed": 1769452152873944788,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/initial-03.npz",
+          "sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/case-03.json",
+          "pose_override": {
+            "source_document": "S04_initial_pose_randomization_migration.md",
+            "xy_m": [
+              -1.16,
+              0.85
+            ],
+            "yaw_rad": 0.8208443036561631,
+            "foot_clearance_m": 0.003,
+            "randomization": "unchanged; no additional pose sampling",
+            "original_initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67"
+          }
+        },
+        {
+          "task": "S04",
+          "trial": 4,
+          "seed": 7258613087587420062,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/initial-04.npz",
+          "sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/case-04.json",
+          "pose_override": {
+            "source_document": "S04_initial_pose_randomization_migration.md",
+            "xy_m": [
+              -1.16,
+              0.85
+            ],
+            "yaw_rad": 0.8208443036561631,
+            "foot_clearance_m": 0.003,
+            "randomization": "unchanged; no additional pose sampling",
+            "original_initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67"
+          }
+        },
+        {
+          "task": "S04",
+          "trial": 5,
+          "seed": 126265787523076377,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/initial-05.npz",
+          "sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/case-05.json",
+          "pose_override": {
+            "source_document": "S04_initial_pose_randomization_migration.md",
+            "xy_m": [
+              -1.16,
+              0.85
+            ],
+            "yaw_rad": 0.8208443036561631,
+            "foot_clearance_m": 0.003,
+            "randomization": "unchanged; no additional pose sampling",
+            "original_initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67"
+          }
+        },
+        {
+          "task": "S04",
+          "trial": 6,
+          "seed": 3643946555887855090,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/initial-06.npz",
+          "sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/case-06.json",
+          "pose_override": {
+            "source_document": "S04_initial_pose_randomization_migration.md",
+            "xy_m": [
+              -1.16,
+              0.85
+            ],
+            "yaw_rad": 0.8208443036561631,
+            "foot_clearance_m": 0.003,
+            "randomization": "unchanged; no additional pose sampling",
+            "original_initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67"
+          }
+        },
+        {
+          "task": "S04",
+          "trial": 7,
+          "seed": 309169246208716311,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/initial-07.npz",
+          "sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/case-07.json",
+          "pose_override": {
+            "source_document": "S04_initial_pose_randomization_migration.md",
+            "xy_m": [
+              -1.16,
+              0.85
+            ],
+            "yaw_rad": 0.8208443036561631,
+            "foot_clearance_m": 0.003,
+            "randomization": "unchanged; no additional pose sampling",
+            "original_initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67"
+          }
+        },
+        {
+          "task": "S04",
+          "trial": 8,
+          "seed": 6663415192778966523,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/initial-08.npz",
+          "sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/case-08.json",
+          "pose_override": {
+            "source_document": "S04_initial_pose_randomization_migration.md",
+            "xy_m": [
+              -1.16,
+              0.85
+            ],
+            "yaw_rad": 0.8208443036561631,
+            "foot_clearance_m": 0.003,
+            "randomization": "unchanged; no additional pose sampling",
+            "original_initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67"
+          }
+        },
+        {
+          "task": "S04",
+          "trial": 9,
+          "seed": 7474069929233556667,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/initial-09.npz",
+          "sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/case-09.json",
+          "pose_override": {
+            "source_document": "S04_initial_pose_randomization_migration.md",
+            "xy_m": [
+              -1.16,
+              0.85
+            ],
+            "yaw_rad": 0.8208443036561631,
+            "foot_clearance_m": 0.003,
+            "randomization": "unchanged; no additional pose sampling",
+            "original_initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67"
+          }
+        },
+        {
+          "task": "S04",
+          "trial": 10,
+          "seed": 1029238607796600787,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/initial-10.npz",
+          "sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/case-10.json",
+          "pose_override": {
+            "source_document": "S04_initial_pose_randomization_migration.md",
+            "xy_m": [
+              -1.16,
+              0.85
+            ],
+            "yaw_rad": 0.8208443036561631,
+            "foot_clearance_m": 0.003,
+            "randomization": "unchanged; no additional pose sampling",
+            "original_initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67"
+          }
+        },
+        {
+          "task": "S04",
+          "trial": 11,
+          "seed": 3378722808457484167,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/initial-11.npz",
+          "sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/case-11.json",
+          "pose_override": {
+            "source_document": "S04_initial_pose_randomization_migration.md",
+            "xy_m": [
+              -1.16,
+              0.85
+            ],
+            "yaw_rad": 0.8208443036561631,
+            "foot_clearance_m": 0.003,
+            "randomization": "unchanged; no additional pose sampling",
+            "original_initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67"
+          }
+        },
+        {
+          "task": "S04",
+          "trial": 12,
+          "seed": 7157093205309002433,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/initial-12.npz",
+          "sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/case-12.json",
+          "pose_override": {
+            "source_document": "S04_initial_pose_randomization_migration.md",
+            "xy_m": [
+              -1.16,
+              0.85
+            ],
+            "yaw_rad": 0.8208443036561631,
+            "foot_clearance_m": 0.003,
+            "randomization": "unchanged; no additional pose sampling",
+            "original_initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67"
+          }
+        },
+        {
+          "task": "S04",
+          "trial": 13,
+          "seed": 7266400412238858782,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/initial-13.npz",
+          "sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/case-13.json",
+          "pose_override": {
+            "source_document": "S04_initial_pose_randomization_migration.md",
+            "xy_m": [
+              -1.16,
+              0.85
+            ],
+            "yaw_rad": 0.8208443036561631,
+            "foot_clearance_m": 0.003,
+            "randomization": "unchanged; no additional pose sampling",
+            "original_initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67"
+          }
+        },
+        {
+          "task": "S04",
+          "trial": 14,
+          "seed": 5243902537861046669,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/initial-14.npz",
+          "sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/case-14.json",
+          "pose_override": {
+            "source_document": "S04_initial_pose_randomization_migration.md",
+            "xy_m": [
+              -1.16,
+              0.85
+            ],
+            "yaw_rad": 0.8208443036561631,
+            "foot_clearance_m": 0.003,
+            "randomization": "unchanged; no additional pose sampling",
+            "original_initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67"
+          }
+        },
+        {
+          "task": "S04",
+          "trial": 15,
+          "seed": 3418579074359802214,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/initial-15.npz",
+          "sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/case-15.json",
+          "pose_override": {
+            "source_document": "S04_initial_pose_randomization_migration.md",
+            "xy_m": [
+              -1.16,
+              0.85
+            ],
+            "yaw_rad": 0.8208443036561631,
+            "foot_clearance_m": 0.003,
+            "randomization": "unchanged; no additional pose sampling",
+            "original_initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67"
+          }
+        },
+        {
+          "task": "S04",
+          "trial": 16,
+          "seed": 3153797169694094738,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/initial-16.npz",
+          "sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/case-16.json",
+          "pose_override": {
+            "source_document": "S04_initial_pose_randomization_migration.md",
+            "xy_m": [
+              -1.16,
+              0.85
+            ],
+            "yaw_rad": 0.8208443036561631,
+            "foot_clearance_m": 0.003,
+            "randomization": "unchanged; no additional pose sampling",
+            "original_initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67"
+          }
+        },
+        {
+          "task": "S04",
+          "trial": 17,
+          "seed": 8923647952784078626,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/initial-17.npz",
+          "sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/case-17.json",
+          "pose_override": {
+            "source_document": "S04_initial_pose_randomization_migration.md",
+            "xy_m": [
+              -1.16,
+              0.85
+            ],
+            "yaw_rad": 0.8208443036561631,
+            "foot_clearance_m": 0.003,
+            "randomization": "unchanged; no additional pose sampling",
+            "original_initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67"
+          }
+        },
+        {
+          "task": "S04",
+          "trial": 18,
+          "seed": 9139810849115311956,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/initial-18.npz",
+          "sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/case-18.json",
+          "pose_override": {
+            "source_document": "S04_initial_pose_randomization_migration.md",
+            "xy_m": [
+              -1.16,
+              0.85
+            ],
+            "yaw_rad": 0.8208443036561631,
+            "foot_clearance_m": 0.003,
+            "randomization": "unchanged; no additional pose sampling",
+            "original_initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67"
+          }
+        },
+        {
+          "task": "S04",
+          "trial": 19,
+          "seed": 6865115677520896576,
+          "initial": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/initial-19.npz",
+          "sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
+          "randomization": {},
+          "manifest": "<LOCAL_WORKSPACE>/runtime/v11-local/fivefinger-cpu/bundle/scenes/S04/case-19.json",
+          "pose_override": {
+            "source_document": "S04_initial_pose_randomization_migration.md",
+            "xy_m": [
+              -1.16,
+              0.85
+            ],
+            "yaw_rad": 0.8208443036561631,
+            "foot_clearance_m": 0.003,
+            "randomization": "unchanged; no additional pose sampling",
+            "original_initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67"
+          }
+        }
+      ],
+      "physics_dt": 0.001,
+      "body_joint_names": [
+        "left_hip_pitch_joint",
+        "left_hip_roll_joint",
+        "left_hip_yaw_joint",
+        "left_knee_joint",
+        "left_ankle_pitch_joint",
+        "left_ankle_roll_joint",
+        "right_hip_pitch_joint",
+        "right_hip_roll_joint",
+        "right_hip_yaw_joint",
+        "right_knee_joint",
+        "right_ankle_pitch_joint",
+        "right_ankle_roll_joint",
+        "waist_yaw_joint",
+        "waist_roll_joint",
+        "waist_pitch_joint",
+        "left_shoulder_pitch_joint",
+        "left_shoulder_roll_joint",
+        "left_shoulder_yaw_joint",
+        "left_elbow_joint",
+        "left_wrist_roll_joint",
+        "left_wrist_pitch_joint",
+        "left_wrist_yaw_joint",
+        "right_shoulder_pitch_joint",
+        "right_shoulder_roll_joint",
+        "right_shoulder_yaw_joint",
+        "right_elbow_joint",
+        "right_wrist_roll_joint",
+        "right_wrist_pitch_joint",
+        "right_wrist_yaw_joint"
+      ],
+      "hand_joint_names": [
+        "left_finger1_joint1",
+        "left_finger1_joint2",
+        "left_finger1_joint3",
+        "left_finger1_joint4",
+        "left_finger2_joint1",
+        "left_finger2_joint2",
+        "left_finger2_joint3",
+        "left_finger2_joint4",
+        "left_finger3_joint1",
+        "left_finger3_joint2",
+        "left_finger3_joint3",
+        "left_finger3_joint4",
+        "left_finger4_joint1",
+        "left_finger4_joint2",
+        "left_finger4_joint3",
+        "left_finger4_joint4",
+        "left_finger5_joint1",
+        "left_finger5_joint2",
+        "left_finger5_joint3",
+        "left_finger5_joint4",
+        "right_finger1_joint1",
+        "right_finger1_joint2",
+        "right_finger1_joint3",
+        "right_finger1_joint4",
+        "right_finger2_joint1",
+        "right_finger2_joint2",
+        "right_finger2_joint3",
+        "right_finger2_joint4",
+        "right_finger3_joint1",
+        "right_finger3_joint2",
+        "right_finger3_joint3",
+        "right_finger3_joint4",
+        "right_finger4_joint1",
+        "right_finger4_joint2",
+        "right_finger4_joint3",
+        "right_finger4_joint4",
+        "right_finger5_joint1",
+        "right_finger5_joint2",
+        "right_finger5_joint3",
+        "right_finger5_joint4"
+      ],
+      "training_source": "/gaozt-test1/guoerxin/guobench/Dataset.v3/dex/five-finger",
+      "training_collection_info": {
+        "task": "S04",
+        "tactile_schema": "wuji_margin_aware_contact_depth_v1",
+        "tactile_algorithm": "max(0,contact.includemargin-contact.dist) with native layout depth mapping",
+        "source_selection": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/four_tasks_dexhuman_tactile_20261201/.work/selection.json",
+        "source_dataset": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/four_tasks_dexhuman_tactile_20261201/COFFEE/30hz",
+        "visual_policy": {
+          "policy": "ego_only_no_hand_camera_geometry_v1",
+          "hidden_hand_camera_geoms": 24,
+          "hand_camera_render_products": 0,
+          "ego_resolution": [
+            640,
+            480
+          ],
+          "renderer_sha256": "723e381bce72c6cdf30d571578df1d76ebf439919def98864a66d2fbbd255d4b",
+          "render_plan_sha256": "76775f8521742fc0fdc2b3484ba8045ab51d885f0e7da7151b037fdcd4952756",
+          "physics_modified": false,
+          "tacmap_modified": false
+        }
+      }
+    }
+  }
+}

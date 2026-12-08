@@ -18,8 +18,8 @@ from task_partition import partition_plan
 SCENES = dict(H="Apartment", O="Office", I="Industry", R="Retail")
 STATES = ("SUCCESS", "FAILURE", "REVIEW", "INVALID")
 RULES = Path(__file__).resolve().parent / "outcome_rules_v1" / "terminal_only_rules.json"
-RULE_HASH = "7f37cc4862157fb5f0a7ccb2c47a450b569b4e48144ad8be9caba2c62f897875"
-RULE_ID = "humanoiddojo-outcome-only-40-v1-20261202"
+RULE_HASH = "48336beb68bc2951af511b15a8aeebecd03e9fe9e38043c550f6db85674c7be5"
+RULE_ID = "humanoiddojo-outcome-only-40-v1-h03-o04-stable-table-20261208"
 TTL = 120
 PAUSED_UNTIL = 253402214400.0
 

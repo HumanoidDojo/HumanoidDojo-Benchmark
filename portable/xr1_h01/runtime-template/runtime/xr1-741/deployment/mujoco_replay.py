@@ -72,6 +72,7 @@ def main():
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument('--preview-only', action='store_true')
     mode.add_argument('--video', action='store_true', help='Encode xr1-h01.mp4 with ffmpeg; otherwise stream RGB24 to stdout')
+    parser.add_argument('--task-id', default='H01', help='Internal task ID for task-specific visibility')
     parser.add_argument('--azimuth', type=float, default=225)
     parser.add_argument('--fps', type=float, default=FPS)
     args = parser.parse_args()
@@ -115,6 +116,9 @@ def main():
     camera.lookat[:] = (data.xpos[model.body('g1_pelvis').id]+data.xpos[model.body('H_carton').id])/2
     camera.lookat[2] = .85
     camera.distance, camera.elevation, camera.azimuth = 2.8, -22, args.azimuth
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent/'active/releases/outcome_compact_v2_20261202'))
+    from simulation_visibility import hidden_geom_ids, apply_visibility
+    hidden = hidden_geom_ids(model, mj, args.task_id)
     renderer = mj.Renderer(model, height=HEIGHT, width=WIDTH)
     encoder = stream = encode_log = None
     frames = []
@@ -126,6 +130,7 @@ def main():
         def render(view):
             renderer.update_scene(data, camera=view, scene_option=opt)
             apply_render_settings(renderer.scene, mj)
+            apply_visibility(renderer.scene, mj, hidden)
             return renderer.render().copy()
 
         if args.preview_only:

@@ -1,0 +1,10 @@
+{
+  "ruleset_id": "humanoiddojo-outcome-only-40-v1-h03-o04-stable-table-20261208",
+  "tests_run": 28,
+  "failures": 0,
+  "errors": 0,
+  "passed": true,
+  "scope": "rule structure, evidence aggregation and source non-modification only; no physics adapter or rollout validation",
+  "physical_rollouts_run": 0,
+  "local_benchmark_deployed": false
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "humanoiddojo-scene-install-v1",
+  "bundle_id": "fivefinger-render-control",
+  "asset_archive_sha256": "666164433341ebfcd529eead123355430be308502c7bf45f5e63ded9dd35d569",
+  "code_inventory_sha256": "25b44105b68333a3fb10d8156db945e0fc7bfe339ae48580878f07346ad92cab",
+  "asset_files": 323,
+  "original_release_code_inventory_sha256": "d094d60f1e41b63cb99dba9f04bf5070f804ddf7caff80de75ebdfde83f4a32b",
+  "code_runtime_paths": 78,
+  "algorithms_copied_without_changes": true,
+  "generated_runtime_manifests": [
+    "DELIVERY.json",
+    "bundle/files.json"
+  ],
+  "git_metadata_overrides": []
+}

@@ -4,6 +4,7 @@ from functools import cached_property
 import numpy as np
 import mujoco as mj
 import h05_binding
+from o04_table_support import stable_table_support
 
 
 def all_of(*values):
@@ -421,6 +422,12 @@ class Physics:
         support=load>=max(.01,.10*self.weight(n))
         if outside>max(.05,.10*self.weight(n)) and support:support=None
         released=self.release(n);stable=self.stable(n,dest);now=float(self.d.time);pair=(n,dest)
+        if self.id in {"H03", "O04"} and not inside:
+            object_lo,_=self.extent(self.ids(n),np.zeros(3),np.eye(3))
+            _,table_hi=self.extent(gids,np.zeros(3),np.eye(3))
+            support=stable_table_support(load,outside,self.weight(n),float(object_lo[2]),float(table_hi[2]))
+            self.detail[f"{self.id.lower()}_stable_table_support"]=dict(object_bottom_z_m=float(object_lo[2]),table_top_z_m=float(table_hi[2]),non_robot_upward_load_N=float(max(0.,load)+outside),allow_other_object_support=True)
+            return dict(location=loc,support=support,released=released,stable=stable)
         if support:self.last_supported[pair]=now
         elif (not support and loc is True and outside<.05 and released is True and stable is True
                 and now-self.last_supported.get(pair,-np.inf)<=.08):

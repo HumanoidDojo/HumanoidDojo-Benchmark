@@ -475,140 +475,140 @@
         {
           "trial": 0,
           "initial": "scenes/S04/initial-00.npz",
-          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "initial_sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
           "case": "scenes/S04/case-00.json",
           "seed": 4667903950017028520
         },
         {
           "trial": 1,
           "initial": "scenes/S04/initial-01.npz",
-          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "initial_sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
           "case": "scenes/S04/case-01.json",
           "seed": 8939764826565820510
         },
         {
           "trial": 2,
           "initial": "scenes/S04/initial-02.npz",
-          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "initial_sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
           "case": "scenes/S04/case-02.json",
           "seed": 7988582012646025807
         },
         {
           "trial": 3,
           "initial": "scenes/S04/initial-03.npz",
-          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "initial_sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
           "case": "scenes/S04/case-03.json",
           "seed": 1769452152873944788
         },
         {
           "trial": 4,
           "initial": "scenes/S04/initial-04.npz",
-          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "initial_sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
           "case": "scenes/S04/case-04.json",
           "seed": 7258613087587420062
         },
         {
           "trial": 5,
           "initial": "scenes/S04/initial-05.npz",
-          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "initial_sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
           "case": "scenes/S04/case-05.json",
           "seed": 126265787523076377
         },
         {
           "trial": 6,
           "initial": "scenes/S04/initial-06.npz",
-          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "initial_sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
           "case": "scenes/S04/case-06.json",
           "seed": 3643946555887855090
         },
         {
           "trial": 7,
           "initial": "scenes/S04/initial-07.npz",
-          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "initial_sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
           "case": "scenes/S04/case-07.json",
           "seed": 309169246208716311
         },
         {
           "trial": 8,
           "initial": "scenes/S04/initial-08.npz",
-          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "initial_sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
           "case": "scenes/S04/case-08.json",
           "seed": 6663415192778966523
         },
         {
           "trial": 9,
           "initial": "scenes/S04/initial-09.npz",
-          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "initial_sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
           "case": "scenes/S04/case-09.json",
           "seed": 7474069929233556667
         },
         {
           "trial": 10,
           "initial": "scenes/S04/initial-10.npz",
-          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "initial_sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
           "case": "scenes/S04/case-10.json",
           "seed": 1029238607796600787
         },
         {
           "trial": 11,
           "initial": "scenes/S04/initial-11.npz",
-          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "initial_sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
           "case": "scenes/S04/case-11.json",
           "seed": 3378722808457484167
         },
         {
           "trial": 12,
           "initial": "scenes/S04/initial-12.npz",
-          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "initial_sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
           "case": "scenes/S04/case-12.json",
           "seed": 7157093205309002433
         },
         {
           "trial": 13,
           "initial": "scenes/S04/initial-13.npz",
-          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "initial_sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
           "case": "scenes/S04/case-13.json",
           "seed": 7266400412238858782
         },
         {
           "trial": 14,
           "initial": "scenes/S04/initial-14.npz",
-          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "initial_sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
           "case": "scenes/S04/case-14.json",
           "seed": 5243902537861046669
         },
         {
           "trial": 15,
           "initial": "scenes/S04/initial-15.npz",
-          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "initial_sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
           "case": "scenes/S04/case-15.json",
           "seed": 3418579074359802214
         },
         {
           "trial": 16,
           "initial": "scenes/S04/initial-16.npz",
-          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "initial_sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
           "case": "scenes/S04/case-16.json",
           "seed": 3153797169694094738
         },
         {
           "trial": 17,
           "initial": "scenes/S04/initial-17.npz",
-          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "initial_sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
           "case": "scenes/S04/case-17.json",
           "seed": 8923647952784078626
         },
         {
           "trial": 18,
           "initial": "scenes/S04/initial-18.npz",
-          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "initial_sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
           "case": "scenes/S04/case-18.json",
           "seed": 9139810849115311956
         },
         {
           "trial": 19,
           "initial": "scenes/S04/initial-19.npz",
-          "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+          "initial_sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
           "case": "scenes/S04/case-19.json",
           "seed": 6865115677520896576
         }

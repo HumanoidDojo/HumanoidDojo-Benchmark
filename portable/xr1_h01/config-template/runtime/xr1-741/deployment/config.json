@@ -75,7 +75,7 @@
   "save_physics_every_step": true,
   "video_recording": false,
   "visualization": false,
-  "outcome_protocol": "humanoiddojo-outcome-only-40-v1-20261202",
+  "outcome_protocol": "humanoiddojo-outcome-only-40-v1-h03-o04-stable-table-20261208",
   "trajectory_fps": 12,
   "trajectory_format": "compact_physics_v3",
   "record_inference": false,

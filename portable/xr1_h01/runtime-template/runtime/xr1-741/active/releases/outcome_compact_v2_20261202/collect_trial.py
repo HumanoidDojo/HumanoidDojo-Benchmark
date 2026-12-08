@@ -30,8 +30,6 @@ def collect(args):
     native_rate=ck['spec'].get('native_rate_hz',30)
     horizon=ck['spec'].get('action_horizon',30)
     prompt=task['prompt']
-    if outcome_mode and args.task=='H06':
-        prompt='Place the cup on the living room side table.'
     root=Path(args.output);root.mkdir(parents=True,exist_ok=False)
     case=task['cases'][args.trial];evidence=read(case['manifest'])
     progress=Path(args.progress) if args.progress else root/'progress.json'
@@ -55,6 +53,9 @@ def collect(args):
     with ExitStack() as resources:
         env=load_environment(task);resources.callback(env.close)
         adapter=SonicAdapter(env,Path(config['sonic_root']));restore(env,adapter,case)
+        import mujoco as mj
+        from simulation_visibility import apply_live_visibility
+        write(root/'live-visibility.json',apply_live_visibility(env.model,mj,args.task))
         camera=config.get('camera_overrides',{}).get(args.task)
         if camera:
             from camera_profile import apply_camera

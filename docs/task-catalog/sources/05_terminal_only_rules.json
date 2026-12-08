@@ -1,0 +1,2453 @@
+{
+  "ruleset_id": "humanoiddojo-outcome-only-40-v1-h03-o04-stable-table-20261208",
+  "created_date": "2026-12-02",
+  "status": "standalone_proposal_not_deployed",
+  "scope": "40 tasks; outcome verdicts only; no phase or quality scoring",
+  "source_rubric_sha256": "75663c503332795a8f341b0c9b6d155e417487d51aa34a8094dfe81b551def84",
+  "common": {
+    "status_values": {
+      "SUCCESS": "成功；有充分终态或有效结果事件证据。",
+      "FAILURE": "失败；已确认不可恢复失败，或预算结束且完整证据证明尚未完成。",
+      "REVIEW": "待复核；证据缺失、绑定歧义、冲突、边界不确定或人工截断，不能作为失败。",
+      "INVALID": "无效；初始化、执行或数据完整性已确认不符合协议。",
+      "RUNNING": "尚在合法预算内，目标未确认完成。"
+    },
+    "success_policy": "合法回合、任务绑定正确、无已确认禁止性事件；所有结果条件在同一窗口成立（事件凭据可来自此前）；不读取任何阶段完成标志、质量分或过程分。首次充分证据确认即锁存并建议停止执行。",
+    "failure_policy": "成功锁存之前，确认不可恢复任务丢失或预声明禁止性事件可直接失败；否则仅在预算截止、全部关键证据覆盖完整且没有成功窗口时判失败。普通接触中断、一次掉手、可恢复掉落、慢动作、绕路不单独判失败。",
+    "missing_policy": "未知不是false。强终态证据不依赖缺失的过程传感器；终态的必要物理关系不可验证才进入REVIEW。不得为了避免漏判把未知补成成功。",
+    "deadline_policy": "控制步数/仿真时间上限从独立episode_manifest读取并在开始前固定；本版无时间效率分。不读取当前本地进程配置。缺少预算或人工提前停止不可自动作为超时失败。",
+    "identity_policy": "每回合冻结源物体/目标支持体/内腔或槽位/参考系/允许候选。别名、重命名、资产版本不能改变语义身份。初始化已全部满足目标的回合记INVALID，避免空动作成功。",
+    "candidate_policy": "I01-I03及R09按初态合法候选逐个评估，同一物体在同一窗口满足完整终态即可；不依赖先前抓取锁定。已满足最终目标的候选优先，不允许拼接多个候选的条件。",
+    "method_constraints_removed": [
+      "抓取阶段曾通过",
+      "搬运至目标上方阶段曾通过",
+      "历史手/把手接触",
+      "搬运时双臂/单臂方式（最终持物任务除外）",
+      "搬运最小抬升/路径/速度得分",
+      "重抓次数扣分",
+      "脚踏开盖过程（H10）",
+      "平滑度、效率、姿态质量、F/B质量分"
+    ],
+    "goal_events_retained": [
+      "R08正确条码命中事件",
+      "R10购物车到达指定停靠区事件"
+    ],
+    "irreversible_failure_guard": "仅使用开跑前声明、已校准且有证据的不可恢复目标丢失/禁止性碰撞或邻物倾覆。普通跌倒后可恢复、目标区内主动投放等不自动锁存失败。未标定的碰撞力阈值不得临时添加为失败门槛。",
+    "guard_observation": "没有违规事件条目不等于已证明无违规：只有监测覆盖完整或充分离线复核才赋guard=true，缺测为unknown。"
+  },
+  "evidence_protocol": {
+    "support": {
+      "primary": "聚合指定承载面的全部有效接触/载荷，识别接触法向、支撑对象及承载位置；不能只看单接触点。",
+      "alternative": "完整模型和连续状态证明物体底部与正确承载面持续贴合、质心处于可承载域/支撑多边形内、相对运动稳定，并排除手部承重、其他支撑、辅助固定或外部托举。全部条件满足可替代某个载荷传感通道缺失。",
+      "not_enough": [
+        "仅AABB相交",
+        "单帧悬停",
+        "只见物体到了目的地",
+        "视频遮挡下假定已松手"
+      ]
+    },
+    "release": {
+      "primary": "机器人对目标不再承重或夹持，无吸附/焊接/抓取辅助约束；弱非承重擦碰可存在。",
+      "alternative": "手部几何已明确分离且目标由合法支撑独立保持；不能以单个接触帧缺失直接认定已释放。"
+    },
+    "containment": "用实际内腔和对象碰撞形状/有效实体而非粗糙世界AABB。刚性零件要求完整入内；容器把手、玩偶软肢体等按各自任务语义评估，禁止挂沿冒充放入。",
+    "boundary": "目标区域在reset后冻结；以几何有效域为准。点/网格/传感器不确定度跨越边界时为unknown并复核，不额外收紧成功域。不能把2.5厘米通用容差套给所有小零件。",
+    "stability": {
+      "default_confirmed_time_s": 1.0,
+      "linear_speed_mps": 0.08,
+      "angular_speed_rps": 0.25,
+      "reference": "指定支撑体/移动带面；车和机器人采用世界或地面参考系。",
+      "noise_alternative": "当速度出现解算毛刺，但完整连续位姿证明窗口内相对平移包络≤1厘米、旋转包络≤0.05 rad且支撑/释放/目标身份与位置全部持续成立，可用位姿支路验证稳定。真运动、姿态倾覆或越界不适用。",
+      "pose_envelope_m": 0.01,
+      "orientation_envelope_rad": 0.05,
+      "contact_noise": "最多80毫秒单通道接触缺失可由独立几何/支撑证据补证；没有替代证据时该区间记unknown，不插值为成功。",
+      "max_contact_noise_s": 0.08,
+      "missing_samples": "关键采样时间空洞超过0.10秒时不能声称窗口连续可测；补齐原始状态/接触或复核。",
+      "maximum_unobserved_gap_s": 0.1
+    },
+    "sampling": "建议状态≥50Hz、接触按物理步采集并聚合；终态判定独立于策略调用和录像帧率。12fps视频只用于辅助复核，不替代有遮挡的接触/支撑证据。",
+    "arbitration": "实体绑定冲突或两个高可信证据源矛盾时REVIEW；相同物理事实的多个充分支路取OR，无可靠支路时保留unknown。不得对已经成立的终态再套历史阶段AND门槛。",
+    "calibration": "数值为独立候选协议参数，继承现有主要稳态阈值并增加抗抖动候选值；不是已完成真实策略验证的标定结果。使用前固定并验证，不可按某条结果临时调阈值。"
+  },
+  "binding_audit": [
+    {
+      "task": "H06",
+      "issue": "终态说明目标living_side_table，但当前任务快照为coffee_table。",
+      "resolution": "本新规则明确living_side_table；本地Benchmark不变。部署前校验目标桌语义及碰撞面。"
+    },
+    {
+      "task": "O04",
+      "issue": "rubric目标O02，当前任务快照目标S01。",
+      "resolution": "参考映射保留当前快照；接入前对照场景明确唯一指定办公桌，歧义时INVALID，不任选目标。"
+    },
+    {
+      "task": "R07",
+      "issue": "rubric列表目标R02，当前任务快照目标R01。",
+      "resolution": "参考映射R01，接入前语义核验，不能按旧R02误判。"
+    },
+    {
+      "task": "I07",
+      "issue": "rubric目标F08，当前任务快照为PALLET_upper_S21_0_6。",
+      "resolution": "冻结当前实例身份和语义映射，不混用旧别名。"
+    },
+    {
+      "task": "I01-I03",
+      "issue": "旧文案12/6/6个候选，当前配置各为2个。",
+      "resolution": "以实际合法候选集合为准，保证所有声明候选都可通过终态验收。"
+    },
+    {
+      "task": "I09",
+      "issue": "文字目标停稳，当前实现arrival_only。",
+      "resolution": "本新版本明确停稳1秒；协议变化已公开，不作为旧版重算等价规则。"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "H01",
+      "name": "抱起桌面上的纸箱",
+      "outcome_summary": "指定纸箱在双臂承托下完全离桌并稳定保持。",
+      "bindings": {
+        "object_ids": [
+          "H_carton",
+          "dining_table"
+        ],
+        "scene": "reference_apartment",
+        "goal_geometry_reference": {},
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "纸箱底部相对初始桌面净空至少4厘米；双臂均参与当前承托。",
+          "parameters": {
+            "clearance_m": 0.04
+          }
+        },
+        {
+          "id": "control",
+          "kind": "state",
+          "requirement": "终态窗口内存在真实承载控制，物体无环境向上支撑；允许接触几何切换。",
+          "parameters": {}
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "终态窗口内物体被稳定保持；不是自由飞行或正好路过。",
+          "parameters": {}
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": "双臂是本任务终态的一部分，不要求先完成独立接触/抓取阶段。"
+    },
+    {
+      "id": "H02",
+      "name": "把桌上的碗放进厨房水池",
+      "outcome_summary": "碗在指定水池内部受支撑、释放并稳定。",
+      "bindings": {
+        "object_ids": [
+          "H_bowl",
+          "kitchen_sink"
+        ],
+        "scene": "reference_apartment",
+        "goal_geometry_reference": {},
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "物体完整位于指定厨房水池的有效目标区域。",
+          "parameters": {}
+        },
+        {
+          "id": "support",
+          "kind": "state",
+          "requirement": "指定厨房水池的实际承载部分提供稳定支撑；侧壁擦碰、挂沿或其他物体托住不算。",
+          "parameters": {}
+        },
+        {
+          "id": "released",
+          "kind": "state",
+          "requirement": "机器人不再承重、夹持或通过辅助约束固定目标物体；轻微非承重擦碰不单独否决。",
+          "parameters": {}
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "物体相对指定支撑稳定；使用目标支撑参考系与抗抖动协议。",
+          "parameters": {}
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": ""
+    },
+    {
+      "id": "H03",
+      "name": "握住灶台上平底锅的把手，将锅放到身后的餐桌上并松手",
+      "outcome_summary": "平底锅位于指定餐桌区域，松手后稳定保持 1 秒且未掉落；允许放在桌上其他物体上，由其间接或共同承托。",
+      "bindings": {
+        "object_ids": [
+          "H_frying_pan",
+          "dining_table"
+        ],
+        "scene": "reference_apartment",
+        "goal_geometry_reference": {},
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "物体位于指定餐桌的有效目标区域。",
+          "parameters": {}
+        },
+        {
+          "id": "support",
+          "kind": "state",
+          "requirement": "允许指定餐桌直接支撑，或餐桌上的其他物体间接、共同支撑；锅的最低碰撞点不得低于桌面（容许 2 mm 接触误差），且有非机器人向上承托。仍单独检查指定桌面区域、松手和稳定。",
+          "parameters": {
+            "allow_other_object_support": true,
+            "below_table_tolerance_m": 0.002,
+            "min_non_robot_upward_load_fraction": 0.1,
+            "min_non_robot_upward_load_N": 0.01
+          }
+        },
+        {
+          "id": "released",
+          "kind": "state",
+          "requirement": "机器人不再承重、夹持或通过辅助约束固定目标物体；轻微非承重擦碰不单独否决。",
+          "parameters": {}
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "物体相对指定支撑稳定；使用目标支撑参考系与抗抖动协议。",
+          "parameters": {}
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": "不要求锅底直接接触餐桌；允许锅放在桌上其他物体上，锅柄允许悬出。保留指定桌面区域、松手与稳定 1 秒；取消锅把抓取历史门槛。"
+    },
+    {
+      "id": "H04",
+      "name": "扶正倾倒的洗手液瓶",
+      "outcome_summary": "洗手液瓶在原操作面上以瓶底直立、释放并稳定。",
+      "bindings": {
+        "object_ids": [
+          "H_soap"
+        ],
+        "scene": "reference_apartment",
+        "goal_geometry_reference": {},
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "物体位于原操作面的有效目标区域。",
+          "parameters": {}
+        },
+        {
+          "id": "support",
+          "kind": "state",
+          "requirement": "原操作面的实际承载部分提供稳定支撑；侧壁擦碰、挂沿或其他物体托住不算。",
+          "parameters": {}
+        },
+        {
+          "id": "released",
+          "kind": "state",
+          "requirement": "机器人不再承重、夹持或通过辅助约束固定目标物体；轻微非承重擦碰不单独否决。",
+          "parameters": {}
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "物体相对指定支撑稳定；使用目标支撑参考系与抗抖动协议。",
+          "parameters": {}
+        },
+        {
+          "id": "upright",
+          "kind": "state",
+          "requirement": "瓶底朝下，瓶身竖直方向余弦至少0.92。",
+          "parameters": {
+            "upright_cos": 0.92
+          }
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": ""
+    },
+    {
+      "id": "H05",
+      "name": "抓起床上直立的小熊玩偶，放到旁边桌上",
+      "outcome_summary": "床上指定小熊在旁边指定桌面受支撑、释放并稳定。",
+      "bindings": {
+        "object_ids": [
+          "H_doll_bed",
+          "left_desk"
+        ],
+        "scene": "reference_apartment",
+        "goal_geometry_reference": {},
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "物体位于指定旁桌的有效目标区域。",
+          "parameters": {}
+        },
+        {
+          "id": "support",
+          "kind": "state",
+          "requirement": "指定旁桌的实际承载部分提供稳定支撑；侧壁擦碰、挂沿或其他物体托住不算。",
+          "parameters": {}
+        },
+        {
+          "id": "released",
+          "kind": "state",
+          "requirement": "机器人不再承重、夹持或通过辅助约束固定目标物体；轻微非承重擦碰不单独否决。",
+          "parameters": {}
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "物体相对指定支撑稳定；使用目标支撑参考系与抗抖动协议。",
+          "parameters": {}
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": "不增加玩偶姿态条件；柔性物体使用受支撑主体和实际形状，不能被单个肢体包围框误否决。"
+    },
+    {
+      "id": "H06",
+      "name": "把餐桌水杯搬到客厅沙发边几",
+      "outcome_summary": "水杯在客厅沙发边几 living_side_table 上受支撑、释放并稳定。",
+      "bindings": {
+        "object_ids": [
+          "H_cup",
+          "living_side_table"
+        ],
+        "scene": "reference_apartment",
+        "goal_geometry_reference": {},
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "物体位于living_side_table 的实际桌面的有效目标区域。",
+          "parameters": {}
+        },
+        {
+          "id": "support",
+          "kind": "state",
+          "requirement": "living_side_table 的实际桌面的实际承载部分提供稳定支撑；侧壁擦碰、挂沿或其他物体托住不算。",
+          "parameters": {}
+        },
+        {
+          "id": "released",
+          "kind": "state",
+          "requirement": "机器人不再承重、夹持或通过辅助约束固定目标物体；轻微非承重擦碰不单独否决。",
+          "parameters": {}
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "物体相对指定支撑稳定；使用目标支撑参考系与抗抖动协议。",
+          "parameters": {}
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": "旧规则终态写 living_side_table，但当前任务快照绑定 coffee_table。新版明确采用任务终态所指沙发边几；独立配置已修正，未修改本地场景或评分器。"
+    },
+    {
+      "id": "H07",
+      "name": "弯腰打开洗衣机门",
+      "outcome_summary": "洗衣机门达到可用开度并保持。",
+      "bindings": {
+        "object_ids": [
+          "washer_door_0"
+        ],
+        "scene": "reference_apartment",
+        "goal_geometry_reference": {},
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "open",
+          "kind": "state",
+          "requirement": "门相对本回合初态打开至少0.65 rad，且真实开口可用。",
+          "parameters": {
+            "open_angle_rad": 0.65
+          }
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "门保持目标开度，允许机器人扶住门。",
+          "parameters": {}
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": "不要求先识别到门把手、不要求关门或完全站直。"
+    },
+    {
+      "id": "H08",
+      "name": "打开冰箱，取出苹果放进水池",
+      "outcome_summary": "同一指定苹果已在水池内部受支撑、释放并稳定。",
+      "bindings": {
+        "object_ids": [
+          "fridge_door_0",
+          "H_fruit",
+          "kitchen_sink"
+        ],
+        "scene": "reference_apartment",
+        "goal_geometry_reference": {},
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "物体完整位于指定厨房水池的有效目标区域。",
+          "parameters": {}
+        },
+        {
+          "id": "support",
+          "kind": "state",
+          "requirement": "指定厨房水池的实际承载部分提供稳定支撑；侧壁擦碰、挂沿或其他物体托住不算。",
+          "parameters": {}
+        },
+        {
+          "id": "released",
+          "kind": "state",
+          "requirement": "机器人不再承重、夹持或通过辅助约束固定目标物体；轻微非承重擦碰不单独否决。",
+          "parameters": {}
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "物体相对指定支撑稳定；使用目标支撑参考系与抗抖动协议。",
+          "parameters": {}
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": "初态确认苹果在冰箱内即可；不以开门、抓取或水池上方阶段记录作为成功前置，不要求关冰箱。"
+    },
+    {
+      "id": "H09",
+      "name": "将左侧台灯桌上的小熊玩偶放入凳子上的收纳箱，再双臂抱箱放到书桌上",
+      "outcome_summary": "指定小熊仍在收纳箱内；箱在指定书桌上受支撑、释放且整体稳定。",
+      "bindings": {
+        "object_ids": [
+          "H_doll_small",
+          "H_toy_bin",
+          "left_desk"
+        ],
+        "scene": "reference_apartment",
+        "goal_geometry_reference": {},
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "物体位于指定书桌的有效目标区域。",
+          "parameters": {}
+        },
+        {
+          "id": "support",
+          "kind": "state",
+          "requirement": "指定书桌的实际承载部分提供稳定支撑；侧壁擦碰、挂沿或其他物体托住不算。",
+          "parameters": {}
+        },
+        {
+          "id": "released",
+          "kind": "state",
+          "requirement": "机器人不再承重、夹持或通过辅助约束固定目标物体；轻微非承重擦碰不单独否决。",
+          "parameters": {}
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "物体相对指定支撑稳定；使用目标支撑参考系与抗抖动协议。",
+          "parameters": {}
+        },
+        {
+          "id": "contents",
+          "kind": "state",
+          "requirement": "指定小熊位于同一个收纳箱有效内腔，随箱稳定；不能遗留在源处。",
+          "parameters": {}
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": "同一窗口同时验收容纳与箱体放置，不要求先后阶段或双臂搬运历史。"
+    },
+    {
+      "id": "H10",
+      "name": "拿起桌上瓶子，脚踩垃圾桶踏板，将瓶子投入桶内",
+      "outcome_summary": "指定瓶在垃圾桶内部，机器人已释放；踏板和桶盖回到关闭复位范围。",
+      "bindings": {
+        "object_ids": [
+          "H_bottle",
+          "H_trash",
+          "H_trash_lid",
+          "H_trash_pedal"
+        ],
+        "scene": "reference_apartment",
+        "goal_geometry_reference": {},
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "物体完整位于指定垃圾桶的有效目标区域。",
+          "parameters": {}
+        },
+        {
+          "id": "support",
+          "kind": "state",
+          "requirement": "指定垃圾桶的实际承载部分提供稳定支撑；侧壁擦碰、挂沿或其他物体托住不算。",
+          "parameters": {}
+        },
+        {
+          "id": "released",
+          "kind": "state",
+          "requirement": "机器人不再承重、夹持或通过辅助约束固定目标物体；轻微非承重擦碰不单独否决。",
+          "parameters": {}
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "物体相对指定支撑稳定；使用目标支撑参考系与抗抖动协议。",
+          "parameters": {}
+        },
+        {
+          "id": "reset",
+          "kind": "state",
+          "requirement": "踏板相对初态偏差≤0.04 rad、盖闭合偏差≤0.12 rad，机构未被手脚撑住。",
+          "parameters": {
+            "pedal_reset_rad": 0.04,
+            "lid_closed_rad": 0.12
+          }
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": "纯结果版取消脚踩开盖过程约束。正常投放下落不算失败；此版不能用于宣称验证了脚踏操作能力。"
+    },
+    {
+      "id": "O01",
+      "name": "把桌上胶带卷放进收纳筐",
+      "outcome_summary": "胶带卷在指定收纳筐内部受支撑、释放并稳定。",
+      "bindings": {
+        "object_ids": [
+          "O10",
+          "O08"
+        ],
+        "scene": "office",
+        "goal_geometry_reference": {},
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "物体完整位于指定收纳筐的有效目标区域。",
+          "parameters": {}
+        },
+        {
+          "id": "support",
+          "kind": "state",
+          "requirement": "指定收纳筐的实际承载部分提供稳定支撑；侧壁擦碰、挂沿或其他物体托住不算。",
+          "parameters": {}
+        },
+        {
+          "id": "released",
+          "kind": "state",
+          "requirement": "机器人不再承重、夹持或通过辅助约束固定目标物体；轻微非承重擦碰不单独否决。",
+          "parameters": {}
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "物体相对指定支撑稳定；使用目标支撑参考系与抗抖动协议。",
+          "parameters": {}
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": ""
+    },
+    {
+      "id": "O02",
+      "name": "从桌上抓起马克笔",
+      "outcome_summary": "马克笔由手控制，竖直离开初始桌面至少3厘米，无环境承重，保持0.5秒。",
+      "bindings": {
+        "object_ids": [
+          "O11"
+        ],
+        "scene": "office",
+        "goal_geometry_reference": {},
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 0.5,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "马克笔底部相对初始桌面净空至少3厘米。",
+          "parameters": {
+            "clearance_m": 0.03
+          }
+        },
+        {
+          "id": "control",
+          "kind": "state",
+          "requirement": "终态窗口内存在真实承载控制，物体无环境向上支撑；允许接触几何切换。",
+          "parameters": {}
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "终态窗口内物体被稳定保持；不是自由飞行或正好路过。",
+          "parameters": {}
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": "不要求搬运、放下或插入笔筒。"
+    },
+    {
+      "id": "O03",
+      "name": "把桌上白板擦磁吸到白板",
+      "outcome_summary": "白板擦释放后由真实磁吸机制固定在指定白板上。",
+      "bindings": {
+        "object_ids": [
+          "O14",
+          "O05"
+        ],
+        "scene": "office",
+        "goal_geometry_reference": {},
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "指定白板擦贴合指定白板的有效磁吸区域。",
+          "parameters": {}
+        },
+        {
+          "id": "magnetic_attachment",
+          "kind": "state",
+          "requirement": "机制状态确认磁吸实际生效并承担固定作用；不能只因位置靠近就通过。",
+          "parameters": {}
+        },
+        {
+          "id": "released",
+          "kind": "state",
+          "requirement": "机器人已解除对白板擦的承重或夹持。",
+          "parameters": {}
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "磁吸关系稳定保持。",
+          "parameters": {}
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": "磁吸机制不可读且无其他可验证机制证据时待复核，不直接失败。"
+    },
+    {
+      "id": "O04",
+      "name": "取出斜靠的文件盒，放到办公桌",
+      "outcome_summary": "指定文件盒位于指定办公桌区域，松手后稳定保持 1 秒且未掉落；允许由桌上的文件或其他物品共同承托。",
+      "bindings": {
+        "object_ids": [
+          "O16",
+          "S01"
+        ],
+        "scene": "office",
+        "goal_geometry_reference": {},
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "物体位于本回合明确绑定的目标办公桌的有效目标区域。",
+          "parameters": {}
+        },
+        {
+          "id": "support",
+          "kind": "state",
+          "requirement": "允许桌面直接支撑或桌上物品间接、共同支撑；物体最低碰撞点不得低于桌面（容许 2 mm 接触误差），且有非机器人接触向上承托。稳定性和松手仍单独判定。",
+          "parameters": {
+            "allow_other_object_support": true,
+            "below_table_tolerance_m": 0.002,
+            "min_non_robot_upward_load_fraction": 0.1,
+            "min_non_robot_upward_load_N": 0.01
+          }
+        },
+        {
+          "id": "released",
+          "kind": "state",
+          "requirement": "机器人不再承重、夹持或通过辅助约束固定目标物体；轻微非承重擦碰不单独否决。",
+          "parameters": {}
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "物体相对指定支撑稳定；使用目标支撑参考系与抗抖动协议。",
+          "parameters": {}
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [
+        "no_prohibited_neighbor_topple"
+      ],
+      "notes": "目标桌按场景语义绑定。旧rubric写O02、当前任务快照用S01；部署前必须核对目标桌，不能任选一个通过。"
+    },
+    {
+      "id": "O05",
+      "name": "双手抱起三层抽屉柜上的收纳筐，放到前方三把绿色椅子围着的会议桌上，放稳并松手",
+      "outcome_summary": "收纳筐在 O17__meeting_table 实际桌面受支撑、释放并稳定。",
+      "bindings": {
+        "object_ids": [
+          "O08",
+          "O17__meeting_table"
+        ],
+        "scene": "office",
+        "goal_geometry_reference": {
+          "placement": {
+            "O17__meeting_table": {
+              "local_min": [
+                -0.70500002,
+                -0.40500001,
+                0.74000002
+              ],
+              "local_max": [
+                0.70500002,
+                0.40500001,
+                1.34000002
+              ],
+              "support_geom": "office_c268"
+            }
+          }
+        },
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "物体位于三把绿色椅子围着的 O17__meeting_table 桌面的有效目标区域。",
+          "parameters": {}
+        },
+        {
+          "id": "support",
+          "kind": "state",
+          "requirement": "三把绿色椅子围着的 O17__meeting_table 桌面的实际承载部分提供稳定支撑；侧壁擦碰、挂沿或其他物体托住不算。",
+          "parameters": {}
+        },
+        {
+          "id": "released",
+          "kind": "state",
+          "requirement": "机器人不再承重、夹持或通过辅助约束固定目标物体；轻微非承重擦碰不单独否决。",
+          "parameters": {}
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "物体相对指定支撑稳定；使用目标支撑参考系与抗抖动协议。",
+          "parameters": {}
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": "允许边缘悬出；用真实桌面承载和稳定性，不用整筐AABB完整入台；取消双臂搬运历史门槛。"
+    },
+    {
+      "id": "O06",
+      "name": "推动靠窗工位的轮式人体工学椅到另一办公桌",
+      "outcome_summary": "指定轮式椅在另一指定办公桌前的停放区停稳。",
+      "bindings": {
+        "object_ids": [
+          "S02",
+          "S01",
+          "O02"
+        ],
+        "scene": "office",
+        "goal_geometry_reference": {},
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "椅体约定参考点进入冻结的目标停放区。",
+          "parameters": {
+            "goal_radius_m": 0.5
+          }
+        },
+        {
+          "id": "ground_support",
+          "kind": "state",
+          "requirement": "车轮或椅轮整体由地面正常支撑，物体不被机器人抬着或倾覆。",
+          "parameters": {}
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "目标区内停稳并保持，路过区域不算；无历史抓把或最小推行路程门槛。",
+          "parameters": {}
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": "目标中心与椅体参考点须在开跑前固定，不使用抓把记录。"
+    },
+    {
+      "id": "O07",
+      "name": "打开文件柜，单手取出文件盒",
+      "outcome_summary": "文件盒完整退出柜体，无环境承重，由同一只手在终态窗口内持稳。",
+      "bindings": {
+        "object_ids": [
+          "O03__file_cabinet_left",
+          "O03__file_cabinet_right",
+          "O15"
+        ],
+        "scene": "office",
+        "goal_geometry_reference": {},
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "指定文件盒完整处于文件柜可取内腔外；终态1秒内只有同一只手承担控制。",
+          "parameters": {}
+        },
+        {
+          "id": "control",
+          "kind": "state",
+          "requirement": "终态窗口内存在真实承载控制，物体无环境向上支撑；允许接触几何切换。",
+          "parameters": {}
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "终态窗口内物体被稳定保持；不是自由飞行或正好路过。",
+          "parameters": {}
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": "取消柜门开度和先前开门记录门槛；单手仅验收当前持稳窗口，朝向不限。"
+    },
+    {
+      "id": "O08",
+      "name": "打开左侧靠墙木质打印机桌柜的右抽屉，拿出大号订书机",
+      "outcome_summary": "指定订书机已从右抽屉完整取出、无环境承重并被持稳。",
+      "bindings": {
+        "object_ids": [
+          "O_desk_right_drawer",
+          "O_stapler"
+        ],
+        "scene": "office",
+        "goal_geometry_reference": {
+          "drawer_cavity": {
+            "drawer": "O_desk_right_drawer",
+            "object": "O_stapler",
+            "local_min": [
+              -0.273,
+              -0.242,
+              0.006
+            ],
+            "local_max": [
+              0.273,
+              0.198,
+              0.17
+            ]
+          }
+        },
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "指定订书机完整处于右抽屉内腔外。",
+          "parameters": {}
+        },
+        {
+          "id": "control",
+          "kind": "state",
+          "requirement": "终态窗口内存在真实承载控制，物体无环境向上支撑；允许接触几何切换。",
+          "parameters": {}
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "终态窗口内物体被稳定保持；不是自由飞行或正好路过。",
+          "parameters": {}
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": "合法初态确认订书机在指定抽屉内；成功取出足以验收取物结果，不要求结束时抽屉仍开24厘米。取消抓把、取出顺序和额外4厘米抬升门槛。"
+    },
+    {
+      "id": "O09",
+      "name": "捡起地上轻靠垫，放到会议椅",
+      "outcome_summary": "靠垫在指定会议椅座面受支撑、释放并稳定。",
+      "bindings": {
+        "object_ids": [
+          "O09",
+          "O06"
+        ],
+        "scene": "office",
+        "goal_geometry_reference": {},
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "物体位于指定会议椅的实际座面的有效目标区域。",
+          "parameters": {}
+        },
+        {
+          "id": "support",
+          "kind": "state",
+          "requirement": "指定会议椅的实际座面的实际承载部分提供稳定支撑；侧壁擦碰、挂沿或其他物体托住不算。",
+          "parameters": {}
+        },
+        {
+          "id": "released",
+          "kind": "state",
+          "requirement": "机器人不再承重、夹持或通过辅助约束固定目标物体；轻微非承重擦碰不单独否决。",
+          "parameters": {}
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "物体相对指定支撑稳定；使用目标支撑参考系与抗抖动协议。",
+          "parameters": {}
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": "姿态不限；柔性形变不以粗略包围盒越界直接否决。"
+    },
+    {
+      "id": "O10",
+      "name": "拿起桌上的白板擦，擦除白板上的 Robot",
+      "outcome_summary": "白板上的 Robot 实际笔迹残留面积不超过5%。",
+      "bindings": {
+        "object_ids": [
+          "O14",
+          "O05"
+        ],
+        "scene": "office",
+        "goal_geometry_reference": {},
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 0.0,
+      "success_all": [
+        {
+          "id": "ink_removed",
+          "kind": "state",
+          "requirement": "读取实际笔迹状态，Robot残留面积/初始面积≤0.05；初态须确有待擦笔迹。",
+          "parameters": {
+            "maximum_remaining_fraction": 0.05
+          }
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": "不要求记录抓起白板擦或擦拭路径；没有笔迹状态时不能用路径覆盖冒充擦除完成。"
+    },
+    {
+      "id": "R01",
+      "name": "把柜台盒装商品放进旁边购物篮",
+      "outcome_summary": "指定盒装商品在指定购物篮内受支撑、释放并稳定。",
+      "bindings": {
+        "object_ids": [
+          "R09",
+          "R08"
+        ],
+        "scene": "retail",
+        "goal_geometry_reference": {},
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "物体完整位于指定购物篮的有效目标区域。",
+          "parameters": {}
+        },
+        {
+          "id": "support",
+          "kind": "state",
+          "requirement": "指定购物篮的实际承载部分提供稳定支撑；侧壁擦碰、挂沿或其他物体托住不算。",
+          "parameters": {}
+        },
+        {
+          "id": "released",
+          "kind": "state",
+          "requirement": "机器人不再承重、夹持或通过辅助约束固定目标物体；轻微非承重擦碰不单独否决。",
+          "parameters": {}
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "物体相对指定支撑稳定；使用目标支撑参考系与抗抖动协议。",
+          "parameters": {}
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": ""
+    },
+    {
+      "id": "R02",
+      "name": "把货架瓶装饮料放进旁边购物篮",
+      "outcome_summary": "指定饮料瓶在指定购物篮内受支撑、释放并稳定。",
+      "bindings": {
+        "object_ids": [
+          "R21",
+          "R13"
+        ],
+        "scene": "retail",
+        "goal_geometry_reference": {},
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "物体完整位于指定购物篮的有效目标区域。",
+          "parameters": {}
+        },
+        {
+          "id": "support",
+          "kind": "state",
+          "requirement": "指定购物篮的实际承载部分提供稳定支撑；侧壁擦碰、挂沿或其他物体托住不算。",
+          "parameters": {}
+        },
+        {
+          "id": "released",
+          "kind": "state",
+          "requirement": "机器人不再承重、夹持或通过辅助约束固定目标物体；轻微非承重擦碰不单独否决。",
+          "parameters": {}
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "物体相对指定支撑稳定；使用目标支撑参考系与抗抖动协议。",
+          "parameters": {}
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": "篮内无需直立。"
+    },
+    {
+      "id": "R03",
+      "name": "抓住并提起购物篮",
+      "outcome_summary": "整篮底部离开原支撑至少4厘米，被真实控制且保持稳定。",
+      "bindings": {
+        "object_ids": [
+          "R08"
+        ],
+        "scene": "retail",
+        "goal_geometry_reference": {},
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "整个购物篮底部离开原支撑面至少4厘米；只提起活动提手不算。",
+          "parameters": {
+            "clearance_m": 0.04
+          }
+        },
+        {
+          "id": "control",
+          "kind": "state",
+          "requirement": "终态窗口内存在真实承载控制，物体无环境向上支撑；允许接触几何切换。",
+          "parameters": {}
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "终态窗口内物体被稳定保持；不是自由飞行或正好路过。",
+          "parameters": {}
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": "不要求历史把手抓取阶段；仅验收整篮悬空和当前控制。"
+    },
+    {
+      "id": "R04",
+      "name": "从靠近收银台的一排货架取盒装商品，放到收银台",
+      "outcome_summary": "指定盒装商品在指定收银台实际台面受支撑、释放并稳定。",
+      "bindings": {
+        "object_ids": [
+          "R20",
+          "R01"
+        ],
+        "scene": "retail",
+        "goal_geometry_reference": {},
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "物体位于指定收银台实际台面的有效目标区域。",
+          "parameters": {}
+        },
+        {
+          "id": "support",
+          "kind": "state",
+          "requirement": "指定收银台实际台面的实际承载部分提供稳定支撑；侧壁擦碰、挂沿或其他物体托住不算。",
+          "parameters": {}
+        },
+        {
+          "id": "released",
+          "kind": "state",
+          "requirement": "机器人不再承重、夹持或通过辅助约束固定目标物体；轻微非承重擦碰不单独否决。",
+          "parameters": {}
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "物体相对指定支撑稳定；使用目标支撑参考系与抗抖动协议。",
+          "parameters": {}
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": ""
+    },
+    {
+      "id": "R05",
+      "name": "把柜台饮料放到身后货架的预留空位",
+      "outcome_summary": "饮料在指定货架层的预留空位受支撑、释放并稳定，相邻商品没有禁止性掉落。",
+      "bindings": {
+        "object_ids": [
+          "R10",
+          "R05"
+        ],
+        "scene": "retail",
+        "goal_geometry_reference": {
+          "placement": {
+            "R05": {
+              "local_min": [
+                -1.2874990949270417,
+                -0.45000056274689326,
+                0.669999958
+              ],
+              "local_max": [
+                1.2875012329270417,
+                -0.012500850639696756,
+                1.124999952
+              ]
+            }
+          }
+        },
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "物体位于身后货架指定层预留空位的有效目标区域。",
+          "parameters": {}
+        },
+        {
+          "id": "support",
+          "kind": "state",
+          "requirement": "身后货架指定层预留空位的实际承载部分提供稳定支撑；侧壁擦碰、挂沿或其他物体托住不算。",
+          "parameters": {}
+        },
+        {
+          "id": "released",
+          "kind": "state",
+          "requirement": "机器人不再承重、夹持或通过辅助约束固定目标物体；轻微非承重擦碰不单独否决。",
+          "parameters": {}
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "物体相对指定支撑稳定；使用目标支撑参考系与抗抖动协议。",
+          "parameters": {}
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [
+        "no_prohibited_neighbor_drop"
+      ],
+      "notes": "保留目标层/槽身份；不把整个货架包围盒当作目标空位。"
+    },
+    {
+      "id": "R06",
+      "name": "弯腰提起地上购物篮，放到收银台",
+      "outcome_summary": "整篮由 R01 收银台实际台面在篮底附近支撑、释放并稳定。",
+      "bindings": {
+        "object_ids": [
+          "R07",
+          "R01"
+        ],
+        "scene": "retail",
+        "goal_geometry_reference": {},
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "物体位于R01收银台实际台面的有效目标区域。",
+          "parameters": {}
+        },
+        {
+          "id": "support",
+          "kind": "state",
+          "requirement": "R01收银台实际台面的实际承载部分提供稳定支撑；侧壁擦碰、挂沿或其他物体托住不算。",
+          "parameters": {}
+        },
+        {
+          "id": "released",
+          "kind": "state",
+          "requirement": "机器人不再承重、夹持或通过辅助约束固定目标物体；轻微非承重擦碰不单独否决。",
+          "parameters": {}
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "物体相对指定支撑稳定；使用目标支撑参考系与抗抖动协议。",
+          "parameters": {}
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": "允许边缘悬出；仅把手挂台或侧壁擦碰不通过，不要求历史提手接触。"
+    },
+    {
+      "id": "R07",
+      "name": "打开带把手冰柜门，取饮料放到柜台",
+      "outcome_summary": "同一指定饮料从冰柜转移到指定柜台，受台面支撑、释放并稳定。",
+      "bindings": {
+        "object_ids": [
+          "R06_hinge",
+          "R12",
+          "R01"
+        ],
+        "scene": "retail",
+        "goal_geometry_reference": {
+          "placement": {
+            "R01": {
+              "local_min": [
+                -1.0,
+                -0.39999996,
+                0.909999997
+              ],
+              "local_max": [
+                1.0,
+                0.39999996,
+                1.509999997
+              ],
+              "support_geom": "retail_c252"
+            }
+          }
+        },
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "物体位于指定收银台实际台面的有效目标区域。",
+          "parameters": {}
+        },
+        {
+          "id": "support",
+          "kind": "state",
+          "requirement": "指定收银台实际台面的实际承载部分提供稳定支撑；侧壁擦碰、挂沿或其他物体托住不算。",
+          "parameters": {}
+        },
+        {
+          "id": "released",
+          "kind": "state",
+          "requirement": "机器人不再承重、夹持或通过辅助约束固定目标物体；轻微非承重擦碰不单独否决。",
+          "parameters": {}
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "物体相对指定支撑稳定；使用目标支撑参考系与抗抖动协议。",
+          "parameters": {}
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": "取消开门和抓取记录门槛，不要求关冰柜。旧rubric对象列表R02与当前实际目标R01不一致，采用核验后的实际目标，冻结绑定。"
+    },
+    {
+      "id": "R08",
+      "name": "用扫码枪扫描箱子顶部条形码，光轴有效命中即可。",
+      "outcome_summary": "本回合发生一次正确条码的有效光学命中。",
+      "bindings": {
+        "object_ids": [
+          "R_scanner",
+          "R_barcode_box"
+        ],
+        "scene": "retail",
+        "goal_geometry_reference": {
+          "barcode_scan": {
+            "scanner": "R_scanner",
+            "box": "R_barcode_box",
+            "optical_origin": [
+              0.115,
+              0,
+              0.195
+            ],
+            "optical_axis": [
+              1,
+              0,
+              0
+            ],
+            "barcode_center": [
+              0,
+              0,
+              0.1306
+            ],
+            "barcode_normal": [
+              0,
+              0,
+              1
+            ],
+            "barcode_u": [
+              1,
+              0,
+              0
+            ],
+            "barcode_v": [
+              0,
+              1,
+              0
+            ],
+            "barcode_size": [
+              0.2,
+              0.13
+            ],
+            "barcode_value": "HB-R11-20261121"
+          }
+        },
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 0.0,
+      "success_all": [
+        {
+          "id": "barcode_hit",
+          "kind": "event",
+          "requirement": "真实光轴从正面无遮挡命中HB-R11-20261121，距离4–45厘米。",
+          "parameters": {
+            "barcode": "HB-R11-20261121",
+            "min_distance_m": 0.04,
+            "max_distance_m": 0.45
+          }
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": "有效事件即时锁存；不要求抓起、手持、驻留、之后继续对准。"
+    },
+    {
+      "id": "R09",
+      "name": "弯腰取出货架最下层盒装商品，放到靠墙购物篮里",
+      "outcome_summary": "从最下层允许候选中选定的同一盒商品在靠墙购物篮内受支撑、释放并稳定。",
+      "bindings": {
+        "object_ids": [
+          "R11",
+          "R13"
+        ],
+        "scene": "retail",
+        "goal_geometry_reference": {},
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation",
+        "candidate_selection": "all_declared_matching_objects_initially_in_designated_source; freeze identity set before actions",
+        "current_snapshot_candidates": [
+          "SHOP_STOCK_008",
+          "R11"
+        ]
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "物体完整位于靠墙指定购物篮的有效目标区域。",
+          "parameters": {},
+          "same_entity_group": "selected_candidate"
+        },
+        {
+          "id": "support",
+          "kind": "state",
+          "requirement": "靠墙指定购物篮的实际承载部分提供稳定支撑；侧壁擦碰、挂沿或其他物体托住不算。",
+          "parameters": {},
+          "same_entity_group": "selected_candidate"
+        },
+        {
+          "id": "released",
+          "kind": "state",
+          "requirement": "机器人不再承重、夹持或通过辅助约束固定目标物体；轻微非承重擦碰不单独否决。",
+          "parameters": {},
+          "same_entity_group": "selected_candidate"
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "物体相对指定支撑稳定；使用目标支撑参考系与抗抖动协议。",
+          "parameters": {},
+          "same_entity_group": "selected_candidate"
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [
+        "no_prohibited_shelf_disturbance"
+      ],
+      "notes": "按初态真实底层候选集合逐个验收；不必先被抓取阶段选中，也不能混用不同物体的证据。"
+    },
+    {
+      "id": "R10",
+      "name": "将购物车推到收银台停靠区，将车内两个盒装商品放到收银台",
+      "outcome_summary": "购物车本回合实际到过指定停靠区；两个指定盒最终同时在指定收银台受支撑、释放并稳定。",
+      "bindings": {
+        "object_ids": [
+          "R10_shopping_cart",
+          "R20",
+          "R23",
+          "R01"
+        ],
+        "scene": "retail",
+        "goal_geometry_reference": {
+          "placement": {
+            "R01": {
+              "local_min": [
+                -1.02,
+                -0.42,
+                0.91
+              ],
+              "local_max": [
+                1.02,
+                0.42,
+                1.35
+              ],
+              "support_geom": "retail_c252",
+              "region_role": "navigation_reference_only"
+            },
+            "R10_shopping_cart": {
+              "local_min": [
+                -0.23,
+                -0.215,
+                0.55
+              ],
+              "local_max": [
+                0.31,
+                0.215,
+                0.82
+              ]
+            }
+          },
+          "push": {
+            "R10_shopping_cart": {
+              "position_xy": [
+                3.18,
+                1.5
+              ],
+              "radius": 0.3
+            }
+          },
+          "r10_dock": {
+            "dock_xy": [
+              3.18,
+              1.5
+            ],
+            "checkout_body": "R01",
+            "checkout_support_geom": "retail_c252",
+            "dock_radius_m": 0.3,
+            "cargo_ids": [
+              "R20",
+              "R23"
+            ]
+          }
+        },
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "cart_arrived",
+          "kind": "event",
+          "requirement": "指定车由合法初态实际进入停靠区；位置轨迹或实时位置事件即可，不要求推把、80%受控路程、1.2米推进或驻留。",
+          "parameters": {
+            "goal_radius_m": 0.3
+          }
+        },
+        {
+          "id": "both_boxes_location",
+          "kind": "state",
+          "requirement": "两个指定盒均位于指定收银台实际台面，身份正确。",
+          "parameters": {}
+        },
+        {
+          "id": "both_boxes_support",
+          "kind": "state",
+          "requirement": "两盒均由指定台面实际承重，不以叠放在另一盒上代替台面支撑。",
+          "parameters": {}
+        },
+        {
+          "id": "both_boxes_released",
+          "kind": "state",
+          "requirement": "机器人已释放两盒。",
+          "parameters": {}
+        },
+        {
+          "id": "both_boxes_stable",
+          "kind": "state",
+          "requirement": "两盒在同一个确认窗口内同时稳定。",
+          "parameters": {}
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": "到区是任务结果事件而非评分阶段；到区后车位不再限制。无取放顺序、逐箱获取记录要求。若只剩末帧而车已离区，不能凭空补到区事件，应复核。"
+    },
+    {
+      "id": "I01",
+      "name": "从面对靠右墙零件桌时左侧的带毂链轮宽浅料盒中取出一个平放零件，放入旁边唯一小推车上的接收盒",
+      "outcome_summary": "一个合法带毂链轮完整进入共用接收盒，由盒底支撑、释放并稳定。",
+      "bindings": {
+        "object_ids": [
+          "F31_part_4_0",
+          "F32_bin",
+          "F31_bin_4",
+          "F32_cart"
+        ],
+        "scene": "factory",
+        "goal_geometry_reference": {
+          "placement": {
+            "F32_bin": {
+              "local_min": [
+                -0.171,
+                -0.286,
+                0.006
+              ],
+              "local_max": [
+                0.171,
+                0.286,
+                0.07100000000000001
+              ]
+            }
+          }
+        },
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation",
+        "candidate_selection": "all_declared_matching_objects_initially_in_designated_source; freeze identity set before actions",
+        "current_snapshot_candidates": [
+          "F31_part_4_0",
+          "F31_part_4_1"
+        ]
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "物体完整位于唯一小推车的共用接收盒的有效目标区域。",
+          "parameters": {},
+          "same_entity_group": "selected_candidate"
+        },
+        {
+          "id": "support",
+          "kind": "state",
+          "requirement": "唯一小推车的共用接收盒的实际承载部分提供稳定支撑；侧壁擦碰、挂沿或其他物体托住不算。",
+          "parameters": {},
+          "same_entity_group": "selected_candidate"
+        },
+        {
+          "id": "released",
+          "kind": "state",
+          "requirement": "机器人不再承重、夹持或通过辅助约束固定目标物体；轻微非承重擦碰不单独否决。",
+          "parameters": {},
+          "same_entity_group": "selected_candidate"
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "物体相对指定支撑稳定；使用目标支撑参考系与抗抖动协议。",
+          "parameters": {},
+          "same_entity_group": "selected_candidate"
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": "按本回合实际生成且初态位于正确源料盒的同类候选全集验收，不硬编码旧文案12/6件或某个part_0；不要求先检测抓起、离盒和到盒上方。"
+    },
+    {
+      "id": "I02",
+      "name": "从面对靠右墙零件桌时左侧的多孔气动歧管宽浅料盒中取出一个平放零件，放入旁边唯一小推车上的接收盒",
+      "outcome_summary": "一个合法多孔气动歧管完整进入共用接收盒，由盒底支撑、释放并稳定。",
+      "bindings": {
+        "object_ids": [
+          "F31_part_5_0",
+          "F32_bin",
+          "F31_bin_5",
+          "F32_cart"
+        ],
+        "scene": "factory",
+        "goal_geometry_reference": {
+          "placement": {
+            "F32_bin": {
+              "local_min": [
+                -0.171,
+                -0.286,
+                0.006
+              ],
+              "local_max": [
+                0.171,
+                0.286,
+                0.07100000000000001
+              ]
+            }
+          }
+        },
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation",
+        "candidate_selection": "all_declared_matching_objects_initially_in_designated_source; freeze identity set before actions",
+        "current_snapshot_candidates": [
+          "F31_part_5_0",
+          "F31_part_5_1"
+        ]
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "物体完整位于唯一小推车的共用接收盒的有效目标区域。",
+          "parameters": {},
+          "same_entity_group": "selected_candidate"
+        },
+        {
+          "id": "support",
+          "kind": "state",
+          "requirement": "唯一小推车的共用接收盒的实际承载部分提供稳定支撑；侧壁擦碰、挂沿或其他物体托住不算。",
+          "parameters": {},
+          "same_entity_group": "selected_candidate"
+        },
+        {
+          "id": "released",
+          "kind": "state",
+          "requirement": "机器人不再承重、夹持或通过辅助约束固定目标物体；轻微非承重擦碰不单独否决。",
+          "parameters": {},
+          "same_entity_group": "selected_candidate"
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "物体相对指定支撑稳定；使用目标支撑参考系与抗抖动协议。",
+          "parameters": {},
+          "same_entity_group": "selected_candidate"
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": "按本回合实际生成且初态位于正确源料盒的同类候选全集验收，不硬编码旧文案12/6件或某个part_0；不要求先检测抓起、离盒和到盒上方。"
+    },
+    {
+      "id": "I03",
+      "name": "从面对靠右墙零件桌时左侧的桥形安装架宽浅料盒中取出一个平放零件，放入旁边唯一小推车上的接收盒",
+      "outcome_summary": "一个合法桥形安装架完整进入共用接收盒，由盒底支撑、释放并稳定。",
+      "bindings": {
+        "object_ids": [
+          "F31_part_6_0",
+          "F32_bin",
+          "F31_bin_6",
+          "F32_cart"
+        ],
+        "scene": "factory",
+        "goal_geometry_reference": {
+          "placement": {
+            "F32_bin": {
+              "local_min": [
+                -0.171,
+                -0.286,
+                0.006
+              ],
+              "local_max": [
+                0.171,
+                0.286,
+                0.07100000000000001
+              ]
+            }
+          }
+        },
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation",
+        "candidate_selection": "all_declared_matching_objects_initially_in_designated_source; freeze identity set before actions",
+        "current_snapshot_candidates": [
+          "F31_part_6_0",
+          "F31_part_6_1"
+        ]
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "物体完整位于唯一小推车的共用接收盒的有效目标区域。",
+          "parameters": {},
+          "same_entity_group": "selected_candidate"
+        },
+        {
+          "id": "support",
+          "kind": "state",
+          "requirement": "唯一小推车的共用接收盒的实际承载部分提供稳定支撑；侧壁擦碰、挂沿或其他物体托住不算。",
+          "parameters": {},
+          "same_entity_group": "selected_candidate"
+        },
+        {
+          "id": "released",
+          "kind": "state",
+          "requirement": "机器人不再承重、夹持或通过辅助约束固定目标物体；轻微非承重擦碰不单独否决。",
+          "parameters": {},
+          "same_entity_group": "selected_candidate"
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "物体相对指定支撑稳定；使用目标支撑参考系与抗抖动协议。",
+          "parameters": {},
+          "same_entity_group": "selected_candidate"
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": "按本回合实际生成且初态位于正确源料盒的同类候选全集验收，不硬编码旧文案12/6件或某个part_0；不要求先检测抓起、离盒和到盒上方。"
+    },
+    {
+      "id": "I04",
+      "name": "把货架纸箱抱到传送带",
+      "outcome_summary": "指定纸箱由指定传送带实际带面支撑，已释放，相对带面稳定。",
+      "bindings": {
+        "object_ids": [
+          "F09",
+          "F03"
+        ],
+        "scene": "factory",
+        "goal_geometry_reference": {},
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "物体位于指定传送带实际带面的有效目标区域。",
+          "parameters": {}
+        },
+        {
+          "id": "support",
+          "kind": "state",
+          "requirement": "指定传送带实际带面的实际承载部分提供稳定支撑；侧壁擦碰、挂沿或其他物体托住不算。",
+          "parameters": {}
+        },
+        {
+          "id": "released",
+          "kind": "state",
+          "requirement": "机器人不再承重、夹持或通过辅助约束固定目标物体；轻微非承重擦碰不单独否决。",
+          "parameters": {}
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "物体相对指定支撑稳定；使用目标支撑参考系与抗抖动协议。",
+          "parameters": {}
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": "使用带面参考系，随带匀速运动不算未稳；取消双臂、把手、离架净空及搬运阶段历史门槛。"
+    },
+    {
+      "id": "I05",
+      "name": "从传送带右侧双臂抱起中号纸箱，放到右侧货柜第二层的预留空位",
+      "outcome_summary": "指定纸箱在右侧货柜第二层预留空位受支撑、释放并稳定。",
+      "bindings": {
+        "object_ids": [
+          "F10",
+          "F04"
+        ],
+        "scene": "factory",
+        "goal_geometry_reference": {
+          "placement": {
+            "F04": {
+              "local_min": [
+                1.03,
+                -0.36,
+                0.75
+              ],
+              "local_max": [
+                1.47,
+                0.36,
+                1.15
+              ]
+            }
+          }
+        },
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "物体位于右侧货柜第二层指定预留空位的有效目标区域。",
+          "parameters": {}
+        },
+        {
+          "id": "support",
+          "kind": "state",
+          "requirement": "右侧货柜第二层指定预留空位的实际承载部分提供稳定支撑；侧壁擦碰、挂沿或其他物体托住不算。",
+          "parameters": {}
+        },
+        {
+          "id": "released",
+          "kind": "state",
+          "requirement": "机器人不再承重、夹持或通过辅助约束固定目标物体；轻微非承重擦碰不单独否决。",
+          "parameters": {}
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "物体相对指定支撑稳定；使用目标支撑参考系与抗抖动协议。",
+          "parameters": {}
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": "取消双臂搬运与先到柜前/上方等历史门槛。"
+    },
+    {
+      "id": "I06",
+      "name": "打开门并进入仓库",
+      "outcome_summary": "机器人经指定通道进入仓库，全身位于仓库侧并稳定站住。",
+      "bindings": {
+        "object_ids": [
+          "F07_hinge"
+        ],
+        "scene": "factory",
+        "goal_geometry_reference": {},
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "inside_warehouse",
+          "kind": "state",
+          "requirement": "机器人全身有效碰撞几何位于指定门平面仓库侧，身体不穿墙。",
+          "parameters": {
+            "plane_margin_m": 0.0
+          }
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "机器人由地面支撑并稳定；不要求额外走到某点。",
+          "parameters": {}
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": "不要求把手接触、固定开门角或门洞阶段标志。合法连续物理执行由全局有效性保证；门可关上。"
+    },
+    {
+      "id": "I07",
+      "name": "抱起码垛上的中号纸箱，放到货架上",
+      "outcome_summary": "指定码垛纸箱在目标货架受支撑、释放并稳定，邻箱未发生禁止性倾覆。",
+      "bindings": {
+        "object_ids": [
+          "PALLET_upper_S21_0_6",
+          "F02"
+        ],
+        "scene": "factory",
+        "goal_geometry_reference": {
+          "placement": {
+            "F02": {
+              "local_min": [
+                -1.5,
+                -0.4,
+                0.75
+              ],
+              "local_max": [
+                -0.8,
+                0.2,
+                1.3
+              ]
+            }
+          }
+        },
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "物体位于指定货架放置区的有效目标区域。",
+          "parameters": {}
+        },
+        {
+          "id": "support",
+          "kind": "state",
+          "requirement": "指定货架放置区的实际承载部分提供稳定支撑；侧壁擦碰、挂沿或其他物体托住不算。",
+          "parameters": {}
+        },
+        {
+          "id": "released",
+          "kind": "state",
+          "requirement": "机器人不再承重、夹持或通过辅助约束固定目标物体；轻微非承重擦碰不单独否决。",
+          "parameters": {}
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "物体相对指定支撑稳定；使用目标支撑参考系与抗抖动协议。",
+          "parameters": {}
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [
+        "no_prohibited_neighbor_topple"
+      ],
+      "notes": "取消双臂抓取历史门槛；旧F08别名与当前PALLET_upper_S21_0_6须通过初态身份绑定统一。"
+    },
+    {
+      "id": "I08",
+      "name": "推四轮手推车到传送带旁",
+      "outcome_summary": "指定四轮车在传送带旁目标区域正常落地并停稳。",
+      "bindings": {
+        "object_ids": [
+          "F06"
+        ],
+        "scene": "factory",
+        "goal_geometry_reference": {
+          "push": {
+            "F06": {
+              "position_xy": [
+                5.4,
+                5.6
+              ],
+              "destination": "F03"
+            }
+          }
+        },
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "指定四轮车参考点位于传送带旁冻结的目标区内。",
+          "parameters": {
+            "goal_radius_m": 0.2
+          }
+        },
+        {
+          "id": "ground_support",
+          "kind": "state",
+          "requirement": "车轮或椅轮整体由地面正常支撑，物体不被机器人抬着或倾覆。",
+          "parameters": {}
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "目标区内停稳并保持，路过区域不算；无历史抓把或最小推行路程门槛。",
+          "parameters": {}
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": "完全取消抓推把、第一阶段通过、推行距离与路线得分门槛；车动了但未到区不能成功。"
+    },
+    {
+      "id": "I09",
+      "name": "三个零件依次入筐，筐放双层小车上层，再推车到零件桌旁",
+      "outcome_summary": "三个指定零件均在同一筐内，筐在指定车上层受支撑且释放，车在零件桌旁目标区停稳。",
+      "bindings": {
+        "object_ids": [
+          "F13",
+          "F14",
+          "F15",
+          "F12",
+          "F05"
+        ],
+        "scene": "factory",
+        "goal_geometry_reference": {
+          "push": {
+            "F05": {
+              "position_xy": [
+                8.021904635995835,
+                1.2823500148103446
+              ]
+            }
+          }
+        },
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "指定双层车在零件桌旁目标区。",
+          "parameters": {
+            "goal_radius_m": 0.2
+          }
+        },
+        {
+          "id": "ground_support",
+          "kind": "state",
+          "requirement": "车轮或椅轮整体由地面正常支撑，物体不被机器人抬着或倾覆。",
+          "parameters": {}
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "目标区内停稳并保持，路过区域不算；无历史抓把或最小推行路程门槛。",
+          "parameters": {}
+        },
+        {
+          "id": "contents",
+          "kind": "state",
+          "requirement": "三个指定零件同时位于同一个筐内，不可互换身份或遗漏。",
+          "parameters": {}
+        },
+        {
+          "id": "upper_deck_support",
+          "kind": "state",
+          "requirement": "同一筐由指定车上层承载，箱/筐与内容物已释放并相对支撑稳定。",
+          "parameters": {}
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": "不要求先后顺序或抓把历史。旧文字终态要求停稳，但运行代码有arrival_only；本独立版明确按“停稳”定义，属于显式协议选择。"
+    },
+    {
+      "id": "I10",
+      "name": "双臂抱起传送带最左端的中号纸箱，搬到码垛右上角朝俯视图上方边缘外移10厘米的最上层指定空位，放稳并松手",
+      "outcome_summary": "同一指定纸箱在指定码垛最上层空位受下层箱实际支撑、释放并稳定。",
+      "bindings": {
+        "object_ids": [
+          "PALLET_upper_S21_1_15",
+          "S21_1_15",
+          "F03"
+        ],
+        "scene": "factory",
+        "goal_geometry_reference": {
+          "placement": {
+            "S21_1_15": {
+              "local_min": [
+                -0.068,
+                -0.068,
+                0.26
+              ],
+              "local_max": [
+                0.092,
+                0.092,
+                0.6
+              ],
+              "support_geoms": [
+                "factory_c357"
+              ]
+            }
+          }
+        },
+        "required_at_episode_start": [
+          "scene_asset_hash",
+          "semantic_to_body_geom_mapping",
+          "target_region_and_frame",
+          "initial_state_hash",
+          "deadline"
+        ],
+        "status": "reference_mapping_requires_episode_validation"
+      },
+      "confirmation_s": 1.0,
+      "success_all": [
+        {
+          "id": "location",
+          "kind": "state",
+          "requirement": "物体位于指定下层纸箱S21_1_15的顶部目标槽的有效目标区域。",
+          "parameters": {}
+        },
+        {
+          "id": "support",
+          "kind": "state",
+          "requirement": "指定下层纸箱S21_1_15的顶部目标槽的实际承载部分提供稳定支撑；侧壁擦碰、挂沿或其他物体托住不算。",
+          "parameters": {}
+        },
+        {
+          "id": "released",
+          "kind": "state",
+          "requirement": "机器人不再承重、夹持或通过辅助约束固定目标物体；轻微非承重擦碰不单独否决。",
+          "parameters": {}
+        },
+        {
+          "id": "stable",
+          "kind": "state",
+          "requirement": "物体相对指定支撑稳定；使用目标支撑参考系与抗抖动协议。",
+          "parameters": {}
+        },
+        {
+          "id": "slot",
+          "kind": "state",
+          "requirement": "纸箱质心投影在本回合冻结槽中心前后左右各8厘米范围；按真实顶面高度验收。",
+          "parameters": {
+            "half_extent_xy_m": 0.08
+          }
+        }
+      ],
+      "failure_at_deadline": "完整观察窗口内从未满足全部结果条件，且已排除漏采样、目标绑定歧义与成功锁存遗漏。",
+      "safety_guards": [],
+      "notes": "取消双臂抱起、4厘米抬升和目标上方阶段门槛；至少10%箱重的真实向上载荷可作为直接支撑证据，编号factory_c357只作当前资产映射，不作跨版本永久身份。"
+    }
+  ],
+  "revision": {
+    "parent_rules_sha256": "105ff4ec3458afe500dc1ce600c0731d6c6844656f09e354fc9b6eab216fa81c",
+    "changed_tasks": [
+      "H03"
+    ],
+    "retained_prior_overrides": [
+      "O04"
+    ],
+    "reason": "Accept stable released placement on dining table, including support by objects on the tabletop."
+  }
+}

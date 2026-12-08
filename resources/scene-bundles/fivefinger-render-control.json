@@ -2494,6 +2494,13 @@
       "bytes": 1899,
       "sha256": "ba823e24b1a86ff84f59d8bb923bb61cfa0dccf1af2e92384df58e403620ed94",
       "mode": 420
+    },
+    {
+      "path": "bundle/python/training_render_server.py",
+      "source": "runtime/scene-bundles/fivefinger-render-control/python/training_render_server.py",
+      "bytes": 12333,
+      "sha256": "1458f785c8a011562730ce778327b2df8162d1ce4cbf0eb36e42d4392646b599",
+      "mode": 420
     }
   ],
   "reconstructed_inventory_paths": [

@@ -77,10 +77,17 @@ def assemble(bundle_id,archive,output,repo=ROOT):
     if len(expected)!=len(spec['asset_files']):raise ValueError('Duplicate asset inventory path')
     codes={r['path']:r for r in spec['code_files']}
     if len(codes)!=len(spec['code_files']):raise ValueError('Duplicate code inventory path')
+    overrides={row['path']:row for row in spec.get('git_metadata_overrides',[])}
+    if len(overrides)!=len(spec.get('git_metadata_overrides',[])):raise ValueError('Duplicate Git metadata override')
+    for name,row in overrides.items():
+        if (name not in expected or name not in codes or not name.endswith('.json')
+                or row.get('asset_sha256')!=expected[name]['sha256']
+                or row.get('code_sha256')!=codes[name]['sha256']):
+            raise ValueError('Invalid explicit Git metadata override: '+name)
     for row in codes.values():
         check(repo,row,'source')
         if row['path'] in expected and any(row[k]!=expected[row['path']][k] for k in ('bytes','sha256')):
-            raise ValueError('Conflicting asset/code overlap: '+row['path'])
+            if row['path'] not in overrides:raise ValueError('Conflicting asset/code overlap: '+row['path'])
     output.parent.mkdir(parents=True,exist_ok=True)
     stage=Path(tempfile.mkdtemp(prefix=output.name+'.partial-',dir=output.parent))
     try:
@@ -112,7 +119,8 @@ def assemble(bundle_id,archive,output,repo=ROOT):
             raise ValueError('Asset source identity mismatch')
         for name,row in codes.items():
             target=safe(stage,name)
-            if target.exists():check(stage,row);continue
+            if target.exists() and name not in overrides:check(stage,row);continue
+            if name in overrides:check(stage,expected[name])
             target.parent.mkdir(parents=True,exist_ok=True)
             shutil.copyfile(check(repo,row,'source'),target);target.chmod(row.get('mode',0o644));check(stage,row)
         if {str(p.relative_to(stage)) for p in stage.rglob('*') if p.is_file()}!=set(expected)|set(codes):
@@ -122,7 +130,7 @@ def assemble(bundle_id,archive,output,repo=ROOT):
             code_inventory_sha256=hashlib.sha256(encoded(spec['code_files'])).hexdigest(),asset_files=len(expected),
             original_release_code_inventory_sha256=asset_manifest.get('code_inventory_sha256'),
             code_runtime_paths=len(codes),algorithms_copied_without_changes=True,
-            generated_runtime_manifests=spec['reconstructed_inventory_paths'])
+            generated_runtime_manifests=spec['reconstructed_inventory_paths'],git_metadata_overrides=list(overrides.values()))
         (stage/'SCENE_INSTALL.json').write_bytes(encoded(receipt))
         stage.rename(output)
         return receipt
