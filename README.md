@@ -17,7 +17,7 @@
 
 ## 📣 News
 
-- **December 7, 2026** — Split the four scene bundles into HF-hosted **v1.1 asset archives** and [Git-managed runtime code](docs/SCENE-ASSET-INSTALLATION.md). Algorithms can now be updated without republishing scene assets; previous mixed archives remain available at fixed historical revisions.
+- **December 7, 2026** — Split the four scene bundles into HF-hosted **v1.0 asset archives** and [Git-managed runtime code](docs/SCENE-ASSET-INSTALLATION.md). Algorithms can now be updated without republishing scene assets; previous mixed archives remain available at fixed historical revisions.
 - **December 7, 2026** — Released the official **HumanoidDojo** benchmark repository (`HumanoidDojo/HumanoidDojo-Benchmark`), official scene archives (`scenes/v1.0/` on [Hugging Face](https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes)), and the verified **XR-1 H01/01** Isaac Sim PathTracing reproduction pipeline (`portable/xr1_h01/`).
 - **December 2026** — Released the HumanoidDojo paper (`arXiv:2612.xxxxx`, link coming soon), [project webpage](https://humanoiddojo.github.io/), and [official leaderboard](https://humanoiddojo.github.io/leaderboard/).
 
@@ -66,14 +66,14 @@ python3 -m venv /path/to/workspace/cli-env
 ### 2. Datasets, Scenes & Model Entrypoints
 
 - **Dataset v4**: [HumanoidLab/HumanoidDojo](https://huggingface.co/datasets/HumanoidLab/HumanoidDojo) (50 demonstrations per task)
-- **Scene Assets (`v1.1`)**: [HumanoidLab/HumanoidDojo-Scenes](https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes) (`scenes/v1.1/`)
+- **Scene Assets (`v1.0`)**: [HumanoidLab/HumanoidDojo-Scenes](https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes) (`scenes/v1.0/`)
 
 ```bash
-# Download asset-only v1.1 scene bundles from Hugging Face
+# Download asset-only v1.0 scene bundles from Hugging Face
 pip install -U huggingface_hub
 hf download HumanoidLab/HumanoidDojo-Scenes \
   --repo-type dataset \
-  --include "scenes/v1.1/*" \
+  --include "scenes/v1.0/*" \
   --local-dir /path/to/workspace/scenes
 
 # Inspect datasets, models, and isolated training/inference CLI entries

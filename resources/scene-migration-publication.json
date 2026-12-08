@@ -1,13 +1,13 @@
 {
   "repository": "HumanoidLab/HumanoidDojo-Scenes",
   "previous_revision": "9a4300c44755ea0e873b09584b054265ef746cec",
-  "revision": "bb906c0f6f9b40966800a56ba08ab7184f2747cd",
-  "commit_url": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes/commit/bb906c0f6f9b40966800a56ba08ab7184f2747cd",
+  "revision": "2414552c6da55a5fd161cbc4ee0964c79456e8d1",
+  "commit_url": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes/commit/2414552c6da55a5fd161cbc4ee0964c79456e8d1",
   "code_revision": "a6b2332ced206b736c15c23e2dfa7a2017e7af40",
   "resources": [
     {
       "id": "fivefinger-cpu",
-      "path": "scenes/v1.1/fivefinger-cpu-assets.tar.gz",
+      "path": "scenes/v1.0/fivefinger-cpu-assets.tar.gz",
       "bytes": 1000548451,
       "sha256": "8dc971527ebfc3490e5d8b35983a33f91e21d9c0058a78564e5ca5a909c1c434",
       "asset_files": 847,
@@ -15,7 +15,7 @@
     },
     {
       "id": "fivefinger-render-control",
-      "path": "scenes/v1.1/fivefinger-render-control-assets.tar.gz",
+      "path": "scenes/v1.0/fivefinger-render-control-assets.tar.gz",
       "bytes": 558181650,
       "sha256": "666164433341ebfcd529eead123355430be308502c7bf45f5e63ded9dd35d569",
       "asset_files": 323,
@@ -23,7 +23,7 @@
     },
     {
       "id": "full40-render-control",
-      "path": "scenes/v1.1/full40-render-control-assets.tar.gz",
+      "path": "scenes/v1.0/full40-render-control-assets.tar.gz",
       "bytes": 2923795107,
       "sha256": "7c1e07ccd9601244c59e3aa9b1853854797e6b23ef99c5851cc9bb64e67580b9",
       "asset_files": 5430,
@@ -31,7 +31,7 @@
     },
     {
       "id": "xr1-h01-741-v1",
-      "path": "scenes/v1.1/xr1-h01-741-v1-assets.tar.gz",
+      "path": "scenes/v1.0/xr1-h01-741-v1-assets.tar.gz",
       "bytes": 675573728,
       "sha256": "e414d757f7e6a8ae3048395272701a72490dac98878835d9c099311fd8fc1173",
       "asset_files": 419,
@@ -46,25 +46,25 @@
   "remote_verification": {
     "status": "passed",
     "repository": "HumanoidLab/HumanoidDojo-Scenes",
-    "revision": "bb906c0f6f9b40966800a56ba08ab7184f2747cd",
+    "revision": "2414552c6da55a5fd161cbc4ee0964c79456e8d1",
     "archives": [
       {
-        "path": "scenes/v1.1/fivefinger-cpu-assets.tar.gz",
+        "path": "scenes/v1.0/fivefinger-cpu-assets.tar.gz",
         "bytes": 1000548451,
         "sha256": "8dc971527ebfc3490e5d8b35983a33f91e21d9c0058a78564e5ca5a909c1c434"
       },
       {
-        "path": "scenes/v1.1/fivefinger-render-control-assets.tar.gz",
+        "path": "scenes/v1.0/fivefinger-render-control-assets.tar.gz",
         "bytes": 558181650,
         "sha256": "666164433341ebfcd529eead123355430be308502c7bf45f5e63ded9dd35d569"
       },
       {
-        "path": "scenes/v1.1/full40-render-control-assets.tar.gz",
+        "path": "scenes/v1.0/full40-render-control-assets.tar.gz",
         "bytes": 2923795107,
         "sha256": "7c1e07ccd9601244c59e3aa9b1853854797e6b23ef99c5851cc9bb64e67580b9"
       },
       {
-        "path": "scenes/v1.1/xr1-h01-741-v1-assets.tar.gz",
+        "path": "scenes/v1.0/xr1-h01-741-v1-assets.tar.gz",
         "bytes": 675573728,
         "sha256": "e414d757f7e6a8ae3048395272701a72490dac98878835d9c099311fd8fc1173"
       }

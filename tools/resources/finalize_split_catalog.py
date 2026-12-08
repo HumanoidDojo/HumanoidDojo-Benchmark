@@ -18,7 +18,7 @@ def main():
  specs={p.stem:json.loads(p.read_text()) for p in (res/'scene-bundles').glob('*.json')}
  assert len(specs)==4
  for row in downloads['resources']:
-  spec=specs[row['id']];artifact=spec['asset_archive'];path='scenes/v1.1/'+artifact['filename']
+  spec=specs[row['id']];artifact=spec['asset_archive'];path='scenes/v1.0/'+artifact['filename']
   row.update(url=f"https://huggingface.co/datasets/{downloads['repository']}/resolve/{a.hf_revision}/{path}",bytes=artifact['bytes'],sha256=artifact['sha256'],revision=a.hf_revision,assets_only=True,assembly_tool='tools/assemble_scene_bundle.py')
   if row['id']=='xr1-h01-741-v1':row['scope']='H01 / frozen initial 01; HF assets plus Git runtime code; controller and policy weights acquired separately'
   entry=next((r for r in catalog['resources'] if r['id']==row['id']),None)
@@ -34,7 +34,7 @@ def main():
    assembly_tool='tools/assemble_scene_bundle.py',status='official_release_v1.1',inventory_audit='resources/scene-migration-validation.json',download_acceptance='resources/scene-migration-validation.json')
  write_json(res/'scene-downloads.json',downloads);write_json(res/'catalog.json',catalog)
  release=json.loads((legacy/'h01-release-v1.json').read_text());artifact=specs['xr1-h01-741-v1']['asset_archive'];release.update(id='xr1-h01-741-v2-assets',revision=a.hf_revision)
- release['scene']=dict(hub_path='scenes/v1.1/'+artifact['filename'],filename=artifact['filename'],bytes=artifact['bytes'],sha256=artifact['sha256'],assets_only=True,bundle_id='xr1-h01-741-v1')
+ release['scene']=dict(hub_path='scenes/v1.0/'+artifact['filename'],filename=artifact['filename'],bytes=artifact['bytes'],sha256=artifact['sha256'],assets_only=True,bundle_id='xr1-h01-741-v1')
  write_json(root/'portable/xr1_h01/release.json',release)
  print('Bound all four scene resources to HF revision',a.hf_revision)
 

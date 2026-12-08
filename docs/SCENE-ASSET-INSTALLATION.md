@@ -1,6 +1,6 @@
 # Install scene assets with Git-managed runtime code
 
-Scene release v1.1 separates resource files on Hugging Face from executable code
+Scene release v1.0 separates resource files on Hugging Face from executable code
 and operational configuration in this repository. Dataset trajectories, videos,
 TacMaps, robot geometry, scene models, textures and initial states stay on HF.
 The dataset repository itself is unchanged by this migration.
@@ -11,7 +11,7 @@ The dataset repository itself is unchanged by this migration.
 - `resources/scene-bundles/<bundle>.json`: exact mapping from Git source files and
   HF assets to their original runtime paths, including sizes and SHA256 hashes.
 - `resources/scene-downloads.json`: immutable HF asset archive downloads.
-- HF `scenes/v1.1/`: asset-only archives and asset manifests.
+- HF `scenes/v1.0/`: asset-only archives and asset manifests.
 - `resources/legacy/`: fixed historical references for previous mixed bundles.
 
 For example, five-finger TacMap generation is now maintained at

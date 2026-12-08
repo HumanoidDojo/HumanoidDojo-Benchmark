@@ -12,11 +12,11 @@ def main():
  p=argparse.ArgumentParser(description=__doc__);p.add_argument('--repo',type=Path,default=Path(__file__).resolve().parents[2]);p.add_argument('--output',type=Path,required=True);p.add_argument('--previous-readme',type=Path,required=True);p.add_argument('--code-commit',required=True);a=p.parse_args()
  specs=[json.loads(path.read_text()) for path in sorted((a.repo/'resources/scene-bundles').glob('*.json'))]
  assert len(specs)==4,'Build all four bundles before publishing'
- output=a.output;release=output/'scenes/v1.1';release.mkdir(parents=True,exist_ok=True)
+ output=a.output;release=output/'scenes/v1.0';release.mkdir(parents=True,exist_ok=True)
  rows=[];table=[];sums=[]
  descriptions={'full40-render-control':'40-task OpenUSD and MuJoCo assets for Apartment, Office, Factory and Retail','fivefinger-cpu':'S01–S04 Wuji-hand MuJoCo models, geometry and 80 initial states','fivefinger-render-control':'Store_Right80 OpenUSD, materials, textures and visual robot assets','xr1-h01-741-v1':'H01/01 reproduction scene, tokenizer assets and recorded reference data'}
  for spec in specs:
-  ident=spec['id'];artifact=spec['asset_archive'];filename=artifact['filename'];hub_path='scenes/v1.1/'+filename
+  ident=spec['id'];artifact=spec['asset_archive'];filename=artifact['filename'];hub_path='scenes/v1.0/'+filename
   row=dict(id=ident,path=hub_path,bytes=artifact['bytes'],sha256=artifact['sha256'],asset_files=len(spec['asset_files']),code_inventory='resources/scene-bundles/'+ident+'.json')
   rows.append(row);sums.append(artifact['sha256']+'  '+filename)
   table.append(f"| [{filename}]({hub_path}) | {descriptions[ident]} | {artifact['bytes']/1024**2:,.1f} MiB | `{artifact['sha256'][:16]}…` |")
@@ -25,7 +25,7 @@ def main():
  write_json(release/'scene-bundles.json',index);(release/'SHA256SUMS').write_text('\n'.join(sums)+'\n')
  old=a.previous_readme.read_text();prefix=old.split('## Scene Bundles')[0];suffix=old[old.index('## External Dependencies'):]
  prefix=prefix.replace('simulation, rendering, and control scene bundles','simulation and rendering scene assets').replace('**weight-free scene archives**','**asset-only, weight-free scene archives**')
- section='''## Scene Assets (`scenes/v1.1/`)
+ section='''## Scene Assets (`scenes/v1.0/`)
 
 Algorithms, control, tactile generation, scoring, rendering scripts and runtime
 configuration are maintained in GitHub. HF archives contain resource files and
@@ -36,22 +36,22 @@ attribution only. Install by combining these assets with the verified Git source
 '''+ '\n'.join(table)+f'''
 
 Code version: [`{a.code_commit[:12]}`](https://github.com/HumanoidDojo/HumanoidDojo-Benchmark/tree/{a.code_commit}).
-Complete identities are recorded in [scene-bundles.json](scenes/v1.1/scene-bundles.json)
-and [SHA256SUMS](scenes/v1.1/SHA256SUMS). All geometry, initial states and algorithm
+Complete identities are recorded in [scene-bundles.json](scenes/v1.0/scene-bundles.json)
+and [SHA256SUMS](scenes/v1.0/SHA256SUMS). All geometry, initial states and algorithm
 bytes are preserved by this separation; training datasets are unchanged.
 
 ## Download and assemble
 
 ```sh
 hf download HumanoidLab/HumanoidDojo-Scenes --repo-type dataset \\
-  --include "scenes/v1.1/*" --local-dir /absolute/downloads/dojo-scenes
+  --include "scenes/v1.0/*" --local-dir /absolute/downloads/dojo-scenes
 ```
 
 From the pinned GitHub checkout:
 
 ```sh
 python tools/assemble_scene_bundle.py --bundle fivefinger-cpu \\
-  --archive /absolute/downloads/dojo-scenes/scenes/v1.1/fivefinger-cpu-assets.tar.gz \\
+  --archive /absolute/downloads/dojo-scenes/scenes/v1.0/fivefinger-cpu-assets.tar.gz \\
   --output /absolute/workspaces/fivefinger-cpu
 ```
 
@@ -62,7 +62,7 @@ also assembles its split assets and code.
 
 ## Repository layout
 
-- `scenes/v1.1/`: four asset-only archives, asset inventories and checksums.
+- `scenes/v1.0/`: four asset-only archives, asset inventories and checksums.
 - `LICENSES/` and `THIRD_PARTY_NOTICES.md`: retained asset and upstream notices.
 - [HumanoidDojo-Benchmark](https://github.com/HumanoidDojo/HumanoidDojo-Benchmark):
   algorithms, runtime configuration, installers and tests.

@@ -35,7 +35,7 @@ Psi0 与 CLIP 权重的精确来源、版本、下载方法及全文件校验已
 
 场景包托管于 `HumanoidLab/HumanoidDojo-Scenes`（`scenes/v1.0/`），采用组件级混合许可（原创场景、配置与脚本为 Apache-2.0，第三方资产保留各自原许可），不能把整个资产包统一授权为 MIT；相关资产核查说明见 `docs/asset-license-review/`。
 
-v1.1 将场景资源保留在 HF 的 `scenes/v1.1/`，运行代码和配置迁入 Git 的 `runtime/scene-bundles/`，原许可证和声明随对应内容保留。上文的 v1.0 路径为历史交付位置；历史版本的固定引用见 `resources/legacy/`。本次拆分不改变任何组件的授权范围。
+v1.0 将场景资源保留在 HF 的 `scenes/v1.0/`，运行代码和配置迁入 Git 的 `runtime/scene-bundles/`，原许可证和声明随对应内容保留。上文的 v1.0 路径为历史交付位置；历史版本的固定引用见 `resources/legacy/`。本次拆分不改变任何组件的授权范围。
 
 ## 办公椅与地面最新核查状态
 

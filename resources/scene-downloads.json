@@ -1,42 +1,42 @@
 {
   "repository": "HumanoidLab/HumanoidDojo-Scenes",
-  "revision": "66e054328b5724611413c1299304cf70867bf2dc",
+  "revision": "2414552c6da55a5fd161cbc4ee0964c79456e8d1",
   "private": true,
   "resources": [
     {
       "id": "full40-render-control",
-      "url": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes/resolve/bbe2b098714f656ceede0386c07337ee6f358e3e/scenes/v1.1/full40-render-control-assets.tar.gz",
+      "url": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes/resolve/2414552c6da55a5fd161cbc4ee0964c79456e8d1/scenes/v1.0/full40-render-control-assets.tar.gz",
       "bytes": 2787447467,
       "sha256": "c09f5cdeba4b974fe21f9aa5a3f46f7e070220ed838dc7c3aff613617816f358",
       "download_enabled": true,
-      "revision": "bbe2b098714f656ceede0386c07337ee6f358e3e",
+      "revision": "2414552c6da55a5fd161cbc4ee0964c79456e8d1",
       "assets_only": true,
       "assembly_tool": "tools/assemble_scene_bundle.py"
     },
     {
       "id": "fivefinger-render-control",
-      "url": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes/resolve/bb906c0f6f9b40966800a56ba08ab7184f2747cd/scenes/v1.1/fivefinger-render-control-assets.tar.gz",
+      "url": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes/resolve/2414552c6da55a5fd161cbc4ee0964c79456e8d1/scenes/v1.0/fivefinger-render-control-assets.tar.gz",
       "bytes": 558181650,
       "sha256": "666164433341ebfcd529eead123355430be308502c7bf45f5e63ded9dd35d569",
       "download_enabled": true,
-      "revision": "bb906c0f6f9b40966800a56ba08ab7184f2747cd",
+      "revision": "2414552c6da55a5fd161cbc4ee0964c79456e8d1",
       "assets_only": true,
       "assembly_tool": "tools/assemble_scene_bundle.py"
     },
     {
       "id": "fivefinger-cpu",
-      "url": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes/resolve/66e054328b5724611413c1299304cf70867bf2dc/scenes/v1.1/fivefinger-cpu-assets.tar.gz",
+      "url": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes/resolve/2414552c6da55a5fd161cbc4ee0964c79456e8d1/scenes/v1.0/fivefinger-cpu-assets.tar.gz",
       "bytes": 1000549736,
       "sha256": "8edafa3756115fa48d05d3e3f4a9f3b7ff149ee59d6403b8e927111828f8ece5",
       "download_enabled": true,
-      "revision": "66e054328b5724611413c1299304cf70867bf2dc",
+      "revision": "2414552c6da55a5fd161cbc4ee0964c79456e8d1",
       "assets_only": true,
       "assembly_tool": "tools/assemble_scene_bundle.py"
     },
     {
       "id": "xr1-h01-741-v1",
-      "revision": "bb906c0f6f9b40966800a56ba08ab7184f2747cd",
-      "url": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes/resolve/bb906c0f6f9b40966800a56ba08ab7184f2747cd/scenes/v1.1/xr1-h01-741-v1-assets.tar.gz",
+      "revision": "2414552c6da55a5fd161cbc4ee0964c79456e8d1",
+      "url": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes/resolve/2414552c6da55a5fd161cbc4ee0964c79456e8d1/scenes/v1.0/xr1-h01-741-v1-assets.tar.gz",
       "bytes": 675573728,
       "sha256": "e414d757f7e6a8ae3048395272701a72490dac98878835d9c099311fd8fc1173",
       "download_enabled": true,
