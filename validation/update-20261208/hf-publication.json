@@ -1,0 +1,14 @@
+{
+  "commit": "66e054328b5724611413c1299304cf70867bf2dc",
+  "url": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes/commit/66e054328b5724611413c1299304cf70867bf2dc",
+  "parent": "2aafafae85d3e90be9f6e2b6cdce99670840ebf7",
+  "files": [
+    "README.md",
+    "scenes/v1.1/README.md",
+    "scenes/v1.1/SHA256SUMS",
+    "scenes/v1.1/scene-bundles.json",
+    "scenes/v1.1/manifests/fivefinger-cpu-assets.json",
+    "scenes/v1.1/fivefinger-cpu-assets.tar.gz"
+  ],
+  "code_commit": "e527db5194b75ef239836b4aa83e35b731d5f542"
+}

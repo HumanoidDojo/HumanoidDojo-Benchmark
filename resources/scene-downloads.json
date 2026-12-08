@@ -1,6 +1,6 @@
 {
   "repository": "HumanoidLab/HumanoidDojo-Scenes",
-  "revision": "bb906c0f6f9b40966800a56ba08ab7184f2747cd",
+  "revision": "66e054328b5724611413c1299304cf70867bf2dc",
   "private": true,
   "resources": [
     {
@@ -25,11 +25,11 @@
     },
     {
       "id": "fivefinger-cpu",
-      "url": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes/resolve/bb906c0f6f9b40966800a56ba08ab7184f2747cd/scenes/v1.1/fivefinger-cpu-assets.tar.gz",
-      "bytes": 1000548451,
-      "sha256": "8dc971527ebfc3490e5d8b35983a33f91e21d9c0058a78564e5ca5a909c1c434",
+      "url": "https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes/resolve/66e054328b5724611413c1299304cf70867bf2dc/scenes/v1.1/fivefinger-cpu-assets.tar.gz",
+      "bytes": 1000549736,
+      "sha256": "8edafa3756115fa48d05d3e3f4a9f3b7ff149ee59d6403b8e927111828f8ece5",
       "download_enabled": true,
-      "revision": "bb906c0f6f9b40966800a56ba08ab7184f2747cd",
+      "revision": "66e054328b5724611413c1299304cf70867bf2dc",
       "assets_only": true,
       "assembly_tool": "tools/assemble_scene_bundle.py"
     },

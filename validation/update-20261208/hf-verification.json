@@ -1,0 +1,38 @@
+{
+  "commit": "66e054328b5724611413c1299304cf70867bf2dc",
+  "private": true,
+  "archive": {
+    "path": "scenes/v1.1/fivefinger-cpu-assets.tar.gz",
+    "bytes": 1000549736,
+    "sha256": "8edafa3756115fa48d05d3e3f4a9f3b7ff149ee59d6403b8e927111828f8ece5",
+    "verification": "Remote content-addressed LFS metadata equals complete local archive SHA256; local archive successfully assembled. Full post-publication network readback not completed."
+  },
+  "full_remote_archive_readback": false,
+  "metadata_files": [
+    {
+      "path": "README.md",
+      "sha256": "d1ce42d9faf7aaab677acf368ef1dca19373a4c9e9ac62cbe13295c5a6cdf04c",
+      "bytes": 14113
+    },
+    {
+      "path": "scenes/v1.1/README.md",
+      "sha256": "ff390d58cb765e4f5ecb0f660a91fb4c4ce1cce6ba9bc23221797ee6641efa7e",
+      "bytes": 1716
+    },
+    {
+      "path": "scenes/v1.1/SHA256SUMS",
+      "sha256": "6304dff436c8a0f085e7b067624a5645c49f443b7360b5303e5c23fda40f593e",
+      "bytes": 398
+    },
+    {
+      "path": "scenes/v1.1/scene-bundles.json",
+      "sha256": "bb6c67cc4bb2b0a3f2dee92edb5262f7971a64eace872bbc0acb59692709b6c5",
+      "bytes": 1539
+    },
+    {
+      "path": "scenes/v1.1/manifests/fivefinger-cpu-assets.json",
+      "sha256": "887934f3ab1e1f6dd37d5e49eeadb1ae717be09b9b466ed5ae6907fab099b2d0",
+      "bytes": 191031
+    }
+  ]
+}
