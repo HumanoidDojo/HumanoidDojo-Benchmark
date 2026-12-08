@@ -6,7 +6,7 @@
       "id": "dataset-v4",
       "revision": "40ac5eceae431d9e6c55fd044b380a146c682b39",
       "repository": "HumanoidLab/HumanoidDojo",
-      "manifest": "datasets/v4/manifest.json",
+      "manifest": "datasets/v1.0/manifest.json",
       "manifest_location": "candidate_root",
       "files": 10618,
       "bytes": 20251307179,

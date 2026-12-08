@@ -11,7 +11,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -I -B tools/check_candidate.py
-      - run: python -I -B tools/test_dataset_v4.py
+      - run: python -I -B tools/test_dataset.py
       - run: python -I -B tests/test_methods_cli.py
       - run: python -I -B tests/test_conversion_boundaries.py
       - run: python -I -B tests/test_resource_manifest_audit.py

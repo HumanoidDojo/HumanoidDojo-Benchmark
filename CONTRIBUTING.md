@@ -17,7 +17,7 @@ Thank you for your interest in contributing to **HumanoidDojo**! We welcome bug 
 
 ```bash
 python3 -I -B tools/check_candidate.py
-python3 -I -B tools/test_dataset_v4.py
+python3 -I -B tools/test_dataset.py
 python3 -I -B tests/test_methods_cli.py
 python3 -I -B tests/test_conversion_boundaries.py
 python3 -I -B tests/test_resource_manifest_audit.py

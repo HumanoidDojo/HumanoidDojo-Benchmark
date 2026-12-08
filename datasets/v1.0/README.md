@@ -1,6 +1,6 @@
 > rc4 归档资料：下文保留父候选的操作与验收描述，不表示本方法目录具备相同运行能力。请先阅读[当前范围](../../docs/CURRENT-SCOPE.md)；以根 README 的入口说明为准。
 
-# Dataset.v4：固定版本下载与校验
+# HumanoidDojo Dataset (v1.0)：固定版本下载与校验
 
 `files.json` 冻结全部 **10,618 个文件、20,251,307,179 字节**；`manifest.json` 绑定 Hugging Face 数据仓库 `HumanoidLab/HumanoidDojo`、revision `40ac5eceae431d9e6c55fd044b380a146c682b39`、完整清单哈希和小样本选择。数据本体不打包进 Git 仓库。
 
@@ -14,16 +14,16 @@
 
 ```bash
 DOWNLOAD='/srv/dojo-downloads/h01-episode0'
-/usr/bin/python3 -I -B tools/dataset_v4.py download \
+/usr/bin/python3 -I -B tools/dataset.py download \
   --bundle h01-episode0 --output "$DOWNLOAD"
-/usr/bin/python3 -I -B tools/dataset_v4.py verify \
+/usr/bin/python3 -I -B tools/dataset.py verify \
   --bundle h01-episode0 --output "$DOWNLOAD"
 ```
 
 2026-12-06 已通过该固定版本的授权小样本下载及隔离转换，6 个文件全部匹配 SHA256；匿名访问尚未通过。若数据仓库仍受限，使用有读取权限的凭据文件显式下载：
 
 ```bash
-/usr/bin/python3 -I -B tools/dataset_v4.py download \
+/usr/bin/python3 -I -B tools/dataset.py download \
   --bundle h01-episode0 --output "$DOWNLOAD" \
   --token-file /secure/path/huggingface-token
 ```
@@ -47,10 +47,10 @@ DOWNLOAD='/srv/dojo-downloads/h01-episode0'
 明确指定 `--bundle full` 才下载全量约 20.25 GB：
 
 ```bash
-/usr/bin/python3 -I -B tools/dataset_v4.py download \
-  --bundle full --output /srv/dojo-downloads/v4-full
-/usr/bin/python3 -I -B tools/dataset_v4.py verify \
-  --bundle full --output /srv/dojo-downloads/v4-full
+/usr/bin/python3 -I -B tools/dataset.py download \
+  --bundle full --output /srv/dojo-downloads/v1.0-full
+/usr/bin/python3 -I -B tools/dataset.py verify \
+  --bundle full --output /srv/dojo-downloads/v1.0-full
 ```
 
 受限访问时同样显式传入 `--token-file`。本轮没有全量重新下载，不能把小样本测试表述为全量网络交付验收。

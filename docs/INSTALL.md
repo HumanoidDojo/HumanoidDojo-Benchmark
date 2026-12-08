@@ -4,7 +4,7 @@
 
 ```bash
 python -I -B tools/check_candidate.py
-python -I -B tools/test_dataset_v4.py
+python -I -B tools/test_dataset.py
 python -I -B tests/test_methods_cli.py
 python -I -B tests/test_conversion_boundaries.py
 ```

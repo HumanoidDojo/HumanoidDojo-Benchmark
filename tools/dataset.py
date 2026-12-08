@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Download/verify frozen Dataset.v4 resources; stdlib only, no implicit credentials/cache."""
+"""Download/verify frozen HumanoidDojo dataset (v1.0) resources; stdlib only, no implicit credentials/cache."""
 import argparse
 import datetime
 import hashlib
@@ -28,7 +28,7 @@ def digest(path):
     return h.hexdigest()
 
 def selection(bundle):
-    source=ROOT/'datasets/v4'
+    source=ROOT/'datasets/v1.0'
     manifest=json.loads((source/'manifest.json').read_text())
     if digest(source/'files.json') != manifest['files_manifest_sha256']:
         raise ValueError('Dataset file manifest hash mismatch')
@@ -148,7 +148,7 @@ def download(bundle, output, token_file=None):
         verify_dataset(dataset,files)
         receipt=dict(status='passed',bundle=bundle,repository=manifest['repository'],revision=manifest['revision'],
                      snapshot_id=manifest['snapshot_id'],files_manifest_sha256=manifest['files_manifest_sha256'],
-                     download_manifest_sha256=digest(ROOT/'datasets/v4/manifest.json'),files=len(files),bytes=total,
+                     download_manifest_sha256=digest(ROOT/'datasets/v1.0/manifest.json'),files=len(files),bytes=total,
                      access_mode='explicit_token' if token else 'anonymous',local_cache_used=False,
                      storage_layout='percent-escaped-components-v1',
                      source_task_path=storage_path(manifest['bundles'][bundle]['source_task_path']) if bundle!='full' else None,
@@ -173,7 +173,7 @@ def main():
     parser.add_argument('--token-file',type=Path,help='explicit credential file, read only for download; never stored or passed to the converter')
     args=parser.parse_args()
     if not sys.flags.isolated or not sys.flags.dont_write_bytecode:
-        parser.error('Use /usr/bin/python3 -I -B tools/dataset_v4.py ...')
+        parser.error('Use /usr/bin/python3 -I -B tools/dataset.py ...')
     if not args.output.is_absolute(): parser.error('--output must be absolute')
     if args.mode=='verify':
         if args.token_file: parser.error('verify is offline and does not accept credentials')

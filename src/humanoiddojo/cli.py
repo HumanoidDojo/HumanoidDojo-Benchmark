@@ -48,9 +48,9 @@ def main():
         if args.command not in ('data', 'convert', 'conversion-deps', 'training-source', 'training-deps', 'training-wheelhouse', 'training-preflight', 'train', 'infer', 'scenes') and args.arguments:
             raise ValueError('Unexpected arguments for ' + args.command)
         if args.command == 'doctor':
-            for relative in ('tools/dataset_v4.py', 'tools/check_candidate.py',
-                             'benchmark/public/tasks.json', 'datasets/v4/files.json',
-                             'datasets/v4/manifest.json', 'resources/model-status.json',
+            for relative in ('tools/dataset.py', 'tools/check_candidate.py',
+                             'benchmark/public/tasks.json', 'datasets/v1.0/files.json',
+                             'datasets/v1.0/manifest.json', 'resources/model-status.json',
                              'portable/psi0/cpu/run.py', 'portable/psi0/cpu/worker.py',
                              'portable/psi0/cpu/dependencies.py', 'portable/psi0/cpu/dependencies.json',
                              'portable/psi0/cpu/implementation.json',
@@ -77,7 +77,7 @@ def main():
         elif args.command == 'dependencies':
             print(json.dumps(status, ensure_ascii=False, indent=2))
         else:
-            script = inside(root, {'data': 'tools/dataset_v4.py',
+            script = inside(root, {'data': 'tools/dataset.py',
                                    'conversion-deps': 'portable/psi0/cpu/dependencies.py',
                                    'convert': 'portable/psi0/cpu/run.py',
                                    'training-source': 'portable/psi0/source-reconstruction/source.py',

@@ -34,7 +34,7 @@
 - 🖐️ **Dexterous-hand & tactile sensing suites** — includes specialized dexterous manipulation protocols with `3×11` Dex3-1 and `24×32` Wuji Hand contact-depth tactile maps (`TacMaps`).
 - 🎥 **Verified Isaac Sim PathTracing reproduction** — ships a turnkey reproduction entry ([`portable/xr1_h01/README.md`](portable/xr1_h01/README.md)) for XR-1 H01/01 with pinned Hugging Face commits, SHA-256 verification, official NVIDIA GEAR-SONIC controllers, and Dockerized runtime.
 - 🧠 **Unified multi-model baseline recipes** — provides isolated training/inference entries and method archives for 8 generalist policies (`π0.5`, `GR00T`, `Psi0`, `XR-1`, `FastWAM`, `Xiaomi-Robotics-1`, `StarVLA`, `OpenWAM`), with per-model status tracked in [`resources/model-status.json`](resources/model-status.json).
-- 🛡️ **Zero-dependency verification CLI** — lightweight Python 3.10+ CLI (`humanoiddojo`) for environment diagnostics, Dataset v4 manifest inspection, SHA-256-verified scene downloads, and isolated training/inference dispatch.
+- 🛡️ **Zero-dependency verification CLI** — lightweight Python 3.10+ CLI (`humanoiddojo`) for environment diagnostics, Dataset (v1.0) manifest inspection, SHA-256-verified scene downloads, and isolated training/inference dispatch.
 
 ## 📊 Benchmark Suites
 
@@ -65,7 +65,7 @@ python3 -m venv /path/to/workspace/cli-env
 
 ### 2. Datasets, Scenes & Model Entrypoints
 
-- **Dataset v4**: [HumanoidLab/HumanoidDojo](https://huggingface.co/datasets/HumanoidLab/HumanoidDojo) (50 demonstrations per task)
+- **Dataset (v1.0)**: [HumanoidLab/HumanoidDojo](https://huggingface.co/datasets/HumanoidLab/HumanoidDojo) (50 demonstrations per task)
 - **Scene Assets (`v1.0`)**: [HumanoidLab/HumanoidDojo-Scenes](https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes) (`scenes/v1.0/`)
 
 ```bash
@@ -98,7 +98,7 @@ See the [XR-1 H01/01 Reproduction Guide](portable/xr1_h01/README.md) for end-to-
 | [Scene Asset Installation](docs/SCENE-ASSET-INSTALLATION.md) | Assemble HF scene resources with verified Git-managed code and configuration. |
 | [HF Resource Boundary](docs/HF-RESOURCE-BOUNDARY.md) | Verified scene inventories, manifest corrections, and file-level HF/GitHub separation plan. |
 | [Runtime Acceptance](docs/RUNTIME-ACCEPTANCE.md) | Minimal training and inference verification records across supported baseline policies. |
-| [Training Preparation](docs/TRAINING-PREPARATION.md) | Isolated worker setup, Dataset v4 preparation, and external weight acquisition. |
+| [Training Preparation](docs/TRAINING-PREPARATION.md) | Isolated worker setup, Dataset (v1.0) preparation, and external weight acquisition. |
 | [Current Scope](docs/CURRENT-SCOPE.md) | Detailed breakdown of verified modules, supported models, and release boundaries. |
 | [CPU Quickstart](docs/QUICKSTART.md) | Containerized CPU verification workflow for task numbering, scenes, and scoring contracts. |
 | [Third-Party Licenses](THIRD_PARTY.md) | Upstream model, simulator, and asset license attributions and notices. |
@@ -109,7 +109,7 @@ See the [XR-1 H01/01 Reproduction Guide](portable/xr1_h01/README.md) for end-to-
 src/               humanoiddojo CLI package source
 dist/              prebuilt zero-dependency CLI wheel
 benchmark/         task definitions (40 core tasks / 129 stages), manifests, and model method archives
-datasets/          Dataset v4 file manifests and checksums
+datasets/          Dataset (v1.0) file manifests and checksums
 policies/          isolated policy wrappers and runtime configs
 portable/          turnkey reproduction pipelines (xr1_h01, psi0, xr1, native model snapshots)
 runtime/           Git-managed scene runtime code and configuration

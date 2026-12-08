@@ -9,8 +9,8 @@
     },
     {
       "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
-      "bytes": 1145,
-      "sha256": "8b1a946b1a90ce925ace88146a74cf0675ff801058dc0b78319280904fad165b"
+      "bytes": 1149,
+      "sha256": "c29e703f2137595f8c42c4b035363d4c4a0b81748243ce015f9b04199771368d"
     },
     {
       "path": ".github/ISSUE_TEMPLATE/config.yml",
@@ -24,8 +24,8 @@
     },
     {
       "path": ".github/workflows/cpu-contracts.yml",
-      "bytes": 916,
-      "sha256": "3098f2fe9b5076ae75f3cef74e968f14265fca1ecc50c7af11da266d5165fee9"
+      "bytes": 913,
+      "sha256": "5a032ba733fc5948b08f2c4cc5ce092b3b1fba8a5463cbdff6b73fbd702473fc"
     },
     {
       "path": ".gitignore",
@@ -34,8 +34,8 @@
     },
     {
       "path": "CONTRIBUTING.md",
-      "bytes": 1840,
-      "sha256": "aa50232c3bd2996b44a286f2c8327426c114a078ed1e196fbef0726c092ce2b0"
+      "bytes": 1837,
+      "sha256": "f62df29788f19f9c6234b24128b22747b97995dd3b9171d9d8aa3b6a9ed44a61"
     },
     {
       "path": "LICENSE",
@@ -54,8 +54,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 12472,
-      "sha256": "a973751e92a72a717eb08b1350edb5219b6538a17f180ec1d3ad345115a0fb6e"
+      "bytes": 12488,
+      "sha256": "0a7f92106340c7b7a23bff9a9219ed317165deb4b018d49d5ccc48d1200b49f4"
     },
     {
       "path": "THIRD_PARTY.md",
@@ -7808,24 +7808,24 @@
       "sha256": "942645b6b45d82414510cd19be467ad97d6f3ca24eb65c046faee39ed9b142c3"
     },
     {
-      "path": "datasets/v4/README.md",
-      "bytes": 4317,
-      "sha256": "1c41bb43a6ec21e8d664caf9b9a1bf4e6c08b7444fc5959c525399015b2039c2"
+      "path": "datasets/v1.0/README.md",
+      "bytes": 4323,
+      "sha256": "f363bfc947650cf087e14e97be1df117c798a53ff77ba95cebd6ff49923dd363"
     },
     {
-      "path": "datasets/v4/files.json",
+      "path": "datasets/v1.0/files.json",
       "bytes": 2170422,
       "sha256": "0196c11924c95b1f53b1205722b2807807662f3601f94b3b49940f566cd7de81"
     },
     {
-      "path": "datasets/v4/manifest.json",
+      "path": "datasets/v1.0/manifest.json",
       "bytes": 1335,
       "sha256": "1e78f1c6fad347698226a283cd838817d0535108bbea0021fce69a8f6ce5dbc3"
     },
     {
       "path": "dist/humanoiddojo-0.1.0rc7-py3-none-any.whl",
-      "bytes": 4475,
-      "sha256": "d9d4dab2e857c57dd0acb1a9f5c1fe4a10f5d2c8ad7abb34a303af0dc5c5362a"
+      "bytes": 4471,
+      "sha256": "2e5fc01947cddfef6cf240d98b79e03e4cbfcbf7cc28901d2c96da489397513b"
     },
     {
       "path": "docs/ASSET-REVIEW-STATUS.md",
@@ -7854,8 +7854,8 @@
     },
     {
       "path": "docs/INSTALL.md",
-      "bytes": 680,
-      "sha256": "fc1c30e767f520eb6888bea3b7ce5641b82006d5cdf8f546856f116dd0378e60"
+      "bytes": 677,
+      "sha256": "8786d4b96e0b6b00507e13d70efdfe75e5a707eef389f23cfa043075f1e3ef84"
     },
     {
       "path": "docs/LICENSE-REVIEW.md",
@@ -17259,8 +17259,8 @@
     },
     {
       "path": "resources/catalog.json",
-      "bytes": 15273,
-      "sha256": "19f109688993234059229a994eb339543e39dbbcea52111efcd741a75c3d2aea"
+      "bytes": 15275,
+      "sha256": "03dd202c0adc191c4dc0160fba39957c057b2735c1b3deb8304a7159ec9d1025"
     },
     {
       "path": "resources/command-status.json",
@@ -17903,17 +17903,17 @@
       "sha256": "bbe230c6a5076a947d4459a2e6e6170ba1a08a0868de857566dc0c6d1d3c204b"
     },
     {
-      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/_fixed_render/task_entries/factory/\u4efb\u52a1\u52a0\u8f7d\u6765\u6e90.json",
+      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/_fixed_render/task_entries/factory/任务加载来源.json",
       "bytes": 6822,
       "sha256": "97ba74fe03fee3119d3fe9eaf7dcb6c7705cebe104653c3a977e442b1c8a2f79"
     },
     {
-      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/_fixed_render/task_entries/factory/\u6309\u4efb\u52a1\u52a0\u8f7d\u8bf4\u660e.txt",
+      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/_fixed_render/task_entries/factory/按任务加载说明.txt",
       "bytes": 1506,
       "sha256": "8062f5924a14cff6658911a887bd517394d46ac74d32d162a8bc58bfd5a35901"
     },
     {
-      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/_fixed_render/task_entries/factory/\u7edf\u4e00\u4e3b\u573a\u666f\u8bf4\u660e.txt",
+      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/_fixed_render/task_entries/factory/统一主场景说明.txt",
       "bytes": 1670,
       "sha256": "c2fc9281da3534326a34c997ca53d049ffe38e8428a2fd112059589db3ea5b48"
     },
@@ -17928,82 +17928,82 @@
       "sha256": "96cd5ef0c2e97a82ca31d648d7321a9f8e50a0e340102b90fb6af9c24982e191"
     },
     {
-      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/_fixed_render/\u56fa\u5b9a\u914d\u7f6e\u8bf4\u660e.txt",
+      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/_fixed_render/固定配置说明.txt",
       "bytes": 628,
       "sha256": "1b3ab665fb0bf0fe1203063f15fd73c23c54d21b3aa05d197d13033cd6d281c1"
     },
     {
-      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/\u516c\u5bd3_IsaacSim_USD/lighting_review/check_lighting.py",
+      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/公寓_IsaacSim_USD/lighting_review/check_lighting.py",
       "bytes": 8215,
       "sha256": "e4781fd1ef281459ad75a361eaced035b63a2cc64efab29c9be443132891d9c4"
     },
     {
-      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/\u516c\u5bd3_IsaacSim_USD/lighting_review/isaac51_profile.json",
+      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/公寓_IsaacSim_USD/lighting_review/isaac51_profile.json",
       "bytes": 1160,
       "sha256": "de6b1fb26fbd71f40f27f60d6e1214e72e0852790029735e8585ec4b2ad093f1"
     },
     {
-      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/\u516c\u5bd3_IsaacSim_USD/lighting_review/lights.json",
+      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/公寓_IsaacSim_USD/lighting_review/lights.json",
       "bytes": 24826,
       "sha256": "d161bdc2552f024dde0501eb89ae9d4e823dac4463e29ab6de119239d0b05cb8"
     },
     {
-      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/\u516c\u5bd3_IsaacSim_USD/\u542f\u52a8_\u56fa\u5b9a\u914d\u7f6e.sh",
+      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/公寓_IsaacSim_USD/启动_固定配置.sh",
       "bytes": 228,
       "sha256": "db8a60873145f0190ea1c06770fd37a4d33db946063f272dd4c3d8034e865ee9"
     },
     {
-      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/\u529e\u516c\u5ba4_IsaacSim_USD/lighting_review/lights.json",
+      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/办公室_IsaacSim_USD/lighting_review/lights.json",
       "bytes": 12024,
       "sha256": "200f4593035bd69937195e8580114e23452c6267e08f0b62c3d46fa84416d9f8"
     },
     {
-      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/\u529e\u516c\u5ba4_IsaacSim_USD/\u53ef\u9009\u5de5\u5177/Blender_Cycles\u7a97\u5149.py",
+      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/办公室_IsaacSim_USD/可选工具/Blender_Cycles窗光.py",
       "bytes": 1305,
       "sha256": "288bbc778e147d0176b17c804a3c1ee6ee5ae4a197eb3afdf9767fb7ba1b0886"
     },
     {
-      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/\u529e\u516c\u5ba4_IsaacSim_USD/\u542f\u52a8_\u56fa\u5b9a\u914d\u7f6e.sh",
+      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/办公室_IsaacSim_USD/启动_固定配置.sh",
       "bytes": 215,
       "sha256": "d53b188e9c4213ec7eb5b7678afa12718e1e39c7deb118f6aea32d83800376b6"
     },
     {
-      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/\u5de5\u5382_IsaacSim_USD/assets/licenses/IPD_ATTRIBUTION.txt",
+      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/工厂_IsaacSim_USD/assets/licenses/IPD_ATTRIBUTION.txt",
       "bytes": 773,
       "sha256": "298e8b8425ff7c7ba5788b7c4498593ac6851f37d87cb626ea53f075dadab5e1"
     },
     {
-      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/\u5de5\u5382_IsaacSim_USD/\u542f\u52a8_\u56fa\u5b9a\u914d\u7f6e.sh",
+      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/工厂_IsaacSim_USD/启动_固定配置.sh",
       "bytes": 216,
       "sha256": "b0ddd7f808a69a53cd1434c59a2f862a4728a71cd6dc3a15ef8663578c603286"
     },
     {
-      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/\u8d85\u5e02_IsaacSim_USD/benchmark_replays/\u5bf9\u9f50\u8bf4\u660e.txt",
+      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/超市_IsaacSim_USD/benchmark_replays/对齐说明.txt",
       "bytes": 2779,
       "sha256": "e366fc91f447155a8efdc3f23c6b790136d65159527106ad85af425092819148"
     },
     {
-      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/\u8d85\u5e02_IsaacSim_USD/lighting_review/lights.json",
+      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/超市_IsaacSim_USD/lighting_review/lights.json",
       "bytes": 21585,
       "sha256": "acb131281da8f10613432ad807cbdf85bbaebbb27c34f15f73c32107ab9fee40"
     },
     {
-      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/\u8d85\u5e02_IsaacSim_USD/\u542f\u52a8_\u56fa\u5b9a\u914d\u7f6e.sh",
+      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/超市_IsaacSim_USD/启动_固定配置.sh",
       "bytes": 215,
       "sha256": "66074119860a7f68a8e3d12ab436960738ff1071df1a5eb67bfc9143f7e37454"
     },
     {
-      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/\u8d85\u5e02_IsaacSim_USD/\u6253\u5f00\u8bf4\u660e.txt",
+      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/超市_IsaacSim_USD/打开说明.txt",
       "bytes": 1372,
       "sha256": "8bc3a09deb0642ac88c1d2a5e6ebc5f0c0ee2a84f34b9fb643b487fa163ee347"
     },
     {
-      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/\u8d85\u5e02_IsaacSim_USD/\u6536\u94f6\u53f0\u7bb1\u5b50\u7edf\u4e00\u8bf4\u660e.txt",
+      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/超市_IsaacSim_USD/收银台箱子统一说明.txt",
       "bytes": 1230,
       "sha256": "681c9960df2e170d8102462d87db2231eda2cbde8abaa7ee24f83439019d00f8"
     },
     {
-      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/\u8d85\u5e02_IsaacSim_USD/\u7bee\u5b50\u4e0e\u626b\u7801\u7bb1\u5bf9\u9f50\u8bf4\u660e.txt",
+      "path": "runtime/scene-bundles/full40-render-control/figure_dojo/超市_IsaacSim_USD/篮子与扫码箱对齐说明.txt",
       "bytes": 2750,
       "sha256": "6b3049308fe1134fe5c094fef2b37a6309ff4331be182a4d1f808806bde6c728"
     },
@@ -18418,7 +18418,7 @@
       "sha256": "f8a2853a701e294373ea67da3c1d0ddcc0518b444370ba955c494e9fcdd72e86"
     },
     {
-      "path": "runtime/scene-bundles/full40-render-control/runtime_assets/humanoidbench/source/\u751f\u6210\u811a\u672c\u8bf4\u660e.txt",
+      "path": "runtime/scene-bundles/full40-render-control/runtime_assets/humanoidbench/source/生成脚本说明.txt",
       "bytes": 364,
       "sha256": "39f8a07e7aad957aeb2670a26c09eeec1211c43f768c0d71ddd342c555acc0f8"
     },
@@ -19653,27 +19653,27 @@
       "sha256": "58a2258d9d787b57fb3e5c10f4a0c6b3cf5136acbcfd01fc758866615cb508f8"
     },
     {
-      "path": "runtime/scene-bundles/full40-render-control/runtime_assets/humanoidbench/\u4efb\u52a1\u5217\u8868\u4e0e\u8bc4\u5206\u89c4\u5219_20261121.txt",
+      "path": "runtime/scene-bundles/full40-render-control/runtime_assets/humanoidbench/任务列表与评分规则_20261121.txt",
       "bytes": 27914,
       "sha256": "5fa042b43041c0ff02012fd6798ca84da29c75752b8ce90c4b0b0bf5df9c8e31"
     },
     {
-      "path": "runtime/scene-bundles/full40-render-control/runtime_assets/humanoidbench/\u4efb\u52a1\u64cd\u4f5c\u533a\u57df\u7269\u7406\u8303\u56f4.txt",
+      "path": "runtime/scene-bundles/full40-render-control/runtime_assets/humanoidbench/任务操作区域物理范围.txt",
       "bytes": 2119,
       "sha256": "10fef1dc94590044dae1ca9f79740c439a10dcdf69d8e3df467c40a666ed7956"
     },
     {
-      "path": "runtime/scene-bundles/full40-render-control/runtime_assets/humanoidbench/\u56db\u4e2a\u573a\u666f_MuJoCo\u6574\u573a\u666f\u7f16\u8f91\u547d\u4ee4.txt",
+      "path": "runtime/scene-bundles/full40-render-control/runtime_assets/humanoidbench/四个场景_MuJoCo整场景编辑命令.txt",
       "bytes": 1139,
       "sha256": "843f1bd9167f47db2949465002b1f300c9c1ab1867418f3ae1d5a6afcb43bc1e"
     },
     {
-      "path": "runtime/scene-bundles/full40-render-control/runtime_assets/humanoidbench/\u5de5\u4e1a\u4efb\u52a1\u7269\u7406\u8303\u56f4.txt",
+      "path": "runtime/scene-bundles/full40-render-control/runtime_assets/humanoidbench/工业任务物理范围.txt",
       "bytes": 265,
       "sha256": "5e9e459802102c7503c3630981e2ff539780b04da0eb3fb18a03426a6d365b5b"
     },
     {
-      "path": "runtime/scene-bundles/full40-render-control/runtime_assets/humanoidbench/\u96f6\u552e\u4efb\u52a1\u7269\u7406\u8303\u56f4.txt",
+      "path": "runtime/scene-bundles/full40-render-control/runtime_assets/humanoidbench/零售任务物理范围.txt",
       "bytes": 2782,
       "sha256": "8847174b900b658736e4694962b7d7da43bd85f68ea825b2646055b3697f19c4"
     },
@@ -23469,8 +23469,8 @@
     },
     {
       "path": "src/humanoiddojo/cli.py",
-      "bytes": 6467,
-      "sha256": "3588f7fef16ca8856e05023986b85adfa18bcc94e625e41b840339a560c07795"
+      "bytes": 6465,
+      "sha256": "59deb33963bd5ce31a4d2b76028ac2628aedac43fdbf03831637c9c275e0ea07"
     },
     {
       "path": "tests/test_conversion_boundaries.py",
@@ -23533,7 +23533,7 @@
       "sha256": "6c98221efb8827e8e716ed795a7406fcc333fbae8259a8a83d4fa685b44949c5"
     },
     {
-      "path": "third_party/audits/chair-20261206/\u6838\u67e5\u7ed3\u8bba\u4e0e\u5904\u7406\u65b9\u6848.md",
+      "path": "third_party/audits/chair-20261206/核查结论与处理方案.md",
       "bytes": 3574,
       "sha256": "77fe04077ed931d7a1e163175a5e52b8038741e8c9d6beabb02664a019234672"
     },
@@ -23668,12 +23668,12 @@
       "sha256": "c7e120676bda1f197f8091f3414763793433b937d3401ab5df731fb9b48a0851"
     },
     {
-      "path": "third_party/audits/general-20261206/notices/full40-render-control/figure_dojo/\u5de5\u5382_IsaacSim_USD/assets/licenses/IPD_ATTRIBUTION.txt",
+      "path": "third_party/audits/general-20261206/notices/full40-render-control/figure_dojo/工厂_IsaacSim_USD/assets/licenses/IPD_ATTRIBUTION.txt",
       "bytes": 773,
       "sha256": "298e8b8425ff7c7ba5788b7c4498593ac6851f37d87cb626ea53f075dadab5e1"
     },
     {
-      "path": "third_party/audits/general-20261206/notices/full40-render-control/figure_dojo/\u5de5\u5382_IsaacSim_USD/assets/licenses/NVIDIA_LICENSE.txt",
+      "path": "third_party/audits/general-20261206/notices/full40-render-control/figure_dojo/工厂_IsaacSim_USD/assets/licenses/NVIDIA_LICENSE.txt",
       "bytes": 18657,
       "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
     },
@@ -23763,7 +23763,7 @@
       "sha256": "1497092748a798a3bff82879aa3c77346bb7258cceed87dc86c48bb28e03aa1c"
     },
     {
-      "path": "third_party/audits/general-20261206/\u6838\u5bf9\u7ed3\u679c.md",
+      "path": "third_party/audits/general-20261206/核对结果.md",
       "bytes": 5403,
       "sha256": "1166751b6abacb206c54ce9900953173baadcb0a9dd702624f506a67f97c58e9"
     },
@@ -24113,12 +24113,12 @@
       "sha256": "c7e120676bda1f197f8091f3414763793433b937d3401ab5df731fb9b48a0851"
     },
     {
-      "path": "third_party/scene-notices/full40-render-control/figure_dojo/\u5de5\u5382_IsaacSim_USD/assets/licenses/IPD_ATTRIBUTION.txt",
+      "path": "third_party/scene-notices/full40-render-control/figure_dojo/工厂_IsaacSim_USD/assets/licenses/IPD_ATTRIBUTION.txt",
       "bytes": 773,
       "sha256": "298e8b8425ff7c7ba5788b7c4498593ac6851f37d87cb626ea53f075dadab5e1"
     },
     {
-      "path": "third_party/scene-notices/full40-render-control/figure_dojo/\u5de5\u5382_IsaacSim_USD/assets/licenses/NVIDIA_LICENSE.txt",
+      "path": "third_party/scene-notices/full40-render-control/figure_dojo/工厂_IsaacSim_USD/assets/licenses/NVIDIA_LICENSE.txt",
       "bytes": 18657,
       "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
     },
@@ -24198,9 +24198,9 @@
       "sha256": "6845602eae07f1fc4c2904382325c3b96dac3791cb67c5ac7d680ddae41e5502"
     },
     {
-      "path": "tools/dataset_v4.py",
-      "bytes": 10454,
-      "sha256": "ef65fdda85c8d06bbdedc2dc2909bc0ceab99219e757dfca4c178978fd1cc53d"
+      "path": "tools/dataset.py",
+      "bytes": 10472,
+      "sha256": "6861c393b5b0b1792fac72bbc5ccae4033e010eb3e88dd470644d353d022db8c"
     },
     {
       "path": "tools/fetch_scene_dependencies.py",
@@ -24278,9 +24278,9 @@
       "sha256": "fa49b62210b157bf6ce8bf1fc2e49b5012401198b0b2cbd93e2287abb4c0d3be"
     },
     {
-      "path": "tools/test_dataset_v4.py",
-      "bytes": 4667,
-      "sha256": "cb275f436c0e8194bc368f475bdb58341730b0b001a66938a36237e258648dc7"
+      "path": "tools/test_dataset.py",
+      "bytes": 4664,
+      "sha256": "e08af042fadda44c21bb3c274b3dea18b7f8b8e0a19b9a378a5ca54240805e30"
     },
     {
       "path": "validation/methods-cpu-acceptance.json",
@@ -24748,6 +24748,6 @@
       "sha256": "852fd6cce769ec3d40092776d2dabf28dc98a1e16d3c6b506b0086db55aea9d9"
     }
   ],
-  "file_count": 4895,
-  "bytes": 103577589
+  "file_count": 4949,
+  "bytes": 108480931
 }

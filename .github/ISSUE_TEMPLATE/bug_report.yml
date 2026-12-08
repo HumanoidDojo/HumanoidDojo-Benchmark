@@ -8,7 +8,7 @@ body:
       label: Component
       options:
         - Main CLI (humanoiddojo)
-        - Dataset v4 / Scene Assets (v1.0)
+        - Dataset (v1.0) / Scene Assets (v1.0)
         - XR-1 H01/01 Reproduction
         - Policy Training / Inference
         - Documentation / Website
