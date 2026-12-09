@@ -219,11 +219,6 @@
       "path": "summary.json",
       "bytes": 1033,
       "sha256": "1497092748a798a3bff82879aa3c77346bb7258cceed87dc86c48bb28e03aa1c"
-    },
-    {
-      "path": "核对结果.md",
-      "bytes": 5403,
-      "sha256": "1166751b6abacb206c54ce9900953173baadcb0a9dd702624f506a67f97c58e9"
     }
   ],
   "self_excluded": true

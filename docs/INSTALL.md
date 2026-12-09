@@ -1,12 +1,22 @@
-# rc5 安装和验收
+# CLI Installation and CPU Contract Tests
 
-按根 README 在仓库外新建虚拟环境，断网安装 dist/humanoiddojo-0.1.0rc5-py3-none-any.whl。轻量 CLI 无模型包依赖；CPU 转换依赖另行按固定 URL 下载，仅在临时容器中安装。
+Create a virtual environment **outside** the repository checkout and install the prebuilt zero-dependency wheel offline:
 
 ```bash
-python -I -B tools/check_candidate.py
-python -I -B tools/test_dataset.py
-python -I -B tests/test_methods_cli.py
-python -I -B tests/test_conversion_boundaries.py
+python3 -m venv /path/to/workspace/cli-env
+/path/to/workspace/cli-env/bin/python -I -m pip install --no-index --no-deps ./dist/humanoiddojo-0.1.0rc7-py3-none-any.whl
 ```
 
-转换语义回归 tests/test_conversion_semantics.py 需要转换环境的三份依赖，应在同样的隔离容器内执行；不要求宿主安装它们。真实转换操作见 PSI0-QUICKSTART.md。CPU 边界测试不等同于 GPU、训练或全任务验证。
+Run the standard-library integrity and boundary regression suite from the repository root:
+
+```bash
+python3 -I -B tools/check_candidate.py
+python3 -I -B tools/test_dataset.py
+python3 -I -B tests/test_methods_cli.py
+python3 -I -B tests/test_conversion_boundaries.py
+python3 -I -B tests/test_resource_manifest_audit.py
+python3 -I -B tests/test_scene_bundle_split.py
+python3 -I -B tests/test_full40_phase_scoring.py
+```
+
+Containerized `Psi0` sample conversion (`tests/test_conversion_semantics.py`) runs inside the isolated conversion container described in [`PSI0-QUICKSTART.md`](PSI0-QUICKSTART.md).

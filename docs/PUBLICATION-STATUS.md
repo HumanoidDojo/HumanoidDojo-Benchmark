@@ -1,23 +1,13 @@
-> rc5 当前更新：Psi0 CPU 转换已通过本轮真实样本验证。下文是旧候选资料；训练/评分/闭环仍不可据此声称本候选可运行。当前操作以根 README 和 docs/PSI0-QUICKSTART.md 为准。
+# Release Scope and Verification Boundaries
 
-> rc4 归档资料：下文保留父候选的操作与验收描述，不表示本方法目录具备相同运行能力。请先阅读[当前范围](CURRENT-SCOPE.md)；以根 README 的入口说明为准。
+See [`CURRENT-SCOPE.md`](CURRENT-SCOPE.md) and the root [`README.md`](../README.md) for current entrypoints.
 
-# HumanoidDojo 发布范围与验收界限
+| Component | Verification Status |
+| :--- | :--- |
+| Zero-Dependency CLI & CPU Contracts | Offline wheel installation, manifest checks, and 40-task / 129-stage contract tests passing |
+| Dataset (v1.0) Manifests & Sample Conversion | Full 10,618-file SHA-256 inventory sealed; `H01` sample download and offline conversion verified |
+| Baseline Policy Runtime Entries | Minimal update, reload, and inference verified across 6 policies (`Psi0`, `XR-1`, `π0.5`, `GR00T`, `FastWAM`, `Xiaomi-Robotics-1`); method archives retained for `StarVLA` and `OpenWAM` |
+| Closed-Loop Isaac Sim Reproduction | Verified on `XR-1` `H01/01` with Isaac Sim 5.1 PathTracing ([`portable/xr1_h01/README.md`](../portable/xr1_h01/README.md)) |
+| Asset & License Documentation | Component-level notices and provenance records indexed in [`ASSET-REVIEW-STATUS.md`](ASSET-REVIEW-STATUS.md) and [`THIRD_PARTY.md`](../THIRD_PARTY.md) |
 
-本次准备的是 0.1.0rc2 双模型候选版。模型验证范围固定为 Psi0 和 XR-1；其余方法保留归档，运行未验收。
-
-| 项目 | 验收状态 |
-|---|---|
-| CPU 安装、任务和评分检查 | 候选隔离检查通过 |
-| Dataset.v4 H01 下载与转换 | 真实授权下载、离线转换及校验通过 |
-| Psi0 H01 | 50 步短训练、保存、重载、诊断闭环与评分复算通过；任务失败、得分 0 |
-| XR-1 H01 | 50 步短训练、保存、重载通过；闭环未运行 |
-| 其余模型 | 方法已归档，运行未验收 |
-| 公开匿名安装下载 | 未完成；仓库和资源公开访问尚未通过 |
-| 正式模型成绩、全任务端到端覆盖 | 未验收 |
-
-用户仅发布训练方法，不发布模型权重。最终发布由项目所有者手动操作。
-
-## 2026-12-06 资产审阅候选 rc3
-
-当前交付候选为 `HumanoidDojo-asset-review-rc3-20261206`，CLI 仍为 `0.1.0rc2`。机器人、零售、椅子及总盘点材料已整合；详见[本轮补充及未完成项](ASSET-REVIEW-STATUS.md)。旧验收记录保留原身份。本轮没有上传、推送、发布或扩大运行验证范围。
+This repository distributes benchmark code, task specifications, and training/evaluation adapters only; model checkpoints are not redistributed.

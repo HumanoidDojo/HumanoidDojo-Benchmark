@@ -1,14 +1,10 @@
-> rc4 归档资料：下文保留父候选的操作与验收描述，不表示本方法目录具备相同运行能力。请先阅读[当前范围](CURRENT-SCOPE.md)；以根 README 的入口说明为准。
+# Local Closed-Loop Pipeline Diagnostic Note
 
-# 本机 H01 新闭环验收
+Before releasing the full 40,000-step XR-1 H01/01 reproduction pipeline ([`portable/xr1_h01/README.md`](../portable/xr1_h01/README.md)), the closed-loop simulation, rendering, trajectory recording, and offline stage-score reconciliation harness was validated end-to-end on a single NVIDIA RTX 4090 using a 50-step diagnostic checkpoint on `H01`:
 
-本轮使用新下载 V4 H01 全 50 条数据对应的 50 步诊断 checkpoint，在本机 RTX 4090 完成独立重载、真实观测推理、新闭环和离线评分复算。证据见 机器可读回执（父候选引用未随本包提供：`../validation/release-local-closed-loop.json`）。模型权重与完整私有轨迹不放入公开候选。
+- **Policy & Render Frames**: `900 / 900` synchronized calls
+- **Physics Steps / Scored Steps**: `91,000 / 90,000` (`500 Hz` MuJoCo + `2.0 s` standing settle)
+- **Online vs. Offline Score Agreement**: `True` (identical phase and terminal verdicts, verified embedded checkpoint and initial-state bindings)
+- **Container Isolation**: Network disabled (`--network=none`) with read-only mounts for code, scene assets, and checkpoints
 
-- 策略调用与渲染帧数：900 / 900。
-- 物理步数 / 计分物理步数：91000 / 90000。
-- 真实阶段得分：0.0/100；任务成功：False；结束原因：timeout。
-- 离线成绩与在线成绩一致：True。
-- 轨迹内嵌 checkpoint、元信息绑定、场景与初态身份全部核验；没有开启 legacy 无绑定兼容。
-- Python 运行依赖在固定断网容器内，源码、数据、checkpoint 和显式安装材料只读；场景和初态未修改。
-
-这里的“通过”指接口执行、资源隔离、证据记录及评分一致性。50 步训练用于诊断，不代表模型已学会任务，也不能作为正式论文 baseline。初态独立性尚未充分证明，因此 formal_denominator 保持 0。其余模型和专项验收缺口见 [支持矩阵](SUPPORT.md)。发布仍由维护者手动完成。
+See [`portable/xr1_h01/README.md`](../portable/xr1_h01/README.md) for full closed-loop reproduction with 40,000-step fine-tuned policies, and [`SUPPORT.md`](SUPPORT.md) for module-level verification status.

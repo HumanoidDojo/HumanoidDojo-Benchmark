@@ -1,19 +1,12 @@
-# XR-1 H01/01 增量发布
+# Current Repository Scope
 
-新增 [741 场景复现入口](../portable/xr1_h01/README.md)，包含固定场景下载与正式权重校验、环境构建、初始化检查和单轮闭环。验证范围仅为单张 RTX 4090 上的冻结 H01/01；具体验证记录见入口目录的 validation.json。Hugging Face 保持私有，授权读取验证不等于匿名访问验收。顶层通用闭环命令和其余任务范围不变。
+## 1. XR-1 H01/01 Closed-Loop Reproduction
 
-以下保留 rc7 基线范围，新增入口是其明确的局部扩展。
+[`portable/xr1_h01/README.md`](../portable/xr1_h01/README.md) provides an end-to-end closed-loop reproduction entry for `H01` (slot `01`), covering SHA-256-verified scene assembly, checkpoint verification, containerized runtime setup, initialization preflight, and Isaac Sim 5.1 PathTracing rollout execution (verified on a single NVIDIA RTX 4090).
 
-# rc7 当前交付范围
+## 2. Core Benchmark & Policy Scope
 
-候选：HumanoidDojo-runtime-rc7-20261206。CLI：0.1.0rc7。供本地审阅与复现检查，尚未发布。
-
-- 40 项主任务、129 个阶段和冻结编号映射；V4 数据下载清单。
-- 8 个模型的方法归档。Psi0、XR-1 沿用已通过的短训练证据及本轮 3 次推理；pi0.5、GR00T、FastWAM、小米各通过 1 次真实更新、保存、独立重载及 2 次推理。StarVLA、OpenWAM 不验收。
-- 隔离工作进程采用只读外部数据和依赖、断网容器及新输出目录。四模型复用已有环境属于用户授权范围，不声称已完成全部依赖全新安装。
-- 新增 native 工作脚本与实际运行版本核对一致；可配置公开启动器通过 CPU 路由、源码身份及 dry-run 检查，未额外对该启动器重新执行全部 GPU 训练。
-- 三场景包完成授权下载和全文件哈希校验，不代表全部场景加载/重置验收。旧 full40 默认下载因办公椅分发变更而禁用；校验记录保留，原件未更改。
-- 主包不含数据、模型权重、场景大载荷、虚拟环境、Docker 镜像或凭据。
-- 顶层闭环与评分命令仍明确不可用；历史评分源码/规则资料保留，不将历史局部验证写成当前完整闭环接口验收。
-
-本次完成目标限于整合并封存可审阅候选。办公椅分发落实及其余许可收尾暂缓，公开访问验证待所有者手动发布；这些暂缓项不记为通过。五指手正式逐物理步证据与其余初态来源追查也不扩大验收范围。
+- **Tasks & Datasets**: 40 `HumanoidDojo-Main` tasks (129 verifiable stages) with frozen canonical numbering, 4 `HumanoidDojo-Dex` tasks (12 stages), 8 `HumanoidDojo-Tac` configurations (23 stages), and Dataset (v1.0) SHA-256 download manifests ([`datasets/v1.0/`](../datasets/v1.0/)).
+- **Baseline Policies**: Method archives and isolated entrypoints for 8 policies (`Psi0`, `XR-1`, `π0.5`, `GR00T`, `FastWAM`, `Xiaomi-Robotics-1`, `StarVLA`, `OpenWAM`). Minimal training/reload/inference acceptance is recorded for 6 policies in [`resources/model-status.json`](../resources/model-status.json); `StarVLA` and `OpenWAM` are retained as method archives.
+- **Scene Split Architecture**: Large scene assets live on Hugging Face (`HumanoidLab/HumanoidDojo-Scenes` under `scenes/v1.0/`), while scene runtime Python/config files are versioned in Git under [`runtime/scene-bundles/`](../runtime/scene-bundles/) and assembled via [`SCENE-ASSET-INSTALLATION.md`](SCENE-ASSET-INSTALLATION.md).
+- **Zero Embedded Weights or Credentials**: This repository excludes dataset payloads, model/controller checkpoints, virtual environments, Docker images, and credentials.

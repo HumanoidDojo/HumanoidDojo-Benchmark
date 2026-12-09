@@ -1,21 +1,21 @@
-# rc7 交付模块
+# Repository Modules Overview
 
-|目录|文件数|字节数|
-|---|---:|---:|
-|.github|1|729|
-|benchmark|1549|34445344|
-|datasets|3|2176074|
-|dist|1|4475|
-|docs|28|67959|
-|extensions|14|115895|
-|policies|32|1063002|
-|portable|1141|5772004|
-|release|10|2954086|
-|resources|23|3814348|
-|src|2|6492|
-|tests|4|15405|
-|third_party|134|6574054|
-|tools|10|47747|
-|validation|81|525845|
+| Directory | Role |
+| :--- | :--- |
+| `.github/` | GitHub Actions CPU contract workflow and issue templates |
+| `benchmark/` | Task definitions (40 Main tasks / 129 stages), numbering maps, manifests, and method archives |
+| `datasets/` | Dataset (v1.0) file manifests and SHA-256 checksums |
+| `dist/` | Prebuilt zero-dependency `humanoiddojo` Python wheel |
+| `docs/` | Installation, runtime acceptance, scene assembly, and asset attribution documentation |
+| `extensions/` | Scoring and task evaluation extensions |
+| `policies/` | Isolated policy wrappers, Dockerfiles, and per-model configuration recipes |
+| `portable/` | Turnkey reproduction and conversion pipelines (`xr1_h01`, `psi0`, `xr1`, `native`) |
+| `release/` | Sealed file inventory (`FILES.json`) and candidate metadata |
+| `resources/` | Model status, scene bundle manifests, and external controller acquisition records |
+| `runtime/` | Git-managed scene runtime code and configuration paired with HF `scenes/v1.0/` archives |
+| `src/` | `humanoiddojo` CLI package source |
+| `tests/` | CPU contract, manifest audit, scene split, and scoring regression tests |
+| `third_party/` | Preserved upstream license notices and asset provenance records |
+| `tools/` | Candidate integrity verification, dataset download, and scene assembly utilities |
 
-主包、任务/数据定义、模型方法与源码、隔离入口、验收证据和文档随包；数据、模型权重、场景大载荷、环境与凭据不随包。
+Demonstration payloads, pretrained/fine-tuned model weights, large scene archives, virtual environments, and credentials are hosted externally and excluded from this Git repository.

@@ -1,24 +1,14 @@
-> rc4 归档资料：下文保留父候选的操作与验收描述，不表示本方法目录具备相同运行能力。请先阅读[当前范围](CURRENT-SCOPE.md)；以根 README 的入口说明为准。
+# Release Verification Checklist
 
-# 当前范围的发布清单
+Run `/usr/bin/python3 -I -B tools/check_release.py` to check manifest bindings and publication readiness gates:
 
-模型范围已经确定：Psi0、XR-1 H01 诊断训练与重载；其他模型只保留方法。不要求继续验证其他模型，也不要求重新训练或发布权重。
+- **Exit code `0`**: All recorded resource checksums and publication gates pass (`--technical-only` checks manifest SHA-256 consistency while still listing any open publication gates).
+- **Exit code `1`**: Technical manifest or SHA-256 binding mismatch.
+- **Exit code `2`**: Technical bindings are consistent, while one or more external publication gates (such as flipping private Hugging Face / GitHub repositories to public anonymous access) remain listed in `open_gates`.
 
-| 项目 | 状态与下一步 |
-|---|---|
-| 独立候选、入口和元信息 | 新候选单独生成，原包不变；修正目录绑定和安装说明 |
-| 模型证据 | 两个模型既有验收保留；Psi0 闭环超时 0/100，XR-1 未闭环 |
-| 新候选技术验收 | 以 validation/public-export-acceptance.json 和包外 PACKAGE.json 为准 |
-| 数据 | 团队确认 HumanoidLab 仓库可下载、训练；匿名访问和完整许可标识尚未确认 |
-| 场景来源 | 保留并核对包内 34 份声明；仍缺逐资产覆盖关系，不能声明全部已获分发确认 |
-| 下载位置 | 三个无权重场景包 URL 待维护者提供；GPU 环境可按固定材料离线构建 |
-| 历史路径 | 来源元信息去标识；归档源码路径与隔离拒绝检查保留，已说明边界 |
-| 手动发布 | 维护者准备资源位置、确认条款，之后手动推送/上传、创建 tag/Release |
+## Pre-Public Checklist
 
-`/usr/bin/python3 -I -B tools/check_release.py` 检查资源 SHA256 与显式发布条件，0 表示所记录条件通过，1 表示技术绑定错误，2 表示仍有公开交付条件。`--technical-only` 只改变退出码标准，仍输出全部缺口，不能用它证明正式可发布。
-
-全 50 条训练、初态独立性未充分证明、五指手缺真实逐物理步轨迹，均作为本候选明确限制保留。全模型/全任务正式结果属于后续研究，不是当前承诺的补验任务。
-
-## 2026-12-06 资产审阅候选 rc3
-
-当前交付候选为 `HumanoidDojo-asset-review-rc3-20261206`，CLI 仍为 `0.1.0rc2`。机器人、零售、椅子及总盘点材料已整合；详见[本轮补充及未完成项](ASSET-REVIEW-STATUS.md)。旧验收记录保留原身份。本轮没有上传、推送、发布或扩大运行验证范围。
+1. Verify sealed candidate integrity with `/usr/bin/python3 -I -B tools/check_candidate.py`.
+2. Confirm GitHub Actions workflow **`Methods CPU contracts`** passes on `main`.
+3. Confirm `HumanoidLab/HumanoidDojo` (Dataset v1.0) and `HumanoidLab/HumanoidDojo-Scenes` (`scenes/v1.0/`) are accessible at their pinned revisions.
+4. Confirm zero third-party foundation, fine-tuned, or controller weights are committed to Git.

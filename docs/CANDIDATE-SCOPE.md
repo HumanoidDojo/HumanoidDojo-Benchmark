@@ -1,30 +1,11 @@
-> rc4 归档资料：下文保留父候选的操作与验收描述，不表示本方法目录具备相同运行能力。请先阅读[当前范围](CURRENT-SCOPE.md)；以根 README 的入口说明为准。
+# Methods and Interfaces Subset Scope
 
-# 2026-12-06 候选交付范围
+This repository distributes the verified benchmark definitions, CLI tooling, scene runtime code, and isolated policy training/inference adapters:
 
-维护者已确认优先当天交付技术审阅候选，保留全部模型训练方法，将未完成的模型运行验收明确列出。发布仍由维护者手动执行。
-本范围调整不把原计划中未完成的 GPU、专项和公开资源验收改写为通过。
+1. **Zero-Dependency CLI (`humanoiddojo`)**: Offline-installable wheel with explicit input validation for dataset downloads, data conversion, scene assembly, and model dispatch.
+2. **Dataset (v1.0) Manifests**: File-level SHA-256 manifests ([`datasets/v1.0/`](../datasets/v1.0/)) covering 50 demonstrations per task.
+3. **Tasks, Initial States & Scoring Rules**: 40 `HumanoidDojo-Main` tasks (129 stages, 800 frozen initial states) plus `Dex` (`S01–S04`) and `Tac` scoring specifications.
+4. **Baseline Policy Recipes**: Source snapshots, Dockerfiles, and training/inference recipes for 8 baseline model families (`Psi0`, `XR-1`, `π0.5`, `GR00T`, `FastWAM`, `Xiaomi-Robotics-1`, `StarVLA`, `OpenWAM`).
+5. **Integrity Manifests**: Full file inventory in `release/FILES.json` and module status in [`SUPPORT.md`](SUPPORT.md).
 
-## 本次交付
-
-1. 可安装的轻量命令包，以及只使用显式输入的独立转换、训练和评分入口。
-2. Dataset.v4 固定下载清单、真实小样本下载与转换验收；每任务全部 50 条训练的数据政策。
-3. 40 主任务、场景和冻结初态、评分规则与五指手评分补充；原材料身份保持不变。
-4. 全部 8 个模型家族的训练方法、源码版本、配方及能力状态。仅 Psi0 和 XR-1 计入已验证训练入口。维护者已明确停止其他模型验证；pi0.5 未完成的新增入口草稿保留在候选包外，原归档训练方法保留。
-5. 新候选文件清单、压缩包 SHA-256、解包后离线安装与入口验证、模块统计和手动发布交接。
-
-## 本次不作为封存前置条件的后续验收
-
-- pi0.5、GR00T、FastWAM、StarVLA、OpenWAM、小米的进一步运行验证：维护者明确不再要求；保留训练方法，不列为已验证支持。
-- 全任务正式训练及论文 baseline 成绩。
-- 五指手真实逐物理步评分证据：当前 320 条低频归档不具备所需证据。
-- 五指手重复初态的变更、剩余旧采集归档追查与初态独立性证明。
-
-上述事项继续保留为未验收，不以接口、合成测试或归档文件代替真实运行。
-
-## 手动公开前的必要工作
-
-候选可封存不代表已经能匿名访问所有资源。维护者仍须处理数据访问权限、公开镜像及场景托管、第三方资源分发材料，填写对应地址，并完成匿名下载复验。
-代码、资源、tag 和 Release 均未自动上传或发布。基础权重和测试权重不随候选分发。
-
-精确已完成项以 [支持矩阵](SUPPORT.md)、机器可读状态（父候选引用未随本包提供：`../release/STATUS.json`） 和包外封存/解包回执为准。
+Pretrained foundation weights, fine-tuned benchmark checkpoints, and large scene binaries are hosted externally and never bundled in this Git repository.

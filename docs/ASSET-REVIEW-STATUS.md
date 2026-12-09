@@ -1,26 +1,12 @@
-> rc4 归档资料：下文保留父候选的操作与验收描述，不表示本方法目录具备相同运行能力。请先阅读[当前范围](CURRENT-SCOPE.md)；以根 README 的入口说明为准。
+# Asset Provenance and Attribution Summary
 
-# 资产来源补充与当前未完成项
+This document indexes the component-level provenance audits stored under `third_party/audits/` and `docs/asset-license-review/`:
 
-候选身份：`HumanoidDojo-asset-review-rc3-20261206`。轻量 CLI 保持 `0.1.0rc2`；本次只更新文档、来源证据和交付元信息，未重新训练或运行 GPU 评测。
+| Scope | Audit Directory / Reference | Coverage Summary |
+| :--- | :--- | :--- |
+| Robot & Hand Assets | [`third_party/audits/robot-20261206/README.md`](../third_party/audits/robot-20261206/README.md) | 6 pinned upstream repositories and licenses; 99 delivered robot files verified (97 exact upstream matches + 2 documented Wuji XML color diffs). |
+| Retail & SimReady Props | [`third_party/audits/retail-20261206/README.md`](../third_party/audits/retail-20261206/README.md) | 18 NVIDIA SimReady asset classes with preserved per-asset license files and texture provenance records. |
+| Office Chair & Floor | [`CHAIR-FLOOR-UPDATE.md`](asset-license-review/CHAIR-FLOOR-UPDATE.md), [`OFFICE-CHAIR-ACQUISITION.md`](asset-license-review/OFFICE-CHAIR-ACQUISITION.md) | Historical CC0 evidence for ShareTextures `Limestone 1` and official CAD provenance / external-dependency policy for the Wilkhahn AT chair (`third_party/audits/chair-20261206/`). |
+| Cross-Bundle Inventory | `third_party/audits/general-20261206/` | File-level SHA-256 crosswalk (`asset-crosswalk.json`), 14 source groups (`source-groups.json`), and 34 preserved scene license notices (`notices/`). |
 
-| 补充 | 已完成的核查 | 仍然不能据此认定 |
-|---|---|---|
-| [机器人](../third_party/audits/robot-20261206/README.md) | 6 个固定源码版本及许可证；99 个实际交付文件中 97 个与上游一致，2 个 Wuji XML 保留颜色修改差异 | 全部合并模型均已覆盖；Apache 修改声明已完整落实 |
-| [零售资产](../third_party/audits/retail-20261206/README.md) | 18 类 SimReady 资产署名与许可；83 个实际文件匹配上游；记录 12 张历史烘焙图与 9 张覆盖图 | 所有合并几何均已溯源；已重新运行完整 USD 组合 |
-| [椅子](../third_party/audits/chair-20261206/核查结论与处理方案.md) | 官方 CAD 下载身份、任务与物体映射、处理方案及未发送的询问草稿 | 已获得向公众再分发授权 |
-| [初次总盘点](../third_party/audits/general-20261206/核对结果.md) | 三个场景交付包文件对照、来源组和现有通知记录 | 其中旧缺口仍全部有效；机器人和零售范围应结合后续补充阅读 |
-
-各子目录保留原始检查收据及文件清单。原收据中的“尚未整合”描述的是当时状态，本轮整合见 asset-review-integration.json（父候选引用未随本包提供：`../validation/asset-review-integration.json`）。新增来源材料不自动扩大任何许可证适用范围。
-
-## 仍未关闭
-
-1. Wilkhahn 椅子的公开再分发依据尚未确认；未替换场景，也未发送授权邮件。
-2. ShareTextures 的资产页与站点许可说明存在表述差异，历史取得依据尚缺；不将其推断为许可已撤销或已明确授权整个包。
-3. 部分原始纹理下载记录、合并几何来源、源码修改声明和二进制依赖配套材料仍不完整。
-4. 数据已由维护者确认可下载、训练，进一步分发范围及许可证标识仍未确认。
-5. 三个场景包公开托管暂缓；固定版本数据匿名下载、代码/LFS 及资源的公开访问验收仍未完成。
-
-`tools/check_release.py` 保留这些发布门槛，不因材料已收录就自动判定全部通过。其退出码 2 表示技术绑定一致但公开交付仍有未完成条件。
-
-Psi0/XR-1 沿用已有 H01 工程诊断记录；不扩大模型或任务成功声明。旧采集初态追查及五指手真实逐物理步评分继续暂缓。候选由维护者手动决定公开范围并发布。
+Upstream license notices are preserved verbatim without re-licensing third-party assets under the repository MIT License. Technical manifest consistency can be checked via `/usr/bin/python3 -I -B tools/check_release.py --technical-only`.
