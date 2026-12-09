@@ -17,7 +17,6 @@ body:
         - label: HumanoidDojo-Main (40 tasks / 129 stages)
         - label: HumanoidDojo-Dex (4 tasks / 12 stages)
         - label: HumanoidDojo-Tac (8 tasks / 23 stages)
-        - label: HumanoidDojo-Real (4 tasks)
   - type: input
     id: links
     attributes:
