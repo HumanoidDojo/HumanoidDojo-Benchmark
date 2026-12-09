@@ -10,13 +10,23 @@ def digest(p):
  return h.hexdigest()
 
 def main():
- p=argparse.ArgumentParser(description=__doc__);p.add_argument('--workspace',type=Path,required=True);p.add_argument('--checkpoint',type=Path,required=True,help='Directory containing pretrained_model and data_features.json');p.add_argument('--isaac-python',type=Path,required=True);p.add_argument('--policy-image',default='humanoiddojo-xr1-h01-policy:741-v1');p.add_argument('--sim-image',default='humanoiddojo-xr1-h01-sim:741-v1');p.add_argument('--driver-bundle',type=Path);p.add_argument('--preflight-only',action='store_true');args=p.parse_args()
- root=args.workspace.resolve();checkpoint=args.checkpoint.resolve();here=Path(__file__).resolve().parent;repo=here.parents[1]
+ p=argparse.ArgumentParser(description=__doc__);p.add_argument('--workspace',type=Path,required=True);p.add_argument('--checkpoint',type=Path,help='Directory containing pretrained_model and data_features.json (required unless --preflight-only)');p.add_argument('--isaac-python',type=Path,help='Host Isaac Sim Python 3.11 executable (required unless --preflight-only)');p.add_argument('--policy-image',default='humanoiddojo-xr1-h01-policy:741-v1');p.add_argument('--sim-image',default='humanoiddojo-xr1-h01-sim:741-v1');p.add_argument('--driver-bundle',type=Path);p.add_argument('--preflight-only',action='store_true');p.add_argument('--allow-custom-checkpoint',action='store_true',help='Allow a user-trained XR-1 checkpoint without matching the archived reference SHA-256');args=p.parse_args()
+ if not args.preflight_only:
+  if args.checkpoint is None:p.error('--checkpoint is required unless --preflight-only is set')
+  if args.isaac_python is None:p.error('--isaac-python is required unless --preflight-only is set')
+ root=args.workspace.resolve();checkpoint=args.checkpoint.resolve() if args.checkpoint else None;here=Path(__file__).resolve().parent;repo=here.parents[1]
  identity=json.loads((here/'release.json').read_text());installed=json.loads((root/'INSTALL.json').read_text())
  if installed['scene_sha256']!=identity['scene']['sha256']:raise ValueError('Install matching release first')
- for row in identity['checkpoint']['files']:
-  if digest(checkpoint/row['path'])!=row['sha256']:raise ValueError('Checkpoint file mismatch: '+row['path'])
- image_ids={kind:subprocess.check_output(['docker','image','inspect','--format','{{.Id}}',tag],text=True).strip() for kind,tag in [('policy',args.policy_image),('sim',args.sim_image)]}
+ verified_checkpoint_files=[]
+ if checkpoint is not None:
+  for row in identity['checkpoint']['files']:
+   fp=checkpoint/row['path']
+   if not fp.is_file():raise FileNotFoundError('Missing checkpoint file: '+row['path'])
+   actual_sha=digest(fp)
+   if not args.allow_custom_checkpoint and actual_sha!=row['sha256']:raise ValueError('Checkpoint file mismatch (pass --allow-custom-checkpoint for user-trained weights): '+row['path'])
+   verified_checkpoint_files.append({'path':row['path'],'bytes':fp.stat().st_size,'sha256':actual_sha})
+ inspected_images=[('sim',args.sim_image)] if args.preflight_only else [('policy',args.policy_image),('sim',args.sim_image)]
+ image_ids={kind:subprocess.check_output(['docker','image','inspect','--format','{{.Id}}',tag],text=True).strip() for kind,tag in inspected_images}
  active=root/'runtime/xr1-741/active';dep=root/'runtime/xr1-741/deployment';stamp=datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ');run=root/'runs'/stamp;run.mkdir(parents=True);exchange=run/'exchange';exchange.mkdir()
  names={k:'dojo-h01-'+k+'-'+stamp.lower() for k in ['policy','sim']}
  def command(kind,entry=None):
@@ -66,7 +76,7 @@ def main():
     proc.terminate()
     try:proc.wait(timeout=30)
     except subprocess.TimeoutExpired:proc.kill();proc.wait()
-  receipt={'workers_stopped':all(proc.poll() is not None for proc in processes),'run':str(run),'result':result,'preflight':pre,'release':identity['id'],'scene_sha256':identity['scene']['sha256'],'checkpoint_files_verified':identity['checkpoint']['files'],'runtime_image_ids':image_ids}
+  receipt={'workers_stopped':all(proc.poll() is not None for proc in processes),'run':str(run),'result':result,'preflight':pre,'release':identity['id'],'scene_sha256':identity['scene']['sha256'],'checkpoint_mode':'custom' if args.allow_custom_checkpoint else 'reference','checkpoint_files_verified':verified_checkpoint_files,'runtime_image_ids':image_ids}
   (run/'result.json').write_text(json.dumps(receipt,indent=2));(root/'latest-run.json').write_text(json.dumps({'run':str(run),'status':result.get('status') if result else 'ERROR','workers_stopped':receipt['workers_stopped']},indent=2))
  if result:print(json.dumps({'run':str(run),'status':result['status'],'scored_seconds':result['simulated_s'],'workers_stopped':True}))
 if __name__=='__main__':main()
