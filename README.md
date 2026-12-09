@@ -162,4 +162,4 @@ Office, Retail and Factory now use the unchanged 741 visual assets through all c
 
 ## December 8, 2026 Updates
 
-Validated S04 fixed initial states, five-finger first-frame warmup, per-task visibility rules, Hugging Face prompt alignment, and updated H03/O04 final scoring rules have been synced. Please re-assemble scenes using the current download manifests. See [Runtime & Update Notes](docs/LOCAL-CHANGES-20261208.md) and the [44-Task Condition Catalog](docs/task-catalog/index.html).
+Validated S04 fixed initial states, five-finger first-frame warmup, per-task visibility rules, Hugging Face prompt alignment, and updated H03/O04 final scoring rules have been synced. Please re-assemble scenes using the current download manifests. See [Runtime & Update Notes](docs/LOCAL-CHANGES-20261208.md) and the [44-Task Condition Catalog](benchmark/public/TASKS.md).

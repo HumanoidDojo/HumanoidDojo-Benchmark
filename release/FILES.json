@@ -54,8 +54,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 13427,
-      "sha256": "87b0d30188f72d194c79ba05580bf0e6c54d9fe6dcc84883ee1d7ab9386162f9"
+      "bytes": 13424,
+      "sha256": "141a6647f552dac7c399abab8d04c8cd43a140c99bd472bbbf422683a502d24c"
     },
     {
       "path": "THIRD_PARTY.md",
@@ -7864,8 +7864,8 @@
     },
     {
       "path": "docs/LOCAL-CHANGES-20261208.md",
-      "bytes": 2772,
-      "sha256": "97997daeceb05cf61e40b5bcb8326d152df37cd8b5920c9f238ac61245643e2a"
+      "bytes": 2636,
+      "sha256": "e117f485e6023e75aaca006874f647e179a8e4f4a958cf19f67b69165018c143"
     },
     {
       "path": "docs/LOCAL-CLOSED-LOOP-ACCEPTANCE.md",
@@ -7961,166 +7961,6 @@
       "path": "docs/asset-license-review/OFFICE-CHAIR-ACQUISITION.md",
       "bytes": 1446,
       "sha256": "614e03ae63f1c1558dc9cf926352b7443c0a0f4a90f7fc330b404ffdd5fe782d"
-    },
-    {
-      "path": "docs/task-catalog/catalog.json",
-      "bytes": 799201,
-      "sha256": "efd0e958579e09ff85e4c25115ce9daf2023128f4c8d661186de8795fc78b086"
-    },
-    {
-      "path": "docs/task-catalog/index.html",
-      "bytes": 656548,
-      "sha256": "0535d61b7b3c3245177707e579d0353f105bfca5819931d2c32cc1511bb5a6fa"
-    },
-    {
-      "path": "docs/task-catalog/sources/00_tasks.json",
-      "bytes": 65286,
-      "sha256": "b0f345a5b06dc5c26979cbcd24ac3e367c2e3bcaa1f0fd5d26cf81254e039cbc"
-    },
-    {
-      "path": "docs/task-catalog/sources/01_tasks.json",
-      "bytes": 33565,
-      "sha256": "16118acc78a11d0e3560f5ce36e697d8809e39fb8abcd96a7683c7394ab7481f"
-    },
-    {
-      "path": "docs/task-catalog/sources/02_task-numbering.json",
-      "bytes": 8799,
-      "sha256": "bc96b3429ddd2d65b7344699998536e6eb167132107bb583eb821caf877c3aee"
-    },
-    {
-      "path": "docs/task-catalog/sources/03_g1_task_scoring_rubric_20261201_unified_equal_weights.json",
-      "bytes": 97032,
-      "sha256": "75663c503332795a8f341b0c9b6d155e417487d51aa34a8094dfe81b551def84"
-    },
-    {
-      "path": "docs/task-catalog/sources/04_g1_task_scoring_thresholds_20261201_unified_equal_weights.json",
-      "bytes": 6275,
-      "sha256": "f2bee6d989a299f14a06000f2cb612c8b8687771e37580d36deb430d80570054"
-    },
-    {
-      "path": "docs/task-catalog/sources/05_terminal_only_rules.json",
-      "bytes": 92007,
-      "sha256": "48336beb68bc2951af511b15a8aeebecd03e9fe9e38043c550f6db85674c7be5"
-    },
-    {
-      "path": "docs/task-catalog/sources/06_outcome_physics.py",
-      "bytes": 30352,
-      "sha256": "18e9c85e5cc35bddbfedf003ed86e0b0bb77876cad9c6d2ddde07b07ae3122a3"
-    },
-    {
-      "path": "docs/task-catalog/sources/06_outcome_physics.py.html",
-      "bytes": 56335,
-      "sha256": "40bce316f40f45fe7adc143e9271cbced866b89d4cc91fc0eb476266651917c7"
-    },
-    {
-      "path": "docs/task-catalog/sources/07_outcome_monitor.py",
-      "bytes": 9191,
-      "sha256": "9b56dcb0d9a447ddd1e1bcce656dac3b7576b5a888181e3146e3e6ba46df51b9"
-    },
-    {
-      "path": "docs/task-catalog/sources/07_outcome_monitor.py.html",
-      "bytes": 17391,
-      "sha256": "205345300f3d1068ddc5a1f184385b676198c7602a35bc63322208525a9189b9"
-    },
-    {
-      "path": "docs/task-catalog/sources/08_collect_trial.py",
-      "bytes": 12823,
-      "sha256": "8094cf9cd4e45f56a07f8b2ec3a80c0d62bedef4abdd30310556877a4b0072d0"
-    },
-    {
-      "path": "docs/task-catalog/sources/08_collect_trial.py.html",
-      "bytes": 23042,
-      "sha256": "572e9bdab9e50c50841b0db1f2644d0b65858dced627481df5a60cacd53862f4"
-    },
-    {
-      "path": "docs/task-catalog/sources/09_assets-manifest.json",
-      "bytes": 2117611,
-      "sha256": "daa4a84ab1e299bcb5403360c9fb94eecdd0199d98ae7f9d563e027da43a0e59"
-    },
-    {
-      "path": "docs/task-catalog/sources/10_assets-manifest.json",
-      "bytes": 75927,
-      "sha256": "021efb81c9a1c0fde49f34c312103112cebbe32bb9f855636d2583ceb7f3dfc6"
-    },
-    {
-      "path": "docs/task-catalog/sources/11_outcome.py",
-      "bytes": 8185,
-      "sha256": "7a6e7280214fade5f9f7ebd0b62e0154721f18dea82dae4c689f19e474f98da0"
-    },
-    {
-      "path": "docs/task-catalog/sources/11_outcome.py.html",
-      "bytes": 17081,
-      "sha256": "b94d3d5afe93a2bdbb81a388b08f6886dc38f3c14afc63275000ce5d26999c4f"
-    },
-    {
-      "path": "docs/task-catalog/sources/12_g1_oden_observer.py",
-      "bytes": 23342,
-      "sha256": "ab95f940726eb4aaf8e07c57a9be72774ea287b6786f51704016228ac0fc5aa8"
-    },
-    {
-      "path": "docs/task-catalog/sources/12_g1_oden_observer.py.html",
-      "bytes": 43576,
-      "sha256": "c6936b38b965101935c08937114a5414f46412e3bc6c98d039dc973b350be752"
-    },
-    {
-      "path": "docs/task-catalog/sources/13_g1_grill_observer.py",
-      "bytes": 23188,
-      "sha256": "6c44e7dc735dc0e7893a24d667c29e861ab815ac496e776b5a0483f5ed65d076"
-    },
-    {
-      "path": "docs/task-catalog/sources/13_g1_grill_observer.py.html",
-      "bytes": 43904,
-      "sha256": "089648cf55106d559cf6ee46f961f7124ba56dd2bce5f56163ab0edfb1d01d63"
-    },
-    {
-      "path": "docs/task-catalog/sources/14_g1_sweep_observer.py",
-      "bytes": 20381,
-      "sha256": "a6f9d779e706e71f578cffba99582824c2763748d7bebf5bbb1f8344cae064a2"
-    },
-    {
-      "path": "docs/task-catalog/sources/14_g1_sweep_observer.py.html",
-      "bytes": 35381,
-      "sha256": "c0fae16a4f810d5e31f990bdfe36938e2420556cc17334ec00378e96347d5543"
-    },
-    {
-      "path": "docs/task-catalog/sources/15_g1_coffee_observer.py",
-      "bytes": 19536,
-      "sha256": "2c2cddbd004cb27b83ffefb3f67a2136cba00321ab4cb3f5c2eefd9e6bbf427e"
-    },
-    {
-      "path": "docs/task-catalog/sources/15_g1_coffee_observer.py.html",
-      "bytes": 34597,
-      "sha256": "7cdacedc7af7256d7520b17932464e1f81f0e0f0319c7329f77a9c63031dbfc7"
-    },
-    {
-      "path": "docs/task-catalog/sources/16_g1_scoring_observer.py",
-      "bytes": 139114,
-      "sha256": "7ee4411768266d1dbd350e6cc570223cba18a0769da908db6f1f4ba107fa2133"
-    },
-    {
-      "path": "docs/task-catalog/sources/16_g1_scoring_observer.py.html",
-      "bytes": 255096,
-      "sha256": "a911e0b315820e83a40f6ed480a08ccc012a1e843c0f329510ae2bd4894a7bed"
-    },
-    {
-      "path": "docs/task-catalog/sources/17_g1_r10_cart_scoring.py",
-      "bytes": 18749,
-      "sha256": "3912dcd10f02c1818cc1d72666bef9b8af4219906ab1f52011b6158b2345a0d1"
-    },
-    {
-      "path": "docs/task-catalog/sources/17_g1_r10_cart_scoring.py.html",
-      "bytes": 34777,
-      "sha256": "404b2f091e0a08ff7cfb7e4a33904eba877fc57608e32f8d7cdbfb481fc422a6"
-    },
-    {
-      "path": "docs/task-catalog/sources/18_geometry.py",
-      "bytes": 5989,
-      "sha256": "c829921d23952b41ab8a75c899ed7b6614167f6b87a8fd41b851def980d3efc8"
-    },
-    {
-      "path": "docs/task-catalog/sources/18_geometry.py.html",
-      "bytes": 10573,
-      "sha256": "3da295888905c4ba36e230e89fa1e1bb367e317b9489d4a168766668bd19d84c"
     },
     {
       "path": "extensions/scoring/README.md",
@@ -24748,6 +24588,6 @@
       "sha256": "852fd6cce769ec3d40092776d2dabf28dc98a1e16d3c6b506b0086db55aea9d9"
     }
   ],
-  "file_count": 4949,
-  "bytes": 108384616
+  "file_count": 4917,
+  "bytes": 103549623
 }
