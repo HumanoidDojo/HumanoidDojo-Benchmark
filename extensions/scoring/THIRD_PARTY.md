@@ -1,11 +1,5 @@
-> rc4 归档资料：下文保留父候选的操作与验收描述，不表示本方法目录具备相同运行能力。请先阅读[当前范围](../../docs/CURRENT-SCOPE.md)；以根 README 的入口说明为准。
+# Scoring Extension Provenance and Third-Party Notices
 
-# 来源、版本与再分发状态
-
-五指手规则及物理观察器来自既有部署快照，保留 `vendor/fivefinger/stage_only_provenance.json`；归档聚合源提交为 `750269cbc570cba2ce63ea2b09422e4d2857da90`，物理观察器基础提交为 `903314a3d265e1e7a79ef896f8031508d02de207`。本次确切文件版本以 `source-lock.json` 的逐文件 SHA256 为准，不能将基础提交等同于部署目录整体提交。
-
-四十项评分源码、规则及任务映射从现有 HumanoidDojo 本地交付仓库原样复制。原生快照 C++ 源码来自既有 trajectory reader，保留源码哈希，重新构建可重定位二进制。新增入口、只读 reader 和验收代码保存在 `python/`。
-
-随包 wheel 内保留上游许可证和 `.dist-info` 元信息。本次没有为既有评分源码额外授予或推定开源许可证；既有代码所有权与许可仍需在最终公开前由维护者确认。本补充包未附场景、训练数据或模型权重，须另行使用已冻结场景包。
-
-内部元信息快照和带服务器路径的原始输入均放在代码 bundle 之外。没有执行 GitHub 推送、Release 或公开发布。
+- **Five-Finger Stage Observers**: Locked by per-file SHA-256 in `source-lock.json` (`vendor/fivefinger/stage_only_provenance.json`, aggregation base `750269cbc570cba2ce63ea2b09422e4d2857da90`, observer base `903314a3d265e1e7a79ef896f8031508d02de207`).
+- **Full40 Scoring & Native Snapshot Reader**: Reuses the frozen 40-task rubric, task-ID mapping, and native C++ trajectory reader (`native/`).
+- **Bundled Python Wheels**: Retain their respective upstream licenses and `.dist-info` notices inside `runtime/wheels/`. No scene assets, demonstration datasets, or policy weights are bundled in this directory.

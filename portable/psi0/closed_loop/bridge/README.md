@@ -1,5 +1,3 @@
-> rc4 归档资料：下文保留父候选的操作与验收描述，不表示本方法目录具备相同运行能力。请先阅读[当前范围](../../../../docs/CURRENT-SCOPE.md)；以根 README 的入口说明为准。
-
 # H01 diagnostic bridge
 
 This bridge uses the frozen full40 scene and trial 0 initial state, a saved 50-update Psi0 checkpoint, and phase-completion-v1-20261203. It is a pipeline diagnostic, not a formal baseline result.

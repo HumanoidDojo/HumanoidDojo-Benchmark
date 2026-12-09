@@ -41,9 +41,9 @@
 | Suite | Tasks | Verifiable Stages | Demos | Robot & Sensors | Description |
 | :--- | :---: | :---: | :---: | :--- | :--- |
 | **HumanoidDojo-Main** | 40 | 129 | 2,000 | Unitree G1 + Dex3-1 | 4 core environments: Apartment (Home), Office, Retail, and Factory (Industry) |
-| **HumanoidDojo-Dex** | 4 | 12 | 200 | Unitree G1 + 20-DoF Wuji Hand v1 | Dexterous five-finger manipulation in `Store_Right80` |
+| **HumanoidDojo-Dex** | 4 | 12 | 200 | Unitree G1 + 20-DoF Wuji Hand v1 | Dexterous five-finger manipulation in the Convenience Store scene |
 | **HumanoidDojo-Tac** | 8 | 23 | 400 | Unitree G1 + Dex3-1 (`3×11`) & Wuji (`24×32` TacMaps) | Contact-depth tactile manipulation suite |
-| **HumanoidDojo-Real** | 4 | Binary SR | 200 | Physical Unitree G1 + ZED Mini + SONIC WBC | Real-world evaluation across RW1–RW4 |
+| **HumanoidDojo-Real** | 4 | Binary SR | 200 | Physical Unitree G1 + ZED Mini + SONIC WBC | Real-world evaluation across 4 physical tasks |
 
 ## 🚀 Quick Start
 

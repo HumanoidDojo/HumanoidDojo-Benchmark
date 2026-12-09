@@ -1,48 +1,46 @@
-> rc4 归档资料：下文保留父候选的操作与验收描述，不表示本方法目录具备相同运行能力。请先阅读[当前范围](../../docs/CURRENT-SCOPE.md)；以根 README 的入口说明为准。
+# Public Task IDs and Internal Runtime Crosswalk
 
-# 公开任务编号与运行编号对照
+Public numbering version: `user-reordered-20261128-v2` · Internal runtime snapshot: `runtime-full40-20261203-snapshot` · Stage scoring: `phase-completion-v1-20261203`.
 
-公开编号版本：`user-reordered-20261128-v2`。运行编号版本：`runtime-full40-20261203-snapshot`。评分逻辑仍为 `phase-completion-v1-20261203`。
-
-| 公开 ID | 名称 | 场景 | 难度 | 运行 ID |
-| --- | --- | --- | --- | --- |
-| H01 | 抱起桌面上的纸箱 | reference_apartment | 低 | H01 |
-| H02 | 把桌上的碗放进厨房水池 | reference_apartment | 低 | H02 |
-| H03 | 握住灶台上平底锅的把手，将锅放到身后的餐桌上并松手 | reference_apartment | 低 | H03 |
-| H04 | 弯腰打开洗衣机门 | reference_apartment | 中 | H07 |
-| H05 | 扶正倾倒的洗手液瓶 | reference_apartment | 中 | H04 |
-| H06 | 抓起床上直立的小熊玩偶，放到旁边桌上 | reference_apartment | 中 | H05 |
-| H07 | 把餐桌水杯搬到客厅沙发边几 | reference_apartment | 中 | H06 |
-| H08 | 打开冰箱，取出苹果放进水池 | reference_apartment | 中 | H08 |
-| H09 | 拿起桌上瓶子，脚踩垃圾桶踏板，将瓶子投入桶内 | reference_apartment | 高 | H10 |
-| H10 | 将左侧台灯桌上的小熊玩偶放入凳子上的收纳箱，再双臂抱箱放到书桌上 | reference_apartment | 高 | H09 |
-| I01 | 从面对靠右墙零件桌时左侧的带毂链轮宽浅料盒中取出一个平放零件，放入旁边唯一小推车上的接收盒 | factory | 中 | I01 |
-| I02 | 从面对靠右墙零件桌时左侧的多孔气动歧管宽浅料盒中取出一个平放零件，放入旁边唯一小推车上的接收盒 | factory | 中 | I02 |
-| I03 | 从面对靠右墙零件桌时左侧的桥形安装架宽浅料盒中取出一个平放零件，放入旁边唯一小推车上的接收盒 | factory | 中 | I03 |
-| I04 | 打开门并进入仓库 | factory | 中 | I06 |
-| I05 | 把货架纸箱抱到传送带 | factory | 中 | I04 |
-| I06 | 从传送带右侧双臂抱起中号纸箱，放到右侧货柜第二层的预留空位 | factory | 中 | I05 |
-| I07 | 双臂抱起码垛上层靠机器人一排右侧的中号纸箱，放到货架上 | factory | 中 | I07 |
-| I08 | 推四轮手推车到传送带旁 | factory | 中 | I08 |
-| I09 | 三个零件依次入筐，筐放双层小车上层，再推车到零件桌旁 | factory | 高 | I09 |
-| I10 | 双臂抱起传送带最左端的中号纸箱，搬到码垛右上角朝俯视图上方边缘外移10厘米的最上层指定空位，放稳并松手 | factory | 高 | I10 |
-| O01 | 把桌上白板擦磁吸到白板 | office | 低 | O03 |
-| O02 | 把桌上胶带卷放进收纳筐 | office | 低 | O01 |
-| O03 | 抓起桌上的马克笔，离开桌面并保持 | office | 低 | O02 |
-| O04 | 取出斜靠的文件盒，放到旁边的 S01 办公桌并松手 | office | 中 | O04 |
-| O05 | 双手抱起三层抽屉柜上的收纳筐，放到前方三把绿色椅子围着的会议桌上，放稳并松手 | office | 中 | O05 |
-| O06 | 打开左侧靠墙木质打印机桌柜的右抽屉，拿出大号订书机 | office | 中 | O08 |
-| O07 | 推动靠窗工位的轮式人体工学椅到另一办公桌 | office | 中 | O06 |
-| O08 | 打开文件柜，单手取出文件盒 | office | 中 | O07 |
-| O09 | 拿起桌上的白板擦，擦除白板上的 Robot | office | 高 | O10 |
-| O10 | 捡起地上轻靠垫，放到会议椅 | office | 困难 | O09 |
-| R01 | 用扫码枪扫描箱子顶部条形码，光轴有效命中即可。 | retail | 低 | R08 |
-| R02 | 抓住并提起购物篮 | retail | 低 | R03 |
-| R03 | 把柜台盒装商品放进旁边购物篮 | retail | 低 | R01 |
-| R04 | 把货架瓶装饮料放进旁边购物篮 | retail | 中 | R02 |
-| R05 | 从靠近收银台的一排货架取盒装商品，放到收银台 | retail | 中 | R04 |
-| R06 | 把柜台饮料放到身后货架的预留空位 | retail | 中 | R05 |
-| R07 | 弯腰提起地上购物篮，放到收银台 | retail | 高 | R06 |
-| R08 | 打开带把手冰柜门，取饮料放到柜台 | retail | 中 | R07 |
-| R09 | 弯腰取出货架最下层盒装商品，放到靠墙购物篮里 | retail | 中 | R09 |
-| R10 | 将购物车推到收银台停靠区，将车内两个盒装商品放到收银台 | retail | 高 | R10 |
+| Public ID | Task Description | Scene | Tier | Runtime ID |
+| :--- | :--- | :--- | :---: | :--- |
+| H01 | Lift a cardboard box from the table. | `reference_apartment` | BLM | `H01` |
+| H02 | Place a bowl from the table in the kitchen sink. | `reference_apartment` | BLM | `H02` |
+| H03 | Transfer a frying pan from the stove to the dining table behind the robot. | `reference_apartment` | BLM | `H03` |
+| H04 | Bend down and open the washing-machine door. | `reference_apartment` | ELM | `H07` |
+| H05 | Set a fallen soap bottle upright. | `reference_apartment` | ELM | `H04` |
+| H06 | Move the upright teddy bear from the bed to the adjacent table. | `reference_apartment` | ELM | `H05` |
+| H07 | Carry the cup from the dining table to the sofa side table. | `reference_apartment` | ELM | `H06` |
+| H08 | Open the refrigerator and transfer the apple to the sink. | `reference_apartment` | ELM | `H08` |
+| H09 | Use the foot pedal to discard a bottle in the trash bin. | `reference_apartment` | CLM | `H10` |
+| H10 | Pack a teddy bear into a storage box and move the loaded box to the desk. | `reference_apartment` | CLM | `H09` |
+| I01 | Transfer a hubbed sprocket to the receiving bin on the adjacent cart. | `factory` | BLM | `I01` |
+| I02 | Transfer a pneumatic manifold to the receiving bin on the adjacent cart. | `factory` | BLM | `I02` |
+| I03 | Transfer a bridge bracket to the receiving bin on the adjacent cart. | `factory` | BLM | `I03` |
+| I04 | Open the door and enter the warehouse. | `factory` | ELM | `I06` |
+| I05 | Carry a cardboard box from the shelf to the conveyor. | `factory` | ELM | `I04` |
+| I06 | Move a medium cardboard box from the right side of the conveyor to a reserved shelf slot. | `factory` | ELM | `I05` |
+| I07 | Move a medium cardboard box from the upper pallet stack to the shelf. | `factory` | ELM | `I07` |
+| I08 | Push a four-wheeled cart to the area beside the conveyor. | `factory` | ELM | `I08` |
+| I09 | Load three parts into a basket and transport it on a two-tier cart. | `factory` | CLM | `I09` |
+| I10 | Move a medium cardboard box from the left end of the conveyor to the designated top-tier pallet slot. | `factory` | CLM | `I10` |
+| O01 | Attach a magnetic eraser to the whiteboard. | `office` | BLM | `O03` |
+| O02 | Place the tabletop tape roll in the storage basket. | `office` | BLM | `O01` |
+| O03 | Pick up and hold the tabletop marker. | `office` | BLM | `O02` |
+| O04 | Extract a leaning file box and place it on desk S01. | `office` | ELM | `O04` |
+| O05 | Carry a storage basket from the drawer cabinet to the meeting table. | `office` | ELM | `O05` |
+| O06 | Open the right drawer of the printer cabinet and retrieve the large stapler. | `office` | ELM | `O08` |
+| O07 | Push a wheeled office chair from the window-side workstation to another desk. | `office` | ELM | `O06` |
+| O08 | Open the filing cabinet and remove a file box with one hand. | `office` | ELM | `O07` |
+| O09 | Erase the word “Robot” from the whiteboard. | `office` | CLM | `O10` |
+| O10 | Place the lightweight floor cushion on the meeting chair. | `office` | CLM | `O09` |
+| R01 | Scan the barcode on top of the package. | `retail` | BLM | `R08` |
+| R02 | Lift and hold the shopping basket. | `retail` | BLM | `R03` |
+| R03 | Place a boxed product from the counter in the adjacent shopping basket. | `retail` | BLM | `R01` |
+| R04 | Place a bottled drink from the shelf in the adjacent shopping basket. | `retail` | ELM | `R02` |
+| R05 | Transfer a boxed product from the shelf near the checkout to the checkout counter. | `retail` | ELM | `R04` |
+| R06 | Return a drink from the counter to a reserved shelf slot behind the robot. | `retail` | ELM | `R05` |
+| R07 | Bend down to lift a shopping basket from the floor and place it on the checkout counter. | `retail` | ELM | `R06` |
+| R08 | Open the cooler and transfer a bottled drink to the counter. | `retail` | ELM | `R07` |
+| R09 | Move a boxed product from the bottom shelf to the shopping basket by the wall. | `retail` | CLM | `R09` |
+| R10 | Push the shopping cart to the checkout and unload two boxed products onto the counter. | `retail` | CLM | `R10` |

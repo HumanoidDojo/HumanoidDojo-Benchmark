@@ -1,22 +1,11 @@
-> rc4 归档资料：下文保留父候选的操作与验收描述，不表示本方法目录具备相同运行能力。请先阅读[当前范围](../../docs/CURRENT-SCOPE.md)；以根 README 的入口说明为准。
+# Archival Snapshot Notes and Integration Boundaries
 
-# 本地候选与最终开源之间的剩余工作
+This `benchmark/` subdirectory preserves the frozen 40-task (`129`-stage) scoring core, numbering crosswalk (`user-reordered-20261128-v2`), and archived method snapshots (`manifests/package-files.json`).
 
-本版公开编号已迁移到 `user-reordered-20261128-v2`。下文来源路径、原始配方和规则证据仍保留运行编号；公开任务以 `public/tasks.json` 为准，接口说明见 [编号迁移协议](numbering.md)。
+Subsequent repository releases built on top of this core snapshot are documented at the repository root:
 
-本次完成的是来源冻结、资源整理和可重复的 CPU 隔离验证。未上传 GitHub/Hugging Face、未推送仓库、未发版、未启动训练。
-
-| 后续工作 | 完成标准 |
-| --- | --- |
-| 将归档训练脚本移植为公开接口 | 用相对路径/显式配置替换原服务器绝对路径；转换、训练、评测入口缺依赖即失败 |
-| 冻结 Dataset.v3 发布版 | 对原始 episode、split、帧率、控制字段、转换产物和归一化统计建立逐项关系；计划中的 episode 数不可自动视作当前数据量 |
-| 补齐模型安装闭包 | 每模型固定镜像、系统库、wheel/源码扩展哈希；在新容器完成导入和短训，验证 batch/累积关系 |
-| 核实基础权重身份 | 补齐未知 revision/哈希；区分官方原始权重与适配变换后的权重，尤其小米 60→80 维 |
-| 补全渲染和控制器资源 | 解析 MJCF/USD/texture/SONIC 权重依赖，拉入独立资源目录，不依赖远端工程路径 |
-| 验证完整评分链 | 用固定真实成功、部分失败、系统错误轨迹，检查 observer→评分→汇总；确认旧协议与当前 scorer 的版本组合 |
-| 整理可公开目录 | 不直接上传候选快照中的节点配置、内部路径与运行回执；保留来源和必要许可证，确认第三方代码/模型/数据/场景的分发范围 |
-| 手动发布 | 由所有者选定仓库与数据托管位置、许可证与正式版本，再手动上传/tag/release |
-
-已保留的原始文件必须在本地证据目录保持原样，公开整理应复制到新目录进行。`provenance` 中的 omission/missing roots 不是“零缺失证明”；需要逐项判断是否为相关模型的必要依赖。
-
-当前不提供“训练已复现”“闭环评测全部通过”“可直接全量公开”的结论。最终验收应从新下载的公开包开始，而不是从本机已有工程运行。
+- **Dataset (v1.0) Manifests & Sample Conversion**: [`datasets/v1.0/README.md`](../../datasets/v1.0/README.md) and [`docs/PSI0-QUICKSTART.md`](../../docs/PSI0-QUICKSTART.md)
+- **Split HF `scenes/v1.0/` Archives & Git Runtime Code**: [`docs/SCENE-ASSET-INSTALLATION.md`](../../docs/SCENE-ASSET-INSTALLATION.md)
+- **Isolated Multi-Model Runtime Acceptance**: [`docs/RUNTIME-ACCEPTANCE.md`](../../docs/RUNTIME-ACCEPTANCE.md)
+- **Turnkey XR-1 `H01/01` Closed-Loop Reproduction**: [`portable/xr1_h01/README.md`](../../portable/xr1_h01/README.md)
+- **Third-Party Licensing & Attribution**: [`THIRD_PARTY.md`](../../THIRD_PARTY.md)

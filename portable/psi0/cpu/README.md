@@ -1,11 +1,9 @@
-# Psi0 独立 CPU 转换
+# Psi0 Standalone CPU View Converter
 
-当前使用方法见 [转换快速开始](../../../docs/PSI0-QUICKSTART.md)。
+See [`docs/PSI0-QUICKSTART.md`](../../../docs/PSI0-QUICKSTART.md) for end-to-end usage commands.
 
-- dependencies.json：固定 PyPI wheels、哈希与镜像身份。
-- dependencies.py：新目录下载/校验，禁止旧缓存和自动替代版本。
-- run.py：显式源数据/依赖/输出路径；启动断网、无 GPU、只读输入容器。
-- worker.py：临时安装固定依赖并调用原 convert.py；不加载训练 common.py 或模型快照。
-- implementation.json：最小执行链的字节身份。
-
-转换器保持原版本算法；新入口仅移除与转换无关的训练源码前置检查。训练入口没有因此启用。
+- `dependencies.json` — Pinned PyPI wheels (`NumPy 2.2.5`, `PyArrow 25.0.1`, `PyAV 16.0.1`), SHA-256 digests, and container image digest.
+- `dependencies.py` — Downloads and verifies conversion wheels into a fresh workspace directory without querying host pip caches.
+- `run.py` — Launches a `--network=none`, CPU-only, read-only-input container for dataset view conversion.
+- `worker.py` — Installs the three verified wheels into ephemeral `/tmp/packages` and invokes `convert.py` without requiring GPU training dependencies.
+- `implementation.json` — Byte-level SHA-256 lock of the conversion worker chain.

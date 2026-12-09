@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 4385,
-      "sha256": "5ecb1e2c696b867783d5a301d6de4d8d5c306adb5e5041ee07c54feffc7a8526"
+      "bytes": 1403,
+      "sha256": "14db28ab3a6f006f07879919b6471cf367655265d5e486e0c69fbbc5aad5163d"
     },
     {
       "path": "resources/baked-texture-history.json",

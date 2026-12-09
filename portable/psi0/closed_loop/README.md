@@ -1,5 +1,3 @@
-> rc4 归档资料：下文保留父候选的操作与验收描述，不表示本方法目录具备相同运行能力。请先阅读[当前范围](../../../docs/CURRENT-SCOPE.md)；以根 README 的入口说明为准。
-
 # H01 isolated closed-loop validation
 
 Status: H01 local diagnostic execution and score replay passed. The saved 50-update checkpoint passed three real-observation predictions and a full 180-s H01 episode. The episode timed out with 0/100, execution remained valid, and offline replay reproduced the online result and phase evidence exactly. This is not a formal baseline or an acceptance result for all 40 tasks. See STATUS.json and ../validation/m3/local_h01.json.
@@ -31,7 +29,7 @@ See bridge/README.md for timing, observation isolation and replay semantics. Ori
 
 Disk planning must cover both the workspace and Docker's data directory. In this run, the compressed policy layers occupy about 8.27 GB and the unpacked filesystem about 12.8 GB; the Docker store uses about 21.2 GB for this image. The original archive is retained in the external workspace. Do not estimate Docker capacity using only the compressed download size. See the [Docker containerd storage documentation](https://docs.docker.com/engine/storage/containerd/#disk-space-usage).
 
-Historical reference update (2026-12-06): the audited 40,000-step Apartment checkpoint also passed strict local inference, H01 capture and independent score replay. The actual task timed out at 0/100 with valid execution. This is a V3 mixed-task model, not the current V4 baseline. See ../REFERENCE.md and ../validation/m3/historical_h01_40000.json. The original online episode label is retained in raw evidence; a metadata-only correction now derives episode IDs from the checkpoint hash, and a second full CPU replay verified unchanged scores and evidence.
+Historical reference update (2026-12-06): the audited 40,000-step Apartment checkpoint also passed strict local inference, H01 capture and independent score replay. The actual task timed out at 0/100 with valid execution. This is a V3 mixed-task model, not the current v1.0 baseline. See ../REFERENCE.md and ../validation/m3/historical_h01_40000.json. The original online episode label is retained in raw evidence; a metadata-only correction now derives episode IDs from the checkpoint hash, and a second full CPU replay verified unchanged scores and evidence.
 
 ## Explicit external capture replay
 

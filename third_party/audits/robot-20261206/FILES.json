@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 3925,
-      "sha256": "35d726cd32aef56629789ac8427a8f409835052c0e1d0ee8353f3f6723d3a55d"
+      "bytes": 2450,
+      "sha256": "dcc80afae99e17c49ccf64e59b67ce6f86229f2c56c60d7e91f1dde1f10e9f1a"
     },
     {
       "path": "docs/robot-modifications/wuji-left.diff",
