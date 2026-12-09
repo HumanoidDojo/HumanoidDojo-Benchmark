@@ -4,14 +4,15 @@
 
 <h2 align="center">HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks</h2>
 
-<h3 align="center">
-  <a href="https://humanoiddojo.github.io/">Webpage</a> |
-  <a href="https://humanoiddojo.github.io/docs/">Document</a> |
-  <a href="https://huggingface.co/datasets/HumanoidLab/HumanoidDojo">Dataset</a> |
-  <a href="https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes">Scenes</a> |
-  <a href="https://arxiv.org/abs/2612.11989">Paper (arXiv:2612.11989)</a> |
-  <a href="https://humanoiddojo.github.io/leaderboard/">Leaderboard</a>
-</h3>
+<p align="center">
+  <a href="https://humanoiddojo.github.io/"><img src="https://img.shields.io/badge/Website-HumanoidDojo-2D5FD9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" height="28"/></a>
+  <a href="https://arxiv.org/abs/2612.11989"><img src="https://img.shields.io/badge/arXiv-2612.11989-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv" height="28"/></a>
+  <a href="https://humanoiddojo.github.io/docs/"><img src="https://img.shields.io/badge/Docs-User_Guide-0F766E?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Docs" height="28"/></a>
+  <a href="https://github.com/HumanoidDojo/HumanoidDojo-Benchmark"><img src="https://img.shields.io/badge/GitHub-Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" height="28"/></a>
+  <a href="https://huggingface.co/datasets/HumanoidLab/HumanoidDojo"><img src="https://img.shields.io/badge/Hugging_Face-Dataset-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Dataset" height="28"/></a>
+  <a href="https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes"><img src="https://img.shields.io/badge/Hugging_Face-Scenes-FF9D00?style=for-the-badge&logo=huggingface&logoColor=white" alt="Scenes" height="28"/></a>
+  <a href="https://humanoiddojo.github.io/leaderboard/"><img src="https://img.shields.io/badge/Leaderboard-Rankings-7C3AED?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Leaderboard" height="28"/></a>
+</p>
 
 </div>
 
