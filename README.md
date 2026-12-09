@@ -9,7 +9,7 @@
   <a href="https://humanoiddojo.github.io/docs/">Document</a> |
   <a href="https://huggingface.co/datasets/HumanoidLab/HumanoidDojo">Dataset</a> |
   <a href="https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes">Scenes</a> |
-  <a href="#-citation">Paper (arXiv:2612.xxxxx)</a> |
+  <a href="https://arxiv.org/abs/2612.11989">Paper (arXiv:2612.11989)</a> |
   <a href="https://humanoiddojo.github.io/leaderboard/">Leaderboard</a>
 </h3>
 
@@ -19,7 +19,7 @@
 
 - **December 7, 2026** — Split the four scene bundles into HF-hosted **v1.0 asset archives** and [Git-managed runtime code](docs/SCENE-ASSET-INSTALLATION.md). Algorithms can now be updated without republishing scene assets; previous mixed archives remain available at fixed historical revisions.
 - **December 7, 2026** — Released the official **HumanoidDojo** benchmark repository (`HumanoidDojo/HumanoidDojo-Benchmark`), official scene archives (`scenes/v1.0/` on [Hugging Face](https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes)), and the verified **XR-1 H01/01** Isaac Sim PathTracing reproduction pipeline (`portable/xr1_h01/`).
-- **December 2026** — Released the HumanoidDojo paper (`arXiv:2612.xxxxx`, link coming soon), [project webpage](https://humanoiddojo.github.io/), and [official leaderboard](https://humanoiddojo.github.io/leaderboard/).
+- **December 2026** — Released the HumanoidDojo paper ([arXiv:2612.11989](https://arxiv.org/abs/2612.11989)), [project webpage](https://humanoiddojo.github.io/), and [official leaderboard](https://humanoiddojo.github.io/leaderboard/).
 
 ## ✨ Highlights
 
@@ -132,7 +132,7 @@ If you find **HumanoidDojo** useful in your research, please consider citing our
 @article{guo2026humanoiddojo,
   title   = {HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks},
   author  = {Guo, Erxin and Kang, Jiaxu and Huang, Yucheng and Pei, Jiangbo and Wen, Feifan and Chen, Senrong and Sun, Maosheng and Wei, Yujie and Guan, Zerong and Li, Kaiyang and Song, Xuhua and Zheng, Wenxun and Zhou, Shangchen and Cao, Guiping and Guan, Weili and Zhang, Ruiheng and Su, Xiu and Long, Xiaoxiao and Zhang, Qiang and Zhao, Sicheng and Xia, Xiaobo and Yang, Jufeng and Zhao, Bo and Liu, Tongliang and Lin, Liang and Lu, Cewu and Gong, Yihong and Wang, Tianmiao and Yang, Shuo},
-  journal = {arXiv preprint arXiv:2612.xxxxx},
+  journal = {arXiv preprint arXiv:2612.11989},
   year    = {2026},
   url     = {https://humanoiddojo.github.io/}
 }
