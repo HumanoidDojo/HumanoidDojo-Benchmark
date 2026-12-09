@@ -9,8 +9,7 @@
   <a href="https://arxiv.org/abs/2612.11989"><img src="https://img.shields.io/badge/arXiv-2612.11989-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv" height="28"/></a>
   <a href="https://humanoiddojo.github.io/docs/"><img src="https://img.shields.io/badge/Docs-User_Guide-0F766E?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Docs" height="28"/></a>
   <a href="https://github.com/HumanoidDojo/HumanoidDojo-Benchmark"><img src="https://img.shields.io/badge/GitHub-Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" height="28"/></a>
-  <a href="https://huggingface.co/datasets/HumanoidLab/HumanoidDojo"><img src="https://img.shields.io/badge/Hugging_Face-Dataset-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Dataset" height="28"/></a>
-  <a href="https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes"><img src="https://img.shields.io/badge/Hugging_Face-Scenes-FF9D00?style=for-the-badge&logo=huggingface&logoColor=white" alt="Scenes" height="28"/></a>
+  <a href="https://huggingface.co/datasets/HumanoidLab/"><img src="https://img.shields.io/badge/Hugging_Face-HumanoidLab-FFD21E?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" height="28"/></a>
   <a href="https://humanoiddojo.github.io/leaderboard/"><img src="https://img.shields.io/badge/Leaderboard-Rankings-7C3AED?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Leaderboard" height="28"/></a>
 </p>
 
