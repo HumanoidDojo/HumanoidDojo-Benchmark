@@ -16,6 +16,7 @@ jobs:
       - run: python -I -B tests/test_conversion_boundaries.py
       - run: python -I -B tests/test_resource_manifest_audit.py
       - run: python -I -B tests/test_scene_bundle_split.py
+      - run: python -I -B tests/test_full40_phase_scoring.py
       - run: python -I -B tools/resources/refresh_scene_code.py
       - run: python -m pip install --no-index --no-deps dist/humanoiddojo-0.1.0rc7-py3-none-any.whl
       - run: humanoiddojo --repo "$GITHUB_WORKSPACE" doctor

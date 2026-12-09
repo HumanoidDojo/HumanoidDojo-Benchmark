@@ -2,16 +2,17 @@
 
 Physical predicates belong to the observer.  This module never changes a scene,
 imports MuJoCo/SONIC/DDS. Stage completion is historical; retained object
-relations must also pass the current terminal predicate. Motion quality is
-supplied by the versioned measurement engine or an independent human review.
+relations must also pass the current terminal predicate. Completed phases receive
+their full budgets; motion quality and recovery events remain diagnostic evidence.
 """
 from g1_scoring_copy import copy_evidence as deepcopy
 import hashlib
 import json
 import math
 from pathlib import Path
+from g1_phase_completion import aggregate as aggregate_phases, enrich as enrich_phase_scores
 from g1_equal_quality import VERSION as EQUAL_QUALITY_VERSION, policy as equal_quality_policy
-from g1_equal_quality import automatic_update as equal_automatic_update, manual_update as equal_manual_update, aggregate as equal_aggregate
+from g1_equal_quality import automatic_update as equal_automatic_update, manual_update as equal_manual_update
 
 
 CONFIG_DIR = Path(__file__).resolve().parent / 'configs'
@@ -343,48 +344,10 @@ def _required_unavailable(snapshot):
 def _refresh(snapshot):
     """Apply atlas index.html assessTask precedence, plus live lifecycle."""
     phases = snapshot['phases']
-    for phase in phases:
-        complete, f, b = phase['complete'], phase['F'], phase['B']
-        if snapshot.get('quality_policy', {}).get('version') == EQUAL_QUALITY_VERSION:
-            equal_aggregate(phase)
-            quality = phase['quality']
-        else:
-            groups = phase.get('quality_aggregation', {})
-            automatic = phase.get('quality_source', {}) or {}
-            active_groups = {'F': .4, 'B': .6}
-            if automatic.get('kind', '').startswith('automatic'):
-                for key, group in (('F', 'fluency'), ('B', 'stability')):
-                    if groups.get(group, {}).get('status') == 'not_applicable':
-                        active_groups.pop(key)
-            denominator = sum(active_groups.values())
-            quality = (sum(weight * phase[key] for key, weight in active_groups.items()) / denominator
-                       if denominator and all(phase[key] is not None for key in active_groups) else None)
-            phase['quality_weights'] = {key: weight / denominator for key, weight in active_groups.items()} if denominator else {}
-            phase['quality'] = quality
-        phase['estimated_score'] = phase['budget'] * quality / 100 if quality is not None else None
-        phase['score'] = (0.0 if complete is False else
-                          phase['budget'] * quality / 100
-                          if complete is True and quality is not None else None)
+    aggregate_phases(snapshot)
     complete_c = all(p['complete'] is not None for p in phases)
-    progress = (sum(p['weight'] * bool(p['complete']) for p in phases)
-                if complete_c else None)
-    process = (sum(p['score'] for p in phases)
-               if all(p['score'] is not None for p in phases) else None)
+    process = snapshot['process_score']
     events = _recoverable_ledger(snapshot)
-    deduction = len(events) * POINTS_PER_RECOVERABLE_EVENT
-    snapshot['process_score_before_penalties'] = process
-    process = _deduct_recoverable(process, deduction)
-    snapshot['progress'] = progress
-    snapshot['progress_percent'] = progress * 100 if progress is not None else None
-    snapshot['process_score'] = process
-    snapshot['known_process_score_before_penalties'] = sum(p['score'] or 0 for p in phases)
-    snapshot['known_process_score'] = _deduct_recoverable(snapshot['known_process_score_before_penalties'], deduction)
-    snapshot['completed_score_before_penalties'] = (sum(p['score'] for p in phases if p['complete'] is True)
-        if all(p['score'] is not None for p in phases if p['complete'] is True) else None)
-    snapshot['completed_score'] = _deduct_recoverable(snapshot['completed_score_before_penalties'], deduction)
-    snapshot['estimated_process_score_before_penalties'] = (sum(p['estimated_score'] for p in phases)
-        if all(p['estimated_score'] is not None for p in phases) else None)
-    snapshot['estimated_process_score'] = _deduct_recoverable(snapshot['estimated_process_score_before_penalties'], deduction)
     snapshot['official_score'] = None
     snapshot['valid'] = snapshot['execution_valid']
     snapshot['success'] = False
@@ -399,15 +362,15 @@ def _refresh(snapshot):
     elif failure:
         state, message = 'failed', '终止失败或约束违规已锁存，后续完成不能恢复成功。'
         if snapshot['execution_valid'] is True:
-            snapshot['official_score'] = 0.0
+            snapshot['official_score'] = process
     elif missing:
         snapshot['valid'] = None
         state, message = 'unmeasurable', '缺少必需测量；不能将不可测记录记为零分失败。'
     elif snapshot['execution_valid'] is not True:
         state, message = 'unassessed', '记录有效性未判定。'
     elif snapshot['terminal'] is False:
-        state, message = 'failed', '最终目标未通过，过程分单独保留。'
-        snapshot['official_score'] = 0.0
+        state, message = 'failed', '最终目标未通过；正式成绩取结束时最后记录的过程分。'
+        snapshot['official_score'] = process
     elif snapshot['terminal'] is True and any(p['complete'] is False for p in phases):
         state, message = 'record_review', '终态达标但有必需阶段未完成，需核对记录后再发布成绩。'
     elif any(v is None for v in (snapshot['terminated'], snapshot['constraints_ok'],
@@ -417,10 +380,10 @@ def _refresh(snapshot):
         state, message = 'pending_phases', '每个必需阶段均需完成判定；未尝试阶段应明确记未完成。'
     elif any(p['complete'] is False for p in phases):
         state, message = 'failed', '必需阶段未全部完成。'
-        snapshot['official_score'] = 0.0
+        snapshot['official_score'] = process
     else:
         state = 'success_pending_quality' if process is None else 'success'
-        message = ('完成判定通过，但F/B尚未补齐。' if process is None else
+        message = ('阶段分值配置不完整，待核对。' if process is None else
                    '所有阶段、终态及约束通过，正式成绩按完整精度计算。')
         snapshot['official_score'] = process
         snapshot['success'] = True
@@ -434,22 +397,16 @@ def _refresh(snapshot):
         # A not-yet-reached terminal predicate is normal during execution.
         state, message = 'running', '正在评测；最终目标尚未通过。'
         snapshot['official_score'] = None
+    snapshot['failure_official_policy'] = 'final_recorded_process_score'
+    if state == 'failed':
+        message += ' 正式成绩保留最后记录的过程分；阶段判定缺失时待评分。'
     snapshot['status'] = state
     snapshot['status_text'] = STATUS_TEXT[state]
     snapshot['message'] = message
     snapshot['official_score_before_penalties'] = (snapshot['process_score_before_penalties']
-        if snapshot['official_score'] is not None and snapshot['success'] else snapshot['official_score'])
-    before = snapshot['process_score_before_penalties']
-    policy_version, allowed = _snapshot_penalty_policy(snapshot)
-    snapshot['recoverable_penalty'] = {
-        'policy_version': policy_version, 'event_count': len(events),
-        'points_per_event': POINTS_PER_RECOVERABLE_EVENT, 'total_deduction': deduction,
-        'applied_deduction': before - process if before is not None else None,
-        'score_before': before, 'score_after': process, 'scope': 'aggregate_once',
-        'events': events,
-    }
-    if allowed is not None:
-        snapshot['recoverable_penalty']['allowed_event_codes'] = list(allowed)
+        if snapshot['official_score'] is not None and (snapshot['success'] or state == 'failed') else snapshot['official_score'])
+    # Retain the immutable event ledger as evidence, with no score deduction.
+    snapshot['recoverable_penalty'] = {'events': events}
     if snapshot['started_sim_time'] is not None and snapshot['sim_time'] is not None:
         snapshot['elapsed_s'] = snapshot['sim_time'] - snapshot['started_sim_time']
     snapshot['record'] = {
@@ -457,6 +414,7 @@ def _refresh(snapshot):
         'compliant': snapshot['constraints_ok'], 'goal': snapshot['terminal'],
         'phases': {p['id']: {'c': p['complete'], 'f': p['F'], 'b': p['B']}
                    for p in phases}}
+    enrich_phase_scores(snapshot)
     return snapshot
 
 

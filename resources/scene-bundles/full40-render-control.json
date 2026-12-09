@@ -39400,6 +39400,13 @@
       "mode": 436
     },
     {
+      "path": "bundle/runtime_assets/tools/g1_phase_completion.py",
+      "source": "runtime/scene-bundles/full40-render-control/runtime_assets/tools/g1_phase_completion.py",
+      "bytes": 3624,
+      "sha256": "5a58508db874ff646caa2ec1ae97fa9e908eafb6221dacacd602cd5ea20cd114",
+      "mode": 420
+    },
+    {
       "path": "bundle/runtime_assets/tools/g1_pico_pitch.py",
       "source": "runtime/scene-bundles/full40-render-control/runtime_assets/tools/g1_pico_pitch.py",
       "bytes": 1442,
@@ -39675,8 +39682,8 @@
     {
       "path": "bundle/runtime_assets/tools/g1_task_scoring.py",
       "source": "runtime/scene-bundles/full40-render-control/runtime_assets/tools/g1_task_scoring.py",
-      "bytes": 41850,
-      "sha256": "c7e1ff2e330eea8b2251845dee3d964b60cc100c44699420141e93ec2337cdb1",
+      "bytes": 38990,
+      "sha256": "bd0c7bf94fb02b24e886ade87239d0d9553d94ac9cb2e2754daee6f9d47e3569",
       "mode": 436
     },
     {
