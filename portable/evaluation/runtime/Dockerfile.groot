@@ -1,0 +1,4 @@
+FROM humanoiddojo-xr1-h01-policy:741-v1
+RUN apt-get update && apt-get install -y --no-install-recommends git && rm -rf /var/lib/apt/lists/*
+COPY groot-requirements.txt /tmp/groot-requirements.txt
+RUN python -m pip install --no-cache-dir --no-compile -r /tmp/groot-requirements.txt && python -m pip check
