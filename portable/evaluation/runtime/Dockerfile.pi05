@@ -1,0 +1,5 @@
+FROM humanoiddojo-xr1-h01-policy:741-v1
+COPY pi05-requirements.txt /tmp/pi05-requirements.txt
+RUN python -m pip install --no-cache-dir --no-compile -r /tmp/pi05-requirements.txt && rm /tmp/pi05-requirements.txt
+RUN python -m pip install --no-cache-dir --no-compile tqdm-loggable==0.2 msgpack-numpy==0.4.8
+ENV XLA_PYTHON_CLIENT_PREALLOCATE=false DOJO_TOKENIZER=/xr/pretrained/paligemma-3b-pt-224/tokenizer.model

@@ -1,4 +1,4 @@
-# XR-1 `H01/01`: Turnkey Closed-Loop Reproduction
+# XR-1 H01 Scene/Controller Bootstrap and Historical Reproduction
 
 This directory provides a self-contained single-episode reproduction entry for Apartment **`H01` (Lift a cardboard box / frozen initial-state slot `01`)** using the 40,000-step **`checkpoint-40000`**, canonical visual scene assets, and **NVIDIA Isaac Sim 5.1.0 PathTracing** rendering paired with **MuJoCo 3.3.1** physics (Isaac Sim runs rendering only; PhysX stepping is disabled). Each run executes one episode until task completion or the `180 s` scoring deadline, stops the policy and renderer workers cleanly, and records full `50 Hz` trajectory states and policy requests.
 
@@ -43,7 +43,7 @@ python3 -I -B install.py   --archive /absolute/downloads/xr1-h01/xr1-h01-741-v1-
 
 ## 3. Policy Checkpoint Layout
 
-HumanoidDojo does not redistribute third-party pretrained or fine-tuned policy weights. Place an Apartment `H01–H10` (`50 Hz`) XR-1 `checkpoint-40000` (or pass `--allow-custom-checkpoint` for your own fine-tuned checkpoint) under:
+HumanoidDojo does not redistribute third-party pretrained or fine-tuned policy weights. Place an Apartment `H01–H10` (`50 Hz`) XR-1 checkpoint under the following layout. The unified launcher accepts compatible fine-tuned weights without the legacy pinned-checkpoint flag:
 
 ```text
 /absolute/models/xr1-h01/
@@ -55,15 +55,18 @@ HumanoidDojo does not redistribute third-party pretrained or fine-tuned policy w
 
 For the reference `checkpoint-40000` recorded in `release.json`, `model.safetensors` is `8,283,537,508` bytes (`SHA-256: 156ebc648f7eab90ac0dc45d3b0e0a0a0f79fa0b7daf2c37a24069cff8b79d55`).
 
-## 4. Running Closed-Loop Rollout (or Checkpoint-Free Preflight)
+## 4. Run through the unified evaluation launcher
+
+Use the [Unified Evaluation guide](../evaluation/README.md) for current Python launch commands, full40 scene preparation, fresh random starts, and custom model adapters. Run from the repository root after installing and configuring the resources in that guide:
 
 ```bash
-python3 -I -B run.py   --workspace /absolute/workspaces/xr1-h01   --checkpoint /absolute/models/xr1-h01   --isaac-python /absolute/isaac-env/bin/python
+python3 -I -B evaluate.py prepare --tasks H01
+python3 -I -B evaluate.py run \
+  --model-config "$DOJO_EVAL_HOME/my-model/model.json" \
+  --checkpoint "$PROJECT/models/xr1-h01" --task H01 --episodes 1
 ```
 
-- Pass `--preflight-only` to verify scene assembly, `2.0 s` standing settle, initial `qpos`/`qvel` reconciliation, and Isaac Sim rendering initialization without loading XR-1 weights.
-- Optional flags: `--policy-image`, `--sim-image` (explicit image digests), `--allow-custom-checkpoint`, or `--driver-bundle /absolute/driver-snapshot` on hosts without NVIDIA Container Toolkit.
-- Frozen simulation parameters: master seed `20261201` (derived policy seed `6439225613001754760`), `50 Hz` control, `500 Hz` MuJoCo physics, `2.0 s` settle, `640×480` ego RGB (`50°` pitch, `70°` vertical FOV), PathTracing (`4 spp`, OptiX denoiser).
+Create the configuration first with the guide's `init-adapter --from-model XR1` command. Add `--preflight-only` to check a newly generated start without loading weights. The original `run.py` remains a historical frozen-state reproduction tool; its fixed start and historical artifact paths below do not describe randomized launcher runs.
 
 ## 5. Output Artifacts
 

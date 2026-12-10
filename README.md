@@ -17,6 +17,7 @@
 
 ## 📣 News
 
+- **December 10, 2026** — Added unified randomized evaluation with six model adapters, an open `--model-config` interface, and corrected FastWAM hand action ordering. [Evaluation guide](portable/evaluation/README.md).
 - **December 10, 2026** — Published six validated Conda training configurations and a unified Python launcher; removed Docker training entrypoints. [Setup and validation scope](docs/CONDA-TRAINING.md).
 - **December 7, 2026** — Split the four scene bundles into HF-hosted **v1.0 asset archives** and [Git-managed runtime code](docs/SCENE-ASSET-INSTALLATION.md). Algorithms can now be updated without republishing scene assets; previous mixed archives remain available at fixed historical revisions.
 - **December 7, 2026** — Released the official **HumanoidDojo** benchmark repository (`HumanoidDojo/HumanoidDojo-Benchmark`), official scene archives (`scenes/v1.0/` on [Hugging Face](https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes)), and the verified **XR-1 H01/01** Isaac Sim PathTracing reproduction pipeline (`portable/xr1_h01/`).
@@ -33,7 +34,7 @@
 - 🤖 **Comprehensive humanoid loco-manipulation benchmark** — 56 tasks across 6 real-world-inspired environments (Home, Office, Retail, Industry, dexterous-hand tactile convenience store, and physical Unitree G1 real-world suites) with 164 verifiable stages and 2,800 demonstrations (50 episodes/task).
 - 🧭 **Whole-body coordination & long-horizon evaluation** — evaluates coupled loco-manipulation, multi-stage sequential execution, and whole-body stability beyond tabletop manipulation.
 - 🖐️ **Dexterous-hand & tactile sensing suites** — includes specialized dexterous manipulation protocols with `3×11` Dex3-1 and `24×32` Wuji Hand contact-depth tactile maps (`TacMaps`).
-- 🎥 **Verified Isaac Sim PathTracing reproduction** — ships a turnkey reproduction entry ([`portable/xr1_h01/README.md`](portable/xr1_h01/README.md)) for XR-1 H01/01 with pinned Hugging Face commits, SHA-256 verification, official NVIDIA GEAR-SONIC controllers, and Dockerized runtime.
+- 🎥 **Unified closed-loop evaluation** — select checkpoints and tasks with [`evaluate.py`](evaluate.py), fresh randomized starts, Isaac Sim PathTracing observations, MuJoCo physics, and official NVIDIA GEAR-SONIC controllers. Built-in and custom adapters use the same evaluation interface.
 - 🧠 **Unified multi-model baseline recipes** — provides six Conda training adapters plus inference entries and method archives for 8 generalist policies (`π0.5`, `GR00T`, `Psi0`, `XR-1`, `FastWAM`, `Xiaomi-Robotics-1`, `StarVLA`, `OpenWAM`), with per-model status tracked in [`resources/model-status.json`](resources/model-status.json).
 - 🛡️ **Zero-dependency verification CLI** — lightweight Python 3.10+ CLI (`humanoiddojo`) for environment diagnostics, Dataset (v1.0) manifest inspection, SHA-256-verified scene downloads, and isolated training/inference dispatch.
 
@@ -50,7 +51,7 @@
 
 ### 1. Clone and download the dataset
 
-Use Linux with Conda, an NVIDIA driver, FFmpeg, and C/C++ build tools installed. Run commands from the repository root. `PROJECT` is this one folder: code, environments, data, weights, and results all stay inside it.
+Use Linux with Conda, an NVIDIA driver, FFmpeg, and C/C++ build tools installed. Run commands from the repository root. `PROJECT` is the checkout folder: training environments, data, weights, and results stay inside it. Evaluation runtime assets are installed separately as described below.
 
 ```bash
 git clone https://github.com/HumanoidDojo/HumanoidDojo-Benchmark.git
@@ -103,13 +104,46 @@ All six passed **two-update H10 training smoke tests** with checkpoint saving. T
 
 ### 4. Evaluate a trained policy
 
-See the [XR-1 H01/01 Reproduction Guide](portable/xr1_h01/README.md) for compatible checkpoint requirements, scene/controller setup, Isaac Sim rendering and closed-loop evaluation. Training smoke tests do not establish task success. Simulation and legacy inference environments are separate from these Conda training environments.
+Use the unified Python launcher for closed-loop evaluation with a selected checkpoint and public task ID. Complete the [evaluation setup](portable/evaluation/README.md#1-install-the-evaluation-runtime) first: install the scene/controller runtime, assemble the full40 scenes, build an inference image, and install Isaac Sim. These evaluation environments are separate from the Conda training environments above.
+
+From the repository root, configure the installed resources once. The guide uses the following external resource directory:
+
+```bash
+export PROJECT="$PWD"
+export DOJO_EVAL_HOME="$HOME/.local/share/humanoiddojo-evaluation"
+python3 -I -B evaluate.py configure \
+  --reference-runtime "$DOJO_EVAL_HOME/xr1-runtime" \
+  --scene-bundle "$DOJO_EVAL_HOME/full40" \
+  --workspace "$PROJECT/runs/evaluation" \
+  --isaac-python "$DOJO_EVAL_HOME/isaac-env/bin/python"
+```
+
+For an XR1-compatible trained policy, create a model configuration using the implemented XR1 loader. The display name is arbitrary; it does not require registration:
+
+```bash
+python3 -I -B evaluate.py init-adapter \
+  --from-model XR1 --name MyTrainedPolicy \
+  --output "$DOJO_EVAL_HOME/my-model"
+python3 -I -B evaluate.py prepare --tasks H01
+
+# Set this to your compatible trained checkpoint directory (see the guide).
+export CHECKPOINT="$PROJECT/models/xr1-h01"
+python3 -I -B evaluate.py run \
+  --model-config "$DOJO_EVAL_HOME/my-model/model.json" \
+  --checkpoint "$CHECKPOINT" \
+  --task H01 --episodes 1
+```
+
+Each episode generates a fresh valid random start according to the task rules. Use `--tasks H01 R01` for several tasks, `--episodes 5` for five new starts per task, or `--preflight-only` for a checkpoint-free simulation check. Weights must match the selected adapter's architecture, normalization, and action contract; they are not included in this repository.
+
+For built-in loaders, `--model XR1` can replace `--model-config ...`. Presets are XR1, Psi0, GR00T, pi05, XiaomiXR1, and FastWAM. For a new architecture, generate and implement the [custom adapter interface](portable/evaluation/README.md#3-connect-your-own-model); no built-in model name is required. Results, trajectories, seeds, and logs are written to the configured workspace. `python3 -I -B evaluate.py summarize` reports completed runs. Task success is determined by physical scoring, separately from program execution.
 
 ## 📖 Documentation
 
 | Guide | Description |
 | :--- | :--- |
-| [XR-1 H01/01 Reproduction](portable/xr1_h01/README.md) | Verified H01/01 box-carrying scene download, Docker build, and Isaac Sim PathTracing rollout. |
+| [Unified Evaluation](portable/evaluation/README.md) | Fresh random starts, six model loaders, custom adapters, and Python closed-loop evaluation commands. |
+| [Scene/Controller Bootstrap](portable/xr1_h01/README.md) | Pinned XR1 supporting runtime, controller resources, and historical replay details. |
 | [Scene Asset Installation](docs/SCENE-ASSET-INSTALLATION.md) | Assemble HF scene resources with verified Git-managed code and configuration. |
 | [HF Resource Boundary](docs/HF-RESOURCE-BOUNDARY.md) | Verified scene inventories, manifest corrections, and file-level HF/GitHub separation plan. |
 | [Runtime Acceptance](docs/RUNTIME-ACCEPTANCE.md) | Minimal training and inference verification records across supported baseline policies. |
@@ -126,7 +160,8 @@ dist/              prebuilt zero-dependency CLI wheel
 benchmark/         task definitions (40 core tasks / 129 stages), manifests, and model method archives
 datasets/          Dataset (v1.0) file manifests and checksums
 policies/          isolated policy wrappers and runtime configs
-portable/          turnkey reproduction pipelines (xr1_h01, psi0, xr1, native model snapshots)
+evaluate.py        unified randomized closed-loop evaluation launcher
+portable/          evaluation adapters and reproduction pipelines (xr1_h01, psi0, xr1, native model snapshots)
 runtime/           Git-managed scene runtime code and configuration
 resources/         model status, scene bundle manifests, and delivery configs
 environments/      per-model Conda definitions and pinned dependencies

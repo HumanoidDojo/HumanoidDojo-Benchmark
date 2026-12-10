@@ -1,5 +1,5 @@
 {
-  "candidate_id": "conda-training-20261210",
+  "candidate_id": "unified-random-evaluation-20261210",
   "scope": "local technical review candidate; not a publication decision",
   "files": [
     {
@@ -54,8 +54,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 15293,
-      "sha256": "d60f95a28f8fd0c647391f771f76f186c40da2c51dc0449e05f30ad3c2054af4"
+      "bytes": 17875,
+      "sha256": "32a9be0fea46242cd136e77e5d346cb9073e3b574c20ef9967ad121f530efade"
     },
     {
       "path": "THIRD_PARTY.md",
@@ -8093,6 +8093,11 @@
       "sha256": "228a4274eea38734663a2ce3c16edbf87ecbb24c55729158a0213d85c0c83edb"
     },
     {
+      "path": "evaluate.py",
+      "bytes": 272,
+      "sha256": "08f29c4d78f0ecce06d1be5b1cc2b721788335961e1a52e65e7561d3d794b94c"
+    },
+    {
       "path": "extensions/scoring/README.md",
       "bytes": 2130,
       "sha256": "77d327734f862f467435ec0dfc3f38de41d834f7596de56989ef9984253aaeb6"
@@ -8396,6 +8401,181 @@
       "path": "portable/conda_training/workers/xr1.py",
       "bytes": 9956,
       "sha256": "61fecc75b4e592d169fb0175799b8d297551671beaeb5c2a16d3a48b113c4f33"
+    },
+    {
+      "path": "portable/evaluation/README.md",
+      "bytes": 12178,
+      "sha256": "c77fe585090b8af3c5a4304c32f932458b85ca4ba5b4ed9d8b84c49275100777"
+    },
+    {
+      "path": "portable/evaluation/VALIDATION.md",
+      "bytes": 4558,
+      "sha256": "75a571be760d1f995d51670840040c1ea0a07a7af8886df9fa43067fb2cfcaab"
+    },
+    {
+      "path": "portable/evaluation/adapters/common.py",
+      "bytes": 864,
+      "sha256": "d50fdf3012832661da61493bfe941faee6254182d912e364acd2e088a27494f6"
+    },
+    {
+      "path": "portable/evaluation/adapters/fastwam_adapter.py",
+      "bytes": 11499,
+      "sha256": "3d08e4111b2df14b2f229ca9f981860ac1029471a3093b39500bfd23838b1c6d"
+    },
+    {
+      "path": "portable/evaluation/adapters/groot.py",
+      "bytes": 4914,
+      "sha256": "e89f9dc195bac90f7018120672e59202f2ff71e9e7135223315c27a544e9b8f9"
+    },
+    {
+      "path": "portable/evaluation/adapters/pi05.py",
+      "bytes": 3971,
+      "sha256": "0a0f872f7fa6e873e78dd6ddbf9cdcc73fa04dada83aad27e5372d3d86e6088a"
+    },
+    {
+      "path": "portable/evaluation/adapters/psi0.py",
+      "bytes": 5379,
+      "sha256": "0e3360ec811d368463dec8f61451fccc4300dfac4368bfdafb51d0208457b92a"
+    },
+    {
+      "path": "portable/evaluation/adapters/xiaomi.py",
+      "bytes": 4550,
+      "sha256": "a46b05d96c83551c146115a6379bf37c3d6a2a415bd035bb4d39a1760c52bed1"
+    },
+    {
+      "path": "portable/evaluation/adapters/xr1.py",
+      "bytes": 3286,
+      "sha256": "5187af8afd3d0ce0d8939e064ff09b1c05135db1697cafe9afce19cba40dbdc9"
+    },
+    {
+      "path": "portable/evaluation/checkpoint_layout.py",
+      "bytes": 3949,
+      "sha256": "768ef37486d50ab02c864189d1ce96d25e4715bb31973a040757eab13a42a4cd"
+    },
+    {
+      "path": "portable/evaluation/configuration.py",
+      "bytes": 4384,
+      "sha256": "1611b5df1166ebf727e0e586a33c01ca7ddc840b7256a774ddee4edad9a158f0"
+    },
+    {
+      "path": "portable/evaluation/core.py",
+      "bytes": 7258,
+      "sha256": "eb63193d6dbd0043ac8e108f0b27b0e47c9bc37ad27760269de262220b24ad1d"
+    },
+    {
+      "path": "portable/evaluation/evaluate.py",
+      "bytes": 28059,
+      "sha256": "22cbc4aa68c0e31fe10b54f31ccd4f57342853178a2af333232b6a053a7e3293"
+    },
+    {
+      "path": "portable/evaluation/examples/README.md",
+      "bytes": 740,
+      "sha256": "83e9521ff68647a1475a220cea868e204278820d057fcfcfa1b6af02d5603364"
+    },
+    {
+      "path": "portable/evaluation/examples/new_model.json",
+      "bytes": 1588,
+      "sha256": "36a6b94e62ab2dfaa3633ea79d1b2ca7932ef398700028a02c8d1d3bcffd8ad4"
+    },
+    {
+      "path": "portable/evaluation/examples/new_model.py",
+      "bytes": 1694,
+      "sha256": "7fa18438022905b37393b4ceb1b23d8dc2bac675b87d37e51f125ab57c2b5c04"
+    },
+    {
+      "path": "portable/evaluation/models.json",
+      "bytes": 11499,
+      "sha256": "027978fa9b16612f15acae77bb92d22f9452e30d68a93dcab49282256d6f3b29"
+    },
+    {
+      "path": "portable/evaluation/policy_api.py",
+      "bytes": 2359,
+      "sha256": "6c0754dbdf79c2e01d0dde8999f2bea83433340cd47fe07e4377f42413c36fab"
+    },
+    {
+      "path": "portable/evaluation/policy_worker.py",
+      "bytes": 3523,
+      "sha256": "cb302f75e70d7ec2506252da9adf3b3c1f76008075b39dc50bc6b7c26f670bd4"
+    },
+    {
+      "path": "portable/evaluation/prepare.py",
+      "bytes": 4720,
+      "sha256": "1f1b0d2f3c138585542ee4cdf69cf8e889e010560af91cdc6266916002e9d6bf"
+    },
+    {
+      "path": "portable/evaluation/random_start.py",
+      "bytes": 3381,
+      "sha256": "0fbd1732a34bbb934f4c0a407d6b90650b6d3ebe0c03742d9c39a4651a427eed"
+    },
+    {
+      "path": "portable/evaluation/renderer_worker.py",
+      "bytes": 2329,
+      "sha256": "0dcb6f520f3eefb6d1e20597be65d67824fb6954790260bea2294acf9a413c55"
+    },
+    {
+      "path": "portable/evaluation/runtime/Dockerfile.fastwam",
+      "bytes": 311,
+      "sha256": "9b0cc31327f27460c00b24728b400932c295e9de4da3ea438ffcfc09bdc2447b"
+    },
+    {
+      "path": "portable/evaluation/runtime/Dockerfile.groot",
+      "bytes": 304,
+      "sha256": "764e5c04ab58a46f512c35c2b370fe5f300fab958a1956937cc104670b5d6d1b"
+    },
+    {
+      "path": "portable/evaluation/runtime/Dockerfile.native",
+      "bytes": 267,
+      "sha256": "b2d400cbe55020a35dfc41fc26238bc46d0891550c0e8e12beac690e5ec94b07"
+    },
+    {
+      "path": "portable/evaluation/runtime/Dockerfile.pi05",
+      "bytes": 411,
+      "sha256": "c30cc0e8f7a0b265a66733a82dc51c1b7e306b181b2e2cfeb0a1d7d86cf21419"
+    },
+    {
+      "path": "portable/evaluation/runtime/build.py",
+      "bytes": 1789,
+      "sha256": "6cc38e5f077f54f0c6ac564f41bce1ee73938f877be3d481e683658851a1ee57"
+    },
+    {
+      "path": "portable/evaluation/runtime/groot-requirements.txt",
+      "bytes": 461,
+      "sha256": "be9d4071be0138305aaed46fa47b19944c6eef98696f8cd9f3bc82126f6a6bc8"
+    },
+    {
+      "path": "portable/evaluation/runtime/pi05-requirements.txt",
+      "bytes": 396,
+      "sha256": "6574453fa73f40136d5b6a4f4e703385b9dc705e2dd6d3bd476d03af6ae54a56"
+    },
+    {
+      "path": "portable/evaluation/simulation_worker.py",
+      "bytes": 8292,
+      "sha256": "4ad6cc7fefca25f6df59ce7265ba12d3fb141d9ad775833108f855023d4cad3c"
+    },
+    {
+      "path": "portable/evaluation/tests/fastwam_runtime_check.py",
+      "bytes": 7124,
+      "sha256": "1042e2e0f73884d921582b65e2f09defd603ce7bc85a31c48ec514bac014602b"
+    },
+    {
+      "path": "portable/evaluation/tests/test_adapters.py",
+      "bytes": 9576,
+      "sha256": "8e28bd3a3d44d909b34d85b63a01577662bf8ec35bf2ce50ed41aa4e66ed756e"
+    },
+    {
+      "path": "portable/evaluation/tests/test_configuration.py",
+      "bytes": 4909,
+      "sha256": "65d418e582560e37f26f993bc2a8ced54949c9362b8f4ecebb94cf3670251c2b"
+    },
+    {
+      "path": "portable/evaluation/tests/test_evaluation.py",
+      "bytes": 10484,
+      "sha256": "3da8578f5723e2d1550f60dddd52a6217ad47df51535ecfc4fd4f4816b942254"
+    },
+    {
+      "path": "portable/evaluation/tests/test_fastwam.py",
+      "bytes": 5184,
+      "sha256": "abd4545d801ffec1b571a7644ceee1c7a79fdd7a7ab455ab7f506af5acd613fb"
     },
     {
       "path": "portable/native/run.py",
@@ -14084,8 +14264,8 @@
     },
     {
       "path": "portable/xr1_h01/README.md",
-      "bytes": 7570,
-      "sha256": "3ea99b78afe9db05c5cbedbe5ec255b265ba1b0c32fe6d3de63f686f9f236947"
+      "bytes": 7630,
+      "sha256": "a08e603a21096e72cbc3fce7fe6fc25ebcdcf3f02850a644e4556669666b37c6"
     },
     {
       "path": "portable/xr1_h01/config-template/runtime/xr1-741/active/figure_dojo/_fixed_render/scene_profiles/reference_apartment.json",
@@ -24783,6 +24963,6 @@
       "sha256": "852fd6cce769ec3d40092776d2dabf28dc98a1e16d3c6b506b0086db55aea9d9"
     }
   ],
-  "file_count": 4956,
-  "bytes": 103728872
+  "file_count": 4992,
+  "bytes": 103907976
 }
