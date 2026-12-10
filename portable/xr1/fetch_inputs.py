@@ -19,8 +19,10 @@ def main():
     a.receipt = a.receipt.resolve()
     if a.output.exists() or a.receipt.exists():
         p.error('Fresh output and receipt paths are required')
-    if a.output.is_relative_to(a.repo) or a.repo.is_relative_to(a.output) or a.receipt.is_relative_to(a.repo):
-        p.error('Downloaded resources and receipts must be outside the source checkout')
+    if ((a.output.is_relative_to(a.repo) and not a.output.is_relative_to(a.repo / 'models'))
+        or a.repo.is_relative_to(a.output)
+        or (a.receipt.is_relative_to(a.repo) and not a.receipt.is_relative_to(a.repo / 'models'))):
+        p.error('Downloaded resources and receipts must be under models/ or outside the checkout')
     if a.receipt.is_relative_to(a.output):
         p.error('Receipt must be outside the payload file set')
     if a.bundle == 'stage2':

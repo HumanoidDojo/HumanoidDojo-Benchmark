@@ -1,0 +1,16 @@
+{
+  "model": "pi05",
+  "task": "H10",
+  "fps": 50,
+  "steps": 2,
+  "seed": 42,
+  "per_device_batch": 1,
+  "gradient_accumulation_steps": 1,
+  "checkpoint_every": 2,
+  "action_horizon": 16,
+  "learning_rate": 0.0001,
+  "resources": {
+    "weights": "{project}/models/pi05/params",
+    "tokenizer": "{project}/models/pi05/tokenizer"
+  }
+}

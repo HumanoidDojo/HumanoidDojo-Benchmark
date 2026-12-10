@@ -37,7 +37,7 @@ def replace_exact(path, old, new):
 
 def prepare(repo, output):
     repo, output = Path(repo).resolve(strict=True), Path(output).resolve()
-    if output.is_relative_to(repo) or repo.is_relative_to(output):
+    if (output.is_relative_to(repo) and not output.is_relative_to(repo / 'runs')) or repo.is_relative_to(output):
         raise ValueError('Source and output must be disjoint')
     if output.exists():
         raise FileExistsError('A new overlay directory is required')

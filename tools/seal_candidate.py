@@ -29,7 +29,7 @@ def main():
     rows = []
     for path in sorted(root.rglob('*')):
         relative = path.relative_to(root)
-        if relative.parts[0] == '.git':
+        if relative.parts[0] in {'.git', 'envs', 'data', 'models', 'runs', 'videos', 'downloads'}:
             continue
         if path.is_symlink():
             raise ValueError('Candidate contains a symlink: ' + str(relative))

@@ -1,13 +1,13 @@
-"""Run a native model smoke recipe with explicitly bound existing dependencies."""
+"""Legacy inference/probe wrapper. Training uses the Conda adapter in tools/train.py."""
 import argparse,hashlib,json,os,re,subprocess,sys
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2]
 COMMON={'python':'/python','cuda':'/cuda','ffmpeg':'/ffmpeg','data':'/data'}
 EXTRA={'groot':{'packages':'/packages','weights':'/weights','cosmos':'/nvidia/Cosmos-Reason2-2B'},'fastwam':{'foundation':'/foundation','action_weights':'/action-weights','text_cache':'/text-cache'},'xiaomi':{'packages':'/packages','packages_base':'/packages-base','weights':'/weights','adam':'/adam','qwen':'/qwen'}}
 def main():
- p=argparse.ArgumentParser(description=__doc__);p.add_argument('model',choices=EXTRA);p.add_argument('mode',choices=['probe','convert','train','reload']);p.add_argument('--bindings',required=True,type=Path);p.add_argument('--output',required=True,type=Path);p.add_argument('--image',required=True);p.add_argument('--gpus',default='0');p.add_argument('--driver-bundle',type=Path);p.add_argument('--dry-run',action='store_true');a=p.parse_args()
+ p=argparse.ArgumentParser(description=__doc__);p.add_argument('model',choices=EXTRA);p.add_argument('mode',choices=['probe','convert','reload']);p.add_argument('--bindings',required=True,type=Path);p.add_argument('--output',required=True,type=Path);p.add_argument('--image',required=True);p.add_argument('--gpus',default='0');p.add_argument('--driver-bundle',type=Path);p.add_argument('--dry-run',action='store_true');a=p.parse_args()
  if not sys.flags.isolated or not sys.flags.dont_write_bytecode:p.error('Use python -I -B')
- if a.model=='groot' and a.mode=='convert':p.error('GR00T data preparation is part of train/reload; standalone convert is not supported')
+ if a.model=='groot' and a.mode=='convert':p.error('GR00T data preparation is part of reload; standalone convert is not supported')
  if not re.fullmatch(r'(?:[^\s]+@)?sha256:[a-f0-9]{64}',a.image):p.error('Immutable image identity required')
  b=json.loads(a.bindings.read_text());targets={**COMMON,**EXTRA[a.model]}
  if a.mode=='reload':targets['checkpoint']='/checkpoint'
@@ -49,7 +49,7 @@ def main():
  else:env['CUDA_VISIBLE_DEVICES']=''
  for k,v in env.items():cmd+=['--env',k+'='+v]
  cmd+=[a.image,'/python/bin/python3.12' if a.model=='groot' else '/python/bin/python3.11','-I','-B','-S','/scripts/bootstrap.py',a.model,a.mode]
- receipt=dict(model=a.model,mode=a.mode,scope='one-update runtime smoke; not formal training results',network='none',inputs_readonly=True,environment_reused=True,command=cmd)
+ receipt=dict(model=a.model,mode=a.mode,scope='legacy inference/probe; training is available through tools/train.py',network='none',inputs_readonly=True,environment_reused=True,command=cmd)
  if a.dry_run:print(json.dumps(receipt,indent=2));return 0
  out.mkdir(parents=True);(out/'launch.json').write_text(json.dumps(receipt,indent=2)+'\n');result=subprocess.run(cmd);(out/'exit.json').write_text(json.dumps(dict(exit_code=result.returncode))+'\n');return result.returncode
 if __name__=='__main__':

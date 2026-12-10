@@ -62,6 +62,8 @@ def new_output(path, inputs=()):
             if (ancestor/'config.json').is_file() and (ancestor/'model.safetensors').is_file():
                 raise ValueError('Do not write inside an existing model snapshot')
     for source in [REPO, *map(lambda p: Path(p).resolve(), inputs)]:
+        if source == REPO and resolved.is_relative_to(REPO / 'models'):
+            continue
         if resolved.is_relative_to(source) or source.is_relative_to(resolved):
             raise ValueError('Output overlaps a repository or read-only input')
     return resolved

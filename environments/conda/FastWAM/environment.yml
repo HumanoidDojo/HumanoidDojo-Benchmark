@@ -1,0 +1,9 @@
+name: dojo-fastwam
+channels:
+  - defaults
+  - nvidia
+dependencies:
+  - python=3.11.18
+  - pip
+  - cuda-toolkit=12.8
+# Install the pinned Python packages with tools/setup_training.py.

@@ -1,0 +1,50 @@
+{
+  "XR1": {
+    "python": "3.11.18",
+    "cuda_toolkit": "12.6",
+    "torch_index": "https://download.pytorch.org/whl/cu126",
+    "requirements": "environments/conda/XR1/requirements.txt",
+    "default_gpus": "0,1,2,3,4,5,6,7",
+    "deepspeed_patch": true
+  },
+  "Psi0": {
+    "python": "3.11.18",
+    "cuda_toolkit": "12.6",
+    "torch_index": "https://download.pytorch.org/whl/cu126",
+    "requirements": "environments/conda/Psi0/requirements.txt",
+    "default_gpus": "0,1,2,3,4,5,6,7",
+    "deepspeed_patch": false
+  },
+  "pi05": {
+    "python": "3.11.18",
+    "cuda_toolkit": "12.6",
+    "torch_index": "https://download.pytorch.org/whl/cu126",
+    "requirements": "environments/conda/pi05/requirements.txt",
+    "default_gpus": "0,1,2,3,4,5,6,7",
+    "deepspeed_patch": true
+  },
+  "FastWAM": {
+    "python": "3.11.18",
+    "cuda_toolkit": "12.8",
+    "torch_index": "https://download.pytorch.org/whl/cu128",
+    "requirements": "environments/conda/FastWAM/requirements.txt",
+    "default_gpus": "0,1,2,3,4,5,6,7",
+    "deepspeed_patch": false
+  },
+  "GR00T": {
+    "python": "3.12.16",
+    "cuda_toolkit": "12.8",
+    "torch_index": "https://download.pytorch.org/whl/cu128",
+    "requirements": "environments/conda/GR00T/requirements.txt",
+    "default_gpus": "0",
+    "deepspeed_patch": false
+  },
+  "XiaomiXR1": {
+    "python": "3.11.18",
+    "cuda_toolkit": "12.8",
+    "torch_index": "https://download.pytorch.org/whl/cu128",
+    "requirements": "environments/conda/XiaomiXR1/requirements.txt",
+    "default_gpus": "0,1,2,3,4,5,6,7",
+    "deepspeed_patch": false
+  }
+}

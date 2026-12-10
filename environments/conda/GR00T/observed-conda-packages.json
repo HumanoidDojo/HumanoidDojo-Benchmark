@@ -1,0 +1,219 @@
+[
+  {
+    "name": "openssl",
+    "version": "3.5.9",
+    "build": "h1b28b03_0",
+    "sha256": "c4d0c888fd0ead06e36b940e8a784b03b827586995d5b18db9996c70f30a0705",
+    "md5": "32b8e1dff76a46d4ace2ca1fd6305c9e"
+  },
+  {
+    "name": "bzip2",
+    "version": "1.0.8",
+    "build": "h5eee18b_6",
+    "sha256": "235f266d5f9c3c61748bb1af0eff21bc7ed2a2a356b97ff28d9c1135039b08b0",
+    "md5": "f21a3ff51c1b271977f53ce956a69297"
+  },
+  {
+    "name": "libgcc-ng",
+    "version": "15.2.0",
+    "build": "h166f726_8",
+    "sha256": "3b4b734309a58b3ded42e01aecfbb91b029ad22d768a4c9f0f4f0006a3172203",
+    "md5": "b3f01816cd1e046648fff257be7b0248"
+  },
+  {
+    "name": "xz",
+    "version": "5.8.4",
+    "build": "h140a991_0",
+    "sha256": "d9383d80b09c9cbb3b1b689f173e84d6e75a4a61ecd4eebee6dae0adc6441793",
+    "md5": "7712927976fb4031fa3ff6424106b3de"
+  },
+  {
+    "name": "ld_impl_linux-64",
+    "version": "2.44",
+    "build": "h9e0c5a2_3",
+    "sha256": "4a4875ab4354d4a1bf1695850efad8787d7063387ed6b5aec5ecb659869e2590",
+    "md5": "c563bb71f4df90fc3b92cde204827564"
+  },
+  {
+    "name": "libgcc",
+    "version": "15.2.0",
+    "build": "h69a1729_8",
+    "sha256": "10fbca6e0cc0da1018f82f3c92e3841e734e704dbfee5df88ae652a49d8b402f",
+    "md5": "44a53b93cf0953bde4b0f4e610cef1c3"
+  },
+  {
+    "name": "packaging",
+    "version": "26.3",
+    "build": "py312h06a4308_0",
+    "sha256": "ff8f7196530fb3bec1201cbb490e08dbbdfea6af5624ce4d38f56958000c706b",
+    "md5": "76cb15ef37fc1393963e3f81e6236909"
+  },
+  {
+    "name": "pip",
+    "version": "26.2.2",
+    "build": "pyhc872135_0",
+    "sha256": "b795a5520306bf54aa8d0ae86531c6035881f31169a35066b3e0fb1eb9ca8740",
+    "md5": "bc9c5f469c71904c0c4a198cfbb42ff0"
+  },
+  {
+    "name": "readline",
+    "version": "8.3",
+    "build": "hc2a1206_0",
+    "sha256": "0a438fa74f2776bde137017d6c18214b5da65b557f6a59f877fa4e091582f789",
+    "md5": "8578e006d4ef5cb98a6cda232b3490f6"
+  },
+  {
+    "name": "libxcb",
+    "version": "1.17.0",
+    "build": "h9b100fa_0",
+    "sha256": "f9cd1564fc83261ddba7496404f18143d4f8fda52e42c040005c1b1ad3e47f56",
+    "md5": "fdf0d380fa3809a301e2dbc0d5183883"
+  },
+  {
+    "name": "libexpat",
+    "version": "2.10.0",
+    "build": "h7354ed3_0",
+    "sha256": "1d29ff2965eae93da3520725b14f98e6c726b87cacbab817afe3c311c6a4f16b",
+    "md5": "e281b5956ecb304017b4519113d62e27"
+  },
+  {
+    "name": "tzdata",
+    "version": "2026c",
+    "build": "he532380_0",
+    "sha256": "52adc4b0a9cce2ffb8ad319d54b7c940ae7961f7caf7ce6851eec4b3f542c368",
+    "md5": "448fc60cd3fb615bf69e242f8aa22914"
+  },
+  {
+    "name": "sqlite",
+    "version": "3.54.1",
+    "build": "h795bf6d_0",
+    "sha256": "4b77e46deb119fab3e2b8c829fc791b7467d56214afe674ff62e22c2a31bf39e",
+    "md5": "aa961950902decd58ff93a44ad86b214"
+  },
+  {
+    "name": "ca-certificates",
+    "version": "2026.11.5",
+    "build": "h59cdc77_0",
+    "sha256": "9ef98b182fb749f7f7682758c0f361a35a3e733a559006b0ddb7dafb82a0e233",
+    "md5": "96a88c504da0ec1460d1a162e2476d91"
+  },
+  {
+    "name": "xorg-libxau",
+    "version": "1.0.12",
+    "build": "h9b100fa_0",
+    "sha256": "68acf87da69a0237d5083798a9cc9b89d2887a84a5323aa740006b53cd5159ef",
+    "md5": "a8005a9f6eb903e113cd5363e8a11459"
+  },
+  {
+    "name": "xorg-xorgproto",
+    "version": "2025.1",
+    "build": "h47b2149_0",
+    "sha256": "1fc1b37830927279255d31775497f8abf5b872e924ed48fedab129ee6a75657a",
+    "md5": "8a3b4f37da6497f1475e151bdc91c611"
+  },
+  {
+    "name": "_libgcc_mutex",
+    "version": "0.1",
+    "build": "main",
+    "sha256": "476626712f60e5ef0fe04c354727152b1ee5285d57ccd3575c7be930122bd051",
+    "md5": "c3473ff8bdb3d124ed5ff11ec380d6f9"
+  },
+  {
+    "name": "libffi",
+    "version": "3.4.8",
+    "build": "h06d3fd0_3",
+    "sha256": "d000d5d1843f472c7c8f750af2113013c74e9dcdcbe58220568d9d37df5a8607",
+    "md5": "cc7c0dee0dd82e6cb7ac6bc41abb68ea"
+  },
+  {
+    "name": "libzlib",
+    "version": "1.3.2",
+    "build": "h47b2149_0",
+    "sha256": "02b0d3bad12d15c668f06a32283907608bcfb49ca40d9d09d3bcfe6bd4765f31",
+    "md5": "d78e716b8773cada946b76eaa4e6a471"
+  },
+  {
+    "name": "ncurses",
+    "version": "6.6",
+    "build": "hfaaeb4e_0",
+    "sha256": "a080cfac9b51bb62dcd54823622e602cd8cd8d67406c76cbbdfc0602f9e822b8",
+    "md5": "f48732796aeb8f94aaebd16cee789513"
+  },
+  {
+    "name": "wheel",
+    "version": "0.48.0",
+    "build": "py312h06a4308_0",
+    "sha256": "7cf8d37913352d1e57ff48a9a2c427b404834ec6e00e28b5d08563322bd53e1b",
+    "md5": "0de120f4710ab39f4a3b0a3e4dacd778"
+  },
+  {
+    "name": "setuptools",
+    "version": "84.2.1",
+    "build": "py312h06a4308_0",
+    "sha256": "fe6683f45350c0b64823667054fef105459aea5a3a4587ccc9f05a0415de3a37",
+    "md5": "59640e68efd075e448757c5dcad78f9b"
+  },
+  {
+    "name": "_openmp_mutex",
+    "version": "5.1",
+    "build": "52_gnu",
+    "sha256": "2f2c16a33f51ba032e8d4929b4d2e9173d81931d8d280a4a4a85a2412e8bdaf0",
+    "md5": "8c74a3d91bfc4b484c91ed7201f84fba"
+  },
+  {
+    "name": "libstdcxx",
+    "version": "15.2.0",
+    "build": "h39759b7_8",
+    "sha256": "30b7a96c0f1f527d16ec9ec7f80404f34d4b916332cca0634111ed077d7fc870",
+    "md5": "157776d72d1eba48854127f461b729cc"
+  },
+  {
+    "name": "python",
+    "version": "3.12.16",
+    "build": "hcd0331c_0",
+    "sha256": "c43124455dbdfe7b4581d988b5a7f9ca1535e5e9576c913ca65285dc836fc9cf",
+    "md5": "b11ecbced3d80244a0d55ded1912e89f"
+  },
+  {
+    "name": "tk",
+    "version": "8.6.15",
+    "build": "h54e0aa7_0",
+    "sha256": "a3bcd301ddd0bdb2f52f9bd3274fabe3c33d43ed61e58ee657efeac01b4be157",
+    "md5": "1fa91e0c4fc9c9435eda3f1a25a676fd"
+  },
+  {
+    "name": "zlib",
+    "version": "1.3.2",
+    "build": "h47b2149_0",
+    "sha256": "4bb61142e8fe22510086c1030e1ff3ad4888ebf9bf0a11e9931594e8549a9d42",
+    "md5": "95257497fc7a2390d61d46eebd18bdb5"
+  },
+  {
+    "name": "pthread-stubs",
+    "version": "0.3",
+    "build": "h47b2149_2",
+    "sha256": "f9ccf45615a75712116b79a4b02fbc69e681b4e82d65a0dd11430fac3244623c",
+    "md5": "bcec658a2b5d21bbb5bf97c4548a7cf3"
+  },
+  {
+    "name": "xorg-libx11",
+    "version": "1.8.14",
+    "build": "h65de747_0",
+    "sha256": "bfa0f3f6232453ef46663209af0d5f59f179f609e39ba8c36c8afaabd61473b1",
+    "md5": "b2f04deb8085b15c3d4d60a92e380e67"
+  },
+  {
+    "name": "libuuid",
+    "version": "1.41.5",
+    "build": "h5eee18b_0",
+    "sha256": "2a401aafabac51b7736cfe12d2ab205d29052640ea8183253c9d0a8e7ed0d49a",
+    "md5": "4a6a2354414c9080327274aa514e5299"
+  },
+  {
+    "name": "xorg-libxdmcp",
+    "version": "1.1.5",
+    "build": "h9b100fa_0",
+    "sha256": "459c8497d1c22b020404b481fa12011abeb27d8eefde37dd4ac9f5a443fd5ac7",
+    "md5": "c284a09ddfba81d9c4e740110f09ea06"
+  }
+]

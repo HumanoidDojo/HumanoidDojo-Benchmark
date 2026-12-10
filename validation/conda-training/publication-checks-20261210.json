@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-10",
+  "status": "passed_for_selected_cpu_checks",
+  "unit_tests_passed": 39,
+  "suites": [
+    "Conda installation/dispatch and output contracts (9 tests)",
+    "conversion boundaries",
+    "phase scoring",
+    "CLI dispatch and capability reporting",
+    "resource manifest audit",
+    "scene bundle split"
+  ],
+  "other_checks": [
+    "Python syntax and JSON parsing",
+    "English-only new configuration/documentation checks",
+    "No private server paths in new public configuration",
+    "Published worker hashes match prior accepted GPU smoke evidence"
+  ],
+  "not_run_to_completion": {
+    "full_unittest_discovery": "Four existing module-load errors: missing av/numpy dependencies and standalone source-reconstruction test requires --source. No dependencies were installed for this publication."
+  },
+  "dependencies_installed": false,
+  "training_started": false,
+  "fresh_machine_installer_validated": false
+}

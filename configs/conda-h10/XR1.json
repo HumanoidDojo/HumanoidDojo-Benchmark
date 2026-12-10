@@ -1,0 +1,16 @@
+{
+  "model": "XR1",
+  "task": "H10",
+  "fps": 50,
+  "steps": 2,
+  "seed": 42,
+  "per_device_batch": 1,
+  "gradient_accumulation_steps": 1,
+  "checkpoint_every": 2,
+  "action_horizon": 30,
+  "learning_rate": 0.0001,
+  "resources": {
+    "weights": "{project}/models/xr1/stage2",
+    "tokenizer": "{project}/models/xr1/tokenizer"
+  }
+}

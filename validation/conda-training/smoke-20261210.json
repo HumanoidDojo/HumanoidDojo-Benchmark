@@ -1,0 +1,660 @@
+{
+  "date": "2026-12-10",
+  "hardware": "NVIDIA A800-SXM4-80GB",
+  "docker_used": false,
+  "training_source_matches_main": "4d7db803300a363a7b41a896f8059eabc217635f",
+  "scope": "H10, 50 available demonstrations, two optimizer updates; no resume, checkpoint reload or convergence acceptance",
+  "pi05_driver_compatibility": "Explicit CUDA compatibility libcuda 580.126.20 on system driver 550.127.05; no system driver modification",
+  "fresh_machine_installer_tested": false,
+  "models": [
+    {
+      "model": "XR1",
+      "gpu_count": 8,
+      "optimizer_updates": 2,
+      "exit_code": 0,
+      "checkpoint_saved": true,
+      "seconds_including_preparation_and_save": 202.45,
+      "config": {
+        "model": "XR1",
+        "task": "H10",
+        "fps": 50,
+        "steps": 2,
+        "seed": 42,
+        "per_device_batch": 1,
+        "gradient_accumulation_steps": 1,
+        "checkpoint_every": 2,
+        "action_horizon": 30,
+        "learning_rate": 0.0001,
+        "world_size": 8,
+        "global_batch": 8
+      },
+      "optimizer_audits": {
+        "optimizer-audit-rank-6.json": {
+          "events": [
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 9.937956929206848e-05
+            },
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 9.801983833312988e-05
+            }
+          ],
+          "any_parameter_changed": true
+        },
+        "optimizer-audit-rank-1.json": {
+          "events": [
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": null
+            },
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": null
+            }
+          ],
+          "any_parameter_changed": false
+        },
+        "optimizer-audit-rank-3.json": {
+          "events": [
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 9.99942421913147e-05
+            },
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 0.00010000169277191162
+            }
+          ],
+          "any_parameter_changed": true
+        },
+        "optimizer-audit-rank-4.json": {
+          "events": [
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 9.998306632041931e-05
+            },
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 9.985454380512238e-05
+            }
+          ],
+          "any_parameter_changed": true
+        },
+        "optimizer-audit-rank-7.json": {
+          "events": [
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 9.999796748161316e-05
+            },
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 0.00010002031922340393
+            }
+          ],
+          "any_parameter_changed": true
+        },
+        "optimizer-audit-rank-0.json": {
+          "events": [
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 9.999191388487816e-05
+            },
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 0.00010002404451370239
+            }
+          ],
+          "any_parameter_changed": true
+        },
+        "optimizer-audit-rank-5.json": {
+          "events": [
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 9.999540634453297e-05
+            },
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 9.992532432079315e-05
+            }
+          ],
+          "any_parameter_changed": true
+        },
+        "optimizer-audit-rank-2.json": {
+          "events": [
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": null
+            },
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": null
+            }
+          ],
+          "any_parameter_changed": false
+        }
+      },
+      "validated_worker_sha256": "61fecc75b4e592d169fb0175799b8d297551671beaeb5c2a16d3a48b113c4f33"
+    },
+    {
+      "model": "Psi0",
+      "gpu_count": 8,
+      "optimizer_updates": 2,
+      "exit_code": 0,
+      "checkpoint_saved": true,
+      "seconds_including_preparation_and_save": 507.86,
+      "config": {
+        "model": "Psi0",
+        "task": "H10",
+        "fps": 30,
+        "steps": 2,
+        "seed": 42,
+        "per_device_batch": 1,
+        "gradient_accumulation_steps": 1,
+        "checkpoint_every": 2,
+        "action_horizon": 30,
+        "learning_rate": 0.0001,
+        "world_size": 8,
+        "global_batch": 8
+      },
+      "optimizer_audits": {
+        "optimizer-audit-rank-6.json": {
+          "events": [
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 0.0
+            },
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 5.0014350563287735e-05
+            }
+          ],
+          "any_parameter_changed": true
+        },
+        "optimizer-audit-rank-1.json": {
+          "events": [
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 0.0
+            },
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 5.0014350563287735e-05
+            }
+          ],
+          "any_parameter_changed": true
+        },
+        "optimizer-audit-rank-3.json": {
+          "events": [
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 0.0
+            },
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 5.0014350563287735e-05
+            }
+          ],
+          "any_parameter_changed": true
+        },
+        "optimizer-audit-rank-4.json": {
+          "events": [
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 0.0
+            },
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 5.0014350563287735e-05
+            }
+          ],
+          "any_parameter_changed": true
+        },
+        "optimizer-audit-rank-7.json": {
+          "events": [
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 0.0
+            },
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 5.0014350563287735e-05
+            }
+          ],
+          "any_parameter_changed": true
+        },
+        "optimizer-audit-rank-0.json": {
+          "events": [
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 0.0
+            },
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 5.0014350563287735e-05
+            }
+          ],
+          "any_parameter_changed": true
+        },
+        "optimizer-audit-rank-5.json": {
+          "events": [
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 0.0
+            },
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 5.0014350563287735e-05
+            }
+          ],
+          "any_parameter_changed": true
+        },
+        "optimizer-audit-rank-2.json": {
+          "events": [
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 0.0
+            },
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 5.0014350563287735e-05
+            }
+          ],
+          "any_parameter_changed": true
+        }
+      },
+      "validated_worker_sha256": "c38f357f2aacd2de4dcb7cb1f0549904499299ffc8b7581372eff3f777a5fdcf"
+    },
+    {
+      "model": "pi05",
+      "gpu_count": 8,
+      "optimizer_updates": 2,
+      "exit_code": 0,
+      "checkpoint_saved": true,
+      "seconds_including_preparation_and_save": 240.31,
+      "config": {
+        "model": "pi05",
+        "task": "H10",
+        "fps": 50,
+        "steps": 2,
+        "seed": 42,
+        "per_device_batch": 1,
+        "gradient_accumulation_steps": 1,
+        "checkpoint_every": 2,
+        "action_horizon": 16,
+        "learning_rate": 0.0001,
+        "world_size": 8,
+        "global_batch": 8
+      },
+      "optimizer_audits": {
+        "optimizer-audit.json": {
+          "parameter_path": "(DictKey(key='action_out_proj'), DictKey(key='bias'), GetAttrKey(name='value'))",
+          "parameter_max_delta": 0.00015002874715719372,
+          "any_parameter_changed": true,
+          "optimizer_updates": 2
+        }
+      },
+      "validated_worker_sha256": "3423ff0cfff88c31958db398e4c3dd2754c6e55c20efb79dc21bee9dea9d97fe"
+    },
+    {
+      "model": "FastWAM",
+      "gpu_count": 8,
+      "optimizer_updates": 2,
+      "exit_code": 0,
+      "checkpoint_saved": true,
+      "seconds_including_preparation_and_save": 579.15,
+      "config": {
+        "model": "FastWAM",
+        "task": "H10",
+        "fps": 50,
+        "steps": 2,
+        "seed": 42,
+        "per_device_batch": 1,
+        "gradient_accumulation_steps": 1,
+        "checkpoint_every": 2,
+        "action_horizon": 32,
+        "learning_rate": 0.0001,
+        "world_size": 8,
+        "global_batch": 8
+      },
+      "optimizer_audits": {
+        "optimizer-audit-rank-6.json": {
+          "events": [
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 0.00010004639625549316
+            },
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 5.045346915721893e-05
+            }
+          ],
+          "any_parameter_changed": true
+        },
+        "optimizer-audit-rank-1.json": {
+          "events": [
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 0.00010006129741668701
+            },
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 5.048699676990509e-05
+            }
+          ],
+          "any_parameter_changed": true
+        },
+        "optimizer-audit-rank-3.json": {
+          "events": [
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 0.00010003894567489624
+            },
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 5.050748586654663e-05
+            }
+          ],
+          "any_parameter_changed": true
+        },
+        "optimizer-audit-rank-4.json": {
+          "events": [
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 0.00010004639625549316
+            },
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 5.052238702774048e-05
+            }
+          ],
+          "any_parameter_changed": true
+        },
+        "optimizer-audit-rank-7.json": {
+          "events": [
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 0.00010008364915847778
+            },
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 5.046650767326355e-05
+            }
+          ],
+          "any_parameter_changed": true
+        },
+        "optimizer-audit-rank-0.json": {
+          "events": [
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 0.0001001507043838501
+            },
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 5.056709051132202e-05
+            }
+          ],
+          "any_parameter_changed": true
+        },
+        "optimizer-audit-rank-5.json": {
+          "events": [
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 0.00010001473128795624
+            },
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 5.0496309995651245e-05
+            }
+          ],
+          "any_parameter_changed": true
+        },
+        "optimizer-audit-rank-2.json": {
+          "events": [
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 0.00010005384683609009
+            },
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 5.0436705350875854e-05
+            }
+          ],
+          "any_parameter_changed": true
+        }
+      },
+      "validated_worker_sha256": "af3c9acd44186d8de918899e8faa44939922a3151f3aaaa28589061ed6c47c5a"
+    },
+    {
+      "model": "GR00T",
+      "gpu_count": 1,
+      "optimizer_updates": 2,
+      "exit_code": 0,
+      "checkpoint_saved": true,
+      "seconds_including_preparation_and_save": 243.37,
+      "config": {
+        "model": "GR00T",
+        "task": "H10",
+        "fps": 50,
+        "steps": 2,
+        "seed": 42,
+        "per_device_batch": 1,
+        "gradient_accumulation_steps": 1,
+        "checkpoint_every": 2,
+        "action_horizon": 40,
+        "learning_rate": 0.0001,
+        "world_size": 1,
+        "global_batch": 1
+      },
+      "optimizer_audits": {
+        "optimizer-audit-rank-0.json": {
+          "events": [
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 0.0
+            },
+            {
+              "optimizer": "AdamW",
+              "sampled_parameter_max_delta": 0.00010011997073888779
+            }
+          ],
+          "any_parameter_changed": true
+        }
+      },
+      "validated_worker_sha256": "dd53657efefbeca08c4d3b04bc2fddbb3e87c75aee0776ad758686a958364423"
+    },
+    {
+      "model": "XiaomiXR1",
+      "gpu_count": 8,
+      "optimizer_updates": 2,
+      "exit_code": 0,
+      "checkpoint_saved": true,
+      "seconds_including_preparation_and_save": 316.1,
+      "config": {
+        "model": "XiaomiXR1",
+        "task": "H10",
+        "fps": 50,
+        "steps": 2,
+        "seed": 42,
+        "per_device_batch": 1,
+        "gradient_accumulation_steps": 1,
+        "checkpoint_every": 2,
+        "action_horizon": 30,
+        "learning_rate": 2e-05,
+        "world_size": 8,
+        "global_batch": 8
+      },
+      "optimizer_audits": {
+        "optimizer-audit-rank-6.json": {
+          "events": [
+            {
+              "optimizer": "FusedAdam",
+              "sampled_parameter_max_delta": 5.029141902923584e-07
+            },
+            {
+              "optimizer": "FusedAdam",
+              "sampled_parameter_max_delta": 5.066394805908203e-07
+            },
+            {
+              "optimizer": "FusedAdam",
+              "sampled_parameter_max_delta": 5.401670932769775e-07
+            },
+            {
+              "optimizer": "FusedAdam",
+              "sampled_parameter_max_delta": 5.383044481277466e-07
+            }
+          ],
+          "any_parameter_changed": true
+        },
+        "optimizer-audit-rank-1.json": {
+          "events": [
+            {
+              "optimizer": "FusedAdam",
+              "sampled_parameter_max_delta": 4.814937710762024e-07
+            },
+            {
+              "optimizer": "FusedAdam",
+              "sampled_parameter_max_delta": 5.066394805908203e-07
+            },
+            {
+              "optimizer": "FusedAdam",
+              "sampled_parameter_max_delta": 5.187466740608215e-07
+            },
+            {
+              "optimizer": "FusedAdam",
+              "sampled_parameter_max_delta": 5.960464477539062e-07
+            }
+          ],
+          "any_parameter_changed": true
+        },
+        "optimizer-audit-rank-3.json": {
+          "events": [
+            {
+              "optimizer": "FusedAdam",
+              "sampled_parameter_max_delta": 5.029141902923584e-07
+            },
+            {
+              "optimizer": "FusedAdam",
+              "sampled_parameter_max_delta": 9.5367431640625e-07
+            },
+            {
+              "optimizer": "FusedAdam",
+              "sampled_parameter_max_delta": 5.383044481277466e-07
+            },
+            {
+              "optimizer": "FusedAdam",
+              "sampled_parameter_max_delta": 9.5367431640625e-07
+            }
+          ],
+          "any_parameter_changed": true
+        },
+        "optimizer-audit-rank-4.json": {
+          "events": [
+            {
+              "optimizer": "FusedAdam",
+              "sampled_parameter_max_delta": 5.010515451431274e-07
+            },
+            {
+              "optimizer": "FusedAdam",
+              "sampled_parameter_max_delta": 5.066394805908203e-07
+            },
+            {
+              "optimizer": "FusedAdam",
+              "sampled_parameter_max_delta": 5.401670932769775e-07
+            },
+            {
+              "optimizer": "FusedAdam",
+              "sampled_parameter_max_delta": 5.960464477539062e-07
+            }
+          ],
+          "any_parameter_changed": true
+        },
+        "optimizer-audit-rank-7.json": {
+          "events": [
+            {
+              "optimizer": "FusedAdam",
+              "sampled_parameter_max_delta": 5.010515451431274e-07
+            },
+            {
+              "optimizer": "FusedAdam",
+              "sampled_parameter_max_delta": 5.066394805908203e-07
+            },
+            {
+              "optimizer": "FusedAdam",
+              "sampled_parameter_max_delta": 5.401670932769775e-07
+            },
+            {
+              "optimizer": "FusedAdam",
+              "sampled_parameter_max_delta": 5.960464477539062e-07
+            }
+          ],
+          "any_parameter_changed": true
+        },
+        "optimizer-audit-rank-0.json": {
+          "events": [
+            {
+              "optimizer": "FusedAdam",
+              "sampled_parameter_max_delta": 5.029141902923584e-07
+            },
+            {
+              "optimizer": "FusedAdam",
+              "sampled_parameter_max_delta": 9.5367431640625e-07
+            },
+            {
+              "optimizer": "FusedAdam",
+              "sampled_parameter_max_delta": 5.401670932769775e-07
+            },
+            {
+              "optimizer": "FusedAdam",
+              "sampled_parameter_max_delta": 9.5367431640625e-07
+            }
+          ],
+          "any_parameter_changed": true
+        },
+        "optimizer-audit-rank-5.json": {
+          "events": [
+            {
+              "optimizer": "FusedAdam",
+              "sampled_parameter_max_delta": 5.029141902923584e-07
+            },
+            {
+              "optimizer": "FusedAdam",
+              "sampled_parameter_max_delta": 5.066394805908203e-07
+            },
+            {
+              "optimizer": "FusedAdam",
+              "sampled_parameter_max_delta": 5.401670932769775e-07
+            },
+            {
+              "optimizer": "FusedAdam",
+              "sampled_parameter_max_delta": 5.401670932769775e-07
+            }
+          ],
+          "any_parameter_changed": true
+        },
+        "optimizer-audit-rank-2.json": {
+          "events": [
+            {
+              "optimizer": "FusedAdam",
+              "sampled_parameter_max_delta": 5.00003807246685e-07
+            },
+            {
+              "optimizer": "FusedAdam",
+              "sampled_parameter_max_delta": 5.066394805908203e-07
+            },
+            {
+              "optimizer": "FusedAdam",
+              "sampled_parameter_max_delta": 5.383044481277466e-07
+            },
+            {
+              "optimizer": "FusedAdam",
+              "sampled_parameter_max_delta": 5.960464477539062e-07
+            }
+          ],
+          "any_parameter_changed": true
+        }
+      },
+      "validated_worker_sha256": "d5d042fff4b1cba865dfcb6dfd594b82e0bf55f70971ba90972d093daa5a47ac"
+    }
+  ]
+}

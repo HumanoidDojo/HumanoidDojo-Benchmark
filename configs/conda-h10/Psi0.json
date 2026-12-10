@@ -1,0 +1,16 @@
+{
+  "model": "Psi0",
+  "task": "H10",
+  "fps": 30,
+  "steps": 2,
+  "seed": 42,
+  "per_device_batch": 1,
+  "gradient_accumulation_steps": 1,
+  "checkpoint_every": 2,
+  "action_horizon": 30,
+  "learning_rate": 0.0001,
+  "resources": {
+    "weights": "{project}/models/psi0/foundation",
+    "clip": "{project}/models/psi0/clip"
+  }
+}

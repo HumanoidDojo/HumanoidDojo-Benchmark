@@ -4,3 +4,11 @@ __pycache__/
 .venv/
 .env
 *.partial
+
+# Local Conda environments, downloads and training outputs
+/envs/
+/data/
+/models/
+/runs/
+/videos/
+/downloads/

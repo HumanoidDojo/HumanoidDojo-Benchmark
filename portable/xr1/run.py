@@ -1,4 +1,4 @@
-"""Stdlib launcher: all ML dependencies run in an explicit offline container."""
+"""Legacy checkpoint reload/probe only. Training uses tools/train.py."""
 import argparse
 import json
 import os
@@ -45,7 +45,7 @@ def idle(indices):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('mode', choices=['probe','convert','validate','train','reload'])
+    p.add_argument('mode', choices=['probe','convert','validate','reload'])
     for name in ['repo','output']:
         p.add_argument('--'+name, required=True, type=Path)
     for name in ['data','binding','weights','tokenizer','checkpoint','driver-bundle']:
@@ -65,7 +65,7 @@ def main():
     if args.mode == 'reload' and 'checkpoint' not in inputs:
         p.error('--checkpoint is required')
     mounts, output = checked_inputs(args.repo, inputs, args.output)
-    indices = list(range(8)) if args.mode == 'train' else [0] if args.mode in {'reload','probe'} else []
+    indices = [0] if args.mode in {'reload','probe'} else []
     if indices:
         idle(indices)
     driver_args = []
@@ -78,7 +78,7 @@ def main():
         driver_args = ['--gpus', 'all' if len(indices)==8 else 'device=0']
     cmd = ['docker','run','--rm','--pull','never','--network','none','--read-only',
            '--cap-drop','ALL','--security-opt','no-new-privileges','--pids-limit','2048',
-           '--memory','220g' if args.mode=='train' else '96g', '--shm-size','16g',
+           '--memory','96g', '--shm-size','16g',
            '--user',f'{os.getuid()}:{os.getgid()}', '--tmpfs','/tmp:rw,exec,size=8g,mode=1777', '--workdir','/tmp']
     for source,target in mounts:
         cmd += ['--mount',f'type=bind,src={source},dst={target},readonly']

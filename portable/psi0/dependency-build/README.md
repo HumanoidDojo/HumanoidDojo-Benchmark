@@ -1,5 +1,7 @@
 # Reproducible Offline Source Build for Three Psi0 Training Wheels
 
+> Historical wheel-build evidence only. These container commands are not part of the current training installation. Use [Conda Training](../../../docs/CONDA-TRAINING.md) for the supported environment setup.
+
 This supplement fetches pinned upstream source archives and builds byte-reproducible Linux `x86_64` (`CPython 3.11`) wheels offline for **`antlr4-python3-runtime 4.9.3`** (BSD), **`evdev 1.6.1`** (BSD), and **`lerobot 0.3.3`** (Apache-2.0, pinned commit `09929d8057b044b53aecaf5c6d7eb71f99e8beb9`). Upstream license texts are preserved in `licenses/` (`LICENSE-SOURCES.json`).
 
 ## 1. Fetch Build Inputs & Compile Wheels Offline

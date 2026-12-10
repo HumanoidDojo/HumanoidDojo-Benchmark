@@ -27,7 +27,7 @@ def replace(path,old,new,count=1):
 
 def prepare(repo,output):
     repo=Path(repo).resolve(strict=True);output=Path(output).resolve()
-    if output.exists() or output.is_relative_to(repo) or repo.is_relative_to(output):raise ValueError('New disjoint overlay required')
+    if output.exists() or (output.is_relative_to(repo) and not output.is_relative_to(repo / 'runs')) or repo.is_relative_to(output):raise ValueError('New disjoint overlay required')
     source=repo/'benchmark/sources/models/pi05';manifest=repo/'policies/pi05/source-files.json'
     rows=json.loads(manifest.read_text())
     expected=[]

@@ -1,9 +1,16 @@
-# Fast-WAM Policy Recipe & Runtime Archive
+# FastWAM training
 
-See [`docs/RUNTIME-ACCEPTANCE.md`](../../docs/RUNTIME-ACCEPTANCE.md) and [`resources/model-status.json`](../../resources/model-status.json) for the verified isolated container training/inference entrypoints (`humanoiddojo train FastWAM` / `humanoiddojo infer FastWAM`). HumanoidDojo distributes training recipes and adapters only; upstream foundation (`Wan2.2-TI2V-5B`, `yuanty/fastwam`) and fine-tuned weights are not bundled.
+Use the independently configured Conda environment. Docker training is no longer exposed.
 
-- **Pinned Source Inventory**: [`source-files.json`](source-files.json) (`82` source files audited; fixed snapshot in `portable/native/sources/fastwam-source/`).
-- **Training Recipes**: [`recipe-index.json`](recipe-index.json) (`50 Hz` dataset with `stride=5` effective `10 Hz` action horizon `32`, `43`-D state / `78`-D action, global batch `128`, `40,000` steps).
-- **Observed Dependency Snapshot**: [`environment-record.json`](environment-record.json).
+```bash
+python tools/setup_training.py FastWAM
+python tools/train.py FastWAM --steps 2
+```
 
-Always bind explicit read-only data, foundation weights, T5 prompt cache, and fresh output directories inside an isolated container via `portable/native/run.py` rather than running archived scripts directly on the host.
+Run from the repository root after installing prerequisites and providing data/weights. See [Conda training](../../docs/CONDA-TRAINING.md) for installation, GPU selection, resource paths and configuration. The default GPU count matches the accepted smoke recipe.
+
+- [Configuration](../../configs/conda-h10/FastWAM.json)
+- [Pinned environment](../../environments/conda/FastWAM/requirements.txt)
+- [Two-update acceptance record](../../validation/conda-training/smoke-20261210.json)
+
+Source inventories and historical recipes in this directory remain reference material. Two-update acceptance does not establish full-training convergence or evaluation success.

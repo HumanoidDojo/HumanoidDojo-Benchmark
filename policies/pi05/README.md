@@ -1,7 +1,16 @@
-# π0.5 (OpenPI) Policy Recipe & Runtime Archive
+# pi05 training
 
-See [`portable/pi05/README.md`](../../portable/pi05/README.md), [`docs/RUNTIME-ACCEPTANCE.md`](../../docs/RUNTIME-ACCEPTANCE.md), and [`resources/model-status.json`](../../resources/model-status.json) for the verified isolated container conversion, training, and reload entrypoints (`humanoiddojo train pi05` / `humanoiddojo infer pi05`). Upstream OpenPI (`gs://openpi-assets/checkpoints/pi05_base/params`) and fine-tuned weights are not redistributed.
+Use the independently configured Conda environment. Docker training is no longer exposed.
 
-- **Pinned Source Inventory**: [`source-files.json`](source-files.json) (`288` files indexed).
-- **Training Recipes**: [`recipe-index.json`](recipe-index.json) (`50 Hz`, `43`-D joint state / `78`-D action padded to `80/80`, action horizon `16`, global batch `128`, LR `5e-5`, `40,000` steps).
-- **Observed Dependency Snapshot**: [`environment-record.json`](environment-record.json).
+```bash
+python tools/setup_training.py pi05
+python tools/train.py pi05 --steps 2
+```
+
+Run from the repository root after installing prerequisites and providing data/weights. See [Conda training](../../docs/CONDA-TRAINING.md) for installation, GPU selection, resource paths and configuration. The default GPU count matches the accepted smoke recipe.
+
+- [Configuration](../../configs/conda-h10/pi05.json)
+- [Pinned environment](../../environments/conda/pi05/requirements.txt)
+- [Two-update acceptance record](../../validation/conda-training/smoke-20261210.json)
+
+Source inventories and historical recipes in this directory remain reference material. Two-update acceptance does not establish full-training convergence or evaluation success.

@@ -1,0 +1,9 @@
+name: dojo-gr00t
+channels:
+  - defaults
+  - nvidia
+dependencies:
+  - python=3.12.16
+  - pip
+  - cuda-toolkit=12.8
+# Install the pinned Python packages with tools/setup_training.py.

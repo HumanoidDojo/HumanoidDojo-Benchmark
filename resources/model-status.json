@@ -13,7 +13,15 @@
       "evidence": [
         "validation/runtime/fastwam-train-v3/training.json",
         "validation/runtime/fastwam-reload/reload.json"
-      ]
+      ],
+      "conda_training": {
+        "status": "two_update_smoke_passed",
+        "entry": "tools/train.py",
+        "configuration": "configs/conda-h10/FastWAM.json",
+        "evidence": "validation/conda-training/smoke-20261210.json",
+        "fresh_machine_installation_tested": false,
+        "resume_tested": false
+      }
     },
     {
       "model": "GR00T",
@@ -28,7 +36,15 @@
       "evidence": [
         "validation/runtime/groot-train-v4/training.json",
         "validation/runtime/groot-reload-v2/reload.json"
-      ]
+      ],
+      "conda_training": {
+        "status": "two_update_smoke_passed",
+        "entry": "tools/train.py",
+        "configuration": "configs/conda-h10/GR00T.json",
+        "evidence": "validation/conda-training/smoke-20261210.json",
+        "fresh_machine_installation_tested": false,
+        "resume_tested": false
+      }
     },
     {
       "model": "OpenWAM",
@@ -57,7 +73,15 @@
       "evidence": [
         "validation/runtime/psi0-prior-training.json",
         "validation/runtime/psi0-xr1-summary.json"
-      ]
+      ],
+      "conda_training": {
+        "status": "two_update_smoke_passed",
+        "entry": "tools/train.py",
+        "configuration": "configs/conda-h10/Psi0.json",
+        "evidence": "validation/conda-training/smoke-20261210.json",
+        "fresh_machine_installation_tested": false,
+        "resume_tested": false
+      }
     },
     {
       "model": "StarVLA",
@@ -91,6 +115,14 @@
         "guide": "portable/xr1_h01/README.md",
         "evidence": "portable/xr1_h01/validation.json",
         "scope": "one frozen case, not aggregate benchmark success rate"
+      },
+      "conda_training": {
+        "status": "two_update_smoke_passed",
+        "entry": "tools/train.py",
+        "configuration": "configs/conda-h10/XR1.json",
+        "evidence": "validation/conda-training/smoke-20261210.json",
+        "fresh_machine_installation_tested": false,
+        "resume_tested": false
       }
     },
     {
@@ -106,7 +138,15 @@
       "evidence": [
         "validation/runtime/xiaomi-train-v4/training.json",
         "validation/runtime/xiaomi-reload/reload.json"
-      ]
+      ],
+      "conda_training": {
+        "status": "two_update_smoke_passed",
+        "entry": "tools/train.py",
+        "configuration": "configs/conda-h10/XiaomiXR1.json",
+        "evidence": "validation/conda-training/smoke-20261210.json",
+        "fresh_machine_installation_tested": false,
+        "resume_tested": false
+      }
     },
     {
       "model": "pi05",
@@ -121,7 +161,15 @@
       "evidence": [
         "validation/runtime/pi05-train/training.json",
         "validation/runtime/pi05-reload/reload.json"
-      ]
+      ],
+      "conda_training": {
+        "status": "two_update_smoke_passed",
+        "entry": "tools/train.py",
+        "configuration": "configs/conda-h10/pi05.json",
+        "evidence": "validation/conda-training/smoke-20261210.json",
+        "fresh_machine_installation_tested": false,
+        "resume_tested": false
+      }
     }
   ],
   "historical_gpu_validation_not_rerun": false,

@@ -120,8 +120,8 @@ def download_with_retry(opener,url,dest,row,token,attempts=3):
 def download(bundle, output, token_file=None):
     manifest,files=selection(bundle)
     if output.exists(): raise ValueError('Output already exists; choose a new directory')
-    if output.is_relative_to(ROOT) or ROOT.is_relative_to(output):
-        raise ValueError('Output must not overlap the checkout')
+    if (output.is_relative_to(ROOT) and not output.is_relative_to(ROOT / 'data')) or ROOT.is_relative_to(output):
+        raise ValueError('Output must be under data/ or outside the checkout')
     if any(p.name.lower().startswith('dataset.v') for p in output.parents):
         raise ValueError('Output cannot be inside an existing Dataset.v* tree')
     if token_file and (token_file.is_relative_to(output) or output.is_relative_to(token_file)):

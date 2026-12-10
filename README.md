@@ -17,6 +17,7 @@
 
 ## 📣 News
 
+- **December 10, 2026** — Published six validated Conda training configurations and a unified Python launcher; removed Docker training entrypoints. [Setup and validation scope](docs/CONDA-TRAINING.md).
 - **December 7, 2026** — Split the four scene bundles into HF-hosted **v1.0 asset archives** and [Git-managed runtime code](docs/SCENE-ASSET-INSTALLATION.md). Algorithms can now be updated without republishing scene assets; previous mixed archives remain available at fixed historical revisions.
 - **December 7, 2026** — Released the official **HumanoidDojo** benchmark repository (`HumanoidDojo/HumanoidDojo-Benchmark`), official scene archives (`scenes/v1.0/` on [Hugging Face](https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes)), and the verified **XR-1 H01/01** Isaac Sim PathTracing reproduction pipeline (`portable/xr1_h01/`).
 - **December 2026** — Released the HumanoidDojo paper ([arXiv:2612.11989](https://arxiv.org/abs/2612.11989)), [project webpage](https://humanoiddojo.github.io/), and [official leaderboard](https://humanoiddojo.github.io/leaderboard/).
@@ -33,7 +34,7 @@
 - 🧭 **Whole-body coordination & long-horizon evaluation** — evaluates coupled loco-manipulation, multi-stage sequential execution, and whole-body stability beyond tabletop manipulation.
 - 🖐️ **Dexterous-hand & tactile sensing suites** — includes specialized dexterous manipulation protocols with `3×11` Dex3-1 and `24×32` Wuji Hand contact-depth tactile maps (`TacMaps`).
 - 🎥 **Verified Isaac Sim PathTracing reproduction** — ships a turnkey reproduction entry ([`portable/xr1_h01/README.md`](portable/xr1_h01/README.md)) for XR-1 H01/01 with pinned Hugging Face commits, SHA-256 verification, official NVIDIA GEAR-SONIC controllers, and Dockerized runtime.
-- 🧠 **Unified multi-model baseline recipes** — provides isolated training/inference entries and method archives for 8 generalist policies (`π0.5`, `GR00T`, `Psi0`, `XR-1`, `FastWAM`, `Xiaomi-Robotics-1`, `StarVLA`, `OpenWAM`), with per-model status tracked in [`resources/model-status.json`](resources/model-status.json).
+- 🧠 **Unified multi-model baseline recipes** — provides six Conda training adapters plus inference entries and method archives for 8 generalist policies (`π0.5`, `GR00T`, `Psi0`, `XR-1`, `FastWAM`, `Xiaomi-Robotics-1`, `StarVLA`, `OpenWAM`), with per-model status tracked in [`resources/model-status.json`](resources/model-status.json).
 - 🛡️ **Zero-dependency verification CLI** — lightweight Python 3.10+ CLI (`humanoiddojo`) for environment diagnostics, Dataset (v1.0) manifest inspection, SHA-256-verified scene downloads, and isolated training/inference dispatch.
 
 ## 📊 Benchmark Suites
@@ -47,48 +48,62 @@
 
 ## 🚀 Quick Start
 
-### 1. Clone & Install the Main CLI
+### 1. Clone and download the dataset
 
-The main CLI requires **Python 3.10+** with zero machine learning dependencies. Keep your workspace directory separate from the repository directory:
+Use Linux with Conda, an NVIDIA driver, FFmpeg, and C/C++ build tools installed. Run commands from the repository root. `PROJECT` is this one folder: code, environments, data, weights, and results all stay inside it.
 
 ```bash
 git clone https://github.com/HumanoidDojo/HumanoidDojo-Benchmark.git
 cd HumanoidDojo-Benchmark
+export PROJECT="$PWD"
 
-python3 -m venv /path/to/workspace/cli-env
-/path/to/workspace/cli-env/bin/python -I -m pip install --no-index --no-deps ./dist/humanoiddojo-0.1.0rc7-py3-none-any.whl
-/path/to/workspace/cli-env/bin/python -I -B -m humanoiddojo.cli --repo "$(pwd)" doctor
-/path/to/workspace/cli-env/bin/python -I -B -m humanoiddojo.cli --repo "$(pwd)" check
+python -I -B tools/dataset.py download --bundle full --output "$PROJECT/data"
+python -I -B tools/dataset.py verify --bundle full --output "$PROJECT/data"
 ```
 
-> Installing the CLI does not install CUDA, simulator runtimes, or model weights. On Windows, enable long paths (`git config --global core.longpaths true`) before cloning.
+Data comes from [HumanoidLab/HumanoidDojo](https://huggingface.co/datasets/HumanoidLab/HumanoidDojo). If authentication is required, add `--token-file /absolute/private/hf-token` to the download command; keep the token outside Git. The downloader verifies pinned file sizes and SHA256 hashes.
 
-### 2. Datasets, Scenes & Model Entrypoints
+### 2. Prepare scene assets for evaluation
 
-- **Dataset (v1.0)**: [HumanoidLab/HumanoidDojo](https://huggingface.co/datasets/HumanoidLab/HumanoidDojo) (50 demonstrations per task)
-- **Scene Assets (`v1.0`)**: [HumanoidLab/HumanoidDojo-Scenes](https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes) (`scenes/v1.0/`)
+Download [HumanoidLab/HumanoidDojo-Scenes](https://huggingface.co/datasets/HumanoidLab/HumanoidDojo-Scenes) and assemble the assets with this repository's runtime using the [Scene Asset Installation guide](docs/SCENE-ASSET-INSTALLATION.md). Assets alone are not a runnable simulator. Training from recorded demonstrations does not require starting Isaac Sim.
+
+### 3. Install a Conda environment and start training
+
+Training now uses **six independent Conda environments**, with no Docker training dependency. Install one environment, or replace `XR1` with `all` to install all six sequentially:
 
 ```bash
-# Download asset-only v1.0 scene bundles from Hugging Face
-pip install -U huggingface_hub
-hf download HumanoidLab/HumanoidDojo-Scenes \
-  --repo-type dataset \
-  --include "scenes/v1.0/*" \
-  --local-dir /path/to/workspace/scenes
-
-# Inspect datasets, models, and isolated training/inference CLI entries
-humanoiddojo --repo /path/to/HumanoidDojo-Benchmark data --help
-humanoiddojo --repo /path/to/HumanoidDojo-Benchmark scenes list
-humanoiddojo --repo /path/to/HumanoidDojo-Benchmark models
-humanoiddojo --repo /path/to/HumanoidDojo-Benchmark train pi05 -- --help
-humanoiddojo --repo /path/to/HumanoidDojo-Benchmark infer GR00T -- --help
+python tools/setup_training.py XR1
+conda activate "$PROJECT/envs/h10-xr1"
 ```
 
-Scene archives contain assets only. Assemble them with the Git-managed code using [Scene Asset Installation](docs/SCENE-ASSET-INSTALLATION.md). All downloaded archives are verified against pinned sizes and SHA-256 checksums (`SHA256SUMS`). Base and trained model checkpoints are obtained separately according to each model's instructions.
+For XR1, download the official initialization weights and tokenizer:
 
-### 3. XR-1 H01/01 Closed-Loop Reproduction
+```bash
+python portable/xr1/fetch_inputs.py --repo "$PROJECT" --bundle stage2 \
+  --output "$PROJECT/models/xr1/stage2" --receipt "$PROJECT/models/xr1/stage2-receipt.json"
+python portable/xr1/fetch_inputs.py --repo "$PROJECT" --bundle tokenizer \
+  --output "$PROJECT/models/xr1/tokenizer" --receipt "$PROJECT/models/xr1/tokenizer-receipt.json"
+python tools/train.py XR1 --gpus 0,1,2,3,4,5,6,7 --steps 2
+```
 
-See the [XR-1 H01/01 Reproduction Guide](portable/xr1_h01/README.md) for end-to-end scene download, `checkpoint-40000` verification, official NVIDIA GEAR-SONIC controller setup, Isaac Sim PathTracing rendering, and frozen-seed rollout execution.
+Each model has its own input weights and configuration. After installing that model's environment and providing its inputs, use:
+
+| Model | Installation | Training command |
+|---|---|---|
+| XR1 | `python tools/setup_training.py XR1` | `python tools/train.py XR1 --gpus 0,1,2,3,4,5,6,7 --steps 2` |
+| Psi0 | `python tools/setup_training.py Psi0` | `python tools/train.py Psi0 --gpus 0,1,2,3,4,5,6,7 --steps 2` |
+| pi05 | `python tools/setup_training.py pi05` | `python tools/train.py pi05 --gpus 0,1,2,3,4,5,6,7 --steps 2` |
+| FastWAM | `python tools/setup_training.py FastWAM` | `python tools/train.py FastWAM --gpus 0,1,2,3,4,5,6,7 --steps 2` |
+| GR00T | `python tools/setup_training.py GR00T` | `python tools/train.py GR00T --gpus 0 --steps 2` |
+| XiaomiXR1 | `python tools/setup_training.py XiaomiXR1` | `python tools/train.py XiaomiXR1 --gpus 0,1,2,3,4,5,6,7 --steps 2` |
+
+The launcher selects the correct Conda Python automatically. Use `--config /absolute/path/to/config.json` to select training settings. Results go to `runs/`; existing environments and run directories are not overwritten.
+
+All six passed **two-update H10 training smoke tests** with checkpoint saving. The adapter currently supports 1–50 updates, not full convergence or resume validation. The fresh-machine installer has not yet been exercised end to end. See [Conda Training](docs/CONDA-TRAINING.md) for exact dependency pins, required weights, GPU requirements, pi05 driver compatibility, and validation limits. StarVLA and OpenWAM are not included.
+
+### 4. Evaluate a trained policy
+
+See the [XR-1 H01/01 Reproduction Guide](portable/xr1_h01/README.md) for compatible checkpoint requirements, scene/controller setup, Isaac Sim rendering and closed-loop evaluation. Training smoke tests do not establish task success. Simulation and legacy inference environments are separate from these Conda training environments.
 
 ## 📖 Documentation
 
@@ -98,7 +113,7 @@ See the [XR-1 H01/01 Reproduction Guide](portable/xr1_h01/README.md) for end-to-
 | [Scene Asset Installation](docs/SCENE-ASSET-INSTALLATION.md) | Assemble HF scene resources with verified Git-managed code and configuration. |
 | [HF Resource Boundary](docs/HF-RESOURCE-BOUNDARY.md) | Verified scene inventories, manifest corrections, and file-level HF/GitHub separation plan. |
 | [Runtime Acceptance](docs/RUNTIME-ACCEPTANCE.md) | Minimal training and inference verification records across supported baseline policies. |
-| [Training Preparation](docs/TRAINING-PREPARATION.md) | Isolated worker setup, Dataset (v1.0) preparation, and external weight acquisition. |
+| [Conda Training](docs/CONDA-TRAINING.md) | Six pinned environments, installation, model inputs, GPU selection, and short training commands. |
 | [Current Scope](docs/CURRENT-SCOPE.md) | Detailed breakdown of verified modules, supported models, and release boundaries. |
 | [CPU Quickstart](docs/QUICKSTART.md) | Containerized CPU verification workflow for task numbering, scenes, and scoring contracts. |
 | [Third-Party Licenses](THIRD_PARTY.md) | Upstream model, simulator, and asset license attributions and notices. |
@@ -114,6 +129,8 @@ policies/          isolated policy wrappers and runtime configs
 portable/          turnkey reproduction pipelines (xr1_h01, psi0, xr1, native model snapshots)
 runtime/           Git-managed scene runtime code and configuration
 resources/         model status, scene bundle manifests, and delivery configs
+environments/      per-model Conda definitions and pinned dependencies
+configs/           accepted H10 training configurations
 docs/              runtime acceptance, training preparation, and release documentation
 tools/             candidate integrity, dataset, scene, and model runtime utilities
 tests/             CPU contract and conversion boundary tests

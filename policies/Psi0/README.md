@@ -1,7 +1,16 @@
-# Ψ0 (Psi0) Policy Recipe & Runtime Archive
+# Psi0 training
 
-See [`portable/psi0/README.md`](../../portable/psi0/README.md), [`docs/PSI0-QUICKSTART.md`](../../docs/PSI0-QUICKSTART.md), and [`docs/TRAINING-PREPARATION.md`](../../docs/TRAINING-PREPARATION.md) for verified isolated CPU conversion, source reconstruction, GPU wheelhouse preparation, training, and reload entrypoints. Upstream [`USC-PSI-Lab/psi-model`](https://huggingface.co/USC-PSI-Lab/psi-model) and CLIP weights are fetched externally (`portable/psi0/weights/README.md`).
+Use the independently configured Conda environment. Docker training is no longer exposed.
 
-- **Pinned Source Inventory**: [`source-files.json`](source-files.json) (`1,060` files indexed).
-- **Training Recipes**: [`recipe-index.json`](recipe-index.json) (`30 Hz`, `43`-D joint state / `78`-D action padded to `45/80`, horizon `30`, global batch `128`, LR `1e-4`, `40,000` steps).
-- **Observed Dependency Snapshot**: [`environment-record.json`](environment-record.json).
+```bash
+python tools/setup_training.py Psi0
+python tools/train.py Psi0 --steps 2
+```
+
+Run from the repository root after installing prerequisites and providing data/weights. See [Conda training](../../docs/CONDA-TRAINING.md) for installation, GPU selection, resource paths and configuration. The default GPU count matches the accepted smoke recipe.
+
+- [Configuration](../../configs/conda-h10/Psi0.json)
+- [Pinned environment](../../environments/conda/Psi0/requirements.txt)
+- [Two-update acceptance record](../../validation/conda-training/smoke-20261210.json)
+
+Source inventories and historical recipes in this directory remain reference material. Two-update acceptance does not establish full-training convergence or evaluation success.

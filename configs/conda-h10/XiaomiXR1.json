@@ -1,0 +1,17 @@
+{
+  "model": "XiaomiXR1",
+  "task": "H10",
+  "fps": 50,
+  "steps": 2,
+  "seed": 42,
+  "per_device_batch": 1,
+  "gradient_accumulation_steps": 1,
+  "checkpoint_every": 2,
+  "action_horizon": 30,
+  "learning_rate": 2e-05,
+  "resources": {
+    "weights": "{project}/models/xiaomi/weights",
+    "qwen": "{project}/models/xiaomi/Qwen3-VL-4B-Instruct",
+    "adam": "{project}/envs/h10-xiaomixr1/native-extensions/fused_adam"
+  }
+}
