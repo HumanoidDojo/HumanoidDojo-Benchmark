@@ -7874,8 +7874,8 @@
     },
     {
       "path": "docs/CONDA-TRAINING.md",
-      "bytes": 10977,
-      "sha256": "aecaaf91f08aa875897bacf8a00dfdafc48efc510f67e316afec253d1b79a890"
+      "bytes": 9229,
+      "sha256": "d75fa7f566ca3dc40c8f0964daf77682b6c94c3b6077490709c865769ce5271a"
     },
     {
       "path": "docs/CURRENT-SCOPE.md",
@@ -24784,5 +24784,5 @@
     }
   ],
   "file_count": 4956,
-  "bytes": 103730620
+  "bytes": 103728872
 }

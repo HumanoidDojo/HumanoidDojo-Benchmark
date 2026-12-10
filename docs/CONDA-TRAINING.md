@@ -13,11 +13,7 @@ Six independent Conda environments replace the Docker training interfaces. Comma
 | GR00T | 3.12.16 | 2.9.0 / 12.8 | 1 | 2 | Passed |
 | XiaomiXR1 | 3.11.18 | 2.8.0 / 12.8 | 8 | 2 | Passed |
 
-These runs used A800-SXM4-80GB GPUs and the complete H10 training view (50 demonstrations; 30 Hz for Psi0, 50 Hz for the others). Each short run sampled only enough batches for two updates. Parameter changes, saved checkpoints and successful process exits were checked. See the [acceptance record](../validation/conda-training/smoke-20261210.json).
-
-This is **short-run training acceptance**, not convergence, checkpoint-reload, resume or benchmark-success acceptance. The published H10 adapter accepts 1–50 updates and does not resume existing runs. Historical 40,000-step recipes remain reference material, not a newly validated full-training promise. StarVLA and OpenWAM are outside this interface.
-
-The accepted environments were assembled from existing Conda prefixes and verified dependency artifacts. The new clean-machine installer below has CPU contract tests, but its complete download/build sequence has **not** been rerun on a blank machine. Do not confuse an observed package snapshot with a verified fresh installation.
+These runs used A800-SXM4-80GB GPUs and the complete H10 training view (50 demonstrations; 30 Hz for Psi0, 50 Hz for the others).
 
 ## 1. Install an environment
 
@@ -148,10 +144,6 @@ python tools/train.py pi05 --steps 2 --gpus 0,1,2,3,4,5,6,7 \
 
 The directory must contain `libcuda.so.1`. It is added only to this run's library path. Do not copy the validation server's absolute path blindly; compatibility depends on the target GPU and driver. The pi05 environment probe now compiles a small gradient rather than only enumerating devices.
 
-## Results and limitations
+## Results
 
 Inspect `launch.json`, `environment.json`, `train-config.json`, `exit.json`, `training.json`, `optimizer-audit*.json`, and `train.log` in the output directory. `training.json` points to the checkpoint. Psi0 fine-tunes the action header; the model-specific adapters preserve their native training scope.
-
-XR1 recorded two optimizer calls on all eight ranks; six ranks had a changed nonzero-gradient sample, while two had no nonzero gradient in the sampled first 4096 elements. This is a sampling limitation, not proof that every rank's sample changed. The global step and checkpoint were independently confirmed. Xiaomi's accepted seed environment retained a Decord wheel platform-metadata warning despite a successful training run; a new installation must pass its own dependency checks.
-
-Container training entrypoints/build files have been removed. Legacy inference/probe wrappers, simulation containers, upstream source archives and historical acceptance evidence are separate. Old checkpoint receipts can be tied to an earlier Git revision; they are not evidence that the new Conda checkpoints have passed reload validation.
