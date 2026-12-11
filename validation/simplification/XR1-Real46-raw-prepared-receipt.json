@@ -1,0 +1,95 @@
+{
+  "passed": true,
+  "prepared_view": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/raw_xr1_original_real46_v1/job/data/real_30hz",
+  "result": {
+    "passed": true,
+    "category": "real",
+    "fps": 30,
+    "episodes": 200,
+    "frames": 187929,
+    "state_dim": 46,
+    "action_dim": 78,
+    "tactile_shape": null,
+    "tasks": [
+      {
+        "task_index": 0,
+        "task": "Open the drawer in front of you and take out the small toy."
+      },
+      {
+        "task_index": 1,
+        "task": "Walk forward, kneel on one knee, and pick up the toy on the box. Turn around to the right, walk forward, and place the toy in the basket."
+      },
+      {
+        "task_index": 2,
+        "task": "pick the pillow, step back , ptut it on the chair"
+      },
+      {
+        "task_index": 3,
+        "task": "pick up the bottle on the desk, step on the pedal and throw the bottle into the trash bin."
+      }
+    ],
+    "sources": [
+      {
+        "source": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/machingV2/drawer_pick_toy/30hz",
+        "episodes": 50,
+        "frames": 30738
+      },
+      {
+        "source": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/machingV2/kneel_pick_toy_to_basket/30hz",
+        "episodes": 50,
+        "frames": 41875
+      },
+      {
+        "source": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/machingV2/place_cushion_on_chair/30hz",
+        "episodes": 50,
+        "frames": 54651
+      },
+      {
+        "source": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/machingV2/throw_trash_long_dis/30hz",
+        "episodes": 50,
+        "frames": 60665
+      }
+    ],
+    "prepared_at": "2026-12-11T05:53:52+08:00"
+  },
+  "raw_checksum_verification": {
+    "checked_files": 424,
+    "all_original_input_checksums_match": true
+  },
+  "reference_manifest_sha256": "348b493c7327baf5b067690010a4fa9db07671f1aed1c9d85b1d32c10d036d31",
+  "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+  "source_binding_sha256": "c03b7429f5f992e47f97786b06dfcd77cbb7f775ae01953608ff8856e173886e",
+  "conda_prefix": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-xr1",
+  "python": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-xr1/bin/python",
+  "gpu_used": false,
+  "training_started": false,
+  "module_origins": {
+    "numpy": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-xr1/lib/python3.11/site-packages/numpy/__init__.py",
+    "pyarrow": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-xr1/lib/python3.11/site-packages/pyarrow/__init__.py"
+  },
+  "resampling": false,
+  "new_split": false,
+  "fastwam_text_cache_computed": false,
+  "fastwam_text_cache_required_separately": false,
+  "comparison": {
+    "passed": true,
+    "reference": "/gaozt-test1/guoerxin/guobench/jobs/real_priority_3models_20261205/data/real_30hz",
+    "metadata_byte_equal": {
+      "meta/info.json": true,
+      "meta/stats.json": true,
+      "meta/modality.json": true,
+      "meta/tasks.jsonl": true,
+      "meta/episodes.jsonl": true,
+      "meta/episodes_stats.jsonl": true
+    },
+    "array_files": 600,
+    "different_array_files": [],
+    "episode_semantics_exact": true,
+    "parquet_files": 200,
+    "different_parquet_files": [],
+    "source_videos_identical": true,
+    "prepared_at_and_private_paths_excluded": true,
+    "model_constructed": false,
+    "neural_forward": false
+  }
+}

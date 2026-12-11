@@ -1,0 +1,68 @@
+{
+  "status": "completed",
+  "cases": [
+    {
+      "model": "XR1",
+      "suite": "dex",
+      "variant": "fivefinger",
+      "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xr1_fivefinger_dex_quick10_native3_v1",
+      "status": "failed_training",
+      "started": 1796960761.7105079,
+      "training_returncode": 1,
+      "finished": 1796960846.3730667
+    },
+    {
+      "model": "XR1",
+      "suite": "tac",
+      "variant": "fivefinger",
+      "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xr1_fivefinger_tac_quick10_native3_v1",
+      "status": "failed_training",
+      "started": 1796960846.3734794,
+      "training_returncode": 1,
+      "finished": 1796960874.9916139
+    },
+    {
+      "model": "XR1",
+      "suite": "tac",
+      "variant": "gripper",
+      "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xr1_gripper_tac_quick10_native3_v1",
+      "status": "passed",
+      "started": 1796960874.992267,
+      "training_returncode": 0,
+      "inference_returncode": 0,
+      "finished": 1796961189.2468162
+    },
+    {
+      "model": "Psi0",
+      "suite": "dex",
+      "variant": "fivefinger",
+      "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/psi0_fivefinger_dex_quick10_native3_v1",
+      "status": "failed_training",
+      "started": 1796961189.2474341,
+      "training_returncode": 1,
+      "finished": 1796961321.6148663
+    },
+    {
+      "model": "Psi0",
+      "suite": "tac",
+      "variant": "fivefinger",
+      "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/psi0_fivefinger_tac_quick10_native3_v1",
+      "status": "failed_training",
+      "started": 1796961321.6153004,
+      "training_returncode": 1,
+      "finished": 1796961439.3399932
+    },
+    {
+      "model": "Psi0",
+      "suite": "tac",
+      "variant": "gripper",
+      "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/psi0_gripper_tac_quick10_native3_v1",
+      "status": "passed",
+      "started": 1796961439.340455,
+      "training_returncode": 0,
+      "inference_returncode": 0,
+      "finished": 1796961868.0439608
+    }
+  ],
+  "all_passed": false
+}

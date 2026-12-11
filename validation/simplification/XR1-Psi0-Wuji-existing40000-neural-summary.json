@@ -1,0 +1,141 @@
+{
+  "schema": "humanoiddojo-original-xr-psi-wuji-neural-summary-v1",
+  "cases": [
+    {
+      "model": "XR1",
+      "variant": "XR1-wuji-noTac-original-profile-r02",
+      "source_reports": [
+        "XR1-Dex-Wuji-existing40000-prediction-v3.json"
+      ],
+      "strict_complete_saved_tensors": 815,
+      "all_saved_values_exact_after_original_loader_cast": true,
+      "saved_and_loaded_dtypes_same": true,
+      "loaded_dtype_counts": {
+        "torch.bfloat16": 815
+      },
+      "real_tasks": 4,
+      "finite_native_full104_forwards_passed": true,
+      "same_noise_repeats_exact": true,
+      "all_tactile_masks_passed": true,
+      "visible_tactile_effect_tasks": null,
+      "visible_effect_required_tasks": null,
+      "original_fp32_rotary_retained": true,
+      "actual_saved_training_step": 40000,
+      "inference_optimizer_updates": 0,
+      "source_report_sha256": "04957f2c6cd1cfbeffb95dc91a8e97dacd9f0cac16aa528518eb7a7c21ebc42d"
+    },
+    {
+      "model": "XR1",
+      "variant": "XR1-wuji-Tac-postdit-original-profile",
+      "source_reports": [
+        "XR1-Tac-Wuji-existing40000-prediction-v1.json"
+      ],
+      "strict_complete_saved_tensors": 835,
+      "all_saved_values_exact_after_original_loader_cast": true,
+      "saved_and_loaded_dtypes_same": true,
+      "loaded_dtype_counts": {
+        "torch.float32": 835
+      },
+      "real_tasks": 4,
+      "finite_native_full104_forwards_passed": true,
+      "same_noise_repeats_exact": true,
+      "all_tactile_masks_passed": true,
+      "visible_tactile_effect_tasks": 4,
+      "visible_effect_required_tasks": 4,
+      "original_fp32_rotary_retained": true,
+      "actual_saved_training_step": 40000,
+      "inference_optimizer_updates": 0,
+      "source_report_sha256": "dc4e5afd09dcedb5928ff490e409d6f4abb2fd71615175cf7b5877c725da13a5"
+    },
+    {
+      "model": "Psi0",
+      "variant": "Psi0-wuji-noTac-original-profile-r01",
+      "source_reports": [
+        "Psi0-Dex-Wuji-existing40000-prediction-v1.json"
+      ],
+      "strict_complete_saved_tensors": 961,
+      "all_saved_values_exact_after_original_loader_cast": true,
+      "saved_and_loaded_dtypes_same": true,
+      "loaded_dtype_counts": {
+        "torch.float32": 336,
+        "torch.bfloat16": 625
+      },
+      "real_tasks": 4,
+      "finite_native_full104_forwards_passed": true,
+      "same_noise_repeats_exact": true,
+      "all_tactile_masks_passed": true,
+      "visible_tactile_effect_tasks": null,
+      "visible_effect_required_tasks": null,
+      "original_fp32_rotary_retained": true,
+      "actual_saved_training_step": 40000,
+      "inference_optimizer_updates": 0,
+      "source_report_sha256": "cb3e546de066818b1de754b6122e0e20e9e72598ecee0561e6dc609ace2cb9bf"
+    },
+    {
+      "model": "Psi0",
+      "variant": "Psi0-wuji-Tac-postdit-original-training",
+      "source_reports": [
+        "Psi0-Tac-Wuji-postdit-existing40000-prediction-v1.json"
+      ],
+      "strict_complete_saved_tensors": 979,
+      "all_saved_values_exact_after_original_loader_cast": true,
+      "saved_and_loaded_dtypes_same": true,
+      "loaded_dtype_counts": {
+        "torch.float32": 354,
+        "torch.bfloat16": 625
+      },
+      "real_tasks": 4,
+      "finite_native_full104_forwards_passed": true,
+      "same_noise_repeats_exact": true,
+      "all_tactile_masks_passed": true,
+      "visible_tactile_effect_tasks": 4,
+      "visible_effect_required_tasks": 4,
+      "original_fp32_rotary_retained": true,
+      "actual_saved_training_step": 40000,
+      "inference_optimizer_updates": 0,
+      "source_report_sha256": "f4d23d7004ddbf1c99ec577e18cda6b2b7879460dbf430c8c273a446fb02ade1"
+    },
+    {
+      "model": "Psi0",
+      "variant": "original_layerwise_concat971",
+      "source_reports": [
+        "Psi0-Tac-Wuji-concat-existing40000-strict-load-v1.json",
+        "Psi0-Tac-Wuji-concat-existing40000-first-three-observations-v1.json",
+        "Psi0-Tac-Wuji-concat-COFFEE-diagnostic-v1.json"
+      ],
+      "strict_complete_saved_tensors": 971,
+      "all_saved_values_exact_after_original_loader_cast": true,
+      "saved_and_loaded_dtypes_same": true,
+      "loaded_dtype_counts": {
+        "torch.float32": 346,
+        "torch.bfloat16": 625
+      },
+      "real_tasks": 4,
+      "coverage": "Three tasks in the first process, COFFEE separately diagnosed with the same original checkpoint/source/noise",
+      "finite_native_full104_forwards_passed": true,
+      "same_noise_repeats_exact": true,
+      "all_tactile_masks_passed": true,
+      "visible_tactile_effect_tasks": 3,
+      "visible_effect_required_tasks": 4,
+      "coffee_value_sensitivity_condition": false,
+      "coffee_real_zero_action_max_abs": 0.0,
+      "coffee_real_zero_encoder_token_max_abs": 0.0,
+      "coffee_masked_zero_action_max_abs": 0.0,
+      "coffee_true_input_nonzero": 11,
+      "coffee_true_encoder_input_sum": 0.01719951443374157,
+      "coffee_original_input_presence_and_attention_mask_confirmed": true,
+      "interpretation": "The actual nonzeroCOFFEE input reaches the original encoder. Its output tokens equal the zero-input output, so physical actions equal; actual presence/attention masks change correctly. The specific internal cause is not established. Original failure and sensitivity=false are preserved; neither a failed weight load nor a dropped tactile field is claimed.",
+      "actual_saved_training_step": 40000,
+      "inference_optimizer_updates": 0
+    }
+  ],
+  "full_weight_sha256_all_five_match_original_verified": true,
+  "full_weight_identity_report": "XR1-Psi0-Wuji-existing-full-payload-identities-v1.json",
+  "stable_psi979_api_equivalence_report": "Psi0-Tac-Wuji-postdit-public-api-equivalence.json",
+  "legacy_reference_source_modified": false,
+  "original_training_source_modified": false,
+  "fresh_formal_training_passed": false,
+  "closed_loop_scoring_passed": false,
+  "hardware_connected": false,
+  "scope": "Existing original40000step artifacts: complete reconstruction and diagnostic native actions, separately declared task/prompt bindings. No fresh optimizer updates, convergence, simulator or scoring acceptance."
+}

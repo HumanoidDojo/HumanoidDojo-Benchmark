@@ -1,0 +1,145 @@
+{
+  "schema": "humanoiddojo-gr00t-gripper-entry-cpu-v1",
+  "status": "passed_original_export_source_header_scope",
+  "profile": "GR00T-exported-v4-gripper-tac",
+  "actual_training_step": 40000,
+  "checkpoint": "/gaozt-test1/guoerxin/guobench/alt/GR00T-N1.7-3B/v4_20runs_20261205/gripper_tactile/q-v4-f0a69f311054-r01/final_model",
+  "original_specification": {
+    "batch": 128,
+    "micro": 4,
+    "accum": 4,
+    "horizon": 64,
+    "fps": 50,
+    "directory": "GR00T-N1.7-3B",
+    "category": "gripper",
+    "tactile": true,
+    "episodes": 200,
+    "state": 46,
+    "action": 78,
+    "shape": [
+      2,
+      1,
+      3,
+      11
+    ],
+    "model": "GR00T",
+    "group": "gripper_tactile",
+    "steps": 40000,
+    "seed": 292285,
+    "checkpoint_interval": 5000,
+    "source_root": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex",
+    "architecture": "Bench2Dex_post_DiT_residual",
+    "view": "/pfs/workspace/benchmark/guobench_v4_16runs_20261205/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/gripper_50hz"
+  },
+  "flow_steps": 4,
+  "source_files_verified": 115,
+  "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+  "original_export_manifest_sha256": "4b6f5710afd65de39f77ee0acc8f28e42de2bfd16d3ec2e152bba8bff0801743",
+  "original_result_sha256": "eb4de6c3dea64c90d7e71a6f7a3620c0c17245f27b268cb8b0433bb986574331",
+  "original_export_files_full_size_and_sha256_recomputed": 30,
+  "original_export_bytes": 6924682160,
+  "full_saved_tensors_header_count": 1049,
+  "header_dtype": "BF16",
+  "encoder_tensors": 10,
+  "fusion_tensors": 8,
+  "original_runtime_sources": [
+    {
+      "path": "runtime_contract/common.py",
+      "sha256": "5e925c3dea330b81e97da73bb780c85dfc798c6a23d8404b30167db93031379a",
+      "restored_source_byte_exact": true,
+      "inference_source_executed": false
+    },
+    {
+      "path": "runtime_contract/inputs.py",
+      "sha256": "78bc691e339dee6c2776409780feadd1e52822b1c04f687b6b68d847f3f81f31",
+      "restored_source_byte_exact": true,
+      "inference_source_executed": false
+    },
+    {
+      "path": "runtime_contract/common/adapter_checks.py",
+      "sha256": "e0598d4c7c2dce06499168a276ade7d320c0ad13a633b6ec7b4a625ba1547ac0",
+      "restored_source_byte_exact": true,
+      "inference_source_executed": false
+    },
+    {
+      "path": "runtime_contract/common/bench2dex_fusion.py",
+      "sha256": "7ef7d5f1d489ae536fa1ba6817d94b587991c5781e0a52cfe72a839b0978558a",
+      "restored_source_byte_exact": true,
+      "inference_source_executed": false
+    },
+    {
+      "path": "runtime_contract/common/tactile_token_encoder.py",
+      "sha256": "e105d02b0364cbf74da7d8fa951667fe142f419e203b54410d213adb1104b189",
+      "restored_source_byte_exact": true,
+      "inference_source_executed": false
+    },
+    {
+      "path": "runtime_contract/groot/tactile_extension.py",
+      "sha256": "187aee1bfebc45b7cf27aaba72601644f9304860773adb6aa5aa9e51b61a664e",
+      "restored_source_byte_exact": true,
+      "inference_source_executed": false
+    },
+    {
+      "path": "runtime_contract/groot/train.py",
+      "sha256": "8711f0d913bb557c3f0d88b6412a09343e9972297f7db9bb450fe506c31f468d",
+      "restored_source_byte_exact": false,
+      "inference_source_executed": false
+    },
+    {
+      "path": "runtime_contract/reference/gripper/groot/diagnostic_entry.py",
+      "sha256": "6336acab5290c9ad93c269f25c8875f421dd5bb050cd3d704f16b755047c8fd2",
+      "restored_source_byte_exact": true,
+      "inference_source_executed": false
+    },
+    {
+      "path": "runtime_contract/reference/gripper/groot/tactile_extension.py",
+      "sha256": "187aee1bfebc45b7cf27aaba72601644f9304860773adb6aa5aa9e51b61a664e",
+      "restored_source_byte_exact": true,
+      "inference_source_executed": false
+    },
+    {
+      "path": "runtime_contract/reference/gripper/groot/train_tactile.py",
+      "sha256": "b61aefb7329f8a0b3d36446b7ef53411c24763c17fc4d4b7b0cc37867849a951",
+      "restored_source_byte_exact": true,
+      "inference_source_executed": false
+    }
+  ],
+  "state_name_source_sha256": "b4176707a5d82c5deae7d47f3349aceefe146db48f465ad002b41bbf6cfdb835",
+  "saved_input_info_sha256": "33ee4aba3793ddcdad03543a8ade678db85577ec873e5a47b93c55566587ee1e",
+  "saved_modality_sha256": "e0c42e9224190b79090507dbe813d509a8a62382908e9ca27b64bcb5dc2332bb",
+  "admission_sha256": "bfbf608640961c71612f60d553ddf868c2cbff1c962093f02a6629fb5a33e5e3",
+  "entry_source_sha256": {
+    "runtime/suites/gripper/native_gr00t.py": "dec188d8a0512a9d88f623eb167701772ef70cb32aa045a627fbb745438a4652",
+    "runtime/suites/gripper/policy_worker.py": "9c3cb3096b1ada8a022c6d16213a7588756eef8e92f26112d495dd140bef514b",
+    "runtime/suites/gripper/evaluate.py": "be8e4b8b1e151dc313e5458bbf4023602016bc238f8f123dc14843b9d0f3baa7",
+    "runtime/suites/dex_tac/native_groot.py": "3b5dc46f29f129cfc7cf26d1cdb169f2504669c3566f79b03ac17f1f347a7fd0"
+  },
+  "source_snapshot_scope": "Current guarded entry snapshot; CPU admission v3 uses the same original exported resources, exact native task_index/prompt binding and saved contract. Only neural source/helper was exercised in the separately linked GPU check; the full runtime entry remains prepare-only.",
+  "tests": {
+    "python": "3.10.20",
+    "count": 32,
+    "passed": true
+  },
+  "ml_packages_imported": false,
+  "gpu_used": false,
+  "strict_model_loaded": false,
+  "neural_forward_count": 0,
+  "closed_loop_accepted": false,
+  "formal_denominator": 0,
+  "execution_schedule": "New GR00T gripper support using original collect synchronous replan10 at50Hz, not original GR00T executor equivalence.",
+  "scope": "Original40000 export30files/6.924GB, original115 path-bound sources, native46/78/66 savedprocessor/1049headers verified. Exact task-index mapping recorded. GPU neural result is separately linked and not counted as runtime closed loop. Historical train.py resume-loader source mismatch retained and not executed.",
+  "task_index_by_public_task": {
+    "I01": 1,
+    "H05": 0,
+    "O03": 2,
+    "R06": 3
+  },
+  "related_independent_neural_report": "validation/simplification/GR00T-Tac-gripper-existing40000-prediction-v1.json",
+  "prepare_only": {
+    "status": "passed",
+    "plan": "/media/ale4638/My PSSD/WorkSpace/.dojo-gr00t-gripper-prepare-v3/plan.json",
+    "remote_cpu_receipt_used": true,
+    "external_socket_future_path_only": true,
+    "gpu_used": false
+  }
+}

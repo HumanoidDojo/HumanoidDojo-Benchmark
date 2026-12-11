@@ -1,0 +1,814 @@
+{
+  "schema": "humanoiddojo-native-video-conda-provisioning-v1",
+  "passed": true,
+  "scope": "Actual public installer into a fresh owned Conda prefix on the existing authorized A800 host, followed by original/current FFmpeg CLI decode; not six fresh model installs, clean physical host or every ML decoder",
+  "command": [
+    "python3",
+    "-I",
+    "-B",
+    "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/fresh_model_installer_repo/tools/setup_training_runtime.py",
+    "--project",
+    "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/fresh_model_installs",
+    "--conda",
+    "/root/miniconda3/bin/conda",
+    "--resume",
+    "--offline"
+  ],
+  "actual_installer_sha256": "9e0a6825d1695989a5b6524b4ae5081db9b92dd7ba32cc4f64f718317cc031fd",
+  "lock": "environments/conda/native-video/runtime-lock.json",
+  "lock_sha256": "67cc51cb4efaa1f5d884810d8ebc91e107dfd4700b12312235b2df481e848cf8",
+  "original_conda_package_builds": 74,
+  "all_package_archive_sha256_verified": true,
+  "original_runtime_file_count": 71,
+  "original_runtime_file_bytes_equal": false,
+  "relocated_file_count": 27,
+  "original_runtime_files": [
+    {
+      "path": "bin/ffmpeg",
+      "bytes": 317608,
+      "sha256": "14f4cadeacdd3d427d613eda218db477168287082ef6a8760eb1fda148666542",
+      "original_sha256": "b80b3e09ce99d4a191aacf3824084a0b9ddc044afdc8a74e9b4de111133cdb54",
+      "original_bytes_equal": false
+    },
+    {
+      "path": "bin/ffprobe",
+      "bytes": 174784,
+      "sha256": "dad66d987e89a5ef79c125509fd21320d7129dd6a4fece6a84c0b27b954ed221",
+      "original_sha256": "b89b268d1441de8d93c95c8710a7c9fe9861ed9b6bffac46e76db41d7c17ba17",
+      "original_bytes_equal": false
+    },
+    {
+      "path": "lib/libSvtAv1Enc.so.1",
+      "bytes": 6950376,
+      "sha256": "8ee8f99a284b17be27ea0aa864053273cbb61ee18ac3354dc152bf2d0fb7b035",
+      "original_sha256": "8ee8f99a284b17be27ea0aa864053273cbb61ee18ac3354dc152bf2d0fb7b035",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libX11-xcb.so.1",
+      "bytes": 15112,
+      "sha256": "cc0ea8221a45cb9bc6e45a6d331bbb00eb286646df0e110c86d693f12ad54c59",
+      "original_sha256": "cc0ea8221a45cb9bc6e45a6d331bbb00eb286646df0e110c86d693f12ad54c59",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libX11.so.6",
+      "bytes": 1446952,
+      "sha256": "34d1e3df8083328e2704c7d63cbef1a3406ea0f13f14f1f9d17c0f9ab5d4382f",
+      "original_sha256": "b9732af64ba9ff2e34269e5c01c7e100857c3d4946ad6e182948ee92767b2ae3",
+      "original_bytes_equal": false
+    },
+    {
+      "path": "lib/libXau.so.6",
+      "bytes": 17144,
+      "sha256": "dcc7de4960c165b97b5faa8b3bdeb4dfc2439b5066f1f9b2f2e3aca9478267ff",
+      "original_sha256": "dcc7de4960c165b97b5faa8b3bdeb4dfc2439b5066f1f9b2f2e3aca9478267ff",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libXdmcp.so.6",
+      "bytes": 30144,
+      "sha256": "dcdabcb94e17c6b1057a751e43574882ba44bf9b0fa0ff0e75dbf7b30f9e3b63",
+      "original_sha256": "dcdabcb94e17c6b1057a751e43574882ba44bf9b0fa0ff0e75dbf7b30f9e3b63",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libXext.so.6",
+      "bytes": 96144,
+      "sha256": "98347b9de12d64bbe0c7aa44dd267ccac91393948f8a5d071e6c2291d7765750",
+      "original_sha256": "98347b9de12d64bbe0c7aa44dd267ccac91393948f8a5d071e6c2291d7765750",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libXfixes.so.3",
+      "bytes": 35464,
+      "sha256": "d523f4c6cf22152fc3e30a73f7aa0c13467df2c2077bb902d6be04ef1f194bec",
+      "original_sha256": "d523f4c6cf22152fc3e30a73f7aa0c13467df2c2077bb902d6be04ef1f194bec",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libaom.so.3",
+      "bytes": 7853368,
+      "sha256": "5667df10a70e90dfda94d70d08f9a42759a497edd06f948ca813251881e6a45b",
+      "original_sha256": "5667df10a70e90dfda94d70d08f9a42759a497edd06f948ca813251881e6a45b",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libass.so.9",
+      "bytes": 265264,
+      "sha256": "e98d9e08a9a469e308c17d9d8fc4aef4ed96392fe3da664e4a0bbe51ff7b5bfe",
+      "original_sha256": "e98d9e08a9a469e308c17d9d8fc4aef4ed96392fe3da664e4a0bbe51ff7b5bfe",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libavcodec.so.60",
+      "bytes": 15580376,
+      "sha256": "20929aebf72fb6be9e66eb65baed868416e88bfbc4e452edffd4430b7389dfba",
+      "original_sha256": "0929d9847a33de910dbc312ff40924d5c3ea57434e87496b47948e50efadb5dc",
+      "original_bytes_equal": false
+    },
+    {
+      "path": "lib/libavcodec.so.60.3.100",
+      "bytes": 15580376,
+      "sha256": "20929aebf72fb6be9e66eb65baed868416e88bfbc4e452edffd4430b7389dfba",
+      "original_sha256": "0929d9847a33de910dbc312ff40924d5c3ea57434e87496b47948e50efadb5dc",
+      "original_bytes_equal": false
+    },
+    {
+      "path": "lib/libavdevice.so.60",
+      "bytes": 71608,
+      "sha256": "75f776a465f1ce05a8be541b75cdadb145212ff86c2794e43e193a8b236e247a",
+      "original_sha256": "b39c5a03c342156b61e593785cef50d6218ef6f82ae39b0d521dca96eb788c75",
+      "original_bytes_equal": false
+    },
+    {
+      "path": "lib/libavdevice.so.60.1.100",
+      "bytes": 71608,
+      "sha256": "75f776a465f1ce05a8be541b75cdadb145212ff86c2794e43e193a8b236e247a",
+      "original_sha256": "b39c5a03c342156b61e593785cef50d6218ef6f82ae39b0d521dca96eb788c75",
+      "original_bytes_equal": false
+    },
+    {
+      "path": "lib/libavfilter.so.9",
+      "bytes": 4782280,
+      "sha256": "1ebdca44ada473e0075af327e87dd795476f9f3458485614540196df04f8bba3",
+      "original_sha256": "e5013100226f7852db8040fada6f7d560d31bf89b5863293bb5b7d8412e20ea3",
+      "original_bytes_equal": false
+    },
+    {
+      "path": "lib/libavfilter.so.9.3.100",
+      "bytes": 4782280,
+      "sha256": "1ebdca44ada473e0075af327e87dd795476f9f3458485614540196df04f8bba3",
+      "original_sha256": "e5013100226f7852db8040fada6f7d560d31bf89b5863293bb5b7d8412e20ea3",
+      "original_bytes_equal": false
+    },
+    {
+      "path": "lib/libavformat.so.60",
+      "bytes": 2652088,
+      "sha256": "8ff632c43c57ec6a92819e6a60ce5a04bb888b44063ebcc649f76cda25b94e9d",
+      "original_sha256": "d5f6db2b45b8d8a87b583c1c7bfc493cae243c402de3401626167a5e51573f53",
+      "original_bytes_equal": false
+    },
+    {
+      "path": "lib/libavformat.so.60.3.100",
+      "bytes": 2652088,
+      "sha256": "8ff632c43c57ec6a92819e6a60ce5a04bb888b44063ebcc649f76cda25b94e9d",
+      "original_sha256": "d5f6db2b45b8d8a87b583c1c7bfc493cae243c402de3401626167a5e51573f53",
+      "original_bytes_equal": false
+    },
+    {
+      "path": "lib/libavutil.so.58",
+      "bytes": 960480,
+      "sha256": "6da3643c71c60d5576787211f1f0cc30d9b5ec2e65a314e672dd66eb158c63d1",
+      "original_sha256": "2159fb8875d20b121ff1e5729f5048bc555529f1aecb4401c2c4bfa5a472fb24",
+      "original_bytes_equal": false
+    },
+    {
+      "path": "lib/libavutil.so.58.2.100",
+      "bytes": 960480,
+      "sha256": "6da3643c71c60d5576787211f1f0cc30d9b5ec2e65a314e672dd66eb158c63d1",
+      "original_sha256": "2159fb8875d20b121ff1e5729f5048bc555529f1aecb4401c2c4bfa5a472fb24",
+      "original_bytes_equal": false
+    },
+    {
+      "path": "lib/libbz2.so.1.0",
+      "bytes": 241912,
+      "sha256": "89167cfb36a81306dcf8f439436f46dda12f0bbf4877b9f87abfd079bf765c46",
+      "original_sha256": "89167cfb36a81306dcf8f439436f46dda12f0bbf4877b9f87abfd079bf765c46",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libdav1d.so.6",
+      "bytes": 2626568,
+      "sha256": "a038bbe046d0b2c1188432d0e3c454f2c665cb247d657a79e2ffb1c0d456f493",
+      "original_sha256": "a038bbe046d0b2c1188432d0e3c454f2c665cb247d657a79e2ffb1c0d456f493",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libdrm.so.2",
+      "bytes": 110680,
+      "sha256": "79478753f163ce9757714c791bd2740dc59d6ed26222b629cc9c17910bdac18f",
+      "original_sha256": "79478753f163ce9757714c791bd2740dc59d6ed26222b629cc9c17910bdac18f",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libexpat.so.1",
+      "bytes": 204360,
+      "sha256": "81a33823ecfd1adde2fb22ee223d5aaa8f07b18100142c9770f81f0102ffc7a4",
+      "original_sha256": "81a33823ecfd1adde2fb22ee223d5aaa8f07b18100142c9770f81f0102ffc7a4",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libffi.so.8",
+      "bytes": 50528,
+      "sha256": "6523475fdb72c8324e6c26152463674878a4ca6f34c40d77139fd19ea025286c",
+      "original_sha256": "6523475fdb72c8324e6c26152463674878a4ca6f34c40d77139fd19ea025286c",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libfontconfig.so.1",
+      "bytes": 529024,
+      "sha256": "f44a490045b2145f7dc860db00fb645ad37c5782c78aaf7123c63e4d9209821e",
+      "original_sha256": "4a71116e9c6cdc3ffa3b9d2d4ba12cd45196861febb2b2077f0cd2acba96d928",
+      "original_bytes_equal": false
+    },
+    {
+      "path": "lib/libfreetype.so.6",
+      "bytes": 874488,
+      "sha256": "f3883f46a19a8b0705352aba6ebdc3bbfe45bb8145ce38f18bbb366f5eac8979",
+      "original_sha256": "f3883f46a19a8b0705352aba6ebdc3bbfe45bb8145ce38f18bbb366f5eac8979",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libfribidi.so.0",
+      "bytes": 135192,
+      "sha256": "90591646b7d0f8943200c3175984622e73a472e925c39e82493a484adc524a6d",
+      "original_sha256": "90591646b7d0f8943200c3175984622e73a472e925c39e82493a484adc524a6d",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libgcc_s.so.1",
+      "bytes": 922624,
+      "sha256": "5444fbe71e8cfe3bd05cdf2b44bd8c2e553e6e7e276977089b5e4e1a1ceed531",
+      "original_sha256": "5444fbe71e8cfe3bd05cdf2b44bd8c2e553e6e7e276977089b5e4e1a1ceed531",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libglib-2.0.so.0",
+      "bytes": 1568896,
+      "sha256": "5e96318a6abe466c7fb616d14260aa585f376b68889e361d34d93b7b112bdb88",
+      "original_sha256": "744908b5c82050169addfb77b2f94e4016d85cef26de2415b3d418cca1ae107b",
+      "original_bytes_equal": false
+    },
+    {
+      "path": "lib/libgmp.so.10",
+      "bytes": 753048,
+      "sha256": "71a072c91addce36c8abd431c35a0662f942bd373b04305f06d4878066323f87",
+      "original_sha256": "71a072c91addce36c8abd431c35a0662f942bd373b04305f06d4878066323f87",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libgnutls.so.30",
+      "bytes": 2555968,
+      "sha256": "37402820527bc174e9a565c705319f67b81fac98294706decb2b29aa3b1c0e2c",
+      "original_sha256": "6b1dc548551625aba651d49df7275a72ed225448540e01b9251ceb889e453be2",
+      "original_bytes_equal": false
+    },
+    {
+      "path": "lib/libgraphite2.so.3",
+      "bytes": 179728,
+      "sha256": "7518f9ab847d9a1d0506db3d91017faf5e5ff5aaf08610de77533a3603d1698c",
+      "original_sha256": "7518f9ab847d9a1d0506db3d91017faf5e5ff5aaf08610de77533a3603d1698c",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libharfbuzz.so.0",
+      "bytes": 1276416,
+      "sha256": "cdcc4e36cbfd642bc1fc4dd272c001f708039d4b97ba889c6a66a864adcdfc66",
+      "original_sha256": "cdcc4e36cbfd642bc1fc4dd272c001f708039d4b97ba889c6a66a864adcdfc66",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libhogweed.so.6",
+      "bytes": 1212256,
+      "sha256": "247f3672a78a206fd8c43048a17544f289e99f8e08cd0b9140c7855ecaa959ec",
+      "original_sha256": "247f3672a78a206fd8c43048a17544f289e99f8e08cd0b9140c7855ecaa959ec",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libiconv.so.2",
+      "bytes": 1182640,
+      "sha256": "59b942b8a9dfabcfec7d65ff2be1de2e59902765837768ca37468cef5dca9571",
+      "original_sha256": "59b942b8a9dfabcfec7d65ff2be1de2e59902765837768ca37468cef5dca9571",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libicudata.so.72",
+      "bytes": 31261640,
+      "sha256": "9ef459c56f4a5f3bf53ca6c24736c49a90b3ce274ecb08e68501841f3735de3a",
+      "original_sha256": "9ef459c56f4a5f3bf53ca6c24736c49a90b3ce274ecb08e68501841f3735de3a",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libicui18n.so.72",
+      "bytes": 4344520,
+      "sha256": "6bda46761a068149c928688a689896f9f9992400bb672f80dd9e9ca2f2a02a22",
+      "original_sha256": "6bda46761a068149c928688a689896f9f9992400bb672f80dd9e9ca2f2a02a22",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libicuuc.so.72",
+      "bytes": 2507984,
+      "sha256": "47d7a03ed4a8793c732f9883b7c628b129c8fc29a91bd86e3609ff397c9bfc99",
+      "original_sha256": "47d7a03ed4a8793c732f9883b7c628b129c8fc29a91bd86e3609ff397c9bfc99",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libidn2.so.0",
+      "bytes": 357656,
+      "sha256": "41c8d3b29ad3c157b9cb317ccdc40e9a09e2c11662e1ff8075bb9e3b65dd9e3d",
+      "original_sha256": "41c8d3b29ad3c157b9cb317ccdc40e9a09e2c11662e1ff8075bb9e3b65dd9e3d",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/liblzma.so.5",
+      "bytes": 222712,
+      "sha256": "491c01c02da5a22f5825a7c05a561e175aa70c203d5e462dfe90b5040dbdaf50",
+      "original_sha256": "491c01c02da5a22f5825a7c05a561e175aa70c203d5e462dfe90b5040dbdaf50",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libmp3lame.so.0",
+      "bytes": 328552,
+      "sha256": "ee71cd2b3a432a27d688117984acc673fe9d397812789daf4ffbbf8622aabd6f",
+      "original_sha256": "ee71cd2b3a432a27d688117984acc673fe9d397812789daf4ffbbf8622aabd6f",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libnettle.so.8",
+      "bytes": 1432200,
+      "sha256": "3e1f646097314f2db5a2abebc9aef1668e49e783a33b1afe67338f31f352c622",
+      "original_sha256": "3e1f646097314f2db5a2abebc9aef1668e49e783a33b1afe67338f31f352c622",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libopenh264.so.7",
+      "bytes": 1340248,
+      "sha256": "b269fe93e60942f5d326c7534ff6e17fbb837aa5b78cc8b182611a0966a21ecb",
+      "original_sha256": "b269fe93e60942f5d326c7534ff6e17fbb837aa5b78cc8b182611a0966a21ecb",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libopus.so.0",
+      "bytes": 532392,
+      "sha256": "292ff7b84cdb39dc5fc217801ea9cd8209b677461d97871794d0c938a7f106fb",
+      "original_sha256": "292ff7b84cdb39dc5fc217801ea9cd8209b677461d97871794d0c938a7f106fb",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libp11-kit.so.0",
+      "bytes": 9024376,
+      "sha256": "2790b156c2123ba1d03fe4d610fddb54db950a25c4ef896fc6098c9e4c2d4356",
+      "original_sha256": "a0e0ea8b4674f19fbdb7e6e3f53dfd1dc8cebe5746a3f682bae4987630f3fc06",
+      "original_bytes_equal": false
+    },
+    {
+      "path": "lib/libpcre2-8.so.0",
+      "bytes": 779720,
+      "sha256": "8dde3c051008bbcc03065e9574d7759c97ba90a2189853b10b1bd69031489145",
+      "original_sha256": "8dde3c051008bbcc03065e9574d7759c97ba90a2189853b10b1bd69031489145",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libpng16.so.16",
+      "bytes": 280280,
+      "sha256": "c98b248979695d9d3b0d7d8d0b6ed25bc3013a2d479e4324e85886ee80f78708",
+      "original_sha256": "c98b248979695d9d3b0d7d8d0b6ed25bc3013a2d479e4324e85886ee80f78708",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libpostproc.so.57",
+      "bytes": 75704,
+      "sha256": "958adedbfb2ea1b2bb2e260ee413252b1bdfde528b5136cd0d2b0d03b6b7085a",
+      "original_sha256": "0bf0bc167ca24339c149b07aad942e4db87c5d4da2d3e0166fadb29ac5b2a6ce",
+      "original_bytes_equal": false
+    },
+    {
+      "path": "lib/libpostproc.so.57.1.100",
+      "bytes": 75704,
+      "sha256": "958adedbfb2ea1b2bb2e260ee413252b1bdfde528b5136cd0d2b0d03b6b7085a",
+      "original_sha256": "0bf0bc167ca24339c149b07aad942e4db87c5d4da2d3e0166fadb29ac5b2a6ce",
+      "original_bytes_equal": false
+    },
+    {
+      "path": "lib/libstdc++.so.6",
+      "bytes": 23874544,
+      "sha256": "10f0d3c46c070acd4abea2ccf2500ff0ec77e9b90154b82ea2720dba05510cb9",
+      "original_sha256": "10f0d3c46c070acd4abea2ccf2500ff0ec77e9b90154b82ea2720dba05510cb9",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libswresample.so.4",
+      "bytes": 128952,
+      "sha256": "de707529a0a8ccd87589d2a2715967e32ecb33c5c919aeff75cd42817af23a0a",
+      "original_sha256": "c3b6e8b5b9e91e14a3ceaf3d22754504f797e7d02210824fd39aecc8933c1b3d",
+      "original_bytes_equal": false
+    },
+    {
+      "path": "lib/libswresample.so.4.10.100",
+      "bytes": 128952,
+      "sha256": "de707529a0a8ccd87589d2a2715967e32ecb33c5c919aeff75cd42817af23a0a",
+      "original_sha256": "c3b6e8b5b9e91e14a3ceaf3d22754504f797e7d02210824fd39aecc8933c1b3d",
+      "original_bytes_equal": false
+    },
+    {
+      "path": "lib/libswscale.so.7",
+      "bytes": 579512,
+      "sha256": "d37849a9459f6be0ffa5e5f9c4d236dc4aefaa2272cd323c154f78b5f1407750",
+      "original_sha256": "b78e604a7403d32abbb0a10da5bd67f649322d146a12a9058d6b2fbc7a6c687c",
+      "original_bytes_equal": false
+    },
+    {
+      "path": "lib/libswscale.so.7.1.100",
+      "bytes": 579512,
+      "sha256": "d37849a9459f6be0ffa5e5f9c4d236dc4aefaa2272cd323c154f78b5f1407750",
+      "original_sha256": "b78e604a7403d32abbb0a10da5bd67f649322d146a12a9058d6b2fbc7a6c687c",
+      "original_bytes_equal": false
+    },
+    {
+      "path": "lib/libtasn1.so.6",
+      "bytes": 91480,
+      "sha256": "397c8650d5a995be547f4aeb0a4b35440dfeaaacd28927b398605436f8190a88",
+      "original_sha256": "397c8650d5a995be547f4aeb0a4b35440dfeaaacd28927b398605436f8190a88",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libunistring.so.2",
+      "bytes": 1660984,
+      "sha256": "85445790a289df7ca73919ad000a13c10863407c5b3f68babe49b4a8247a0ae5",
+      "original_sha256": "869b5323611a876e3775cb2ffce2a05019add553f2a93ee25465c6845856c75a",
+      "original_bytes_equal": false
+    },
+    {
+      "path": "lib/libva-drm.so.2",
+      "bytes": 16936,
+      "sha256": "e2d49b1905e2b84355052f19addb84989fc04742365b9b024319a771fdc8bbc5",
+      "original_sha256": "e2d49b1905e2b84355052f19addb84989fc04742365b9b024319a771fdc8bbc5",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libva-x11.so.2",
+      "bytes": 28128,
+      "sha256": "4d2d01d4ad4f5c4fc0ca31d3c029c9fea838748155c84e7363346b3566befd72",
+      "original_sha256": "4d2d01d4ad4f5c4fc0ca31d3c029c9fea838748155c84e7363346b3566befd72",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libva.so.2",
+      "bytes": 209600,
+      "sha256": "d178cf9cd070717a6bc9e124a72d14ce8d13368679be7b35ddd2e8a3ae01b566",
+      "original_sha256": "a10fa598ae4cd349719cc44479d8626339b6f380a8c9cf54a12fd4ff9c263f43",
+      "original_bytes_equal": false
+    },
+    {
+      "path": "lib/libvpx.so.8",
+      "bytes": 2152464,
+      "sha256": "84f7136d80c3428a1c622cb9027989b03f360d98d0a7e0f00439251c32b0dcb7",
+      "original_sha256": "137c49a9821da1d78b3f431fa228a10bc6d17992984fe5aa45449d9e79bf93c9",
+      "original_bytes_equal": false
+    },
+    {
+      "path": "lib/libx264.so.164",
+      "bytes": 2090992,
+      "sha256": "d794f4d94dcb51d2facca4073ab1f881ff7212f44e05eaef994beef05764d5b6",
+      "original_sha256": "d794f4d94dcb51d2facca4073ab1f881ff7212f44e05eaef994beef05764d5b6",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libx265.so.199",
+      "bytes": 23165472,
+      "sha256": "9ed0d2ab24a8c17e55f3bb1ca83ebef7631dadd05b61ab12db1af08c8984a34f",
+      "original_sha256": "9ed0d2ab24a8c17e55f3bb1ca83ebef7631dadd05b61ab12db1af08c8984a34f",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libxcb-dri3.so.0",
+      "bytes": 23072,
+      "sha256": "8df84bcda7113fe2a8b0a066e9d963995980d84d186000f1fc0a7778a0936441",
+      "original_sha256": "8df84bcda7113fe2a8b0a066e9d963995980d84d186000f1fc0a7778a0936441",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libxcb-shape.so.0",
+      "bytes": 22048,
+      "sha256": "a3da3008712299253b998f4901f7ea3d7bd225760f21e1b9b5f5031b257ce02d",
+      "original_sha256": "a3da3008712299253b998f4901f7ea3d7bd225760f21e1b9b5f5031b257ce02d",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libxcb-shm.so.0",
+      "bytes": 17240,
+      "sha256": "711f2ba8f386d3ae66918c05058b92f0464f57415a3c6d7591796c6f7d75f3b5",
+      "original_sha256": "711f2ba8f386d3ae66918c05058b92f0464f57415a3c6d7591796c6f7d75f3b5",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libxcb-xfixes.so.0",
+      "bytes": 49368,
+      "sha256": "6160fb04b87d1c4fab245195496b099716b4f6ef1a759eea7a4021bc11337e01",
+      "original_sha256": "6160fb04b87d1c4fab245195496b099716b4f6ef1a759eea7a4021bc11337e01",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libxcb.so.1",
+      "bytes": 223032,
+      "sha256": "f0ae12b2af38423888d7521c4b02c48b3afe7642ddb530c024cb4df05fd6135a",
+      "original_sha256": "f0ae12b2af38423888d7521c4b02c48b3afe7642ddb530c024cb4df05fd6135a",
+      "original_bytes_equal": true
+    },
+    {
+      "path": "lib/libxml2.so.2",
+      "bytes": 1612376,
+      "sha256": "b1988c2f0139cbfff3930fa1f8abd1e00c5aa7f3eb2f1588166a3e434005c8ee",
+      "original_sha256": "f4d3c12dd3cf9b701bd5e3049cae435b689eea7de4387a696b2cac4fc1561965",
+      "original_bytes_equal": false
+    },
+    {
+      "path": "lib/libz.so.1",
+      "bytes": 117168,
+      "sha256": "3c6fd78e248a60e45081bcc77031204a7cb64a88ff2e27fc786ef12ae7e91fca",
+      "original_sha256": "3c6fd78e248a60e45081bcc77031204a7cb64a88ff2e27fc786ef12ae7e91fca",
+      "original_bytes_equal": true
+    }
+  ],
+  "ffmpeg_version": "ffmpeg version 6.0 Copyright (c) 2000-2023 the FFmpeg developers",
+  "original_runtime": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/fresh_model_installs/envs/native-video",
+  "gpu_used": false,
+  "model_loaded": false,
+  "training_started": false,
+  "cpu_rgb_decode": {
+    "passed": true,
+    "video_count": 12,
+    "selected_frames": 36,
+    "all_rgb_bytes_exact": true,
+    "max_abs_difference": 0,
+    "cases": [
+      {
+        "category": "fivefinger",
+        "prepared_episode": 0,
+        "source_video": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/five-finger/S01/50hz/videos/chunk-000/observation.images.ego_view/episode_000000.mp4",
+        "source_video_sha256": "3876f8143da3055dab459073f418b4cce0e7c49b1245936d95a6758c310a62fb",
+        "frames": [
+          0,
+          430,
+          860
+        ],
+        "shape_each": [
+          480,
+          640,
+          3
+        ],
+        "dtype": "uint8",
+        "rgb_bytes": 2764800,
+        "before_sha256": "4234c211e906c6f34bf62e33325d6a18d7c77c6529894b59db8a1fee11b0682f",
+        "after_sha256": "4234c211e906c6f34bf62e33325d6a18d7c77c6529894b59db8a1fee11b0682f",
+        "exact_equal": true
+      },
+      {
+        "category": "fivefinger",
+        "prepared_episode": 50,
+        "source_video": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/five-finger/S02/50hz/videos/chunk-000/observation.images.ego_view/episode_000000.mp4",
+        "source_video_sha256": "74ca9acafee59ba5d631fa55bb321884844821dd284448bb09f59695ad12b94c",
+        "frames": [
+          0,
+          618,
+          1235
+        ],
+        "shape_each": [
+          480,
+          640,
+          3
+        ],
+        "dtype": "uint8",
+        "rgb_bytes": 2764800,
+        "before_sha256": "6ea753b3b4aa959f32323d1857d544430d7028b85dd1bca815811c70423966da",
+        "after_sha256": "6ea753b3b4aa959f32323d1857d544430d7028b85dd1bca815811c70423966da",
+        "exact_equal": true
+      },
+      {
+        "category": "fivefinger",
+        "prepared_episode": 100,
+        "source_video": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/five-finger/S03/50hz/videos/chunk-000/observation.images.ego_view/episode_000000.mp4",
+        "source_video_sha256": "4b9ff200f8890240a6a97c08646d42b3a895a7ff23b7f471ce27cce8e68f8704",
+        "frames": [
+          0,
+          1021,
+          2041
+        ],
+        "shape_each": [
+          480,
+          640,
+          3
+        ],
+        "dtype": "uint8",
+        "rgb_bytes": 2764800,
+        "before_sha256": "9b8bd8bb675b9be7dd4fce10355f31fb6519413527a66a86a5ec559d28d2b89a",
+        "after_sha256": "9b8bd8bb675b9be7dd4fce10355f31fb6519413527a66a86a5ec559d28d2b89a",
+        "exact_equal": true
+      },
+      {
+        "category": "fivefinger",
+        "prepared_episode": 150,
+        "source_video": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/five-finger/S04/50hz/videos/chunk-000/observation.images.ego_view/episode_000000.mp4",
+        "source_video_sha256": "7136dfe0d707b6db7288e57a737c5aee348ed08eaf30a4acebdc58c24770223b",
+        "frames": [
+          0,
+          747,
+          1493
+        ],
+        "shape_each": [
+          480,
+          640,
+          3
+        ],
+        "dtype": "uint8",
+        "rgb_bytes": 2764800,
+        "before_sha256": "9e025be3f9462fc3a8c136e1e2cb978e1574ef1f33fd459ccd4cfabdeeb9471d",
+        "after_sha256": "9e025be3f9462fc3a8c136e1e2cb978e1574ef1f33fd459ccd4cfabdeeb9471d",
+        "exact_equal": true
+      },
+      {
+        "category": "gripper",
+        "prepared_episode": 0,
+        "source_video": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/gripper/H05/50hz/videos/chunk-000/observation.images.ego_view/episode_000000.mp4",
+        "source_video_sha256": "a4101d9aa57181f46a5e8f34fdb8db2e3e4ba782bae0c8e56b3b97c845d59aa8",
+        "frames": [
+          0,
+          685,
+          1370
+        ],
+        "shape_each": [
+          480,
+          640,
+          3
+        ],
+        "dtype": "uint8",
+        "rgb_bytes": 2764800,
+        "before_sha256": "5cde491bd9f813a9633ec6905ccfa3481229a482adac8be7460b04c684af582e",
+        "after_sha256": "5cde491bd9f813a9633ec6905ccfa3481229a482adac8be7460b04c684af582e",
+        "exact_equal": true
+      },
+      {
+        "category": "gripper",
+        "prepared_episode": 50,
+        "source_video": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/gripper/I01/50hz/videos/chunk-000/observation.images.ego_view/episode_000000.mp4",
+        "source_video_sha256": "b050d90bf1813e5be9e87a54f4e20f6b2b820d54591a1a22c32f44e2e7392e02",
+        "frames": [
+          0,
+          705,
+          1410
+        ],
+        "shape_each": [
+          480,
+          640,
+          3
+        ],
+        "dtype": "uint8",
+        "rgb_bytes": 2764800,
+        "before_sha256": "1b3156e20e5af083e5ab67e05455405680e717fceb61e5f5a121afb878472a85",
+        "after_sha256": "1b3156e20e5af083e5ab67e05455405680e717fceb61e5f5a121afb878472a85",
+        "exact_equal": true
+      },
+      {
+        "category": "gripper",
+        "prepared_episode": 100,
+        "source_video": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/gripper/O03/50hz/videos/chunk-000/observation.images.ego_view/episode_000000.mp4",
+        "source_video_sha256": "a4b6708cc2c5ab924b18949f2fbeff5a84c57918063405c93f71f108ce5a9825",
+        "frames": [
+          0,
+          276,
+          552
+        ],
+        "shape_each": [
+          480,
+          640,
+          3
+        ],
+        "dtype": "uint8",
+        "rgb_bytes": 2764800,
+        "before_sha256": "b4359aec752c30a53690a60e3dd85c81f5fea2b609c2a838cdf28bcc32dca866",
+        "after_sha256": "b4359aec752c30a53690a60e3dd85c81f5fea2b609c2a838cdf28bcc32dca866",
+        "exact_equal": true
+      },
+      {
+        "category": "gripper",
+        "prepared_episode": 150,
+        "source_video": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/gripper/R06/50hz/videos/chunk-000/observation.images.ego_view/episode_000000.mp4",
+        "source_video_sha256": "c54baea5b9b1f41e74f8358c9e7ea5d2ba586b35ac978e5f98dc52eaae22d706",
+        "frames": [
+          0,
+          859,
+          1717
+        ],
+        "shape_each": [
+          480,
+          640,
+          3
+        ],
+        "dtype": "uint8",
+        "rgb_bytes": 2764800,
+        "before_sha256": "3dd17a812e07bff934b6950882e976ea60c0bfa8df48fae4094303f522cb271a",
+        "after_sha256": "3dd17a812e07bff934b6950882e976ea60c0bfa8df48fae4094303f522cb271a",
+        "exact_equal": true
+      },
+      {
+        "category": "real",
+        "prepared_episode": 0,
+        "source_video": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/machingV2/drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000000.mp4",
+        "source_video_sha256": "b16a64ccc280844ea5d4522a9eec54c7cdc32fb82f6252c5d9f7139c9379b402",
+        "frames": [
+          0,
+          181,
+          362
+        ],
+        "shape_each": [
+          480,
+          640,
+          3
+        ],
+        "dtype": "uint8",
+        "rgb_bytes": 2764800,
+        "before_sha256": "3bf90b94d41918d78f5b25aae77a86e261fb306438e1d35f83bec804dc75b7ce",
+        "after_sha256": "3bf90b94d41918d78f5b25aae77a86e261fb306438e1d35f83bec804dc75b7ce",
+        "exact_equal": true
+      },
+      {
+        "category": "real",
+        "prepared_episode": 50,
+        "source_video": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/machingV2/kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000000.mp4",
+        "source_video_sha256": "ee418a795d278eee8b17eeb5bc063c193292f7792da95d1a7dd63ec843b1e414",
+        "frames": [
+          0,
+          529,
+          1058
+        ],
+        "shape_each": [
+          480,
+          640,
+          3
+        ],
+        "dtype": "uint8",
+        "rgb_bytes": 2764800,
+        "before_sha256": "10db20f28ce9b0d1d4a2a75d0ec1174d930529389a9789489c6405b2c37c9d05",
+        "after_sha256": "10db20f28ce9b0d1d4a2a75d0ec1174d930529389a9789489c6405b2c37c9d05",
+        "exact_equal": true
+      },
+      {
+        "category": "real",
+        "prepared_episode": 100,
+        "source_video": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/machingV2/place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000000.mp4",
+        "source_video_sha256": "aed8bedba0ad951b6557ab70186e447dc8c6d9970a623bcae0a4259c060add22",
+        "frames": [
+          0,
+          598,
+          1196
+        ],
+        "shape_each": [
+          480,
+          640,
+          3
+        ],
+        "dtype": "uint8",
+        "rgb_bytes": 2764800,
+        "before_sha256": "c173a6b79431fc1d2c8e41850920bc0bd23b509200b87c83c6f4e2d0929ff79f",
+        "after_sha256": "c173a6b79431fc1d2c8e41850920bc0bd23b509200b87c83c6f4e2d0929ff79f",
+        "exact_equal": true
+      },
+      {
+        "category": "real",
+        "prepared_episode": 150,
+        "source_video": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/machingV2/throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000000.mp4",
+        "source_video_sha256": "4b719a915ae285017a18fbd1323fb6b213c0d70a35be969890a4aee453531b6f",
+        "frames": [
+          0,
+          827,
+          1654
+        ],
+        "shape_each": [
+          480,
+          640,
+          3
+        ],
+        "dtype": "uint8",
+        "rgb_bytes": 2764800,
+        "before_sha256": "aae09f5941fddfa6fe6bb66a7345086f876b0a3eb31f908536b7e4223ce6441a",
+        "after_sha256": "aae09f5941fddfa6fe6bb66a7345086f876b0a3eb31f908536b7e4223ce6441a",
+        "exact_equal": true
+      }
+    ],
+    "raw_report_sha256": "0c6c6d338a5cc9842277d648121639e582e0950bafaa0e35e465606b10747d2e"
+  },
+  "attempts": [
+    {
+      "status": "failed",
+      "returncode": 1,
+      "seconds": 136.15465788403526,
+      "reason": "Conda24 encoded x264 epoch separator %21 did not match extracted package-cache records; no package/source versions changed"
+    },
+    {
+      "status": "passed",
+      "returncode": 0,
+      "seconds": 26.704760312102735,
+      "offline": true,
+      "resumed_owned_install": true
+    }
+  ],
+  "raw_install_report_sha256": "f1f202495664d84c2322b687bed77cbfc6fa08dd718d26888929dc72262854ad",
+  "raw_status_sha256": [
+    "b6225df83249802744f2750653fe6288ec1d414d8a17aead7a3fe9e4b847dba0",
+    "06fd5090f05ba95e614d2e5aedf2f8337676c8a67b4796979b56ebf8a43ad163"
+  ],
+  "algorithm_or_model_sources_modified": false,
+  "scheduler_or_precision_modified": false,
+  "weight_or_library_payload_in_git": false
+}

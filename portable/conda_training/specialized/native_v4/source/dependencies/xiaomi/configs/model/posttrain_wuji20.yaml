@@ -1,0 +1,15 @@
+# @package _global_
+# G1 SONIC + Wuji v1. Use a checkpoint converted with tools/adapt_wuji_checkpoint.py.
+model:
+  type: BaseRunner
+  params:
+    pretrained: ???
+    model:
+      type: xr1
+      freq_coefficient: 1.0
+      freq_excluded_dims: []
+      ffn_gradient_checkpointing: true
+      async_train: true
+      action_dim: 104
+      state_dim: 72
+      action_length: 30

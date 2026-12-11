@@ -1,0 +1,28 @@
+{
+  "original_profile": "XR1-wuji",
+  "historical_provenance_claimed_task_arguments": [
+    "S01",
+    "S02",
+    "S03",
+    "S04"
+  ],
+  "actual_frozen_task_keys": [
+    "ODEN"
+  ],
+  "frozen_task_file_sha256": "e5395aba421fe9d298929071b06713c0fab780c300a1c2ded5b367463d503ba8",
+  "historical_provenance_and_frozen_reference_bytes_preserved": true,
+  "explicit_extension": {
+    "path": "evidence/xr1-original-fourtask-tasks.json",
+    "sha256": "2636c7a44c178beda212e40520b4950ff38bc4f68776613bf77ebad140e15c93",
+    "added_keys": [
+      "S02",
+      "S03",
+      "COFFEE"
+    ],
+    "existing_ODEN_replaced": false,
+    "full_r02_ODEN_matches_later_profile": false
+  },
+  "first_v1_failure": "Standalone acceptance toolkit did not have the runtime helper at its new repository-relative location; failed before neural model construction.",
+  "first_v2_result": "Full original815 tensor reconstruction and two ODEN full104 predictions passed; missingS02 task configuration then raisedKeyError. The failure/partial result is preserved.",
+  "scope": "Correction to interpretation of historical profile metadata and explicit missing-task configuration support; no frozen policy/model/normalization/sampling source modified."
+}

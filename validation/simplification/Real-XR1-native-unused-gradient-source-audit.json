@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "scope": "Static graph explanation of the seven actually absent batch1 gradients; no new GPU run",
+  "actual_missing_gradient_parameters": [
+    "stage2_model.paligemma_with_expert.paligemma.language_model.model.layers.17.self_attn.o_proj.weight",
+    "stage2_model.paligemma_with_expert.paligemma.language_model.model.layers.17.mlp.gate_proj.weight",
+    "stage2_model.paligemma_with_expert.paligemma.language_model.model.layers.17.mlp.up_proj.weight",
+    "stage2_model.paligemma_with_expert.paligemma.language_model.model.layers.17.mlp.down_proj.weight",
+    "stage2_model.paligemma_with_expert.paligemma.language_model.model.layers.17.post_attention_layernorm.weight",
+    "stage2_model.paligemma_with_expert.paligemma.language_model.model.norm.weight",
+    "stage2_model.paligemma_with_expert.gemma_expert.lm_head.weight"
+  ],
+  "original_graph": {
+    "stage1_supervised": false,
+    "loss": "Stage2.forward ignores final prefix_out for latent supervision and regresses actions from suffix_out through action_out_proj",
+    "final_prefix_projection_mlp_norm": "Last Pali prefix o_proj/MLP/post-attention norm and final language norm only affect unused final prefix output; the last-layer prefix K/V inputs still feed the expert",
+    "expert_lm_head": "Native regression uses action_out_proj on expert hidden states rather than expert.lm_head"
+  },
+  "inference_from_source": true,
+  "unused_parameters_frozen_or_removed": false,
+  "formal_optimizer_updates": 0,
+  "source_files": [
+    {
+      "path": "benchmark/sources/models/XR-1/source/lerobot/common/policies/xr1/modeling_xr1_stage2.py",
+      "sha256": "7674ca443a002958c597b3916b444fbf00003f0ca09d4836ef1928c5e8561895"
+    },
+    {
+      "path": "benchmark/sources/models/XR-1/source/lerobot/common/policies/xr1/paligemma_with_expert.py",
+      "sha256": "26fddbd14f9f0292f220dd79920feaa87485fbdc04bbeb12e6aa504edb9683fd"
+    }
+  ]
+}

@@ -15,7 +15,8 @@ def seed_torch(seed):
 def resource(config, name):
     if name not in config['model'].get('resources', {}):
         raise ValueError('Missing --resource '+name+'=/absolute/path')
-    return Path('/resources')/name
+    paths = config.get('runtime_paths', {})
+    return Path(paths['resources'][name]) if paths else Path('/resources')/name
 
 
 class EpisodePolicy:

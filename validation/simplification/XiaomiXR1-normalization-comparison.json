@@ -1,0 +1,14 @@
+{
+  "scope": "actual full Xiaomi native normalization JSON before/after; no statistics replacement",
+  "exact_equal": true,
+  "files": [
+    {
+      "path": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_before/runs/xiaomixr1-two-update/normalization.json",
+      "sha256": "9603a5e680fcdcb1de481cdb0ac8114d8403a66dbef53219b8dbf9ea827a9cc0"
+    },
+    {
+      "path": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/xiaomixr1-two-update/normalization.json",
+      "sha256": "9603a5e680fcdcb1de481cdb0ac8114d8403a66dbef53219b8dbf9ea827a9cc0"
+    }
+  ]
+}

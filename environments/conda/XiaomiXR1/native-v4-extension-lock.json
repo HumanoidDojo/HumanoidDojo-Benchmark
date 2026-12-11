@@ -1,0 +1,243 @@
+{
+  "artifact": {
+    "filename": "humanoiddojo-xiaomi-native-adam-cp311-cu128-v1.zip",
+    "directory": "humanoiddojo-xiaomi-native-adam-cp311-cu128-v1",
+    "bytes": 3067133,
+    "sha256": "c8146f64b875d88b26374dea9801d96b7c9202d197f1c135f544575d7d48ae31"
+  },
+  "manifest_sha256": "e5369be9af72a955c3ff3a8c2d056e896106a567830c8bdcb83c47e335c2b5b7",
+  "schema": "humanoiddojo-xiaomi-original-adam-artifact-v1",
+  "project_derived": true,
+  "upstream_official_artifact": false,
+  "original_binary_sha256": "68d7804878f0d07877e2e8bf76c5f39d8333a25fd7837ace6c56d0fa4b1278a4",
+  "original_binary_bytes": 10559096,
+  "validated_target": {
+    "platform": "linux-x86_64",
+    "python": "3.11.18",
+    "torch": "2.8.0+cu128",
+    "torch_cuda": "12.8",
+    "deepspeed": "0.18.9",
+    "cuda_arch": [
+      "sm80",
+      "compute80"
+    ]
+  },
+  "source_origin": "/gaozt-test1/wenff/robotics_finetune/envs/xr1/lib/python3.11/site-packages/deepspeed",
+  "apex_license_url": "https://raw.githubusercontent.com/NVIDIA/apex/a109f85/LICENSE",
+  "files": [
+    {
+      "path": "NOTICE.md",
+      "bytes": 1449,
+      "sha256": "c335a040f006a8713e0feb4a8e2834e6ccc1c1e040f78aa68e0bf9b74b7217cc"
+    },
+    {
+      "path": "build-reference/build.ninja",
+      "bytes": 6148,
+      "sha256": "99c980603b9733c1b38c88b21a749428421a15d3324229dae6fccca67dff745c"
+    },
+    {
+      "path": "fused_adam.so",
+      "bytes": 10559096,
+      "sha256": "68d7804878f0d07877e2e8bf76c5f39d8333a25fd7837ace6c56d0fa4b1278a4"
+    },
+    {
+      "path": "licenses/deepspeed/LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "licenses/nvidia-apex/LICENSE",
+      "bytes": 1449,
+      "sha256": "8827cfdf3a6027c142be77f7cacb90c1a4951bd2d948c819784ce7a9938690af"
+    },
+    {
+      "path": "licenses/pytorch/LICENSE",
+      "bytes": 491608,
+      "sha256": "3994910182010c5641a62d98bf6e549a1f59dffad6325536ff1dd46b48bcbdd5"
+    },
+    {
+      "path": "licenses/pytorch/NOTICE",
+      "bytes": 23632,
+      "sha256": "c2cc7bf0caec7652c2b460a8a470bea1677f241e4ab8e431df34cf17f5a9fec0"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/adam/cpu_adam.cpp",
+      "bytes": 493,
+      "sha256": "5cf2152fc3c149ca97108ec01241f730ee6cbc9bd849f77777e68f57acae34dc"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/adam/cpu_adam_impl.cpp",
+      "bytes": 12075,
+      "sha256": "678b68459e032e2f85ebcc97e70fdecae19b6e36fa27d8489541fd1e3183a7c6"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/adam/fused_adam_frontend.cpp",
+      "bytes": 880,
+      "sha256": "b6eea905c02fa9c761d6d8ba481edf8fc1e7a850d083746a6da6b8c6c436bfb3"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/adam/multi_tensor_adam.cu",
+      "bytes": 8417,
+      "sha256": "d778b1afbcc07febc7f0dcc03ca6222973e655182c27120b4fa723ef9ffdda3f"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/adam/multi_tensor_apply.cuh",
+      "bytes": 5613,
+      "sha256": "3e3bc24449fe4739f47c4898e7902acf7b6ee3482f764d085fbf445110c51ee4"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/includes/StopWatch.h",
+      "bytes": 1981,
+      "sha256": "0e871736886738f5a2641a9fadd23a00a57d220818441d41ca5cf17e47bf8b9b"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/includes/Timer.h",
+      "bytes": 1180,
+      "sha256": "e266317004c3244952cb91828ffc450d9d80bc71e632b849956d2325b30fee74"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/includes/activation_type.h",
+      "bytes": 264,
+      "sha256": "5a415f90be6680bc980198a62d4a2e4e10a4c80d9a885f4b425875ab6d3a2fda"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/includes/compat.h",
+      "bytes": 336,
+      "sha256": "e62bee4deac8aa209a62ed87a513f325c52da8cb00b5107b68e5de97af477994"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/includes/context.h",
+      "bytes": 7207,
+      "sha256": "0acea14570621528e928a40e00c097f45d2e3ff1e1d487992e5a0d2711f19351"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/includes/conversion_utils.h",
+      "bytes": 13940,
+      "sha256": "92e88281413197c79707ce8d01b76532e4ed7ff81110afea85503ddbbadc0096"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/includes/cpu_adagrad.h",
+      "bytes": 4036,
+      "sha256": "cdc5d7c852d9ca335215f89781aa184bccad7c5b6f2b229093c84ff92ae62ee6"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/includes/cpu_adam.h",
+      "bytes": 7839,
+      "sha256": "c6e4beeea4a21f030b2eb6d1bc2a7798873511e7648587ba6237ab3119c9026c"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/includes/cpu_lion.h",
+      "bytes": 5516,
+      "sha256": "98599d8ebad6aa597898a2ac346789cac3e898614a043d5ee45db3a2c59202af"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/includes/cublas_wrappers.h",
+      "bytes": 3840,
+      "sha256": "1b2bbe7f0bcf9dd82f2353ea1a36fe09aa0091e196f18b114410692232948cb8"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/includes/custom_cuda_layers.h",
+      "bytes": 12964,
+      "sha256": "96a9a7dc07db7d2ca717604bbb7616719667c10c6c3bcf4b88e96e3fe27679f5"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/includes/deepcompile.h",
+      "bytes": 20996,
+      "sha256": "79e81d4f20a576eb7bc5e0ef7847322c55ea2fa60e634b3d1fe3441d3828bf9e"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/includes/dequantization_utils.h",
+      "bytes": 7301,
+      "sha256": "b85a4f98121877780d90a5c89902e27589c60d86135e4a58f55e28f8091d6299"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/includes/dropout.h",
+      "bytes": 2195,
+      "sha256": "97926e4b3c9fc51b1fb9f04a21e6cfc298219e6611fc4eae7029866cbbd9d6a7"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/includes/ds_kernel_utils.h",
+      "bytes": 1703,
+      "sha256": "86e815240c910a9026342b87107783104d853710a0d732ab81e1932cf63807e7"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/includes/ds_transformer_cuda.h",
+      "bytes": 6164,
+      "sha256": "3b0542c0de2d4b590c11e17d27a415f461bc02fb58925687449acc3e68e2fb36"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/includes/feed_forward.h",
+      "bytes": 3560,
+      "sha256": "f086d963251654518c8648ef7b965d58641cf16bd85d584d10075d4f656fa7ab"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/includes/gelu.h",
+      "bytes": 1018,
+      "sha256": "882b2e01d345ce12de71cbdce43eca9ec01c39cbd737f403e2395a1513c5df8d"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/includes/gemm_test.h",
+      "bytes": 11546,
+      "sha256": "5fda0854a699a45386534c82c3e914cf89b95c3ab757595e5b9bf974c1906270"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/includes/general_kernels.h",
+      "bytes": 1507,
+      "sha256": "d24b07afbf15c233e201f60f025a07339b8cc6b8917cd3c467293d3a494b8612"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/includes/memory_access_utils.h",
+      "bytes": 34901,
+      "sha256": "2e1a5fbbe3979f74ec7025cae95756afc484a7ef6b16bb674e1ad018353a6902"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/includes/normalize_layer.h",
+      "bytes": 7089,
+      "sha256": "8f694992bc4434520ba9d52911920c8f5a86ac5b72e5236801e52b89f4e1bd22"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/includes/quantization.h",
+      "bytes": 5889,
+      "sha256": "bea866a4f370d149be4ea12d47f2b23b73eee9e655e651a95dbada34b21f1284"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/includes/quantization_utils.h",
+      "bytes": 17366,
+      "sha256": "722bb291c14d516f41c4261313f9a80ad37980960577a76089b0a57815fb35d3"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/includes/quantizer.h",
+      "bytes": 346,
+      "sha256": "60844dc30af579960c9976ece80653f36b21a57b966e7f783f839531c037b6cb"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/includes/reduction_utils.h",
+      "bytes": 24524,
+      "sha256": "74bea99c08a566e1b5452fcfc95a33204b6d50fa9da8c7b42c56beaed46f6502"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/includes/simd.h",
+      "bytes": 10190,
+      "sha256": "4e2e0d909e9c8b080fa84b8062622bd3319134f46ad33f202bc626b114990ca1"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/includes/softmax.h",
+      "bytes": 1642,
+      "sha256": "506647ce201f6c637a39d4c8036e06e42587855f2101f41bab5e8d376ff45a5a"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/includes/strided_batch_gemm.h",
+      "bytes": 7279,
+      "sha256": "be9dd91988e84a3ff16454ef7488fa3ccae7fe6ba9237625038acb16385813c2"
+    },
+    {
+      "path": "sources/deepspeed/ops/csrc/includes/type_shim.h",
+      "bytes": 6388,
+      "sha256": "f15b97f732b912c9a578eef0b80abd0f5787642ef329669fd0df7b79a1a0ef1f"
+    }
+  ],
+  "weights_included": false,
+  "original_sha_guard_changed": false,
+  "publication": "uploaded_github_prerelease",
+  "release_url": "https://github.com/GuoErXing/Humanoid_clear/releases/download/conda-runtime-v1/humanoiddojo-xiaomi-native-adam-cp311-cu128-v1.zip"
+}

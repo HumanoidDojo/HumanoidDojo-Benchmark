@@ -1,0 +1,64 @@
+{
+  "schema": "humanoiddojo-original-gripper-observation-source-v1",
+  "files": [
+    {
+      "path": "frozen_scene.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_with_tac_R06_5trials_20261208/frozen_scene.py",
+      "bytes": 6875,
+      "sha256": "3ac98544cc5aff75ca655d318d8f63dfda6855f776136b513d022d03f230a375",
+      "historical_manifest_pin": false
+    },
+    {
+      "path": "g1_tactile.py",
+      "source": "/home/wbc/BenchMark/robocasa-tools/g1_tactile.py",
+      "bytes": 19729,
+      "sha256": "2906c94dee922c22efbca193b9a46460b02c1f260e26d0dc22b4ddb836e5e041",
+      "historical_manifest_pin": false
+    },
+    {
+      "path": "g1_taxel_layout.py",
+      "source": "/home/wbc/BenchMark/robocasa-tools/g1_taxel_layout.py",
+      "bytes": 3822,
+      "sha256": "c9701e4be2a51d95bb5140180aa0d875b0c818b9329f72a3621bf713e9e3dd7f",
+      "historical_manifest_pin": false
+    },
+    {
+      "path": "tactile_layout.json",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/gripper_tacmap_latest_20261202/tactile_layout.json",
+      "bytes": 40957,
+      "sha256": "4cad33da6459aa5d41a3f7682e0b8fd07e32a65bac8e7fbf97f8cec7f47e05ab",
+      "historical_manifest_pin": false
+    },
+    {
+      "path": "sampled_archive.py",
+      "source": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/results/trajectory_v4_16weights_20261205/runtime/reader_cp312/sampled_archive.py",
+      "bytes": 9842,
+      "sha256": "d5c2ded0b09ac296effbef076cd19471205c1aa4d06c36793761e1f1dbbbcf15",
+      "historical_manifest_pin": false
+    },
+    {
+      "path": "trajectory_archive.py",
+      "source": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/results/trajectory_v4_16weights_20261205/runtime/reader_cp312/trajectory_archive.py",
+      "bytes": 13536,
+      "sha256": "8c2b6fe74e4050086e5da641c45945a5d67a3f0f3eea412065424ebd7290c29e",
+      "historical_manifest_pin": false
+    },
+    {
+      "path": "training_info.json",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex3_six_models_40000_20261207/evaluation_preflight/training_data/meta/info.json",
+      "bytes": 5545,
+      "sha256": "b4176707a5d82c5deae7d47f3349aceefe146db48f465ad002b41bbf6cfdb835",
+      "historical_manifest_pin": false
+    }
+  ],
+  "scope": "Original existing R06 contact-depth recipe and its explicit /home/wbc import dependencies. Original bytes preserved; this is a local source snapshot, not a claim that the later Full40 archive g1_tactile version has the same full source hash.",
+  "license": "Project MIT for first-party scripts; existing full40 THIRD_PARTY.md remains authoritative for independent assets/runtime dependencies.",
+  "derived_bindings": [
+    {
+      "path": "training_state_binding.json",
+      "bytes": 1570,
+      "sha256": "9959cc43c551d71d4aea8530f68db1540c444753c93baf1232d0abff36b7c991",
+      "kind": "new explicit metadata binding; original metadata sources remain unchanged"
+    }
+  ]
+}

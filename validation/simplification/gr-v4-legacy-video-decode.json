@@ -1,0 +1,143 @@
+{
+  "schema": "humanoiddojo-v4-legacy-vs-conda-video-decode-v1",
+  "status": "passed",
+  "scope": "Original Frames.image on four task-first frames, same original video and source; CUDA_VISIBLE_DEVICES empty; no ML model, training, renderer, policy or robot executed.",
+  "comparisons": [
+    {
+      "index": 0,
+      "episode": 0,
+      "frame": 0,
+      "video": "/gaozt-test1/guoerxin/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz/videos/chunk-000/observation.images.ego_view/episode_000000.mp4",
+      "video_sha256": "c3c40fd00953c93b975cd552fece848fe19a169c03740fabdf409aecababd391",
+      "legacy_sha256": "fd2f9a0660e406986951d2756c18a7286488b8b66604eb95a3d972982ca45c12",
+      "conda_sha256": "fd2f9a0660e406986951d2756c18a7286488b8b66604eb95a3d972982ca45c12",
+      "exact_equal": true,
+      "max_abs_difference": 0,
+      "mean_abs_difference": 0.0,
+      "different_channels": 0
+    },
+    {
+      "index": 37758,
+      "episode": 50,
+      "frame": 0,
+      "video": "/gaozt-test1/guoerxin/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz/videos/chunk-000/observation.images.ego_view/episode_000050.mp4",
+      "video_sha256": "e1c7c2c4a349dc8cd0658b3566a8581a2e85cab672b1139d74a7d77e78bd4eef",
+      "legacy_sha256": "6193697af55e5deae3417e965bf875e98ba58436a88ef312d719475f022af4dd",
+      "conda_sha256": "6193697af55e5deae3417e965bf875e98ba58436a88ef312d719475f022af4dd",
+      "exact_equal": true,
+      "max_abs_difference": 0,
+      "mean_abs_difference": 0.0,
+      "different_channels": 0
+    },
+    {
+      "index": 93595,
+      "episode": 100,
+      "frame": 0,
+      "video": "/gaozt-test1/guoerxin/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz/videos/chunk-000/observation.images.ego_view/episode_000100.mp4",
+      "video_sha256": "b96d9f30cf991545372c3ed77e0c71deef3371f964dd935452bbc8ff4f04700f",
+      "legacy_sha256": "76c9c0930187d4adc2a3fe2f598c43edb0706a70fdbfea0451ede074fbb46f16",
+      "conda_sha256": "76c9c0930187d4adc2a3fe2f598c43edb0706a70fdbfea0451ede074fbb46f16",
+      "exact_equal": true,
+      "max_abs_difference": 0,
+      "mean_abs_difference": 0.0,
+      "different_channels": 0
+    },
+    {
+      "index": 159636,
+      "episode": 150,
+      "frame": 0,
+      "video": "/gaozt-test1/guoerxin/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz/videos/chunk-000/observation.images.ego_view/episode_000150.mp4",
+      "video_sha256": "fd080057f32cfca70fcaa5e40e4c707869216678bd6ca3dd5455e6f15cdd3555",
+      "legacy_sha256": "ea1f539505e829da85ff942fe4e0284b7dbe623613ea0151d02c67ab387aba67",
+      "conda_sha256": "ea1f539505e829da85ff942fe4e0284b7dbe623613ea0151d02c67ab387aba67",
+      "exact_equal": true,
+      "max_abs_difference": 0,
+      "mean_abs_difference": 0.0,
+      "different_channels": 0
+    }
+  ],
+  "environment_source_sha256": "e78f5d4d0ab30cfd8b5a31da26bd5f69a0b636bfa8eefcfff1df8c4bbb390448",
+  "groot_python_override_historical_value_proven": false,
+  "note": "Legacy source default interpreter + original foreign site-packages/FFmpeg paths remain available and were used; historical parent-shell GROOT_PYTHON override is not preserved by source. Current PyAV branch checked directly; not a full video corpus comparison.",
+  "legacy": {
+    "python": "3.12.1",
+    "executable": "/gaozt-test1/guoerxin/guobench/models/XR-1/.venv/bin/python",
+    "selected_backend": "torchcodec",
+    "versions": {
+      "av": {
+        "spec_origin": null,
+        "version": null
+      },
+      "torchcodec": {
+        "spec_origin": "/gaozt-test1/guoerxin/guobench/Isaac-GR00T/.venv_shared_backup/lib/python3.12/site-packages/torchcodec/__init__.py",
+        "version": "0.8.0"
+      },
+      "numpy": {
+        "spec_origin": "/gaozt-test1/guoerxin/guobench/Isaac-GR00T/.venv_shared_backup/lib/python3.12/site-packages/numpy/__init__.py",
+        "version": "1.26.4"
+      }
+    },
+    "inputs_source_sha256": "78bc691e339dee6c2776409780feadd1e52822b1c04f687b6b68d847f3f81f31",
+    "cuda_visible_devices": ""
+  },
+  "conda": {
+    "python": "3.12.16",
+    "executable": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/bin/python",
+    "selected_backend": "av",
+    "versions": {
+      "av": {
+        "spec_origin": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/lib/python3.12/site-packages/av/__init__.py",
+        "version": "17.0.0",
+        "library_versions": {
+          "libavutil": [
+            60,
+            8,
+            100
+          ],
+          "libavcodec": [
+            62,
+            11,
+            100
+          ],
+          "libavformat": [
+            62,
+            3,
+            100
+          ],
+          "libavdevice": [
+            62,
+            1,
+            100
+          ],
+          "libavfilter": [
+            11,
+            4,
+            100
+          ],
+          "libswscale": [
+            9,
+            1,
+            100
+          ],
+          "libswresample": [
+            6,
+            1,
+            100
+          ]
+        }
+      },
+      "torchcodec": {
+        "spec_origin": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/lib/python3.12/site-packages/torchcodec/__init__.py",
+        "version": "0.8.0"
+      },
+      "numpy": {
+        "spec_origin": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/lib/python3.12/site-packages/numpy/__init__.py",
+        "version": "1.26.4"
+      }
+    },
+    "inputs_source_sha256": "78bc691e339dee6c2776409780feadd1e52822b1c04f687b6b68d847f3f81f31",
+    "cuda_visible_devices": ""
+  },
+  "full_report": "reports/acceptance/legacy-gr-video-v1/verification.json",
+  "full_report_sha256": "dabd804328bedad1271894891d76a1a2c2478efafd2d0e73e67aab86a37a48a6"
+}

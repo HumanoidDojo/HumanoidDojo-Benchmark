@@ -1,0 +1,131 @@
+{
+  "passed": true,
+  "correction": "Original native-v4 BeijingXR1=Open-X-Humanoid XR1 Real46 has a complete existing40000 baseline. The added43dim recipe has no same-recipe baseline and remains an optional extension.",
+  "run": "/gaozt-test1/guoerxin/guobench/alt/XR-1/real_priority_machingV2_20261205/q-real-1d952ee7e0b6-r04",
+  "result": {
+    "passed": true,
+    "step": 40000,
+    "global_batch": 128,
+    "scope": "full_model",
+    "checkpoint_interval": 5000,
+    "model": "Beijing Open-X-Humanoid XR-1"
+  },
+  "input_contract": {
+    "batch": 128,
+    "micro": 16,
+    "accum": 1,
+    "horizon": 30,
+    "fps": 30,
+    "directory": "XR-1",
+    "category": "real",
+    "tactile": false,
+    "episodes": 200,
+    "state": 46,
+    "action": 78,
+    "shape": null,
+    "model": "BeijingXR1",
+    "group": "real_robot",
+    "steps": 40000,
+    "seed": 292285,
+    "checkpoint_interval": 5000,
+    "source_root": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/machingV2",
+    "architecture": "native_policy_without_tactile",
+    "view": "/gaozt-test1/guoerxin/guobench/jobs/real_priority_3models_20261205/data/real_30hz"
+  },
+  "files": {
+    "result.json": {
+      "path": "/gaozt-test1/guoerxin/guobench/alt/XR-1/real_priority_machingV2_20261205/q-real-1d952ee7e0b6-r04/result.json",
+      "bytes": 160,
+      "sha256": "ad9303684a609e97abb95910ba377320210d672b85a2ca6b2ad01ea1f86793ce"
+    },
+    "effective_config.json": {
+      "path": "/gaozt-test1/guoerxin/guobench/alt/XR-1/real_priority_machingV2_20261205/q-real-1d952ee7e0b6-r04/effective_config.json",
+      "bytes": 933,
+      "sha256": "33d98b5ce31043253eec2f4d1ad6bb68e32c9218b1e89949c645bcd74e09f297"
+    },
+    "final_model/input_contract.json": {
+      "path": "/gaozt-test1/guoerxin/guobench/alt/XR-1/real_priority_machingV2_20261205/q-real-1d952ee7e0b6-r04/final_model/input_contract.json",
+      "bytes": 551,
+      "sha256": "e9da88343e28637e4bd12ab6b15f702d14b88bda6ba693b2d2a9c233293d1668"
+    },
+    "final_model/config.json": {
+      "path": "/gaozt-test1/guoerxin/guobench/alt/XR-1/real_priority_machingV2_20261205/q-real-1d952ee7e0b6-r04/final_model/config.json",
+      "bytes": 2408,
+      "sha256": "af8216e7c31b3fe1e9c84e69e8441a6370be52ad51ba8f7521dd933ab14d20a8"
+    },
+    "final_model/normalization.json": {
+      "path": "/gaozt-test1/guoerxin/guobench/alt/XR-1/real_priority_machingV2_20261205/q-real-1d952ee7e0b6-r04/final_model/normalization.json",
+      "bytes": 16179,
+      "sha256": "a18cdd0af3f409a8923271ccc43ce3e21cc390f460743660c0b2fa23af181a0f"
+    }
+  },
+  "native_sources": [
+    {
+      "path": "/gaozt-test1/guoerxin/guobench/jobs/real_priority_3models_20261205/common.py",
+      "bytes": 1903,
+      "sha256": "bd25e9d91fe06a2498dce6cb716a31a494f1e36502a18149c72ac1cfdd608bd5",
+      "matches_restored_pin": true
+    },
+    {
+      "path": "/gaozt-test1/guoerxin/guobench/jobs/real_priority_3models_20261205/xr1/train.py",
+      "bytes": 6537,
+      "sha256": "6081a764f45a4f19b3d820c53439b0c8b176e36e99521d1405e9737c3be7bb7c",
+      "matches_restored_pin": true
+    },
+    {
+      "path": "/gaozt-test1/guoerxin/guobench/jobs/real_priority_3models_20261205/xr1/native/h01_training.py",
+      "bytes": 24580,
+      "sha256": "f94756134c5b4d0a158cb067e75ae4f7e9f7e640deceb6748b971f9e1000db3b",
+      "matches_restored_pin": true
+    },
+    {
+      "path": "/gaozt-test1/guoerxin/guobench/jobs/real_priority_3models_20261205/xr1/native/h01_data.py",
+      "bytes": 9166,
+      "sha256": "64d68a82903f6840a70d910a064119a5e751922b5c1f7db394e5a7a9bc64ff32",
+      "matches_restored_pin": true
+    }
+  ],
+  "shared_archived_source_count": 116,
+  "shared_archived_source_mismatches": [],
+  "checkpoint": {
+    "path": "/gaozt-test1/guoerxin/guobench/alt/XR-1/real_priority_machingV2_20261205/q-real-1d952ee7e0b6-r04/final_model/model.safetensors",
+    "bytes": 8283537508,
+    "tensor_count": 815,
+    "dtype_counts": {
+      "BF16": 815
+    },
+    "projection_shapes": {
+      "stage2_model.action_in_proj.weight": {
+        "shape": [
+          1024,
+          78
+        ],
+        "dtype": "BF16"
+      },
+      "stage2_model.action_out_proj.bias": {
+        "shape": [
+          78
+        ],
+        "dtype": "BF16"
+      },
+      "stage2_model.action_out_proj.weight": {
+        "shape": [
+          78,
+          1024
+        ],
+        "dtype": "BF16"
+      },
+      "stage2_model.state_proj.weight": {
+        "shape": [
+          1024,
+          46
+        ],
+        "dtype": "BF16"
+      }
+    }
+  },
+  "gpu_used": false,
+  "weights_payload_loaded": false,
+  "neural_forward": false,
+  "existing_checkpoint_not_fresh_training": true
+}

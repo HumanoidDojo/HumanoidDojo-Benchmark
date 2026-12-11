@@ -1,0 +1,19 @@
+{
+  "schema": "humanoiddojo-original-psi-wuji-postdit-inference-extension-v1",
+  "files": [
+    {
+      "path": "psi0.py",
+      "bytes": 122480,
+      "sha256": "70eb19b38e3c530c81cbb8ac502a7f1de3ea9b4ac4bf13fd846c4b557473ff8a",
+      "original_training_manifest_key": "overlay/psi/code/psi/models/psi0.py"
+    },
+    {
+      "path": "bench2dex_fusion.py",
+      "bytes": 1982,
+      "sha256": "7ef7d5f1d489ae536fa1ba6817d94b587991c5781e0a52cfe72a839b0978558a",
+      "original_training_manifest_key": "bench2dex_fusion.py"
+    }
+  ],
+  "original_training_provenance_sha256": "597dc7cd7f31a9fe54ee11eb170d722f0ee104507214ed4112d739524f87af6e",
+  "algorithm_changes": false
+}

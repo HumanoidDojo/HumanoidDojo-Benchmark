@@ -1,0 +1,38 @@
+{
+  "schema": "manual-native-fastwam-original-contract-resources-v1",
+  "timebase": {
+    "fps": 50,
+    "native_horizon": 32,
+    "global_sample_stride": 5,
+    "physical_horizon": 160
+  },
+  "resources": [
+    {
+      "path": "/gaozt-test1/guoerxin/guobench/alt/FastWAM/apartment_v3_20261130/H01_H10/train40k_batch128_8gpu_q-2a1d4736326741d3-a1_di-20261106193805-4ntth/config.yaml",
+      "bytes": 5886,
+      "sha256": "84178883373de8bdae875a38acb0d8aa4a9790aff4e3d5741169f521d086a034"
+    },
+    {
+      "path": "/gaozt-test1/guoerxin/guobench/alt/FastWAM/apartment_v3_20261130/H01_H10/train40k_batch128_8gpu_q-2a1d4736326741d3-a1_di-20261106193805-4ntth/dataset_stats.json",
+      "bytes": 366439,
+      "sha256": "e8a5ebcfd404599330d83a2ac630225a301b01e1f5cb0f97a71ea498d87ca8cd"
+    },
+    {
+      "path": "/gaozt-test1/guoerxin/guobench/alt/FastWAM/apartment_v3_20261130/H01_H10/train40k_batch128_8gpu_q-2a1d4736326741d3-a1_di-20261106193805-4ntth/checkpoints/weights/step_040000.pt",
+      "bytes": 12042313209,
+      "sha256": "fa602c74603cd4ce4071f92516923f34e65708fea798b18b59d2374336774a47"
+    },
+    {
+      "path": "/gaozt-test1/wenff/robotics_finetune/models/fastwam/Wan-AI/Wan2.2-TI2V-5B/Wan2.2_VAE.pth",
+      "bytes": 2818839170,
+      "sha256": "20eb789667fa5e60e7516bf509512f6cb61f01b0aa0695eadaea930c13892b36"
+    },
+    {
+      "path": "/gaozt-test1/guoerxin/guobench/jobs/apartment_v3_7models_20261130/assets/fastwam/cache_t5/3f38ce3e2a963567620d5a1e8eb886784c1e04a579f4d3869ea9db3a3a279f36.t5_len128.wan22ti2v5b.pt",
+      "bytes": 1051869,
+      "sha256": "f78bd7d7ba2ef5b261b4a1fb65c8df5d2952a6825c914a4e6abf060d7cf640fb"
+    }
+  ],
+  "original_training_run": "/gaozt-test1/guoerxin/guobench/alt/FastWAM/apartment_v3_20261130/H01_H10/train40k_batch128_8gpu_q-2a1d4736326741d3-a1_di-20261106193805-4ntth",
+  "scope": "Existing real 40000-step reference checkpoint; separate from current stride1 training"
+}

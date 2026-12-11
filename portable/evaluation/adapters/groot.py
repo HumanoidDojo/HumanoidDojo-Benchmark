@@ -3,6 +3,7 @@ from pathlib import Path
 import sys
 from unittest.mock import patch
 from common import EpisodePolicy, resource, seed_torch
+from paths import path
 
 # The serialized dataset order: arms precede index-first hands, then gravity.
 STATE_GROUPS = [('left_leg', 0, 6), ('right_leg', 6, 12), ('waist', 12, 15),
@@ -31,7 +32,7 @@ def create_policy(config):
 
 class GrootPolicy(EpisodePolicy):
     def __init__(self, config):
-        sys.path.insert(0, '/model-source')
+        sys.path.insert(0, str(path(config, 'source', '/model-source')))
         import torch
         from transformers import AutoConfig, AutoModel, AutoProcessor, Qwen3VLForConditionalGeneration
         from gr00t.policy.gr00t_policy import Gr00tPolicy

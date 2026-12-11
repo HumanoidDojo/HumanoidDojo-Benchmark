@@ -1,0 +1,195 @@
+{
+  "profile": "unitree_xr_d405_dex3_nominal_v1",
+  "source_commit": "7cd188c1657ad4df97cfcd44e9f35bac937f7f2b",
+  "documentation_url": "https://github.com/unitreerobotics/xr_teleoperate/blob/main/Device_zh-CN.md",
+  "camera_spec_url": "https://www.realsenseai.com/products/stereo-depth-camera-d405/",
+  "camera_drawing_url": "https://www.realsenseai.com/wp-content/uploads/2023/03/Intel-RealSense-D400-Series-Datasheet-March-2023.pdf",
+  "camera_drawing_references": "Figure 10-11 p145 dimensions; Table 4-16 p90 glass-to-depth origin; Table 4-20 p93 left-imager offset",
+  "device": "RealSense D405",
+  "housing_size_m": [
+    0.042,
+    0.042,
+    0.023
+  ],
+  "stereo_baseline_m": 0.018,
+  "optical_model": "Nominal left imager (D405 RGB ISP); 9 mm from center, 3.7 mm behind front glass",
+  "intrinsic_model": "Uncalibrated pinhole: vertical FOV 58 deg, current 640x480 rendering. Horizontal FOV follows aspect ratio, not the advertised HD field.",
+  "alignment_method": "CAD support plane and wrist collar bore; collar distal edge at the wrist/palm seam x=41.5 mm. CAD +Y maps to wrist +Z (index side), matching installation photos.",
+  "limitations": [
+    "Wrist-to-CAD transform inferred from nominal model geometry and official photos, not measured hand-eye calibration.",
+    "Printed parts use official STEP geometry; D405 housing/lens graphics are a dimensional schematic.",
+    "Visual-only mounts: no collision, mass, or inertia is added; depth output is not enabled by this change."
+  ],
+  "parts": {
+    "left_d405_mount": {
+      "source_file": "right_wrist_D405_camera_mount.STEP",
+      "source_product": "腕部相机支架左",
+      "source_url": "https://github.com/unitreerobotics/xr_teleoperate/blob/7cd188c1657ad4df97cfcd44e9f35bac937f7f2b/hardware/right_wrist_D405_camera_mount.STEP",
+      "source_sha256": "a343aba0d9d20553a919277a018dddb1f81fe218789b7672bb044608097c355d",
+      "mesh_file": "left_d405_mount.obj",
+      "mesh_sha256": "a0fea20b832433c5cab12feed2045f849c72e82cd0c45daf75d37b1f100035ea",
+      "step_units": "mm",
+      "mesh_units": "m"
+    },
+    "right_d405_mount": {
+      "source_file": "wrist_ring_mount.STEP",
+      "source_product": "腕部相机支架右",
+      "source_url": "https://github.com/unitreerobotics/xr_teleoperate/blob/7cd188c1657ad4df97cfcd44e9f35bac937f7f2b/hardware/wrist_ring_mount.STEP",
+      "source_sha256": "2ee171989780b107624170d7e21e5497fb911f85f51f07a105643a40f2abf6b0",
+      "mesh_file": "right_d405_mount.obj",
+      "mesh_sha256": "2ec5e8c5b8afd829406888ee528a62b6312869cfffd57f04f4e9860462489b9e",
+      "step_units": "mm",
+      "mesh_units": "m"
+    },
+    "wrist_clamp": {
+      "source_file": "left_wrist_D405_camera_mount.STEP",
+      "source_product": "相机支架抱紧环",
+      "source_url": "https://github.com/unitreerobotics/xr_teleoperate/blob/7cd188c1657ad4df97cfcd44e9f35bac937f7f2b/hardware/left_wrist_D405_camera_mount.STEP",
+      "source_sha256": "5567fdb63c8069f06776f623ff1444e55734df2dae6dc9acec50e01cea59994b",
+      "mesh_file": "wrist_clamp.obj",
+      "mesh_sha256": "e81ae5b064b25046117ef2e3b115c799924d33bbd236727b6e087b487b9cdfa8",
+      "step_units": "mm",
+      "mesh_units": "m"
+    }
+  },
+  "sides": {
+    "left": {
+      "parent_body": "left_wrist_yaw_link",
+      "mount": {
+        "mesh": "left_d405_mount",
+        "pos": [
+          0.0165,
+          0.0,
+          0.0
+        ],
+        "quat": [
+          0.5,
+          0.5,
+          -0.5,
+          -0.5
+        ]
+      },
+      "clamp": {
+        "mesh": "wrist_clamp",
+        "pos": [
+          -0.08150023853648482,
+          0.0,
+          0.0
+        ],
+        "quat": [
+          -0.7071067811865475,
+          0.0,
+          0.0,
+          0.7071067811865475
+        ]
+      },
+      "housing": {
+        "glass_center_m": [
+          0.035028656230089716,
+          -0.0111115221598981,
+          0.09136608288091475
+        ],
+        "quat": [
+          -0.48374945993831137,
+          -0.308182394608384,
+          0.4401300725729753,
+          0.6908658269734739
+        ]
+      },
+      "camera": {
+        "name": "left_eye_in_hand",
+        "pos": [
+          0.03495572978335589,
+          -0.0015073791517129804,
+          0.09292977044935534
+        ],
+        "quat": [
+          -0.48374945993831137,
+          -0.308182394608384,
+          0.4401300725729753,
+          0.6908658269734739
+        ],
+        "fovy_deg": 58.0,
+        "forward_in_wrist": [
+          0.8516507396391465,
+          -0.30997551921944466,
+          -0.42261826174069944
+        ],
+        "up_in_wrist": [
+          0.39713126196710286,
+          -0.144543958452599,
+          0.9063077870366499
+        ]
+      }
+    },
+    "right": {
+      "parent_body": "right_wrist_yaw_link",
+      "mount": {
+        "mesh": "right_d405_mount",
+        "pos": [
+          0.0165,
+          0.0,
+          0.0
+        ],
+        "quat": [
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "clamp": {
+        "mesh": "wrist_clamp",
+        "pos": [
+          0.1545002385364848,
+          0.0,
+          0.0
+        ],
+        "quat": [
+          0.7071067811865475,
+          0.0,
+          0.0,
+          0.7071067811865475
+        ]
+      },
+      "housing": {
+        "glass_center_m": [
+          0.035028656230089716,
+          0.0111115221598981,
+          0.09136608288091475
+        ],
+        "quat": [
+          0.6908658269734738,
+          0.4401300725729753,
+          -0.308182394608384,
+          -0.48374945993831137
+        ]
+      },
+      "camera": {
+        "name": "eye_in_hand",
+        "pos": [
+          0.028799367203493857,
+          0.01842184632585933,
+          0.09292977044935534
+        ],
+        "quat": [
+          0.6908658269734738,
+          0.4401300725729753,
+          -0.308182394608384,
+          -0.48374945993831137
+        ],
+        "fovy_deg": 58.0,
+        "forward_in_wrist": [
+          0.8516507396391465,
+          0.30997551921944466,
+          -0.42261826174069944
+        ],
+        "up_in_wrist": [
+          0.39713126196710286,
+          0.144543958452599,
+          0.9063077870366499
+        ]
+      }
+    }
+  }
+}

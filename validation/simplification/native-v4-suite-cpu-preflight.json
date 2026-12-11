@@ -1,0 +1,2125 @@
+{
+  "schema": "humanoiddojo-native-v4-cpu-preflight-v1",
+  "passed": true,
+  "passed_cases": 16,
+  "total_cases": 16,
+  "source_root": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4",
+  "source_snapshots_sha256": {
+    "native_v4_cpu_latest": {
+      "run.py": "d2c732c7d1721f66a186f9db2e43733e1e9bf5ad6b64280b29f77563129dcee7",
+      "materialize.py": "c78385de5c0f9489502b80d4c0b288bea3aa69f528f45314bb6f6a7e0ec754f6",
+      "provenance.json": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b"
+    },
+    "native_v4_cpu_retry": {
+      "run.py": "90f8d68c810b0e90ec84f79bcc5544156e189dbd14d6826c8fb3cbabedcde7a9",
+      "materialize.py": "48e6041cd79354f4927fb0c12ec13f1e85269a92627cf232d860169529ca47ca",
+      "provenance.json": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b"
+    }
+  },
+  "cases": [
+    {
+      "model": "FastWAM",
+      "suite": "dex",
+      "requested_variant": "fivefinger",
+      "group": "fivefinger_no_tactile",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/FastWAM_dex_fivefinger_cpu_v1",
+      "returncode": 0,
+      "passed": true,
+      "python": "3.11.18 (main, Oct 26 2026, 18:19:35) [GCC 14.3.0]",
+      "conda_prefix": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-fastwam",
+      "episodes": 200,
+      "frames": 231618,
+      "fps": 50,
+      "state_dim": 72,
+      "action_dim": 104,
+      "horizon": 32,
+      "tactile": false,
+      "critical_imports": [
+        "torch",
+        "hydra",
+        "accelerate",
+        "fastwam.trainer",
+        "tactile_extension"
+      ],
+      "module_origins": {
+        "numpy": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-fastwam/lib/python3.11/site-packages/numpy/__init__.py",
+        "torch": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-fastwam/lib/python3.11/site-packages/torch/__init__.py",
+        "fastwam": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/FastWAM_dex_fivefinger_cpu_v1/source/project/models/FastWAM/src/fastwam/__init__.py",
+        "transformers": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-fastwam/lib/python3.11/site-packages/transformers/__init__.py"
+      },
+      "foreign_venv_modules": {},
+      "samples": [
+        {
+          "index": 0,
+          "state_shape": [
+            72
+          ],
+          "action_shape": [
+            32,
+            104
+          ],
+          "state_sha256": "16d769dd67d35c5a904b1b31c778e3c2c1a87325223675f947bcc47bd3d61a52",
+          "actions_sha256": "3453139c0882765e7b1a207e44c3e917f3a3e3fddd3f37dbd733ae7585f8f6ef",
+          "tactile_sha256": null,
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "fd2f9a0660e406986951d2756c18a7286488b8b66604eb95a3d972982ca45c12"
+        },
+        {
+          "index": 37758,
+          "state_shape": [
+            72
+          ],
+          "action_shape": [
+            32,
+            104
+          ],
+          "state_sha256": "2511bc9df40c203b1de4cfba7c00502a178c0e069d5b75bf5e175955a378115a",
+          "actions_sha256": "a6a139e360ae2c9c483d0588723d93636ddd45c40f56624a1cb963d59de241b7",
+          "tactile_sha256": null,
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "6193697af55e5deae3417e965bf875e98ba58436a88ef312d719475f022af4dd"
+        },
+        {
+          "index": 93595,
+          "state_shape": [
+            72
+          ],
+          "action_shape": [
+            32,
+            104
+          ],
+          "state_sha256": "d8c4893ce538fdb88c5f172f9c0721cbabd9a7074d3449ebb63457ce1037c5b8",
+          "actions_sha256": "dffb33e1e33e4dae15da31d7d903d19bd4de45ca1536f86dea8bc637bb24dafb",
+          "tactile_sha256": null,
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "76c9c0930187d4adc2a3fe2f598c43edb0706a70fdbfea0451ede074fbb46f16"
+        },
+        {
+          "index": 159636,
+          "state_shape": [
+            72
+          ],
+          "action_shape": [
+            32,
+            104
+          ],
+          "state_sha256": "70de9a77e8fd3af449768296c1a97c20ae8ffcc37a7e6b2cddfdd02f8ef4b46f",
+          "actions_sha256": "3885a04331694de9a2866687bba9370e9e4cc1d6b112c587cb5b216456ddff5c",
+          "tactile_sha256": null,
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "ea1f539505e829da85ff942fe4e0284b7dbe623613ea0151d02c67ab387aba67"
+        }
+      ],
+      "model_constructed": false,
+      "training_started": false,
+      "removed_foreign_environment_paths": [],
+      "explicit_recovered_python_dependencies": [],
+      "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+      "preflight_sha256": "6f5da0cc96597da13b9a5e594b38782394622cf236e8972931baef86e39d0916",
+      "launch_plan_sha256": "57259214262c484ce0d23835a4a4bdbd3d9be5262748f633414afa7c7c6f0e58"
+    },
+    {
+      "model": "FastWAM",
+      "suite": "real",
+      "requested_variant": "fivefinger",
+      "group": "real_robot",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/FastWAM_real_fivefinger_cpu_v1",
+      "returncode": 0,
+      "passed": true,
+      "python": "3.11.18 (main, Oct 26 2026, 18:19:35) [GCC 14.3.0]",
+      "conda_prefix": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-fastwam",
+      "episodes": 200,
+      "frames": 187929,
+      "fps": 30,
+      "state_dim": 46,
+      "action_dim": 78,
+      "horizon": 32,
+      "tactile": false,
+      "critical_imports": [
+        "torch",
+        "hydra",
+        "accelerate",
+        "fastwam.trainer",
+        "tactile_extension"
+      ],
+      "module_origins": {
+        "numpy": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-fastwam/lib/python3.11/site-packages/numpy/__init__.py",
+        "torch": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-fastwam/lib/python3.11/site-packages/torch/__init__.py",
+        "fastwam": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/FastWAM_real_fivefinger_cpu_v1/source/project/models/FastWAM/src/fastwam/__init__.py",
+        "transformers": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-fastwam/lib/python3.11/site-packages/transformers/__init__.py"
+      },
+      "foreign_venv_modules": {},
+      "samples": [
+        {
+          "index": 0,
+          "state_shape": [
+            46
+          ],
+          "action_shape": [
+            32,
+            78
+          ],
+          "state_sha256": "9c1a3ff5fba6b0e3ffd553ddb576957a29e63f58a273fbb661a055f12eb9e67f",
+          "actions_sha256": "78575f21bc9f15e02251b5b6af097d0041269124961e6652ece25f11e6b2dd94",
+          "tactile_sha256": null,
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "d410b2544889c377fa2caa772e2d9783f05612512901b47370c0e1e95c68b151"
+        },
+        {
+          "index": 30738,
+          "state_shape": [
+            46
+          ],
+          "action_shape": [
+            32,
+            78
+          ],
+          "state_sha256": "89aeecee770e238ebdae5e5e5ed4409e597a9aee9c86b4fd465c0f4168842bf4",
+          "actions_sha256": "4a9636aa744e4a91efa0891c8934d500e87e219f0758f6ce7b370c9dbefda41f",
+          "tactile_sha256": null,
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "223c12f475bcf478c3a90dd58974fc355b4ec3b23f432f0770ab252a9c2363be"
+        },
+        {
+          "index": 72613,
+          "state_shape": [
+            46
+          ],
+          "action_shape": [
+            32,
+            78
+          ],
+          "state_sha256": "fe7eecbc556d4dabcbb9820a656cc77d9816db22b9f5de0a5489585d4b207e68",
+          "actions_sha256": "a4c0c9cfcf3e56cbff6c65fcd5e621a0011ac56db8aaa5f707de902898788fd7",
+          "tactile_sha256": null,
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "f61bb1e61b2c3093d196449b3ab60f197c911321d1e3c54cdf6c88849cf28552"
+        },
+        {
+          "index": 127264,
+          "state_shape": [
+            46
+          ],
+          "action_shape": [
+            32,
+            78
+          ],
+          "state_sha256": "37fc09af18e627bab9ea56bcb3ed0365ed00830088f116ea4846c3bdda507699",
+          "actions_sha256": "71a3a4df14965d9c5abfdde1ae8e47f5a8eee429cfbab0f39bd51620e358e30b",
+          "tactile_sha256": null,
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "bfb88d37afe78736feaab45672b7eb75df2b9cadefd659652545b0eb2ec41570"
+        }
+      ],
+      "model_constructed": false,
+      "training_started": false,
+      "removed_foreign_environment_paths": [],
+      "explicit_recovered_python_dependencies": [],
+      "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+      "preflight_sha256": "9b842e9c219d931fdc08c1d7f22ab78f51e47cbe7dfcadaf49e344a16f30af11",
+      "launch_plan_sha256": "864feba040c0dfd2a8dbabe8d69422efb2a9a386bd7f1272264472f04b3d1d10"
+    },
+    {
+      "model": "FastWAM",
+      "suite": "tac",
+      "requested_variant": "fivefinger",
+      "group": "fivefinger_tactile",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/FastWAM_tac_fivefinger_cpu_v1",
+      "returncode": 0,
+      "passed": true,
+      "python": "3.11.18 (main, Oct 26 2026, 18:19:35) [GCC 14.3.0]",
+      "conda_prefix": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-fastwam",
+      "episodes": 200,
+      "frames": 231618,
+      "fps": 50,
+      "state_dim": 72,
+      "action_dim": 104,
+      "horizon": 32,
+      "tactile": true,
+      "critical_imports": [
+        "torch",
+        "hydra",
+        "accelerate",
+        "fastwam.trainer",
+        "tactile_extension"
+      ],
+      "module_origins": {
+        "numpy": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-fastwam/lib/python3.11/site-packages/numpy/__init__.py",
+        "torch": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-fastwam/lib/python3.11/site-packages/torch/__init__.py",
+        "fastwam": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/FastWAM_tac_fivefinger_cpu_v1/source/project/models/FastWAM/src/fastwam/__init__.py",
+        "transformers": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-fastwam/lib/python3.11/site-packages/transformers/__init__.py"
+      },
+      "foreign_venv_modules": {},
+      "samples": [
+        {
+          "index": 0,
+          "state_shape": [
+            72
+          ],
+          "action_shape": [
+            32,
+            104
+          ],
+          "state_sha256": "16d769dd67d35c5a904b1b31c778e3c2c1a87325223675f947bcc47bd3d61a52",
+          "actions_sha256": "3453139c0882765e7b1a207e44c3e917f3a3e3fddd3f37dbd733ae7585f8f6ef",
+          "tactile_sha256": "fd9243e1ba57263ed469c3bdbd7ade6ec5254e7ed924a9f5737fa44749933cc0",
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "fd2f9a0660e406986951d2756c18a7286488b8b66604eb95a3d972982ca45c12"
+        },
+        {
+          "index": 37758,
+          "state_shape": [
+            72
+          ],
+          "action_shape": [
+            32,
+            104
+          ],
+          "state_sha256": "2511bc9df40c203b1de4cfba7c00502a178c0e069d5b75bf5e175955a378115a",
+          "actions_sha256": "a6a139e360ae2c9c483d0588723d93636ddd45c40f56624a1cb963d59de241b7",
+          "tactile_sha256": "fd9243e1ba57263ed469c3bdbd7ade6ec5254e7ed924a9f5737fa44749933cc0",
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "6193697af55e5deae3417e965bf875e98ba58436a88ef312d719475f022af4dd"
+        },
+        {
+          "index": 93595,
+          "state_shape": [
+            72
+          ],
+          "action_shape": [
+            32,
+            104
+          ],
+          "state_sha256": "d8c4893ce538fdb88c5f172f9c0721cbabd9a7074d3449ebb63457ce1037c5b8",
+          "actions_sha256": "dffb33e1e33e4dae15da31d7d903d19bd4de45ca1536f86dea8bc637bb24dafb",
+          "tactile_sha256": "fd9243e1ba57263ed469c3bdbd7ade6ec5254e7ed924a9f5737fa44749933cc0",
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "76c9c0930187d4adc2a3fe2f598c43edb0706a70fdbfea0451ede074fbb46f16"
+        },
+        {
+          "index": 159636,
+          "state_shape": [
+            72
+          ],
+          "action_shape": [
+            32,
+            104
+          ],
+          "state_sha256": "70de9a77e8fd3af449768296c1a97c20ae8ffcc37a7e6b2cddfdd02f8ef4b46f",
+          "actions_sha256": "3885a04331694de9a2866687bba9370e9e4cc1d6b112c587cb5b216456ddff5c",
+          "tactile_sha256": "fd9243e1ba57263ed469c3bdbd7ade6ec5254e7ed924a9f5737fa44749933cc0",
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "ea1f539505e829da85ff942fe4e0284b7dbe623613ea0151d02c67ab387aba67"
+        }
+      ],
+      "model_constructed": false,
+      "training_started": false,
+      "removed_foreign_environment_paths": [],
+      "explicit_recovered_python_dependencies": [],
+      "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+      "preflight_sha256": "008a53399c64ab0ebf1b727362dfbaac259a6d61cadb5a36bfd5666140d8f3ee",
+      "launch_plan_sha256": "c7ccde6f6506ee9868ba61803d383fd19ea6fcdfd6717dbb1526224cd78b3ad0"
+    },
+    {
+      "model": "FastWAM",
+      "suite": "tac",
+      "requested_variant": "gripper",
+      "group": "gripper_tactile",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/FastWAM_tac_gripper_cpu_v1",
+      "returncode": 0,
+      "passed": true,
+      "python": "3.11.18 (main, Oct 26 2026, 18:19:35) [GCC 14.3.0]",
+      "conda_prefix": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-fastwam",
+      "episodes": 200,
+      "frames": 238746,
+      "fps": 50,
+      "state_dim": 46,
+      "action_dim": 78,
+      "horizon": 32,
+      "tactile": true,
+      "critical_imports": [
+        "torch",
+        "hydra",
+        "accelerate",
+        "fastwam.trainer",
+        "tactile_extension"
+      ],
+      "module_origins": {
+        "numpy": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-fastwam/lib/python3.11/site-packages/numpy/__init__.py",
+        "torch": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-fastwam/lib/python3.11/site-packages/torch/__init__.py",
+        "fastwam": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/FastWAM_tac_gripper_cpu_v1/source/project/models/FastWAM/src/fastwam/__init__.py",
+        "transformers": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-fastwam/lib/python3.11/site-packages/transformers/__init__.py"
+      },
+      "foreign_venv_modules": {},
+      "samples": [
+        {
+          "index": 0,
+          "state_shape": [
+            46
+          ],
+          "action_shape": [
+            32,
+            78
+          ],
+          "state_sha256": "a973b64d4b08a1ded2df170e98724b941ad3b7c5a3b950e7e2d08e7428dd4eea",
+          "actions_sha256": "933999f54767a00b73c451329914d324441593fb5a339aaf1dd4c1b8b571adb3",
+          "tactile_sha256": "44b8aa4d28701168922acf61435ea4bb442f97b0b14ad7a2510ed68874ee2a72",
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "bcf78d1e476f38ea3f66062e882330e908131340a9eedafccc0a72a5192ab7a1"
+        },
+        {
+          "index": 65423,
+          "state_shape": [
+            46
+          ],
+          "action_shape": [
+            32,
+            78
+          ],
+          "state_sha256": "be13e7a229d43d5212b4eed898d79d139f6db466d843141ab7e3da75e88f51e6",
+          "actions_sha256": "9e801d5f5a4a4e772dab0e2f7ad7f77165cf3286822403f11a46841547db61d9",
+          "tactile_sha256": "44b8aa4d28701168922acf61435ea4bb442f97b0b14ad7a2510ed68874ee2a72",
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "6cae6302a8e9bf8c9f7c02293fea0a8598e98efc85f0c1eac2e9b7f84ac2fb71"
+        },
+        {
+          "index": 134975,
+          "state_shape": [
+            46
+          ],
+          "action_shape": [
+            32,
+            78
+          ],
+          "state_sha256": "df4a4dbd53e8367d5b0681b881f6fcd7cd507e9b0af52ebb6cfb057b6353beac",
+          "actions_sha256": "4ddf89f0ce7ad1b520c2bdd8a1b623c5f1b17c60f7e7657263d56d40eda60f57",
+          "tactile_sha256": "44b8aa4d28701168922acf61435ea4bb442f97b0b14ad7a2510ed68874ee2a72",
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "6b95973033d77a5a7085f30b535d2cb957868d5f6ddd4d7dfa7a309455a5c049"
+        },
+        {
+          "index": 169518,
+          "state_shape": [
+            46
+          ],
+          "action_shape": [
+            32,
+            78
+          ],
+          "state_sha256": "80dbad1e28220bf8a387336c1a285c3e75673686590007629a9c002d4d0a1faa",
+          "actions_sha256": "fa225309a548a5bfd44d17e0638bdab1a58ae9d724231209222a14b1a9cb0a20",
+          "tactile_sha256": "44b8aa4d28701168922acf61435ea4bb442f97b0b14ad7a2510ed68874ee2a72",
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "ecfb7e3cde631780445a9a27164ec2259cde525f99040fb233871302f947dbd8"
+        }
+      ],
+      "model_constructed": false,
+      "training_started": false,
+      "removed_foreign_environment_paths": [],
+      "explicit_recovered_python_dependencies": [],
+      "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+      "preflight_sha256": "f6f3bb76f544e8995b3f0c8b5ff1cd25834bf52086d8808893d0cac73a366de8",
+      "launch_plan_sha256": "9cd16563fdfe421ebd812d73e6465b44394f6895a7ba80062832577343c73828"
+    },
+    {
+      "model": "GR00T",
+      "suite": "dex",
+      "requested_variant": "fivefinger",
+      "group": "fivefinger_no_tactile",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/GR00T_dex_fivefinger_cpu_v1",
+      "returncode": 0,
+      "passed": true,
+      "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:21:38) [GCC 14.3.0]",
+      "conda_prefix": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t",
+      "episodes": 200,
+      "frames": 231618,
+      "fps": 50,
+      "state_dim": 72,
+      "action_dim": 104,
+      "horizon": 64,
+      "tactile": false,
+      "critical_imports": [
+        "torch",
+        "transformers",
+        "gr00t.model",
+        "gr00t.experiment.trainer"
+      ],
+      "module_origins": {
+        "numpy": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/lib/python3.12/site-packages/numpy/__init__.py",
+        "torch": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/lib/python3.12/site-packages/torch/__init__.py",
+        "transformers": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/lib/python3.12/site-packages/transformers/__init__.py",
+        "gr00t": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/GR00T_dex_fivefinger_cpu_v1/source/project/jobs/oden_wuji104_newstore50_groot17_40k_20261129_8gpu/code/gr00t/__init__.py"
+      },
+      "foreign_venv_modules": {},
+      "samples": [
+        {
+          "index": 0,
+          "state_shape": [
+            72
+          ],
+          "action_shape": [
+            64,
+            104
+          ],
+          "state_sha256": "16d769dd67d35c5a904b1b31c778e3c2c1a87325223675f947bcc47bd3d61a52",
+          "actions_sha256": "204a50e8a4b42aa4ae563e6b34ba4d189a804fc9ec04e9961093f3a46e50dd4d",
+          "tactile_sha256": null,
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "fd2f9a0660e406986951d2756c18a7286488b8b66604eb95a3d972982ca45c12"
+        },
+        {
+          "index": 37758,
+          "state_shape": [
+            72
+          ],
+          "action_shape": [
+            64,
+            104
+          ],
+          "state_sha256": "2511bc9df40c203b1de4cfba7c00502a178c0e069d5b75bf5e175955a378115a",
+          "actions_sha256": "bd7459a1778f299fe4bbbd4c7b0c9049ddc6783dac65ea41b502c7b5d63ba862",
+          "tactile_sha256": null,
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "6193697af55e5deae3417e965bf875e98ba58436a88ef312d719475f022af4dd"
+        },
+        {
+          "index": 93595,
+          "state_shape": [
+            72
+          ],
+          "action_shape": [
+            64,
+            104
+          ],
+          "state_sha256": "d8c4893ce538fdb88c5f172f9c0721cbabd9a7074d3449ebb63457ce1037c5b8",
+          "actions_sha256": "d9d6678895265b9386a2a30f5d45b423b52d7872148faa09f3fc8ff4a654530e",
+          "tactile_sha256": null,
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "76c9c0930187d4adc2a3fe2f598c43edb0706a70fdbfea0451ede074fbb46f16"
+        },
+        {
+          "index": 159636,
+          "state_shape": [
+            72
+          ],
+          "action_shape": [
+            64,
+            104
+          ],
+          "state_sha256": "70de9a77e8fd3af449768296c1a97c20ae8ffcc37a7e6b2cddfdd02f8ef4b46f",
+          "actions_sha256": "ffa8e7f57da1cb9f5f30152ab990edcb2a610a8a6b608130e74fd4d14ab182b6",
+          "tactile_sha256": null,
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "ea1f539505e829da85ff942fe4e0284b7dbe623613ea0151d02c67ab387aba67"
+        }
+      ],
+      "model_constructed": false,
+      "training_started": false,
+      "removed_foreign_environment_paths": [
+        "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/GR00T_dex_fivefinger_cpu_v1/source/project/Isaac-GR00T/.venv_shared_backup/lib/python3.12/site-packages"
+      ],
+      "explicit_recovered_python_dependencies": [],
+      "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+      "preflight_sha256": "581e8f14b943eb41d22b2361d94f16b41544d45698b2cc81da46aecc9784f7cc",
+      "launch_plan_sha256": "c01c8dca5db78c7af5be5319e64c4b20f29112ec30b09a006fd02ca5e95925be"
+    },
+    {
+      "model": "GR00T",
+      "suite": "real",
+      "requested_variant": "fivefinger",
+      "group": "real_robot",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/GR00T_real_fivefinger_cpu_v1",
+      "returncode": 0,
+      "passed": true,
+      "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:21:38) [GCC 14.3.0]",
+      "conda_prefix": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t",
+      "episodes": 160,
+      "frames": 158911,
+      "fps": 30,
+      "state_dim": 46,
+      "action_dim": 78,
+      "horizon": 40,
+      "tactile": false,
+      "critical_imports": [
+        "torch",
+        "transformers",
+        "gr00t.model",
+        "gr00t.experiment.trainer"
+      ],
+      "module_origins": {
+        "numpy": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/lib/python3.12/site-packages/numpy/__init__.py",
+        "torch": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/lib/python3.12/site-packages/torch/__init__.py",
+        "transformers": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/lib/python3.12/site-packages/transformers/__init__.py",
+        "gr00t": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/GR00T_real_fivefinger_cpu_v1/source/project/jobs/oden_wuji104_newstore50_groot17_40k_20261129_8gpu/code/gr00t/__init__.py"
+      },
+      "foreign_venv_modules": {},
+      "samples": [
+        {
+          "index": 0,
+          "state_shape": [
+            46
+          ],
+          "action_shape": [
+            40,
+            78
+          ],
+          "state_sha256": "9c1a3ff5fba6b0e3ffd553ddb576957a29e63f58a273fbb661a055f12eb9e67f",
+          "actions_sha256": "6556d132b2da55e990202e71852479db75d8194ea646d7e84c4468ed6a55d5c6",
+          "tactile_sha256": null,
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "d410b2544889c377fa2caa772e2d9783f05612512901b47370c0e1e95c68b151"
+        },
+        {
+          "index": 24695,
+          "state_shape": [
+            46
+          ],
+          "action_shape": [
+            40,
+            78
+          ],
+          "state_sha256": "89aeecee770e238ebdae5e5e5ed4409e597a9aee9c86b4fd465c0f4168842bf4",
+          "actions_sha256": "1694fb09c71b380da635e5fff1366fe94ea65cb3a26d12a995148bac014385a9",
+          "tactile_sha256": null,
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "223c12f475bcf478c3a90dd58974fc355b4ec3b23f432f0770ab252a9c2363be"
+        },
+        {
+          "index": 57854,
+          "state_shape": [
+            46
+          ],
+          "action_shape": [
+            40,
+            78
+          ],
+          "state_sha256": "fe7eecbc556d4dabcbb9820a656cc77d9816db22b9f5de0a5489585d4b207e68",
+          "actions_sha256": "10296edf4454f540a813b69b08eec57ef777371bcae565396f7c9143df3e0f9b",
+          "tactile_sha256": null,
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "f61bb1e61b2c3093d196449b3ab60f197c911321d1e3c54cdf6c88849cf28552"
+        },
+        {
+          "index": 106159,
+          "state_shape": [
+            46
+          ],
+          "action_shape": [
+            40,
+            78
+          ],
+          "state_sha256": "c5b2514a5e181612533fb9bd70cef33b28b126aea17ca5d061a4a65b7813ade9",
+          "actions_sha256": "49243d5a4dc95c902dd0ec9ac057faadd944e7c83449c35036e152f18431c6fe",
+          "tactile_sha256": null,
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "bfb88d37afe78736feaab45672b7eb75df2b9cadefd659652545b0eb2ec41570"
+        }
+      ],
+      "model_constructed": false,
+      "training_started": false,
+      "removed_foreign_environment_paths": [
+        "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/GR00T_real_fivefinger_cpu_v1/source/project/Isaac-GR00T/.venv_shared_backup/lib/python3.12/site-packages"
+      ],
+      "explicit_recovered_python_dependencies": [],
+      "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+      "preflight_sha256": "8f996d6aa04d4397cd752f26a416109d03369e7b882e7ba930856463038257b6",
+      "launch_plan_sha256": "09b6de182a87d7bb28ec38ae98f24a53fe071b8e793e196d8d9b8221c6339340"
+    },
+    {
+      "model": "GR00T",
+      "suite": "tac",
+      "requested_variant": "fivefinger",
+      "group": "fivefinger_tactile",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/GR00T_tac_fivefinger_cpu_v1",
+      "returncode": 0,
+      "passed": true,
+      "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:21:38) [GCC 14.3.0]",
+      "conda_prefix": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t",
+      "episodes": 200,
+      "frames": 231618,
+      "fps": 50,
+      "state_dim": 72,
+      "action_dim": 104,
+      "horizon": 64,
+      "tactile": true,
+      "critical_imports": [
+        "torch",
+        "transformers",
+        "gr00t.model",
+        "gr00t.experiment.trainer"
+      ],
+      "module_origins": {
+        "numpy": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/lib/python3.12/site-packages/numpy/__init__.py",
+        "torch": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/lib/python3.12/site-packages/torch/__init__.py",
+        "transformers": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/lib/python3.12/site-packages/transformers/__init__.py",
+        "gr00t": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/GR00T_tac_fivefinger_cpu_v1/source/project/jobs/oden_wuji104_newstore50_groot17_40k_20261129_8gpu/code/gr00t/__init__.py"
+      },
+      "foreign_venv_modules": {},
+      "samples": [
+        {
+          "index": 0,
+          "state_shape": [
+            72
+          ],
+          "action_shape": [
+            64,
+            104
+          ],
+          "state_sha256": "16d769dd67d35c5a904b1b31c778e3c2c1a87325223675f947bcc47bd3d61a52",
+          "actions_sha256": "204a50e8a4b42aa4ae563e6b34ba4d189a804fc9ec04e9961093f3a46e50dd4d",
+          "tactile_sha256": "fd9243e1ba57263ed469c3bdbd7ade6ec5254e7ed924a9f5737fa44749933cc0",
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "fd2f9a0660e406986951d2756c18a7286488b8b66604eb95a3d972982ca45c12"
+        },
+        {
+          "index": 37758,
+          "state_shape": [
+            72
+          ],
+          "action_shape": [
+            64,
+            104
+          ],
+          "state_sha256": "2511bc9df40c203b1de4cfba7c00502a178c0e069d5b75bf5e175955a378115a",
+          "actions_sha256": "bd7459a1778f299fe4bbbd4c7b0c9049ddc6783dac65ea41b502c7b5d63ba862",
+          "tactile_sha256": "fd9243e1ba57263ed469c3bdbd7ade6ec5254e7ed924a9f5737fa44749933cc0",
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "6193697af55e5deae3417e965bf875e98ba58436a88ef312d719475f022af4dd"
+        },
+        {
+          "index": 93595,
+          "state_shape": [
+            72
+          ],
+          "action_shape": [
+            64,
+            104
+          ],
+          "state_sha256": "d8c4893ce538fdb88c5f172f9c0721cbabd9a7074d3449ebb63457ce1037c5b8",
+          "actions_sha256": "d9d6678895265b9386a2a30f5d45b423b52d7872148faa09f3fc8ff4a654530e",
+          "tactile_sha256": "fd9243e1ba57263ed469c3bdbd7ade6ec5254e7ed924a9f5737fa44749933cc0",
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "76c9c0930187d4adc2a3fe2f598c43edb0706a70fdbfea0451ede074fbb46f16"
+        },
+        {
+          "index": 159636,
+          "state_shape": [
+            72
+          ],
+          "action_shape": [
+            64,
+            104
+          ],
+          "state_sha256": "70de9a77e8fd3af449768296c1a97c20ae8ffcc37a7e6b2cddfdd02f8ef4b46f",
+          "actions_sha256": "ffa8e7f57da1cb9f5f30152ab990edcb2a610a8a6b608130e74fd4d14ab182b6",
+          "tactile_sha256": "fd9243e1ba57263ed469c3bdbd7ade6ec5254e7ed924a9f5737fa44749933cc0",
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "ea1f539505e829da85ff942fe4e0284b7dbe623613ea0151d02c67ab387aba67"
+        }
+      ],
+      "model_constructed": false,
+      "training_started": false,
+      "removed_foreign_environment_paths": [
+        "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/GR00T_tac_fivefinger_cpu_v1/source/project/Isaac-GR00T/.venv_shared_backup/lib/python3.12/site-packages"
+      ],
+      "explicit_recovered_python_dependencies": [],
+      "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+      "preflight_sha256": "b2380922158c99a935dcfd8e49a2b8239460cad2a506fc5cc33519be0bb98f7d",
+      "launch_plan_sha256": "19f9992e95a0f36b59df3f68090f3a79c41420e4bfee7bfc6661fd740f43407f"
+    },
+    {
+      "model": "GR00T",
+      "suite": "tac",
+      "requested_variant": "gripper",
+      "group": "gripper_tactile",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/GR00T_tac_gripper_cpu_v1",
+      "returncode": 0,
+      "passed": true,
+      "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:21:38) [GCC 14.3.0]",
+      "conda_prefix": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t",
+      "episodes": 200,
+      "frames": 238746,
+      "fps": 50,
+      "state_dim": 46,
+      "action_dim": 78,
+      "horizon": 64,
+      "tactile": true,
+      "critical_imports": [
+        "torch",
+        "transformers",
+        "gr00t.model",
+        "gr00t.experiment.trainer"
+      ],
+      "module_origins": {
+        "numpy": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/lib/python3.12/site-packages/numpy/__init__.py",
+        "torch": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/lib/python3.12/site-packages/torch/__init__.py",
+        "transformers": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/lib/python3.12/site-packages/transformers/__init__.py",
+        "gr00t": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/GR00T_tac_gripper_cpu_v1/source/project/jobs/oden_wuji104_newstore50_groot17_40k_20261129_8gpu/code/gr00t/__init__.py"
+      },
+      "foreign_venv_modules": {},
+      "samples": [
+        {
+          "index": 0,
+          "state_shape": [
+            46
+          ],
+          "action_shape": [
+            64,
+            78
+          ],
+          "state_sha256": "a973b64d4b08a1ded2df170e98724b941ad3b7c5a3b950e7e2d08e7428dd4eea",
+          "actions_sha256": "12b2bf88d8a7f716cd270c005a1ae6db18f1e23eaebc9af83810e28061ba8902",
+          "tactile_sha256": "44b8aa4d28701168922acf61435ea4bb442f97b0b14ad7a2510ed68874ee2a72",
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "bcf78d1e476f38ea3f66062e882330e908131340a9eedafccc0a72a5192ab7a1"
+        },
+        {
+          "index": 65423,
+          "state_shape": [
+            46
+          ],
+          "action_shape": [
+            64,
+            78
+          ],
+          "state_sha256": "be13e7a229d43d5212b4eed898d79d139f6db466d843141ab7e3da75e88f51e6",
+          "actions_sha256": "6d6a55963c2c14e5d5fe8a316d35b85537555ca8c2054bce8c545993301359b3",
+          "tactile_sha256": "44b8aa4d28701168922acf61435ea4bb442f97b0b14ad7a2510ed68874ee2a72",
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "6cae6302a8e9bf8c9f7c02293fea0a8598e98efc85f0c1eac2e9b7f84ac2fb71"
+        },
+        {
+          "index": 134975,
+          "state_shape": [
+            46
+          ],
+          "action_shape": [
+            64,
+            78
+          ],
+          "state_sha256": "df4a4dbd53e8367d5b0681b881f6fcd7cd507e9b0af52ebb6cfb057b6353beac",
+          "actions_sha256": "6094703ce002ac1e48b0f44d4aa15d77452d30eecaf54557b8dbb13054012158",
+          "tactile_sha256": "44b8aa4d28701168922acf61435ea4bb442f97b0b14ad7a2510ed68874ee2a72",
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "6b95973033d77a5a7085f30b535d2cb957868d5f6ddd4d7dfa7a309455a5c049"
+        },
+        {
+          "index": 169518,
+          "state_shape": [
+            46
+          ],
+          "action_shape": [
+            64,
+            78
+          ],
+          "state_sha256": "80dbad1e28220bf8a387336c1a285c3e75673686590007629a9c002d4d0a1faa",
+          "actions_sha256": "8e6ac78545cd824703fe63b7c63cb49fb8ca30e1ff958e99487e4e279edc7e7d",
+          "tactile_sha256": "44b8aa4d28701168922acf61435ea4bb442f97b0b14ad7a2510ed68874ee2a72",
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "ecfb7e3cde631780445a9a27164ec2259cde525f99040fb233871302f947dbd8"
+        }
+      ],
+      "model_constructed": false,
+      "training_started": false,
+      "removed_foreign_environment_paths": [
+        "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/GR00T_tac_gripper_cpu_v1/source/project/Isaac-GR00T/.venv_shared_backup/lib/python3.12/site-packages"
+      ],
+      "explicit_recovered_python_dependencies": [],
+      "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+      "preflight_sha256": "18cb9e6584c2b26bae1c57e3f0ebc55d7ebe84f6b4eab917f13f3c9ee0e1b287",
+      "launch_plan_sha256": "23f796eb08d07796983ddc5b319bf9ffb3a4ef86d3f3053a5a161e503260025e"
+    },
+    {
+      "model": "XiaomiXR1",
+      "suite": "dex",
+      "requested_variant": "fivefinger",
+      "group": "fivefinger_no_tactile",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/XiaomiXR1_dex_fivefinger_cpu_v1",
+      "returncode": 0,
+      "passed": true,
+      "python": "3.11.18 (main, Oct 26 2026, 18:19:35) [GCC 14.3.0]",
+      "conda_prefix": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-xiaomixr1",
+      "episodes": 200,
+      "frames": 138986,
+      "fps": 30,
+      "state_dim": 72,
+      "action_dim": 104,
+      "horizon": 30,
+      "tactile": false,
+      "critical_imports": [
+        "torch",
+        "transformers",
+        "deepspeed",
+        "lightning",
+        "mibot.models"
+      ],
+      "module_origins": {
+        "numpy": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-xiaomixr1/lib/python3.11/site-packages/numpy/__init__.py",
+        "torch": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-xiaomixr1/lib/python3.11/site-packages/torch/__init__.py",
+        "transformers": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-xiaomixr1/lib/python3.11/site-packages/transformers/__init__.py",
+        "lightning": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-xiaomixr1/lib/python3.11/site-packages/lightning/__init__.py",
+        "mibot": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/XiaomiXR1_dex_fivefinger_cpu_v1/source/project/jobs/xiaomi_xr1_oden50_40k_20261130/code/xr1/mibot/__init__.py"
+      },
+      "foreign_venv_modules": {},
+      "samples": [
+        {
+          "index": 0,
+          "state_shape": [
+            72
+          ],
+          "action_shape": [
+            30,
+            104
+          ],
+          "state_sha256": "16d769dd67d35c5a904b1b31c778e3c2c1a87325223675f947bcc47bd3d61a52",
+          "actions_sha256": "588263b4800e8381d21e43007cb891c53d9a0d1cf1222955e29371d7438fbbee",
+          "tactile_sha256": null,
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "71ea9faf10df2088a8ec33c311e6989683a71b9942e0d02a9c7eda21ebac82a7"
+        },
+        {
+          "index": 22656,
+          "state_shape": [
+            72
+          ],
+          "action_shape": [
+            30,
+            104
+          ],
+          "state_sha256": "482aa0a2f28d7251c48f4722f6503902b53deb63443e9c81690326b177acb797",
+          "actions_sha256": "d81cdcd7b42847d0e8d542a4b0eb3fd1f39b4bc3fca8dc03d3814f7d1950d9df",
+          "tactile_sha256": null,
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "ca1f0d73d397814e595462e6d855408ef9de13bdb37550bccfd9f64f6e1e9949"
+        },
+        {
+          "index": 56170,
+          "state_shape": [
+            72
+          ],
+          "action_shape": [
+            30,
+            104
+          ],
+          "state_sha256": "d8c4893ce538fdb88c5f172f9c0721cbabd9a7074d3449ebb63457ce1037c5b8",
+          "actions_sha256": "7e7fd54dcd47aef7dd422f88ded99debbc53dcd3fde5eabb28c55bf1c05cb0da",
+          "tactile_sha256": null,
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "a70479029af20ea9b68e27e7014a0e88f74f81b439fb8075886f91ec4b3bd7c3"
+        },
+        {
+          "index": 95797,
+          "state_shape": [
+            72
+          ],
+          "action_shape": [
+            30,
+            104
+          ],
+          "state_sha256": "70de9a77e8fd3af449768296c1a97c20ae8ffcc37a7e6b2cddfdd02f8ef4b46f",
+          "actions_sha256": "40815e7d84c7432f682d9ed3b9a5b62350cd6e414bc20b656cef7290bca32902",
+          "tactile_sha256": null,
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "82b3817df8397fb3982351d59d6485efe8f8663443271e3e72629d1b65b83680"
+        }
+      ],
+      "model_constructed": false,
+      "training_started": false,
+      "removed_foreign_environment_paths": [],
+      "explicit_recovered_python_dependencies": [],
+      "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+      "preflight_sha256": "210298c6508a7ecf304949937a3ed4ec7ae4973f95c490c99361beda9480e2f5",
+      "launch_plan_sha256": "683ee56e314a0293e97a692606fb03cd62a273d3d8c69f22a3588ef22120203b"
+    },
+    {
+      "model": "XiaomiXR1",
+      "suite": "real",
+      "requested_variant": "fivefinger",
+      "group": "real_robot",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/XiaomiXR1_real_fivefinger_cpu_v2",
+      "returncode": 0,
+      "passed": true,
+      "python": "3.11.18 (main, Oct 26 2026, 18:19:35) [GCC 14.3.0]",
+      "conda_prefix": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-xiaomixr1",
+      "episodes": 200,
+      "frames": 187929,
+      "fps": 30,
+      "state_dim": 46,
+      "action_dim": 78,
+      "horizon": 30,
+      "tactile": false,
+      "critical_imports": [
+        "torch",
+        "transformers",
+        "deepspeed",
+        "lightning",
+        "mibot.models"
+      ],
+      "module_origins": {
+        "numpy": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-xiaomixr1/lib/python3.11/site-packages/numpy/__init__.py",
+        "torch": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-xiaomixr1/lib/python3.11/site-packages/torch/__init__.py",
+        "transformers": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-xiaomixr1/lib/python3.11/site-packages/transformers/__init__.py",
+        "lightning": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-xiaomixr1/lib/python3.11/site-packages/lightning/__init__.py",
+        "mibot": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/XiaomiXR1_real_fivefinger_cpu_v2/source/project/jobs/xiaomi_xr1_oden50_40k_20261130/code/xr1/mibot/__init__.py"
+      },
+      "foreign_venv_modules": {},
+      "samples": [
+        {
+          "index": 0,
+          "state_shape": [
+            46
+          ],
+          "action_shape": [
+            30,
+            78
+          ],
+          "state_sha256": "9c1a3ff5fba6b0e3ffd553ddb576957a29e63f58a273fbb661a055f12eb9e67f",
+          "actions_sha256": "7809e57c726b4e06f152d20c31dc81d07628921d38ab6d981e9bd96216eb95b2",
+          "tactile_sha256": null,
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "d410b2544889c377fa2caa772e2d9783f05612512901b47370c0e1e95c68b151"
+        },
+        {
+          "index": 30738,
+          "state_shape": [
+            46
+          ],
+          "action_shape": [
+            30,
+            78
+          ],
+          "state_sha256": "89aeecee770e238ebdae5e5e5ed4409e597a9aee9c86b4fd465c0f4168842bf4",
+          "actions_sha256": "ef3e29b37a79cddf2218a9c76c9c10594ec0e79f67653ae570432e3fe3b96aac",
+          "tactile_sha256": null,
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "223c12f475bcf478c3a90dd58974fc355b4ec3b23f432f0770ab252a9c2363be"
+        },
+        {
+          "index": 72613,
+          "state_shape": [
+            46
+          ],
+          "action_shape": [
+            30,
+            78
+          ],
+          "state_sha256": "fe7eecbc556d4dabcbb9820a656cc77d9816db22b9f5de0a5489585d4b207e68",
+          "actions_sha256": "6c0a4fed2152edc5795e02082bd1a3edd629924eb24f06ebc73390c8cfc238b0",
+          "tactile_sha256": null,
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "f61bb1e61b2c3093d196449b3ab60f197c911321d1e3c54cdf6c88849cf28552"
+        },
+        {
+          "index": 127264,
+          "state_shape": [
+            46
+          ],
+          "action_shape": [
+            30,
+            78
+          ],
+          "state_sha256": "37fc09af18e627bab9ea56bcb3ed0365ed00830088f116ea4846c3bdda507699",
+          "actions_sha256": "8e8288383b52b047e359dc36f47de70081ffad41ed5eb91cde69fc39df78976c",
+          "tactile_sha256": null,
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "bfb88d37afe78736feaab45672b7eb75df2b9cadefd659652545b0eb2ec41570"
+        }
+      ],
+      "model_constructed": false,
+      "training_started": false,
+      "removed_foreign_environment_paths": [],
+      "explicit_recovered_python_dependencies": [
+        "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/XiaomiXR1_real_fivefinger_cpu_v2/source/project/jobs/dex_bench2dex_v4_16runs_20261205/vendor"
+      ],
+      "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+      "preflight_sha256": "4237e553c6505b46b288b9e9de6d6f045edd7a0ab4e8959ff893ef125a92c4b6",
+      "launch_plan_sha256": "23518fc0e61403976b47ebe15a6db68b6c32a047ae4ad8a40e5cce394e815227"
+    },
+    {
+      "model": "XiaomiXR1",
+      "suite": "tac",
+      "requested_variant": "fivefinger",
+      "group": "fivefinger_tactile",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/XiaomiXR1_tac_fivefinger_cpu_v1",
+      "returncode": 0,
+      "passed": true,
+      "python": "3.11.18 (main, Oct 26 2026, 18:19:35) [GCC 14.3.0]",
+      "conda_prefix": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-xiaomixr1",
+      "episodes": 200,
+      "frames": 138986,
+      "fps": 30,
+      "state_dim": 72,
+      "action_dim": 104,
+      "horizon": 30,
+      "tactile": true,
+      "critical_imports": [
+        "torch",
+        "transformers",
+        "deepspeed",
+        "lightning",
+        "mibot.models"
+      ],
+      "module_origins": {
+        "numpy": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-xiaomixr1/lib/python3.11/site-packages/numpy/__init__.py",
+        "torch": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-xiaomixr1/lib/python3.11/site-packages/torch/__init__.py",
+        "transformers": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-xiaomixr1/lib/python3.11/site-packages/transformers/__init__.py",
+        "lightning": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-xiaomixr1/lib/python3.11/site-packages/lightning/__init__.py",
+        "mibot": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/XiaomiXR1_tac_fivefinger_cpu_v1/source/project/jobs/xiaomi_xr1_oden50_40k_20261130/code/xr1/mibot/__init__.py"
+      },
+      "foreign_venv_modules": {},
+      "samples": [
+        {
+          "index": 0,
+          "state_shape": [
+            72
+          ],
+          "action_shape": [
+            30,
+            104
+          ],
+          "state_sha256": "16d769dd67d35c5a904b1b31c778e3c2c1a87325223675f947bcc47bd3d61a52",
+          "actions_sha256": "588263b4800e8381d21e43007cb891c53d9a0d1cf1222955e29371d7438fbbee",
+          "tactile_sha256": "fd9243e1ba57263ed469c3bdbd7ade6ec5254e7ed924a9f5737fa44749933cc0",
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "71ea9faf10df2088a8ec33c311e6989683a71b9942e0d02a9c7eda21ebac82a7"
+        },
+        {
+          "index": 22656,
+          "state_shape": [
+            72
+          ],
+          "action_shape": [
+            30,
+            104
+          ],
+          "state_sha256": "482aa0a2f28d7251c48f4722f6503902b53deb63443e9c81690326b177acb797",
+          "actions_sha256": "d81cdcd7b42847d0e8d542a4b0eb3fd1f39b4bc3fca8dc03d3814f7d1950d9df",
+          "tactile_sha256": "fd9243e1ba57263ed469c3bdbd7ade6ec5254e7ed924a9f5737fa44749933cc0",
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "ca1f0d73d397814e595462e6d855408ef9de13bdb37550bccfd9f64f6e1e9949"
+        },
+        {
+          "index": 56170,
+          "state_shape": [
+            72
+          ],
+          "action_shape": [
+            30,
+            104
+          ],
+          "state_sha256": "d8c4893ce538fdb88c5f172f9c0721cbabd9a7074d3449ebb63457ce1037c5b8",
+          "actions_sha256": "7e7fd54dcd47aef7dd422f88ded99debbc53dcd3fde5eabb28c55bf1c05cb0da",
+          "tactile_sha256": "fd9243e1ba57263ed469c3bdbd7ade6ec5254e7ed924a9f5737fa44749933cc0",
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "a70479029af20ea9b68e27e7014a0e88f74f81b439fb8075886f91ec4b3bd7c3"
+        },
+        {
+          "index": 95797,
+          "state_shape": [
+            72
+          ],
+          "action_shape": [
+            30,
+            104
+          ],
+          "state_sha256": "70de9a77e8fd3af449768296c1a97c20ae8ffcc37a7e6b2cddfdd02f8ef4b46f",
+          "actions_sha256": "40815e7d84c7432f682d9ed3b9a5b62350cd6e414bc20b656cef7290bca32902",
+          "tactile_sha256": "fd9243e1ba57263ed469c3bdbd7ade6ec5254e7ed924a9f5737fa44749933cc0",
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "82b3817df8397fb3982351d59d6485efe8f8663443271e3e72629d1b65b83680"
+        }
+      ],
+      "model_constructed": false,
+      "training_started": false,
+      "removed_foreign_environment_paths": [],
+      "explicit_recovered_python_dependencies": [],
+      "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+      "preflight_sha256": "6a2b7258feffa3e660e32a5108faba35b51de8a2676b1d19a9aa74ecfb71eeb2",
+      "launch_plan_sha256": "a22fba89fe8a695a331f238c33fbac9e7ca9912d6e12e6d535d2d5f2bb1366ae"
+    },
+    {
+      "model": "XiaomiXR1",
+      "suite": "tac",
+      "requested_variant": "gripper",
+      "group": "gripper_tactile",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/XiaomiXR1_tac_gripper_cpu_v1",
+      "returncode": 0,
+      "passed": true,
+      "python": "3.11.18 (main, Oct 26 2026, 18:19:35) [GCC 14.3.0]",
+      "conda_prefix": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-xiaomixr1",
+      "episodes": 200,
+      "frames": 143324,
+      "fps": 30,
+      "state_dim": 46,
+      "action_dim": 78,
+      "horizon": 30,
+      "tactile": true,
+      "critical_imports": [
+        "torch",
+        "transformers",
+        "deepspeed",
+        "lightning",
+        "mibot.models"
+      ],
+      "module_origins": {
+        "numpy": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-xiaomixr1/lib/python3.11/site-packages/numpy/__init__.py",
+        "torch": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-xiaomixr1/lib/python3.11/site-packages/torch/__init__.py",
+        "transformers": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-xiaomixr1/lib/python3.11/site-packages/transformers/__init__.py",
+        "lightning": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-xiaomixr1/lib/python3.11/site-packages/lightning/__init__.py",
+        "mibot": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/XiaomiXR1_tac_gripper_cpu_v1/source/project/jobs/xiaomi_xr1_oden50_40k_20261130/code/xr1/mibot/__init__.py"
+      },
+      "foreign_venv_modules": {},
+      "samples": [
+        {
+          "index": 0,
+          "state_shape": [
+            46
+          ],
+          "action_shape": [
+            30,
+            78
+          ],
+          "state_sha256": "a973b64d4b08a1ded2df170e98724b941ad3b7c5a3b950e7e2d08e7428dd4eea",
+          "actions_sha256": "421f3630e47e3cf689263f56bb9b1ba0eec293eda05627fa50c4faa155df45d6",
+          "tactile_sha256": "44b8aa4d28701168922acf61435ea4bb442f97b0b14ad7a2510ed68874ee2a72",
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "9a1e577fbc6d0bec695dce42e83d2b9cedd654e9f46cfe8f5c0090fbe00642a2"
+        },
+        {
+          "index": 39271,
+          "state_shape": [
+            46
+          ],
+          "action_shape": [
+            30,
+            78
+          ],
+          "state_sha256": "be13e7a229d43d5212b4eed898d79d139f6db466d843141ab7e3da75e88f51e6",
+          "actions_sha256": "8631647f0bf1bd06f9c774b5228d72fac623840d6d11c079ef7b509a1e14f78d",
+          "tactile_sha256": "44b8aa4d28701168922acf61435ea4bb442f97b0b14ad7a2510ed68874ee2a72",
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "775d6c89049cb109224f0aecf053f2fcff935ee363577f7c29dba05e3376a69f"
+        },
+        {
+          "index": 81020,
+          "state_shape": [
+            46
+          ],
+          "action_shape": [
+            30,
+            78
+          ],
+          "state_sha256": "df4a4dbd53e8367d5b0681b881f6fcd7cd507e9b0af52ebb6cfb057b6353beac",
+          "actions_sha256": "33bb87cab458324c351a8433ee240ce7cdeb5daf8e4b30736e1dd2b246998925",
+          "tactile_sha256": "44b8aa4d28701168922acf61435ea4bb442f97b0b14ad7a2510ed68874ee2a72",
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "63fc0fbdb91d7f1bf1ed924684e0b84fdb778f69db64644bb66a863b795b1933"
+        },
+        {
+          "index": 101765,
+          "state_shape": [
+            46
+          ],
+          "action_shape": [
+            30,
+            78
+          ],
+          "state_sha256": "80dbad1e28220bf8a387336c1a285c3e75673686590007629a9c002d4d0a1faa",
+          "actions_sha256": "f21e0468807389ca053f3ce74fc2f970757a66c3afe552d4a23bfeb960702aa0",
+          "tactile_sha256": "44b8aa4d28701168922acf61435ea4bb442f97b0b14ad7a2510ed68874ee2a72",
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "6958b519659ef172997252b5c8e06a939970c0e04f9ea42f0e235e140d86feb4"
+        }
+      ],
+      "model_constructed": false,
+      "training_started": false,
+      "removed_foreign_environment_paths": [],
+      "explicit_recovered_python_dependencies": [],
+      "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+      "preflight_sha256": "877244c056a062ba15ba2ca4e97a255c5dbbca87e6266ebc4cbad62847a92d30",
+      "launch_plan_sha256": "df03634453372c29f434e63990a30872ca9fe9d6a55df5eb7514ea4749555d8a"
+    },
+    {
+      "model": "pi05",
+      "suite": "dex",
+      "requested_variant": "fivefinger",
+      "group": "fivefinger_no_tactile",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/pi05_dex_fivefinger_cpu_v2",
+      "returncode": 0,
+      "passed": true,
+      "python": "3.11.18 (main, Oct 26 2026, 18:19:35) [GCC 14.3.0]",
+      "conda_prefix": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05",
+      "episodes": 200,
+      "frames": 231618,
+      "fps": 50,
+      "state_dim": 72,
+      "action_dim": 104,
+      "horizon": 16,
+      "tactile": false,
+      "critical_imports": [
+        "jax",
+        "flax",
+        "orbax.checkpoint",
+        "openpi.training.config",
+        "openpi.models.pi0_config"
+      ],
+      "module_origins": {
+        "numpy": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05/lib/python3.11/site-packages/numpy/__init__.py",
+        "torch": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05/lib/python3.11/site-packages/torch/__init__.py",
+        "jax": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05/lib/python3.11/site-packages/jax/__init__.py",
+        "flax": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05/lib/python3.11/site-packages/flax/__init__.py",
+        "transformers": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05/lib/python3.11/site-packages/transformers/__init__.py"
+      },
+      "foreign_venv_modules": {},
+      "samples": [
+        {
+          "index": 0,
+          "state_shape": [
+            72
+          ],
+          "action_shape": [
+            16,
+            104
+          ],
+          "state_sha256": "16d769dd67d35c5a904b1b31c778e3c2c1a87325223675f947bcc47bd3d61a52",
+          "actions_sha256": "a133d74711867116528e3d8343583e4460ee2a3d8bb0882f38d5954a4d405921",
+          "tactile_sha256": null,
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "fd2f9a0660e406986951d2756c18a7286488b8b66604eb95a3d972982ca45c12"
+        },
+        {
+          "index": 37758,
+          "state_shape": [
+            72
+          ],
+          "action_shape": [
+            16,
+            104
+          ],
+          "state_sha256": "2511bc9df40c203b1de4cfba7c00502a178c0e069d5b75bf5e175955a378115a",
+          "actions_sha256": "c0df00ab8e3c713274202dccd1c67f902b41a04cf581c6e9c1c3a027c18efdff",
+          "tactile_sha256": null,
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "6193697af55e5deae3417e965bf875e98ba58436a88ef312d719475f022af4dd"
+        },
+        {
+          "index": 93595,
+          "state_shape": [
+            72
+          ],
+          "action_shape": [
+            16,
+            104
+          ],
+          "state_sha256": "d8c4893ce538fdb88c5f172f9c0721cbabd9a7074d3449ebb63457ce1037c5b8",
+          "actions_sha256": "157c8fa7301dd5e6017fb3f80f33430215345d66298c20db51ae3edad8011818",
+          "tactile_sha256": null,
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "76c9c0930187d4adc2a3fe2f598c43edb0706a70fdbfea0451ede074fbb46f16"
+        },
+        {
+          "index": 159636,
+          "state_shape": [
+            72
+          ],
+          "action_shape": [
+            16,
+            104
+          ],
+          "state_sha256": "70de9a77e8fd3af449768296c1a97c20ae8ffcc37a7e6b2cddfdd02f8ef4b46f",
+          "actions_sha256": "3f9e6052dfaf1eacd3cd22a3339d373705eeecca1044e07d73805e7d48bf5128",
+          "tactile_sha256": null,
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "ea1f539505e829da85ff942fe4e0284b7dbe623613ea0151d02c67ab387aba67"
+        }
+      ],
+      "model_constructed": false,
+      "training_started": false,
+      "removed_foreign_environment_paths": [],
+      "explicit_recovered_python_dependencies": [
+        "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/pi05_dex_fivefinger_cpu_v2/source/project/models/pi05/external/openpi/packages/openpi-client/src"
+      ],
+      "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+      "preflight_sha256": "f204d9ab14118c9f011b20a363937b9cb30c01d0b663bc0cdeb913c702d651c6",
+      "launch_plan_sha256": "ed42ba2d13fe4eb0697b32c3bcc18903ca16b89d92cb53c85ba2d062d8370d02"
+    },
+    {
+      "model": "pi05",
+      "suite": "real",
+      "requested_variant": "fivefinger",
+      "group": "real_robot",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/pi05_real_fivefinger_cpu_v2",
+      "returncode": 0,
+      "passed": true,
+      "python": "3.11.18 (main, Oct 26 2026, 18:19:35) [GCC 14.3.0]",
+      "conda_prefix": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05",
+      "episodes": 200,
+      "frames": 187929,
+      "fps": 30,
+      "state_dim": 46,
+      "action_dim": 78,
+      "horizon": 16,
+      "tactile": false,
+      "critical_imports": [
+        "jax",
+        "flax",
+        "orbax.checkpoint",
+        "openpi.training.config",
+        "openpi.models.pi0_config"
+      ],
+      "module_origins": {
+        "numpy": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05/lib/python3.11/site-packages/numpy/__init__.py",
+        "torch": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05/lib/python3.11/site-packages/torch/__init__.py",
+        "jax": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05/lib/python3.11/site-packages/jax/__init__.py",
+        "flax": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05/lib/python3.11/site-packages/flax/__init__.py",
+        "transformers": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05/lib/python3.11/site-packages/transformers/__init__.py"
+      },
+      "foreign_venv_modules": {},
+      "samples": [
+        {
+          "index": 0,
+          "state_shape": [
+            46
+          ],
+          "action_shape": [
+            16,
+            78
+          ],
+          "state_sha256": "9c1a3ff5fba6b0e3ffd553ddb576957a29e63f58a273fbb661a055f12eb9e67f",
+          "actions_sha256": "7b3aac6d4c768563f1c36ef3767ff3eeaa46f83ed247e493d504b0cb1baa0bfa",
+          "tactile_sha256": null,
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "d410b2544889c377fa2caa772e2d9783f05612512901b47370c0e1e95c68b151"
+        },
+        {
+          "index": 30738,
+          "state_shape": [
+            46
+          ],
+          "action_shape": [
+            16,
+            78
+          ],
+          "state_sha256": "89aeecee770e238ebdae5e5e5ed4409e597a9aee9c86b4fd465c0f4168842bf4",
+          "actions_sha256": "01fe68c15437105e224e7f131e68362d8ed20c00e0ec9fe01bfec04d4b4612db",
+          "tactile_sha256": null,
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "223c12f475bcf478c3a90dd58974fc355b4ec3b23f432f0770ab252a9c2363be"
+        },
+        {
+          "index": 72613,
+          "state_shape": [
+            46
+          ],
+          "action_shape": [
+            16,
+            78
+          ],
+          "state_sha256": "fe7eecbc556d4dabcbb9820a656cc77d9816db22b9f5de0a5489585d4b207e68",
+          "actions_sha256": "0cc0655da5ce0e2f7f98e25ef87920127e2ca689bd85b892610631cd6d39fa3c",
+          "tactile_sha256": null,
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "f61bb1e61b2c3093d196449b3ab60f197c911321d1e3c54cdf6c88849cf28552"
+        },
+        {
+          "index": 127264,
+          "state_shape": [
+            46
+          ],
+          "action_shape": [
+            16,
+            78
+          ],
+          "state_sha256": "37fc09af18e627bab9ea56bcb3ed0365ed00830088f116ea4846c3bdda507699",
+          "actions_sha256": "652b423220c7ce118c9c12ede19f74ce45d828b0a4567e5e0401f946ab2e2c8d",
+          "tactile_sha256": null,
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "bfb88d37afe78736feaab45672b7eb75df2b9cadefd659652545b0eb2ec41570"
+        }
+      ],
+      "model_constructed": false,
+      "training_started": false,
+      "removed_foreign_environment_paths": [],
+      "explicit_recovered_python_dependencies": [
+        "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/pi05_real_fivefinger_cpu_v2/source/project/models/pi05/external/openpi/packages/openpi-client/src"
+      ],
+      "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+      "preflight_sha256": "0589a4da7f316a1b4b16fd7c3776e1187a47314aed8f49dd7511902abea3e05c",
+      "launch_plan_sha256": "2775951c24b0a05932c242576a13096cb3edbe3cefdbf6022e6e9870634565f0"
+    },
+    {
+      "model": "pi05",
+      "suite": "tac",
+      "requested_variant": "fivefinger",
+      "group": "fivefinger_tactile",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/pi05_tac_fivefinger_cpu_v2",
+      "returncode": 0,
+      "passed": true,
+      "python": "3.11.18 (main, Oct 26 2026, 18:19:35) [GCC 14.3.0]",
+      "conda_prefix": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05",
+      "episodes": 200,
+      "frames": 231618,
+      "fps": 50,
+      "state_dim": 72,
+      "action_dim": 104,
+      "horizon": 16,
+      "tactile": true,
+      "critical_imports": [
+        "jax",
+        "flax",
+        "orbax.checkpoint",
+        "openpi.training.config",
+        "openpi.models.pi0_config"
+      ],
+      "module_origins": {
+        "numpy": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05/lib/python3.11/site-packages/numpy/__init__.py",
+        "torch": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05/lib/python3.11/site-packages/torch/__init__.py",
+        "jax": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05/lib/python3.11/site-packages/jax/__init__.py",
+        "flax": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05/lib/python3.11/site-packages/flax/__init__.py",
+        "transformers": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05/lib/python3.11/site-packages/transformers/__init__.py"
+      },
+      "foreign_venv_modules": {},
+      "samples": [
+        {
+          "index": 0,
+          "state_shape": [
+            72
+          ],
+          "action_shape": [
+            16,
+            104
+          ],
+          "state_sha256": "16d769dd67d35c5a904b1b31c778e3c2c1a87325223675f947bcc47bd3d61a52",
+          "actions_sha256": "a133d74711867116528e3d8343583e4460ee2a3d8bb0882f38d5954a4d405921",
+          "tactile_sha256": "fd9243e1ba57263ed469c3bdbd7ade6ec5254e7ed924a9f5737fa44749933cc0",
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "fd2f9a0660e406986951d2756c18a7286488b8b66604eb95a3d972982ca45c12"
+        },
+        {
+          "index": 37758,
+          "state_shape": [
+            72
+          ],
+          "action_shape": [
+            16,
+            104
+          ],
+          "state_sha256": "2511bc9df40c203b1de4cfba7c00502a178c0e069d5b75bf5e175955a378115a",
+          "actions_sha256": "c0df00ab8e3c713274202dccd1c67f902b41a04cf581c6e9c1c3a027c18efdff",
+          "tactile_sha256": "fd9243e1ba57263ed469c3bdbd7ade6ec5254e7ed924a9f5737fa44749933cc0",
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "6193697af55e5deae3417e965bf875e98ba58436a88ef312d719475f022af4dd"
+        },
+        {
+          "index": 93595,
+          "state_shape": [
+            72
+          ],
+          "action_shape": [
+            16,
+            104
+          ],
+          "state_sha256": "d8c4893ce538fdb88c5f172f9c0721cbabd9a7074d3449ebb63457ce1037c5b8",
+          "actions_sha256": "157c8fa7301dd5e6017fb3f80f33430215345d66298c20db51ae3edad8011818",
+          "tactile_sha256": "fd9243e1ba57263ed469c3bdbd7ade6ec5254e7ed924a9f5737fa44749933cc0",
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "76c9c0930187d4adc2a3fe2f598c43edb0706a70fdbfea0451ede074fbb46f16"
+        },
+        {
+          "index": 159636,
+          "state_shape": [
+            72
+          ],
+          "action_shape": [
+            16,
+            104
+          ],
+          "state_sha256": "70de9a77e8fd3af449768296c1a97c20ae8ffcc37a7e6b2cddfdd02f8ef4b46f",
+          "actions_sha256": "3f9e6052dfaf1eacd3cd22a3339d373705eeecca1044e07d73805e7d48bf5128",
+          "tactile_sha256": "fd9243e1ba57263ed469c3bdbd7ade6ec5254e7ed924a9f5737fa44749933cc0",
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "ea1f539505e829da85ff942fe4e0284b7dbe623613ea0151d02c67ab387aba67"
+        }
+      ],
+      "model_constructed": false,
+      "training_started": false,
+      "removed_foreign_environment_paths": [],
+      "explicit_recovered_python_dependencies": [
+        "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/pi05_tac_fivefinger_cpu_v2/source/project/models/pi05/external/openpi/packages/openpi-client/src"
+      ],
+      "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+      "preflight_sha256": "049b261c2dc9909cfef43143728e2357de433c6f33a2cbaad151966bd57dc8b5",
+      "launch_plan_sha256": "828a1b12df8a65fbcffd728f9d6e3fba4cb75a3e5ac64a908090dea9bbfade2c"
+    },
+    {
+      "model": "pi05",
+      "suite": "tac",
+      "requested_variant": "gripper",
+      "group": "gripper_tactile",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/pi05_tac_gripper_cpu_v2",
+      "returncode": 0,
+      "passed": true,
+      "python": "3.11.18 (main, Oct 26 2026, 18:19:35) [GCC 14.3.0]",
+      "conda_prefix": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05",
+      "episodes": 200,
+      "frames": 238746,
+      "fps": 50,
+      "state_dim": 46,
+      "action_dim": 78,
+      "horizon": 16,
+      "tactile": true,
+      "critical_imports": [
+        "jax",
+        "flax",
+        "orbax.checkpoint",
+        "openpi.training.config",
+        "openpi.models.pi0_config"
+      ],
+      "module_origins": {
+        "numpy": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05/lib/python3.11/site-packages/numpy/__init__.py",
+        "torch": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05/lib/python3.11/site-packages/torch/__init__.py",
+        "jax": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05/lib/python3.11/site-packages/jax/__init__.py",
+        "flax": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05/lib/python3.11/site-packages/flax/__init__.py",
+        "transformers": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05/lib/python3.11/site-packages/transformers/__init__.py"
+      },
+      "foreign_venv_modules": {},
+      "samples": [
+        {
+          "index": 0,
+          "state_shape": [
+            46
+          ],
+          "action_shape": [
+            16,
+            78
+          ],
+          "state_sha256": "a973b64d4b08a1ded2df170e98724b941ad3b7c5a3b950e7e2d08e7428dd4eea",
+          "actions_sha256": "2fef02b84f96aa2ca317d84eb3dbf24b7076618b6dd4b0b2cb8524e4793ba1d5",
+          "tactile_sha256": "44b8aa4d28701168922acf61435ea4bb442f97b0b14ad7a2510ed68874ee2a72",
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "bcf78d1e476f38ea3f66062e882330e908131340a9eedafccc0a72a5192ab7a1"
+        },
+        {
+          "index": 65423,
+          "state_shape": [
+            46
+          ],
+          "action_shape": [
+            16,
+            78
+          ],
+          "state_sha256": "be13e7a229d43d5212b4eed898d79d139f6db466d843141ab7e3da75e88f51e6",
+          "actions_sha256": "422d5166776603470a59f3e993daf682c370e208369c9df56b0a401f279a4298",
+          "tactile_sha256": "44b8aa4d28701168922acf61435ea4bb442f97b0b14ad7a2510ed68874ee2a72",
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "6cae6302a8e9bf8c9f7c02293fea0a8598e98efc85f0c1eac2e9b7f84ac2fb71"
+        },
+        {
+          "index": 134975,
+          "state_shape": [
+            46
+          ],
+          "action_shape": [
+            16,
+            78
+          ],
+          "state_sha256": "df4a4dbd53e8367d5b0681b881f6fcd7cd507e9b0af52ebb6cfb057b6353beac",
+          "actions_sha256": "09d2229372ea423f313207ebf570c923f7c74479a5be023825e1e7472feee838",
+          "tactile_sha256": "44b8aa4d28701168922acf61435ea4bb442f97b0b14ad7a2510ed68874ee2a72",
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "6b95973033d77a5a7085f30b535d2cb957868d5f6ddd4d7dfa7a309455a5c049"
+        },
+        {
+          "index": 169518,
+          "state_shape": [
+            46
+          ],
+          "action_shape": [
+            16,
+            78
+          ],
+          "state_sha256": "80dbad1e28220bf8a387336c1a285c3e75673686590007629a9c002d4d0a1faa",
+          "actions_sha256": "4bdcd78b3a133a5d4471d08e596cb50d4be8000544428c33a51b7a47c1de9a29",
+          "tactile_sha256": "44b8aa4d28701168922acf61435ea4bb442f97b0b14ad7a2510ed68874ee2a72",
+          "image_shape": [
+            480,
+            640,
+            3
+          ],
+          "image_sha256": "ecfb7e3cde631780445a9a27164ec2259cde525f99040fb233871302f947dbd8"
+        }
+      ],
+      "model_constructed": false,
+      "training_started": false,
+      "removed_foreign_environment_paths": [],
+      "explicit_recovered_python_dependencies": [
+        "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/pi05_tac_gripper_cpu_v2/source/project/models/pi05/external/openpi/packages/openpi-client/src"
+      ],
+      "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+      "preflight_sha256": "f30744c0acf8662c19dcecc26475cba02484d8ea0fd42d5118a73e9a024ff0c1",
+      "launch_plan_sha256": "4935095a5e0803ea1fec3dbc908e6df7970afb31b200fe74278b4ea255e9ed2a"
+    }
+  ],
+  "history": [
+    {
+      "model": "GR00T",
+      "suite": "dex",
+      "variant": "fivefinger",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/GR00T_dex_fivefinger_cpu_v1",
+      "returncode": 0,
+      "seconds": 40.70366810495034,
+      "batch_report_sha256": "eded4bc70fb1361d877892f1389ff9bd50731a7b57dfa559529db7b1db53e070"
+    },
+    {
+      "model": "GR00T",
+      "suite": "tac",
+      "variant": "fivefinger",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/GR00T_tac_fivefinger_cpu_v1",
+      "returncode": 0,
+      "seconds": 19.38149325782433,
+      "batch_report_sha256": "eded4bc70fb1361d877892f1389ff9bd50731a7b57dfa559529db7b1db53e070"
+    },
+    {
+      "model": "GR00T",
+      "suite": "tac",
+      "variant": "gripper",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/GR00T_tac_gripper_cpu_v1",
+      "returncode": 0,
+      "seconds": 19.2567994678393,
+      "batch_report_sha256": "eded4bc70fb1361d877892f1389ff9bd50731a7b57dfa559529db7b1db53e070"
+    },
+    {
+      "model": "GR00T",
+      "suite": "real",
+      "variant": "fivefinger",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/GR00T_real_fivefinger_cpu_v1",
+      "returncode": 0,
+      "seconds": 18.824445256963372,
+      "batch_report_sha256": "eded4bc70fb1361d877892f1389ff9bd50731a7b57dfa559529db7b1db53e070"
+    },
+    {
+      "model": "FastWAM",
+      "suite": "dex",
+      "variant": "fivefinger",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/FastWAM_dex_fivefinger_cpu_v1",
+      "returncode": 0,
+      "seconds": 31.42157535208389,
+      "batch_report_sha256": "eded4bc70fb1361d877892f1389ff9bd50731a7b57dfa559529db7b1db53e070"
+    },
+    {
+      "model": "FastWAM",
+      "suite": "tac",
+      "variant": "fivefinger",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/FastWAM_tac_fivefinger_cpu_v1",
+      "returncode": 0,
+      "seconds": 13.471768321935087,
+      "batch_report_sha256": "eded4bc70fb1361d877892f1389ff9bd50731a7b57dfa559529db7b1db53e070"
+    },
+    {
+      "model": "FastWAM",
+      "suite": "tac",
+      "variant": "gripper",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/FastWAM_tac_gripper_cpu_v1",
+      "returncode": 0,
+      "seconds": 13.73382548801601,
+      "batch_report_sha256": "eded4bc70fb1361d877892f1389ff9bd50731a7b57dfa559529db7b1db53e070"
+    },
+    {
+      "model": "FastWAM",
+      "suite": "real",
+      "variant": "fivefinger",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/FastWAM_real_fivefinger_cpu_v1",
+      "returncode": 0,
+      "seconds": 13.382373973727226,
+      "batch_report_sha256": "eded4bc70fb1361d877892f1389ff9bd50731a7b57dfa559529db7b1db53e070"
+    },
+    {
+      "model": "XiaomiXR1",
+      "suite": "dex",
+      "variant": "fivefinger",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/XiaomiXR1_dex_fivefinger_cpu_v1",
+      "returncode": 0,
+      "seconds": 45.3975912979804,
+      "batch_report_sha256": "eded4bc70fb1361d877892f1389ff9bd50731a7b57dfa559529db7b1db53e070"
+    },
+    {
+      "model": "XiaomiXR1",
+      "suite": "tac",
+      "variant": "fivefinger",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/XiaomiXR1_tac_fivefinger_cpu_v1",
+      "returncode": 0,
+      "seconds": 21.87422632612288,
+      "batch_report_sha256": "eded4bc70fb1361d877892f1389ff9bd50731a7b57dfa559529db7b1db53e070"
+    },
+    {
+      "model": "XiaomiXR1",
+      "suite": "tac",
+      "variant": "gripper",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/XiaomiXR1_tac_gripper_cpu_v1",
+      "returncode": 0,
+      "seconds": 21.41152363177389,
+      "batch_report_sha256": "eded4bc70fb1361d877892f1389ff9bd50731a7b57dfa559529db7b1db53e070"
+    },
+    {
+      "model": "XiaomiXR1",
+      "suite": "real",
+      "variant": "fivefinger",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/XiaomiXR1_real_fivefinger_cpu_v1",
+      "returncode": 2,
+      "seconds": 21.239839404821396,
+      "batch_report_sha256": "eded4bc70fb1361d877892f1389ff9bd50731a7b57dfa559529db7b1db53e070"
+    },
+    {
+      "model": "pi05",
+      "suite": "dex",
+      "variant": "fivefinger",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/pi05_dex_fivefinger_cpu_v1",
+      "returncode": 2,
+      "seconds": 37.530496574006975,
+      "batch_report_sha256": "eded4bc70fb1361d877892f1389ff9bd50731a7b57dfa559529db7b1db53e070"
+    },
+    {
+      "model": "pi05",
+      "suite": "tac",
+      "variant": "fivefinger",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/pi05_tac_fivefinger_cpu_v1",
+      "returncode": 2,
+      "seconds": 14.141233249101788,
+      "batch_report_sha256": "eded4bc70fb1361d877892f1389ff9bd50731a7b57dfa559529db7b1db53e070"
+    },
+    {
+      "model": "pi05",
+      "suite": "tac",
+      "variant": "gripper",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/pi05_tac_gripper_cpu_v1",
+      "returncode": 2,
+      "seconds": 14.348844604101032,
+      "batch_report_sha256": "eded4bc70fb1361d877892f1389ff9bd50731a7b57dfa559529db7b1db53e070"
+    },
+    {
+      "model": "pi05",
+      "suite": "real",
+      "variant": "fivefinger",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/pi05_real_fivefinger_cpu_v1",
+      "returncode": 2,
+      "seconds": 12.501653940882534,
+      "batch_report_sha256": "eded4bc70fb1361d877892f1389ff9bd50731a7b57dfa559529db7b1db53e070"
+    },
+    {
+      "model": "XiaomiXR1",
+      "suite": "real",
+      "variant": "fivefinger",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/XiaomiXR1_real_fivefinger_cpu_v2",
+      "returncode": 0,
+      "seconds": 40.84013594593853,
+      "batch_report_sha256": "7c4e8118c2c6ad0b422c7da0c39f9bc75818b3a44c89804555665ec849027bd8"
+    },
+    {
+      "model": "pi05",
+      "suite": "dex",
+      "variant": "fivefinger",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/pi05_dex_fivefinger_cpu_v2",
+      "returncode": 0,
+      "seconds": 32.597285301890224,
+      "batch_report_sha256": "7c4e8118c2c6ad0b422c7da0c39f9bc75818b3a44c89804555665ec849027bd8"
+    },
+    {
+      "model": "pi05",
+      "suite": "tac",
+      "variant": "fivefinger",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/pi05_tac_fivefinger_cpu_v2",
+      "returncode": 0,
+      "seconds": 14.943536922335625,
+      "batch_report_sha256": "7c4e8118c2c6ad0b422c7da0c39f9bc75818b3a44c89804555665ec849027bd8"
+    },
+    {
+      "model": "pi05",
+      "suite": "tac",
+      "variant": "gripper",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/pi05_tac_gripper_cpu_v2",
+      "returncode": 0,
+      "seconds": 14.758756783790886,
+      "batch_report_sha256": "7c4e8118c2c6ad0b422c7da0c39f9bc75818b3a44c89804555665ec849027bd8"
+    },
+    {
+      "model": "pi05",
+      "suite": "real",
+      "variant": "fivefinger",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/pi05_real_fivefinger_cpu_v2",
+      "returncode": 0,
+      "seconds": 12.988588359206915,
+      "batch_report_sha256": "7c4e8118c2c6ad0b422c7da0c39f9bc75818b3a44c89804555665ec849027bd8"
+    }
+  ],
+  "dependency_repairs": [
+    "pi05: explicitly add identical recovered openpi-client/src; old editable pointer is not a Conda dependency.",
+    "XiaomiXR1 Real: explicitly include original Dex vendored torchdata; original default wrapper currently cannot import it."
+  ],
+  "scope": {
+    "cpu_only": true,
+    "cuda_visible_devices": "",
+    "critical_imports": true,
+    "four_task_first_rgb_state_action_samples": true,
+    "tactile_read_for_tac": true,
+    "nonzero_contact_or_neural_use_proven": false,
+    "full_raw_dataset_checksums_verified": false,
+    "model_weights_loaded": false,
+    "neural_forward": false,
+    "training": false,
+    "closed_loop": false,
+    "real_hardware_connected": false,
+    "old_environment_equivalence": false
+  }
+}

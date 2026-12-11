@@ -1,0 +1,53 @@
+{
+  "schema": "humanoiddojo-native-xiaomi-tactile-source-registration-v1",
+  "checked_utc": "2026-12-10T23:21:16.475641+00:00",
+  "passed": true,
+  "scope": "Actual selected Xiaomi Conda imports of original Wuji and gripper extension classes, not a model-weight load or GPU prediction",
+  "helper": "portable/conda_training/specialized/native_v4/xiaomi_inference.py",
+  "helper_sha256": "f2267c0c625a21832e9b8c3dcfd0802afcf7a687323c83116a2bb909c3d6ae8f",
+  "cases": [
+    {
+      "passed": true,
+      "variant": "five-finger",
+      "original_source_hashes": {
+        "tactile_extension.py": "a330e6af478b019d9ac7a8ed3a0c9778dd4aaff3f61945f7776e22263a5e6b35",
+        "tactile_token_encoder.py": "e105d02b0364cbf74da7d8fa951667fe142f419e203b54410d213adb1104b189",
+        "bench2dex_fusion.py": "7ef7d5f1d489ae536fa1ba6817d94b587991c5781e0a52cfe72a839b0978558a"
+      },
+      "same_embodiment_repeat_registration": true,
+      "wrong_embodiment_rejected": true,
+      "gpu_context_created": false,
+      "model_constructed": false,
+      "weights_read": false
+    },
+    {
+      "passed": true,
+      "variant": "gripper",
+      "original_source_hashes": {
+        "tactile_extension.py": "21b20412e307a9f6cbf6633f8c392971e9ebc6ca591a67ffd04b233f1cb53539",
+        "tactile_token_encoder.py": "e105d02b0364cbf74da7d8fa951667fe142f419e203b54410d213adb1104b189",
+        "bench2dex_fusion.py": "7ef7d5f1d489ae536fa1ba6817d94b587991c5781e0a52cfe72a839b0978558a",
+        "gripper_layout.py": "911c58dc660115ae9b938a1791ad7a3023edb108445dc09fd90f6f189f320d21"
+      },
+      "same_embodiment_repeat_registration": true,
+      "wrong_embodiment_rejected": true,
+      "gpu_context_created": false,
+      "model_constructed": false,
+      "weights_read": false
+    }
+  ],
+  "cpu_contract_tests": {
+    "tests_run": 4,
+    "passed": true,
+    "skipped": 0,
+    "file": "tests/test_xiaomi_native_inference.py"
+  },
+  "raw_report_sha256": "ad500e0aa787fa3244916de6dcfdfc1d6cab371fc53d63481e146579465761e1",
+  "tactile_values_rescaled_or_images_fabricated": false,
+  "original_source_modified": false,
+  "gpu_context_created": false,
+  "model_constructed": false,
+  "weights_read": false,
+  "full_1153_tensor_reload_validated": false,
+  "next_required": "Actual newly trained Tac artifact full strict load, native get_action and runtime profile validation after the allocated eight-GPU training window"
+}

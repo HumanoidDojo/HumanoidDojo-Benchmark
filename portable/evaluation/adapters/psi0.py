@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 import sys
 from common import EpisodePolicy, resource, seed_torch
+from paths import path, scratch
 
 
 def create_policy(config):
@@ -11,7 +12,7 @@ def create_policy(config):
 
 class Psi0Policy(EpisodePolicy):
     def __init__(self, config):
-        sys.path.insert(0, '/model-source/src')
+        sys.path.insert(0, str(path(config, 'source', '/model-source')/'src'))
         import numpy as np
         import torch
         from psi.config.train.finetune_sonic_psi0_config import DynamicLaunchConfig
@@ -45,7 +46,7 @@ class Psi0Policy(EpisodePolicy):
                 raise ValueError('Invalid Psi0 checkpoint statistics: '+key)
         # Let the native loader find this explicitly selected checkpoint, even
         # when the supplied directory is an exported ckpt without its old parent.
-        run = Path('/tmp/psi0-loader'); (run/'checkpoints').mkdir(parents=True)
+        run = scratch(config, 'psi0-loader'); (run/'checkpoints').mkdir(parents=True)
         (run/'checkpoints/ckpt_0').symlink_to(checkpoint, target_is_directory=True)
         native.QWEN3VL_VARIANT = str(qwen)
         self.model = native.Psi0Model.from_pretrained(run, 0, cfg, device='cuda:0')

@@ -1,0 +1,669 @@
+{
+  "office": {
+    "O02": {
+      "source_sha256": "140d4482ac4326a3d8a08130653b9674a347b05ab37198efecf5dd48e57daeeb",
+      "description": "Increase O02 marker contact friction to reduce slipping during grasp and lift.",
+      "object_friction": {
+        "O11": [
+          4.0,
+          0.06,
+          0.008
+        ]
+      },
+      "reset": {},
+      "source_migration": {
+        "revision": "2026-11-21-task-expansion",
+        "previous_source_sha256": "944fff21d38bae6383769ba3d90442ecd8c4d7d21b7d9463935c6cc0eb55604e",
+        "reason": "新增资产未改变这些原任务目标的变换、关节、惯量和碰撞几何（生成序号除外）；保留此前适用的抓取、摩擦和位姿设置。",
+        "verified_unchanged_objects": {
+          "O11": {
+            "world_matrix": true,
+            "joints": true,
+            "inertial": true,
+            "collision_geometry_ignoring_generated_names": true
+          }
+        },
+        "final_source_sha256": "793a9318627d811410bc2db8051dfb2ac5f57c077b68a638a015b3ec9c442d66",
+        "preserved_o05_goal_spawn": true,
+        "wood_desk_correction_source_sha256": "0aad7fcbdc0dd7ae4b31b9b81aa89a8eeba490b0c3319ad1140ebe5cce6664a3",
+        "target_physics_unchanged_wood_desk_correction": true,
+        "drawer_gap_correction_source_sha256": "3432d5d6f0e2144ec34082ee3fd1645fdce32c5e07486dd130710bf181ce526d",
+        "target_physics_unchanged_drawer_gap_correction": true,
+        "large_handle_correction_source_sha256": "24aeee567c462f08af06f595e79c71285f0c1414b1172d61c3cc1b55c8a16d6a",
+        "target_physics_unchanged_large_handle_correction": true,
+        "compact_matching_handles_source_sha256": "140d4482ac4326a3d8a08130653b9674a347b05ab37198efecf5dd48e57daeeb",
+        "target_physics_unchanged_compact_handles": true
+      }
+    },
+    "O05": {
+      "source_sha256": "140d4482ac4326a3d8a08130653b9674a347b05ab37198efecf5dd48e57daeeb",
+      "description": "Double O05 storage-basket sliding, torsional and rolling contact friction to improve sustained bimanual grasp during carry. Align basket Y=2.41 m with Clear; freeze non-task O07 chair and all caster joints at the Clear background-repair baseline, retaining collision geometry.",
+      "object_friction": {
+        "O08": [
+          8.0,
+          0.12,
+          0.016
+        ]
+      },
+      "reset": {
+        "O08": {
+          "position": [
+            2.3199999,
+            2.41,
+            0.65999657
+          ],
+          "quaternion": [
+            1.0,
+            1.8989359e-17,
+            -1.0528798e-19,
+            -2.3251387e-33
+          ]
+        }
+      },
+      "source_migration": {
+        "revision": "2026-11-21-task-expansion",
+        "previous_source_sha256": "944fff21d38bae6383769ba3d90442ecd8c4d7d21b7d9463935c6cc0eb55604e",
+        "reason": "新增资产未改变这些原任务目标的变换、关节、惯量和碰撞几何（生成序号除外）；保留此前适用的抓取、摩擦和位姿设置。",
+        "verified_unchanged_objects": {
+          "O08": {
+            "world_matrix": true,
+            "joints": true,
+            "inertial": true,
+            "collision_geometry_ignoring_generated_names": true
+          }
+        },
+        "final_source_sha256": "793a9318627d811410bc2db8051dfb2ac5f57c077b68a638a015b3ec9c442d66",
+        "preserved_o05_goal_spawn": true,
+        "wood_desk_correction_source_sha256": "0aad7fcbdc0dd7ae4b31b9b81aa89a8eeba490b0c3319ad1140ebe5cce6664a3",
+        "target_physics_unchanged_wood_desk_correction": true,
+        "drawer_gap_correction_source_sha256": "3432d5d6f0e2144ec34082ee3fd1645fdce32c5e07486dd130710bf181ce526d",
+        "target_physics_unchanged_drawer_gap_correction": true,
+        "large_handle_correction_source_sha256": "24aeee567c462f08af06f595e79c71285f0c1414b1172d61c3cc1b55c8a16d6a",
+        "target_physics_unchanged_large_handle_correction": true,
+        "compact_matching_handles_source_sha256": "140d4482ac4326a3d8a08130653b9674a347b05ab37198efecf5dd48e57daeeb",
+        "target_physics_unchanged_compact_handles": true
+      },
+      "fixed_background_subtrees": {
+        "O07": {
+          "position": [
+            2.55,
+            1.6500069,
+            0.0079500005
+          ],
+          "quaternion": [
+            0.7071070211738409,
+            4.086872764581549e-06,
+            4.374102469120407e-06,
+            -0.7071065411738333
+          ]
+        }
+      }
+    },
+    "O06": {
+      "source_sha256": "140d4482ac4326a3d8a08130653b9674a347b05ab37198efecf5dd48e57daeeb",
+      "description": "Increase O06 S02 seat/back/arm surface friction for hand grip; retain fitted collision proxies, caster-floor friction and passive wheel resistance.",
+      "object_surface_friction": {
+        "S02": [
+          4.0,
+          0.06,
+          0.008
+        ]
+      },
+      "joint_dynamics": {
+        "S02_wheel_0_joint": {
+          "damping": 0.002,
+          "frictionloss": 0.01
+        },
+        "S02_wheel_1_joint": {
+          "damping": 0.002,
+          "frictionloss": 0.01
+        },
+        "S02_wheel_2_joint": {
+          "damping": 0.002,
+          "frictionloss": 0.01
+        },
+        "S02_wheel_3_joint": {
+          "damping": 0.002,
+          "frictionloss": 0.01
+        },
+        "S02_wheel_4_joint": {
+          "damping": 0.002,
+          "frictionloss": 0.01
+        }
+      },
+      "reset": {},
+      "collision_profile_file": "g1_o06_chair_collision_20261121_compact_handles.json",
+      "source_migration": {
+        "revision": "2026-11-21-task-expansion",
+        "previous_source_sha256": "944fff21d38bae6383769ba3d90442ecd8c4d7d21b7d9463935c6cc0eb55604e",
+        "reason": "新增资产未改变这些原任务目标的变换、关节、惯量和碰撞几何（生成序号除外）；保留此前适用的抓取、摩擦和位姿设置。",
+        "verified_unchanged_objects": {
+          "S02": {
+            "world_matrix": true,
+            "joints": true,
+            "inertial": true,
+            "collision_geometry_ignoring_generated_names": true
+          }
+        },
+        "final_source_sha256": "793a9318627d811410bc2db8051dfb2ac5f57c077b68a638a015b3ec9c442d66",
+        "preserved_o05_goal_spawn": true,
+        "wood_desk_correction_source_sha256": "0aad7fcbdc0dd7ae4b31b9b81aa89a8eeba490b0c3319ad1140ebe5cce6664a3",
+        "target_physics_unchanged_wood_desk_correction": true,
+        "drawer_gap_correction_source_sha256": "3432d5d6f0e2144ec34082ee3fd1645fdce32c5e07486dd130710bf181ce526d",
+        "target_physics_unchanged_drawer_gap_correction": true,
+        "large_handle_correction_source_sha256": "24aeee567c462f08af06f595e79c71285f0c1414b1172d61c3cc1b55c8a16d6a",
+        "target_physics_unchanged_large_handle_correction": true,
+        "compact_matching_handles_source_sha256": "140d4482ac4326a3d8a08130653b9674a347b05ab37198efecf5dd48e57daeeb",
+        "target_physics_unchanged_compact_handles": true
+      }
+    },
+    "O04": {
+      "source_sha256": "6f1ce629884fe08267d2ae456550a8fc6b7e971b429770bb68cd5e66bd25cf87",
+      "description": "Reduce the target shelf's file boxes from ten to five by removing the five farthest from O16; retain O16 and its four nearest support boxes, keeping the cabinet unchanged.",
+      "disabled_free_bodies": [
+        "O04_file_00",
+        "O04_file_01",
+        "O04_file_02",
+        "O04_file_03",
+        "O04_file_04"
+      ],
+      "reset": {}
+    },
+    "O09": {
+      "source_sha256": "140d4482ac4326a3d8a08130653b9674a347b05ab37198efecf5dd48e57daeeb",
+      "description": "Set O09 cushion O09 height to the vertical distance from the O06 seat surface to the visible chair-back top, plus 20 mm (about 408.27 mm). Preserve its 80 mm thickness, width, source XY/orientation and near-floor bottom; scale visual/collision geometry and constant-density inertia together.",
+      "reset": {
+        "O09": {
+          "position": [
+            4.0965729,
+            1.050028,
+            0.21508894576278775
+          ],
+          "quaternion": [
+            0.707081143443828,
+            0.7070805434438251,
+            -0.006008415529263897,
+            0.006104147129730157
+          ]
+        }
+      },
+      "object_scales": {
+        "O09": [
+          1.0,
+          1.0184503329918821,
+          0.7182623094313174
+        ]
+      },
+      "source_migration": {
+        "revision": "2026-11-21-task-expansion",
+        "previous_source_sha256": "944fff21d38bae6383769ba3d90442ecd8c4d7d21b7d9463935c6cc0eb55604e",
+        "reason": "新增资产未改变这些原任务目标的变换、关节、惯量和碰撞几何（生成序号除外）；保留此前适用的抓取、摩擦和位姿设置。",
+        "verified_unchanged_objects": {
+          "O09": {
+            "world_matrix": true,
+            "joints": true,
+            "inertial": true,
+            "collision_geometry_ignoring_generated_names": true
+          }
+        },
+        "final_source_sha256": "793a9318627d811410bc2db8051dfb2ac5f57c077b68a638a015b3ec9c442d66",
+        "preserved_o05_goal_spawn": true,
+        "wood_desk_correction_source_sha256": "0aad7fcbdc0dd7ae4b31b9b81aa89a8eeba490b0c3319ad1140ebe5cce6664a3",
+        "target_physics_unchanged_wood_desk_correction": true,
+        "drawer_gap_correction_source_sha256": "3432d5d6f0e2144ec34082ee3fd1645fdce32c5e07486dd130710bf181ce526d",
+        "target_physics_unchanged_drawer_gap_correction": true,
+        "large_handle_correction_source_sha256": "24aeee567c462f08af06f595e79c71285f0c1414b1172d61c3cc1b55c8a16d6a",
+        "target_physics_unchanged_large_handle_correction": true,
+        "compact_matching_handles_source_sha256": "140d4482ac4326a3d8a08130653b9674a347b05ab37198efecf5dd48e57daeeb",
+        "target_physics_unchanged_compact_handles": true
+      }
+    },
+    "O08": {
+      "source_sha256": "140d4482ac4326a3d8a08130653b9674a347b05ab37198efecf5dd48e57daeeb",
+      "description": "Move the O08 stapler initial pose 80 mm outward along the right drawer opening direction (world +X), including the additional 30 mm requested on 2026-11-22; preserve height and orientation.",
+      "reset": {
+        "O_stapler": {
+          "position": [
+            0.4299999940395355,
+            3.862499952316284,
+            0.5412999987602234
+          ],
+          "quaternion": [
+            0.7071067811865476,
+            0,
+            0,
+            0.7071067811865476
+          ]
+        }
+      }
+    },
+    "O10": {
+      "source_sha256": "140d4482ac4326a3d8a08130653b9674a347b05ab37198efecf5dd48e57daeeb",
+      "description": "Double sliding, torsional and rolling friction only on the O10 whiteboard eraser plastic shell (office_c197). Preserve the felt wiping pad (office_c198); match hand contact priority and give the shell zero solver mixing weight to retain the hand contact solver parameters.",
+      "reset": {},
+      "collision_geom_overrides": {
+        "office_c197": {
+          "friction": [
+            2.2,
+            0.03,
+            0.004
+          ],
+          "priority": 2,
+          "solmix": 0.0
+        }
+      }
+    }
+  },
+  "retail": {
+    "R09": {
+      "source_sha256": "b15f854072d14e8a48848240f660e64af5b9e95a034fa5fcc069d54d7453f7da",
+      "description": "Align the middle-shelf background cereal box R22 with adjacent stock by moving it inward from Y=7.1199999 m to Y=7.23 m. Preserve its height, orientation, collision geometry and dynamics; R09 accepts only the two center boxes between the cola groups on the lowest shelf (SHOP_STOCK_008, R11), using the same box through pickup, transport and deposit into basket R13.",
+      "reset": {
+        "R22": {
+          "position": [
+            2.6199999,
+            7.23,
+            0.74998832
+          ],
+          "quaternion": [
+            1.0,
+            5.2582312e-05,
+            5.6509588e-18,
+            3.9086334e-19
+          ]
+        }
+      },
+      "source_migration": {
+        "revision": "2026-11-21-task-expansion",
+        "previous_source_sha256": "77f7959c9794ee162eed4f0d86b59f14d273a384b71cd334ad40d80e686b7086",
+        "reason": "新增资产未改变这些原任务目标的变换、关节、惯量和碰撞几何（生成序号除外）；保留此前适用的抓取、摩擦和位姿设置。",
+        "verified_unchanged_objects": {
+          "R22": {
+            "world_matrix": true,
+            "joints": true,
+            "inertial": true,
+            "collision_geometry_ignoring_generated_names": true
+          }
+        }
+      }
+    },
+    "R08": {
+      "source_sha256": "b15f854072d14e8a48848240f660e64af5b9e95a034fa5fcc069d54d7453f7da",
+      "description": "R08 barcode scanning (formerly R11): checkout prop poses and carton size use the shared retail scene configuration. Show the physical optical-axis beam and first-hit spot; green indicates valid barcode alignment only. Functional completion is one valid optical barcode hit, with no acquisition, hand contact, external support or dwell gates. Accept any non-parallel front-facing hit at 4–45 cm with actual first-hit occlusion.",
+      "reset": {},
+      "goals": {
+        "barcode_scan": {
+          "scanner": "R_scanner",
+          "box": "R_barcode_box",
+          "optical_origin": [
+            0.115,
+            0,
+            0.195
+          ],
+          "optical_axis": [
+            1,
+            0,
+            0
+          ],
+          "barcode_center": [
+            0,
+            0,
+            0.1306
+          ],
+          "barcode_normal": [
+            0,
+            0,
+            1
+          ],
+          "barcode_u": [
+            1,
+            0,
+            0
+          ],
+          "barcode_v": [
+            0,
+            1,
+            0
+          ],
+          "barcode_size": [
+            0.2,
+            0.13
+          ],
+          "min_distance_m": 0.04,
+          "max_distance_m": 0.45,
+          "max_incidence_deg": 90.0,
+          "dwell_s": 0.0,
+          "barcode_value": "HB-R11-20261121",
+          "completion_policy": "optical_hit"
+        }
+      },
+      "scanner_ray_visual": {
+        "enabled": true,
+        "max_length_m": 2.0,
+        "beam_radius_m": 0.002,
+        "spot_radius_m": 0.008
+      }
+    }
+  },
+  "reference_apartment": {
+    "H05": {
+      "source_sha256": "9f1bbda6c1d44688afdcc95ba42f1e8110cb24b1bb94c9f184e1d791c0f945a2",
+      "description": "H05: match Clear collection baseline heading by rotating H_doll_bed -90 degrees about world Z; preserve authored position and per-episode spatial randomization. Move the three right-desk decorative books +1.24249894 m along world Y to match Clear.",
+      "reset": {
+        "H_doll_bed": {
+          "position": [
+            8.2111607,
+            8.9011974,
+            0.60958779
+          ],
+          "quaternion": [
+            0.7071067811865476,
+            0.0,
+            0.0,
+            -0.7071067811865476
+          ]
+        }
+      },
+      "visual_geom_translations": {
+        "reference_apartment_visual_175": {
+          "offset": [
+            1.2424989399999284,
+            4.2171813130891873e-07,
+            0.0
+          ],
+          "usd_path": "/World/Bodies/right_desk/detail_right_desk_book_0"
+        },
+        "reference_apartment_visual_176": {
+          "offset": [
+            1.2424989399999284,
+            4.2171813130891873e-07,
+            0.0
+          ],
+          "usd_path": "/World/Bodies/right_desk/detail_right_desk_book_1"
+        },
+        "reference_apartment_visual_177": {
+          "offset": [
+            1.2424989399999284,
+            4.2171813130891873e-07,
+            0.0
+          ],
+          "usd_path": "/World/Bodies/right_desk/detail_right_desk_book_2"
+        }
+      }
+    },
+    "H06": {
+      "source_sha256": "9f1bbda6c1d44688afdcc95ba42f1e8110cb24b1bb94c9f184e1d791c0f945a2",
+      "description": "H06: match Clear collection baseline heading by rotating H_cup -90 degrees about world Z; preserve authored position and per-episode spatial randomization. Books remain at the local source placement.",
+      "reset": {
+        "H_cup": {
+          "position": [
+            6.2399988,
+            3.6500001,
+            0.75999933
+          ],
+          "quaternion": [
+            0.7071067811697024,
+            4.880858226200761e-06,
+            4.880858226656362e-06,
+            -0.7071067811697024
+          ]
+        }
+      }
+    },
+    "H09": {
+      "source_sha256": "9f1bbda6c1d44688afdcc95ba42f1e8110cb24b1bb94c9f184e1d791c0f945a2",
+      "description": "Increase H09 hand, storage-box and teddy-bear sliding, torsional and rolling contact friction by 50%; preserve contact priorities and all other dynamics. Rotate the H09 teddy initial heading +90 degrees around world Z at its original position.",
+      "contact_friction": {
+        "hands": [
+          1.2,
+          0.0225,
+          0.003
+        ],
+        "objects": {
+          "H_toy_bin": [
+            1.65,
+            0.0225,
+            0.003
+          ],
+          "H_doll_small": [
+            1.65,
+            0.015,
+            0.0015
+          ]
+        }
+      },
+      "reset": {
+        "H_doll_small": {
+          "position": [
+            0.69999999,
+            7.6599998,
+            0.55892116
+          ],
+          "quaternion": [
+            0.7071067806656404,
+            -2.7134616477578666e-05,
+            -2.713460564379967e-05,
+            0.7071067806661875
+          ]
+        }
+      }
+    }
+  },
+  "factory": {
+    "I07": {
+      "source_sha256": "ef33fe4596360e53631a4c9cd533615c3c77d458dc8dfe6b4f800869fb21042f",
+      "description": "Raise the grounded S20 pallet deck from 0.284 m to 0.584 m and translate all eight cartons up by 0.30 m.",
+      "object_scales": {
+        "S20": [
+          1,
+          1,
+          2.056338028169014
+        ]
+      },
+      "layout_poses": {
+        "S20": {
+          "position": [
+            0.89999998,
+            5.4000001,
+            0.3290140845070423
+          ],
+          "quaternion": [
+            1,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "reset": {
+        "F08": {
+          "position": [
+            0.58700001,
+            5.1370001,
+            0.8439961
+          ],
+          "quaternion": [
+            1,
+            3.1541163e-06,
+            -6.6228074e-07,
+            3.6673724e-09
+          ]
+        },
+        "F11": {
+          "position": [
+            1.237,
+            5.1370001,
+            0.8439958
+          ],
+          "quaternion": [
+            1,
+            -1.5743908e-07,
+            1.7312817e-19,
+            1.2362633e-21
+          ]
+        },
+        "PALLET_bottom_F08": {
+          "position": [
+            0.57499999,
+            5.125,
+            0.58399611
+          ],
+          "quaternion": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "PALLET_bottom_F11": {
+          "position": [
+            1.225,
+            5.125,
+            0.58399581
+          ],
+          "quaternion": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "S21_0_6": {
+          "position": [
+            0.57499999,
+            5.6750002,
+            0.5839953
+          ],
+          "quaternion": [
+            1,
+            -4.0202617e-06,
+            -7.4124353e-20,
+            -1.5239389e-21
+          ]
+        },
+        "S21_1_15": {
+          "position": [
+            1.225,
+            5.6750002,
+            0.58399596
+          ],
+          "quaternion": [
+            1,
+            -8.6423524e-06,
+            4.5147752e-21,
+            -2.7054102e-22
+          ]
+        },
+        "PALLET_upper_S21_0_6": {
+          "position": [
+            0.58700001,
+            5.6869998,
+            0.84399532
+          ],
+          "quaternion": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "PALLET_upper_S21_1_15": {
+          "position": [
+            1.237,
+            5.6869998,
+            0.84399598
+          ],
+          "quaternion": [
+            1,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "source_migration": {
+        "previous_source_sha256": "4a4ef0eee23eb5ee2f3864b50dd2aa139bd090cb49332505fbea6a5c484f2fad",
+        "reason": "User requested preserving I04-I07 collection adjustments; original body transforms, physics and visual mesh paths verified identical, ignoring generated geom IDs."
+      }
+    },
+    "I05": {
+      "source_sha256": "ef33fe4596360e53631a4c9cd533615c3c77d458dc8dfe6b4f800869fb21042f",
+      "description": "Move the F10 pickup carton 0.20 m toward the nominal G1 spawn (world -Y) on the conveyor rollers. Shift the F04 shelf stock 0.05 m left when facing the rack (world +Y).",
+      "stock_offsets_world_m": {
+        "F04": [
+          0.0,
+          0.05,
+          0.0
+        ]
+      },
+      "reset": {
+        "F10": {
+          "position": [
+            6.5,
+            6.75,
+            0.749996162285165
+          ],
+          "quaternion": [
+            0.9999999999848705,
+            1.7756260439598248e-08,
+            5.5008134585675886e-06,
+            -3.947921358764455e-14
+          ]
+        }
+      },
+      "source_migration": {
+        "previous_source_sha256": "4a4ef0eee23eb5ee2f3864b50dd2aa139bd090cb49332505fbea6a5c484f2fad",
+        "reason": "User requested preserving I04-I07 collection adjustments; original body transforms, physics and visual mesh paths verified identical, ignoring generated geom IDs."
+      }
+    },
+    "I06": {
+      "source_sha256": "ef33fe4596360e53631a4c9cd533615c3c77d458dc8dfe6b4f800869fb21042f",
+      "description": "Raise the fixed horizontal lever center to 0.99968 m and add 20 kg uniformly to the F07 door leaf.",
+      "horizontal_door_handle": true,
+      "fixed_world_camera": {
+        "eye_m": [
+          11.043,
+          4.4,
+          1.8234
+        ],
+        "target_m": [
+          11.043,
+          5.5725,
+          0.99968
+        ]
+      },
+      "reset": {},
+      "source_migration": {
+        "previous_source_sha256": "4a4ef0eee23eb5ee2f3864b50dd2aa139bd090cb49332505fbea6a5c484f2fad",
+        "reason": "User requested preserving I04-I07 collection adjustments; original body transforms, physics and visual mesh paths verified identical, ignoring generated geom IDs."
+      }
+    },
+    "I04": {
+      "source_sha256": "ef33fe4596360e53631a4c9cd533615c3c77d458dc8dfe6b4f800869fb21042f",
+      "description": "Shift F09 and the G1 spawn 0.20 m left along the shelf (world -X) before spatial randomization.",
+      "robot_spawn_xy": [
+        1.85,
+        7.3
+      ],
+      "reset": {
+        "F09": {
+          "position": [
+            1.85,
+            7.9299998,
+            0.74999601
+          ],
+          "quaternion": [
+            1,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "source_migration": {
+        "previous_source_sha256": "4a4ef0eee23eb5ee2f3864b50dd2aa139bd090cb49332505fbea6a5c484f2fad",
+        "reason": "User requested preserving I04-I07 collection adjustments; original body transforms, physics and visual mesh paths verified identical, ignoring generated geom IDs."
+      }
+    }
+  }
+}

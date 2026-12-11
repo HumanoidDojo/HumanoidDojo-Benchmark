@@ -1,0 +1,242 @@
+{
+  "schema": "humanoiddojo-restored-specialized-source-v1",
+  "origin": "psi0_xr1_bench2dex_smoke_20261204",
+  "status": "hash_verified_original_source_not_new_gpu_acceptance",
+  "files": [
+    {
+      "path": "formal_entry.py",
+      "bytes": 2274,
+      "sha256": "7af1bbce82efa8db109f774fe3e84868c57e157911cf16a668757d366fc558bc",
+      "archived_path": "benchmark/sources/training/psi0_xr1_bench2dex_smoke_20261204/formal_entry.py",
+      "evidence": "release/OMITTED.json",
+      "original_disposition": "hold_third_party_source"
+    },
+    {
+      "path": "bench2dex_fusion.py",
+      "bytes": 1982,
+      "sha256": "7ef7d5f1d489ae536fa1ba6817d94b587991c5781e0a52cfe72a839b0978558a",
+      "archived_path": "benchmark/sources/training/psi0_xr1_bench2dex_smoke_20261204/bench2dex_fusion.py",
+      "evidence": "release/OMITTED.json",
+      "original_disposition": "hold_third_party_source"
+    },
+    {
+      "path": "overlay/precision_probe.py",
+      "bytes": 2854,
+      "sha256": "fa254d810ef42cd5fc00b5787f07c48188c2e61d1f5e194a31cd1fecf73066c9",
+      "archived_path": "benchmark/sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/precision_probe.py",
+      "evidence": "release/OMITTED.json",
+      "original_disposition": "hold_third_party_source"
+    },
+    {
+      "path": "overlay/psi/checkpoint_bundle.py",
+      "bytes": 1604,
+      "sha256": "2e1dc40ed07123ca97db597b9a9285b12d32d0bd59f71f719cffd46e8d1679f7",
+      "archived_path": "benchmark/sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/psi/checkpoint_bundle.py",
+      "evidence": "release/OMITTED.json",
+      "original_disposition": "hold_third_party_source"
+    },
+    {
+      "path": "overlay/psi/dex_entry.py",
+      "bytes": 8660,
+      "sha256": "855fe6a6d15a9ba0be874552f6fc1891c6f3d4c004d980cc5b5ce4aec99c3545",
+      "archived_path": "benchmark/sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/psi/dex_entry.py",
+      "evidence": "release/OMITTED.json",
+      "original_disposition": "hold_third_party_source"
+    },
+    {
+      "path": "overlay/psi/train_core.py",
+      "bytes": 19890,
+      "sha256": "68a9fd8a99ad947ed69e199f376df5097bed37ceba6832f82ce1ed11f4652670",
+      "archived_path": "benchmark/sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/psi/train_core.py",
+      "evidence": "release/OMITTED.json",
+      "original_disposition": "hold_third_party_source"
+    },
+    {
+      "path": "overlay/psi/train_wuji20.py",
+      "bytes": 4541,
+      "sha256": "8a123499f02203015ee5789d13c71cb83692e33f2462bfcaf822841ec0d929f8",
+      "archived_path": "benchmark/sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/psi/train_wuji20.py",
+      "evidence": "release/OMITTED.json",
+      "original_disposition": "hold_third_party_source"
+    },
+    {
+      "path": "overlay/psi/wuji20_runtime.py",
+      "bytes": 8328,
+      "sha256": "f551263b8fa988a3cdb246e2d207e17cd49c6652d61ddcd2b90b48c55a80405a",
+      "archived_path": "benchmark/sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/psi/wuji20_runtime.py",
+      "evidence": "release/OMITTED.json",
+      "original_disposition": "hold_third_party_source"
+    },
+    {
+      "path": "overlay/xr1/checkpoint_io.py",
+      "bytes": 716,
+      "sha256": "852746218a9ec9a84c386f01bdfd9960644aa6be2ed91635f6901982d7d4e29f",
+      "archived_path": "benchmark/sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/xr1/checkpoint_io.py",
+      "evidence": "release/OMITTED.json",
+      "original_disposition": "hold_third_party_source"
+    },
+    {
+      "path": "overlay/xr1/dex_entry.py",
+      "bytes": 13839,
+      "sha256": "3ded4ae8c78d4a0c7b8cab8a385316608c4be95a417bfd596d1f2cb39f626998",
+      "archived_path": "benchmark/sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/xr1/dex_entry.py",
+      "evidence": "release/OMITTED.json",
+      "original_disposition": "hold_third_party_source"
+    },
+    {
+      "path": "overlay/xr1/h01_data.py",
+      "bytes": 10704,
+      "sha256": "b03cabea686e02993c9fe58176ba49471228e50782a728f062468b1c74325472",
+      "archived_path": "benchmark/sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/xr1/h01_data.py",
+      "evidence": "release/OMITTED.json",
+      "original_disposition": "hold_third_party_source"
+    },
+    {
+      "path": "overlay/xr1/h01_training.py",
+      "bytes": 24580,
+      "sha256": "f94756134c5b4d0a158cb067e75ae4f7e9f7e640deceb6748b971f9e1000db3b",
+      "archived_path": "benchmark/sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/xr1/h01_training.py",
+      "evidence": "release/OMITTED.json",
+      "original_disposition": "hold_third_party_source"
+    },
+    {
+      "path": "overlay/xr1/tactile_token_encoder.py",
+      "bytes": 3091,
+      "sha256": "e105d02b0364cbf74da7d8fa951667fe142f419e203b54410d213adb1104b189",
+      "archived_path": "benchmark/sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/xr1/tactile_token_encoder.py",
+      "evidence": "release/OMITTED.json",
+      "original_disposition": "hold_third_party_source"
+    },
+    {
+      "path": "overlay/xr1/source/lerobot/common/policies/xr1/modeling_xr1_stage2.py",
+      "bytes": 61472,
+      "sha256": "46f6fc19bfc99991989564b0690662a532b2509bf6e4de028d11898eec674ba7",
+      "archived_path": "benchmark/sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/xr1/source/lerobot/common/policies/xr1/modeling_xr1_stage2.py",
+      "evidence": "release/OMITTED.json",
+      "original_disposition": "hold_third_party_source"
+    },
+    {
+      "path": "overlay/psi/code/psi/config/model_psi0.py",
+      "bytes": 7293,
+      "sha256": "f380ea3cc973c2b0a7a5f010ac103a602db6518a03e718c7526699cfd3f754b3",
+      "archived_path": "benchmark/sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/psi/code/psi/config/model_psi0.py",
+      "evidence": "release/OMITTED.json",
+      "original_disposition": "hold_third_party_source"
+    },
+    {
+      "path": "overlay/psi/code/psi/config/tactile.py",
+      "bytes": 2683,
+      "sha256": "8b542cb2e9fb2029a13f8723707ed9867c1dddbb246209bbc66ece4980524019",
+      "archived_path": "benchmark/sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/psi/code/psi/config/tactile.py",
+      "evidence": "release/OMITTED.json",
+      "original_disposition": "hold_third_party_source"
+    },
+    {
+      "path": "overlay/psi/code/psi/config/transform.py",
+      "bytes": 53219,
+      "sha256": "c172ceb66dc0a6419c92cd87a84202d4f7b23fd516c7421962a102f50ac46238",
+      "archived_path": "benchmark/sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/psi/code/psi/config/transform.py",
+      "evidence": "release/OMITTED.json",
+      "original_disposition": "hold_third_party_source"
+    },
+    {
+      "path": "overlay/psi/code/psi/config/wuji20.py",
+      "bytes": 1762,
+      "sha256": "70381be08e11ef2fd684938f5ec100eb69715632ae7a7b166e8192dba7724ce3",
+      "archived_path": "benchmark/sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/psi/code/psi/config/wuji20.py",
+      "evidence": "release/OMITTED.json",
+      "original_disposition": "hold_third_party_source"
+    },
+    {
+      "path": "overlay/psi/code/psi/models/psi0.py",
+      "bytes": 122480,
+      "sha256": "70eb19b38e3c530c81cbb8ac502a7f1de3ea9b4ac4bf13fd846c4b557473ff8a",
+      "archived_path": "benchmark/sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/psi/code/psi/models/psi0.py",
+      "evidence": "release/OMITTED.json",
+      "original_disposition": "hold_third_party_source"
+    },
+    {
+      "path": "overlay/psi/code/psi/models/tactile_token_encoder.py",
+      "bytes": 3091,
+      "sha256": "e105d02b0364cbf74da7d8fa951667fe142f419e203b54410d213adb1104b189",
+      "archived_path": "benchmark/sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/psi/code/psi/models/tactile_token_encoder.py",
+      "evidence": "release/OMITTED.json",
+      "original_disposition": "hold_third_party_source"
+    },
+    {
+      "path": "overlay/psi/code/psi/trainers/finetune.py",
+      "bytes": 50733,
+      "sha256": "2eb00e249506fe832c880ec76653b010320ed849ffebc656f56e185140a64a76",
+      "archived_path": "benchmark/sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/psi/code/psi/trainers/finetune.py",
+      "evidence": "release/OMITTED.json",
+      "original_disposition": "hold_third_party_source"
+    },
+    {
+      "path": "overlay/psi/code/psi/trainers/qwen3vl_mixin.py",
+      "bytes": 28782,
+      "sha256": "1a4eee59c700f0c8fbb2e49a4918dfa09bfbf646a32417c60dcae884312febb6",
+      "archived_path": "benchmark/sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/psi/code/psi/trainers/qwen3vl_mixin.py",
+      "evidence": "release/OMITTED.json",
+      "original_disposition": "hold_third_party_source"
+    },
+    {
+      "path": "overlay/psi/code/psi/config/train/finetune_wuji20_psi0_config.py",
+      "bytes": 2405,
+      "sha256": "d8e981722149efa651ae92cc30b96680935c990f9a06fe70c3753a3da318fdbe",
+      "archived_path": "benchmark/sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/psi/code/psi/config/train/finetune_wuji20_psi0_config.py",
+      "evidence": "release/OMITTED.json",
+      "original_disposition": "hold_third_party_source"
+    },
+    {
+      "path": "overlay/psi/code/psi/config/train/finetune_wuji20_tactile_psi0_config.py",
+      "bytes": 2549,
+      "sha256": "9f9ff26d0b946a4914f10706a474730c2c85fcafcc3289040e27062629ea83fd",
+      "archived_path": "benchmark/sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/psi/code/psi/config/train/finetune_wuji20_tactile_psi0_config.py",
+      "evidence": "release/OMITTED.json",
+      "original_disposition": "hold_third_party_source"
+    },
+    {
+      "path": "overlay/configs/psi0_no_tactile_30hz.json",
+      "bytes": 6302,
+      "sha256": "a1576f8b89d57c85c65139d344ff94be0850bf7b1a78b1536dc932d0c1aa8103",
+      "archived_path": "benchmark/sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/configs/psi0_no_tactile_30hz.json",
+      "evidence": "release/OMITTED.json",
+      "original_disposition": "hold_third_party_source"
+    },
+    {
+      "path": "overlay/configs/psi0_tactile_30hz.json",
+      "bytes": 6429,
+      "sha256": "fe578319df3416914e25d07c41c9fd5822560cf5131d53af3707d9dede77dcbb",
+      "archived_path": "benchmark/sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/configs/psi0_tactile_30hz.json",
+      "evidence": "release/OMITTED.json",
+      "original_disposition": "hold_third_party_source"
+    },
+    {
+      "path": "overlay/configs/xr1_no_tactile_50hz.json",
+      "bytes": 1341,
+      "sha256": "e6920d5b1bc96faa9fb0cbc057c758a9767d6d9afe1f5d47cecaf886c4221429",
+      "archived_path": "benchmark/sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/configs/xr1_no_tactile_50hz.json",
+      "evidence": "release/OMITTED.json",
+      "original_disposition": "hold_third_party_source"
+    },
+    {
+      "path": "overlay/configs/xr1_tactile_50hz.json",
+      "bytes": 1384,
+      "sha256": "1ce2429f7c806fdafe1ac36adba3e24230b2c8a228435ed6bb8dd2d35ecfd2cc",
+      "archived_path": "benchmark/sources/training/psi0_xr1_bench2dex_smoke_20261204/overlay/configs/xr1_tactile_50hz.json",
+      "evidence": "release/OMITTED.json",
+      "original_disposition": "hold_third_party_source"
+    },
+    {
+      "path": "overlay/data_audit.json",
+      "bytes": 62447,
+      "sha256": "558a5f34bef9f257e88c7bff4d76bbf3338fa5301cc6714943ca8d0211ead216",
+      "archived_path": "benchmark/sources/training/dex_fivefinger_newS01_20261203/data_audit.json",
+      "evidence": "release/OMITTED.json",
+      "original_disposition": "hold_third_party_source",
+      "source": "/gaozt-test1/guoerxin/guobench/jobs/dex_fivefinger_newS01_20261203/data_audit.json",
+      "role": "Original native diagnostic step-mode contact sample selection; restored without inventing sample positions"
+    }
+  ],
+  "recovery_scope": "Original adapter/model differences, native templates, and the independently pinned diagnostic data audit. Existing frozen model/worker files are unmodified."
+}

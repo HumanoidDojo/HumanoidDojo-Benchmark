@@ -1,0 +1,34 @@
+{
+  "schema": "humanoiddojo-evaluation-export-v1",
+  "model": "XR1",
+  "suite": "Main",
+  "training_manifest": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/xr1-two-update/checkpoint-manifest.json",
+  "training_manifest_sha256": "b4b6761c0e7e68df81118dc035947ba39b626268619103898d5fa04b9bde90c0",
+  "training_report_sha256": "c8300969d11268b0f956b5151f9afbf4fb4bfd46fae0671918aad5260cbd2c9d",
+  "completed_optimizer_steps": 2,
+  "checkpoint": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/xr1-export/checkpoint",
+  "model_config": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/xr1-export/model.json",
+  "files": [
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/xr1-two-update/run/checkpoint-2/pretrained_model/config.json",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/xr1-export/checkpoint/pretrained_model/config.json",
+      "sha256": "d4478300e7ccfbaa946aadf1407d98be86a52ffd16bc12ca3a487bee343f6278",
+      "bytes": 2527
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/xr1-two-update/run/checkpoint-2/pretrained_model/model.safetensors",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/xr1-export/checkpoint/pretrained_model/model.safetensors",
+      "sha256": "2a1305ba6a2df8c8ba1335b4bd95e7bdc578cfc54ece37007266bdd4c23d020b",
+      "bytes": 8283537508
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/xr1-two-update/run/data_features.json",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/xr1-export/checkpoint/data_features.json",
+      "sha256": "0fc7e1ab9a41fbdd0ac40224c06c1b9f91ee247980c7aa597aaccf6ebebe35bc",
+      "bytes": 9235
+    }
+  ],
+  "transformations": [],
+  "evaluation_reload_validated": false,
+  "statistics_recomputed": false
+}

@@ -1,0 +1,24 @@
+{
+  "comparisons": {
+    "original_repeat": {
+      "exact_equal": true,
+      "max_abs_delta": 0.0,
+      "rms_delta": 0.0,
+      "byte_equal": true
+    },
+    "new_shared_sampler": {
+      "exact_equal": true,
+      "max_abs_delta": 0.0,
+      "rms_delta": 0.0,
+      "byte_equal": true
+    }
+  },
+  "wrapper_file": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/current/portable/evaluation/adapters/pi05.py",
+  "wrapper_sha256": "38f3db818b577f138256c74e7275edd47a878a2e54e42bf97ac0dd8b9efe1d73",
+  "scope": "Python predict wrapper only; one shared native model, transforms and JIT sampler, reset original RNG; independent loading and JIT not validated",
+  "acceptance_classification": {
+    "shared_native_sampler_wrapper_bitwise_equivalence": "passed",
+    "independent_loader_bitwise_equivalence": "not_established",
+    "closed_loop_task_acceptance": "not_run"
+  }
+}

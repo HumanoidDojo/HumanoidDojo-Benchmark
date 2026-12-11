@@ -35,14 +35,14 @@ def main():
     actual = set()
     for target in root.rglob('*'):
         rel = target.relative_to(root)
-        if rel.parts[0] in {'.git', 'envs', 'data', 'models', 'runs', 'videos', 'downloads'}:
+        if rel.parts[0] in {'.git', 'envs', 'data', 'models', 'runs', 'videos', 'downloads', 'reports'} or '__pycache__' in rel.parts or target.suffix == '.pyc':
             continue
         if target.is_symlink():
             raise ValueError('Unexpected symlink: ' + str(rel))
         if target.is_file():
             actual.add(rel.as_posix())
     if actual != expected | {'release/FILES.json'}:
-        raise ValueError('File set differs from sealed candidate; keep generated files in the documented data/models/envs/runs/videos/downloads directories')
+        raise ValueError('File set differs from sealed candidate; keep generated files in the documented data/models/envs/runs/reports/videos/downloads directories')
     print(json.dumps({'status': 'passed', 'files': len(rows),
                       'bytes': sum(row['bytes'] for row in rows),
                       'manifest_sha256': digest(root / 'release/FILES.json'),

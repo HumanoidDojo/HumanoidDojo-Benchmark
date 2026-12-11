@@ -1,1 +1,1 @@
-观测与数据条目是人工合成的接口样例，不是机器人实测结果或训练数据。scene-request 解析真实冻结场景，但默认不展开大模型文件。
+The observations and data entries are synthetic interface examples, not robot measurements or training data. scene-request resolves actual frozen scenes but does not expand large model files by default.

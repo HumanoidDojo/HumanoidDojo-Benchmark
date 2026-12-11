@@ -1,0 +1,32 @@
+{
+  "schema": "humanoiddojo-gr00t-tactile-native-variation-control-v1",
+  "scope": "sameConda original50update fullbatch128 eightGPU BF16 scheduler40000",
+  "migration": {
+    "report": "GR00T-Tac-fivefinger-training-comparison.json",
+    "report_sha256": "bf136539c4db20c4071017f7250ac1bd78869258664f06e2b3ad4c5dc7a29534",
+    "all_contracts_passed": true,
+    "tensor_count": 1049,
+    "different_tensor_count": 537,
+    "max_abs_difference": 0.0001220703125,
+    "different_elements": 24446469,
+    "total_elements": 3459614848,
+    "strict_exact_equal": false
+  },
+  "original_self_repeat": {
+    "report": "GR00T-Tac-fivefinger-original-repeat-comparison.json",
+    "report_sha256": "beaf8e9f682eeab59858bc933aa9e479ca4286d6c5e864dac4fe85eb5b7c2813",
+    "all_contracts_passed": true,
+    "tensor_count": 1049,
+    "different_tensor_count": 537,
+    "max_abs_difference": 0.0001220703125,
+    "different_elements": 24218876,
+    "total_elements": 3459614848,
+    "strict_exact_equal": false
+  },
+  "same_max_abs_difference": true,
+  "different_elements_ratio": 1.0093973394966802,
+  "acceptance": "Limited short-training acceptance based on the same-protocol original repeat control; exact tensor comparison remains false",
+  "all_suites_accepted": false,
+  "long_training_validated": false,
+  "closed_loop_validated": false
+}

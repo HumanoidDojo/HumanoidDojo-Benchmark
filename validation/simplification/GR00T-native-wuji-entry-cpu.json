@@ -1,0 +1,146 @@
+{
+  "schema": "humanoiddojo-native-gr00t-wuji-entry-cpu-v1",
+  "status": "passed_cpu_scope_only",
+  "profile": "GR00T-native-v4-wuji",
+  "actual_training_step": 50,
+  "target_recipe_steps": 40000,
+  "formal40000_model": false,
+  "state_dim": 72,
+  "action_dim": 104,
+  "horizon": 64,
+  "policy_hz": 50,
+  "execution": "h64-queue-hold-50hz",
+  "schedule_scope": "new_native_runtime_schedule_not_legacy_s02_tac_equivalence",
+  "header_tensor_keys": 1049,
+  "shards": [
+    {
+      "path": "model-00001-of-00002.safetensors",
+      "bytes": 4990519232,
+      "sha256": "5c9ee569380cb6463dc55c28da7f7b6b84716180a058e901e74ee943caf9f5c8",
+      "tensors": 774
+    },
+    {
+      "path": "model-00002-of-00002.safetensors",
+      "bytes": 1928850240,
+      "sha256": "8c7e2b7d36db429d742f08a9da76df442fb98cd2a8791c7fbe7404fa30a91f66",
+      "tensors": 275
+    }
+  ],
+  "metadata": [
+    {
+      "path": "adapter_config.json",
+      "sha256": "23d249a444914336f388cf4c4793ad65ba1782bf702ee016776f66bc079b39c3"
+    },
+    {
+      "path": "config.json",
+      "sha256": "133d5c487f2be3eb2d0ff652bb88acaa1673e1c71d50d3f02f1d0ac53c0a4281"
+    },
+    {
+      "path": "embodiment_id.json",
+      "sha256": "5e8611697dc90b7b7a92cf2a8da926275c16f5966c5eb109e0216c3c51af15a1"
+    },
+    {
+      "path": "model.safetensors.index.json",
+      "sha256": "fbbb3020ad00378e339be50dcda0b2f0b10007d1643d9a5dd787d08b16f94aae"
+    },
+    {
+      "path": "processor_config.json",
+      "sha256": "0406f61c2dd90f03ed61116d48141467a129d87598585874a9da6b5498219dae"
+    },
+    {
+      "path": "statistics.json",
+      "sha256": "fe8978159aa2eebe3ddade98dc0c2c13b96286fcc383eed6160c8aa328ff3e5e"
+    }
+  ],
+  "source_files_verified": 115,
+  "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+  "saved_contract": {
+    "flow_steps": 4,
+    "processor_kwargs_sha256": "574d191454d2a6a944421926cfac40beb90cb72453c233cf1e6e6fb1ed942e98",
+    "normalization": {
+      "use_percentiles": true,
+      "use_mean_std": false,
+      "clip_outliers": true,
+      "letter_box_transform": false,
+      "strict_action_padding_mask": false
+    },
+    "state_keys": [
+      "left_leg",
+      "right_leg",
+      "waist",
+      "left_arm",
+      "right_arm",
+      "left_hand",
+      "right_hand",
+      "projected_gravity"
+    ],
+    "action_keys": [
+      "motion_token",
+      "left_hand_joints",
+      "right_hand_joints"
+    ]
+  },
+  "actual_training_result_sha256": "3d7a1729c5e9f647b5857180cf10a5d6740ef73effb7b72308f3946284b2c51b",
+  "admission_sha256": "759fb5999eb99ffea4730cb250525426c9aa310ad6c453a386c92cc65f1dd5cc",
+  "prepare_only_plan_sha256": "3e3c0cdf36753d6b43a7012ed27dbe7bb37eed8feeb202835965890b0945fb65",
+  "original_s02_schedule_reference": {
+    "horizon": 64,
+    "control_hz": 50,
+    "replan_frames": 24,
+    "chunk_row": "frame-observation_frame",
+    "expiry_frames": 64,
+    "hand_limit": "reject outside ctrlrange+/-1e-4 before clip",
+    "core_date": "20261123",
+    "renderer": "older Isaac6 environment",
+    "letter_box_transform": true,
+    "reference_files": [
+      {
+        "path": "GR00T-S02/launch.py",
+        "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/tabletop_grill/inference/launch.py",
+        "bytes": 8129,
+        "sha256": "817496e6661d470757e52b39ee543c1df2d1898ec19767ec6213d4bf2376d707"
+      },
+      {
+        "path": "GR00T-S02/scene.py",
+        "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/tabletop_grill/inference/scene.py",
+        "bytes": 14754,
+        "sha256": "2327bae98a602aed16f7c58034594a49fe3bc8d0e438af98a77760ba625b9496"
+      },
+      {
+        "path": "GR00T-S02/common.py",
+        "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/tabletop_grill/inference/common.py",
+        "bytes": 1792,
+        "sha256": "5bbbbb7c02697e5461c9522c7d9d85f64d74d8473e595053ecb7981bff73fda1"
+      },
+      {
+        "path": "GR00T-S02/policy_client.py",
+        "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/tabletop_grill/inference/policy_client.py",
+        "bytes": 2286,
+        "sha256": "dbfad6e63cd4426504a4f0e0e4c25d0d038a3698bad977078045dadb826fb6fb"
+      }
+    ]
+  },
+  "native_predictor_evidence": {
+    "path": "validation/simplification/GR00T-Tac-fivefinger-native-prediction-v1.json",
+    "sha256": "0f0aeeaf03a212733276f4f68e6018783a63f48b0a5f3dd2dd73ec83f232240d",
+    "previous_actual_gpu_forwards": 20,
+    "repeated_as_new_proof": false
+  },
+  "gpu_used_for_this_entry_check": false,
+  "ml_imports_in_admission": false,
+  "strict_tensor_load_performed_by_cpu_check": false,
+  "formal_denominator": 0,
+  "closed_loop_accepted": false,
+  "source_hashes": {
+    "runtime/suites/dex_tac/evaluate.py": "8e5bf47365799e60bf342219ff7c8d3a05997004d3dd47afd60d22aad7f3b6d2",
+    "runtime/suites/dex_tac/policy_worker.py": "7ff77bdf416f35940300c7c125a6c592a6d41cee47d02ce6f9358d557e0714c3",
+    "runtime/suites/dex_tac/native_groot.py": "baa6bec40ae95a603f93eb942a024622dfef1d086af429d497832aa406d255b3",
+    "tests/test_wuji_suite_entry.py": "3963582e4ec99128712f7fa2bb64495f2d3229ca5ee672d76bcf43556b1fd0e6"
+  },
+  "scope": "Actual native50 artifact CPU header/full-shard SHA/source AST binding/layout inspection, explicit h64 queue contracts and real fixed scene resource preparation only. Existing20 GPU forwards are referenced separately. No new VLA/renderer/SONIC closed-loop run or formal SR claim.",
+  "unit_tests": {
+    "tests": 15,
+    "status": "passed",
+    "scope": "CPU queue64, saved tensor layout/header, joint order, actual-step contract and existing legacy regression contracts only"
+  }
+}

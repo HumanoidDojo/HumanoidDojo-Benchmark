@@ -1,0 +1,682 @@
+{
+  "schema": "humanoiddojo-native-raw-to-prepared-suite-summary-v1",
+  "fully_matching_cases": 5,
+  "cases": [
+    {
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/raw_gr_tac_fivefinger50_v1",
+      "receipt": {
+        "passed": true,
+        "prepared_view": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/raw_gr_tac_fivefinger50_v1/job/data/five-finger_50hz",
+        "result": {
+          "passed": true,
+          "category": "five-finger",
+          "fps": 50,
+          "episodes": 200,
+          "frames": 231618,
+          "state_dim": 72,
+          "action_dim": 104,
+          "tactile_shape": [
+            2,
+            1,
+            24,
+            32
+          ],
+          "tasks": [
+            {
+              "task_index": 0,
+              "task": "Walk forward to the oden cooker and turn left. Pinch the bamboo stick of the beef meatball skewer in the lower-right corner of the target compartment and lift it. Place it into the red paper tube on the right-hand side"
+            },
+            {
+              "task_index": 1,
+              "task": "Walk forward to the grill and turn left. Grasp the bamboo stick of the rightmost sausage skewer. Lift the skewer off the sausage grill and place it in the tray on the right."
+            },
+            {
+              "task_index": 2,
+              "task": "Start in front of the short side of the counter. Pick up the dustpan with your left hand and the broom with your right hand. Turn around to your right and walk to the white table to the right of your initial facing direction. Sweep the white paper ball into the dustpan."
+            },
+            {
+              "task_index": 3,
+              "task": "Walk forward to the coffee machine and turn left. Pinch a sugar cube from the bowl with your thumb and index finger, place it into the cup containing coffee, and release it."
+            }
+          ],
+          "sources": [
+            {
+              "source": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/five-finger/S01/50hz",
+              "episodes": 50,
+              "frames": 37758
+            },
+            {
+              "source": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/five-finger/S02/50hz",
+              "episodes": 50,
+              "frames": 55837
+            },
+            {
+              "source": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/five-finger/S03/50hz",
+              "episodes": 50,
+              "frames": 66041
+            },
+            {
+              "source": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/five-finger/S04/50hz",
+              "episodes": 50,
+              "frames": 71982
+            }
+          ],
+          "prepared_at": "2026-12-11T03:37:24+08:00"
+        },
+        "raw_checksum_verification": {
+          "checked_files": 428,
+          "all_original_input_checksums_match": true
+        },
+        "reference_manifest_sha256": "7084022bd87aefd21743479c95a481ae680e6dbdcf1b8553d73c9deb42c5a7c5",
+        "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+        "source_binding_sha256": "cc7207b0b59c06ff2ccc0efca4037d636d89bd740bb3db6bc96cb32f4a0bff0f",
+        "conda_prefix": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t",
+        "python": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/bin/python",
+        "gpu_used": false,
+        "training_started": false,
+        "resampling": false,
+        "new_split": false,
+        "fastwam_text_cache_computed": false,
+        "fastwam_text_cache_required_separately": false,
+        "comparison": {
+          "passed": true,
+          "reference": "/gaozt-test1/guoerxin/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz",
+          "metadata_byte_equal": {
+            "meta/info.json": true,
+            "meta/stats.json": true,
+            "meta/modality.json": true,
+            "meta/tasks.jsonl": true,
+            "meta/episodes.jsonl": true,
+            "meta/episodes_stats.jsonl": true,
+            "meta/tactile_contract.json": true
+          },
+          "array_files": 1000,
+          "different_array_files": [],
+          "episode_semantics_exact": true,
+          "parquet_files": 200,
+          "different_parquet_files": [],
+          "source_videos_identical": true,
+          "prepared_at_and_private_paths_excluded": true,
+          "model_constructed": false,
+          "neural_forward": false
+        }
+      },
+      "source_binding": {
+        "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+        "original_files": {
+          "common.py": "5e925c3dea330b81e97da73bb780c85dfc798c6a23d8404b30167db93031379a",
+          "prepare_data.py": "1a7bf2f41d25f53329a6209e52b4bd22451c6974a06957353d26dbbec99acc4c"
+        },
+        "original_job": "dex_job",
+        "model": "GR00T",
+        "suite": "tac",
+        "variant": "fivefinger",
+        "group": "fivefinger_tactile",
+        "bindings": {
+          "BASE": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/raw_gr_tac_fivefinger50_v1/project",
+          "JOB": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/raw_gr_tac_fivefinger50_v1/job",
+          "SOURCE": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex"
+        },
+        "canonical_read_binding": {
+          "original_path": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/gripper/H05/30hz/meta/info.json",
+          "bound_path": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/gripper/H05/30hz/meta/info.json",
+          "sha256": "0faa74d9889cac693dad885af4cfc8fa0c4e81f27d76a129687089d63ae5d107"
+        },
+        "original_function_source_modified": false,
+        "numeric_processing_changed": false,
+        "converter": "build(category,fps)",
+        "resampling": false,
+        "new_split": false,
+        "cuda_visible_devices": "",
+        "fastwam_text_cache_computed": false
+      }
+    },
+    {
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/raw_fast_real200_v1",
+      "receipt": {
+        "passed": true,
+        "prepared_view": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/raw_fast_real200_v1/job/data/real_30hz",
+        "result": {
+          "passed": true,
+          "category": "real",
+          "fps": 30,
+          "episodes": 200,
+          "frames": 187929,
+          "state_dim": 46,
+          "action_dim": 78,
+          "tactile_shape": null,
+          "tasks": [
+            {
+              "task_index": 0,
+              "task": "Open the drawer in front of you and take out the small toy."
+            },
+            {
+              "task_index": 1,
+              "task": "Walk forward, kneel on one knee, and pick up the toy on the box. Turn around to the right, walk forward, and place the toy in the basket."
+            },
+            {
+              "task_index": 2,
+              "task": "pick the pillow, step back , ptut it on the chair"
+            },
+            {
+              "task_index": 3,
+              "task": "pick up the bottle on the desk, step on the pedal and throw the bottle into the trash bin."
+            }
+          ],
+          "sources": [
+            {
+              "source": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/machingV2/drawer_pick_toy/30hz",
+              "episodes": 50,
+              "frames": 30738
+            },
+            {
+              "source": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/machingV2/kneel_pick_toy_to_basket/30hz",
+              "episodes": 50,
+              "frames": 41875
+            },
+            {
+              "source": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/machingV2/place_cushion_on_chair/30hz",
+              "episodes": 50,
+              "frames": 54651
+            },
+            {
+              "source": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/machingV2/throw_trash_long_dis/30hz",
+              "episodes": 50,
+              "frames": 60665
+            }
+          ],
+          "prepared_at": "2026-12-11T03:44:08+08:00"
+        },
+        "raw_checksum_verification": {
+          "checked_files": 424,
+          "all_original_input_checksums_match": true
+        },
+        "reference_manifest_sha256": "348b493c7327baf5b067690010a4fa9db07671f1aed1c9d85b1d32c10d036d31",
+        "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+        "source_binding_sha256": "9ddabd0a5a844123e0ae718063cde3fe4563e0e25781d934998453c88abd51d0",
+        "conda_prefix": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-fastwam",
+        "python": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-fastwam/bin/python",
+        "gpu_used": false,
+        "training_started": false,
+        "module_origins": {
+          "numpy": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-fastwam/lib/python3.11/site-packages/numpy/__init__.py",
+          "pyarrow": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-fastwam/lib/python3.11/site-packages/pyarrow/__init__.py"
+        },
+        "resampling": false,
+        "new_split": false,
+        "fastwam_text_cache_computed": false,
+        "fastwam_text_cache_required_separately": true,
+        "comparison": {
+          "passed": true,
+          "reference": "/gaozt-test1/guoerxin/guobench/jobs/real_priority_3models_20261205/data/real_30hz",
+          "metadata_byte_equal": {
+            "meta/info.json": true,
+            "meta/stats.json": true,
+            "meta/modality.json": true,
+            "meta/tasks.jsonl": true,
+            "meta/episodes.jsonl": true,
+            "meta/episodes_stats.jsonl": true
+          },
+          "array_files": 600,
+          "different_array_files": [],
+          "episode_semantics_exact": true,
+          "parquet_files": 200,
+          "different_parquet_files": [],
+          "source_videos_identical": true,
+          "prepared_at_and_private_paths_excluded": true,
+          "model_constructed": false,
+          "neural_forward": false
+        }
+      },
+      "source_binding": {
+        "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+        "original_files": {
+          "common.py": "bd25e9d91fe06a2498dce6cb716a31a494f1e36502a18149c72ac1cfdd608bd5",
+          "prepare_data.py": "6e851561ef6d025180f8ca07ecb390041df0d6e511968b2f7eaffe9b1878c902"
+        },
+        "original_job": "real_job",
+        "model": "FastWAM",
+        "suite": "real",
+        "variant": "fivefinger",
+        "group": "real_robot",
+        "bindings": {
+          "BASE": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/raw_fast_real200_v1/project",
+          "JOB": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/raw_fast_real200_v1/job",
+          "SOURCE": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/machingV2"
+        },
+        "canonical_read_binding": {
+          "original_path": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/raw_fast_real200_v1/project/dataset_v4_clear/dex/gripper/H05/30hz/meta/info.json",
+          "bound_path": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/gripper/H05/30hz/meta/info.json",
+          "sha256": "0faa74d9889cac693dad885af4cfc8fa0c4e81f27d76a129687089d63ae5d107",
+          "original_version_manifest_matches": true,
+          "manifest_job": "dex_job",
+          "manifest_key": "gripper/H05/30hz/meta/info.json"
+        },
+        "original_function_source_modified": false,
+        "numeric_processing_changed": false,
+        "converter": "build(category,fps)",
+        "resampling": false,
+        "new_split": false,
+        "cuda_visible_devices": "",
+        "fastwam_text_cache_computed": false
+      }
+    },
+    {
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/raw_xiaomi_tac_fivefinger30_v1",
+      "receipt": {
+        "passed": true,
+        "prepared_view": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/raw_xiaomi_tac_fivefinger30_v1/job/data/five-finger_30hz",
+        "result": {
+          "passed": true,
+          "category": "five-finger",
+          "fps": 30,
+          "episodes": 200,
+          "frames": 138986,
+          "state_dim": 72,
+          "action_dim": 104,
+          "tactile_shape": [
+            2,
+            1,
+            24,
+            32
+          ],
+          "tasks": [
+            {
+              "task_index": 0,
+              "task": "Walk forward to the oden cooker and turn left. Pinch the bamboo stick of the beef meatball skewer in the lower-right corner of the target compartment and lift it. Place it into the red paper tube on the right-hand side"
+            },
+            {
+              "task_index": 1,
+              "task": "Walk forward to the grill and turn left. Grasp the bamboo stick of the rightmost sausage skewer. Lift the skewer off the sausage grill and place it in the tray on the right."
+            },
+            {
+              "task_index": 2,
+              "task": "Start in front of the short side of the counter. Pick up the dustpan with your left hand and the broom with your right hand. Turn around to your right and walk to the white table to the right of your initial facing direction. Sweep the white paper ball into the dustpan."
+            },
+            {
+              "task_index": 3,
+              "task": "Walk forward to the coffee machine and turn left. Pinch a sugar cube from the bowl with your thumb and index finger, place it into the cup containing coffee, and release it."
+            }
+          ],
+          "sources": [
+            {
+              "source": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/five-finger/S01/30hz",
+              "episodes": 50,
+              "frames": 22656
+            },
+            {
+              "source": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/five-finger/S02/30hz",
+              "episodes": 50,
+              "frames": 33514
+            },
+            {
+              "source": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/five-finger/S03/30hz",
+              "episodes": 50,
+              "frames": 39627
+            },
+            {
+              "source": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/five-finger/S04/30hz",
+              "episodes": 50,
+              "frames": 43189
+            }
+          ],
+          "prepared_at": "2026-12-11T03:57:12+08:00"
+        },
+        "raw_checksum_verification": {
+          "checked_files": 428,
+          "all_original_input_checksums_match": true
+        },
+        "reference_manifest_sha256": "7084022bd87aefd21743479c95a481ae680e6dbdcf1b8553d73c9deb42c5a7c5",
+        "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+        "source_binding_sha256": "3e08ef7b322d2a125db72d52775c39532b9d2dcd1f18d03edbc4e5f67a57bb8b",
+        "conda_prefix": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-xiaomixr1",
+        "python": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-xiaomixr1/bin/python",
+        "gpu_used": false,
+        "training_started": false,
+        "module_origins": {
+          "numpy": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-xiaomixr1/lib/python3.11/site-packages/numpy/__init__.py",
+          "pyarrow": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-xiaomixr1/lib/python3.11/site-packages/pyarrow/__init__.py"
+        },
+        "resampling": false,
+        "new_split": false,
+        "fastwam_text_cache_computed": false,
+        "fastwam_text_cache_required_separately": false,
+        "comparison": {
+          "passed": true,
+          "reference": "/gaozt-test1/guoerxin/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_30hz",
+          "metadata_byte_equal": {
+            "meta/info.json": true,
+            "meta/stats.json": true,
+            "meta/modality.json": true,
+            "meta/tasks.jsonl": true,
+            "meta/episodes.jsonl": true,
+            "meta/episodes_stats.jsonl": true,
+            "meta/tactile_contract.json": true
+          },
+          "array_files": 1000,
+          "different_array_files": [],
+          "episode_semantics_exact": true,
+          "parquet_files": 200,
+          "different_parquet_files": [],
+          "source_videos_identical": true,
+          "prepared_at_and_private_paths_excluded": true,
+          "model_constructed": false,
+          "neural_forward": false
+        }
+      },
+      "source_binding": {
+        "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+        "original_files": {
+          "common.py": "5e925c3dea330b81e97da73bb780c85dfc798c6a23d8404b30167db93031379a",
+          "prepare_data.py": "1a7bf2f41d25f53329a6209e52b4bd22451c6974a06957353d26dbbec99acc4c"
+        },
+        "original_job": "dex_job",
+        "model": "XiaomiXR1",
+        "suite": "tac",
+        "variant": "fivefinger",
+        "group": "fivefinger_tactile",
+        "bindings": {
+          "BASE": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/raw_xiaomi_tac_fivefinger30_v1/project",
+          "JOB": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/raw_xiaomi_tac_fivefinger30_v1/job",
+          "SOURCE": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex"
+        },
+        "canonical_read_binding": {
+          "original_path": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/gripper/H05/30hz/meta/info.json",
+          "bound_path": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/gripper/H05/30hz/meta/info.json",
+          "sha256": "0faa74d9889cac693dad885af4cfc8fa0c4e81f27d76a129687089d63ae5d107",
+          "original_version_manifest_matches": true,
+          "manifest_job": "dex_job",
+          "manifest_key": "gripper/H05/30hz/meta/info.json"
+        },
+        "original_function_source_modified": false,
+        "numeric_processing_changed": false,
+        "converter": "build(category,fps)",
+        "resampling": false,
+        "new_split": false,
+        "cuda_visible_devices": "",
+        "fastwam_text_cache_computed": false
+      }
+    },
+    {
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/raw_gr_tac_gripper50_v1",
+      "receipt": {
+        "passed": true,
+        "prepared_view": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/raw_gr_tac_gripper50_v1/job/data/gripper_50hz",
+        "result": {
+          "passed": true,
+          "category": "gripper",
+          "fps": 50,
+          "episodes": 200,
+          "frames": 238746,
+          "state_dim": 46,
+          "action_dim": 78,
+          "tactile_shape": [
+            2,
+            1,
+            3,
+            11
+          ],
+          "tasks": [
+            {
+              "task_index": 0,
+              "task": "Set the fallen soap dispenser bottle upright on the countertop and release it so it remains stable."
+            },
+            {
+              "task_index": 1,
+              "task": "Pick one flat-lying hubbed sprocket from the shallow parts tray on the left side of the workbench. Place it fully inside the receiving bin on the adjacent cart, release it, and let it remain stably supported for one second."
+            },
+            {
+              "task_index": 2,
+              "task": "Pick up the marker from the desk."
+            },
+            {
+              "task_index": 3,
+              "task": "Pick up the drink bottle from the counter, carry it to the designated shelf tier behind you, place it upright on any free space on that tier, release it, and let it stand stably."
+            }
+          ],
+          "sources": [
+            {
+              "source": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/gripper/H05/50hz",
+              "episodes": 50,
+              "frames": 65423
+            },
+            {
+              "source": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/gripper/I01/50hz",
+              "episodes": 50,
+              "frames": 69552
+            },
+            {
+              "source": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/gripper/O03/50hz",
+              "episodes": 50,
+              "frames": 34543
+            },
+            {
+              "source": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/gripper/R06/50hz",
+              "episodes": 50,
+              "frames": 69228
+            }
+          ],
+          "prepared_at": "2026-12-11T03:58:33+08:00"
+        },
+        "raw_checksum_verification": {
+          "checked_files": 429,
+          "all_original_input_checksums_match": true
+        },
+        "reference_manifest_sha256": "7084022bd87aefd21743479c95a481ae680e6dbdcf1b8553d73c9deb42c5a7c5",
+        "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+        "source_binding_sha256": "b76f0395dbabaad8f07595bf326b05d9c54b135c97cf91cb9743d2e14b313928",
+        "conda_prefix": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t",
+        "python": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/bin/python",
+        "gpu_used": false,
+        "training_started": false,
+        "module_origins": {
+          "numpy": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/lib/python3.12/site-packages/numpy/__init__.py",
+          "pyarrow": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/lib/python3.12/site-packages/pyarrow/__init__.py"
+        },
+        "resampling": false,
+        "new_split": false,
+        "fastwam_text_cache_computed": false,
+        "fastwam_text_cache_required_separately": false,
+        "comparison": {
+          "passed": true,
+          "reference": "/gaozt-test1/guoerxin/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/gripper_50hz",
+          "metadata_byte_equal": {
+            "meta/info.json": true,
+            "meta/stats.json": true,
+            "meta/modality.json": true,
+            "meta/tasks.jsonl": true,
+            "meta/episodes.jsonl": true,
+            "meta/episodes_stats.jsonl": true,
+            "meta/tactile_contract.json": true
+          },
+          "array_files": 1000,
+          "different_array_files": [],
+          "episode_semantics_exact": true,
+          "parquet_files": 200,
+          "different_parquet_files": [],
+          "source_videos_identical": true,
+          "prepared_at_and_private_paths_excluded": true,
+          "model_constructed": false,
+          "neural_forward": false
+        }
+      },
+      "source_binding": {
+        "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+        "original_files": {
+          "common.py": "5e925c3dea330b81e97da73bb780c85dfc798c6a23d8404b30167db93031379a",
+          "prepare_data.py": "1a7bf2f41d25f53329a6209e52b4bd22451c6974a06957353d26dbbec99acc4c"
+        },
+        "original_job": "dex_job",
+        "model": "GR00T",
+        "suite": "tac",
+        "variant": "gripper",
+        "group": "gripper_tactile",
+        "bindings": {
+          "BASE": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/raw_gr_tac_gripper50_v1/project",
+          "JOB": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/raw_gr_tac_gripper50_v1/job",
+          "SOURCE": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex"
+        },
+        "canonical_read_binding": {
+          "original_path": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/gripper/H05/30hz/meta/info.json",
+          "bound_path": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/gripper/H05/30hz/meta/info.json",
+          "sha256": "0faa74d9889cac693dad885af4cfc8fa0c4e81f27d76a129687089d63ae5d107",
+          "original_version_manifest_matches": true,
+          "manifest_job": "dex_job",
+          "manifest_key": "gripper/H05/30hz/meta/info.json"
+        },
+        "original_function_source_modified": false,
+        "numeric_processing_changed": false,
+        "converter": "build(category,fps)",
+        "resampling": false,
+        "new_split": false,
+        "cuda_visible_devices": "",
+        "fastwam_text_cache_computed": false
+      }
+    },
+    {
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/raw_xiaomi_tac_gripper30_v1",
+      "receipt": {
+        "passed": true,
+        "prepared_view": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/raw_xiaomi_tac_gripper30_v1/job/data/gripper_30hz",
+        "result": {
+          "passed": true,
+          "category": "gripper",
+          "fps": 30,
+          "episodes": 200,
+          "frames": 143324,
+          "state_dim": 46,
+          "action_dim": 78,
+          "tactile_shape": [
+            2,
+            1,
+            3,
+            11
+          ],
+          "tasks": [
+            {
+              "task_index": 0,
+              "task": "Set the fallen soap dispenser bottle upright on the countertop and release it so it remains stable."
+            },
+            {
+              "task_index": 1,
+              "task": "Pick one flat-lying hubbed sprocket from the shallow parts tray on the left side of the workbench. Place it fully inside the receiving bin on the adjacent cart, release it, and let it remain stably supported for one second."
+            },
+            {
+              "task_index": 2,
+              "task": "Pick up the marker from the desk."
+            },
+            {
+              "task_index": 3,
+              "task": "Pick up the drink bottle from the counter, carry it to the designated shelf tier behind you, place it upright on any free space on that tier, release it, and let it stand stably."
+            }
+          ],
+          "sources": [
+            {
+              "source": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/gripper/H05/30hz",
+              "episodes": 50,
+              "frames": 39271
+            },
+            {
+              "source": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/gripper/I01/30hz",
+              "episodes": 50,
+              "frames": 41749
+            },
+            {
+              "source": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/gripper/O03/30hz",
+              "episodes": 50,
+              "frames": 20745
+            },
+            {
+              "source": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/gripper/R06/30hz",
+              "episodes": 50,
+              "frames": 41559
+            }
+          ],
+          "prepared_at": "2026-12-11T03:59:28+08:00"
+        },
+        "raw_checksum_verification": {
+          "checked_files": 429,
+          "all_original_input_checksums_match": true
+        },
+        "reference_manifest_sha256": "7084022bd87aefd21743479c95a481ae680e6dbdcf1b8553d73c9deb42c5a7c5",
+        "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+        "source_binding_sha256": "e446c2958dee58ae2a047761c2e1f1a14ec6cf1c9ae8835a9ba50eb9ddf950b7",
+        "conda_prefix": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-xiaomixr1",
+        "python": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-xiaomixr1/bin/python",
+        "gpu_used": false,
+        "training_started": false,
+        "module_origins": {
+          "numpy": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-xiaomixr1/lib/python3.11/site-packages/numpy/__init__.py",
+          "pyarrow": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-xiaomixr1/lib/python3.11/site-packages/pyarrow/__init__.py"
+        },
+        "resampling": false,
+        "new_split": false,
+        "fastwam_text_cache_computed": false,
+        "fastwam_text_cache_required_separately": false,
+        "comparison": {
+          "passed": true,
+          "reference": "/gaozt-test1/guoerxin/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/gripper_30hz",
+          "metadata_byte_equal": {
+            "meta/info.json": true,
+            "meta/stats.json": true,
+            "meta/modality.json": true,
+            "meta/tasks.jsonl": true,
+            "meta/episodes.jsonl": true,
+            "meta/episodes_stats.jsonl": true,
+            "meta/tactile_contract.json": true
+          },
+          "array_files": 1000,
+          "different_array_files": [],
+          "episode_semantics_exact": true,
+          "parquet_files": 200,
+          "different_parquet_files": [],
+          "source_videos_identical": true,
+          "prepared_at_and_private_paths_excluded": true,
+          "model_constructed": false,
+          "neural_forward": false
+        }
+      },
+      "source_binding": {
+        "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+        "original_files": {
+          "common.py": "5e925c3dea330b81e97da73bb780c85dfc798c6a23d8404b30167db93031379a",
+          "prepare_data.py": "1a7bf2f41d25f53329a6209e52b4bd22451c6974a06957353d26dbbec99acc4c"
+        },
+        "original_job": "dex_job",
+        "model": "XiaomiXR1",
+        "suite": "tac",
+        "variant": "gripper",
+        "group": "gripper_tactile",
+        "bindings": {
+          "BASE": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/raw_xiaomi_tac_gripper30_v1/project",
+          "JOB": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/raw_xiaomi_tac_gripper30_v1/job",
+          "SOURCE": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex"
+        },
+        "canonical_read_binding": {
+          "original_path": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/gripper/H05/30hz/meta/info.json",
+          "bound_path": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/gripper/H05/30hz/meta/info.json",
+          "sha256": "0faa74d9889cac693dad885af4cfc8fa0c4e81f27d76a129687089d63ae5d107",
+          "original_version_manifest_matches": true,
+          "manifest_job": "dex_job",
+          "manifest_key": "gripper/H05/30hz/meta/info.json"
+        },
+        "original_function_source_modified": false,
+        "numeric_processing_changed": false,
+        "converter": "build(category,fps)",
+        "resampling": false,
+        "new_split": false,
+        "cuda_visible_devices": "",
+        "fastwam_text_cache_computed": false
+      }
+    }
+  ],
+  "other_case": "Old GR Real160: original converter/data checksum and allarrays/Parquet passed; live-reference stats metadata mismatch remains separately recorded.",
+  "scope": {
+    "gpu_used": false,
+    "model_constructed": false,
+    "neural_forward": false,
+    "training": false,
+    "no_resampling": true,
+    "no_new_split": true
+  }
+}

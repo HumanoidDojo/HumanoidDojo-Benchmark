@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "release_url": "https://github.com/GuoErXing/Humanoid_clear/releases/tag/conda-runtime-v1",
+  "is_prerelease": true,
+  "assets": [
+    {
+      "name": "humanoiddojo-sim-cp311-linux-x86_64-v1.zip",
+      "bytes": 107907818,
+      "sha256": "be670fb3dde4a01e1bdb08ad030565d7d189f02ccd96c1fbf11ac785498475b6",
+      "anonymous_download": true,
+      "expected_bytes_and_sha256_matched": true,
+      "verification": "Completed earlier in this same verification run before the second download TLS retry",
+      "url": "https://github.com/GuoErXing/Humanoid_clear/releases/download/conda-runtime-v1/humanoiddojo-sim-cp311-linux-x86_64-v1.zip"
+    },
+    {
+      "name": "humanoiddojo-xiaomi-native-adam-cp311-cu128-v1.zip",
+      "bytes": 3067133,
+      "sha256": "c8146f64b875d88b26374dea9801d96b7c9202d197f1c135f544575d7d48ae31",
+      "anonymous_download": true,
+      "expected_bytes_and_sha256_matched": true,
+      "attempts": 1,
+      "prior_network_errors": [],
+      "url": "https://github.com/GuoErXing/Humanoid_clear/releases/download/conda-runtime-v1/humanoiddojo-xiaomi-native-adam-cp311-cu128-v1.zip"
+    }
+  ],
+  "training_data_or_weights_uploaded": false
+}

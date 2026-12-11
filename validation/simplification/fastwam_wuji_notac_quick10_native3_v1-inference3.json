@@ -1,0 +1,75 @@
+{
+  "passed": true,
+  "model": "FastWAM",
+  "suite": "dex",
+  "variant": "fivefinger",
+  "complete_episodes": 10,
+  "actual_training_updates": 3,
+  "predictions": 3,
+  "records": [
+    {
+      "index": 0,
+      "episode": 0,
+      "frame": 0,
+      "prompt": "Walk forward to the oden cooker and turn left. Pinch the bamboo stick of the beef meatball skewer in the lower-right corner of the target compartment and lift it. Place it into the red paper tube on the right-hand side",
+      "shape": [
+        32,
+        104
+      ],
+      "all_finite": true
+    },
+    {
+      "index": 2731,
+      "episode": 3,
+      "frame": 0,
+      "prompt": "Walk forward to the grill and turn left. Grasp the bamboo stick of the rightmost sausage skewer. Lift the skewer off the sausage grill and place it in the tray on the right.",
+      "shape": [
+        32,
+        104
+      ],
+      "all_finite": true
+    },
+    {
+      "index": 5956,
+      "episode": 6,
+      "frame": 0,
+      "prompt": "Start in front of the short side of the counter. Pick up the dustpan with your left hand and the broom with your right hand. Turn around to your right and walk to the white table to the right of your initial facing direction. Sweep the white paper ball into the dustpan.",
+      "shape": [
+        32,
+        104
+      ],
+      "all_finite": true
+    }
+  ],
+  "strict_reload": {
+    "strict_reload": {
+      "strict": true,
+      "all_expected_keys_loaded": true,
+      "all_saved_values_after_original_cast_exact": true,
+      "tensors": 1651,
+      "parameter_elements": 6021171496,
+      "original_constructor_cast_tensors": 0,
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "optimizer_updates": 0,
+      "actual_completed_updates": 3,
+      "configured_target_updates": 40000,
+      "state_dim": 72,
+      "physical_action_dim": 104,
+      "horizon": 32,
+      "tactile": false,
+      "original_core_sha256": "36a61b652944a89dfd59dbba94ce206a664e40ed27868ca6d7bdbf0642e3bd0a",
+      "cache_reencoded": false,
+      "frozen_vae_constructor_loads_strict": true,
+      "precision": "Original native inference BF16 constructor and infer_action; no attention override"
+    },
+    "actual_training_step": 3,
+    "configured_target_updates": 40000,
+    "own_saved_task_prompt": "Walk forward to the oden cooker and turn left. Pinch the bamboo stick of the beef meatball skewer in the lower-right corner of the target compartment and lift it. Place it into the red paper tube on the right-hand side",
+    "original_source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b"
+  },
+  "native_trainer_success_required": true,
+  "benchmark_closed_loop": false,
+  "before_after_equivalence_proven": false,
+  "scope": "Ten complete episodes, three native optimizer updates, full saved model reload, three real recorded current observations"
+}

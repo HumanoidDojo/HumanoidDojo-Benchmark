@@ -1,0 +1,73 @@
+{
+  "passed": true,
+  "state_tensors": 815,
+  "same_shape_exact_tensors": 811,
+  "expanded": [
+    {
+      "name": "stage2_model.state_proj.weight",
+      "original_shape": [
+        1024,
+        32
+      ],
+      "initialized_shape": [
+        1024,
+        43
+      ],
+      "retained_source_exact": true,
+      "new_region_exact_zero": true,
+      "new_elements": 11264
+    },
+    {
+      "name": "stage2_model.action_in_proj.weight",
+      "original_shape": [
+        1024,
+        32
+      ],
+      "initialized_shape": [
+        1024,
+        78
+      ],
+      "retained_source_exact": true,
+      "new_region_exact_zero": true,
+      "new_elements": 47104
+    },
+    {
+      "name": "stage2_model.action_out_proj.weight",
+      "original_shape": [
+        32,
+        1024
+      ],
+      "initialized_shape": [
+        78,
+        1024
+      ],
+      "retained_source_exact": true,
+      "new_region_exact_zero": true,
+      "new_elements": 47104
+    },
+    {
+      "name": "stage2_model.action_out_proj.bias",
+      "original_shape": [
+        32
+      ],
+      "initialized_shape": [
+        78
+      ],
+      "retained_source_exact": true,
+      "new_region_exact_zero": true,
+      "new_elements": 46
+    }
+  ],
+  "ignored_source_tensors": 658,
+  "ignored_source_prefixes": [
+    "stage1_model.",
+    "stage2_model.latent_queries.",
+    "stage2_model.latent_action_queries.",
+    "stage2_model.latent_img_queries.",
+    "stage2_model.latent_token_out_proj."
+  ],
+  "all_loaded_regions_exact": true,
+  "all_saved_dtypes_retained": true,
+  "no_meta_tensors": true,
+  "arbitrary_missing_or_randomly_initialized_parameters": false
+}

@@ -1,0 +1,290 @@
+{
+  "schema": "humanoiddojo-dex-tac-policy-source-audit-v1",
+  "status": "original-source-imports-and-path-bindings-checked",
+  "profiles": 12,
+  "source_files": 40,
+  "source_bytes": 295780,
+  "source_manifest_sha256": "a3da4527b9c5e0c1da27ec0b30cd4b868063bffdab78ec6e9d486dca1bd49c18",
+  "path_binding_source_sha256": "cfbfecfe2cae932f3c13b80adfa49fee07508e11a870a0e95f92882896cb7486",
+  "checks": [
+    {
+      "profile": "XR1-wuji",
+      "source_files_verified": 4,
+      "original_policy_class_imported": true,
+      "explicit_resource_path_globals_bound": true,
+      "declared_resource_presence": [
+        {
+          "path": "code",
+          "exists": true
+        },
+        {
+          "path": "processor",
+          "exists": true
+        }
+      ],
+      "weights_loaded": false,
+      "neural_inference_verified": false,
+      "closed_loop_accepted": false
+    },
+    {
+      "profile": "Psi0-wuji",
+      "source_files_verified": 5,
+      "original_policy_class_imported": true,
+      "explicit_resource_path_globals_bound": true,
+      "declared_resource_presence": [
+        {
+          "path": "code",
+          "exists": true
+        },
+        {
+          "path": "processor",
+          "exists": true
+        }
+      ],
+      "weights_loaded": false,
+      "neural_inference_verified": false,
+      "closed_loop_accepted": false
+    },
+    {
+      "profile": "pi05-wuji-noTac",
+      "source_files_verified": 3,
+      "original_policy_class_imported": true,
+      "explicit_resource_path_globals_bound": true,
+      "declared_resource_presence": [
+        {
+          "path": "source",
+          "exists": true
+        },
+        {
+          "path": "model",
+          "exists": true
+        },
+        {
+          "path": "model/assets/paligemma_tokenizer.model",
+          "exists": true
+        }
+      ],
+      "weights_loaded": false,
+      "neural_inference_verified": false,
+      "closed_loop_accepted": false
+    },
+    {
+      "profile": "pi05-wuji-tac",
+      "source_files_verified": 3,
+      "original_policy_class_imported": true,
+      "explicit_resource_path_globals_bound": true,
+      "declared_resource_presence": [
+        {
+          "path": "source",
+          "exists": true
+        },
+        {
+          "path": "model",
+          "exists": true
+        },
+        {
+          "path": "model/assets/paligemma_tokenizer.model",
+          "exists": true
+        }
+      ],
+      "weights_loaded": false,
+      "neural_inference_verified": false,
+      "closed_loop_accepted": false
+    },
+    {
+      "profile": "FastWAM-wuji-noTac",
+      "source_files_verified": 3,
+      "original_policy_class_imported": true,
+      "explicit_resource_path_globals_bound": true,
+      "declared_resource_presence": [
+        {
+          "path": "source",
+          "exists": true
+        },
+        {
+          "path": "model",
+          "exists": true
+        },
+        {
+          "path": "text",
+          "exists": true
+        },
+        {
+          "path": "../realrobot_fastwam_machingV2_40000_20261206/assets",
+          "exists": true
+        }
+      ],
+      "weights_loaded": false,
+      "neural_inference_verified": false,
+      "closed_loop_accepted": false
+    },
+    {
+      "profile": "FastWAM-wuji-tac",
+      "source_files_verified": 3,
+      "original_policy_class_imported": true,
+      "explicit_resource_path_globals_bound": true,
+      "declared_resource_presence": [
+        {
+          "path": "source",
+          "exists": true
+        },
+        {
+          "path": "model",
+          "exists": true
+        },
+        {
+          "path": "text",
+          "exists": true
+        },
+        {
+          "path": "../realrobot_fastwam_machingV2_40000_20261206/assets",
+          "exists": true
+        }
+      ],
+      "weights_loaded": false,
+      "neural_inference_verified": false,
+      "closed_loop_accepted": false
+    },
+    {
+      "profile": "pi05-gripper-noTac",
+      "source_files_verified": 3,
+      "original_policy_class_imported": true,
+      "explicit_resource_path_globals_bound": true,
+      "declared_resource_presence": [
+        {
+          "path": "source",
+          "exists": true
+        },
+        {
+          "path": "model",
+          "exists": true
+        },
+        {
+          "path": "model/assets/paligemma_tokenizer.model",
+          "exists": true
+        }
+      ],
+      "weights_loaded": false,
+      "neural_inference_verified": false,
+      "closed_loop_accepted": false
+    },
+    {
+      "profile": "pi05-gripper-tac",
+      "source_files_verified": 3,
+      "original_policy_class_imported": true,
+      "explicit_resource_path_globals_bound": true,
+      "declared_resource_presence": [
+        {
+          "path": "source",
+          "exists": true
+        },
+        {
+          "path": "model",
+          "exists": true
+        },
+        {
+          "path": "model/assets/paligemma_tokenizer.model",
+          "exists": true
+        }
+      ],
+      "weights_loaded": false,
+      "neural_inference_verified": false,
+      "closed_loop_accepted": false
+    },
+    {
+      "profile": "FastWAM-gripper-noTac",
+      "source_files_verified": 3,
+      "original_policy_class_imported": true,
+      "explicit_resource_path_globals_bound": true,
+      "declared_resource_presence": [
+        {
+          "path": "source",
+          "exists": true
+        },
+        {
+          "path": "model",
+          "exists": true
+        },
+        {
+          "path": "text",
+          "exists": true
+        },
+        {
+          "path": "../realrobot_fastwam_machingV2_40000_20261206/assets",
+          "exists": true
+        }
+      ],
+      "weights_loaded": false,
+      "neural_inference_verified": false,
+      "closed_loop_accepted": false
+    },
+    {
+      "profile": "FastWAM-gripper-tac",
+      "source_files_verified": 3,
+      "original_policy_class_imported": true,
+      "explicit_resource_path_globals_bound": true,
+      "declared_resource_presence": [
+        {
+          "path": "source",
+          "exists": true
+        },
+        {
+          "path": "model",
+          "exists": true
+        },
+        {
+          "path": "text",
+          "exists": true
+        },
+        {
+          "path": "../realrobot_fastwam_machingV2_40000_20261206/assets",
+          "exists": true
+        }
+      ],
+      "weights_loaded": false,
+      "neural_inference_verified": false,
+      "closed_loop_accepted": false
+    },
+    {
+      "profile": "XiaomiXR1-gripper-noTac",
+      "source_files_verified": 3,
+      "original_policy_class_imported": true,
+      "explicit_resource_path_globals_bound": true,
+      "declared_resource_presence": [
+        {
+          "path": "source",
+          "exists": true
+        },
+        {
+          "path": "model",
+          "exists": true
+        }
+      ],
+      "weights_loaded": false,
+      "neural_inference_verified": false,
+      "closed_loop_accepted": false
+    },
+    {
+      "profile": "XiaomiXR1-gripper-tac",
+      "source_files_verified": 4,
+      "original_policy_class_imported": true,
+      "explicit_resource_path_globals_bound": true,
+      "declared_resource_presence": [
+        {
+          "path": "source",
+          "exists": true
+        },
+        {
+          "path": "model",
+          "exists": true
+        }
+      ],
+      "weights_loaded": false,
+      "neural_inference_verified": false,
+      "closed_loop_accepted": false
+    }
+  ],
+  "scope": "Actual original policy classes imported with explicit original local resource path globals. Source hashes and declared resource presence checked; no neural constructors or ML imports, weights, GPU, renderer, controller or robot execution.",
+  "neural_inference_verified": false,
+  "closed_loop_accepted": false
+}

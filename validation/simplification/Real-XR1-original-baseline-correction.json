@@ -1,0 +1,17 @@
+{
+  "schema": "humanoiddojo-real-xr1-original-baseline-correction-v1",
+  "prior_audit": "Real-XR1-original-enablement-audit.json",
+  "prior_audit_scope": "Older realrobot_v3_maching_20261202 scaffold only",
+  "correction": "Original native-v4 real_priority_3models_20261205/xr1 is a complete Real46 implementation with an existing40000 checkpoint. BeijingXR1 identifies the same Beijing Open-X-Humanoid XR1 policy.",
+  "original_recipe": {
+    "state_dim": 46,
+    "action_dim": 78,
+    "fps": 30,
+    "horizon": 30,
+    "episodes": 200,
+    "batch128": true
+  },
+  "added43_recipe": "Explicit optional extension; no same43recipe baseline. Prior0update checks remain valid only for that extension.",
+  "prior_failure_and_diagnostic_reports_modified": false,
+  "evidence": "Real-XR1-original-native46-baseline-identity.json"
+}

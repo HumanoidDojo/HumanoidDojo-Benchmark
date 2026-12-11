@@ -1,0 +1,208 @@
+{
+  "schema": "humanoiddojo-fastwam-explicit-text-cache-guard-v1",
+  "passed": true,
+  "preflight": {
+    "passed": true,
+    "python": "3.11.18 (main, Oct 26 2026, 18:19:35) [GCC 14.3.0]",
+    "prefix": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-fastwam",
+    "modules": {
+      "numpy": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-fastwam/lib/python3.11/site-packages/numpy/__init__.py",
+      "torch": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-fastwam/lib/python3.11/site-packages/torch/__init__.py",
+      "fastwam": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/fastwam_missing_text_guard_cpu_v1/source/project/models/FastWAM/src/fastwam/__init__.py",
+      "transformers": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-fastwam/lib/python3.11/site-packages/transformers/__init__.py"
+    },
+    "episodes": 200,
+    "frames": 231618,
+    "samples": [
+      {
+        "index": 0,
+        "state_shape": [
+          72
+        ],
+        "action_shape": [
+          32,
+          104
+        ],
+        "state_sha256": "16d769dd67d35c5a904b1b31c778e3c2c1a87325223675f947bcc47bd3d61a52",
+        "actions_sha256": "3453139c0882765e7b1a207e44c3e917f3a3e3fddd3f37dbd733ae7585f8f6ef",
+        "tactile_sha256": "fd9243e1ba57263ed469c3bdbd7ade6ec5254e7ed924a9f5737fa44749933cc0",
+        "image_shape": [
+          480,
+          640,
+          3
+        ],
+        "image_sha256": "fd2f9a0660e406986951d2756c18a7286488b8b66604eb95a3d972982ca45c12"
+      },
+      {
+        "index": 37758,
+        "state_shape": [
+          72
+        ],
+        "action_shape": [
+          32,
+          104
+        ],
+        "state_sha256": "2511bc9df40c203b1de4cfba7c00502a178c0e069d5b75bf5e175955a378115a",
+        "actions_sha256": "a6a139e360ae2c9c483d0588723d93636ddd45c40f56624a1cb963d59de241b7",
+        "tactile_sha256": "fd9243e1ba57263ed469c3bdbd7ade6ec5254e7ed924a9f5737fa44749933cc0",
+        "image_shape": [
+          480,
+          640,
+          3
+        ],
+        "image_sha256": "6193697af55e5deae3417e965bf875e98ba58436a88ef312d719475f022af4dd"
+      },
+      {
+        "index": 93595,
+        "state_shape": [
+          72
+        ],
+        "action_shape": [
+          32,
+          104
+        ],
+        "state_sha256": "d8c4893ce538fdb88c5f172f9c0721cbabd9a7074d3449ebb63457ce1037c5b8",
+        "actions_sha256": "dffb33e1e33e4dae15da31d7d903d19bd4de45ca1536f86dea8bc637bb24dafb",
+        "tactile_sha256": "fd9243e1ba57263ed469c3bdbd7ade6ec5254e7ed924a9f5737fa44749933cc0",
+        "image_shape": [
+          480,
+          640,
+          3
+        ],
+        "image_sha256": "76c9c0930187d4adc2a3fe2f598c43edb0706a70fdbfea0451ede074fbb46f16"
+      },
+      {
+        "index": 159636,
+        "state_shape": [
+          72
+        ],
+        "action_shape": [
+          32,
+          104
+        ],
+        "state_sha256": "70de9a77e8fd3af449768296c1a97c20ae8ffcc37a7e6b2cddfdd02f8ef4b46f",
+        "actions_sha256": "3885a04331694de9a2866687bba9370e9e4cc1d6b112c587cb5b216456ddff5c",
+        "tactile_sha256": "fd9243e1ba57263ed469c3bdbd7ade6ec5254e7ed924a9f5737fa44749933cc0",
+        "image_shape": [
+          480,
+          640,
+          3
+        ],
+        "image_sha256": "ea1f539505e829da85ff942fe4e0284b7dbe623613ea0151d02c67ab387aba67"
+      }
+    ],
+    "critical_imports": [
+      "torch",
+      "hydra",
+      "accelerate",
+      "fastwam.trainer",
+      "tactile_extension"
+    ],
+    "foreign_venv_modules": {},
+    "text_cache": {
+      "ready": false,
+      "files": [
+        "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/fastwam_missing_text_guard_cpu_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/assets/fastwam_text/a02df9de6ce005bd2395f354fef7fdc8413be535084f74e241e8f92618a72f91.t5_len128.wan22ti2v5b.pt",
+        "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/fastwam_missing_text_guard_cpu_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/assets/fastwam_text/6892189cf1be3ce5dee903482534378b7726abe7b8122b919183cb0e931cdf74.t5_len128.wan22ti2v5b.pt",
+        "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/fastwam_missing_text_guard_cpu_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/assets/fastwam_text/01ec00a6b4dba26632daf9af33674b66acad24b9c26fa4f2eb9766e5fd9895ce.t5_len128.wan22ti2v5b.pt",
+        "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/fastwam_missing_text_guard_cpu_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/assets/fastwam_text/68f29b23fed100195065d58155fbf3d49e1220e6127efcad0442fade42f731dd.t5_len128.wan22ti2v5b.pt"
+      ],
+      "gpu_precomputation_started": false
+    },
+    "model_constructed": false,
+    "training_started": false
+  },
+  "preflight_exit": {
+    "returncode": 0
+  },
+  "plan": {
+    "model": "FastWAM",
+    "suite": "tac",
+    "variant": "fivefinger",
+    "job_key": "dex_job",
+    "job": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/fastwam_missing_text_guard_cpu_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205",
+    "specification": {
+      "batch": 128,
+      "micro": 16,
+      "accum": 1,
+      "horizon": 32,
+      "fps": 50,
+      "directory": "FastWAM",
+      "category": "five-finger",
+      "tactile": true,
+      "episodes": 200,
+      "state": 72,
+      "action": 104,
+      "shape": [
+        2,
+        1,
+        24,
+        32
+      ],
+      "model": "FastWAM",
+      "group": "fivefinger_tactile",
+      "steps": 40000,
+      "seed": 292285,
+      "checkpoint_interval": 5000,
+      "source_root": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/fastwam_missing_text_guard_cpu_v1/source/project/dataset_v4_clear/dex",
+      "architecture": "Bench2Dex_post_DiT_residual",
+      "view": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/fastwam_missing_text_guard_cpu_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz"
+    },
+    "python": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-fastwam/bin/python",
+    "conda_prefix": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-fastwam",
+    "native_output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/fastwam_missing_text_guard_cpu_v1/native",
+    "resources": {
+      "runtime": "/gaozt-test1/guoerxin/guobench/deps/a800_n1.7_20261105/ffmpeg6",
+      "foundation": "/gaozt-test1/projects/Wan2.2-TI2V-5B",
+      "fastwam_weights": "/gaozt-test1/guoerxin/guobench/models/FastWAM/checkpoints",
+      "text_cache": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/explicit_empty_fastwam_text_cache_v1"
+    },
+    "removed_foreign_environment_paths": [],
+    "explicit_recovered_python_dependencies": [],
+    "functions": {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/toolkit/native_current_v3/portable/conda_training/specialized/native_v4/source/dex_job/launch.py",
+      "source_sha256": "e78f5d4d0ab30cfd8b5a31da26bd5f69a0b636bfa8eefcfff1df8c4bbb390448",
+      "path_changes": [],
+      "unbound_paths": [
+        {
+          "line": 32,
+          "value": "/tmp"
+        },
+        {
+          "line": 44,
+          "value": "/gaozt-test1/projects/xr1_locomanilab/hf"
+        },
+        {
+          "line": 46,
+          "value": "/bin:"
+        },
+        {
+          "line": 57,
+          "value": "/usr/local/cuda-13.0/compat:"
+        }
+      ],
+      "executed_functions": [
+        "command",
+        "environment"
+      ],
+      "queue_or_remote_orchestration_executed": false
+    },
+    "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+    "original_source_bytes_modified": false,
+    "algorithm_changes": false,
+    "docker_used": false,
+    "real_hardware_connected": false,
+    "scoring_started": false,
+    "reference_original": false
+  },
+  "training_command_created": false,
+  "training_process_created": false,
+  "message": "FastWAM text cache is incomplete. Run tools/prepare_training_text.py explicitly before training; CPU preflight never computes embeddings.\n",
+  "scope": {
+    "cpu_data_imports": true,
+    "new_raw_prepared_view_used": true,
+    "gpu_precomputation": false,
+    "policy_training": false,
+    "text_cache_required_explicitly": true
+  }
+}

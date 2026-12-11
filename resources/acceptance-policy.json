@@ -1,0 +1,104 @@
+{
+  "schema": "humanoiddojo-current-acceptance-policy-v1",
+  "updated_utc": "2026-12-10T18:20:09.622589+00:00",
+  "reference_commit": "bbe7659c36217ceb8dddc7bd1b8e72df3f73090c",
+  "required_methods": [
+    "XR1",
+    "Psi0",
+    "pi05",
+    "GR00T",
+    "FastWAM",
+    "XiaomiXR1"
+  ],
+  "benchmark_suites": [
+    "main",
+    "dex",
+    "tac"
+  ],
+  "benchmark_requirements": [
+    "training",
+    "checkpoint_reload",
+    "closed_loop_evaluation",
+    "scoring"
+  ],
+  "real_requirements": [
+    "deployment_software_startup",
+    "collection_software_startup_and_offline_data",
+    "training"
+  ],
+  "real_scoring_required": false,
+  "real_live_hardware_required": false,
+  "real_hardware_scope": "User selected software startup and offline data checks only; no live robot connection",
+  "accepted_recorded_training_cases": [
+    {
+      "model": "GR00T",
+      "suite": "main",
+      "task": "H10",
+      "updates_each": 2,
+      "decision": "passed_by_explicit_user_acceptance",
+      "criterion": "User accepts this measured difference as passing after original-repeat self-variation controls",
+      "max_abs_difference": 0.0001973174512386322,
+      "original_repeat_max_abs_difference": 0.00019949628040194511,
+      "strict_tensor_equality": false,
+      "evidence": "validation/simplification/GR00T-comparison.json",
+      "evidence_sha256": "2aaf52e38d685cb7d1ddb47e82a177a482034940426a85b30946be627710ce7e",
+      "control": "validation/simplification/GR00T-original-repeat-comparison.json",
+      "control_sha256": "a5d99f59a1b988b2a6f79069ac2fbe0c454b1cac57c7f659332b371789325850"
+    },
+    {
+      "model": "FastWAM",
+      "suite": "main",
+      "task": "H10",
+      "updates_each": 2,
+      "decision": "passed_by_explicit_user_acceptance",
+      "criterion": "User accepts this measured difference as passing after original-repeat self-variation controls",
+      "max_abs_difference": 0.00048828125,
+      "original_repeat_max_abs_difference": 0.00048828125,
+      "strict_tensor_equality": false,
+      "evidence": "validation/simplification/FastWAM-comparison.json",
+      "evidence_sha256": "4ea0a1f5df39b2ff35600d85be145e83c96e58a4658e3779eae8143b072a506e",
+      "control": "validation/simplification/FastWAM-original-repeat-comparison.json",
+      "control_sha256": "b611678cbb8a31f5b3af047cbc677c54730034a5275321376ddb64d18bcbab55"
+    },
+    {
+      "model": "XiaomiXR1",
+      "suite": "main",
+      "task": "H10",
+      "updates_each": 2,
+      "decision": "passed_by_explicit_user_acceptance",
+      "criterion": "User accepts this measured difference as passing after original-repeat self-variation controls",
+      "max_abs_difference": 3.814697265625e-06,
+      "original_repeat_max_abs_difference": 3.814697265625e-06,
+      "strict_tensor_equality": false,
+      "evidence": "validation/simplification/XiaomiXR1-comparison.json",
+      "evidence_sha256": "8bcc9a51a1ae7372cd6e100bc5b32e20a6f0b3df55ac9e062044ec532344db24",
+      "control": "validation/simplification/XiaomiXR1-original-repeat-comparison.json",
+      "control_sha256": "678bf33260923b8c9852644bbba18e2692a3f6ec909a4f2047304fd06de85eab"
+    }
+  ],
+  "decision_limits": "Approves the listed measured H10 two-update cases only; raw strict-equality results are retained and no full-suite/long-training acceptance is inferred",
+  "current_quick_acceptance": {
+    "requested_by_user": true,
+    "episodes_per_training_check": 10,
+    "optimizer_updates": 3,
+    "predictions_after_native_checkpoint_reload": 3,
+    "scope": "Software and short before/after behavior checks; not full benchmark success rates or long-training convergence",
+    "preserve_existing_fps": true,
+    "same_episode_selection_before_after": true,
+    "same_loss_optimizer_and_scheduler": true,
+    "formal_recipes_retained": true,
+    "supersedes_planned_50_update_and_full180s_acceptance_jobs": true,
+    "main_prior_accepted_cases_retained": true,
+    "short_training_health_assertions_preserved": true,
+    "real_live_hardware_or_scoring_added": false
+  },
+  "confirmed_tactile_data_source": {
+    "server": "115.191.40.142:48655",
+    "root": "/gaozt-test1/guoerxin/guobench/Dataset.v4/Humanoid-Tac",
+    "user_confirmed": true,
+    "prior_input_content_verified_identical": true,
+    "evidence": "validation/simplification/tactile-source-provenance-audit.json",
+    "prior_run_paths_retained": true,
+    "training_repeated": false
+  }
+}

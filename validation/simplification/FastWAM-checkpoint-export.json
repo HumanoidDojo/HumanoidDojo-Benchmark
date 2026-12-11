@@ -1,0 +1,34 @@
+{
+  "schema": "humanoiddojo-evaluation-export-v1",
+  "model": "FastWAM",
+  "suite": "Main",
+  "training_manifest": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/fastwam-two-update/checkpoint-manifest.json",
+  "training_manifest_sha256": "682fbef1597b49ded0fc9fa430ab77c7d266387ad68e17007de300dff5743489",
+  "training_report_sha256": "91ad020f208be422cf21c086ef44df1760534c6b4a1501ca8f210c789df586b2",
+  "completed_optimizer_steps": 2,
+  "checkpoint": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/fastwam-export/checkpoint",
+  "model_config": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/fastwam-export/model.json",
+  "files": [
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/fastwam-two-update/checkpoints/weights/step_000002.pt",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/fastwam-export/checkpoint/model.pt",
+      "sha256": "1dc02d57a3d422e8f9b9be13b7e07ebbc49c5fae2b04cb51de34993d1eed29bd",
+      "bytes": 12042313209
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/fastwam-two-update/effective-config.yaml",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/fastwam-export/checkpoint/config.yaml",
+      "sha256": "a9b168d2859b6a577b2ee692e54eea9a016df4fc58e7bd92f5332e3fb64eb8dd",
+      "bytes": 4499
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/fastwam-two-update/dataset_stats.json",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/fastwam-export/checkpoint/dataset_stats.json",
+      "sha256": "5eab4f4ce79ab1438ff19f55f238a13e9234c5fe8323d158f0ddeade1fb2a3e8",
+      "bytes": 366747
+    }
+  ],
+  "transformations": [],
+  "evaluation_reload_validated": false,
+  "statistics_recomputed": false
+}

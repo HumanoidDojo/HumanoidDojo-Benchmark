@@ -1,0 +1,1965 @@
+{
+  "schema": "humanoiddojo-original-wuji-inference-source-v1",
+  "origins": [
+    {
+      "alias": "xr1",
+      "snapshot": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204",
+      "files": 107,
+      "historically_matched_source_files": 105,
+      "manifest_sha256": "e7ffbdd43321496a9c5ace07ab38224d99bd89c9f4654b33201fd4a950ad66eb",
+      "evidence": "evidence/xr1-deployment-manifest.json"
+    },
+    {
+      "alias": "psi0",
+      "snapshot": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202",
+      "files": 107,
+      "historically_matched_source_files": 107,
+      "manifest_sha256": "1b9c476e6691b4661791b81b462cbe069c33dba1c0b17f58b8adcea2fa899caa",
+      "evidence": "evidence/psi0-code-checksums.json"
+    }
+  ],
+  "files": [
+    {
+      "path": "xr1/LICENSE.XR-1",
+      "bytes": 695,
+      "sha256": "abafad282966e08882d2210a7696dfd34f38a422b87d642d05b5e13ff2b4679d",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/LICENSE.XR-1",
+      "historical_manifest_key": "code/LICENSE.XR-1",
+      "historical_manifest_match": false,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/LICENSE.encoder",
+      "bytes": 11357,
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/LICENSE.encoder",
+      "historical_manifest_key": "code/LICENSE.encoder",
+      "historical_manifest_match": false,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/bench2dex_fusion.py",
+      "bytes": 1982,
+      "sha256": "7ef7d5f1d489ae536fa1ba6817d94b587991c5781e0a52cfe72a839b0978558a",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/bench2dex_fusion.py",
+      "historical_manifest_key": "code/bench2dex_fusion.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/checkpoint_io.py",
+      "bytes": 716,
+      "sha256": "852746218a9ec9a84c386f01bdfd9960644aa6be2ed91635f6901982d7d4e29f",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/checkpoint_io.py",
+      "historical_manifest_key": "code/checkpoint_io.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/dex_entry.py",
+      "bytes": 13839,
+      "sha256": "3ded4ae8c78d4a0c7b8cab8a385316608c4be95a417bfd596d1f2cb39f626998",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/dex_entry.py",
+      "historical_manifest_key": "code/dex_entry.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/h01_data.py",
+      "bytes": 10704,
+      "sha256": "b03cabea686e02993c9fe58176ba49471228e50782a728f062468b1c74325472",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/h01_data.py",
+      "historical_manifest_key": "code/h01_data.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/h01_training.py",
+      "bytes": 24580,
+      "sha256": "f94756134c5b4d0a158cb067e75ae4f7e9f7e640deceb6748b971f9e1000db3b",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/h01_training.py",
+      "historical_manifest_key": "code/h01_training.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/modeling_xr1_stage2.original.py",
+      "bytes": 60186,
+      "sha256": "7674ca443a002958c597b3916b444fbf00003f0ca09d4836ef1928c5e8561895",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/modeling_xr1_stage2.original.py",
+      "historical_manifest_key": "code/modeling_xr1_stage2.original.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/modeling_xr1_stage2.py",
+      "bytes": 61472,
+      "sha256": "46f6fc19bfc99991989564b0690662a532b2509bf6e4de028d11898eec674ba7",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/modeling_xr1_stage2.py",
+      "historical_manifest_key": "code/modeling_xr1_stage2.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/deploy/real_robot/root_path.py",
+      "bytes": 227,
+      "sha256": "530a1ba4506bcf7e67bae9298c10cf4b8537f40f5a14964c2568f09adb0da3bd",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/deploy/real_robot/root_path.py",
+      "historical_manifest_key": "code/source/deploy/real_robot/root_path.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/__init__.py",
+      "bytes": 7564,
+      "sha256": "76783a1a95526920dbbbb350076f6e36e67bbc2d04a51b08969ddacfb4a50140",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/__init__.py",
+      "historical_manifest_key": "code/source/lerobot/__init__.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/__version__.py",
+      "bytes": 834,
+      "sha256": "beb2aa5d785c7e7ccbcb910ec4688e2868423458e2a1aac7fd76c1e1a182a470",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/__version__.py",
+      "historical_manifest_key": "code/source/lerobot/__version__.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/constants.py",
+      "bytes": 1625,
+      "sha256": "e76383969fa50b9b4b0deeafef11a049bcdcbbbc744ac1de32522b3f81c1b3a9",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/constants.py",
+      "historical_manifest_key": "code/source/lerobot/common/constants.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/datasets/Humanoid_lerobot_dataset.py",
+      "bytes": 40465,
+      "sha256": "00fe97ce2b9e0900a84c55215753bfaca71daef64b6ad040ea84b735f6427cf6",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/datasets/Humanoid_lerobot_dataset.py",
+      "historical_manifest_key": "code/source/lerobot/common/datasets/Humanoid_lerobot_dataset.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/datasets/backward_compatibility.py",
+      "bytes": 3021,
+      "sha256": "cfe568207eed7c2eb656de952aeee8362bebec4334f61ccc32b0bcb5b657e01d",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/datasets/backward_compatibility.py",
+      "historical_manifest_key": "code/source/lerobot/common/datasets/backward_compatibility.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/datasets/compute_stats.py",
+      "bytes": 9246,
+      "sha256": "cac4bcb3979fa4dadf38a15daaf5cfecb1cc76b2c8ed3862730b389a24d86388",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/datasets/compute_stats.py",
+      "historical_manifest_key": "code/source/lerobot/common/datasets/compute_stats.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/datasets/ego4d_dataset.py",
+      "bytes": 6573,
+      "sha256": "5992a68cdd044f622deffa3eb154b5f98579489f0fd9d21b3f69e1de363f74a2",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/datasets/ego4d_dataset.py",
+      "historical_manifest_key": "code/source/lerobot/common/datasets/ego4d_dataset.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/datasets/factory.py",
+      "bytes": 11365,
+      "sha256": "2fef761e7a66282fdcb2a4e78324a41ca7c3c1eebe7e7d4c99f02780af1dd907",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/datasets/factory.py",
+      "historical_manifest_key": "code/source/lerobot/common/datasets/factory.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/datasets/image_writer.py",
+      "bytes": 6285,
+      "sha256": "9ef3600e6906e5c9ab2a200cd72c8a2c58cd901bdbd50594f67dd5face440760",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/datasets/image_writer.py",
+      "historical_manifest_key": "code/source/lerobot/common/datasets/image_writer.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/datasets/lerobot_dataset.py",
+      "bytes": 51341,
+      "sha256": "490d2c4a673793845575df1e89026c906cd5b3f9314b24d678906543b32441e9",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/datasets/lerobot_dataset.py",
+      "historical_manifest_key": "code/source/lerobot/common/datasets/lerobot_dataset.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/datasets/online_buffer.py",
+      "bytes": 17708,
+      "sha256": "d249b0d221418e7538bba8e20b4f46b44f6c144c84463b3c15921eda70903a19",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/datasets/online_buffer.py",
+      "historical_manifest_key": "code/source/lerobot/common/datasets/online_buffer.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/datasets/push_dataset_to_hub/utils.py",
+      "bytes": 5022,
+      "sha256": "4aa7b52060ffde829bc736a0c5525f0dc6d6edfff4ec64616934b396acb7d66f",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/datasets/push_dataset_to_hub/utils.py",
+      "historical_manifest_key": "code/source/lerobot/common/datasets/push_dataset_to_hub/utils.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/datasets/sampler.py",
+      "bytes": 2377,
+      "sha256": "a093a78002b5e5a5d460566e060e2acbc9aa5e9f2e283dac128985c499679397",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/datasets/sampler.py",
+      "historical_manifest_key": "code/source/lerobot/common/datasets/sampler.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/datasets/transforms.py",
+      "bytes": 9686,
+      "sha256": "00353641da718d009eebf5282baf8369247874101fd140f0507d37fca0572cea",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/datasets/transforms.py",
+      "historical_manifest_key": "code/source/lerobot/common/datasets/transforms.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/datasets/utils.py",
+      "bytes": 34750,
+      "sha256": "9cefb10b2e34276bb5d4b38b0ad35c470271c2dba008615d4743a5ea53782f02",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/datasets/utils.py",
+      "historical_manifest_key": "code/source/lerobot/common/datasets/utils.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/datasets/v2/batch_convert_dataset_v1_to_v2.py",
+      "bytes": 43024,
+      "sha256": "c142827674743599d3e9a5a5d6818dbdc085eabfeb50c6324e55047aa3ef689d",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/datasets/v2/batch_convert_dataset_v1_to_v2.py",
+      "historical_manifest_key": "code/source/lerobot/common/datasets/v2/batch_convert_dataset_v1_to_v2.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/datasets/v2/convert_dataset_v1_to_v2.py",
+      "bytes": 24969,
+      "sha256": "0413fe2c349bdaccb2379be2272be561241c4d586b39e220a9f47475e13b3cbc",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/datasets/v2/convert_dataset_v1_to_v2.py",
+      "historical_manifest_key": "code/source/lerobot/common/datasets/v2/convert_dataset_v1_to_v2.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/datasets/v21/_remove_language_instruction.py",
+      "bytes": 3225,
+      "sha256": "41929fa6389b493ec15beaea83acc39c2c74e34fe8210c767eea70e4526ccdce",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/datasets/v21/_remove_language_instruction.py",
+      "historical_manifest_key": "code/source/lerobot/common/datasets/v21/_remove_language_instruction.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/datasets/v21/batch_convert_dataset_v20_to_v21.py",
+      "bytes": 1833,
+      "sha256": "faef9ce957a1ef43326b579c3f33236bbe8c9e369cdd8c826d6256c0f5f3e1c6",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/datasets/v21/batch_convert_dataset_v20_to_v21.py",
+      "historical_manifest_key": "code/source/lerobot/common/datasets/v21/batch_convert_dataset_v20_to_v21.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/datasets/v21/convert_dataset_v20_to_v21.py",
+      "bytes": 3745,
+      "sha256": "e4cf74c3bc5439fabfe1f3bb2edca868410254559850c7979feab8a0f5c02f04",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/datasets/v21/convert_dataset_v20_to_v21.py",
+      "historical_manifest_key": "code/source/lerobot/common/datasets/v21/convert_dataset_v20_to_v21.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/datasets/v21/convert_stats.py",
+      "bytes": 4570,
+      "sha256": "9a8d9f381a2e06288e8bee48d36f42fbb29a962976580fa9aca4759758e06d38",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/datasets/v21/convert_stats.py",
+      "historical_manifest_key": "code/source/lerobot/common/datasets/v21/convert_stats.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/datasets/video_utils.py",
+      "bytes": 15707,
+      "sha256": "6b44e0cbe298438af99308354b903f0d6da011a8ba65ad80bf4740d18bcd7f90",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/datasets/video_utils.py",
+      "historical_manifest_key": "code/source/lerobot/common/datasets/video_utils.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/envs/__init__.py",
+      "bytes": 74,
+      "sha256": "2db2c3e5ef3e533616b2a7be52a1be20273032ecf9bb9b13eacbe36579e3fe26",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/envs/__init__.py",
+      "historical_manifest_key": "code/source/lerobot/common/envs/__init__.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/envs/configs.py",
+      "bytes": 4625,
+      "sha256": "162d67f531130196439859d4d48b22d4f42c6c5951056b57c17aedc18a430862",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/envs/configs.py",
+      "historical_manifest_key": "code/source/lerobot/common/envs/configs.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/envs/factory.py",
+      "bytes": 2457,
+      "sha256": "69cd5c4c52aa33ef253a069372d8996bf378c936b6734be3e8914c6fb8ebe58b",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/envs/factory.py",
+      "historical_manifest_key": "code/source/lerobot/common/envs/factory.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/envs/utils.py",
+      "bytes": 3687,
+      "sha256": "c0804e04cde222ef2d57544d8b4fec07622fc7ec7cbbe9fed27c8883d6b955c9",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/envs/utils.py",
+      "historical_manifest_key": "code/source/lerobot/common/envs/utils.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/optim/__init__.py",
+      "bytes": 59,
+      "sha256": "e87df7cce173a514b6dd9cb13cf43f29bfd9aef2c1cd640fcb4c35529c7df9d4",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/optim/__init__.py",
+      "historical_manifest_key": "code/source/lerobot/common/optim/__init__.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/optim/factory.py",
+      "bytes": 1659,
+      "sha256": "02bd16a99e9daf896b4a0ef2857852ffdd6729099c253475558708ad9c5e448c",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/optim/factory.py",
+      "historical_manifest_key": "code/source/lerobot/common/optim/factory.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/optim/optimizers.py",
+      "bytes": 3700,
+      "sha256": "a0f4aa72b3f455bf23e22f50f60c14d15908cf1937a264a0dc28f3e38ea0cc21",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/optim/optimizers.py",
+      "historical_manifest_key": "code/source/lerobot/common/optim/optimizers.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/optim/schedulers.py",
+      "bytes": 4490,
+      "sha256": "8fb1d655106e00dda643a3e75798715a3e3a0d89c5682dfd9a277bc26400173e",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/optim/schedulers.py",
+      "historical_manifest_key": "code/source/lerobot/common/optim/schedulers.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/policies/__init__.py",
+      "bytes": 212,
+      "sha256": "67f0d1846415c3daf09a56b2c4009283c17b27eeb4c5e57033075741082ac623",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/policies/__init__.py",
+      "historical_manifest_key": "code/source/lerobot/common/policies/__init__.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/policies/factory.py",
+      "bytes": 9883,
+      "sha256": "5e7d53dfc9f67ff5eac0a7a9eb0df15ecd127928c62ef33a116d9427e940e6f7",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/policies/factory.py",
+      "historical_manifest_key": "code/source/lerobot/common/policies/factory.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/policies/normalize.py",
+      "bytes": 12578,
+      "sha256": "b266de275633ae8b636b59cb563b55b36a50d48ad8637e686a82fed72cffed56",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/policies/normalize.py",
+      "historical_manifest_key": "code/source/lerobot/common/policies/normalize.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/policies/pi0/configuration_pi0.py",
+      "bytes": 5088,
+      "sha256": "3692966bb8d579f4b6875fd9a32f1dda81418421e3beb7020d6c2a9ccbfeb6ce",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/policies/pi0/configuration_pi0.py",
+      "historical_manifest_key": "code/source/lerobot/common/policies/pi0/configuration_pi0.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/policies/pi0/conversion_scripts/benchmark.py",
+      "bytes": 1898,
+      "sha256": "aae4fabfe5c0d86ea2388aa601667260b0cdf2484a7b3d603efbf05403102c4d",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/policies/pi0/conversion_scripts/benchmark.py",
+      "historical_manifest_key": "code/source/lerobot/common/policies/pi0/conversion_scripts/benchmark.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/policies/pi0/conversion_scripts/compare_with_jax.py",
+      "bytes": 3972,
+      "sha256": "580c8d57a1cfdd32eaefa938b99e327ed3f6ddcf72ec101b13feafb38c6b2030",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/policies/pi0/conversion_scripts/compare_with_jax.py",
+      "historical_manifest_key": "code/source/lerobot/common/policies/pi0/conversion_scripts/compare_with_jax.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/policies/pi0/conversion_scripts/conversion_utils.py",
+      "bytes": 2048,
+      "sha256": "c8ac034986385f7ea7c35c05e818a9a18498572b33d562830f1e039c60b30e5c",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/policies/pi0/conversion_scripts/conversion_utils.py",
+      "historical_manifest_key": "code/source/lerobot/common/policies/pi0/conversion_scripts/conversion_utils.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/policies/pi0/conversion_scripts/convert_pi0_to_hf_lerobot.py",
+      "bytes": 21213,
+      "sha256": "990274a0a43fe301babb4b1ac4817509290ecc8ae4d04abcf7a46849e28d85f1",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/policies/pi0/conversion_scripts/convert_pi0_to_hf_lerobot.py",
+      "historical_manifest_key": "code/source/lerobot/common/policies/pi0/conversion_scripts/convert_pi0_to_hf_lerobot.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/policies/pi0/flex_attention.py",
+      "bytes": 4195,
+      "sha256": "46fca3e56f987c1062039265544d172f910369d422b17ada3f7b2657afa402f9",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/policies/pi0/flex_attention.py",
+      "historical_manifest_key": "code/source/lerobot/common/policies/pi0/flex_attention.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/policies/pi0/modeling_pi0.py",
+      "bytes": 51274,
+      "sha256": "5a57ab29e956207989aa055cd81d5e6192f901203d0dfb0260eaf91764e9073d",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/policies/pi0/modeling_pi0.py",
+      "historical_manifest_key": "code/source/lerobot/common/policies/pi0/modeling_pi0.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/policies/pi0/paligemma_with_expert.py",
+      "bytes": 17661,
+      "sha256": "765186224b2d1e09a126918fef52399f12d4cfbb91f067b0a494e34b790b33d0",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/policies/pi0/paligemma_with_expert.py",
+      "historical_manifest_key": "code/source/lerobot/common/policies/pi0/paligemma_with_expert.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/policies/pretrained.py",
+      "bytes": 8361,
+      "sha256": "07a78b03e13dfcfe3b6ca602786395f3fb620ee5d9101b4dc23c654dc3bec7c6",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/policies/pretrained.py",
+      "historical_manifest_key": "code/source/lerobot/common/policies/pretrained.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/policies/utils.py",
+      "bytes": 2354,
+      "sha256": "8c917a23d6b19c43de623b47e6d080b00e7d86b683661e95ca240e9e7df53e95",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/policies/utils.py",
+      "historical_manifest_key": "code/source/lerobot/common/policies/utils.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/policies/xr1/configuration_xr1_stage1.py",
+      "bytes": 4725,
+      "sha256": "c946a650985885ce08e0e818d1837cae246e7256a2f935347e46488d7240efa2",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/policies/xr1/configuration_xr1_stage1.py",
+      "historical_manifest_key": "code/source/lerobot/common/policies/xr1/configuration_xr1_stage1.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/policies/xr1/configuration_xr1_stage2.py",
+      "bytes": 6323,
+      "sha256": "22294a28fa58a5111165df5a6b23bc5811c4a9048821f3c2a6a43ce973a0045a",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/policies/xr1/configuration_xr1_stage2.py",
+      "historical_manifest_key": "code/source/lerobot/common/policies/xr1/configuration_xr1_stage2.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/policies/xr1/cross_stage_function/common_func.py",
+      "bytes": 7487,
+      "sha256": "22e07586fe0eec980b9808cdbe1939569cabd1f04fd775755614cf42d8c49c84",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/policies/xr1/cross_stage_function/common_func.py",
+      "historical_manifest_key": "code/source/lerobot/common/policies/xr1/cross_stage_function/common_func.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/policies/xr1/cross_stage_function/cross_stage.py",
+      "bytes": 33011,
+      "sha256": "038fd82c71b1f5a9772ea21ee6d1ea35a6cdd2ea40d48f5cc373b9822618004d",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/policies/xr1/cross_stage_function/cross_stage.py",
+      "historical_manifest_key": "code/source/lerobot/common/policies/xr1/cross_stage_function/cross_stage.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/policies/xr1/cross_stage_function/cross_stage_module.py",
+      "bytes": 31427,
+      "sha256": "668118bba6171724fdcd359fe755031f4c8f63f26d22c954bfb3247d73f33d5c",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/policies/xr1/cross_stage_function/cross_stage_module.py",
+      "historical_manifest_key": "code/source/lerobot/common/policies/xr1/cross_stage_function/cross_stage_module.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/policies/xr1/modeling_xr1_stage1.py",
+      "bytes": 66243,
+      "sha256": "4d3b65c0ba0749cfbaef05f731ef6d509ddc98f1cd98818d88345dc5baa39be0",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/policies/xr1/modeling_xr1_stage1.py",
+      "historical_manifest_key": "code/source/lerobot/common/policies/xr1/modeling_xr1_stage1.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/policies/xr1/modeling_xr1_stage2.py",
+      "bytes": 61472,
+      "sha256": "46f6fc19bfc99991989564b0690662a532b2509bf6e4de028d11898eec674ba7",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/policies/xr1/modeling_xr1_stage2.py",
+      "historical_manifest_key": "code/source/lerobot/common/policies/xr1/modeling_xr1_stage2.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/policies/xr1/paligemma_with_expert.py",
+      "bytes": 16608,
+      "sha256": "26fddbd14f9f0292f220dd79920feaa87485fbdc04bbeb12e6aa504edb9683fd",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/policies/xr1/paligemma_with_expert.py",
+      "historical_manifest_key": "code/source/lerobot/common/policies/xr1/paligemma_with_expert.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/robot_devices/cameras/configs.py",
+      "bytes": 3321,
+      "sha256": "9bc374218cfbf987396566af1d00be0fb8d21e22078645f8009ea8c1a53cd981",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/robot_devices/cameras/configs.py",
+      "historical_manifest_key": "code/source/lerobot/common/robot_devices/cameras/configs.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/robot_devices/cameras/intelrealsense.py",
+      "bytes": 19190,
+      "sha256": "883fe241a38b2284cc519977b6cce25338baa8d4487431fd6334a391e3d197f1",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/robot_devices/cameras/intelrealsense.py",
+      "historical_manifest_key": "code/source/lerobot/common/robot_devices/cameras/intelrealsense.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/robot_devices/cameras/opencv.py",
+      "bytes": 18520,
+      "sha256": "96f401a2422384eaf55f67ea395c70fa330ffbcb563efada26f25138ee6b96ce",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/robot_devices/cameras/opencv.py",
+      "historical_manifest_key": "code/source/lerobot/common/robot_devices/cameras/opencv.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/robot_devices/cameras/utils.py",
+      "bytes": 1590,
+      "sha256": "272e3ddfcb40f7aefd26fda1bf056370686aba58f8a5d24985672ba013394043",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/robot_devices/cameras/utils.py",
+      "historical_manifest_key": "code/source/lerobot/common/robot_devices/cameras/utils.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/robot_devices/control_configs.py",
+      "bytes": 6669,
+      "sha256": "ee249c729d9d424da690b168edc75a251cb12f7c9cb3efa2aed24ceaf725bc65",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/robot_devices/control_configs.py",
+      "historical_manifest_key": "code/source/lerobot/common/robot_devices/control_configs.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/robot_devices/control_utils.py",
+      "bytes": 11069,
+      "sha256": "0100be6333ae2654cb823ec07edff359b0dda70dda1a1b1b51b9bd4d5321b95e",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/robot_devices/control_utils.py",
+      "historical_manifest_key": "code/source/lerobot/common/robot_devices/control_utils.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/robot_devices/motors/configs.py",
+      "bytes": 591,
+      "sha256": "ccb4533d5f3af89f8989d075ee1e0e0466deef6faa21813e3f58b931fd3c501e",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/robot_devices/motors/configs.py",
+      "historical_manifest_key": "code/source/lerobot/common/robot_devices/motors/configs.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/robot_devices/motors/dynamixel.py",
+      "bytes": 35651,
+      "sha256": "148fcec75e2dc16afc7359e08843f17d86aab738047cac885bf526e7fa687723",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/robot_devices/motors/dynamixel.py",
+      "historical_manifest_key": "code/source/lerobot/common/robot_devices/motors/dynamixel.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/robot_devices/motors/feetech.py",
+      "bytes": 36337,
+      "sha256": "ddd6ca16829b92518fc218d66c921dde7e9570892be921e0dc652427232752de",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/robot_devices/motors/feetech.py",
+      "historical_manifest_key": "code/source/lerobot/common/robot_devices/motors/feetech.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/robot_devices/motors/utils.py",
+      "bytes": 1605,
+      "sha256": "9b0765acd550baf69db0ce90677326fb1fd86201048b17435a1c380c4aad255c",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/robot_devices/motors/utils.py",
+      "historical_manifest_key": "code/source/lerobot/common/robot_devices/motors/utils.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/robot_devices/robots/configs.py",
+      "bytes": 19574,
+      "sha256": "e2c87089c3e7f23bc8a4782dbd0e5e9c1ad54c57c1e9ec25554dfa5db281af9a",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/robot_devices/robots/configs.py",
+      "historical_manifest_key": "code/source/lerobot/common/robot_devices/robots/configs.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/robot_devices/robots/dynamixel_calibration.py",
+      "bytes": 6708,
+      "sha256": "6f449edf350cd87f6456e9a91770305e6e03ce5162952e8b385d69583a9ccf14",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/robot_devices/robots/dynamixel_calibration.py",
+      "historical_manifest_key": "code/source/lerobot/common/robot_devices/robots/dynamixel_calibration.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/robot_devices/robots/feetech_calibration.py",
+      "bytes": 20301,
+      "sha256": "80e406d3a54a083d3a7c11985c6f5d6a9aa7aa580d9ddbbe363070ff0ff6af72",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/robot_devices/robots/feetech_calibration.py",
+      "historical_manifest_key": "code/source/lerobot/common/robot_devices/robots/feetech_calibration.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/robot_devices/robots/manipulator.py",
+      "bytes": 27046,
+      "sha256": "87b2b3ef093803e7d0fea131c324be01498155e116bc7897fdc728126b2cfc76",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/robot_devices/robots/manipulator.py",
+      "historical_manifest_key": "code/source/lerobot/common/robot_devices/robots/manipulator.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/robot_devices/robots/stretch.py",
+      "bytes": 7561,
+      "sha256": "0544c9c0a9c34f39b03d74f518641eb43205c65cf422fcc8dc26d831f031944d",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/robot_devices/robots/stretch.py",
+      "historical_manifest_key": "code/source/lerobot/common/robot_devices/robots/stretch.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/robot_devices/robots/utils.py",
+      "bytes": 2034,
+      "sha256": "86b7d9ba624ea977bf45197a90db30d63f8be9634a9fb2dcce3cc6baa071dcc0",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/robot_devices/robots/utils.py",
+      "historical_manifest_key": "code/source/lerobot/common/robot_devices/robots/utils.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/robot_devices/utils.py",
+      "bytes": 1604,
+      "sha256": "76ab162a6aac3ee08c48837e29686410f94d39b1056ef9fc33c96ca9b6ea59ba",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/robot_devices/utils.py",
+      "historical_manifest_key": "code/source/lerobot/common/robot_devices/utils.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/utils/benchmark.py",
+      "bytes": 2732,
+      "sha256": "cf57a55c92a84e393d273f6665876b24d9db5341f178614e9e9c1186a2dbc065",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/utils/benchmark.py",
+      "historical_manifest_key": "code/source/lerobot/common/utils/benchmark.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/utils/hub.py",
+      "bytes": 8401,
+      "sha256": "2dd536777c0b0cddd52ad3d1bd1566be3c1ccd150f3e8992c6d6e92ea7edba95",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/utils/hub.py",
+      "historical_manifest_key": "code/source/lerobot/common/utils/hub.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/utils/import_utils.py",
+      "bytes": 2648,
+      "sha256": "30bb90a03feefe1dc350e1c4853e3d98efd1fb39c58021a54dd38f8a924dc352",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/utils/import_utils.py",
+      "historical_manifest_key": "code/source/lerobot/common/utils/import_utils.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/utils/io_utils.py",
+      "bytes": 4418,
+      "sha256": "1b8a281519769e3ab57683f735848682454e14d6df699d5ef642d8461608b223",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/utils/io_utils.py",
+      "historical_manifest_key": "code/source/lerobot/common/utils/io_utils.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/utils/logging_utils.py",
+      "bytes": 5241,
+      "sha256": "d97ab5202bd20300869b0950b5460ab3a37ccfb1712522df317d377593bad67d",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/utils/logging_utils.py",
+      "historical_manifest_key": "code/source/lerobot/common/utils/logging_utils.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/utils/random_utils.py",
+      "bytes": 7097,
+      "sha256": "ff80dbacd959631924d21d129a1fe9b4435ddbe02b94fc1d26d05be420ef1fe1",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/utils/random_utils.py",
+      "historical_manifest_key": "code/source/lerobot/common/utils/random_utils.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/utils/train_utils.py",
+      "bytes": 6211,
+      "sha256": "f1ffb366ba4691f74bd073c324ab70e948d219b2f6ec23e3f4d54c5ba0317a2a",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/utils/train_utils.py",
+      "historical_manifest_key": "code/source/lerobot/common/utils/train_utils.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/utils/utils.py",
+      "bytes": 6868,
+      "sha256": "fdc243a488e106037a9ee84415dfcb9f48beb530261fb1150ba90617bd3c7c38",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/utils/utils.py",
+      "historical_manifest_key": "code/source/lerobot/common/utils/utils.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/common/utils/wandb_utils.py",
+      "bytes": 4732,
+      "sha256": "660bd34f185a9da9cf7c930b8f30f9b644267869e73bfb08a82f08608abd8f0d",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/common/utils/wandb_utils.py",
+      "historical_manifest_key": "code/source/lerobot/common/utils/wandb_utils.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/configs/default.py",
+      "bytes": 2878,
+      "sha256": "a3b6d5a9f9f84d212e951bb91f352858a1c8e334f64c853411712c882518e69e",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/configs/default.py",
+      "historical_manifest_key": "code/source/lerobot/configs/default.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/configs/eval.py",
+      "bytes": 3827,
+      "sha256": "3645c42960e63b914505e1f29da2442724f97b57da3bfaa118d0bc4f1eb8668a",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/configs/eval.py",
+      "historical_manifest_key": "code/source/lerobot/configs/eval.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/configs/parser.py",
+      "bytes": 4737,
+      "sha256": "f245a66ab45ebfc0cef324b678bba2d34f9bf7d21e53a9872e63f3815d0342df",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/configs/parser.py",
+      "historical_manifest_key": "code/source/lerobot/configs/parser.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/configs/policies.py",
+      "bytes": 5326,
+      "sha256": "552f1049a0af707b6dabfea0136e1bc4aaca7c2a574215bd4eb8831f50a95f8d",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/configs/policies.py",
+      "historical_manifest_key": "code/source/lerobot/configs/policies.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/configs/train.py",
+      "bytes": 7868,
+      "sha256": "4356db81627e1fec296ddd81ada60e8e844a903794d306f5f8f7bb35c9683557",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/configs/train.py",
+      "historical_manifest_key": "code/source/lerobot/configs/train.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/configs/types.py",
+      "bytes": 611,
+      "sha256": "5d81436ce4004da261a9dbedd5803056b79221e73a82c2205b03e505a0c8dc80",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/configs/types.py",
+      "historical_manifest_key": "code/source/lerobot/configs/types.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/scripts/configure_motor.py",
+      "bytes": 6636,
+      "sha256": "b0588b9c658a8a18295ee560b09ab8233ec3f584ca29fcf56a108a4eb4655d69",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/scripts/configure_motor.py",
+      "historical_manifest_key": "code/source/lerobot/scripts/configure_motor.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/scripts/control_robot.py",
+      "bytes": 12284,
+      "sha256": "fdc1fe1b33d244319b89eca515ca4352fd8895b9365f4d7b992178496156c1eb",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/scripts/control_robot.py",
+      "historical_manifest_key": "code/source/lerobot/scripts/control_robot.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/scripts/control_sim_robot.py",
+      "bytes": 18977,
+      "sha256": "7d5c7aa91788e3d96c162c1f2f0a6166a870a2ceb0e0f1b276bc7e927ca6aa4b",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/scripts/control_sim_robot.py",
+      "historical_manifest_key": "code/source/lerobot/scripts/control_sim_robot.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/scripts/display_sys_info.py",
+      "bytes": 2772,
+      "sha256": "2489004a336847fccedaae560a241041fec964ad9042590b3b7e1d4d97795b66",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/scripts/display_sys_info.py",
+      "historical_manifest_key": "code/source/lerobot/scripts/display_sys_info.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/scripts/eval.py",
+      "bytes": 19739,
+      "sha256": "cd4ce79d1e05733828b9b8fd1cad566e7af1cfe85ee26d7d83d3ce9fbca5ace0",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/scripts/eval.py",
+      "historical_manifest_key": "code/source/lerobot/scripts/eval.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/scripts/find_motors_bus_port.py",
+      "bytes": 1421,
+      "sha256": "7ec50332b6c19dd612a357b1ea701f343f179e160c5da41c55794e49feff84ac",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/scripts/find_motors_bus_port.py",
+      "historical_manifest_key": "code/source/lerobot/scripts/find_motors_bus_port.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/scripts/push_dataset_to_hub.py",
+      "bytes": 13351,
+      "sha256": "bac767d5ea4b156ebb4f560ceac2ab0781c6b151d33cd694a4035f1f05f88254",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/scripts/push_dataset_to_hub.py",
+      "historical_manifest_key": "code/source/lerobot/scripts/push_dataset_to_hub.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/scripts/push_pretrained.py",
+      "bytes": 1885,
+      "sha256": "ed8bb24b2df7c0dc8aae7c864aa3171321572f6652285c0378dc0090a58830f3",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/scripts/push_pretrained.py",
+      "historical_manifest_key": "code/source/lerobot/scripts/push_pretrained.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/scripts/train.py",
+      "bytes": 10640,
+      "sha256": "18fc82fbdbc17eaac09a758c201c56aecd33da610b162e585234c5412bf78b57",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/scripts/train.py",
+      "historical_manifest_key": "code/source/lerobot/scripts/train.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/scripts/train_humanoid_multigpu.py",
+      "bytes": 12862,
+      "sha256": "bdca9303a1de5518d18522967030633f23155c1ef6790deab5bd91ced2ca4c5d",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/scripts/train_humanoid_multigpu.py",
+      "historical_manifest_key": "code/source/lerobot/scripts/train_humanoid_multigpu.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/scripts/visualize_dataset.py",
+      "bytes": 10473,
+      "sha256": "c879c9dd38ba93c0535760793b000c369980cf4dc4674cbf421b4a850b798e13",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/scripts/visualize_dataset.py",
+      "historical_manifest_key": "code/source/lerobot/scripts/visualize_dataset.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/scripts/visualize_dataset_html.py",
+      "bytes": 16529,
+      "sha256": "05577d4fa7489f4d973bccf5b30b61852ef39e98b2585c56079c64d740a4d72d",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/scripts/visualize_dataset_html.py",
+      "historical_manifest_key": "code/source/lerobot/scripts/visualize_dataset_html.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/source/lerobot/scripts/visualize_image_transforms.py",
+      "bytes": 4997,
+      "sha256": "4fa252c30c99f0d0cdd2378b5e9ef5d841648ddb5c9d5f9bfe6eb3acbc14fe61",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/source/lerobot/scripts/visualize_image_transforms.py",
+      "historical_manifest_key": "code/source/lerobot/scripts/visualize_image_transforms.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "xr1/tactile_token_encoder.py",
+      "bytes": 3091,
+      "sha256": "e105d02b0364cbf74da7d8fa951667fe142f419e203b54410d213adb1104b189",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code/tactile_token_encoder.py",
+      "historical_manifest_key": "code/tactile_token_encoder.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "deployment_manifest.json"
+    },
+    {
+      "path": "psi0/psi/__init__.py",
+      "bytes": 366,
+      "sha256": "7845c267fee162b6a701caaf2b661e344c7cedf2d3cd52b56e871db045becc31",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/__init__.py",
+      "historical_manifest_key": "code/psi/__init__.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/config/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/config/__init__.py",
+      "historical_manifest_key": "code/psi/config/__init__.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/config/augmentation.py",
+      "bytes": 5538,
+      "sha256": "661a24fcf852e0a1e7d2fa1f8dd39cdca35a377103e7312d0dcbdd707e0e0531",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/config/augmentation.py",
+      "historical_manifest_key": "code/psi/config/augmentation.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/config/config.py",
+      "bytes": 9245,
+      "sha256": "c18d268a7309b3797667d1d7e02a2b07ae9113fe45f231b3bddd4388d25ad2a2",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/config/config.py",
+      "historical_manifest_key": "code/psi/config/config.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/config/data_egodex.py",
+      "bytes": 1653,
+      "sha256": "828281ed88d239c539c7402cae4edd87cc6f0f2444c34a3ea04edd33492c13d7",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/config/data_egodex.py",
+      "historical_manifest_key": "code/psi/config/data_egodex.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/config/data_egoverse.py",
+      "bytes": 3320,
+      "sha256": "b97bc145ab782bb4e1650db656eee7dd62f788bb0b589d5e717769d6b5567de1",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/config/data_egoverse.py",
+      "historical_manifest_key": "code/psi/config/data_egoverse.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/config/data_he.py",
+      "bytes": 1497,
+      "sha256": "4c36bcc9bb279b6b455ecfd6e1c87d94e3b0ebffa8bd05cf9d78b9675e0417aa",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/config/data_he.py",
+      "historical_manifest_key": "code/psi/config/data_he.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/config/data_lerobot.py",
+      "bytes": 4515,
+      "sha256": "4e8a7119fe6b7ae137b1f57f10b6832bf122b38fa447c1a4ffeefadad37d77b3",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/config/data_lerobot.py",
+      "historical_manifest_key": "code/psi/config/data_lerobot.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/config/data_mix.py",
+      "bytes": 3813,
+      "sha256": "3fcbaa680ca4980c92644d36ded06ffda5186b5ace24414141e12217569d49a9",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/config/data_mix.py",
+      "historical_manifest_key": "code/psi/config/data_mix.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/config/model_act.py",
+      "bytes": 1039,
+      "sha256": "691b3caa2fa644633f82dfad99018c38c8aba2e68200aaeb323d34e24dcc457a",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/config/model_act.py",
+      "historical_manifest_key": "code/psi/config/model_act.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/config/model_dp.py",
+      "bytes": 464,
+      "sha256": "d67a7daaf9c8c46d0df7365a738db32a1160140ab652c635238264762e4cd88b",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/config/model_dp.py",
+      "historical_manifest_key": "code/psi/config/model_dp.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/config/model_psi0.py",
+      "bytes": 7293,
+      "sha256": "f380ea3cc973c2b0a7a5f010ac103a602db6518a03e718c7526699cfd3f754b3",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/config/model_psi0.py",
+      "historical_manifest_key": "code/psi/config/model_psi0.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/config/model_qwen3vl.py",
+      "bytes": 1999,
+      "sha256": "f136622e003ca6e2baa435b177050b36c19a9b1f591059ab6e88c03a4d0aee6c",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/config/model_qwen3vl.py",
+      "historical_manifest_key": "code/psi/config/model_qwen3vl.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/config/tactile.py",
+      "bytes": 2683,
+      "sha256": "8b542cb2e9fb2029a13f8723707ed9867c1dddbb246209bbc66ece4980524019",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/config/tactile.py",
+      "historical_manifest_key": "code/psi/config/tactile.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/config/tokenizer.py",
+      "bytes": 2457,
+      "sha256": "c0d9c51ef2214c92cc45c20268bd9091e8c5fd9b02f607b6c64d3033656f7171",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/config/tokenizer.py",
+      "historical_manifest_key": "code/psi/config/tokenizer.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/config/train/finetune_real_psi0_config.py",
+      "bytes": 1224,
+      "sha256": "9506c9b2ba611b3730b21df92145297149cd66ee564842e3ce489fd4b978aa05",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/config/train/finetune_real_psi0_config.py",
+      "historical_manifest_key": "code/psi/config/train/finetune_real_psi0_config.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/config/train/finetune_simple_psi0_config.py",
+      "bytes": 705,
+      "sha256": "fb78ece35fd255046c040c59a36abad42f301c3ef84326f0e91f940c6538a173",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/config/train/finetune_simple_psi0_config.py",
+      "historical_manifest_key": "code/psi/config/train/finetune_simple_psi0_config.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/config/train/finetune_sonic_psi0_config.py",
+      "bytes": 2350,
+      "sha256": "abc05f5f3def51fbca19a47392accf1313ca0d562ef8aece5016dec8cd990ce2",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/config/train/finetune_sonic_psi0_config.py",
+      "historical_manifest_key": "code/psi/config/train/finetune_sonic_psi0_config.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/config/train/finetune_wuji20_psi0_config.py",
+      "bytes": 2405,
+      "sha256": "d8e981722149efa651ae92cc30b96680935c990f9a06fe70c3753a3da318fdbe",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/config/train/finetune_wuji20_psi0_config.py",
+      "historical_manifest_key": "code/psi/config/train/finetune_wuji20_psi0_config.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/config/train/finetune_wuji20_tactile_psi0_config.py",
+      "bytes": 2549,
+      "sha256": "9f9ff26d0b946a4914f10706a474730c2c85fcafcc3289040e27062629ea83fd",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/config/train/finetune_wuji20_tactile_psi0_config.py",
+      "historical_manifest_key": "code/psi/config/train/finetune_wuji20_tactile_psi0_config.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/config/train/posttrain_he_psi0_config.py",
+      "bytes": 689,
+      "sha256": "e25ed69edb61d9d8d093a498a2a705c4b201207bb02e065eb7ea899982cfa116",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/config/train/posttrain_he_psi0_config.py",
+      "historical_manifest_key": "code/psi/config/train/posttrain_he_psi0_config.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/config/train/posttrain_mix_psi0_config.py",
+      "bytes": 732,
+      "sha256": "ea33c2e972eb9cc9e2d6164b1d29b69761a7a4af3c9e2e3dd9a04b622b8bb576",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/config/train/posttrain_mix_psi0_config.py",
+      "historical_manifest_key": "code/psi/config/train/posttrain_mix_psi0_config.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/config/train/posttrain_sonic_psi0_config.py",
+      "bytes": 2594,
+      "sha256": "faf71aed1c645d6ca372e720491ddceaad2df202d0019b6ed6d48ec15a16893a",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/config/train/posttrain_sonic_psi0_config.py",
+      "historical_manifest_key": "code/psi/config/train/posttrain_sonic_psi0_config.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/config/train/pretrain_egodex_qwen3vl_config.py",
+      "bytes": 743,
+      "sha256": "eb8a1124be2708265c8db377f11bf3b612cbee965c5253110ed175fe34c4af19",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/config/train/pretrain_egodex_qwen3vl_config.py",
+      "historical_manifest_key": "code/psi/config/train/pretrain_egodex_qwen3vl_config.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/config/train/pretrain_egoverse_qwen3vl_config.py",
+      "bytes": 805,
+      "sha256": "90b915c7428f842282818007f445f63a373e0acf1fc235560413996acc774a7c",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/config/train/pretrain_egoverse_qwen3vl_config.py",
+      "historical_manifest_key": "code/psi/config/train/pretrain_egoverse_qwen3vl_config.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/config/train/pretrain_he_qwen3vl_config.py",
+      "bytes": 741,
+      "sha256": "fb85c0bc4da15b908eea602e42943f6a4fa234a710e09f44cf9ac572ad9181af",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/config/train/pretrain_he_qwen3vl_config.py",
+      "historical_manifest_key": "code/psi/config/train/pretrain_he_qwen3vl_config.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/config/train/pretrain_mix_qwen3vl_config.py",
+      "bytes": 695,
+      "sha256": "61c4e78fb3ec354b98fc44a54f70e88d00dd87fb4081f69140da3b2938214727",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/config/train/pretrain_mix_qwen3vl_config.py",
+      "historical_manifest_key": "code/psi/config/train/pretrain_mix_qwen3vl_config.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/config/train/real_act_config.py",
+      "bytes": 645,
+      "sha256": "d8d4e21a70d858c58a4af2de8f58f8be9cf87f90bf27d610a5c50e15d1799f2b",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/config/train/real_act_config.py",
+      "historical_manifest_key": "code/psi/config/train/real_act_config.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/config/train/real_dp_config.py",
+      "bytes": 684,
+      "sha256": "7d58c10962fd0bc06b396fee5142a742c23c62ad7fab2b9c809986ffd6e4bb36",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/config/train/real_dp_config.py",
+      "historical_manifest_key": "code/psi/config/train/real_dp_config.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/config/train/simple_act_config.py",
+      "bytes": 647,
+      "sha256": "d84357ef1aaf47095e934934eb1baca880a9ce2430df353e0bf7f7015a5b5a99",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/config/train/simple_act_config.py",
+      "historical_manifest_key": "code/psi/config/train/simple_act_config.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/config/train/simple_dp_config.py",
+      "bytes": 686,
+      "sha256": "458d0f01fc48ddf801eca8765c65d13f49f6fae8b73a657c377854108971f447",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/config/train/simple_dp_config.py",
+      "historical_manifest_key": "code/psi/config/train/simple_dp_config.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/config/transform.py",
+      "bytes": 53219,
+      "sha256": "c172ceb66dc0a6419c92cd87a84202d4f7b23fd516c7421962a102f50ac46238",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/config/transform.py",
+      "historical_manifest_key": "code/psi/config/transform.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/config/transform_groot.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/config/transform_groot.py",
+      "historical_manifest_key": "code/psi/config/transform_groot.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/config/transform_psi0_sonic.py",
+      "bytes": 15383,
+      "sha256": "03f1d48f88aba7401b6eeba6222631770c957d70bd7134cb9ffc634cbe1fceb0",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/config/transform_psi0_sonic.py",
+      "historical_manifest_key": "code/psi/config/transform_psi0_sonic.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/config/wuji20.py",
+      "bytes": 1762,
+      "sha256": "70381be08e11ef2fd684938f5ec100eb69715632ae7a7b166e8192dba7724ce3",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/config/wuji20.py",
+      "historical_manifest_key": "code/psi/config/wuji20.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/data/__init__.py",
+      "bytes": 105,
+      "sha256": "769ec24207cd8490b21ab5029b1bc8769fbb0d7fc73c2bf5f9921060a6c5b57a",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/data/__init__.py",
+      "historical_manifest_key": "code/psi/data/__init__.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/data/dataset.py",
+      "bytes": 5875,
+      "sha256": "1852cb0a2098ba4e2745c8444001bb0470e4adc0b6988547b1b0865cf78ff904",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/data/dataset.py",
+      "historical_manifest_key": "code/psi/data/dataset.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/data/egodex/egodex_dataset.py",
+      "bytes": 25965,
+      "sha256": "8bc31c1b196b26595854582c40044a8f0ec90d7820c4554ed8d1ea4dbcdb06fb",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/data/egodex/egodex_dataset.py",
+      "historical_manifest_key": "code/psi/data/egodex/egodex_dataset.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/data/egodex/utils/data_utils.py",
+      "bytes": 1530,
+      "sha256": "3532b9901745868715f16e410015e99264d5fd90be27feef1f4063922f41deb0",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/data/egodex/utils/data_utils.py",
+      "historical_manifest_key": "code/psi/data/egodex/utils/data_utils.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/data/egodex/utils/draw_utils.py",
+      "bytes": 2329,
+      "sha256": "f6c4c2d4a36cd9297534a2cbdee71448de1933b567f1c808f03b696ce3b26056",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/data/egodex/utils/draw_utils.py",
+      "historical_manifest_key": "code/psi/data/egodex/utils/draw_utils.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/data/egodex/utils/skeleton_tfs.py",
+      "bytes": 2846,
+      "sha256": "d405182615e90d0cb10cf490ed19edb566f8e413e6f0b07ffd2bb672c0feb444",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/data/egodex/utils/skeleton_tfs.py",
+      "historical_manifest_key": "code/psi/data/egodex/utils/skeleton_tfs.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/data/egoverse/egoverse_dataset.py",
+      "bytes": 11016,
+      "sha256": "69be49ae50c6933e3259f59d9877f6c9bdb650bbbe855a3b8bc279d3f4f1b37c",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/data/egoverse/egoverse_dataset.py",
+      "historical_manifest_key": "code/psi/data/egoverse/egoverse_dataset.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/data/gear/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/data/gear/__init__.py",
+      "historical_manifest_key": "code/psi/data/gear/__init__.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/data/gear/dataset/lerobot.py",
+      "bytes": 121966,
+      "sha256": "49d7b868bdb01743ba36399db5efa9b8e136037ce6bede1b2d602967a1eaba0d",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/data/gear/dataset/lerobot.py",
+      "historical_manifest_key": "code/psi/data/gear/dataset/lerobot.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/data/gear/dataset/lerobot_sharded.py",
+      "bytes": 80179,
+      "sha256": "77e250e58ca1c3fb32fb98dec3509d72195d1dff88a640b579611872130a19ca",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/data/gear/dataset/lerobot_sharded.py",
+      "historical_manifest_key": "code/psi/data/gear/dataset/lerobot_sharded.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/data/gear/dataset/mixin.py",
+      "bytes": 3150,
+      "sha256": "0349bf95f035b1db4dbd8b41bf2371191d8471a9dde7be0738536ebbef827b8e",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/data/gear/dataset/mixin.py",
+      "historical_manifest_key": "code/psi/data/gear/dataset/mixin.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/data/gear/schema/__init__.py",
+      "bytes": 367,
+      "sha256": "4faddf9f722a6b3f8f4ea8b84aaa5c19340c695afd311503ae438c98e5953a11",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/data/gear/schema/__init__.py",
+      "historical_manifest_key": "code/psi/data/gear/schema/__init__.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/data/gear/schema/embodiment_tags.py",
+      "bytes": 2037,
+      "sha256": "87725fd78245e8866e1b88972ac2012cd93ca77ce10eb290655b3c07b85e11ca",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/data/gear/schema/embodiment_tags.py",
+      "historical_manifest_key": "code/psi/data/gear/schema/embodiment_tags.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/data/gear/schema/lerobot.py",
+      "bytes": 12279,
+      "sha256": "e17354573b0a4beee4e79d190b77f987d9cacd57c178266531a1fa20be807d44",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/data/gear/schema/lerobot.py",
+      "historical_manifest_key": "code/psi/data/gear/schema/lerobot.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/data/gear/transform/__init__.py",
+      "bytes": 746,
+      "sha256": "7e8a65bb1af4a092d0ecc382df1ec4f7c716765bd6e2efef080d5a175ad02475",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/data/gear/transform/__init__.py",
+      "historical_manifest_key": "code/psi/data/gear/transform/__init__.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/data/gear/transform/base.py",
+      "bytes": 6153,
+      "sha256": "ed4c283c96d0471fcc6e89c1c057864fdbadb71a794a01776d610b7470a5c615",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/data/gear/transform/base.py",
+      "historical_manifest_key": "code/psi/data/gear/transform/base.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/data/gear/transform/concat.py",
+      "bytes": 13185,
+      "sha256": "cebe69d66f619f214bf00ca473229a2c3116cc85264805b498e8921f8de79e81",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/data/gear/transform/concat.py",
+      "historical_manifest_key": "code/psi/data/gear/transform/concat.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/data/gear/transform/language.py",
+      "bytes": 3377,
+      "sha256": "4df051ee5a440908e12a961996d62edab44dcd91646cd807afd6398855c75650",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/data/gear/transform/language.py",
+      "historical_manifest_key": "code/psi/data/gear/transform/language.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/data/gear/transform/pad.py",
+      "bytes": 2641,
+      "sha256": "596ea0301bbeb5817183e93d07bd9baf7f353f32a08018ce346626e42fa0d2c5",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/data/gear/transform/pad.py",
+      "historical_manifest_key": "code/psi/data/gear/transform/pad.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/data/gear/transform/qwen3vl_video_gpu.py",
+      "bytes": 11435,
+      "sha256": "96d3eead048609d9997cf7700800083dc0a4549fdec23dcdd9b6f6c1709011c5",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/data/gear/transform/qwen3vl_video_gpu.py",
+      "historical_manifest_key": "code/psi/data/gear/transform/qwen3vl_video_gpu.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/data/gear/transform/state_action.py",
+      "bytes": 41127,
+      "sha256": "ff8bb8f90dbddbdec6a51c2370c285a9a8057b4b026064cde7e0bc14ab7386c7",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/data/gear/transform/state_action.py",
+      "historical_manifest_key": "code/psi/data/gear/transform/state_action.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/data/gear/transform/video.py",
+      "bytes": 44055,
+      "sha256": "7e45cf40177f718d00cdf6efb707bc87ef525478b84e375194c0d6d6f9df077a",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/data/gear/transform/video.py",
+      "historical_manifest_key": "code/psi/data/gear/transform/video.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/data/gear/video_utils.py",
+      "bytes": 19197,
+      "sha256": "dc8b60aae812a452cb2f7e186210fffc746e38638e53ff028cf30de81c59b778",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/data/gear/video_utils.py",
+      "historical_manifest_key": "code/psi/data/gear/video_utils.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/data/humanoid/he_raw_dataset.py",
+      "bytes": 9807,
+      "sha256": "7655f7602ad9f3092cfe31c5ffb504f172d4a4d222431ad773bf7f57a5c83b21",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/data/humanoid/he_raw_dataset.py",
+      "historical_manifest_key": "code/psi/data/humanoid/he_raw_dataset.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/data/lerobot/__init__.py",
+      "bytes": 46,
+      "sha256": "b695da777a032b5b8ccfcba5abb6fd0ab103ef2765bc5ba3f712f3f625a68c78",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/data/lerobot/__init__.py",
+      "historical_manifest_key": "code/psi/data/lerobot/__init__.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/data/lerobot/compat.py",
+      "bytes": 1737,
+      "sha256": "f332b02a059725230dabde9c470bc23124d17b6bf51cda560c300af5b8c4fca3",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/data/lerobot/compat.py",
+      "historical_manifest_key": "code/psi/data/lerobot/compat.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/data/lerobot/lerobot_ext.py",
+      "bytes": 6317,
+      "sha256": "a57755f0d793c4ed5f0024bd82479f7344f85d253e2aedc90d5fdde120742880",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/data/lerobot/lerobot_ext.py",
+      "historical_manifest_key": "code/psi/data/lerobot/lerobot_ext.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/data/sampler.py",
+      "bytes": 4653,
+      "sha256": "8deb7f6110725931c70947eb7479d1ab415703607d4b351309b0334a95fde14c",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/data/sampler.py",
+      "historical_manifest_key": "code/psi/data/sampler.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/data/simple/__init__.py",
+      "bytes": 2174,
+      "sha256": "ddb135a2a51824148c019c7fbe4d56427a3dc389cd0b81aa9a3d876e4477ebfd",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/data/simple/__init__.py",
+      "historical_manifest_key": "code/psi/data/simple/__init__.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/deploy/chunk_recorder.py",
+      "bytes": 4836,
+      "sha256": "c98cf0cc6d0fe859ad16b676ce88024b236cb111a621ad12df188f1efcad9314",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/deploy/chunk_recorder.py",
+      "historical_manifest_key": "code/psi/deploy/chunk_recorder.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/deploy/dashboard.py",
+      "bytes": 8743,
+      "sha256": "5aa7112a1291eff5abcb8f922c60b3ebd3f6571a319aeaab96a844b048c41e39",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/deploy/dashboard.py",
+      "historical_manifest_key": "code/psi/deploy/dashboard.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/deploy/download_ckpt.py",
+      "bytes": 802,
+      "sha256": "5613bb342690a1b39233c348500179c22155cda083b5be82bc152c86a8f44494",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/deploy/download_ckpt.py",
+      "historical_manifest_key": "code/psi/deploy/download_ckpt.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/deploy/download_ckpt_ms.py",
+      "bytes": 906,
+      "sha256": "9b4227b0222d6f602cf357f8b3ee6497337c388d91ba2da9a8b4d4153cdce3cc",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/deploy/download_ckpt_ms.py",
+      "historical_manifest_key": "code/psi/deploy/download_ckpt_ms.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/deploy/helpers.py",
+      "bytes": 4433,
+      "sha256": "49f409b965ec30d301457064d34bb5d02f9a227bda417db9a89a0410e157c78d",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/deploy/helpers.py",
+      "historical_manifest_key": "code/psi/deploy/helpers.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/deploy/helpers_hlp.py",
+      "bytes": 6010,
+      "sha256": "cb80ad3c20a2a17bcf4e6b1a95067d5bb3b4423702d92f45b4a69e1eab712ae7",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/deploy/helpers_hlp.py",
+      "historical_manifest_key": "code/psi/deploy/helpers_hlp.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/deploy/hlp_episode_state.py",
+      "bytes": 22290,
+      "sha256": "1284d071fd0779bb3e335dda626a5f896fe75406667c5ce0dc1c5a17677c6800",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/deploy/hlp_episode_state.py",
+      "historical_manifest_key": "code/psi/deploy/hlp_episode_state.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/deploy/mock_psi0_client_openloop.py",
+      "bytes": 17874,
+      "sha256": "1a229358f28537c9911ca973eb681923eec8d44cdfb18080af1998611f3bddac",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/deploy/mock_psi0_client_openloop.py",
+      "historical_manifest_key": "code/psi/deploy/mock_psi0_client_openloop.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/deploy/mock_psi0_client_rtc.py",
+      "bytes": 26111,
+      "sha256": "dd11a03184ee51126902b44c9cde5a279c1d741a68aea4da43119e33c445dab0",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/deploy/mock_psi0_client_rtc.py",
+      "historical_manifest_key": "code/psi/deploy/mock_psi0_client_rtc.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/deploy/mock_psi0_client_sonic_http.py",
+      "bytes": 11334,
+      "sha256": "bc97a8f1e27997f0afcfd67e05ac748f4e5cefc550c6d30d4451b7189cb7c081",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/deploy/mock_psi0_client_sonic_http.py",
+      "historical_manifest_key": "code/psi/deploy/mock_psi0_client_sonic_http.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/deploy/psi0_serve_simple.py",
+      "bytes": 9805,
+      "sha256": "16c50ee8ba4666bd46c50edbec5424b4027c9d72b651c851fbc1d1d7d72399e6",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/deploy/psi0_serve_simple.py",
+      "historical_manifest_key": "code/psi/deploy/psi0_serve_simple.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/deploy/rtc_inference.py",
+      "bytes": 21938,
+      "sha256": "449be77516e5cca95869325513e73c6179af36b7e7038f0e54606bee3afa5228",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/deploy/rtc_inference.py",
+      "historical_manifest_key": "code/psi/deploy/rtc_inference.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/deploy/serve_psi0_amo.py",
+      "bytes": 22313,
+      "sha256": "b880da0c125ab1dea2e5961e7b00887ec2fef26cb8a5526f1cd6de046290f6a6",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/deploy/serve_psi0_amo.py",
+      "historical_manifest_key": "code/psi/deploy/serve_psi0_amo.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/deploy/serve_psi0_dexmate.py",
+      "bytes": 22106,
+      "sha256": "0510353fc9e4bbc25206ca4cb17675955bbb021b7631e04327ec4a888d253584",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/deploy/serve_psi0_dexmate.py",
+      "historical_manifest_key": "code/psi/deploy/serve_psi0_dexmate.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/deploy/serve_psi0_simple.py",
+      "bytes": 28105,
+      "sha256": "91d1fcba9518d559b067c2034cba5129422aa2cdd2349fa45cbf108b31de3cd5",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/deploy/serve_psi0_simple.py",
+      "historical_manifest_key": "code/psi/deploy/serve_psi0_simple.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/deploy/serve_psi0_simple_multi.py",
+      "bytes": 20988,
+      "sha256": "356f24e05e2611979bb608d779e84a6f4cfc71e57c473f840ad8c22bf9e636ef",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/deploy/serve_psi0_simple_multi.py",
+      "historical_manifest_key": "code/psi/deploy/serve_psi0_simple_multi.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/deploy/serve_psi0_sonic.py",
+      "bytes": 49384,
+      "sha256": "2ed3ad5075c91c8989bc84a28ea8cdbeab68cc0a8da2db2b3cc5c8be0a5d9288",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/deploy/serve_psi0_sonic.py",
+      "historical_manifest_key": "code/psi/deploy/serve_psi0_sonic.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/deploy/serve_psi0_sonic_http.py",
+      "bytes": 2604,
+      "sha256": "445d166487d7d999515a3d8acbe10db65b9254316dfb7774b40ecf49dd1c69c2",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/deploy/serve_psi0_sonic_http.py",
+      "historical_manifest_key": "code/psi/deploy/serve_psi0_sonic_http.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/deploy/serve_psi0_sonic_subgoal.py",
+      "bytes": 23468,
+      "sha256": "fda65b8379548aefa21bbf7407c96cd972db10582875822c70f6d1f79b07dfe8",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/deploy/serve_psi0_sonic_subgoal.py",
+      "historical_manifest_key": "code/psi/deploy/serve_psi0_sonic_subgoal.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/deploy/upload_ckpt_hf.py",
+      "bytes": 871,
+      "sha256": "594b4a5579e7f69ad87930e2511723ee0bbe199451fee68830827b52f8ca5efb",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/deploy/upload_ckpt_hf.py",
+      "historical_manifest_key": "code/psi/deploy/upload_ckpt_hf.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/deploy/upload_ckpt_ms.py",
+      "bytes": 892,
+      "sha256": "1dfbf95a9b38f29993764dfa5f5995e5445dcd4994f84c0abf007d60a71d870c",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/deploy/upload_ckpt_ms.py",
+      "historical_manifest_key": "code/psi/deploy/upload_ckpt_ms.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/deploy/upload_dataset_ms.py",
+      "bytes": 928,
+      "sha256": "c13f8348babd65587ee65c5aec811d5cf1ac5aa31beb69b0bcb3bb547eb0aed1",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/deploy/upload_dataset_ms.py",
+      "historical_manifest_key": "code/psi/deploy/upload_dataset_ms.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/deploy/wire_contracts.py",
+      "bytes": 11424,
+      "sha256": "d8a1d033cd3e2000f45fe273de046316385df4d4f02de53927a975a594dfb042",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/deploy/wire_contracts.py",
+      "historical_manifest_key": "code/psi/deploy/wire_contracts.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/models/memory.py",
+      "bytes": 4463,
+      "sha256": "bd3f4ac76bf4aa16b5a32bf554e39729a5a620fb2b5d4c858e4a0a54a580c3d6",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/models/memory.py",
+      "historical_manifest_key": "code/psi/models/memory.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/models/psi0.py",
+      "bytes": 122317,
+      "sha256": "2c8457d55e9f9e266677e08d28dc64ef0a0a2090a5190823c4a7f2bcfdf8d683",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/models/psi0.py",
+      "historical_manifest_key": "code/psi/models/psi0.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/models/tactile_token_encoder.py",
+      "bytes": 3091,
+      "sha256": "e105d02b0364cbf74da7d8fa951667fe142f419e203b54410d213adb1104b189",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/models/tactile_token_encoder.py",
+      "historical_manifest_key": "code/psi/models/tactile_token_encoder.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/tokenizer/__init__.py",
+      "bytes": 54,
+      "sha256": "b672e0bc20dfa89c7f4251dbf871625007cb051f392e83718bcbec0bc3e1460b",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/tokenizer/__init__.py",
+      "historical_manifest_key": "code/psi/tokenizer/__init__.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/tokenizer/fast_action_tokenizer.py",
+      "bytes": 4213,
+      "sha256": "9c0d3ee2524b81cfcabf4b45e9fedaccd10221537a905a2bc5a3cf6c6486fd7e",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/tokenizer/fast_action_tokenizer.py",
+      "historical_manifest_key": "code/psi/tokenizer/fast_action_tokenizer.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/trainers/__init__.py",
+      "bytes": 76,
+      "sha256": "8671d4a378826a59b44f68fe5105864042bc8f824460a6435bc81890add32901",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/trainers/__init__.py",
+      "historical_manifest_key": "code/psi/trainers/__init__.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/trainers/act_g1.py",
+      "bytes": 12832,
+      "sha256": "f45d75d3e0bf70ef7c2fcc7a688c2e08c28c5c933286aa0e341d1cf8b48d7cb8",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/trainers/act_g1.py",
+      "historical_manifest_key": "code/psi/trainers/act_g1.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/trainers/diffusion_policy_g1.py",
+      "bytes": 13813,
+      "sha256": "f3e9112aaa74a80abcd278abd32e0e08d4b831874131c18eddd684c46baef0c1",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/trainers/diffusion_policy_g1.py",
+      "historical_manifest_key": "code/psi/trainers/diffusion_policy_g1.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/trainers/dummy.py",
+      "bytes": 4889,
+      "sha256": "370d91925d133aee4144f5fc4920852dc73137c733931a041de56c111e0827c8",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/trainers/dummy.py",
+      "historical_manifest_key": "code/psi/trainers/dummy.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/trainers/eval_utils.py",
+      "bytes": 2480,
+      "sha256": "afb59a8e6541f238bf6176e8c27a0bc5fa826094c90da595ed7c6ea9e4a8205d",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/trainers/eval_utils.py",
+      "historical_manifest_key": "code/psi/trainers/eval_utils.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/trainers/finetune.py",
+      "bytes": 50733,
+      "sha256": "2eb00e249506fe832c880ec76653b010320ed849ffebc656f56e185140a64a76",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/trainers/finetune.py",
+      "historical_manifest_key": "code/psi/trainers/finetune.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/trainers/posttrain.py",
+      "bytes": 44746,
+      "sha256": "2fe4a4bcbe8c103ee1f02b17cfbb8be79d4d7451dd51ab6a466559479d496417",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/trainers/posttrain.py",
+      "historical_manifest_key": "code/psi/trainers/posttrain.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/trainers/pretrain.py",
+      "bytes": 21986,
+      "sha256": "d0ca41dff601afba8b72653729e24e0bf5e510ff5196f11b66717f9b9df55280",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/trainers/pretrain.py",
+      "historical_manifest_key": "code/psi/trainers/pretrain.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/trainers/qwen3vl_mixin.py",
+      "bytes": 28782,
+      "sha256": "1a4eee59c700f0c8fbb2e49a4918dfa09bfbf646a32417c60dcae884312febb6",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/trainers/qwen3vl_mixin.py",
+      "historical_manifest_key": "code/psi/trainers/qwen3vl_mixin.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/trainers/sonic.py",
+      "bytes": 26726,
+      "sha256": "291bcd75fb0ade40638f182ac48f390a56cead052a9c1f0d4f6d3697685453aa",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/trainers/sonic.py",
+      "historical_manifest_key": "code/psi/trainers/sonic.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/trainers/trainer.py",
+      "bytes": 21505,
+      "sha256": "96e3be8d0658aac36303b207e432c5dc01a84f4d5ace6fc29138e8d8b8e07494",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/trainers/trainer.py",
+      "historical_manifest_key": "code/psi/trainers/trainer.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/utils/__init__.py",
+      "bytes": 65,
+      "sha256": "19570dd1b79640e9639e765387aef80785832d443ed92c76a192474e7906c7af",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/utils/__init__.py",
+      "historical_manifest_key": "code/psi/utils/__init__.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/utils/humanoid.py",
+      "bytes": 1364,
+      "sha256": "592393a074081441a42383bce41760de7909a3f8f0e9b17dd56d861d6993ae96",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/utils/humanoid.py",
+      "historical_manifest_key": "code/psi/utils/humanoid.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/utils/overwatch.py",
+      "bytes": 6173,
+      "sha256": "8ca99e430e3531c0f6cc8e556e718f080efd5a56f35ab9876f6251d22f11d0b6",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/utils/overwatch.py",
+      "historical_manifest_key": "code/psi/utils/overwatch.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/psi/utils/utils.py",
+      "bytes": 23757,
+      "sha256": "42cf7a688e3e3d45948790d7c84e177acea541a2a45417fba61280cc9b91d97f",
+      "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code/psi/utils/utils.py",
+      "historical_manifest_key": "code/psi/utils/utils.py",
+      "historical_manifest_match": true,
+      "historical_manifest": "code_checksums.json"
+    },
+    {
+      "path": "psi0/LICENSE.Psi0",
+      "bytes": 626,
+      "sha256": "ecd08146e38bea71633224053365eb27cd999a49e77f9ced002fb16b4c921c9c",
+      "origin": "/media/ale4638/My PSSD/WorkSpace/HumanoidDojo-Benchmark/benchmark/sources/models/Psi0/LICENSE",
+      "historical_manifest_match": null,
+      "reason": "Preserve existing Psi0 Apache-2.0 notice alongside original inference source"
+    }
+  ],
+  "source_files_restored": 214,
+  "additional_license_files": 1,
+  "bytes": 2592390,
+  "algorithm_changes": false,
+  "main_or_original_training_sources_modified": false,
+  "gpu_used": false,
+  "neural_inference_verified": false,
+  "scope": "Exact existing XR1/Psi0 Wuji inference CODE snapshots, separately pinned from the29 original training-source overlay and shared Main source. Historical manifests are copied as evidence; no weights, processors, datasets or environment are included."
+}

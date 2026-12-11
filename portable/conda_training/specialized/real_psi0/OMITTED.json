@@ -1,0 +1,14 @@
+{
+  "files": [
+    {
+      "path": "plan.json",
+      "bytes": 9522,
+      "sha256": "5e273d81b719682f3cb36be4e4d8c2c39dac0c9e7f50b28e5989f54fa12b9929",
+      "historical_pin_matches": false,
+      "archived_path": "benchmark/sources/training/realrobot_v3_maching_20261202/plan.json",
+      "reason": "Server file identity differs from independent release/OMITTED.json pin; not restored as original source. Resource/recipe plan must be supplied explicitly and recorded separately.",
+      "expected_historical_sha256": "0b711101c994e3bf5cd5a78de7bbf561e963415ddeb4b883f4454a15cf39ea08",
+      "expected_historical_bytes": 9486
+    }
+  ]
+}

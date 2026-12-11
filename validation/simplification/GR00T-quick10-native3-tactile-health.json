@@ -1,0 +1,371 @@
+{
+  "schema": "gr00t-original-trainer-three-update-health-failure-v1",
+  "complete_demonstrations": 10,
+  "optimizer_updates": 3,
+  "original_assertion": "max(grads)>0 and max(changes.values())>0",
+  "cases": [
+    {
+      "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_wuji_tac_quick10_native3_v1",
+      "variant": "fivefinger",
+      "exit": {
+        "returncode": 1
+      },
+      "optimizer_coverage": {
+        "passed": true,
+        "trainable_parameters": 1624949888,
+        "tactile_parameters_in_optimizer": true
+      },
+      "ranks": [
+        {
+          "rank": 0,
+          "audit": {
+            "bf16_visible_updates": {
+              "shared_cnn.0.weight": 0.0,
+              "shared_cnn.0.bias": 0.0,
+              "shared_cnn.2.weight": 0.0,
+              "shared_cnn.2.bias": 0.0,
+              "shared_cnn.4.weight": 0.0,
+              "shared_cnn.4.bias": 0.0,
+              "output_projection.weight": 0.0,
+              "output_projection.bias": 0.0,
+              "sensor_embedding.weight": 0.0,
+              "spatial_embedding.weight": 0.0
+            },
+            "first_cnn_fp32_master_change": 0.0,
+            "first_cnn_gradient_norm_max": 0.0,
+            "native_precision_preserved": true
+          }
+        },
+        {
+          "rank": 1,
+          "audit": {
+            "bf16_visible_updates": {
+              "shared_cnn.0.weight": 0.0,
+              "shared_cnn.0.bias": 0.0,
+              "shared_cnn.2.weight": 0.0,
+              "shared_cnn.2.bias": 0.0,
+              "shared_cnn.4.weight": 0.0,
+              "shared_cnn.4.bias": 0.0,
+              "output_projection.weight": 0.0,
+              "output_projection.bias": 0.0,
+              "sensor_embedding.weight": 0.0,
+              "spatial_embedding.weight": 0.0
+            },
+            "first_cnn_fp32_master_change": 0.0,
+            "first_cnn_gradient_norm_max": 0.0,
+            "native_precision_preserved": true
+          }
+        },
+        {
+          "rank": 2,
+          "audit": {
+            "bf16_visible_updates": {
+              "shared_cnn.0.weight": 0.0,
+              "shared_cnn.0.bias": 0.0,
+              "shared_cnn.2.weight": 0.0,
+              "shared_cnn.2.bias": 0.0,
+              "shared_cnn.4.weight": 0.0,
+              "shared_cnn.4.bias": 0.0,
+              "output_projection.weight": 0.0,
+              "output_projection.bias": 0.0,
+              "sensor_embedding.weight": 0.0,
+              "spatial_embedding.weight": 0.0
+            },
+            "first_cnn_fp32_master_change": 0.0,
+            "first_cnn_gradient_norm_max": 0.0,
+            "native_precision_preserved": true
+          }
+        },
+        {
+          "rank": 3,
+          "audit": {
+            "bf16_visible_updates": {
+              "shared_cnn.0.weight": 0.0,
+              "shared_cnn.0.bias": 0.0,
+              "shared_cnn.2.weight": 0.0,
+              "shared_cnn.2.bias": 0.0,
+              "shared_cnn.4.weight": 0.0,
+              "shared_cnn.4.bias": 0.0,
+              "output_projection.weight": 0.0,
+              "output_projection.bias": 0.0,
+              "sensor_embedding.weight": 0.0,
+              "spatial_embedding.weight": 0.0
+            },
+            "first_cnn_fp32_master_change": 0.0,
+            "first_cnn_gradient_norm_max": 0.0,
+            "native_precision_preserved": true
+          }
+        },
+        {
+          "rank": 4,
+          "audit": {
+            "bf16_visible_updates": {
+              "shared_cnn.0.weight": 0.0,
+              "shared_cnn.0.bias": 0.0,
+              "shared_cnn.2.weight": 0.0,
+              "shared_cnn.2.bias": 0.0,
+              "shared_cnn.4.weight": 0.0,
+              "shared_cnn.4.bias": 0.0,
+              "output_projection.weight": 0.0,
+              "output_projection.bias": 0.0,
+              "sensor_embedding.weight": 0.0,
+              "spatial_embedding.weight": 0.0
+            },
+            "first_cnn_fp32_master_change": 0.0,
+            "first_cnn_gradient_norm_max": 0.0,
+            "native_precision_preserved": true
+          }
+        },
+        {
+          "rank": 5,
+          "audit": {
+            "bf16_visible_updates": {
+              "shared_cnn.0.weight": 0.0,
+              "shared_cnn.0.bias": 0.0,
+              "shared_cnn.2.weight": 0.0,
+              "shared_cnn.2.bias": 0.0,
+              "shared_cnn.4.weight": 0.0,
+              "shared_cnn.4.bias": 0.0,
+              "output_projection.weight": 0.0,
+              "output_projection.bias": 0.0,
+              "sensor_embedding.weight": 0.0,
+              "spatial_embedding.weight": 0.0
+            },
+            "first_cnn_fp32_master_change": 0.0,
+            "first_cnn_gradient_norm_max": 0.0,
+            "native_precision_preserved": true
+          }
+        },
+        {
+          "rank": 6,
+          "audit": {
+            "bf16_visible_updates": {
+              "shared_cnn.0.weight": 0.0,
+              "shared_cnn.0.bias": 0.0,
+              "shared_cnn.2.weight": 0.0,
+              "shared_cnn.2.bias": 0.0,
+              "shared_cnn.4.weight": 0.0,
+              "shared_cnn.4.bias": 0.0,
+              "output_projection.weight": 0.0,
+              "output_projection.bias": 0.0,
+              "sensor_embedding.weight": 0.0,
+              "spatial_embedding.weight": 0.0
+            },
+            "first_cnn_fp32_master_change": 0.0,
+            "first_cnn_gradient_norm_max": 0.0,
+            "native_precision_preserved": true
+          }
+        },
+        {
+          "rank": 7,
+          "audit": {
+            "bf16_visible_updates": {
+              "shared_cnn.0.weight": 0.0,
+              "shared_cnn.0.bias": 0.0,
+              "shared_cnn.2.weight": 0.0,
+              "shared_cnn.2.bias": 0.0,
+              "shared_cnn.4.weight": 0.0,
+              "shared_cnn.4.bias": 0.0,
+              "output_projection.weight": 0.0,
+              "output_projection.bias": 0.0,
+              "sensor_embedding.weight": 0.0,
+              "spatial_embedding.weight": 0.0
+            },
+            "first_cnn_fp32_master_change": 0.0,
+            "first_cnn_gradient_norm_max": 0.0,
+            "native_precision_preserved": true
+          }
+        }
+      ]
+    },
+    {
+      "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_gripper_tac_quick10_native3_v1",
+      "variant": "gripper",
+      "exit": {
+        "returncode": 1
+      },
+      "optimizer_coverage": {
+        "passed": true,
+        "trainable_parameters": 1624949888,
+        "tactile_parameters_in_optimizer": true
+      },
+      "ranks": [
+        {
+          "rank": 0,
+          "audit": {
+            "bf16_visible_updates": {
+              "shared_cnn.0.weight": 0.0,
+              "shared_cnn.0.bias": 0.0,
+              "shared_cnn.2.weight": 0.0,
+              "shared_cnn.2.bias": 0.0,
+              "shared_cnn.4.weight": 0.0,
+              "shared_cnn.4.bias": 0.0,
+              "output_projection.weight": 0.0,
+              "output_projection.bias": 0.0,
+              "sensor_embedding.weight": 0.0,
+              "spatial_embedding.weight": 0.0
+            },
+            "first_cnn_fp32_master_change": 0.0,
+            "first_cnn_gradient_norm_max": 0.0,
+            "native_precision_preserved": true
+          }
+        },
+        {
+          "rank": 1,
+          "audit": {
+            "bf16_visible_updates": {
+              "shared_cnn.0.weight": 0.0,
+              "shared_cnn.0.bias": 0.0,
+              "shared_cnn.2.weight": 0.0,
+              "shared_cnn.2.bias": 0.0,
+              "shared_cnn.4.weight": 0.0,
+              "shared_cnn.4.bias": 0.0,
+              "output_projection.weight": 0.0,
+              "output_projection.bias": 0.0,
+              "sensor_embedding.weight": 0.0,
+              "spatial_embedding.weight": 0.0
+            },
+            "first_cnn_fp32_master_change": 0.0,
+            "first_cnn_gradient_norm_max": 0.0,
+            "native_precision_preserved": true
+          }
+        },
+        {
+          "rank": 2,
+          "audit": {
+            "bf16_visible_updates": {
+              "shared_cnn.0.weight": 0.0,
+              "shared_cnn.0.bias": 0.0,
+              "shared_cnn.2.weight": 0.0,
+              "shared_cnn.2.bias": 0.0,
+              "shared_cnn.4.weight": 0.0,
+              "shared_cnn.4.bias": 0.0,
+              "output_projection.weight": 0.0,
+              "output_projection.bias": 0.0,
+              "sensor_embedding.weight": 0.0,
+              "spatial_embedding.weight": 0.0
+            },
+            "first_cnn_fp32_master_change": 0.0,
+            "first_cnn_gradient_norm_max": 0.0,
+            "native_precision_preserved": true
+          }
+        },
+        {
+          "rank": 3,
+          "audit": {
+            "bf16_visible_updates": {
+              "shared_cnn.0.weight": 0.0,
+              "shared_cnn.0.bias": 0.0,
+              "shared_cnn.2.weight": 0.0,
+              "shared_cnn.2.bias": 0.0,
+              "shared_cnn.4.weight": 0.0,
+              "shared_cnn.4.bias": 0.0,
+              "output_projection.weight": 0.0,
+              "output_projection.bias": 0.0,
+              "sensor_embedding.weight": 0.0,
+              "spatial_embedding.weight": 0.0
+            },
+            "first_cnn_fp32_master_change": 0.0,
+            "first_cnn_gradient_norm_max": 0.0,
+            "native_precision_preserved": true
+          }
+        },
+        {
+          "rank": 4,
+          "audit": {
+            "bf16_visible_updates": {
+              "shared_cnn.0.weight": 0.0,
+              "shared_cnn.0.bias": 0.0,
+              "shared_cnn.2.weight": 0.0,
+              "shared_cnn.2.bias": 0.0,
+              "shared_cnn.4.weight": 0.0,
+              "shared_cnn.4.bias": 0.0,
+              "output_projection.weight": 0.0,
+              "output_projection.bias": 0.0,
+              "sensor_embedding.weight": 0.0,
+              "spatial_embedding.weight": 0.0
+            },
+            "first_cnn_fp32_master_change": 0.0,
+            "first_cnn_gradient_norm_max": 0.0,
+            "native_precision_preserved": true
+          }
+        },
+        {
+          "rank": 5,
+          "audit": {
+            "bf16_visible_updates": {
+              "shared_cnn.0.weight": 0.0,
+              "shared_cnn.0.bias": 0.0,
+              "shared_cnn.2.weight": 0.0,
+              "shared_cnn.2.bias": 0.0,
+              "shared_cnn.4.weight": 0.0,
+              "shared_cnn.4.bias": 0.0,
+              "output_projection.weight": 0.0,
+              "output_projection.bias": 0.0,
+              "sensor_embedding.weight": 0.0,
+              "spatial_embedding.weight": 0.0
+            },
+            "first_cnn_fp32_master_change": 0.0,
+            "first_cnn_gradient_norm_max": 0.0,
+            "native_precision_preserved": true
+          }
+        },
+        {
+          "rank": 6,
+          "audit": {
+            "bf16_visible_updates": {
+              "shared_cnn.0.weight": 0.0,
+              "shared_cnn.0.bias": 0.0,
+              "shared_cnn.2.weight": 0.0,
+              "shared_cnn.2.bias": 0.0,
+              "shared_cnn.4.weight": 0.0,
+              "shared_cnn.4.bias": 0.0,
+              "output_projection.weight": 0.0,
+              "output_projection.bias": 0.0,
+              "sensor_embedding.weight": 0.0,
+              "spatial_embedding.weight": 0.0
+            },
+            "first_cnn_fp32_master_change": 0.0,
+            "first_cnn_gradient_norm_max": 0.0,
+            "native_precision_preserved": true
+          }
+        },
+        {
+          "rank": 7,
+          "audit": {
+            "bf16_visible_updates": {
+              "shared_cnn.0.weight": 0.0,
+              "shared_cnn.0.bias": 0.0,
+              "shared_cnn.2.weight": 0.0,
+              "shared_cnn.2.bias": 0.0,
+              "shared_cnn.4.weight": 0.0,
+              "shared_cnn.4.bias": 0.0,
+              "output_projection.weight": 0.0,
+              "output_projection.bias": 0.0,
+              "sensor_embedding.weight": 0.0,
+              "spatial_embedding.weight": 0.0
+            },
+            "first_cnn_fp32_master_change": 0.0,
+            "first_cnn_gradient_norm_max": 0.0,
+            "native_precision_preserved": true
+          }
+        }
+      ]
+    }
+  ],
+  "all_first_cnn_gradient_norms_zero": true,
+  "all_first_cnn_fp32_master_changes_zero": true,
+  "all_encoder_bf16_changes_zero": true,
+  "original_fusion_output_projection_initialization": "zero",
+  "original_scheduler": {
+    "target_updates": 40000,
+    "warmup_ratio": 0.05,
+    "warmup_updates": 2000
+  },
+  "single_root_cause_proven": false,
+  "read_only_gradient_trace": "completed; validation/simplification/GR00T-quick10-native3-gradient-trace-summary.json",
+  "earlier_original_control_evidence": "validation/simplification/GR00T-Tac-fivefinger-two-update-native-failure.json",
+  "earlier_control_scope": "Original/full-data and path-bound two-update trainers both failed the same encoder-update assertion. This is a previous bounded case, not a paired proof for current ten-episode/three-update data.",
+  "selected_source_tactile_evidence": "validation/simplification/GR00T-quick10-native3-sampling.json",
+  "selected_source_tactile_summary": "The defined BalancedSampler order contains nonzero contact, but it is not used by the original loader. Actual logged model tactile tensors for the first three updates are all zero."
+}

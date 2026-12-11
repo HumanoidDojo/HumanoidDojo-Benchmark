@@ -1,0 +1,149 @@
+{
+  "schema": "humanoiddojo-verified-sim-runtime-lock-v1",
+  "project_derived_distribution": true,
+  "upstream_wheels": false,
+  "python": "3.11.18",
+  "python_abi": "cp311",
+  "platform": "linux-x86_64",
+  "glibc_minimum": "2.28",
+  "onnxruntime_version": "1.32.0",
+  "onnxruntime_build_info": "ORT Build Info: git-branch=HEAD, git-commit-id=fab30a4, fp8-kv-cache=1, build type=Release",
+  "artifact": {
+    "filename": "humanoiddojo-sim-cp311-linux-x86_64-v1.zip",
+    "bytes": 107907818,
+    "sha256": "be670fb3dde4a01e1bdb08ad030565d7d189f02ccd96c1fbf11ac785498475b6",
+    "directory": "derived-sim-cp311-v1",
+    "release_url": "https://github.com/GuoErXing/Humanoid_clear/releases/download/conda-runtime-v1/humanoiddojo-sim-cp311-linux-x86_64-v1.zip",
+    "publication_status": "uploaded_github_prerelease"
+  },
+  "manifest_sha256": "7b35c0f2d40e755dc70be44d07e052b0a3a18fadaaec5b3bfdbec2a9594b9d76",
+  "requirements_sha256": "d22943bf7e1de01933cd1075d82ee3c1617fa1e52275a7e4522d50e79b7e7569",
+  "packages": [
+    {
+      "name": "PyOpenGL",
+      "version": "3.1.10",
+      "filename": "pyopengl-3.1.10-1dojoruntime-py3-none-any.whl",
+      "bytes": 3340661,
+      "sha256": "3f557fc4f6f9d448769872e86fe17c9aa137f99b6833d046d4358e8f6abce30b"
+    },
+    {
+      "name": "PyYAML",
+      "version": "6.0.3",
+      "filename": "pyyaml-6.0.3-1dojoruntime-cp311-cp311-manylinux_2_17_x86_64.whl",
+      "bytes": 808016,
+      "sha256": "9167f478c177a927825138b2098acf1b173891aeb0c30109c3055c95fc1c96c4"
+    },
+    {
+      "name": "absl-py",
+      "version": "2.5.1",
+      "filename": "absl_py-2.5.1-1dojoruntime-py3-none-any.whl",
+      "bytes": 139815,
+      "sha256": "e895a01d744cb924fe9696c3c8b18b54d4d036ec662446f19195f54e81c7d883"
+    },
+    {
+      "name": "etils",
+      "version": "1.15.0",
+      "filename": "etils-1.15.0-1dojoruntime-py3-none-any.whl",
+      "bytes": 183255,
+      "sha256": "9fa1ad374b4ab9eb156d6c0ae9e7557b09488ac0624d2e5d53fde7119737a2d5"
+    },
+    {
+      "name": "flatbuffers",
+      "version": "25.12.19",
+      "filename": "flatbuffers-25.12.19-1dojoruntime-py3-none-any.whl",
+      "bytes": 27931,
+      "sha256": "2676c53a800daf00ab4dfdddfefe6df0dae18be8e6e10eb2761cdaead80e8655"
+    },
+    {
+      "name": "fsspec",
+      "version": "2025.3.0",
+      "filename": "fsspec-2025.3.0-1dojoruntime-py3-none-any.whl",
+      "bytes": 197214,
+      "sha256": "3c7c0b764bde481f8e7fdf28556cd7fa9ce6236e7e7edf70c384f675e0bc9837"
+    },
+    {
+      "name": "glfw",
+      "version": "2.11.0",
+      "filename": "glfw-2.11.0-1dojoruntime-py3-none-manylinux_2_28_x86_64.whl",
+      "bytes": 249708,
+      "sha256": "fbff85ac7bc1ffd6ff11f557d224d0fc6e99f27a5035a3c7db13eef998c07296"
+    },
+    {
+      "name": "mujoco",
+      "version": "3.3.1",
+      "filename": "mujoco-3.3.1-1dojoruntime-cp311-cp311-manylinux_2_17_x86_64.whl",
+      "bytes": 6613036,
+      "sha256": "06cc9cd28e1760358825ff689f5ebda560732e0b0624c8dc2800dd0cc0e201fe"
+    },
+    {
+      "name": "numpy",
+      "version": "2.2.5",
+      "filename": "numpy-2.2.5-1dojoruntime-cp311-cp311-manylinux_2_17_x86_64.whl",
+      "bytes": 16463424,
+      "sha256": "c53e8d34e30f544934de58fbca6c4bf4d8bd62c9d8e81f1d45e7334dd3594458"
+    },
+    {
+      "name": "onnxruntime",
+      "version": "1.32.0",
+      "filename": "onnxruntime-1.32.0-1dojoruntime-cp311-cp311-manylinux_2_28_x86_64.whl",
+      "bytes": 27786556,
+      "sha256": "6aa17ded4c54ddbad708b744012597863f1b290218ba545d793b53809abc95e1"
+    },
+    {
+      "name": "packaging",
+      "version": "25.0",
+      "filename": "packaging-25.0-1dojoruntime-py3-none-any.whl",
+      "bytes": 68206,
+      "sha256": "8440e832629c5b7fddf59f287a8671d77797ccfd7e1397ecde6039f5b4b0a18a"
+    },
+    {
+      "name": "pillow",
+      "version": "13.0.0",
+      "filename": "pillow-13.0.0-1dojoruntime-cp311-cp311-manylinux_2_27_x86_64.whl",
+      "bytes": 7147900,
+      "sha256": "d683d7b99b68698f91eec9122ccf0124cb0efaea8f314efdaf6527fcf659dadc"
+    },
+    {
+      "name": "protobuf",
+      "version": "7.36.2",
+      "filename": "protobuf-7.36.2-1dojoruntime-cp310-abi3-manylinux2014_x86_64.whl",
+      "bytes": 345818,
+      "sha256": "bf38ed486783ccfe11ff9542833c221a918272a115b5737cfc0ef14ab4579152"
+    },
+    {
+      "name": "scipy",
+      "version": "1.15.3",
+      "filename": "scipy-1.15.3-1dojoruntime-cp311-cp311-manylinux_2_17_x86_64.whl",
+      "bytes": 37711877,
+      "sha256": "6c025a57718be35a41b5c40d3066771fcc66d240fce4d06f2e3f036090f687ae"
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "filename": "typing_extensions-4.16.0-1dojoruntime-py3-none-any.whl",
+      "bytes": 46364,
+      "sha256": "bf238d357b653459424da8b35659565a6133da50ca126a3860676fcf37658cf7"
+    },
+    {
+      "name": "zipp",
+      "version": "4.1.2",
+      "filename": "zipp-4.1.2-1dojoruntime-py3-none-any.whl",
+      "bytes": 11715,
+      "sha256": "716560397af3818c773fd98e9f24f17a9c7900845138c48496070eae55cf2b40"
+    },
+    {
+      "name": "zstandard",
+      "version": "0.25.0",
+      "filename": "zstandard-0.25.0-1dojoruntime-cp311-cp311-manylinux_2_17_x86_64.whl",
+      "bytes": 5560398,
+      "sha256": "b941b439a0283ed80b26021d2b47d54b29ae7d96cf7e798cef2b6a775a0aa879"
+    }
+  ],
+  "validation": {
+    "file": "clean-install-validation.json",
+    "sha256": "e304323c18b0471faf8301b4071061a28636751a4ffc88bbc3ee2588b5df0f87",
+    "payload_files_byte_identical": 6211,
+    "control_preparation_physics_steps": 1000,
+    "scope": "Offline CPython 3.11.18 Conda installation and unchanged native controller; no closed-loop acceptance"
+  }
+}

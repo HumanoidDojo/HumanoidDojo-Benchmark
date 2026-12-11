@@ -1,0 +1,85 @@
+{
+  "schema": "humanoiddojo-added-point66-neural-summary-v1",
+  "cases": [
+    {
+      "model": "XR1",
+      "passed": true,
+      "report": "XR1-Tac-gripper-point-native-neural-v1.json",
+      "report_sha256": "83c13e35862cbda102baa5b4826933cba2aaf28663fc1bce79c1a65b31697a77",
+      "added_support": true,
+      "original_complete_gripper_baseline": false,
+      "actual_pretrained_loading_verified": true,
+      "physical_action_shape": [
+        30,
+        78
+      ],
+      "real_tasks": 4,
+      "native_losses": [
+        2.5505354404449463,
+        1.7197675704956055,
+        2.14461350440979,
+        1.488306999206543
+      ],
+      "finite_full_physical_actions": true,
+      "native_action_forwards": 24,
+      "all_zero_gate_comparisons_exact": true,
+      "actual_point66_and_presence_enter_encoder_fusion": true,
+      "one_native_backward_finite": true,
+      "point_encoder_gradient_norms_all_zero": true,
+      "fusion_out_projection_gradient_norms": {
+        "stage2_model.tactile_fusion.cross_attn.out_proj.weight": 4.935529708862305,
+        "stage2_model.tactile_fusion.cross_attn.out_proj.bias": 0.7250574827194214
+      },
+      "original_zero_gate_remains_zero": true,
+      "optimizer_created": false,
+      "optimizer_updates": 0,
+      "parameters_unchanged": true,
+      "peak_allocated_gib": 29.087224006652832,
+      "elapsed_seconds": 125.46352173294872,
+      "training_save_reload_passed": false,
+      "formal_40000_training_passed": false,
+      "closed_loop_evaluation_passed": false
+    },
+    {
+      "model": "Psi0",
+      "passed": true,
+      "report": "Psi0-Tac-gripper-point-native-neural-v1.json",
+      "report_sha256": "5f91a7ce2feba89e2d9c75a73b2e62aae077358c9d76e8fc491f5b6a8d4fe459",
+      "added_support": true,
+      "original_complete_gripper_baseline": false,
+      "actual_pretrained_loading_verified": true,
+      "physical_action_shape": [
+        30,
+        78
+      ],
+      "real_tasks": 4,
+      "native_losses": [
+        13.697566986083984,
+        29.31684684753418,
+        27.608232498168945,
+        5.933041572570801
+      ],
+      "finite_full_physical_actions": true,
+      "native_action_forwards": 24,
+      "all_zero_gate_comparisons_exact": true,
+      "actual_point66_and_presence_enter_encoder_fusion": true,
+      "one_native_backward_finite": true,
+      "point_encoder_gradient_norms_all_zero": true,
+      "fusion_out_projection_gradient_norms": {
+        "action_header.tactile_fusion.cross_attn.out_proj.weight": 22.81018829345703,
+        "action_header.tactile_fusion.cross_attn.out_proj.bias": 4.321860313415527
+      },
+      "original_zero_gate_remains_zero": true,
+      "optimizer_created": false,
+      "optimizer_updates": 0,
+      "parameters_unchanged": true,
+      "peak_allocated_gib": 9.38871955871582,
+      "elapsed_seconds": 111.23831626400352,
+      "training_save_reload_passed": false,
+      "formal_40000_training_passed": false,
+      "closed_loop_evaluation_passed": false
+    }
+  ],
+  "gpu_window_released": true,
+  "scope": "New point66 implementation admission only: actual original warm starts/native loss/actions and one backward, all zero optimizer updates. Initial zero modulation intentionally gates encoder gradients and tactile action-value effects; not training/save/reload/convergence/scoring acceptance."
+}

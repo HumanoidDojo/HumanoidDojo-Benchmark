@@ -1,0 +1,101 @@
+{
+  "sampler_sha256": "bf3e1f285976814e383b633ad61697bfcadd145aff31a0118dbbd58bf96946d2",
+  "basis": "Original effective episode lengths=length-h64+1 and original BalancedSampler order(seed292285,epoch0),first384global samples; actual per-rank tensors are checked separately by read-only tracing",
+  "cases": [
+    {
+      "category": "five-finger",
+      "complete_episodes": 10,
+      "action_horizon": 64,
+      "stats": [
+        {
+          "update": 1,
+          "samples": 128,
+          "samples_with_nonzero_tactile": 71,
+          "max_tactile": 0.05232875049114227,
+          "by_task": {
+            "2": 32,
+            "0": 32,
+            "3": 32,
+            "1": 32
+          },
+          "indices_sha256": "04e0b9955403fed95e13539449616a444216035a948fd910e932767506029f22"
+        },
+        {
+          "update": 2,
+          "samples": 128,
+          "samples_with_nonzero_tactile": 71,
+          "max_tactile": 0.06214151531457901,
+          "by_task": {
+            "1": 32,
+            "0": 32,
+            "3": 32,
+            "2": 32
+          },
+          "indices_sha256": "c6877ff189c53d0a5e6b62abb94b12319839889166ed36b9b226e111040c073e"
+        },
+        {
+          "update": 3,
+          "samples": 128,
+          "samples_with_nonzero_tactile": 62,
+          "max_tactile": 0.05759020522236824,
+          "by_task": {
+            "0": 32,
+            "3": 32,
+            "1": 32,
+            "2": 32
+          },
+          "indices_sha256": "6e51d433a1bd2b3b0942e9b34dde2d56bea253e5f683893a86c8109a4449d00d"
+        }
+      ]
+    },
+    {
+      "category": "gripper",
+      "complete_episodes": 10,
+      "action_horizon": 64,
+      "stats": [
+        {
+          "update": 1,
+          "samples": 128,
+          "samples_with_nonzero_tactile": 71,
+          "max_tactile": 0.035676270723342896,
+          "by_task": {
+            "3": 32,
+            "1": 32,
+            "0": 32,
+            "2": 32
+          },
+          "indices_sha256": "473b4bf5bdbcf56c08829e58ce6a58e5e8a45b6fa7aef645523e9fb940dc118b"
+        },
+        {
+          "update": 2,
+          "samples": 128,
+          "samples_with_nonzero_tactile": 68,
+          "max_tactile": 0.04244741052389145,
+          "by_task": {
+            "2": 32,
+            "3": 32,
+            "0": 32,
+            "1": 32
+          },
+          "indices_sha256": "d78a55015c2e9e98850b0484a330a56821b469b5c405dad8295f30a2d49dbf84"
+        },
+        {
+          "update": 3,
+          "samples": 128,
+          "samples_with_nonzero_tactile": 76,
+          "max_tactile": 0.03948026895523071,
+          "by_task": {
+            "3": 32,
+            "1": 32,
+            "2": 32,
+            "0": 32
+          },
+          "indices_sha256": "fd7ed2eeafd307b0a992a95a433375efb29a5973395c3d85644d3a25d8067d6a"
+        }
+      ]
+    }
+  ],
+  "is_actual_training_sampler_order": false,
+  "actual_loader_evidence": "validation/simplification/GR00T-quick10-native3-gradient-trace-summary.json",
+  "scope_correction": "This reconstructs the defined BalancedSampler only. The retained original GR00T get_train_dataloader does not use it; actual observed three-update model tactile tensors are all zero."
+}

@@ -1,0 +1,58 @@
+{
+  "scope": "CPU original native image augmentation, rebuilding transform and resetting global Python/NumPy/Torch seed42; not a training repeat",
+  "albumentations": "1.4.18",
+  "gpu_used": false,
+  "input_frame_sha256": "e486be35a1b456468325f69e40c768982711e9a4af861b7667f2b7b409809cb0",
+  "arguments": {
+    "image_crop_size": [
+      230,
+      230
+    ],
+    "image_target_size": [
+      256,
+      256
+    ],
+    "random_rotation_angle": 0,
+    "color_jitter_params": {
+      "brightness": 0.3,
+      "contrast": 0.4,
+      "saturation": 0.5,
+      "hue": 0.08
+    },
+    "shortest_image_edge": 256,
+    "crop_fraction": 0.95,
+    "letter_box_transform": false
+  },
+  "outputs": [
+    {
+      "sha256": "d2906c68e322792bc4e372ec90e20317b21470d80ea2c4a454fc8f01f686ad7b",
+      "shape": [
+        256,
+        340,
+        3
+      ]
+    },
+    {
+      "sha256": "d2906c68e322792bc4e372ec90e20317b21470d80ea2c4a454fc8f01f686ad7b",
+      "shape": [
+        256,
+        340,
+        3
+      ]
+    },
+    {
+      "sha256": "d2906c68e322792bc4e372ec90e20317b21470d80ea2c4a454fc8f01f686ad7b",
+      "shape": [
+        256,
+        340,
+        3
+      ]
+    }
+  ],
+  "all_exact_equal": true,
+  "algorithm_modified": false,
+  "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/before/portable/native/sources/groot-source/gr00t/model/gr00t_n1d7/image_augmentations.py",
+  "source_sha256": "3281353907fb2590e39cbb79f644797942c34262a9beb2ec1bb8b73a2e209b54",
+  "video": "/gaozt-test1/guoerxin/guobench/Dataset.v4/Humanoid-Main /Apartment/H10/50hz/videos/chunk-000/observation.images.ego_view/episode_000000.mp4",
+  "reference_sha256": "1b66d78a6096eb7d42c45d125cbfc12909817dfa7ac55246c5bdbcecee13bdc1"
+}

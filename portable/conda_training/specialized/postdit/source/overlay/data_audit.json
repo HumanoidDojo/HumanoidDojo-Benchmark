@@ -1,0 +1,1530 @@
+{
+  "passed": true,
+  "release": {
+    "source": "/gaozt-test1/guoerxin/guobench/Dataset.v3/dex/five-finger",
+    "manifest_sha256": "811a99d5381cb60cb678e8f22df5606f8fcb16972b2ab60755e5b367ca9a7baf",
+    "verified_files": 864,
+    "videos": 400,
+    "episodes_per_rate": 200,
+    "frames_by_rate": {
+      "30": 138986,
+      "50": 231618
+    },
+    "status": "passed",
+    "timeline_audit": true
+  },
+  "rates": {
+    "30": {
+      "frames": 138986,
+      "episodes": 200,
+      "task_frames": {
+        "S01": 22656,
+        "S02": 33514,
+        "S03": 39627,
+        "S04": 43189
+      },
+      "samples": {
+        "S01": {
+          "index": 22277,
+          "episode": 49,
+          "frame": 170,
+          "peak_tacmap": 0.3400229215621948
+        },
+        "S02": {
+          "index": 27218,
+          "episode": 40,
+          "frame": 269,
+          "peak_tacmap": 0.3337099552154541
+        },
+        "S03": {
+          "index": 9498,
+          "episode": 12,
+          "frame": 43,
+          "peak_tacmap": 0.5427505970001221
+        },
+        "S04": {
+          "index": 40092,
+          "episode": 46,
+          "frame": 163,
+          "peak_tacmap": 0.21849781274795532
+        }
+      },
+      "task_texts": {
+        "S01": "Walk forward to the oden cooker and turn left. Pinch the bamboo stick of the beef meatball skewer in the lower-right corner of the target compartment and lift it. Place it into the red paper tube on the right-hand side",
+        "S02": "Walk forward to the grill and turn left. Grasp the bamboo stick of the rightmost sausage skewer. Lift the skewer off the sausage grill and place it in the tray on the right.",
+        "S03": "Start in front of the short side of the counter. Pick up the dustpan with your left hand and the broom with your right hand. Turn around to your right and walk to the white table to the right of your initial facing direction. Sweep the white paper ball into the dustpan.",
+        "S04": "Walk forward to the coffee machine and turn left. Pinch a sugar cube from the bowl with your thumb and index finger, place it into the cup containing coffee, and release it."
+      },
+      "stats_sha256": "28dbb1336fae6ea77cb84bbde152a1b046f38e00a80261bda6d3391c59f071e8",
+      "normalization_source": "all actual Parquet rows, float64, population variance, per-feature minimum and maximum",
+      "stats_xr1_sha256": "edcfb2db4deb6c62c402cf03b1b44d038a142ec6e5307cd9ea696ee74453a668"
+    },
+    "50": {
+      "frames": 231618,
+      "episodes": 200,
+      "task_frames": {
+        "S01": 37758,
+        "S02": 55837,
+        "S03": 66041,
+        "S04": 71982
+      },
+      "samples": {
+        "S01": {
+          "index": 37126,
+          "episode": 49,
+          "frame": 283,
+          "peak_tacmap": 0.3400229215621948
+        },
+        "S02": {
+          "index": 45345,
+          "episode": 40,
+          "frame": 448,
+          "peak_tacmap": 0.4420348107814789
+        },
+        "S03": {
+          "index": 15830,
+          "episode": 12,
+          "frame": 72,
+          "peak_tacmap": 0.5427505970001221
+        },
+        "S04": {
+          "index": 66820,
+          "episode": 46,
+          "frame": 272,
+          "peak_tacmap": 0.21849781274795532
+        }
+      },
+      "task_texts": {
+        "S01": "Walk forward to the oden cooker and turn left. Pinch the bamboo stick of the beef meatball skewer in the lower-right corner of the target compartment and lift it. Place it into the red paper tube on the right-hand side",
+        "S02": "Walk forward to the grill and turn left. Grasp the bamboo stick of the rightmost sausage skewer. Lift the skewer off the sausage grill and place it in the tray on the right.",
+        "S03": "Start in front of the short side of the counter. Pick up the dustpan with your left hand and the broom with your right hand. Turn around to your right and walk to the white table to the right of your initial facing direction. Sweep the white paper ball into the dustpan.",
+        "S04": "Walk forward to the coffee machine and turn left. Pinch a sugar cube from the bowl with your thumb and index finger, place it into the cup containing coffee, and release it."
+      },
+      "stats_sha256": "e0f98606c5720e98dc3c84ce2e4d3aef605824250ba2532eab31f4dba37c4601",
+      "normalization_source": "all actual Parquet rows, float64, population variance, per-feature minimum and maximum",
+      "stats_xr1_sha256": "21785f9fd6427cda83a2dfb84ee150dbe9d406f762f9b408408a650d132683d8"
+    }
+  },
+  "trajectory_identity": {
+    "S01": {
+      "method": "original trajectory path and recording hash",
+      "pairs": [
+        {
+          "30hz_episode": 0,
+          "50hz_episode": 0,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_120431_12928/episodes/episode_20261203_120558_54db66e1",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 1,
+          "50hz_episode": 1,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_120431_12928/episodes/episode_20261203_120932_5533bf4e",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 2,
+          "50hz_episode": 2,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_120431_12928/episodes/episode_20261203_121047_9953e241",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 3,
+          "50hz_episode": 3,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_120431_12928/episodes/episode_20261203_121154_859e6d54",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 4,
+          "50hz_episode": 4,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_120431_12928/episodes/episode_20261203_121254_b9ae68cc",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 5,
+          "50hz_episode": 5,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_120431_12928/episodes/episode_20261203_121405_23edcd11",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 6,
+          "50hz_episode": 6,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_124728_13304/episodes/episode_20261203_125139_e67f7533",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 7,
+          "50hz_episode": 7,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_124728_13304/episodes/episode_20261203_125820_2a74b123",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 8,
+          "50hz_episode": 8,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_124728_13304/episodes/episode_20261203_130003_31e328f2",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 9,
+          "50hz_episode": 9,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_124728_13304/episodes/episode_20261203_130138_5e805a49",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 10,
+          "50hz_episode": 10,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_124728_13304/episodes/episode_20261203_130415_3485b6eb",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 11,
+          "50hz_episode": 11,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_124728_13304/episodes/episode_20261203_130514_b4382234",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 12,
+          "50hz_episode": 12,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_124728_13304/episodes/episode_20261203_130945_db105045",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 13,
+          "50hz_episode": 13,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_124728_13304/episodes/episode_20261203_131232_e4312d22",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 14,
+          "50hz_episode": 14,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_124728_13304/episodes/episode_20261203_131429_30129b4b",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 15,
+          "50hz_episode": 15,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_124728_13304/episodes/episode_20261203_131835_c9af744e",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 16,
+          "50hz_episode": 16,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_132144_db3df044",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 17,
+          "50hz_episode": 17,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_133046_aea8186b",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 18,
+          "50hz_episode": 18,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_133448_9bfb256c",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 19,
+          "50hz_episode": 19,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_133558_c426ec64",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 20,
+          "50hz_episode": 20,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_133728_dfb463ff",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 21,
+          "50hz_episode": 21,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_133832_5d8125d3",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 22,
+          "50hz_episode": 22,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_133939_505e5919",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 23,
+          "50hz_episode": 23,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_134049_ec78aafb",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 24,
+          "50hz_episode": 24,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_134152_454b1c8e",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 25,
+          "50hz_episode": 25,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_134254_ee3da268",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 26,
+          "50hz_episode": 26,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_134409_43cfdfc2",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 27,
+          "50hz_episode": 27,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_134531_4bd16e3a",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 28,
+          "50hz_episode": 28,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_135234_eca2388b",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 29,
+          "50hz_episode": 29,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_135710_869bbfff",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 30,
+          "50hz_episode": 30,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_135818_110fb233",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 31,
+          "50hz_episode": 31,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_135921_fd11c771",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 32,
+          "50hz_episode": 32,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_140137_04465317",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 33,
+          "50hz_episode": 33,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_140241_9a631fe1",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 34,
+          "50hz_episode": 34,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_140342_128db90a",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 35,
+          "50hz_episode": 35,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_140604_2d67f101",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 36,
+          "50hz_episode": 36,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_140715_5ccb3bfe",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 37,
+          "50hz_episode": 37,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_140820_99104f2b",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 38,
+          "50hz_episode": 38,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_141159_8958/episodes/episode_20261203_141457_4b616f07",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 39,
+          "50hz_episode": 39,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_141159_8958/episodes/episode_20261203_141705_0a2bb13d",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 40,
+          "50hz_episode": 40,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_141159_8958/episodes/episode_20261203_141809_602ab370",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 41,
+          "50hz_episode": 41,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_141159_8958/episodes/episode_20261203_142035_a60e4e31",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 42,
+          "50hz_episode": 42,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_141159_8958/episodes/episode_20261203_142136_575d5da7",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 43,
+          "50hz_episode": 43,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_141159_8958/episodes/episode_20261203_142335_af30d274",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 44,
+          "50hz_episode": 44,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_141159_8958/episodes/episode_20261203_142621_3b61e41d",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 45,
+          "50hz_episode": 45,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_141159_8958/episodes/episode_20261203_142727_d53c64ac",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 46,
+          "50hz_episode": 46,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_141159_8958/episodes/episode_20261203_142832_371582ff",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 47,
+          "50hz_episode": 47,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_141159_8958/episodes/episode_20261203_142938_7d8b26ad",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 48,
+          "50hz_episode": 48,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_141159_8958/episodes/episode_20261203_143137_5d89909f",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 49,
+          "50hz_episode": 49,
+          "source_trajectory": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_141159_8958/episodes/episode_20261203_143254_3a4847d9",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        }
+      ]
+    },
+    "S02": {
+      "method": "unique original motion-token fingerprint and mutual recorded state/action match at 12 synchronized timestamps",
+      "pairs": [
+        {
+          "30hz_episode": 0,
+          "50hz_episode": 0,
+          "source_trajectory": "f32e28a465a5a7df8ee825ee8c2f6a6766c931075680eafef875bb5528361a3f",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 4.488193791753233e-10
+        },
+        {
+          "30hz_episode": 1,
+          "50hz_episode": 1,
+          "source_trajectory": "c2b00c8eb0014d5b13ecb38f84009bfbea6503b18f4600e1ea3ac3228e947305",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 2.681455765218507e-10
+        },
+        {
+          "30hz_episode": 2,
+          "50hz_episode": 2,
+          "source_trajectory": "79d5115f34b6b36914649eb0b764446d673806b9eefdb0f6326671cb61e4f840",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 6.698877335951508e-10
+        },
+        {
+          "30hz_episode": 3,
+          "50hz_episode": 3,
+          "source_trajectory": "833e213e4a10ddc221df338f2eb42004965639fd6b59445857f19c71ed5ab98a",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 2.0161083375794839e-10
+        },
+        {
+          "30hz_episode": 4,
+          "50hz_episode": 4,
+          "source_trajectory": "1cc443ad65070aba6b0eb7314caf3661be62b83af7738cdce388d4444c4db5e6",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 6.363881798040807e-11
+        },
+        {
+          "30hz_episode": 5,
+          "50hz_episode": 5,
+          "source_trajectory": "06f47c7761b455d101810260597eb339a05b22ca502e74571002b37792ea8e22",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 2.2525489329756902e-10
+        },
+        {
+          "30hz_episode": 6,
+          "50hz_episode": 6,
+          "source_trajectory": "cb477d053fcebabb3e0cfca9f161511a3ccac177bd4b36525f62a624c50b371f",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 2.8517105480470106e-10
+        },
+        {
+          "30hz_episode": 7,
+          "50hz_episode": 7,
+          "source_trajectory": "06c8cee81e58da2c1a3a3418fe0fb080487d6c259d3032dc4a7ebb4593ab6848",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 2.7165256934481873e-10
+        },
+        {
+          "30hz_episode": 8,
+          "50hz_episode": 8,
+          "source_trajectory": "1609df3ced28d1b3764f6527c89aba37f63634c533fdc9957e99ebecac6a1a4b",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 3.819632718120824e-10
+        },
+        {
+          "30hz_episode": 9,
+          "50hz_episode": 9,
+          "source_trajectory": "e44b022372b7049266c72d9b94a3f8c857ab2c4b22c0cc6ab6a67b3daa3a4113",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 2.6772412791909433e-10
+        },
+        {
+          "30hz_episode": 10,
+          "50hz_episode": 10,
+          "source_trajectory": "874aa120f37b826168b81403792eb497c9c8bf5051e4f8a81b1aa86ac561681e",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 3.2668339463169373e-10
+        },
+        {
+          "30hz_episode": 11,
+          "50hz_episode": 11,
+          "source_trajectory": "bd8537a8c4677b5161acbd9d0d87605ad86eed97128c65c054bd28f16a5bb811",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 1.3057446174041847e-10
+        },
+        {
+          "30hz_episode": 12,
+          "50hz_episode": 12,
+          "source_trajectory": "f006c2a662ff33a77342ec34e59a4e1047fb001298828cbb14e4cd7f9714e4a5",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 5.164665425414543e-10
+        },
+        {
+          "30hz_episode": 13,
+          "50hz_episode": 13,
+          "source_trajectory": "b0a9144993969a079fd757244f44c06b26765d2a35f0d758397373229199e7b4",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 1.8410410059757477e-10
+        },
+        {
+          "30hz_episode": 14,
+          "50hz_episode": 14,
+          "source_trajectory": "4ff85d88b798480cac588a3d5ca09b8e99a2df9e795e4bd2d2a0a655383de4b5",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 5.66641354286922e-11
+        },
+        {
+          "30hz_episode": 15,
+          "50hz_episode": 15,
+          "source_trajectory": "bd50d223fdc09599e35966514f257020d739ee5cf9b17a5716a3e9010f5455ff",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 1.6834753888790268e-10
+        },
+        {
+          "30hz_episode": 16,
+          "50hz_episode": 16,
+          "source_trajectory": "57eb72f2bcfdcd2874b3dd41b3bdc1fe9c7f61c785f927b27a03abc624d54781",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 2.2124306405094612e-10
+        },
+        {
+          "30hz_episode": 17,
+          "50hz_episode": 17,
+          "source_trajectory": "298297535a0db8fbb089b6a04f389f55aea1d49c7906a161927bb0f892593c00",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 2.257177389753737e-10
+        },
+        {
+          "30hz_episode": 18,
+          "50hz_episode": 18,
+          "source_trajectory": "509a4defa869d26e95b382d8afc0dd37f8a07ff86633b4ba0346f0dcfd16c571",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 4.2330290077607343e-10
+        },
+        {
+          "30hz_episode": 19,
+          "50hz_episode": 19,
+          "source_trajectory": "0b9b7497dab7e187ee20fc6433ad60c8cfac13915c7eaf2ccc0015268b0a045c",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 9.426644597206482e-10
+        },
+        {
+          "30hz_episode": 20,
+          "50hz_episode": 20,
+          "source_trajectory": "7d5d17739e4cde647f2304054838d3cc13cab15a9b0c40f9f22871e7bd708741",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 4.903113875254045e-10
+        },
+        {
+          "30hz_episode": 21,
+          "50hz_episode": 21,
+          "source_trajectory": "39fdf237bc80508ccdb0713565735908f6eaca25fc3d81490c46c3f9e4faeacf",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 7.030434301166308e-10
+        },
+        {
+          "30hz_episode": 22,
+          "50hz_episode": 22,
+          "source_trajectory": "c0bb5dbd034e6bad73b845e0254cc8b5ebd10261003836d7bc7a093f75263d46",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 2.8687108835626015e-10
+        },
+        {
+          "30hz_episode": 23,
+          "50hz_episode": 23,
+          "source_trajectory": "c8554b948a7d4eb0eed052c5623c2a026d0e906b5438909bfa7070ed9732946d",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 5.697678053964573e-10
+        },
+        {
+          "30hz_episode": 24,
+          "50hz_episode": 24,
+          "source_trajectory": "772871e8895024e238816bf980cb48a12e45ca495168c54bc5df39d435140f5c",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 3.347389465210414e-10
+        },
+        {
+          "30hz_episode": 25,
+          "50hz_episode": 25,
+          "source_trajectory": "a95504075a4a98efaf1d8c2103a94f5be840d512ed485be38538b370ceedf7f1",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 3.051193390532408e-10
+        },
+        {
+          "30hz_episode": 26,
+          "50hz_episode": 26,
+          "source_trajectory": "8125859fdc728e1b3765ecfe83f8a339d96b80bb675f9bc4e44cd97080fc744c",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 3.7197176505284e-10
+        },
+        {
+          "30hz_episode": 27,
+          "50hz_episode": 27,
+          "source_trajectory": "e0af8b46050dfd7bdd12ff7491dd581dcac6b7d616914dd53d02a3ce846ff92e",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 3.785883743516683e-10
+        },
+        {
+          "30hz_episode": 28,
+          "50hz_episode": 28,
+          "source_trajectory": "dfc465f5c8f7cc8f6db38120b7c2ea6ebad999a03e613ded5a9c1b16db6ff136",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 3.778945051997598e-10
+        },
+        {
+          "30hz_episode": 29,
+          "50hz_episode": 29,
+          "source_trajectory": "0fd423091b615eead480187b8515106c68d9718a37e69ed6002ddaf6a5bf3049",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 4.973289704607426e-10
+        },
+        {
+          "30hz_episode": 30,
+          "50hz_episode": 30,
+          "source_trajectory": "a1cdd1a6fb021a9221b7b4d89a983e3202dfe928e128345c3d21e339b0c6f84f",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 2.4835031600556985e-10
+        },
+        {
+          "30hz_episode": 31,
+          "50hz_episode": 31,
+          "source_trajectory": "d654212f323ecbcd4e7a2f105f9d8e0199f918fe5bec672951ce45b1c0207087",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 3.557855522323458e-10
+        },
+        {
+          "30hz_episode": 32,
+          "50hz_episode": 32,
+          "source_trajectory": "f13ae562d2f914523d73cc1f59f90b773771196950f38c5e93ced917de07d5c0",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 3.5301578880612164e-10
+        },
+        {
+          "30hz_episode": 33,
+          "50hz_episode": 33,
+          "source_trajectory": "71b18e98b5a2555ee90582f94b90b39de884cdd3284d5354d29de21619430126",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 2.914501466744594e-10
+        },
+        {
+          "30hz_episode": 34,
+          "50hz_episode": 34,
+          "source_trajectory": "036ae39fdfdd9f042c7c15a277f878480fd72f9c454591a99b47c4e0858fecc8",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 1.694595191319139e-10
+        },
+        {
+          "30hz_episode": 35,
+          "50hz_episode": 35,
+          "source_trajectory": "9eccdc87bdef804bb826ec2ac81232fa35f5c90376e06bdd28210d5dd8ce9865",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 6.302774278524877e-10
+        },
+        {
+          "30hz_episode": 36,
+          "50hz_episode": 36,
+          "source_trajectory": "51e408ad71b30139de084a25ccb400da116f4165115c948be385f47e42b8b371",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 5.471782931447601e-10
+        },
+        {
+          "30hz_episode": 37,
+          "50hz_episode": 37,
+          "source_trajectory": "5eb916c49aafc55c06684d8194830755afcb8953168141402fb48186b0ba8dd6",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 5.31776609316424e-10
+        },
+        {
+          "30hz_episode": 38,
+          "50hz_episode": 38,
+          "source_trajectory": "4c8f019f1e73f489da33ec90ea39d76c7673851b21ac3f3c9a5fc1331273756f",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 3.9320821803676045e-10
+        },
+        {
+          "30hz_episode": 39,
+          "50hz_episode": 39,
+          "source_trajectory": "26ba8cd23f6bc7aafc1de38e5829feba0b7c08ca16b3e43354f4713ffb1c5e72",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 4.253232524899742e-10
+        },
+        {
+          "30hz_episode": 40,
+          "50hz_episode": 40,
+          "source_trajectory": "b74f39ffb399863c1de76b330713417f58599d650a84fbf814f93222fec84c66",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 7.956280664085116e-10
+        },
+        {
+          "30hz_episode": 41,
+          "50hz_episode": 41,
+          "source_trajectory": "1cd55013f2a3deda2e3de3e7b8191b914d477366d88e59012f2cc125affa04b0",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 3.494981722871099e-10
+        },
+        {
+          "30hz_episode": 42,
+          "50hz_episode": 42,
+          "source_trajectory": "04e2ad144babaddbf1f213c1ad04592cdcc2439cc27bdd3e2bda4242d7d16e3a",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 2.482312501706157e-10
+        },
+        {
+          "30hz_episode": 43,
+          "50hz_episode": 43,
+          "source_trajectory": "9c7f01d5fd6a9bde6a3f8a1fd43331c30939137b25122be172dc1d3afb524fd3",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 2.298460613409468e-10
+        },
+        {
+          "30hz_episode": 44,
+          "50hz_episode": 44,
+          "source_trajectory": "b80c7064fe276aed424a43b0d901fb68883ba9dc4b90cb460387192c61996eea",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 6.865136845590175e-10
+        },
+        {
+          "30hz_episode": 45,
+          "50hz_episode": 45,
+          "source_trajectory": "bbced7ace43eb354f411a378f3e9fa4f2fbba44fe24fedeb631b2f4c543847bb",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 2.4360864692561185e-10
+        },
+        {
+          "30hz_episode": 46,
+          "50hz_episode": 46,
+          "source_trajectory": "b63d757338e0325a0f6836ed7b556ba2c022c615bbb32706c342d772550027d0",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 3.790006218783782e-10
+        },
+        {
+          "30hz_episode": 47,
+          "50hz_episode": 47,
+          "source_trajectory": "de07e3654b4fed5f2ddc3a093f3f96521f187b5f0c2186bd63aa5590d88428ea",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 4.746470365617296e-10
+        },
+        {
+          "30hz_episode": 48,
+          "50hz_episode": 48,
+          "source_trajectory": "1be21226ea4847dc4a1729522528ca59a8dc21fad32f256b4d78b11d1c453a89",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 49,
+          "50hz_episode": 49,
+          "source_trajectory": "41c37923fe3ae17101d2dccab15a8487050345bcd00696beb16656e4e0562814",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        }
+      ]
+    },
+    "S03": {
+      "method": "unique original motion-token fingerprint and mutual recorded state/action match at 12 synchronized timestamps",
+      "pairs": [
+        {
+          "30hz_episode": 0,
+          "50hz_episode": 0,
+          "source_trajectory": "7234a95a79d0a96e7d8891b2334559326ba371a7bbc60f3e11bd38fc033b9d9e",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 1,
+          "50hz_episode": 1,
+          "source_trajectory": "665bc43545957fdff87bc7ca05f9bfcb868500450b3b2101e2318b694234a077",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 2,
+          "50hz_episode": 2,
+          "source_trajectory": "37ede7bde3cb5a7308157f1464c975cc4098f051e19fc13a6d8d6063de68bcc6",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 3,
+          "50hz_episode": 3,
+          "source_trajectory": "33feccb74e24df7e7a6f0da77e57f1babbacf2017231aab7e2346479016e4dfa",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 4,
+          "50hz_episode": 4,
+          "source_trajectory": "a81d0d3ce28be751081305bd57a50717c9bd349d0f6d6fe05614139b95eb147c",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 5,
+          "50hz_episode": 5,
+          "source_trajectory": "9675b4e67b85a544b8c46c2bac164dfa40b6f6102caa1f49676fc76277adf98d",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 6,
+          "50hz_episode": 6,
+          "source_trajectory": "6c52db72e3f5dddcc9e8108dd8c5d90ea7f86aaaca6d0117bb2a6e5768040846",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 7,
+          "50hz_episode": 7,
+          "source_trajectory": "17abab35ed3b29aa0189165076fc6278558c53adc063b9418698fd9de635ef5f",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 8,
+          "50hz_episode": 8,
+          "source_trajectory": "9a6f6cf5aced7e162a9b8e50c155cdbc2c5396de1887417029892fc6f7857235",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 9,
+          "50hz_episode": 9,
+          "source_trajectory": "809bcab1e3bf5ea9db3c55adfeb5923fb75e8d4959125b1c9ccaebfb1b90dbf2",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 10,
+          "50hz_episode": 10,
+          "source_trajectory": "d47f9d6129d56fb5a26157f34592a2018ebe757eff5224ac3d92e1e63d7deea9",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 11,
+          "50hz_episode": 11,
+          "source_trajectory": "071753aca41dbe80c0df0236520d7e8f6fefc6f3872939326002acf162c8a89c",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 12,
+          "50hz_episode": 12,
+          "source_trajectory": "c0ea45ef157d2925975be054220236310b8f7633c9da5d838a07a4350650b6ae",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 13,
+          "50hz_episode": 13,
+          "source_trajectory": "4454ce8b6ba02b84d017a0ea0294a723d7d2d00cdc6956ef3050f465609f1a39",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 14,
+          "50hz_episode": 14,
+          "source_trajectory": "3d4079fe76a9f4c6076e5ed185ea975dbd57f989d2e7c04f4be965d85e635b5a",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 15,
+          "50hz_episode": 15,
+          "source_trajectory": "65ce71b216ab09e758250bbe1e2aec07f2477ba63e846ba0378e603a06453ffe",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 16,
+          "50hz_episode": 16,
+          "source_trajectory": "118e2dfdbc9b57d3f49948b82454bac81f097cdc85ee804f9326683647a0010f",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 17,
+          "50hz_episode": 17,
+          "source_trajectory": "09c2383c66282e92006328570ea0a504aa5086d678c4735a4ae4030f9a043b18",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 18,
+          "50hz_episode": 18,
+          "source_trajectory": "81741fadeb430711c0ef5955e2137dd8c434f7169e79b1f2dd2b48529b88fca0",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 19,
+          "50hz_episode": 19,
+          "source_trajectory": "86eedbd422fe12c5196ef6eec060185ef7f895e7131ae20900791d94934ba41b",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 20,
+          "50hz_episode": 20,
+          "source_trajectory": "5da3f41f8dc671b71fdf1cf761d7a42b6a830d70462f12f4ba6bd1aa743554be",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 21,
+          "50hz_episode": 21,
+          "source_trajectory": "5a80d1768d20d2fa3b0db023b60fddaecd483065da9521588bc396b9019c06a9",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 22,
+          "50hz_episode": 22,
+          "source_trajectory": "ba24d4aa261d888ce054ed5fff14bb7f0f38e96d72551c4e36d18d3759b18b1e",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 23,
+          "50hz_episode": 23,
+          "source_trajectory": "60ea2bfed7bd46f8920c38572948ee2786885886055c9c1c348d999d21e785e6",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 24,
+          "50hz_episode": 24,
+          "source_trajectory": "883fb0c4bd5d44a0f1c9e1864dfc072f3de8062252576809c363a89e5099bce9",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 25,
+          "50hz_episode": 25,
+          "source_trajectory": "a37e01d02a9f4d72673e755f41dc507b7d165d9a377020bf19e3bcda083256ad",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 26,
+          "50hz_episode": 26,
+          "source_trajectory": "3e683dd55f7ea68eca8059685a6ad21c7937e7a4056a118b62c1ea631f90a107",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 27,
+          "50hz_episode": 27,
+          "source_trajectory": "d98b982a9412ec1360d55aff457c67e7aa120760abbfd7bbba3743f8281a1591",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 28,
+          "50hz_episode": 28,
+          "source_trajectory": "eef4dbc5aa9970476c5afa73d70c74da1e8eb74d8a3fea4ffe3c6c69a5d2d1ba",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 29,
+          "50hz_episode": 29,
+          "source_trajectory": "6208276c0376a323fe35701fffd7193c5d8db69047b9c0474f399f9a1835933b",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 30,
+          "50hz_episode": 30,
+          "source_trajectory": "ec6eeea7239d3de4a19a9a1ee79c83559447bc251a1a8f8a16c8c8348bcd5f4b",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 31,
+          "50hz_episode": 31,
+          "source_trajectory": "5b3181f8e21be86b4335b7089f170eaacd5c00c61c97ac4d801167d37364607c",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 32,
+          "50hz_episode": 32,
+          "source_trajectory": "6b01ef7ecba194d0449c097f629ad8f5fb8205b9b3f497a9ccc007cacd9b552d",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 33,
+          "50hz_episode": 33,
+          "source_trajectory": "8e16b4d301822d4f60e3c49492302937f24598cf5ed1dbcfb05409b2e90d4b50",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 34,
+          "50hz_episode": 34,
+          "source_trajectory": "87de98a0b737d0236be10e329d1378ae4a3891ae2562643f52ee013eb1fe783b",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 35,
+          "50hz_episode": 35,
+          "source_trajectory": "d374d604a691583c56e6144a1edc45ad1367cced7218209fe17aacdc6b4d3191",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 36,
+          "50hz_episode": 36,
+          "source_trajectory": "9b3b7e3c9a0b808883890041931b3fcee4c364ce1319c57f4ce90b77f8ee98d3",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 37,
+          "50hz_episode": 37,
+          "source_trajectory": "e936c657bb22efcc073603db44a657a6435cebd5c20ece6bc3bf76436ca5c286",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 38,
+          "50hz_episode": 38,
+          "source_trajectory": "b08b086f32920d1f2cecf454d83563f942a09fab269af419b554e79f37dfc54c",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 39,
+          "50hz_episode": 39,
+          "source_trajectory": "b453e2054ca2d247efce52297a07b9fae57dbadddda23a4e9cb0da5302099a2a",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 40,
+          "50hz_episode": 40,
+          "source_trajectory": "e512c9b265327dda3f671c696b27b83759fd9e7df6d06ac1ef8ba5f7f1258228",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 41,
+          "50hz_episode": 41,
+          "source_trajectory": "1765ea9a47a4d798c336ca7c287d580b9f0c1a0e1c1cefbc1e2094b2ea890ddb",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 42,
+          "50hz_episode": 42,
+          "source_trajectory": "3bcf8b06e8576907eb1639d07251b55031d3c6d4f951bb7f188598bff8d7e066",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 43,
+          "50hz_episode": 43,
+          "source_trajectory": "15bb7ec7a041c6325106bd02c537d91121436bf10ad0f008e7167c01ddbd50fb",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 44,
+          "50hz_episode": 44,
+          "source_trajectory": "5a649a04388ff9b852bdae721b72b209b83ea44940e09d39134834f0aeb59bc1",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 45,
+          "50hz_episode": 45,
+          "source_trajectory": "afee651bf318ced8231116c7e0c3194e363e55f6eeda478e639d3f0583b0b6a2",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 46,
+          "50hz_episode": 46,
+          "source_trajectory": "31bd44d69a4adf24cbf039d99ace7b0439620f82bdaaa2440d2cb090d12cec14",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 47,
+          "50hz_episode": 47,
+          "source_trajectory": "2237101cbb17b87a960cca15ced2b609c9555eb9cbf4a427771c025d67bd141f",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 48,
+          "50hz_episode": 48,
+          "source_trajectory": "dec0b073aed8b08b9638f05ad7c7fcbe68e261ea952963e560c7ed179a11ce89",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 49,
+          "50hz_episode": 49,
+          "source_trajectory": "4cdc8683f815c565ff58d2bedfacaf66e14829a1dfe32f92ccda4b135a790de4",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        }
+      ]
+    },
+    "S04": {
+      "method": "unique original motion-token fingerprint and mutual recorded state/action match at 12 synchronized timestamps",
+      "pairs": [
+        {
+          "30hz_episode": 0,
+          "50hz_episode": 0,
+          "source_trajectory": "2298fbba541f47c713177cf52d91743e3c3d4545861006df67e0f410129f282d",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 1,
+          "50hz_episode": 1,
+          "source_trajectory": "6d0a528144a4b21acec31f828e76c064f7c5e79397e5e52d941f117b451ae260",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 2,
+          "50hz_episode": 2,
+          "source_trajectory": "43156e714892f6b9cd8a83c7646e7459ddc4507b05eb55952775ea70bb6190da",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 3,
+          "50hz_episode": 3,
+          "source_trajectory": "8f4b6dd31934d709ffe9f62df66fc597ea1c48b5cca3d6bb0ebd181debf6c29d",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 4,
+          "50hz_episode": 4,
+          "source_trajectory": "702c067428f717eaf28f8ed1a97115c8770d706af30dcc18436514a95a027947",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 5,
+          "50hz_episode": 5,
+          "source_trajectory": "424060d21ef3b04c2d7c933a51768ab3cc8fe848b15be75b2aa200aa68cb4d2a",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 6,
+          "50hz_episode": 6,
+          "source_trajectory": "60a6f4f40f0a12ad5cc38a7d11f4e19be294380b694d211e4e2a3975e9d13f46",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 7,
+          "50hz_episode": 7,
+          "source_trajectory": "e709e36b3d158dfe6032b4f6bfa367b594ed12c6bafee04a7e63efc039106228",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 8,
+          "50hz_episode": 8,
+          "source_trajectory": "f3aef1c4df52d585d597eb342bcdecce36704ca2976cd7dfcd03e8abc10d0a4b",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 9,
+          "50hz_episode": 9,
+          "source_trajectory": "313f8a95f26a912b41bc9b0386c0d4511a52eaeb4c0b6b933a197e2be6ebff8a",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 10,
+          "50hz_episode": 10,
+          "source_trajectory": "6a16603eea1605545bc2c0cf1d6bcd4b5fc787d2c2b65e86aede5f539a1b89bd",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 11,
+          "50hz_episode": 11,
+          "source_trajectory": "17b5a64887b0a5d91c3cef67dc0fc340bc2414e5617812950180a2eaea8e0314",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 12,
+          "50hz_episode": 12,
+          "source_trajectory": "9e9ef27927167d4ecf0dde48abd865029bd9cd71e4eea0a7f3ded38d05094025",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 13,
+          "50hz_episode": 13,
+          "source_trajectory": "63f92decaedd3f78b01a302ad7e0dc889217822b2fb4c15f06811c3d5138f8d4",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 14,
+          "50hz_episode": 14,
+          "source_trajectory": "0c50363a0e3a1631d31c6faeb1b1685f6d2d11f355d1c6bbfe0644a850fe6b5b",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 15,
+          "50hz_episode": 15,
+          "source_trajectory": "7e2556d13f721d20d4eb5ce4b2394d1723f0ea95496d9e0b1f208614578f91b2",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 16,
+          "50hz_episode": 16,
+          "source_trajectory": "5a6b83b2df807e0be8e93c56c4639c2c96679828a3e2d4550135cd4d00f4c0ee",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 17,
+          "50hz_episode": 17,
+          "source_trajectory": "e2671a0a3e5ead693f7cd41ef371dc7368b3d8ae559c479fb32c3a4a2601bb1e",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 18,
+          "50hz_episode": 18,
+          "source_trajectory": "12c0b3f7a658520b96cd20e99894bdb98a7ffde7065848de166b44dc5b6a02c0",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 19,
+          "50hz_episode": 19,
+          "source_trajectory": "b011f44c835d6f3f575b55212293ea8dc44b78574d55711d53b9920362f0c9c4",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 20,
+          "50hz_episode": 20,
+          "source_trajectory": "30bb7bdd863b2c80253a9f507be25f9f5c26845c951568223fdd01445f9ef97e",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 21,
+          "50hz_episode": 21,
+          "source_trajectory": "9cef9e342fff8db74f96f5a392f5b611e6a52111944b295296928be84e9adac6",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 22,
+          "50hz_episode": 22,
+          "source_trajectory": "a6772446fc5c7edca7e6ece72c467eab9d5905a4578b544e869f8495f05c22f6",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 23,
+          "50hz_episode": 23,
+          "source_trajectory": "cdf766f985dc15fd78ec928658ec269818532221b3e82417e95e6d21e892e1e4",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 24,
+          "50hz_episode": 24,
+          "source_trajectory": "2e2063a58aea907053e2e6bed9a8c3517eea4f23128fb4b7e06019ff64acf785",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 25,
+          "50hz_episode": 25,
+          "source_trajectory": "4cd6c2f02a75bc11ce0d16c0b383512f12b5a4131dd9d243fa2c15af501a9a17",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 26,
+          "50hz_episode": 26,
+          "source_trajectory": "ead76d0e9fabba7c082e18e6690b7f0c783ce3c6788e947a78613507b73beb3a",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 27,
+          "50hz_episode": 27,
+          "source_trajectory": "759b17e9265bcfa65a0767b96d710faf331c34aadbb9d6fb6ef19207d867c0e3",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 28,
+          "50hz_episode": 28,
+          "source_trajectory": "25be7d2e9741fd02a8ee15132c1812435649a89a029ebfd5d2be6cb707936018",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 29,
+          "50hz_episode": 29,
+          "source_trajectory": "d0ade9f7fc410ccff1caf89a444dd4e933603b317f236bb3929f945448d258f9",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 30,
+          "50hz_episode": 30,
+          "source_trajectory": "b423ba59124916188bb0ef923c05ee96dfb54d82eec869bd24e52ce0f36d8a28",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 31,
+          "50hz_episode": 31,
+          "source_trajectory": "18864b5d80f1fda9af55f53b27aba726a8eb955cc065caa3f41b608728828fff",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 32,
+          "50hz_episode": 32,
+          "source_trajectory": "92443fcd59634d1c3a42e0347512abf28a266c5133933e4a0c6c0ab486c2be29",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 33,
+          "50hz_episode": 33,
+          "source_trajectory": "c9fbb5b277fdde4827673983c7587f50d5703242096b6fba22fcfd8fe7913f99",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 34,
+          "50hz_episode": 34,
+          "source_trajectory": "c16a35c91c63e45bc17b821b423be33da905609e531b226de66f2291977a1de4",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 35,
+          "50hz_episode": 35,
+          "source_trajectory": "a74df569eb977029973ffc9a8162035058fbbe5d4088d8295d5fcb295369cecc",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 36,
+          "50hz_episode": 36,
+          "source_trajectory": "97e367f7e5dc7cd14a6d0bf17eea5abb87a89fb51eedd223da9c5f2bf65946be",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 37,
+          "50hz_episode": 37,
+          "source_trajectory": "c663bbfc61a33611bc5c00e5f007d25c634dc4cbe9f63677f498df6b44e81f3c",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 38,
+          "50hz_episode": 38,
+          "source_trajectory": "d9d204e958dca2804c885992ba8e48c802f939b2354898cad7fd8434c8f6704b",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 39,
+          "50hz_episode": 39,
+          "source_trajectory": "2ab898bf754eec57e700eb3cec3e3799a216672ad3ea055f3e1ec26032a31085",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 40,
+          "50hz_episode": 40,
+          "source_trajectory": "395227aadd5c459e2aecbbe68c88174d7f90045ea3e0d124b058af6a35ee3340",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 41,
+          "50hz_episode": 41,
+          "source_trajectory": "938823194abf9e813d9ba853078469fb05101fa044ec57c42d16df35ac259d8d",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 42,
+          "50hz_episode": 42,
+          "source_trajectory": "705380b1c3d09cd0612128188870f6c522ff9da02d6b7162bc9a1b973abf3514",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 43,
+          "50hz_episode": 43,
+          "source_trajectory": "a23a1b6b4ca2aaa71c454a60fdb3d296bf63cf41b59befcaacd774d34011ac2b",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 44,
+          "50hz_episode": 44,
+          "source_trajectory": "5aacc5043051ef108f8bf162d7a6b6d7c51acbaf2ced3167241882ed4140092b",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 45,
+          "50hz_episode": 45,
+          "source_trajectory": "04b8c34ccb987dc32fa1a6c273f1e8a19c078c116622fe832dafc6c77dcea8e5",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 46,
+          "50hz_episode": 46,
+          "source_trajectory": "fb67260b7c19fa8ef9e6472406b1289ce3307f017443e65f74b7e0d5785a6a97",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 47,
+          "50hz_episode": 47,
+          "source_trajectory": "8269a160e19d882d98e50bd2d68e8eed93f1bf2004c31d83a5d4ba68e0de57fc",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 48,
+          "50hz_episode": 48,
+          "source_trajectory": "80ba481cc4429be6df1afe3c4da692bcb0bc4c74db42cc02f4a4840ba0cb7a65",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        },
+        {
+          "30hz_episode": 49,
+          "50hz_episode": 49,
+          "source_trajectory": "5b503a4a43804957a07221885777e2ba31ef51fa93691c1ab9a5646493b06c54",
+          "motion_token_fingerprint_equal": true,
+          "content_mse": 0.0
+        }
+      ]
+    }
+  }
+}

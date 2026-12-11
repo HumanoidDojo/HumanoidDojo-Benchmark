@@ -1,0 +1,2083 @@
+{
+  "schema": "humanoiddojo-existing-native-sixteen-artifact-inventory-v1",
+  "cases": [
+    {
+      "model": "FastWAM",
+      "group": "gripper_tactile",
+      "weight": "/gaozt-test1/guoerxin/guobench/alt/FastWAM/v4_20runs_20261205/gripper_tactile/q-v4-40545ef4eafe-r02/checkpoints/weights/step_040000.pt",
+      "weight_exists": true,
+      "existing_checkpoint_not_fresh_training": true,
+      "neural_forward_validated_by_this_inventory": false,
+      "payload_sha256_recomputed": false,
+      "status": "existing_export_not_yet_neural_verified",
+      "run": "/gaozt-test1/guoerxin/guobench/alt/FastWAM/v4_20runs_20261205/gripper_tactile/q-v4-40545ef4eafe-r02",
+      "step": 40000,
+      "result_passed": true,
+      "result_step": 40000,
+      "original_export_receipt_verified_sha256": true,
+      "specification": {
+        "model": "FastWAM",
+        "group": "gripper_tactile",
+        "state": 46,
+        "action": 78,
+        "horizon": 32,
+        "fps": 50,
+        "shape": [
+          2,
+          1,
+          3,
+          11
+        ],
+        "tactile": true,
+        "episodes": 200,
+        "view": "/pfs/workspace/benchmark/guobench_v4_16runs_20261205/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/gripper_50hz",
+        "architecture": "Bench2Dex_post_DiT_residual"
+      },
+      "export_manifest_sha256": "df301aab1ccb4670aa352d02bd5da8c655bc7db5b55220bdee3996e62f501886",
+      "result_sha256": "d3fbcb41d4692debe22fb20a22f18ab0446d16a36ea44d21b57891365c9665a8",
+      "file_count": 25,
+      "optimizer_state_exported": false,
+      "missing_export_files": [],
+      "wrong_size_export_files": [],
+      "runtime_sources": [
+        {
+          "path": "runtime_contract/common.py",
+          "sha256": "5e925c3dea330b81e97da73bb780c85dfc798c6a23d8404b30167db93031379a",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/inputs.py",
+          "sha256": "78bc691e339dee6c2776409780feadd1e52822b1c04f687b6b68d847f3f81f31",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/common/adapter_checks.py",
+          "sha256": "e0598d4c7c2dce06499168a276ade7d320c0ad13a633b6ec7b4a625ba1547ac0",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/common/bench2dex_fusion.py",
+          "sha256": "7ef7d5f1d489ae536fa1ba6817d94b587991c5781e0a52cfe72a839b0978558a",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/common/tactile_token_encoder.py",
+          "sha256": "e105d02b0364cbf74da7d8fa951667fe142f419e203b54410d213adb1104b189",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/fastwam/tactile_extension.py",
+          "sha256": "226d743eaebbae597f01934acd0507b989f96b2c07fa9ed407118b7cc3968734",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/fastwam/train.py",
+          "sha256": "3267cab119f712dead70e5d93b4f61f8a3a6f792406d31b395f425bc498ff93f",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/fastwam/prepare_text.py",
+          "sha256": "1725d5d9c2568cc644fe75ae422ec8d3782ef6e15616b3d2c761e14d16ad92d3",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/fastwam/run.py",
+          "sha256": "4a5283b1b59c141f8359009fcdfcb746cb54dbe128d8217388e7d80959310f60",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/fastwam/smoke.py",
+          "sha256": "436cef41138baf5d2fc1169accf1956850a378c0efa8c602784ede52998cf39f",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/fastwam/smoke_executed_8gpu.py",
+          "sha256": "996e3f3e589dc7c8789ea6667c99863a0a05f0f8aa622e5c19003e4a08802dde",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/fastwam/tactile_extension.py",
+          "sha256": "08295e4a0536306c7be923bebd9a65c7c2139b5d66861ca566b3708466974419",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        }
+      ],
+      "source_exact_count": 12,
+      "source_checked_count": 12
+    },
+    {
+      "model": "FastWAM",
+      "group": "fivefinger_tactile",
+      "weight": "/gaozt-test1/guoerxin/guobench/alt/FastWAM/v4_20runs_20261205/fivefinger_tactile/q-v4-114252fc32eb-r01/checkpoints/weights/step_040000.pt",
+      "weight_exists": false,
+      "existing_checkpoint_not_fresh_training": true,
+      "neural_forward_validated_by_this_inventory": false,
+      "payload_sha256_recomputed": false,
+      "status": "missing_actual_payload"
+    },
+    {
+      "model": "FastWAM",
+      "group": "fivefinger_no_tactile",
+      "weight": "/gaozt-test1/guoerxin/guobench/alt/FastWAM/v4_20runs_20261205/fivefinger_no_tactile/q-v4-e2b834ed8415-r01/checkpoints/weights/step_040000.pt",
+      "weight_exists": false,
+      "existing_checkpoint_not_fresh_training": true,
+      "neural_forward_validated_by_this_inventory": false,
+      "payload_sha256_recomputed": false,
+      "status": "missing_actual_payload"
+    },
+    {
+      "model": "FastWAM",
+      "group": "real_robot",
+      "weight": "/gaozt-test1/guoerxin/guobench/alt/FastWAM/v4_20runs_20261205/real_robot/q-real-fastwam-20261205-r01/checkpoints/weights/step_040000.pt",
+      "weight_exists": true,
+      "existing_checkpoint_not_fresh_training": true,
+      "neural_forward_validated_by_this_inventory": false,
+      "payload_sha256_recomputed": false,
+      "status": "existing_result_and_independent_copy_receipt_not_yet_neural_verified",
+      "source_family": null,
+      "run": "/gaozt-test1/guoerxin/guobench/alt/FastWAM/v4_20runs_20261205/real_robot/q-real-fastwam-20261205-r01",
+      "result_passed": true,
+      "result_step": 40000,
+      "result_sha256": "36313f0afab83131fde0c85caa4b4ff653f817e6467ef07620782582005e3fad",
+      "specification": {
+        "model": "FastWAM",
+        "group": "real_robot",
+        "state": 46,
+        "action": 78,
+        "horizon": 32,
+        "fps": 30,
+        "shape": null,
+        "tactile": false,
+        "episodes": 200,
+        "view": "/gaozt-test1/guoerxin/guobench/jobs/real_priority_3models_20261205/data/real_30hz",
+        "architecture": "native_policy_without_tactile"
+      },
+      "copy_receipt": {
+        "path": "/gaozt-test1/guoerxin/guobench/alt/FastWAM/v4_20runs_20261205/real_robot/q-real-fastwam-20261205-r01/fastwam_real_copy_receipt.json",
+        "sha256": "f414cc91c9a5a8e3fa43260be4cc2aa0b4e8caea7522c12d11c3e69cbd1743e0",
+        "optimizer_step": 40000,
+        "state": "verified",
+        "bytes": 12042337785,
+        "sha256_equal": true,
+        "destination_sha256": "6311e022f7413977854f4e3f04d5ab0c91543cefd27f56c20e76b12032e39fbc"
+      }
+    },
+    {
+      "model": "XiaomiXR1",
+      "group": "gripper_tactile",
+      "weight": "/gaozt-test1/guoerxin/guobench/alt/Xiaomi-Robotics-1/v4_20runs_20261205/gripper_tactile/q-v4-b4f1bb012182-r02/final_model/model_states.pt",
+      "weight_exists": false,
+      "existing_checkpoint_not_fresh_training": true,
+      "neural_forward_validated_by_this_inventory": false,
+      "payload_sha256_recomputed": false,
+      "status": "missing_actual_payload"
+    },
+    {
+      "model": "XiaomiXR1",
+      "group": "fivefinger_tactile",
+      "weight": "/gaozt-test1/guoerxin/guobench/alt/Xiaomi-Robotics-1/v4_20runs_20261205/fivefinger_tactile/q-v4-f3206145d824-r02/final_model/model_states.pt",
+      "weight_exists": false,
+      "existing_checkpoint_not_fresh_training": true,
+      "neural_forward_validated_by_this_inventory": false,
+      "payload_sha256_recomputed": false,
+      "status": "missing_actual_payload"
+    },
+    {
+      "model": "XiaomiXR1",
+      "group": "fivefinger_no_tactile",
+      "weight": "/gaozt-test1/guoerxin/guobench/alt/Xiaomi-Robotics-1/v4_20runs_20261205/fivefinger_no_tactile/q-v4-74d89c717dad-r02/final_model/model_states.pt",
+      "weight_exists": false,
+      "existing_checkpoint_not_fresh_training": true,
+      "neural_forward_validated_by_this_inventory": false,
+      "payload_sha256_recomputed": false,
+      "status": "missing_actual_payload"
+    },
+    {
+      "model": "XiaomiXR1",
+      "group": "real_robot",
+      "weight": "/gaozt-test1/guoerxin/guobench/alt/Xiaomi-Robotics-1/v4_20runs_20261205/real_robot/q-real-1d81a1ca307c-r02/final_model/model_states.pt",
+      "weight_exists": true,
+      "existing_checkpoint_not_fresh_training": true,
+      "neural_forward_validated_by_this_inventory": false,
+      "payload_sha256_recomputed": false,
+      "status": "existing_export_not_yet_neural_verified",
+      "run": "/gaozt-test1/guoerxin/guobench/alt/Xiaomi-Robotics-1/v4_20runs_20261205/real_robot/q-real-1d81a1ca307c-r02",
+      "step": 40000,
+      "result_passed": true,
+      "result_step": 40000,
+      "original_export_receipt_verified_sha256": true,
+      "specification": {
+        "model": "XiaomiXR1",
+        "group": "real_robot",
+        "state": 46,
+        "action": 78,
+        "horizon": 30,
+        "fps": 30,
+        "shape": null,
+        "tactile": false,
+        "episodes": 200,
+        "view": "/gaozt-test1/guoerxin/guobench/jobs/real_priority_3models_20261205/data/real_30hz",
+        "architecture": "native_policy_without_tactile"
+      },
+      "export_manifest_sha256": "3db79ed9a679ff2388bf3d0d13a5bd4758e37f68b3afa84d61cb29f4e6115504",
+      "result_sha256": "bb40139e73ce05831b860a5ee61b4e9090d57ec29824287e189ce342e94d1a5a",
+      "file_count": 28,
+      "optimizer_state_exported": false,
+      "missing_export_files": [],
+      "wrong_size_export_files": [],
+      "runtime_sources": [
+        {
+          "path": "runtime_contract/common.py",
+          "sha256": "bd25e9d91fe06a2498dce6cb716a31a494f1e36502a18149c72ac1cfdd608bd5",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/inputs.py",
+          "sha256": "78bc691e339dee6c2776409780feadd1e52822b1c04f687b6b68d847f3f81f31",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/common/adapter_checks.py",
+          "sha256": "e0598d4c7c2dce06499168a276ade7d320c0ad13a633b6ec7b4a625ba1547ac0",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/common/bench2dex_fusion.py",
+          "sha256": "7ef7d5f1d489ae536fa1ba6817d94b587991c5781e0a52cfe72a839b0978558a",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/common/tactile_token_encoder.py",
+          "sha256": "e105d02b0364cbf74da7d8fa951667fe142f419e203b54410d213adb1104b189",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/xiaomi/data.py",
+          "sha256": "50b09e317bf9bbd74d45b858f33cdcfd12a5f6707dfcccaaa7b876d5bdb61014",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/xiaomi/recovery_support.py",
+          "sha256": "14201d64e908bf0430bed0630c789b3e99431295927a200e4db3fef2283b521b",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/xiaomi/train.py",
+          "sha256": "235df4d027a6a73cc1675dd0dfb7100390c597bd99fc514f619626bc2db331dd",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        }
+      ],
+      "source_exact_count": 8,
+      "source_checked_count": 8,
+      "model_config.json": {
+        "batch": 64,
+        "micro": 4,
+        "accum": 2,
+        "horizon": 30,
+        "fps": 30,
+        "directory": "Xiaomi-Robotics-1",
+        "category": "real",
+        "tactile": false,
+        "episodes": 200,
+        "state": 46,
+        "action": 78,
+        "shape": null,
+        "model": "XiaomiXR1",
+        "group": "real_robot",
+        "steps": 40000,
+        "seed": 292285,
+        "checkpoint_interval": 5000,
+        "source_root": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/machingV2",
+        "architecture": "native_policy_without_tactile",
+        "view": "/gaozt-test1/guoerxin/guobench/jobs/real_priority_3models_20261205/data/real_30hz"
+      },
+      "integrity.json": {
+        "step": 40000,
+        "global_batch": 64,
+        "tensors": 1135,
+        "checkpoint_interval": 5000,
+        "from_verified_full_checkpoint": "/gaozt-test1/guoerxin/guobench/alt/Xiaomi-Robotics-1/real_priority_machingV2_20261205/q-real-1d81a1ca307c-r02/checkpoints/step-00040000",
+        "full_tensor_roundtrip": true,
+        "gpu_initialized": false
+      }
+    },
+    {
+      "model": "pi05",
+      "group": "gripper_tactile",
+      "weight": "/gaozt-test1/guoerxin/guobench/alt/pi05/v4_20runs_20261205/gripper_tactile/q-v4-69b08c73b6ec-r03/checkpoints/40000/params",
+      "weight_exists": true,
+      "existing_checkpoint_not_fresh_training": true,
+      "neural_forward_validated_by_this_inventory": false,
+      "payload_sha256_recomputed": false,
+      "status": "existing_export_not_yet_neural_verified",
+      "run": "/gaozt-test1/guoerxin/guobench/alt/pi05/v4_20runs_20261205/gripper_tactile/q-v4-69b08c73b6ec-r03",
+      "step": 40000,
+      "result_passed": true,
+      "result_step": 40000,
+      "original_export_receipt_verified_sha256": true,
+      "specification": {
+        "model": "pi05",
+        "group": "gripper_tactile",
+        "state": 46,
+        "action": 78,
+        "horizon": 16,
+        "fps": 50,
+        "shape": [
+          2,
+          1,
+          3,
+          11
+        ],
+        "tactile": true,
+        "episodes": 200,
+        "view": "/pfs/workspace/benchmark/guobench_v4_16runs_20261205/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/gripper_50hz",
+        "architecture": "Bench2Dex_post_DiT_residual"
+      },
+      "export_manifest_sha256": "c371b3a23f499e0ca637b9434fff8152e56b07f7ce082bb8145a8374ec69db17",
+      "result_sha256": "b4b9ae6a6fd18ab290280273ca060e62d0aa24cf2018ed746bf10734ce663ea5",
+      "file_count": 93,
+      "optimizer_state_exported": false,
+      "missing_export_files": [],
+      "wrong_size_export_files": [],
+      "runtime_sources": [
+        {
+          "path": "runtime_contract/common.py",
+          "sha256": "5e925c3dea330b81e97da73bb780c85dfc798c6a23d8404b30167db93031379a",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/inputs.py",
+          "sha256": "78bc691e339dee6c2776409780feadd1e52822b1c04f687b6b68d847f3f81f31",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/common/adapter_checks.py",
+          "sha256": "e0598d4c7c2dce06499168a276ade7d320c0ad13a633b6ec7b4a625ba1547ac0",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/common/bench2dex_fusion.py",
+          "sha256": "7ef7d5f1d489ae536fa1ba6817d94b587991c5781e0a52cfe72a839b0978558a",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/common/tactile_token_encoder.py",
+          "sha256": "e105d02b0364cbf74da7d8fa951667fe142f419e203b54410d213adb1104b189",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/pi05/train.py",
+          "sha256": "03305f050a5be2f67afc252de11c306c35844393593f57d2fddece5704070176",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/conftest.py",
+          "sha256": "626672e385fb276396c119e2220421065c58f8ec602401e8bf2ae509f9fffaf3",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/models/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/models/gemma.py",
+          "sha256": "7e42ada4ae7e9995f0ef3e33a0c224758323c2015e2d9d72ec15726a8a001d2a",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/models/gemma_fast.py",
+          "sha256": "563c6e1ffd8afa31c406bcb8894a605e87df88f6c075d398d97a57af6bc3aefa",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/models/lora.py",
+          "sha256": "ced28716950c34d84a1a6d0b03b1d9550000732721df884818080b6e78cb3289",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/models/model.py",
+          "sha256": "60e4f2427e4009d5e747c4d3ed3ecabd00e3578fafa14d1e456cfeb40abda592",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/models/pi0.py",
+          "sha256": "06af88d4328419de1663f7f01bb6c222de03e06a607499342563c0bf2de32a57",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/models/pi0_config.py",
+          "sha256": "d321858c30b398126035ea2b6da09e1c422eeeebb5ebf8df631daf9dc77647fa",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/models/pi0_fast.py",
+          "sha256": "627332a555046f2744ef144c45f8bd3361a9820cf68854a4528d0fdbba7e9aa3",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/models/siglip.py",
+          "sha256": "14b4df0be280d5769fb0dc31a40cde27525dbb1980cc998c28475d62fa3cad32",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/models/tactile_flax.py",
+          "sha256": "f9a89e85d591c85cea81326e273c134b53f4410107f438cfd90f3aacfadc580b",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/models/tokenizer.py",
+          "sha256": "965be8b3c393a6811875bbc32da9e01a5d01cc2f87802de801cf7293e049748c",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/models/utils/fsq_tokenizer.py",
+          "sha256": "88866638ee4775f46a222561a957bd35e20600fe38c5888b587016ad77b1065f",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/models/vit.py",
+          "sha256": "d285d057636c3cba2d1fd3b37693b18075ad4b9c3b47bbde807c34c6c376ac93",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/models_pytorch/gemma_pytorch.py",
+          "sha256": "225092e06509da0ae37bb9dca55c00d2804255bb1496f7c8700304b4c52a95eb",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/models_pytorch/pi0_pytorch.py",
+          "sha256": "dcd7b6f508808ce4b7170a1720a4c62c6da04edae3652d16c94a469dca924e16",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/models_pytorch/preprocessing_pytorch.py",
+          "sha256": "6a44e91be2d7a724c6140d2cc98ed0a631b8d38bbb29f63b380a0a19f903bbf6",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/models_pytorch/transformers_replace/models/gemma/configuration_gemma.py",
+          "sha256": "26fd0d0f52730ab32b6f337eb73ae9a26cb71ae0915bc49eced1d0e2ed8d0ec6",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/models_pytorch/transformers_replace/models/gemma/modeling_gemma.py",
+          "sha256": "17eeb54e277939e58cd6f8a92719a275e36baf0c9f463b2754227d42f87aedde",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/models_pytorch/transformers_replace/models/paligemma/modeling_paligemma.py",
+          "sha256": "c945d330b829264f927f3ee5339f977238631772de07a28e855e265bb85fd53c",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/models_pytorch/transformers_replace/models/siglip/check.py",
+          "sha256": "466e8eb7887ac5ccc98118a3169298d6ab65a284d834bae74751e3854dbc4245",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/models_pytorch/transformers_replace/models/siglip/modeling_siglip.py",
+          "sha256": "ef2e99500f263fdd78db9d4d9a255e29d844eb92f53c25ad640f8056700ef84b",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/policies/aloha_policy.py",
+          "sha256": "50d7ad972d80142ecb0f03b0780dacfd3af212946f4c9aac31a204b02db4543d",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/policies/droid_policy.py",
+          "sha256": "7d0893555964d485e231f70084125084a99495705ddd74b29461229d524fff26",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/policies/g1_sonic_policy.py",
+          "sha256": "fce5407c2a31e40c6310e0a8a78f57be35ef94d3f8288532710c2ca8a6106105",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/policies/g1_wbc_policy.py",
+          "sha256": "c29e7f12c570e0e1f1a773366a0437803a8c13bd9c09c20b7de2d9371f4448f7",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/policies/libero_policy.py",
+          "sha256": "ad01e5be74516d9ec9aeb1f76294d5c9f7f7179a60f1f7fbbb35e7646534f81a",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/policies/policy.py",
+          "sha256": "a2ac5236e23b11d0f5a840d4a8fef148d89dba921d5452ec5dfcd5a6ffa46f20",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/policies/policy_config.py",
+          "sha256": "aaf42ab04a33b6c91d2447926211646c33ebd8ebfa427f026d7b6c4f7c45ec52",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/serving/websocket_policy_server.py",
+          "sha256": "1370d345e6c3c5b8f15573050e485e60a5b423d1df33e24b237805e6b442b026",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/shared/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/shared/array_typing.py",
+          "sha256": "6524945566eab3eb97b75a6280ba4724617b4d028c55f05172b283c3de68a026",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/shared/download.py",
+          "sha256": "a12054a6ddaab4efa833c4ff49a1aba00c63759e4e88d6be21c1e0b3307fd9b2",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/shared/image_tools.py",
+          "sha256": "0f8fcb355288119e56acb56d550c1cc1f3a9edddceb0dc5b319f955943ef7767",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/shared/nnx_utils.py",
+          "sha256": "4da7111ba3011c4d1c381c9ed17257771df6a50ed89182647c3fb6f79208005e",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/shared/normalize.py",
+          "sha256": "6c2cea4946fb07e51801530400d2b2fd94730e195cd290d6b6960114eca9739d",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/training/checkpoints.py",
+          "sha256": "3cc32682ec3609e9075dabd991488edb9d7f6c045443f58963d733f99c468dbd",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/training/config.py",
+          "sha256": "d9aaa156b5625209f90b46c5a08fa41a677f33d1262b5c2f9bcd9788bb9e61ac",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/training/data_loader.py",
+          "sha256": "4d0b055ac28527c1ab1f0ba7496057722c7c748c88564a8de2ff4fac650e97c9",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/training/droid_rlds_dataset.py",
+          "sha256": "1d3a057a040240218234d7dbc6680ee4fe8256f2058531a0f9fefd3f7ee995a4",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/training/misc/polaris_config.py",
+          "sha256": "c2ab92efb5e0d675118ad812113fd1c3cb3a62cdab5d79066014266e82df12d8",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/training/misc/roboarena_config.py",
+          "sha256": "914acdd74ccf90e6779c13a5093140595c7e4f687e9e0b167439446a81d74c01",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/training/optimizer.py",
+          "sha256": "cfb5d6f6aec61fbe961287b4015c652260628a0ed4682a0dbdc271b8e65431fa",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/training/sharding.py",
+          "sha256": "c67c4112a126ab097571c8a882fd1ee3f106b15b6e608e7205ac7f29b44ca985",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/training/utils.py",
+          "sha256": "b684e674343f86ef5e976f279a586d3fe2f885e901f396ac899ed136abc7eca6",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/training/weight_loaders.py",
+          "sha256": "8c0891e40506a20972e9801675bfb268667caa7d5420f59bf3ded73b45a31cb0",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/pi05/overlay/openpi/transforms.py",
+          "sha256": "a1b94e9e72849a18834778f229c6bb389a495eb7fbe0aa800edea728b9424ff4",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        }
+      ],
+      "source_exact_count": 54,
+      "source_checked_count": 54
+    },
+    {
+      "model": "pi05",
+      "group": "fivefinger_tactile",
+      "weight": "/gaozt-test1/guoerxin/guobench/alt/pi05/v4_20runs_20261205/fivefinger_tactile/q-v4-492173d21a5f-r03/checkpoints/40000/params",
+      "weight_exists": true,
+      "existing_checkpoint_not_fresh_training": true,
+      "neural_forward_validated_by_this_inventory": false,
+      "payload_sha256_recomputed": false,
+      "status": "existing_export_not_yet_neural_verified",
+      "run": "/gaozt-test1/guoerxin/guobench/alt/pi05/v4_20runs_20261205/fivefinger_tactile/q-v4-492173d21a5f-r03",
+      "step": 40000,
+      "result_passed": true,
+      "result_step": 40000,
+      "original_export_receipt_verified_sha256": true,
+      "specification": {
+        "model": "pi05",
+        "group": "fivefinger_tactile",
+        "state": 72,
+        "action": 104,
+        "horizon": 16,
+        "fps": 50,
+        "shape": [
+          2,
+          1,
+          24,
+          32
+        ],
+        "tactile": true,
+        "episodes": 200,
+        "view": "/pfs/workspace/benchmark/guobench_v4_16runs_20261205/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz",
+        "architecture": "Bench2Dex_post_DiT_residual"
+      },
+      "export_manifest_sha256": "e2c7631138dfa89e28b5261cd11b1b0ef74d7fc10b203bae9834d0917440ce4f",
+      "result_sha256": "af0518ee81dcd0f97c0c961275d8f3b512b03e137db55bdf4a1bffbbbc6ce1ed",
+      "file_count": 102,
+      "optimizer_state_exported": false,
+      "missing_export_files": [],
+      "wrong_size_export_files": [],
+      "runtime_sources": [
+        {
+          "path": "runtime_contract/common.py",
+          "sha256": "5e925c3dea330b81e97da73bb780c85dfc798c6a23d8404b30167db93031379a",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/inputs.py",
+          "sha256": "78bc691e339dee6c2776409780feadd1e52822b1c04f687b6b68d847f3f81f31",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/common/adapter_checks.py",
+          "sha256": "e0598d4c7c2dce06499168a276ade7d320c0ad13a633b6ec7b4a625ba1547ac0",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/common/bench2dex_fusion.py",
+          "sha256": "7ef7d5f1d489ae536fa1ba6817d94b587991c5781e0a52cfe72a839b0978558a",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/common/tactile_token_encoder.py",
+          "sha256": "e105d02b0364cbf74da7d8fa951667fe142f419e203b54410d213adb1104b189",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/pi05/train.py",
+          "sha256": "03305f050a5be2f67afc252de11c306c35844393593f57d2fddece5704070176",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/conftest.py",
+          "sha256": "626672e385fb276396c119e2220421065c58f8ec602401e8bf2ae509f9fffaf3",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models/gemma.py",
+          "sha256": "7e42ada4ae7e9995f0ef3e33a0c224758323c2015e2d9d72ec15726a8a001d2a",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models/gemma_fast.py",
+          "sha256": "563c6e1ffd8afa31c406bcb8894a605e87df88f6c075d398d97a57af6bc3aefa",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models/lora.py",
+          "sha256": "ced28716950c34d84a1a6d0b03b1d9550000732721df884818080b6e78cb3289",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models/model.py",
+          "sha256": "60e4f2427e4009d5e747c4d3ed3ecabd00e3578fafa14d1e456cfeb40abda592",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models/pi0.py",
+          "sha256": "06af88d4328419de1663f7f01bb6c222de03e06a607499342563c0bf2de32a57",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models/pi0_config.py",
+          "sha256": "d321858c30b398126035ea2b6da09e1c422eeeebb5ebf8df631daf9dc77647fa",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models/pi0_fast.py",
+          "sha256": "627332a555046f2744ef144c45f8bd3361a9820cf68854a4528d0fdbba7e9aa3",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models/siglip.py",
+          "sha256": "14b4df0be280d5769fb0dc31a40cde27525dbb1980cc998c28475d62fa3cad32",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models/tactile_flax.py",
+          "sha256": "31120ab24b5c53c7b534cec02a586d688d98d06e40e2ed7bab9f12bdb4743c91",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models/tokenizer.py",
+          "sha256": "965be8b3c393a6811875bbc32da9e01a5d01cc2f87802de801cf7293e049748c",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models/utils/fsq_tokenizer.py",
+          "sha256": "88866638ee4775f46a222561a957bd35e20600fe38c5888b587016ad77b1065f",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models/vit.py",
+          "sha256": "d285d057636c3cba2d1fd3b37693b18075ad4b9c3b47bbde807c34c6c376ac93",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models_pytorch/gemma_pytorch.py",
+          "sha256": "225092e06509da0ae37bb9dca55c00d2804255bb1496f7c8700304b4c52a95eb",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models_pytorch/pi0_pytorch.py",
+          "sha256": "dcd7b6f508808ce4b7170a1720a4c62c6da04edae3652d16c94a469dca924e16",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models_pytorch/preprocessing_pytorch.py",
+          "sha256": "6a44e91be2d7a724c6140d2cc98ed0a631b8d38bbb29f63b380a0a19f903bbf6",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models_pytorch/transformers_replace/models/gemma/configuration_gemma.py",
+          "sha256": "26fd0d0f52730ab32b6f337eb73ae9a26cb71ae0915bc49eced1d0e2ed8d0ec6",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models_pytorch/transformers_replace/models/gemma/modeling_gemma.py",
+          "sha256": "17eeb54e277939e58cd6f8a92719a275e36baf0c9f463b2754227d42f87aedde",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models_pytorch/transformers_replace/models/paligemma/modeling_paligemma.py",
+          "sha256": "c945d330b829264f927f3ee5339f977238631772de07a28e855e265bb85fd53c",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models_pytorch/transformers_replace/models/siglip/check.py",
+          "sha256": "466e8eb7887ac5ccc98118a3169298d6ab65a284d834bae74751e3854dbc4245",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models_pytorch/transformers_replace/models/siglip/modeling_siglip.py",
+          "sha256": "ef2e99500f263fdd78db9d4d9a255e29d844eb92f53c25ad640f8056700ef84b",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/policies/aloha_policy.py",
+          "sha256": "50d7ad972d80142ecb0f03b0780dacfd3af212946f4c9aac31a204b02db4543d",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/policies/droid_policy.py",
+          "sha256": "7d0893555964d485e231f70084125084a99495705ddd74b29461229d524fff26",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/policies/g1_sonic_policy.py",
+          "sha256": "fce5407c2a31e40c6310e0a8a78f57be35ef94d3f8288532710c2ca8a6106105",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/policies/g1_wbc_policy.py",
+          "sha256": "c29e7f12c570e0e1f1a773366a0437803a8c13bd9c09c20b7de2d9371f4448f7",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/policies/libero_policy.py",
+          "sha256": "ad01e5be74516d9ec9aeb1f76294d5c9f7f7179a60f1f7fbbb35e7646534f81a",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/policies/policy.py",
+          "sha256": "a2ac5236e23b11d0f5a840d4a8fef148d89dba921d5452ec5dfcd5a6ffa46f20",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/policies/policy_config.py",
+          "sha256": "aaf42ab04a33b6c91d2447926211646c33ebd8ebfa427f026d7b6c4f7c45ec52",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/serving/websocket_policy_server.py",
+          "sha256": "1370d345e6c3c5b8f15573050e485e60a5b423d1df33e24b237805e6b442b026",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/shared/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/shared/array_typing.py",
+          "sha256": "6524945566eab3eb97b75a6280ba4724617b4d028c55f05172b283c3de68a026",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/shared/download.py",
+          "sha256": "a12054a6ddaab4efa833c4ff49a1aba00c63759e4e88d6be21c1e0b3307fd9b2",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/shared/image_tools.py",
+          "sha256": "0f8fcb355288119e56acb56d550c1cc1f3a9edddceb0dc5b319f955943ef7767",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/shared/nnx_utils.py",
+          "sha256": "4da7111ba3011c4d1c381c9ed17257771df6a50ed89182647c3fb6f79208005e",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/shared/normalize.py",
+          "sha256": "6c2cea4946fb07e51801530400d2b2fd94730e195cd290d6b6960114eca9739d",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/training/checkpoints.py",
+          "sha256": "3cc32682ec3609e9075dabd991488edb9d7f6c045443f58963d733f99c468dbd",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/training/config.py",
+          "sha256": "d9aaa156b5625209f90b46c5a08fa41a677f33d1262b5c2f9bcd9788bb9e61ac",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/training/data_loader.py",
+          "sha256": "4d0b055ac28527c1ab1f0ba7496057722c7c748c88564a8de2ff4fac650e97c9",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/training/droid_rlds_dataset.py",
+          "sha256": "1d3a057a040240218234d7dbc6680ee4fe8256f2058531a0f9fefd3f7ee995a4",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/training/misc/polaris_config.py",
+          "sha256": "c2ab92efb5e0d675118ad812113fd1c3cb3a62cdab5d79066014266e82df12d8",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/training/misc/roboarena_config.py",
+          "sha256": "914acdd74ccf90e6779c13a5093140595c7e4f687e9e0b167439446a81d74c01",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/training/optimizer.py",
+          "sha256": "cfb5d6f6aec61fbe961287b4015c652260628a0ed4682a0dbdc271b8e65431fa",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/training/sharding.py",
+          "sha256": "c67c4112a126ab097571c8a882fd1ee3f106b15b6e608e7205ac7f29b44ca985",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/training/utils.py",
+          "sha256": "b684e674343f86ef5e976f279a586d3fe2f885e901f396ac899ed136abc7eca6",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/training/weight_loaders.py",
+          "sha256": "8c0891e40506a20972e9801675bfb268667caa7d5420f59bf3ded73b45a31cb0",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/transforms.py",
+          "sha256": "a1b94e9e72849a18834778f229c6bb389a495eb7fbe0aa800edea728b9424ff4",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        }
+      ],
+      "source_exact_count": 54,
+      "source_checked_count": 54
+    },
+    {
+      "model": "pi05",
+      "group": "fivefinger_no_tactile",
+      "weight": "/gaozt-test1/guoerxin/guobench/alt/pi05/v4_20runs_20261205/fivefinger_no_tactile/q-v4-5523660793e9-r03/checkpoints/40000/params",
+      "weight_exists": true,
+      "existing_checkpoint_not_fresh_training": true,
+      "neural_forward_validated_by_this_inventory": false,
+      "payload_sha256_recomputed": false,
+      "status": "existing_export_not_yet_neural_verified",
+      "run": "/gaozt-test1/guoerxin/guobench/alt/pi05/v4_20runs_20261205/fivefinger_no_tactile/q-v4-5523660793e9-r03",
+      "step": 40000,
+      "result_passed": true,
+      "result_step": 40000,
+      "original_export_receipt_verified_sha256": true,
+      "specification": {
+        "model": "pi05",
+        "group": "fivefinger_no_tactile",
+        "state": 72,
+        "action": 104,
+        "horizon": 16,
+        "fps": 50,
+        "shape": [
+          2,
+          1,
+          24,
+          32
+        ],
+        "tactile": false,
+        "episodes": 200,
+        "view": "/pfs/workspace/benchmark/guobench_v4_16runs_20261205/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz",
+        "architecture": "Bench2Dex_post_DiT_residual"
+      },
+      "export_manifest_sha256": "c0a80666aa15032f4c6064d4b3b5590ed92f988f6de967230fd8319c29b7c874",
+      "result_sha256": "28cbd486b755ec5559eb636e3ee0d7b9019ff380270421bc4fa2477a91f673f3",
+      "file_count": 97,
+      "optimizer_state_exported": false,
+      "missing_export_files": [],
+      "wrong_size_export_files": [],
+      "runtime_sources": [
+        {
+          "path": "runtime_contract/common.py",
+          "sha256": "5e925c3dea330b81e97da73bb780c85dfc798c6a23d8404b30167db93031379a",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/inputs.py",
+          "sha256": "78bc691e339dee6c2776409780feadd1e52822b1c04f687b6b68d847f3f81f31",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/common/adapter_checks.py",
+          "sha256": "e0598d4c7c2dce06499168a276ade7d320c0ad13a633b6ec7b4a625ba1547ac0",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/common/bench2dex_fusion.py",
+          "sha256": "7ef7d5f1d489ae536fa1ba6817d94b587991c5781e0a52cfe72a839b0978558a",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/common/tactile_token_encoder.py",
+          "sha256": "e105d02b0364cbf74da7d8fa951667fe142f419e203b54410d213adb1104b189",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/pi05/train.py",
+          "sha256": "03305f050a5be2f67afc252de11c306c35844393593f57d2fddece5704070176",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/conftest.py",
+          "sha256": "626672e385fb276396c119e2220421065c58f8ec602401e8bf2ae509f9fffaf3",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models/gemma.py",
+          "sha256": "7e42ada4ae7e9995f0ef3e33a0c224758323c2015e2d9d72ec15726a8a001d2a",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models/gemma_fast.py",
+          "sha256": "563c6e1ffd8afa31c406bcb8894a605e87df88f6c075d398d97a57af6bc3aefa",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models/lora.py",
+          "sha256": "ced28716950c34d84a1a6d0b03b1d9550000732721df884818080b6e78cb3289",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models/model.py",
+          "sha256": "60e4f2427e4009d5e747c4d3ed3ecabd00e3578fafa14d1e456cfeb40abda592",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models/pi0.py",
+          "sha256": "06af88d4328419de1663f7f01bb6c222de03e06a607499342563c0bf2de32a57",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models/pi0_config.py",
+          "sha256": "d321858c30b398126035ea2b6da09e1c422eeeebb5ebf8df631daf9dc77647fa",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models/pi0_fast.py",
+          "sha256": "627332a555046f2744ef144c45f8bd3361a9820cf68854a4528d0fdbba7e9aa3",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models/siglip.py",
+          "sha256": "14b4df0be280d5769fb0dc31a40cde27525dbb1980cc998c28475d62fa3cad32",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models/tactile_flax.py",
+          "sha256": "31120ab24b5c53c7b534cec02a586d688d98d06e40e2ed7bab9f12bdb4743c91",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models/tokenizer.py",
+          "sha256": "965be8b3c393a6811875bbc32da9e01a5d01cc2f87802de801cf7293e049748c",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models/utils/fsq_tokenizer.py",
+          "sha256": "88866638ee4775f46a222561a957bd35e20600fe38c5888b587016ad77b1065f",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models/vit.py",
+          "sha256": "d285d057636c3cba2d1fd3b37693b18075ad4b9c3b47bbde807c34c6c376ac93",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models_pytorch/gemma_pytorch.py",
+          "sha256": "225092e06509da0ae37bb9dca55c00d2804255bb1496f7c8700304b4c52a95eb",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models_pytorch/pi0_pytorch.py",
+          "sha256": "dcd7b6f508808ce4b7170a1720a4c62c6da04edae3652d16c94a469dca924e16",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models_pytorch/preprocessing_pytorch.py",
+          "sha256": "6a44e91be2d7a724c6140d2cc98ed0a631b8d38bbb29f63b380a0a19f903bbf6",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models_pytorch/transformers_replace/models/gemma/configuration_gemma.py",
+          "sha256": "26fd0d0f52730ab32b6f337eb73ae9a26cb71ae0915bc49eced1d0e2ed8d0ec6",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models_pytorch/transformers_replace/models/gemma/modeling_gemma.py",
+          "sha256": "17eeb54e277939e58cd6f8a92719a275e36baf0c9f463b2754227d42f87aedde",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models_pytorch/transformers_replace/models/paligemma/modeling_paligemma.py",
+          "sha256": "c945d330b829264f927f3ee5339f977238631772de07a28e855e265bb85fd53c",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models_pytorch/transformers_replace/models/siglip/check.py",
+          "sha256": "466e8eb7887ac5ccc98118a3169298d6ab65a284d834bae74751e3854dbc4245",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/models_pytorch/transformers_replace/models/siglip/modeling_siglip.py",
+          "sha256": "ef2e99500f263fdd78db9d4d9a255e29d844eb92f53c25ad640f8056700ef84b",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/policies/aloha_policy.py",
+          "sha256": "50d7ad972d80142ecb0f03b0780dacfd3af212946f4c9aac31a204b02db4543d",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/policies/droid_policy.py",
+          "sha256": "7d0893555964d485e231f70084125084a99495705ddd74b29461229d524fff26",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/policies/g1_sonic_policy.py",
+          "sha256": "fce5407c2a31e40c6310e0a8a78f57be35ef94d3f8288532710c2ca8a6106105",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/policies/g1_wbc_policy.py",
+          "sha256": "c29e7f12c570e0e1f1a773366a0437803a8c13bd9c09c20b7de2d9371f4448f7",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/policies/libero_policy.py",
+          "sha256": "ad01e5be74516d9ec9aeb1f76294d5c9f7f7179a60f1f7fbbb35e7646534f81a",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/policies/policy.py",
+          "sha256": "a2ac5236e23b11d0f5a840d4a8fef148d89dba921d5452ec5dfcd5a6ffa46f20",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/policies/policy_config.py",
+          "sha256": "aaf42ab04a33b6c91d2447926211646c33ebd8ebfa427f026d7b6c4f7c45ec52",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/serving/websocket_policy_server.py",
+          "sha256": "1370d345e6c3c5b8f15573050e485e60a5b423d1df33e24b237805e6b442b026",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/shared/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/shared/array_typing.py",
+          "sha256": "6524945566eab3eb97b75a6280ba4724617b4d028c55f05172b283c3de68a026",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/shared/download.py",
+          "sha256": "a12054a6ddaab4efa833c4ff49a1aba00c63759e4e88d6be21c1e0b3307fd9b2",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/shared/image_tools.py",
+          "sha256": "0f8fcb355288119e56acb56d550c1cc1f3a9edddceb0dc5b319f955943ef7767",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/shared/nnx_utils.py",
+          "sha256": "4da7111ba3011c4d1c381c9ed17257771df6a50ed89182647c3fb6f79208005e",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/shared/normalize.py",
+          "sha256": "6c2cea4946fb07e51801530400d2b2fd94730e195cd290d6b6960114eca9739d",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/training/checkpoints.py",
+          "sha256": "3cc32682ec3609e9075dabd991488edb9d7f6c045443f58963d733f99c468dbd",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/training/config.py",
+          "sha256": "d9aaa156b5625209f90b46c5a08fa41a677f33d1262b5c2f9bcd9788bb9e61ac",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/training/data_loader.py",
+          "sha256": "4d0b055ac28527c1ab1f0ba7496057722c7c748c88564a8de2ff4fac650e97c9",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/training/droid_rlds_dataset.py",
+          "sha256": "1d3a057a040240218234d7dbc6680ee4fe8256f2058531a0f9fefd3f7ee995a4",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/training/misc/polaris_config.py",
+          "sha256": "c2ab92efb5e0d675118ad812113fd1c3cb3a62cdab5d79066014266e82df12d8",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/training/misc/roboarena_config.py",
+          "sha256": "914acdd74ccf90e6779c13a5093140595c7e4f687e9e0b167439446a81d74c01",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/training/optimizer.py",
+          "sha256": "cfb5d6f6aec61fbe961287b4015c652260628a0ed4682a0dbdc271b8e65431fa",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/training/sharding.py",
+          "sha256": "c67c4112a126ab097571c8a882fd1ee3f106b15b6e608e7205ac7f29b44ca985",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/training/utils.py",
+          "sha256": "b684e674343f86ef5e976f279a586d3fe2f885e901f396ac899ed136abc7eca6",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/training/weight_loaders.py",
+          "sha256": "8c0891e40506a20972e9801675bfb268667caa7d5420f59bf3ded73b45a31cb0",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/pi05/overlay/openpi/transforms.py",
+          "sha256": "a1b94e9e72849a18834778f229c6bb389a495eb7fbe0aa800edea728b9424ff4",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        }
+      ],
+      "source_exact_count": 54,
+      "source_checked_count": 54
+    },
+    {
+      "model": "pi05",
+      "group": "real_robot",
+      "weight": "/gaozt-test1/guoerxin/guobench/alt/pi05/v4_20runs_20261205/real_robot/q-real-0432e2fd1d45-r02/checkpoints/40000/params",
+      "weight_exists": true,
+      "existing_checkpoint_not_fresh_training": true,
+      "neural_forward_validated_by_this_inventory": false,
+      "payload_sha256_recomputed": false,
+      "status": "existing_export_not_yet_neural_verified",
+      "run": "/gaozt-test1/guoerxin/guobench/alt/pi05/v4_20runs_20261205/real_robot/q-real-0432e2fd1d45-r02",
+      "step": 40000,
+      "result_passed": true,
+      "result_step": 40000,
+      "original_export_receipt_verified_sha256": true,
+      "specification": {
+        "model": "pi05",
+        "group": "real_robot",
+        "state": 46,
+        "action": 78,
+        "horizon": 16,
+        "fps": 30,
+        "shape": null,
+        "tactile": false,
+        "episodes": 200,
+        "view": "/gaozt-test1/guoerxin/guobench/jobs/real_priority_3models_20261205/data/real_30hz",
+        "architecture": "native_policy_without_tactile"
+      },
+      "export_manifest_sha256": "a9f991332c5b22260e445c41e7fa125160e924dc733a02b516e09a8fcf8591c7",
+      "result_sha256": "3837dd74dd124cbe288ca508c3f8f54b36fb6fa34e6033b7d0d7d2d3455f1562",
+      "file_count": 40,
+      "optimizer_state_exported": false,
+      "missing_export_files": [],
+      "wrong_size_export_files": [],
+      "runtime_sources": [
+        {
+          "path": "runtime_contract/common.py",
+          "sha256": "bd25e9d91fe06a2498dce6cb716a31a494f1e36502a18149c72ac1cfdd608bd5",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/inputs.py",
+          "sha256": "78bc691e339dee6c2776409780feadd1e52822b1c04f687b6b68d847f3f81f31",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/common/adapter_checks.py",
+          "sha256": "e0598d4c7c2dce06499168a276ade7d320c0ad13a633b6ec7b4a625ba1547ac0",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/common/bench2dex_fusion.py",
+          "sha256": "7ef7d5f1d489ae536fa1ba6817d94b587991c5781e0a52cfe72a839b0978558a",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/common/tactile_token_encoder.py",
+          "sha256": "e105d02b0364cbf74da7d8fa951667fe142f419e203b54410d213adb1104b189",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/pi05/train.py",
+          "sha256": "03305f050a5be2f67afc252de11c306c35844393593f57d2fddece5704070176",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        }
+      ],
+      "source_exact_count": 6,
+      "source_checked_count": 6
+    },
+    {
+      "model": "GR00T",
+      "group": "gripper_tactile",
+      "weight": "/gaozt-test1/guoerxin/guobench/alt/GR00T-N1.7-3B/v4_20runs_20261205/gripper_tactile/q-v4-f0a69f311054-r01/final_model",
+      "weight_exists": true,
+      "existing_checkpoint_not_fresh_training": true,
+      "neural_forward_validated_by_this_inventory": false,
+      "payload_sha256_recomputed": false,
+      "status": "existing_export_not_yet_neural_verified",
+      "run": "/gaozt-test1/guoerxin/guobench/alt/GR00T-N1.7-3B/v4_20runs_20261205/gripper_tactile/q-v4-f0a69f311054-r01",
+      "step": 40000,
+      "result_passed": true,
+      "result_step": 40000,
+      "original_export_receipt_verified_sha256": true,
+      "specification": {
+        "model": "GR00T",
+        "group": "gripper_tactile",
+        "state": 46,
+        "action": 78,
+        "horizon": 64,
+        "fps": 50,
+        "shape": [
+          2,
+          1,
+          3,
+          11
+        ],
+        "tactile": true,
+        "episodes": 200,
+        "view": "/pfs/workspace/benchmark/guobench_v4_16runs_20261205/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/gripper_50hz",
+        "architecture": "Bench2Dex_post_DiT_residual"
+      },
+      "export_manifest_sha256": "4b6f5710afd65de39f77ee0acc8f28e42de2bfd16d3ec2e152bba8bff0801743",
+      "result_sha256": "eb4de6c3dea64c90d7e71a6f7a3620c0c17245f27b268cb8b0433bb986574331",
+      "file_count": 30,
+      "optimizer_state_exported": false,
+      "missing_export_files": [],
+      "wrong_size_export_files": [],
+      "runtime_sources": [
+        {
+          "path": "runtime_contract/common.py",
+          "sha256": "5e925c3dea330b81e97da73bb780c85dfc798c6a23d8404b30167db93031379a",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/inputs.py",
+          "sha256": "78bc691e339dee6c2776409780feadd1e52822b1c04f687b6b68d847f3f81f31",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/common/adapter_checks.py",
+          "sha256": "e0598d4c7c2dce06499168a276ade7d320c0ad13a633b6ec7b4a625ba1547ac0",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/common/bench2dex_fusion.py",
+          "sha256": "7ef7d5f1d489ae536fa1ba6817d94b587991c5781e0a52cfe72a839b0978558a",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/common/tactile_token_encoder.py",
+          "sha256": "e105d02b0364cbf74da7d8fa951667fe142f419e203b54410d213adb1104b189",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/groot/tactile_extension.py",
+          "sha256": "187aee1bfebc45b7cf27aaba72601644f9304860773adb6aa5aa9e51b61a664e",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/groot/train.py",
+          "sha256": "8711f0d913bb557c3f0d88b6412a09343e9972297f7db9bb450fe506c31f468d",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": false
+        },
+        {
+          "path": "runtime_contract/reference/gripper/groot/diagnostic_entry.py",
+          "sha256": "6336acab5290c9ad93c269f25c8875f421dd5bb050cd3d704f16b755047c8fd2",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/groot/tactile_extension.py",
+          "sha256": "187aee1bfebc45b7cf27aaba72601644f9304860773adb6aa5aa9e51b61a664e",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/gripper/groot/train_tactile.py",
+          "sha256": "b61aefb7329f8a0b3d36446b7ef53411c24763c17fc4d4b7b0cc37867849a951",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        }
+      ],
+      "source_exact_count": 9,
+      "source_checked_count": 10,
+      "tensor_headers": {
+        "tensor_count": 1049,
+        "dtype_counts": {
+          "BF16": 1049
+        },
+        "encoder_keys": 10,
+        "fusion_keys": 8,
+        "complete_index_keys_match": true
+      }
+    },
+    {
+      "model": "GR00T",
+      "group": "fivefinger_tactile",
+      "weight": "/gaozt-test1/guoerxin/guobench/alt/GR00T-N1.7-3B/v4_20runs_20261205/fivefinger_tactile/q-v4-33dae310f7b6-r01/final_model",
+      "weight_exists": true,
+      "existing_checkpoint_not_fresh_training": true,
+      "neural_forward_validated_by_this_inventory": false,
+      "payload_sha256_recomputed": false,
+      "status": "existing_export_not_yet_neural_verified",
+      "run": "/gaozt-test1/guoerxin/guobench/alt/GR00T-N1.7-3B/v4_20runs_20261205/fivefinger_tactile/q-v4-33dae310f7b6-r01",
+      "step": 40000,
+      "result_passed": true,
+      "result_step": 40000,
+      "original_export_receipt_verified_sha256": true,
+      "specification": {
+        "model": "GR00T",
+        "group": "fivefinger_tactile",
+        "state": 72,
+        "action": 104,
+        "horizon": 64,
+        "fps": 50,
+        "shape": [
+          2,
+          1,
+          24,
+          32
+        ],
+        "tactile": true,
+        "episodes": 200,
+        "view": "/pfs/workspace/benchmark/guobench_v4_16runs_20261205/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz",
+        "architecture": "Bench2Dex_post_DiT_residual"
+      },
+      "export_manifest_sha256": "7a462a04e952d6cd01d2200ca550bc1ad42775fef78dc8707187702d1c992314",
+      "result_sha256": "5246b48932cd9065f1c6e961802e204cbf27d34556d9055af26c24e30354a3ff",
+      "file_count": 30,
+      "optimizer_state_exported": false,
+      "missing_export_files": [],
+      "wrong_size_export_files": [],
+      "runtime_sources": [
+        {
+          "path": "runtime_contract/common.py",
+          "sha256": "5e925c3dea330b81e97da73bb780c85dfc798c6a23d8404b30167db93031379a",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/inputs.py",
+          "sha256": "78bc691e339dee6c2776409780feadd1e52822b1c04f687b6b68d847f3f81f31",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/common/adapter_checks.py",
+          "sha256": "e0598d4c7c2dce06499168a276ade7d320c0ad13a633b6ec7b4a625ba1547ac0",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/common/bench2dex_fusion.py",
+          "sha256": "7ef7d5f1d489ae536fa1ba6817d94b587991c5781e0a52cfe72a839b0978558a",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/common/tactile_token_encoder.py",
+          "sha256": "e105d02b0364cbf74da7d8fa951667fe142f419e203b54410d213adb1104b189",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/groot/tactile_extension.py",
+          "sha256": "187aee1bfebc45b7cf27aaba72601644f9304860773adb6aa5aa9e51b61a664e",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/groot/train.py",
+          "sha256": "8711f0d913bb557c3f0d88b6412a09343e9972297f7db9bb450fe506c31f468d",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": false
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/groot/diagnostic_entry.py",
+          "sha256": "6336acab5290c9ad93c269f25c8875f421dd5bb050cd3d704f16b755047c8fd2",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/groot/tactile_extension.py",
+          "sha256": "187aee1bfebc45b7cf27aaba72601644f9304860773adb6aa5aa9e51b61a664e",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/groot/train_tactile.py",
+          "sha256": "c0411f4b946c6a9a77bc9f9e5286fb175919209ea82bb290fe95e2bb89eaec18",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        }
+      ],
+      "source_exact_count": 9,
+      "source_checked_count": 10,
+      "tensor_headers": {
+        "tensor_count": 1049,
+        "dtype_counts": {
+          "BF16": 1049
+        },
+        "encoder_keys": 10,
+        "fusion_keys": 8,
+        "complete_index_keys_match": true
+      }
+    },
+    {
+      "model": "GR00T",
+      "group": "fivefinger_no_tactile",
+      "weight": "/gaozt-test1/guoerxin/guobench/alt/GR00T-N1.7-3B/v4_20runs_20261205/fivefinger_no_tactile/q-v4-5bc38b402263-r01/final_model",
+      "weight_exists": true,
+      "existing_checkpoint_not_fresh_training": true,
+      "neural_forward_validated_by_this_inventory": false,
+      "payload_sha256_recomputed": false,
+      "status": "existing_export_not_yet_neural_verified",
+      "run": "/gaozt-test1/guoerxin/guobench/alt/GR00T-N1.7-3B/v4_20runs_20261205/fivefinger_no_tactile/q-v4-5bc38b402263-r01",
+      "step": 40000,
+      "result_passed": true,
+      "result_step": 40000,
+      "original_export_receipt_verified_sha256": true,
+      "specification": {
+        "model": "GR00T",
+        "group": "fivefinger_no_tactile",
+        "state": 72,
+        "action": 104,
+        "horizon": 64,
+        "fps": 50,
+        "shape": [
+          2,
+          1,
+          24,
+          32
+        ],
+        "tactile": false,
+        "episodes": 200,
+        "view": "/pfs/workspace/benchmark/guobench_v4_16runs_20261205/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz",
+        "architecture": "Bench2Dex_post_DiT_residual"
+      },
+      "export_manifest_sha256": "f0c854ec1bdea86599dd6eb127566a43db82005286f3319002637e48ca6cbc1a",
+      "result_sha256": "f25eabf798149f260b4230c7a682a88db775ccdeabc1bf413bc7eb732b0c25ec",
+      "file_count": 29,
+      "optimizer_state_exported": false,
+      "missing_export_files": [],
+      "wrong_size_export_files": [],
+      "runtime_sources": [
+        {
+          "path": "runtime_contract/common.py",
+          "sha256": "5e925c3dea330b81e97da73bb780c85dfc798c6a23d8404b30167db93031379a",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/inputs.py",
+          "sha256": "78bc691e339dee6c2776409780feadd1e52822b1c04f687b6b68d847f3f81f31",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/common/adapter_checks.py",
+          "sha256": "e0598d4c7c2dce06499168a276ade7d320c0ad13a633b6ec7b4a625ba1547ac0",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/common/bench2dex_fusion.py",
+          "sha256": "7ef7d5f1d489ae536fa1ba6817d94b587991c5781e0a52cfe72a839b0978558a",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/common/tactile_token_encoder.py",
+          "sha256": "e105d02b0364cbf74da7d8fa951667fe142f419e203b54410d213adb1104b189",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/groot/tactile_extension.py",
+          "sha256": "187aee1bfebc45b7cf27aaba72601644f9304860773adb6aa5aa9e51b61a664e",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/groot/train.py",
+          "sha256": "8711f0d913bb557c3f0d88b6412a09343e9972297f7db9bb450fe506c31f468d",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": false
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/groot/diagnostic_entry.py",
+          "sha256": "6336acab5290c9ad93c269f25c8875f421dd5bb050cd3d704f16b755047c8fd2",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/groot/tactile_extension.py",
+          "sha256": "187aee1bfebc45b7cf27aaba72601644f9304860773adb6aa5aa9e51b61a664e",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        },
+        {
+          "path": "runtime_contract/reference/five-finger/groot/train_tactile.py",
+          "sha256": "c0411f4b946c6a9a77bc9f9e5286fb175919209ea82bb290fe95e2bb89eaec18",
+          "export_manifest_identity_matches": true,
+          "restored_pin_present": true,
+          "restored_source_byte_exact": true
+        }
+      ],
+      "source_exact_count": 9,
+      "source_checked_count": 10,
+      "tensor_headers": {
+        "tensor_count": 1031,
+        "dtype_counts": {
+          "BF16": 1031
+        },
+        "encoder_keys": 0,
+        "fusion_keys": 0,
+        "complete_index_keys_match": true
+      }
+    },
+    {
+      "model": "GR00T",
+      "group": "real_robot",
+      "weight": null,
+      "weight_exists": false,
+      "existing_checkpoint_not_fresh_training": true,
+      "neural_forward_validated_by_this_inventory": false,
+      "payload_sha256_recomputed": false,
+      "status": "missing_actual_payload",
+      "older_source_candidate": {
+        "path": "/gaozt-test1/guoerxin/guobench/alt/GR00T-N1.7-3B/realrobot_v3_20261202/real_robot/train40k_batch128_8gpu_q-4a8847a80aa64fc6-a1_di-20261104190854-nzbn5/final_model",
+        "exists": true,
+        "source_family": "realrobot_v3_20261202",
+        "automatically_admitted_as_native_v4": false,
+        "completion_validation": {
+          "status": "passed",
+          "final_step": 40000,
+          "weight_path": "/gaozt-test1/guoerxin/guobench/alt/GR00T-N1.7-3B/realrobot_v3_20261202/real_robot/train40k_batch128_8gpu_q-4a8847a80aa64fc6-a1_di-20261104190854-nzbn5/final_model",
+          "resume_state_saved": false,
+          "validated_at": "2026-12-03T10:23:09+08:00"
+        }
+      }
+    }
+  ],
+  "actual_payloads_present": 10,
+  "expected_cases": 16,
+  "no_missing_payload_is_claimed_loaded": true,
+  "gpu_used": false,
+  "training_started": false,
+  "full_payload_checksums_recomputed": false,
+  "source_code_or_data_modified": false
+}

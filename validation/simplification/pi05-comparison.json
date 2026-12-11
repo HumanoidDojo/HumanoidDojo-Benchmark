@@ -1,0 +1,1299 @@
+{
+  "harness_sha256": "039d7a048ccfdcad63ab55b71001ea7bcd084b3c01604f00b5683f21f5586614",
+  "model": "pi05",
+  "steps": 2,
+  "training_seed": 42,
+  "scope": "two-update native behavior comparison, not convergence acceptance",
+  "commands": {
+    "before": [
+      "python3",
+      "-B",
+      "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/before/tools/train.py",
+      "pi05",
+      "--project",
+      "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_before",
+      "--config",
+      "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_before/configs/pi05.json",
+      "--gpus",
+      "0,1,2,3,4,5,6,7",
+      "--steps",
+      "2",
+      "--output",
+      "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_before/runs/pi05-two-update"
+    ],
+    "after": [
+      "python3",
+      "-B",
+      "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/after/tools/train.py",
+      "pi05",
+      "--project",
+      "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after",
+      "--config",
+      "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/configs/pi05.json",
+      "--gpus",
+      "0,1,2,3,4,5,6,7",
+      "--steps",
+      "2",
+      "--output",
+      "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update"
+    ]
+  },
+  "runs": {
+    "before": {
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_before/runs/pi05-two-update",
+      "config_sha256": "ffc6d5a362648585dd7e8b5bb8d1834fcf6c1cd269acb7eb55df0fc726b20d4d",
+      "effective_config": {
+        "model": "pi05",
+        "task": "H10",
+        "fps": 50,
+        "steps": 2,
+        "seed": 42,
+        "per_device_batch": 1,
+        "gradient_accumulation_steps": 1,
+        "checkpoint_every": 2,
+        "action_horizon": 16,
+        "learning_rate": 0.0001,
+        "resources": {
+          "weights": "/gaozt-test1/guoerxin/guobench/models/pi05/cache/openpi-assets/checkpoints/pi05_base/params",
+          "tokenizer": "/gaozt-test1/guoerxin/guobench/models/pi05/cache/big_vision"
+        },
+        "cuda_compat_lib": "/usr/local/cuda/compat",
+        "world_size": 8,
+        "global_batch": 8
+      },
+      "environment": {
+        "status": "passed",
+        "scope": "dependency_import_and_tiny_cuda_backward_not_model_training",
+        "python": "3.11.18 (main, Oct 26 2026, 18:19:35) [GCC 14.3.0]",
+        "prefix": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05",
+        "model": "pi05",
+        "modules": {
+          "torch": {
+            "version": "2.7.1+cu126",
+            "path": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_before/envs/h10-pi05/lib/python3.11/site-packages/torch/__init__.py"
+          },
+          "numpy": {
+            "version": "1.26.4",
+            "path": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_before/envs/h10-pi05/lib/python3.11/site-packages/numpy/__init__.py"
+          },
+          "pyarrow": {
+            "version": "21.0.0",
+            "path": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_before/envs/h10-pi05/lib/python3.11/site-packages/pyarrow/__init__.py"
+          },
+          "av": {
+            "version": "16.0.1",
+            "path": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_before/envs/h10-pi05/lib/python3.11/site-packages/av/__init__.py"
+          },
+          "transformers": {
+            "version": "4.53.2",
+            "path": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_before/envs/h10-pi05/lib/python3.11/site-packages/transformers/__init__.py"
+          },
+          "safetensors": {
+            "version": "0.7.0",
+            "path": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_before/envs/h10-pi05/lib/python3.11/site-packages/safetensors/__init__.py"
+          },
+          "jax": {
+            "version": "0.5.3",
+            "path": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_before/envs/h10-pi05/lib/python3.11/site-packages/jax/__init__.py"
+          },
+          "flax": {
+            "version": "0.10.2",
+            "path": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_before/envs/h10-pi05/lib/python3.11/site-packages/flax/__init__.py"
+          },
+          "optax": {
+            "version": "0.2.4",
+            "path": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_before/envs/h10-pi05/lib/python3.11/site-packages/optax/__init__.py"
+          },
+          "orbax.checkpoint": {
+            "version": "0.11.13",
+            "path": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_before/envs/h10-pi05/lib/python3.11/site-packages/orbax/checkpoint/__init__.py"
+          }
+        },
+        "torch_cuda": "12.6",
+        "visible_devices": 8,
+        "gpu": "NVIDIA A800-SXM4-80GB",
+        "docker_used": false,
+        "jax_devices": [
+          "cuda:0",
+          "cuda:1",
+          "cuda:2",
+          "cuda:3",
+          "cuda:4",
+          "cuda:5",
+          "cuda:6",
+          "cuda:7"
+        ],
+        "jax_compiled_gradient_finite": true
+      },
+      "worker_bindings": {
+        "bindings": {
+          "weights": "/gaozt-test1/guoerxin/guobench/models/pi05/cache/openpi-assets/checkpoints/pi05_base/params",
+          "tokenizer": "/gaozt-test1/guoerxin/guobench/models/pi05/cache/big_vision",
+          "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_before/runs/pi05-two-update",
+          "data": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_before/runs/pi05-two-update/data-input",
+          "repo": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/before",
+          "packages": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_before/runs/pi05-two-update/unused-packages",
+          "packages-base": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_before/runs/pi05-two-update/unused-packages-base",
+          "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_before/runs/pi05-two-update/source-input/source",
+          "binding": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_before/runs/pi05-two-update/binding",
+          "lerobot": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_before/runs/pi05-two-update/source-input/source/external/lerobot"
+        },
+        "files": [
+          {
+            "source": "portable/conda_training/workers/psi0.py",
+            "source_sha256": "c38f357f2aacd2de4dcb7cb1f0549904499299ffc8b7581372eff3f777a5fdcf",
+            "bound_sha256": "f8a3e527f9d0474068823221b9344ec4237e2fe2218042108ccb68e4592d665c"
+          },
+          {
+            "source": "portable/conda_training/workers/xr1.py",
+            "source_sha256": "61fecc75b4e592d169fb0175799b8d297551671beaeb5c2a16d3a48b113c4f33",
+            "bound_sha256": "c2c3d61a8b040f9786452958ab0e2c35c7bad6ff58c220d367bdd162d88a5278"
+          },
+          {
+            "source": "portable/conda_training/workers/pi05.py",
+            "source_sha256": "3423ff0cfff88c31958db398e4c3dd2754c6e55c20efb79dc21bee9dea9d97fe",
+            "bound_sha256": "9ceb1c1bd1d5842a9911a53845330c7ea4dc8b1216a90d313b801eb6967418d0"
+          },
+          {
+            "source": "portable/conda_training/workers/core_support.py",
+            "source_sha256": "c0e2655812400f27495085eb9d283e64e013dfcd8a59401cce70ae1494272950",
+            "bound_sha256": "8ad4a500afff2de07405796a838c13110df64ac8f95e80b06558cf1e9c8f794a"
+          },
+          {
+            "source": "portable/conda_training/workers/groot.py",
+            "source_sha256": "dd53657efefbeca08c4d3b04bc2fddbb3e87c75aee0776ad758686a958364423",
+            "bound_sha256": "e19819dfac4a09eaf93e0a0706220baa441cc15613268ee100665e580713d8c9"
+          },
+          {
+            "source": "portable/conda_training/workers/xiaomi.py",
+            "source_sha256": "d5d042fff4b1cba865dfcb6dfd594b82e0bf55f70971ba90972d093daa5a47ac",
+            "bound_sha256": "2131912834165bf7d22e731f09505a6141e8cb498a71836d38bc763e2b822207"
+          },
+          {
+            "source": "portable/conda_training/workers/_native.py",
+            "source_sha256": "106d0d5be61f2ba99c74209209eb8f3b8c0cf37a97fbb49ca69319c4e6e70198",
+            "bound_sha256": "c89676633cccf46fc55eaf14be0303427a5cb045b3c307cd75402c765f812464"
+          },
+          {
+            "source": "portable/conda_training/workers/fastwam.py",
+            "source_sha256": "af3c9acd44186d8de918899e8faa44939922a3151f3aaaa28589061ed6c47c5a",
+            "bound_sha256": "0060bc2f57bbd77f38b0794283f0ea65ce970d48a4520af5694af57106fd11ed"
+          },
+          {
+            "source": "portable/conda_training/workers/audit.py",
+            "source_sha256": "ea75cc88e4b69bd085dec67359c57ecb92294a407ee14d7bcb8f16c8dbf1e9ca",
+            "bound_sha256": "3f6884360978665060d935e351a1430d1d54ffe410da403b0de666dd57583f77"
+          }
+        ]
+      },
+      "losses": [
+        {
+          "step": 2,
+          "values": {
+            "loss": 1.3830701112747192
+          },
+          "precision": "native_scalar_log"
+        }
+      ],
+      "training": {
+        "status": "completed",
+        "model": "pi05",
+        "completed_optimizer_steps": 2,
+        "checkpoint": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_before/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2",
+        "optimizer_and_ema_saved": true,
+        "resume_supported": false,
+        "evaluation_performed": false
+      },
+      "exit": {
+        "returncode": 0,
+        "training_process_completed": true,
+        "checkpoint_reload_pending": true
+      },
+      "exit_code": 0,
+      "log": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_before/runs/pi05-two-update/train.log",
+      "data_binding": {
+        "declared": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_before/data/dataset/Humanoid-Main%20/Apartment/H10/50hz",
+        "resolved": "/gaozt-test1/guoerxin/guobench/Dataset.v4/Humanoid-Main /Apartment/H10/50hz",
+        "episodes": 50,
+        "fps": 50,
+        "inventory_sha256": "0196c11924c95b1f53b1205722b2807807662f3601f94b3b49940f566cd7de81"
+      },
+      "launch_gpus": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "command_source": "reconstructed_from_native_launch_and_project_config"
+    },
+    "after": {
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update",
+      "config_sha256": "ffc6d5a362648585dd7e8b5bb8d1834fcf6c1cd269acb7eb55df0fc726b20d4d",
+      "effective_config": {
+        "model": "pi05",
+        "task": "H10",
+        "fps": 50,
+        "steps": 2,
+        "seed": 42,
+        "per_device_batch": 1,
+        "gradient_accumulation_steps": 1,
+        "checkpoint_every": 2,
+        "action_horizon": 16,
+        "learning_rate": 0.0001,
+        "resources": {
+          "weights": "/gaozt-test1/guoerxin/guobench/models/pi05/cache/openpi-assets/checkpoints/pi05_base/params",
+          "tokenizer": "/gaozt-test1/guoerxin/guobench/models/pi05/cache/big_vision"
+        },
+        "cuda_compat_lib": "/usr/local/cuda/compat",
+        "world_size": 8,
+        "global_batch": 8
+      },
+      "environment": {
+        "status": "passed",
+        "scope": "dependency_import_and_tiny_cuda_backward_not_model_training",
+        "python": "3.11.18 (main, Oct 26 2026, 18:19:35) [GCC 14.3.0]",
+        "prefix": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05",
+        "model": "pi05",
+        "modules": {
+          "torch": {
+            "version": "2.7.1+cu126",
+            "path": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05/lib/python3.11/site-packages/torch/__init__.py"
+          },
+          "numpy": {
+            "version": "1.26.4",
+            "path": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05/lib/python3.11/site-packages/numpy/__init__.py"
+          },
+          "pyarrow": {
+            "version": "21.0.0",
+            "path": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05/lib/python3.11/site-packages/pyarrow/__init__.py"
+          },
+          "av": {
+            "version": "16.0.1",
+            "path": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05/lib/python3.11/site-packages/av/__init__.py"
+          },
+          "transformers": {
+            "version": "4.53.2",
+            "path": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05/lib/python3.11/site-packages/transformers/__init__.py"
+          },
+          "safetensors": {
+            "version": "0.7.0",
+            "path": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05/lib/python3.11/site-packages/safetensors/__init__.py"
+          },
+          "jax": {
+            "version": "0.5.3",
+            "path": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05/lib/python3.11/site-packages/jax/__init__.py"
+          },
+          "flax": {
+            "version": "0.10.2",
+            "path": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05/lib/python3.11/site-packages/flax/__init__.py"
+          },
+          "optax": {
+            "version": "0.2.4",
+            "path": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05/lib/python3.11/site-packages/optax/__init__.py"
+          },
+          "orbax.checkpoint": {
+            "version": "0.11.13",
+            "path": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05/lib/python3.11/site-packages/orbax/checkpoint/__init__.py"
+          }
+        },
+        "torch_cuda": "12.6",
+        "visible_devices": 8,
+        "gpu": "NVIDIA A800-SXM4-80GB",
+        "docker_used": false,
+        "jax_devices": [
+          "cuda:0",
+          "cuda:1",
+          "cuda:2",
+          "cuda:3",
+          "cuda:4",
+          "cuda:5",
+          "cuda:6",
+          "cuda:7"
+        ],
+        "jax_compiled_gradient_finite": true
+      },
+      "worker_bindings": {
+        "bindings": {
+          "weights": "/gaozt-test1/guoerxin/guobench/models/pi05/cache/openpi-assets/checkpoints/pi05_base/params",
+          "tokenizer": "/gaozt-test1/guoerxin/guobench/models/pi05/cache/big_vision",
+          "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update",
+          "data": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/data-input",
+          "repo": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/after",
+          "packages": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/unused-packages",
+          "packages-base": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/unused-packages-base",
+          "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/source-input/source",
+          "binding": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/binding",
+          "lerobot": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/source-input/source/external/lerobot"
+        },
+        "files": [
+          {
+            "source": "portable/conda_training/workers/psi0.py",
+            "source_sha256": "c38f357f2aacd2de4dcb7cb1f0549904499299ffc8b7581372eff3f777a5fdcf",
+            "bound_sha256": "d3b12c0bedf4f88b34fb4ef630f81f78ec20daf2ef4be035c446a789285de976"
+          },
+          {
+            "source": "portable/conda_training/workers/xr1.py",
+            "source_sha256": "61fecc75b4e592d169fb0175799b8d297551671beaeb5c2a16d3a48b113c4f33",
+            "bound_sha256": "f80de9ba145b57cf3d4af8dec2a1bc02a27de870d049e1cb36ab52726c9883f6"
+          },
+          {
+            "source": "portable/conda_training/workers/pi05.py",
+            "source_sha256": "3423ff0cfff88c31958db398e4c3dd2754c6e55c20efb79dc21bee9dea9d97fe",
+            "bound_sha256": "fb1c827e3af4a815de21f4e227943f4497ad48bc9e8ed6a84e0b5bb3020c396e"
+          },
+          {
+            "source": "portable/conda_training/workers/core_support.py",
+            "source_sha256": "c0e2655812400f27495085eb9d283e64e013dfcd8a59401cce70ae1494272950",
+            "bound_sha256": "c71ae072931f12b1fefa6100e168ae3513f5bda93d35fd296d008bd4bca346bc"
+          },
+          {
+            "source": "portable/conda_training/workers/groot.py",
+            "source_sha256": "dd53657efefbeca08c4d3b04bc2fddbb3e87c75aee0776ad758686a958364423",
+            "bound_sha256": "4aab01047159f19c21bf8e5d7e8bc2b096724dc23f97fb6b85151b353ede7dd4"
+          },
+          {
+            "source": "portable/conda_training/workers/xiaomi.py",
+            "source_sha256": "d5d042fff4b1cba865dfcb6dfd594b82e0bf55f70971ba90972d093daa5a47ac",
+            "bound_sha256": "65b1a8f72830d3aaffd1069abad9c578e6a6552c42ca96c5aef1c5c6ba7f702b"
+          },
+          {
+            "source": "portable/conda_training/workers/_native.py",
+            "source_sha256": "106d0d5be61f2ba99c74209209eb8f3b8c0cf37a97fbb49ca69319c4e6e70198",
+            "bound_sha256": "c0b1318a9c2cb7541dc9ee8c36152ec5e361145978cc6e8243bbecd93366feef"
+          },
+          {
+            "source": "portable/conda_training/workers/fastwam.py",
+            "source_sha256": "af3c9acd44186d8de918899e8faa44939922a3151f3aaaa28589061ed6c47c5a",
+            "bound_sha256": "2992bd2061d5a0e7e5bc436df40c984c4597c87494653e5ae9e7c24720a5d772"
+          },
+          {
+            "source": "portable/conda_training/workers/audit.py",
+            "source_sha256": "ea75cc88e4b69bd085dec67359c57ecb92294a407ee14d7bcb8f16c8dbf1e9ca",
+            "bound_sha256": "b8cdf83d0ad1ef2a1d0d2fc9f9a830366e73b1f253fbf95cf3e7aa0ec1804731"
+          }
+        ]
+      },
+      "losses": [
+        {
+          "step": 2,
+          "values": {
+            "loss": 1.3830701112747192
+          },
+          "precision": "native_scalar_log"
+        }
+      ],
+      "training": {
+        "status": "completed",
+        "model": "pi05",
+        "completed_optimizer_steps": 2,
+        "checkpoint": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2",
+        "optimizer_and_ema_saved": true,
+        "resume_supported": false,
+        "evaluation_performed": false
+      },
+      "exit": {
+        "returncode": 0,
+        "training_process_completed": true,
+        "checkpoint_reload_pending": true
+      },
+      "exit_code": 0,
+      "log": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/logs/pi05-after.log",
+      "data_binding": {
+        "declared": "/gaozt-test1/guoerxin/guobench/Dataset.v4/Humanoid-Main /Apartment/H10/50hz",
+        "resolved": "/gaozt-test1/guoerxin/guobench/Dataset.v4/Humanoid-Main /Apartment/H10/50hz",
+        "episodes": 50,
+        "fps": 50,
+        "inventory_sha256": "0196c11924c95b1f53b1205722b2807807662f3601f94b3b49940f566cd7de81"
+      },
+      "launch_gpus": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "command_source": "reconstructed_from_native_launch_and_project_config"
+    }
+  },
+  "parameter_comparison": {
+    "status": "completed",
+    "all_named_parameters_exact_equal": true,
+    "tensor_count": 51,
+    "different_tensor_count": 0,
+    "max_abs_difference": 0,
+    "tensors": [
+      {
+        "name": "/PaliGemma/img/Transformer/encoder_norm/bias/value",
+        "shape": [
+          1152
+        ],
+        "dtype": "float32",
+        "elements": 1152,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/img/Transformer/encoder_norm/scale/value",
+        "shape": [
+          1152
+        ],
+        "dtype": "float32",
+        "elements": 1152,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/img/Transformer/encoderblock/LayerNorm_0/bias/value",
+        "shape": [
+          27,
+          1152
+        ],
+        "dtype": "float32",
+        "elements": 31104,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/img/Transformer/encoderblock/LayerNorm_0/scale/value",
+        "shape": [
+          27,
+          1152
+        ],
+        "dtype": "float32",
+        "elements": 31104,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/img/Transformer/encoderblock/LayerNorm_1/bias/value",
+        "shape": [
+          27,
+          1152
+        ],
+        "dtype": "float32",
+        "elements": 31104,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/img/Transformer/encoderblock/LayerNorm_1/scale/value",
+        "shape": [
+          27,
+          1152
+        ],
+        "dtype": "float32",
+        "elements": 31104,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/img/Transformer/encoderblock/MlpBlock_0/Dense_0/bias/value",
+        "shape": [
+          27,
+          4304
+        ],
+        "dtype": "float32",
+        "elements": 116208,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/img/Transformer/encoderblock/MlpBlock_0/Dense_0/kernel/value",
+        "shape": [
+          27,
+          1152,
+          4304
+        ],
+        "dtype": "float32",
+        "elements": 133871616,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/img/Transformer/encoderblock/MlpBlock_0/Dense_1/bias/value",
+        "shape": [
+          27,
+          1152
+        ],
+        "dtype": "float32",
+        "elements": 31104,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/img/Transformer/encoderblock/MlpBlock_0/Dense_1/kernel/value",
+        "shape": [
+          27,
+          4304,
+          1152
+        ],
+        "dtype": "float32",
+        "elements": 133871616,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/img/Transformer/encoderblock/MultiHeadDotProductAttention_0/key/bias/value",
+        "shape": [
+          27,
+          16,
+          72
+        ],
+        "dtype": "float32",
+        "elements": 31104,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/img/Transformer/encoderblock/MultiHeadDotProductAttention_0/key/kernel/value",
+        "shape": [
+          27,
+          1152,
+          16,
+          72
+        ],
+        "dtype": "float32",
+        "elements": 35831808,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/img/Transformer/encoderblock/MultiHeadDotProductAttention_0/out/bias/value",
+        "shape": [
+          27,
+          1152
+        ],
+        "dtype": "float32",
+        "elements": 31104,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/img/Transformer/encoderblock/MultiHeadDotProductAttention_0/out/kernel/value",
+        "shape": [
+          27,
+          16,
+          72,
+          1152
+        ],
+        "dtype": "float32",
+        "elements": 35831808,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/img/Transformer/encoderblock/MultiHeadDotProductAttention_0/query/bias/value",
+        "shape": [
+          27,
+          16,
+          72
+        ],
+        "dtype": "float32",
+        "elements": 31104,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/img/Transformer/encoderblock/MultiHeadDotProductAttention_0/query/kernel/value",
+        "shape": [
+          27,
+          1152,
+          16,
+          72
+        ],
+        "dtype": "float32",
+        "elements": 35831808,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/img/Transformer/encoderblock/MultiHeadDotProductAttention_0/value/bias/value",
+        "shape": [
+          27,
+          16,
+          72
+        ],
+        "dtype": "float32",
+        "elements": 31104,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/img/Transformer/encoderblock/MultiHeadDotProductAttention_0/value/kernel/value",
+        "shape": [
+          27,
+          1152,
+          16,
+          72
+        ],
+        "dtype": "float32",
+        "elements": 35831808,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/img/embedding/bias/value",
+        "shape": [
+          1152
+        ],
+        "dtype": "float32",
+        "elements": 1152,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/img/embedding/kernel/value",
+        "shape": [
+          14,
+          14,
+          3,
+          1152
+        ],
+        "dtype": "float32",
+        "elements": 677376,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/img/head/bias/value",
+        "shape": [
+          2048
+        ],
+        "dtype": "float32",
+        "elements": 2048,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/img/head/kernel/value",
+        "shape": [
+          1152,
+          2048
+        ],
+        "dtype": "float32",
+        "elements": 2359296,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/img/pos_embedding/value",
+        "shape": [
+          1,
+          256,
+          1152
+        ],
+        "dtype": "float32",
+        "elements": 294912,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/llm/embedder/input_embedding/value",
+        "shape": [
+          257152,
+          2048
+        ],
+        "dtype": "float32",
+        "elements": 526647296,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/llm/final_norm/scale/value",
+        "shape": [
+          2048
+        ],
+        "dtype": "float32",
+        "elements": 2048,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/llm/final_norm_1/Dense_0/bias/value",
+        "shape": [
+          3072
+        ],
+        "dtype": "float32",
+        "elements": 3072,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/llm/final_norm_1/Dense_0/kernel/value",
+        "shape": [
+          1024,
+          3072
+        ],
+        "dtype": "float32",
+        "elements": 3145728,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/llm/layers/attn/attn_vec_einsum/w/value",
+        "shape": [
+          18,
+          8,
+          256,
+          2048
+        ],
+        "dtype": "float32",
+        "elements": 75497472,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/llm/layers/attn/attn_vec_einsum_1/w/value",
+        "shape": [
+          18,
+          8,
+          256,
+          1024
+        ],
+        "dtype": "float32",
+        "elements": 37748736,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/llm/layers/attn/kv_einsum/w/value",
+        "shape": [
+          18,
+          2,
+          1,
+          2048,
+          256
+        ],
+        "dtype": "float32",
+        "elements": 18874368,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/llm/layers/attn/kv_einsum_1/w/value",
+        "shape": [
+          18,
+          2,
+          1,
+          1024,
+          256
+        ],
+        "dtype": "float32",
+        "elements": 9437184,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/llm/layers/attn/q_einsum/w/value",
+        "shape": [
+          18,
+          8,
+          2048,
+          256
+        ],
+        "dtype": "float32",
+        "elements": 75497472,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/llm/layers/attn/q_einsum_1/w/value",
+        "shape": [
+          18,
+          8,
+          1024,
+          256
+        ],
+        "dtype": "float32",
+        "elements": 37748736,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/llm/layers/mlp/gating_einsum/value",
+        "shape": [
+          18,
+          2,
+          2048,
+          16384
+        ],
+        "dtype": "float32",
+        "elements": 1207959552,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/llm/layers/mlp/linear/value",
+        "shape": [
+          18,
+          16384,
+          2048
+        ],
+        "dtype": "float32",
+        "elements": 603979776,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/llm/layers/mlp_1/gating_einsum/value",
+        "shape": [
+          18,
+          2,
+          1024,
+          4096
+        ],
+        "dtype": "float32",
+        "elements": 150994944,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/llm/layers/mlp_1/linear/value",
+        "shape": [
+          18,
+          4096,
+          1024
+        ],
+        "dtype": "float32",
+        "elements": 75497472,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/llm/layers/pre_attention_norm/scale/value",
+        "shape": [
+          18,
+          2048
+        ],
+        "dtype": "float32",
+        "elements": 36864,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/llm/layers/pre_attention_norm_1/Dense_0/bias/value",
+        "shape": [
+          18,
+          3072
+        ],
+        "dtype": "float32",
+        "elements": 55296,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/llm/layers/pre_attention_norm_1/Dense_0/kernel/value",
+        "shape": [
+          18,
+          1024,
+          3072
+        ],
+        "dtype": "float32",
+        "elements": 56623104,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/llm/layers/pre_ffw_norm/scale/value",
+        "shape": [
+          18,
+          2048
+        ],
+        "dtype": "float32",
+        "elements": 36864,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/llm/layers/pre_ffw_norm_1/Dense_0/bias/value",
+        "shape": [
+          18,
+          3072
+        ],
+        "dtype": "float32",
+        "elements": 55296,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/PaliGemma/llm/layers/pre_ffw_norm_1/Dense_0/kernel/value",
+        "shape": [
+          18,
+          1024,
+          3072
+        ],
+        "dtype": "float32",
+        "elements": 56623104,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/action_in_proj/bias/value",
+        "shape": [
+          1024
+        ],
+        "dtype": "float32",
+        "elements": 1024,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/action_in_proj/kernel/value",
+        "shape": [
+          80,
+          1024
+        ],
+        "dtype": "float32",
+        "elements": 81920,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/action_out_proj/bias/value",
+        "shape": [
+          80
+        ],
+        "dtype": "float32",
+        "elements": 80,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/action_out_proj/kernel/value",
+        "shape": [
+          1024,
+          80
+        ],
+        "dtype": "float32",
+        "elements": 81920,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/time_mlp_in/bias/value",
+        "shape": [
+          1024
+        ],
+        "dtype": "float32",
+        "elements": 1024,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/time_mlp_in/kernel/value",
+        "shape": [
+          1024,
+          1024
+        ],
+        "dtype": "float32",
+        "elements": 1048576,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/time_mlp_out/bias/value",
+        "shape": [
+          1024
+        ],
+        "dtype": "float32",
+        "elements": 1024,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      },
+      {
+        "name": "/time_mlp_out/kernel/value",
+        "shape": [
+          1024,
+          1024
+        ],
+        "dtype": "float32",
+        "elements": 1048576,
+        "exact_equal": true,
+        "max_abs_difference": 0.0,
+        "differing_elements": 0,
+        "finite_values": true,
+        "finite_checked": true,
+        "empty_tensor": false
+      }
+    ],
+    "all_parameter_values_finite_checked": true,
+    "parameter_elements": 3353532224
+  },
+  "same_resolved_data": true,
+  "loss_records_exact_equal": true,
+  "loss_records_present": true,
+  "evaluation_reload_validated": false,
+  "effective_configs_equal": true,
+  "config_path_normalization": [
+    "resources: resolve explicit paths",
+    "cuda_compat_lib: resolve explicit path"
+  ],
+  "environment_versions_equal": true,
+  "worker_sources_equal": true,
+  "two_updates_completed": true,
+  "acceptance_conditions": {
+    "same_data": true,
+    "same_config": true,
+    "same_environment": true,
+    "same_worker_sources": true,
+    "two_updates": true,
+    "loss_records_present": true,
+    "loss_records_equal": true,
+    "parameters_nonempty": true,
+    "parameters_equal": true,
+    "parameters_finite_checked": true,
+    "same_actual_gpu_selection": true,
+    "same_episode_count_and_fps": true,
+    "independent_run_artifacts": true
+  },
+  "parameter_comparison_passed": true,
+  "loss_unavailable": false,
+  "comparison_passed": true,
+  "initial_attempt": {
+    "edition": "after",
+    "exit_code": 2,
+    "training_started": false,
+    "reason": "original launcher detected transient GPU utilization during prior CUDA cleanup",
+    "log": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/logs/pi05-after-attempt1-gpu-busy.log"
+  },
+  "retry": {
+    "exit_code": 0,
+    "seconds": 244.48117780685425,
+    "first_attempt_log": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/logs/pi05-after-attempt1-gpu-busy.log",
+    "same_command": [
+      "python3",
+      "-B",
+      "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/after/tools/train.py",
+      "pi05",
+      "--project",
+      "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after",
+      "--config",
+      "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/configs/pi05.json",
+      "--gpus",
+      "0,1,2,3,4,5,6,7",
+      "--steps",
+      "2",
+      "--output",
+      "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update"
+    ]
+  },
+  "independence_conditions": {
+    "different_output_directories": true,
+    "different_checkpoint_paths": true,
+    "checkpoints_within_own_outputs": true,
+    "different_source_checkouts": true
+  },
+  "acceptance_metadata_refresh": {
+    "previous_report_sha256": "45183562a704bd1fe3e94da5668eb84a081ec004e5084a76e191f0b99f7bc297",
+    "script_sha256": "7e6a28b6a7c49251a7a7579dfaf9259127613bb2eae6bce6aeb2c8a8ccf230ae",
+    "comparison_helper_sha256": "8884bf17a351898d042359f1141bfaba024645b1384bd0ffbf89e5ef8b9c9146",
+    "scope": "Native metadata/independence gates only; original tensor and loss evidence retained; no GPU training rerun"
+  }
+}

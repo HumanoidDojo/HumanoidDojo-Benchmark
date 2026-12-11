@@ -1,45 +1,55 @@
 {
-  "candidate_id": "HumanoidDojo-runtime-rc7-20261206",
+  "candidate_id": "HumanoidDojo-conda-refactor-20261211",
   "modules": [
     {
       "path": ".github",
-      "files": 1,
-      "bytes": 729
+      "files": 4,
+      "bytes": 3836
     },
     {
       "path": "benchmark",
-      "files": 1549,
-      "bytes": 34445344
+      "files": 1550,
+      "bytes": 34433595
+    },
+    {
+      "path": "configs",
+      "files": 18,
+      "bytes": 7212
     },
     {
       "path": "datasets",
       "files": 3,
-      "bytes": 2176074
-    },
-    {
-      "path": "dist",
-      "files": 1,
-      "bytes": 4475
+      "bytes": 2174176
     },
     {
       "path": "docs",
-      "files": 28,
-      "bytes": 67959
+      "files": 33,
+      "bytes": 110357
+    },
+    {
+      "path": "environments",
+      "files": 34,
+      "bytes": 137152
+    },
+    {
+      "path": "examples",
+      "files": 4,
+      "bytes": 8325
     },
     {
       "path": "extensions",
-      "files": 14,
-      "bytes": 115895
+      "files": 50,
+      "bytes": 700427
     },
     {
       "path": "policies",
       "files": 32,
-      "bytes": 1063002
+      "bytes": 1057728
     },
     {
       "path": "portable",
-      "files": 1141,
-      "bytes": 5772004
+      "files": 2753,
+      "bytes": 25195973
     },
     {
       "path": "release",
@@ -48,34 +58,39 @@
     },
     {
       "path": "resources",
-      "files": 23,
-      "bytes": 3814348
+      "files": 47,
+      "bytes": 12730288
+    },
+    {
+      "path": "runtime",
+      "files": 1350,
+      "bytes": 31044820
     },
     {
       "path": "src",
       "files": 2,
-      "bytes": 6492
+      "bytes": 6490
     },
     {
       "path": "tests",
-      "files": 4,
-      "bytes": 15405
+      "files": 45,
+      "bytes": 355490
     },
     {
       "path": "third_party",
-      "files": 134,
-      "bytes": 6574054
+      "files": 133,
+      "bytes": 6570345
     },
     {
       "path": "tools",
-      "files": 10,
-      "bytes": 47747
+      "files": 38,
+      "bytes": 187897
     },
     {
       "path": "validation",
-      "files": 81,
-      "bytes": 525845
+      "files": 301,
+      "bytes": 19998704
     }
   ],
-  "scope": "Current candidate top-level directories; root files and release/FILES.json excluded"
+  "scope": "Current local technical review directories; generated outputs, root files and release/FILES.json excluded"
 }

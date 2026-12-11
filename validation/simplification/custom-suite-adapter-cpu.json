@@ -1,0 +1,53 @@
+{
+  "schema": "humanoiddojo-custom-suite-adapter-cpu-v1",
+  "status": "passed_contract_fixtures_only",
+  "tests": 4,
+  "socket_process_cases": 4,
+  "variants": {
+    "fivefinger": {
+      "state": 72,
+      "action": 104,
+      "tactile_shape": [
+        2,
+        1,
+        24,
+        32
+      ],
+      "entry": "Custom-wuji"
+    },
+    "gripper": {
+      "state": 46,
+      "action": 78,
+      "tactile_shape": [
+        2,
+        1,
+        3,
+        11
+      ],
+      "entry": "standalone_socket_only"
+    }
+  },
+  "validated": [
+    "OS Unix socket reset/predict",
+    "complete finite FP32 physical action shapes",
+    "actual-size RGB uint8 camera contract",
+    "complete tactile shape and two-hand bool presence",
+    "stale sequence and wrong camera rejection",
+    "unimplemented template rejects placeholder execution"
+  ],
+  "test_inputs_are_numeric_protocol_fixtures": true,
+  "real_model_loaded": false,
+  "real_frame_used_in_these_socket_tests": false,
+  "new_gpu_used": false,
+  "closed_loop_accepted": false,
+  "formal_denominator": 0,
+  "source_sha256": {
+    "runtime/suites/custom_policy.py": "23ce6259db0faf6321d59cf1b85fde872000aa5b3f86256b6e9fba2419aadf51",
+    "runtime/suites/dex_tac/evaluate.py": "8e5bf47365799e60bf342219ff7c8d3a05997004d3dd47afd60d22aad7f3b6d2",
+    "examples/custom_policy/suites/adapter.py": "df736e93d184e98e1d92c3a4cd3ab32dd9f97ce49ce7ebdc24ef660af59740a8",
+    "examples/custom_policy/suites/fivefinger.json": "26dcdb18c7d69d96b5f2f840bc71ad29f5aab0ec3e999e3722b08d6f61e5458d",
+    "examples/custom_policy/suites/gripper.json": "c7629d72e713242b258e192201d2c3df978256c0b7cfd358bac33430a42a7d98",
+    "tests/test_suite_custom_adapter.py": "aad6ace18563d51b2c0fa0bdd48089b823e4feec218adf1d59296124ab13b362"
+  },
+  "scope": "CPU socket/array contract tests only; numeric test fixture is explicitly not neural inference evidence. Existing independent real renderer/control reports are separate."
+}

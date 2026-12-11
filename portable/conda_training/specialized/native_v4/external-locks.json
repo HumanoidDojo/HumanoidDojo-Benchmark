@@ -1,0 +1,17 @@
+{
+  "schema": "humanoiddojo-specialized-native-v4-external-resources-v1",
+  "note": "Declared original resource paths, not a complete environment or weight acceptance. No binary, weight or dataset is copied here.",
+  "resources": [
+    {"models": ["GR00T"], "path": "/gaozt-test1/guoerxin/guobench/models/GR00T-N1.7-3B", "kind": "foundation_model_directory"},
+    {"models": ["GR00T"], "path": "/gaozt-test1/guoerxin/guobench/models/hub", "kind": "original_backbone_cache"},
+    {"models": ["FastWAM"], "path": "/gaozt-test1/projects/Wan2.2-TI2V-5B", "kind": "original_Wan_foundation_directory"},
+    {"models": ["FastWAM"], "path": "/gaozt-test1/guoerxin/guobench/models/FastWAM/checkpoints", "kind": "original_foundation_cache"},
+    {"models": ["pi05"], "path": "/gaozt-test1/guoerxin/guobench/models/pi05/cache/openpi-assets/checkpoints/pi05_base/params", "kind": "original_pi05_base_params"},
+    {"models": ["pi05"], "path": "/gaozt-test1/guoerxin/guobench/models/pi05/cache/big_vision/paligemma_tokenizer.model", "kind": "original_tokenizer"},
+    {"models": ["XiaomiXR1"], "path": "/gaozt-test1/guoerxin/guobench/models/Xiaomi-Robotics-1/weights/model_states_sonic80.pt", "kind": "original_sonic80_foundation"},
+    {"models": ["XiaomiXR1"], "path": "/gaozt-test1/guoerxin/guobench/models/Xiaomi-Robotics-1/prebuilt_adam/fused_adam.so", "kind": "explicit_original_native_extension", "sha256": "68d7804878f0d07877e2e8bf76c5f39d8333a25fd7837ace6c56d0fa4b1278a4", "scope": "Original train.py asserts this exact binary identity; ABI compatibility still requires validation"}
+  ],
+  "generated_resources_not_copied": ["Per-job prepared data views and prepared.json", "FastWAM per-job assets/fastwam_text", "Original queue state and validation receipts"],
+  "training_connected": false,
+  "hardware_or_gpu_acceptance": false
+}

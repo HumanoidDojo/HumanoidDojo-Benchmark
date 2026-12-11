@@ -1,0 +1,1698 @@
+{
+  "drawer_pick_toy/30hz/meta/episodes.jsonl": {
+    "bytes": 5541,
+    "sha256": "19e3f647f3dfb18874b99966e9bb0a3ca5208f6673e2b9b84b131a6d9c69daf4"
+  },
+  "drawer_pick_toy/30hz/meta/episodes_stats.jsonl": {
+    "bytes": 607621,
+    "sha256": "b3858570958c150ec81b6717e3f76f6481453736636c34916adf132805242399"
+  },
+  "drawer_pick_toy/30hz/meta/info.json": {
+    "bytes": 5419,
+    "sha256": "54bda3779f3fad58984d6609c611bb8aaf1e8db443dc71144aa14b1e8b55b355"
+  },
+  "drawer_pick_toy/30hz/meta/modality.json": {
+    "bytes": 1356,
+    "sha256": "e0c42e9224190b79090507dbe813d509a8a62382908e9ca27b64bcb5dc2332bb"
+  },
+  "drawer_pick_toy/30hz/meta/stats.json": {
+    "bytes": 15950,
+    "sha256": "33ddc3a120590084eb5abb86eccd2e03a31c86d518f4807a42f2611030fab6c1"
+  },
+  "drawer_pick_toy/30hz/meta/tasks.jsonl": {
+    "bytes": 89,
+    "sha256": "c9c3087fdf68d555edd0743c145eea4f6f4f1b5bd70ab415a24fa74470085925"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000000.parquet": {
+    "bytes": 91990,
+    "sha256": "de05c6d5d102f4ad72c84be9b9337624dad232dfd49fb09484dd8495b541fd13"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000000.mp4": {
+    "bytes": 1230493,
+    "sha256": "b16a64ccc280844ea5d4522a9eec54c7cdc32fb82f6252c5d9f7139c9379b402"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000001.parquet": {
+    "bytes": 117771,
+    "sha256": "fc168647c73ef633f06e4b1ae889238c710b84d152edafcf76b8f16016d73c61"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000001.mp4": {
+    "bytes": 1479503,
+    "sha256": "0c5930d1d06102d3acc0d6f36351086e92420e08b72566763d06a74cac99fa67"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000002.parquet": {
+    "bytes": 87777,
+    "sha256": "59085a2abab0891403bba906304dc6b717e3bddd03f6c82bb2fced712d64bf7f"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000002.mp4": {
+    "bytes": 1106163,
+    "sha256": "d71d90d32ad82fcad786ef6a2ffdc2f2a4e628c736bbcd10778cf6a9ed75a1a1"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000003.parquet": {
+    "bytes": 168420,
+    "sha256": "eda7e3be66220c0c662e184482d1f81e93c7b4929d8caf0d6c302d65431496c9"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000003.mp4": {
+    "bytes": 2081681,
+    "sha256": "f2dcda386408e7d1b67a543a06e46215ac640ea7cfc95ae5dd24a8dda72913f2"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000004.parquet": {
+    "bytes": 296178,
+    "sha256": "a626f83587f1ea60d81a2dff7f6f5c37395e24d266c53c4a988fa3da1e504b9d"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000004.mp4": {
+    "bytes": 3742167,
+    "sha256": "3b86db2afa25ef00970312d26e0d15606ae0432c6777d80fba23461214e6770f"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000005.parquet": {
+    "bytes": 159169,
+    "sha256": "7a29be4c875c3e2df88d8598e83d09c8bee8e0b288d2554f2ae687e4d45639d4"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000005.mp4": {
+    "bytes": 2004754,
+    "sha256": "8eace00860396c573df69d3a00ff3244e59727f9f6b85edaa51f747bc0ef90b5"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000006.parquet": {
+    "bytes": 112305,
+    "sha256": "c1c42d8b41e7017d5f22170906d1f9f0c029e4903c2a2b95b166f06f78eefac7"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000006.mp4": {
+    "bytes": 1239880,
+    "sha256": "7bc4d68c54825a0559584c07fef484b6a5858fdc65c7ce4e7bca6ded97afc23a"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000007.parquet": {
+    "bytes": 234343,
+    "sha256": "6359c09824e11ed10b85a28f9552997ad50c0a07a3ec3dc115046e816492af51"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000007.mp4": {
+    "bytes": 2983901,
+    "sha256": "a6e6d29343725443617b3b214c1dba7af9700ac45109fb634f06c85bdaafad1a"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000008.parquet": {
+    "bytes": 122162,
+    "sha256": "0f351e850d5419d16a16dae8b7ed73cef4f8776e539e9d382a6e4064b7ff9aa6"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000008.mp4": {
+    "bytes": 1422807,
+    "sha256": "73e1de7575b8983f570236a0702d2fc1c24164475b89717a103fd386db30463b"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000009.parquet": {
+    "bytes": 149974,
+    "sha256": "c53b072ec9bd6949a21c38691be28683ffa1646bfc8c128b8e405e89e3ae2f2c"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000009.mp4": {
+    "bytes": 1789883,
+    "sha256": "1c5e7a7641ff2e07e14448c8e6fcdca8c7e1baefe7ff777640d3775a794d737e"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000010.parquet": {
+    "bytes": 177538,
+    "sha256": "2abbcd7d95b4a7da4c158da4234510d93b246bd277859d8d0e9e77d7d48bd4f9"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000010.mp4": {
+    "bytes": 2073815,
+    "sha256": "0af5067e7048f4073aec02d2ac0b85cc8f585e49bce204909c4524700224ef4b"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000011.parquet": {
+    "bytes": 215944,
+    "sha256": "fe3b9d92a80f35b60f62c425a820d524dbd379d2a88792872b50144a2c0a3813"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000011.mp4": {
+    "bytes": 2571644,
+    "sha256": "ba28dcfc33ebe5a0f211a6cf0678c9582634f002710562dbe5c0763ef56558e4"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000012.parquet": {
+    "bytes": 136123,
+    "sha256": "897dc0c11157f8ba87a4cc82b8aeebb66bd066f5f52e85643bc2e8a36a3ff755"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000012.mp4": {
+    "bytes": 1791352,
+    "sha256": "70dbd09f4c8e64d53124c51b040c3d511a50646434d8cc6d01a7a5d82d35e58a"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000013.parquet": {
+    "bytes": 108986,
+    "sha256": "edba89b635d565cb24e880c4652c9b0929e64e56f1fe552719bb3d92c7041d1a"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000013.mp4": {
+    "bytes": 1399714,
+    "sha256": "3d3e90337882aecbc91d7fc677d3d5f513cc2769d0d4ab4e61e00514d9427199"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000014.parquet": {
+    "bytes": 141973,
+    "sha256": "a0b9829507a3200a8bf6375b62adbf21e52efd0400d009f3777b80bf2eb5a870"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000014.mp4": {
+    "bytes": 1753107,
+    "sha256": "1fce9f98d3d253970952f1dd2620ad6239655709931f9b94e6f33b6ffe523c05"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000015.parquet": {
+    "bytes": 112357,
+    "sha256": "a2a33544bcc217d37c8d10e72a7b64fea7c83a653ff91f5e3a1c79b2a47f132e"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000015.mp4": {
+    "bytes": 1320891,
+    "sha256": "f9ac6caddd51bcca27a1e19807c6b9f9ffc4df5eb40f8213a285ea216d399408"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000016.parquet": {
+    "bytes": 172176,
+    "sha256": "afc03ed6f1d6d7c9d447fdb6790da11ccccef3d09f1bdafd156df9b06db10ced"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000016.mp4": {
+    "bytes": 2322938,
+    "sha256": "f088bcd21ce09d443e3bf57a75bde704580d6c67fe8d8e79b8894452eaad0382"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000017.parquet": {
+    "bytes": 141096,
+    "sha256": "baa94db3b3aa23d18eb30f77d48162faf8adf66947823fc6717ee89d82e8ed9b"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000017.mp4": {
+    "bytes": 1862205,
+    "sha256": "6444ce4f8f632cc75e115c57b074fd62fb3960426f2656f908e3b6da6265b46d"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000018.parquet": {
+    "bytes": 179777,
+    "sha256": "f824435b8940b95f39ee2fa1d378d74c2305cd0cd22bd663295ac220597b15ec"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000018.mp4": {
+    "bytes": 2029973,
+    "sha256": "24323ec764d88dae89c3257f3f9e301e83afac36f1013db508b84de4d3c834ba"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000019.parquet": {
+    "bytes": 154399,
+    "sha256": "f4042044a5a241db4504e4644d701fc6bb8ffdde58a316178f7b240f4787047e"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000019.mp4": {
+    "bytes": 2066412,
+    "sha256": "fb39cbd7472ee162197beadc6e243142af1549396a13dd88a70b91c9ee968d30"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000020.parquet": {
+    "bytes": 133280,
+    "sha256": "f0a02b1430592a4d5db83fbb96ffa7e227254fae887c618798d990d2c5ddcca7"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000020.mp4": {
+    "bytes": 1831924,
+    "sha256": "4021cb5466f32f167a0d6dec134e730a22f0cd9f721cd0d872f85785f82d09dc"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000021.parquet": {
+    "bytes": 171530,
+    "sha256": "9cf3fa99f17b2f0ece74ca01537433717b760a261f38325dda00e71b6dc9d639"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000021.mp4": {
+    "bytes": 2481590,
+    "sha256": "da77f6b058de0b667512297ccbf3819c32fe18bbfb17cd60044b84a587e996c1"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000022.parquet": {
+    "bytes": 137489,
+    "sha256": "b4516cf09d4a233679cfe2ba7b3b29720f96c3a798d2991c4dccbd497895267b"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000022.mp4": {
+    "bytes": 1726923,
+    "sha256": "e51aad5cb62384d27361a8971f494aa63e502793ae94a8d11ca43451b0afcffa"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000023.parquet": {
+    "bytes": 143818,
+    "sha256": "e84c3d32bc846f8c74059311b3fa57a483a05f40fdd3e74745fa5104a10e4800"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000023.mp4": {
+    "bytes": 1750101,
+    "sha256": "818319ee5b3176b3b3fd7bacc47f320b28236834e0bd943613a51507ceaff1cc"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000024.parquet": {
+    "bytes": 175001,
+    "sha256": "5f9c6150a91d336c15a08c957fd443df2a51b59b79092d1412d0596a593d2ef5"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000024.mp4": {
+    "bytes": 2004231,
+    "sha256": "1162dac3e4601c63983b766b8fee1338a99b46971403a97fcab9dab119d0d7c0"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000025.parquet": {
+    "bytes": 150509,
+    "sha256": "360f474508ae9040cb27f194e388fee7779c4169b820a403ed67d4ec0adc274b"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000025.mp4": {
+    "bytes": 1745278,
+    "sha256": "f093bb9b520a04a073cf9b48d439bc44aea0ecdfb7904203384cff2802fd9fe9"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000026.parquet": {
+    "bytes": 148388,
+    "sha256": "443223710ebfea2d22faf8c837933697ab742ad4ff6a69e528b5b72e65cbbbd4"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000026.mp4": {
+    "bytes": 1967883,
+    "sha256": "c1fe0225671a704426b18fa77df28653fac937662fbd6a9992179be7c9db25fc"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000027.parquet": {
+    "bytes": 117322,
+    "sha256": "ed5d83f5a52db0a75a9e7e327168b3cdde89610f4798752386813843f89f7709"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000027.mp4": {
+    "bytes": 1524579,
+    "sha256": "67bb72807220c922bd650b6a533df63b60b573dda4d86c0c8e01728cea943ef9"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000028.parquet": {
+    "bytes": 125313,
+    "sha256": "1fd4f405a6576529d144985e6223f397b8dad15fe68153ff77f9576ab88661ac"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000028.mp4": {
+    "bytes": 1715458,
+    "sha256": "5dfc6d613cfc17a26f25480e006a35abfd06f607beefa3995c12cdd0a6d12726"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000029.parquet": {
+    "bytes": 166976,
+    "sha256": "99de6ac9688b757b0566c58ab88d612ce2eed21946dce4daca49f404dd267333"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000029.mp4": {
+    "bytes": 2048564,
+    "sha256": "cfc80dfef788eb6edb46e0d4f62c7e82bb7d2aab8456ebfe58f020d0e7e2710b"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000030.parquet": {
+    "bytes": 177295,
+    "sha256": "26f07660c72c3c23bfe9bf1e2e1e0cda0debc699a5522146fd0bac1d1ec62f50"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000030.mp4": {
+    "bytes": 2141619,
+    "sha256": "285b95be6ec211a4a0c47d43e75f23d1cafcf82497ca3b6eb8d4781821219bb8"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000031.parquet": {
+    "bytes": 151429,
+    "sha256": "fdab402ec1f7f0b8089ccab7c120c5707861658a1e1aeeb022493e39911d4fee"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000031.mp4": {
+    "bytes": 2056558,
+    "sha256": "857c5c00db637741e4de0591c5d08863d295aaa776de9c2b4002d1516d5600a0"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000032.parquet": {
+    "bytes": 177433,
+    "sha256": "3dbd7c58ba632b0862da654803526d4ca423aac957be56c1ebc9d1c7605f634d"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000032.mp4": {
+    "bytes": 2570512,
+    "sha256": "3dd9fa8d5adf59a0cdff9616bf0d51228abcb26be9080e902978d4f12624b289"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000033.parquet": {
+    "bytes": 179900,
+    "sha256": "f197e0d9586c369540024138020b50aa01348ed71fb544c554d9473b46ccc03a"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000033.mp4": {
+    "bytes": 2370301,
+    "sha256": "d1ed8af84ddbb6f42d426a2af1a6c97aa3fe8452326d7ad8be507e41e8c65028"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000034.parquet": {
+    "bytes": 145084,
+    "sha256": "082e4f60e356a9a105c035797b69a87655b4f4079d4f7faac96788c68fde0a96"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000034.mp4": {
+    "bytes": 1888939,
+    "sha256": "9eabf4ec8c5ab2b2423628a64f4bfa8caf5f3aa584d4dcd789c342ca9bbf5bce"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000035.parquet": {
+    "bytes": 202807,
+    "sha256": "c3098186d11edefaf5c186f39397328a3a6a90bfba5ea4a67da69b56be25af27"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000035.mp4": {
+    "bytes": 3074603,
+    "sha256": "2c351a232901411f6eb9406e269333d1d5b8455149e1a1540249827e99dcccf9"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000036.parquet": {
+    "bytes": 157123,
+    "sha256": "3682fe914c5a248d931418fd51f07ba3f3bc6f43e2c6c9c9d87effb92c7a515e"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000036.mp4": {
+    "bytes": 2121579,
+    "sha256": "d1801298c36901480f260acabb902afabc225607d19ee899c371557aac252504"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000037.parquet": {
+    "bytes": 141695,
+    "sha256": "40ba0d09aed9ace40c9378c4e29dc24f4e76d7da7976bfaa4eed0b0fb85ed118"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000037.mp4": {
+    "bytes": 2066991,
+    "sha256": "a7a1c11491c750c3c184972c9069d607f72c7cbe8304b7b4c8d512087edfb024"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000038.parquet": {
+    "bytes": 120354,
+    "sha256": "f502a0781debaa6473f89b718b971091ad2be42149d94421116bba8a0cd7ee7c"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000038.mp4": {
+    "bytes": 1624992,
+    "sha256": "00626aeb1b8634c1361623282251da7e8d103a1548e24597ef519b0d64f46dab"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000039.parquet": {
+    "bytes": 139897,
+    "sha256": "b4ad54f91037c24c966dbee0ec4c8c718637a1874baa94f27bcb6c77e4f09e87"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000039.mp4": {
+    "bytes": 1663091,
+    "sha256": "f88ff516fa20ef2dfa5b0bd93621a2e0982ae80e11207e3cad2ab6cc95cc2225"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000040.parquet": {
+    "bytes": 130514,
+    "sha256": "ef67607abbbad612730dd6daf7cd34047ea2834c46a09d46845b9e02f6f9db05"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000040.mp4": {
+    "bytes": 1862428,
+    "sha256": "837cf0dfa2749aba9f65003597954adfcd3b7c7405176ec6e84e5aa0c619255a"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000041.parquet": {
+    "bytes": 203332,
+    "sha256": "de00159105bd0f543e9cfb5b1cc7fc53bcc41daf49c2a5328a626b24bbebe252"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000041.mp4": {
+    "bytes": 2596245,
+    "sha256": "c2ebab68e69a036e79c5e9def6bc06f5b9851085713131f2a00dffbb183a9bdf"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000042.parquet": {
+    "bytes": 149633,
+    "sha256": "d1140ade5b4876c32c558854131f4a9ed6cd1fa8995638cc35db638cb7f5070b"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000042.mp4": {
+    "bytes": 2136900,
+    "sha256": "294b04be8c2f51fd48b3e686e1c336efd4c19fd0a853cde841a975575e8443e8"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000043.parquet": {
+    "bytes": 161247,
+    "sha256": "34d9e896cd2d01b6be481fd8551dbbe975e5ac31793235da2e63ef45ab3778bc"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000043.mp4": {
+    "bytes": 2563601,
+    "sha256": "bd7fd0bb86b54dc5cb3e06a93bf374a65224ffd93b466762c54b780b0d263cba"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000044.parquet": {
+    "bytes": 161518,
+    "sha256": "20fd638b9cad33fe62ce2400cb307070fcfcdeedf7f6987e1043537f64e61754"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000044.mp4": {
+    "bytes": 2397446,
+    "sha256": "c156cf0ba93ed76879044d25f10fa7a4413645b3228312ddd75e601ac26f8c89"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000045.parquet": {
+    "bytes": 141347,
+    "sha256": "0bd003d9731e12020e7e412b12d48a2607bc08b7d98c7ecf38c1a5d26ae29876"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000045.mp4": {
+    "bytes": 1915790,
+    "sha256": "98fdc3e52d108da699e034d340ae740cce8cca97ab9268da48d416d03843345d"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000046.parquet": {
+    "bytes": 140906,
+    "sha256": "f462869faf59a67bbc7c652f26c287effd45d3f0a32649e9f5f880f799bac8fd"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000046.mp4": {
+    "bytes": 1958568,
+    "sha256": "aec2fd4f6a5bbedbd233cb1a9cde4800191d860af3f92fe455ae9cfd78ce98b1"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000047.parquet": {
+    "bytes": 123727,
+    "sha256": "b363c95508a27cf4cd6edb281e50d75e005e379e8f74e819cbc03c8e44683cc0"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000047.mp4": {
+    "bytes": 1750234,
+    "sha256": "0ce1937a8a911874329564fc9c1fc1642e8d8b33fb0cac8298a1347b5085e3ce"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000048.parquet": {
+    "bytes": 186828,
+    "sha256": "d9aca87ed36f67be56e0259edb4365bd772f8a704b8dd1e9939545d06651b363"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000048.mp4": {
+    "bytes": 2776502,
+    "sha256": "eeb85df31ba216da012139b0a969821ba1ef8c25dd80ef6d1f645c17b61d7a84"
+  },
+  "drawer_pick_toy/30hz/data/chunk-000/episode_000049.parquet": {
+    "bytes": 133321,
+    "sha256": "0c26ea2156f9324f3ca51a43d8bb12d2b64622477faa7498fc7dd29c002df61c"
+  },
+  "drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000049.mp4": {
+    "bytes": 1914592,
+    "sha256": "af844c0969bf1f09f351ea8cfa92fb78f07fdc2d0ccd215cf3e2f117b2e9851c"
+  },
+  "kneel_pick_toy_to_basket/30hz/meta/episodes.jsonl": {
+    "bytes": 9451,
+    "sha256": "4a41f34fa580c73216601332c87c38be5097a3f07de44e38b89e5894db84ded2"
+  },
+  "kneel_pick_toy_to_basket/30hz/meta/episodes_stats.jsonl": {
+    "bytes": 605525,
+    "sha256": "5b8fa30aaf9567d55add16edc9501b743b26f09da5c46220948cd10621a10dc7"
+  },
+  "kneel_pick_toy_to_basket/30hz/meta/info.json": {
+    "bytes": 5419,
+    "sha256": "d1e699660639340777b1f0a4d81fd4fd76a994a5a97898e6fed419601ccd88cb"
+  },
+  "kneel_pick_toy_to_basket/30hz/meta/modality.json": {
+    "bytes": 1356,
+    "sha256": "e0c42e9224190b79090507dbe813d509a8a62382908e9ca27b64bcb5dc2332bb"
+  },
+  "kneel_pick_toy_to_basket/30hz/meta/stats.json": {
+    "bytes": 15932,
+    "sha256": "18a519d39fdce142a86e554a48e0d51374418960c3c6a0e37c1d6c4f0d93e698"
+  },
+  "kneel_pick_toy_to_basket/30hz/meta/tasks.jsonl": {
+    "bytes": 167,
+    "sha256": "21c1a522116bca00cf05a727086e1ffe31b62350b7297530e0fb3f0e2fe6e579"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000000.parquet": {
+    "bytes": 269492,
+    "sha256": "678398e9ff4d91a22400b9d599671e6e64e3c5bcd6a05eaee14c4d1cef47b652"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000000.mp4": {
+    "bytes": 2769390,
+    "sha256": "ee418a795d278eee8b17eeb5bc063c193292f7792da95d1a7dd63ec843b1e414"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000001.parquet": {
+    "bytes": 304903,
+    "sha256": "d4d7933a083360e315c52043c3514a347fa02e7151198bd8f732ceb2c2ccaeae"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000001.mp4": {
+    "bytes": 3371295,
+    "sha256": "d4d1254a821fc54d5128fe426b150803d229cf8a5da0cb019e31998c00e811f7"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000002.parquet": {
+    "bytes": 268946,
+    "sha256": "0bb6d1174b58235cc0179c7b17f4d87f43eb2acd69b4ed751cf1739a0c6e83c3"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000002.mp4": {
+    "bytes": 2682336,
+    "sha256": "f6fe0d7a29c8df14f997127c9c1436ba1ac49e03f857377131c9de6afed71800"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000003.parquet": {
+    "bytes": 211189,
+    "sha256": "6866e360754116ff4f883175c80a9ecfec98b6372fca09ee0de7cef1a10eb4c2"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000003.mp4": {
+    "bytes": 2191648,
+    "sha256": "e41cac3c9055b4123b99d565dcb0465991626ad2ce8eb7a32720c5cd495e377a"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000004.parquet": {
+    "bytes": 300732,
+    "sha256": "4b7416e4f64675fb4b4406264659cde9948ab330e871f9d577c7bcf41dca6da7"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000004.mp4": {
+    "bytes": 3052270,
+    "sha256": "ecd670629e9546bfd288a21637f30928373e97bf123e04ae62efd375e8793f17"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000005.parquet": {
+    "bytes": 263289,
+    "sha256": "a1ad66a46ce74ca784f6b40eeeef38352477541660d428754e19fb8c94460e07"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000005.mp4": {
+    "bytes": 2513140,
+    "sha256": "72c0cb69abdac9c59165804f1afff9e35d7704ab74d3dcafbb0e547b3aea9254"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000006.parquet": {
+    "bytes": 181622,
+    "sha256": "b73ffcce94e5ec1b48a6a2ace8884dcfcb261e2f939b680b586bb54062c983c8"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000006.mp4": {
+    "bytes": 1809089,
+    "sha256": "d0e1d12d24e572fa8f66aee5a6b6da0cb5c85a5080d5235e2514b83e3b2c7e39"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000007.parquet": {
+    "bytes": 255599,
+    "sha256": "eb2f92ee5e3bd4a12f90d2deffbdb3b138c9b9d5f241729bb452a191fee89b32"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000007.mp4": {
+    "bytes": 2405239,
+    "sha256": "8b8836a1ba360c2f84e8cbf7d5d4058ed78e6ed068dd9de362a03450c1f3cb64"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000008.parquet": {
+    "bytes": 291797,
+    "sha256": "be696c5e6f646a23c5ac911c6c99c541facab7c94d62bb52866bb2eeb58c71a2"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000008.mp4": {
+    "bytes": 3244399,
+    "sha256": "99027b15478395c248f823aefe3ebec05d5c417116ad326c7e3f3b54662759d5"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000009.parquet": {
+    "bytes": 229684,
+    "sha256": "28b99663b527af4211083796f2201f7b10598ca3f384d87a1573d59695d3d625"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000009.mp4": {
+    "bytes": 2462672,
+    "sha256": "b3b48b202e29ee4d8fd5190ab8e50770c5502fc8f4c74bcc8d42dc2cae6aaa03"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000010.parquet": {
+    "bytes": 197708,
+    "sha256": "ea9f7181a62bafb5d91c18a9194fc09eebb081e1b20fabe6b39b6439b41e558d"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000010.mp4": {
+    "bytes": 2149179,
+    "sha256": "802ffcefb6e90589c294bb809e9b678cd37ec7ef982747f8ce851001d6276d21"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000011.parquet": {
+    "bytes": 221825,
+    "sha256": "4b8ecab6c8002dcc3e8a08e7f6ae4d8c7916bb07e6cd9d94ec6ddd67a16bf747"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000011.mp4": {
+    "bytes": 2323499,
+    "sha256": "c988203debf48e36a1fe24ef44ee515e6bc02a90503bcb19fef5251ebfb48030"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000012.parquet": {
+    "bytes": 179158,
+    "sha256": "dbea2f95e8bee330189ae67d3deea845c7b9f44b8777e2e7530ee9589ea79cc0"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000012.mp4": {
+    "bytes": 1802130,
+    "sha256": "ac6755c37670faf60c4ec40587dca7ec669e60e0a6826aebcfa80a5850de4ed3"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000013.parquet": {
+    "bytes": 189433,
+    "sha256": "0d2c321b68ce3cf9893918d5bfbc69bbced7a996e55b72a935abbe94e676a289"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000013.mp4": {
+    "bytes": 1964943,
+    "sha256": "2f8f217338a938544caaa05b09b43e6074a5d0efc39e27dc6e53d11cec2a6841"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000014.parquet": {
+    "bytes": 227422,
+    "sha256": "6ef3428e11a6cdd2a6712993a184021c129f4edcffa1f2b2e316fe70d8b19897"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000014.mp4": {
+    "bytes": 2247869,
+    "sha256": "587b60e46e6c314c681f8a9d6a17cb22aca14dfdfc8fcd300c8e37230313de05"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000015.parquet": {
+    "bytes": 199699,
+    "sha256": "8b62e1096524ea5a1b11810954071151dec10e10078df1adf3b001dd2d2e79d2"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000015.mp4": {
+    "bytes": 2133715,
+    "sha256": "012d33ccb698a2086bd74f3f848eae00dbdbef42db56f3a5a277416a04c1d91d"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000016.parquet": {
+    "bytes": 174772,
+    "sha256": "9a8c7b3e3205f754ebf78b662a89fd0bf6fe979ad89c5e7de0053a8c62f5e762"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000016.mp4": {
+    "bytes": 1846757,
+    "sha256": "d2064c6f141f68e156a3a077db22a149fc37e87b302add8ab59f5cbb1d73a5d1"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000017.parquet": {
+    "bytes": 173944,
+    "sha256": "9903682d479c9e2e3cafb1d7c66237b8b777730d0ead1640eac84e64935779d4"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000017.mp4": {
+    "bytes": 1827737,
+    "sha256": "64b7a414dc93401c0f1abac91498ce5f33af273ba48506f254c052167f82b34c"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000018.parquet": {
+    "bytes": 193871,
+    "sha256": "128c0c15747974f72098991f89272d03ff832fb2d22bfcdfcbdbfa0471731665"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000018.mp4": {
+    "bytes": 2043932,
+    "sha256": "127889b56f23b298b51fca56f8b6c1ff1456a922da5096ec4b3cb464f92086a0"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000019.parquet": {
+    "bytes": 183079,
+    "sha256": "2c2818f39f8b52c1aeede881c4c2769fae715ecb43277e9f30f213f10d801164"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000019.mp4": {
+    "bytes": 1938263,
+    "sha256": "a777e4e524fa65d9ec23e0fc49c2a4f3e4728b9bb3cde50a6f13813afa822811"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000020.parquet": {
+    "bytes": 192213,
+    "sha256": "06b22d7753d7f526284f0fe2719b689b1112c54af9ac95bafc30b603ed880db5"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000020.mp4": {
+    "bytes": 2007486,
+    "sha256": "8c42f0a393a1096a844907694f8a89f19fe665ad086bd9c0a5ca8011a6628448"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000021.parquet": {
+    "bytes": 171308,
+    "sha256": "67a7576f4640d17cf5925184bb18792c06398ffe95c44d271b5b903698a61cb9"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000021.mp4": {
+    "bytes": 1743627,
+    "sha256": "c5dcb43e4601dace64d0218e71f735c26c545d0a7b5e39faa655fd27dfcddbb4"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000022.parquet": {
+    "bytes": 153696,
+    "sha256": "9ac5a0b9529c94a1f2d26409d4a4e6b0f59a2be7629bf1433cc5e1bd5311fb97"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000022.mp4": {
+    "bytes": 1587479,
+    "sha256": "675bed7caf92c953508b72b553ef64babe3079ea716629c6b0f59ac61e72955a"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000023.parquet": {
+    "bytes": 185150,
+    "sha256": "4966ec5782c73ac9e69b463d1faea21836a131ff06247e549bbd0b9532d2b09f"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000023.mp4": {
+    "bytes": 2124747,
+    "sha256": "fc84d59e2b912c41f5b7e1d7d4559c88a3c9fc8eda49f434d7711e6f5df30fa7"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000024.parquet": {
+    "bytes": 213930,
+    "sha256": "e71d1aa2bbd06877695086622538625f939ad83de6eb6b0d3e48cbc42a3907b1"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000024.mp4": {
+    "bytes": 2240622,
+    "sha256": "c71392b5962de922d2e4c0b76bfc286774aa1a306c6a4c33dcb1e3e9a034ab5e"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000025.parquet": {
+    "bytes": 200047,
+    "sha256": "400593320434a95464df2ec4dcf727033946000d9b76360895af72bbc9591012"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000025.mp4": {
+    "bytes": 2140813,
+    "sha256": "3360f517c6a0a667af0b8cbb5f051d75128551eb5a10dc07aa915b844debb4f1"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000026.parquet": {
+    "bytes": 180386,
+    "sha256": "259306f87f05802d899422ecfe92a8aba8d378ad7605ecb651128537a81fd98c"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000026.mp4": {
+    "bytes": 1991986,
+    "sha256": "681a860a982acc1657b84edd2892230485fd89cd2f48cd67ac22d0612f4824b8"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000027.parquet": {
+    "bytes": 182123,
+    "sha256": "0cdbe8e676ceff1849b7e6a549ca23e727766f91fd553bdbdbc6421048fb31b0"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000027.mp4": {
+    "bytes": 1820969,
+    "sha256": "7375f78477ce147b1b28211efcc7a70e32b46c1114cdbd7216b1e5900c95a999"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000028.parquet": {
+    "bytes": 186880,
+    "sha256": "a924157ab912549879d26f4c54f214a02b55225f0a50d044e7cc6a87265b9f34"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000028.mp4": {
+    "bytes": 2032392,
+    "sha256": "dc564b1de9522590e9adbd616aed6c2159f489b411dd24f59ee0ecd4f6d180e1"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000029.parquet": {
+    "bytes": 292521,
+    "sha256": "8294f73ac98054ec3374ca7eb96c7bb8a2d2b4cbf5e9f5c11d93344d88f8254f"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000029.mp4": {
+    "bytes": 2854307,
+    "sha256": "9d345cd2171ffece72dcd9c2000da7b2b4adad5310266fc65ddb2deba9e81032"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000030.parquet": {
+    "bytes": 162688,
+    "sha256": "c6626bd649d4bc104986353550210f16d27dc3e42984a9b8a6c63bf0f6019449"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000030.mp4": {
+    "bytes": 1758430,
+    "sha256": "6448cd523f714e0a533c427494b89b7ea43ab5d22fef7ec68320e9046302243b"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000031.parquet": {
+    "bytes": 183397,
+    "sha256": "f3d80323e07d785d7d782d62abbff9f17f147fe542912c6497a54ae1fb3fe5ce"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000031.mp4": {
+    "bytes": 1901795,
+    "sha256": "913f8d7e0f67b18ac73d5c87bbe7855cd41c3c496a7ea987fdf2b31f888275e0"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000032.parquet": {
+    "bytes": 260687,
+    "sha256": "b1b5ea12b4e9259cedd4e22457b10ed149a102a53197a2d8412cabc4d57deb98"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000032.mp4": {
+    "bytes": 2591638,
+    "sha256": "576217ba76597a9960acb723668738a884c9fb011afcec3b3af339e556d2f6bb"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000033.parquet": {
+    "bytes": 188969,
+    "sha256": "1af8545c0e5cfdc3c1ba3734b9a4e71d38ac35dc49a90776bccf11efcb1ddeb1"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000033.mp4": {
+    "bytes": 2052529,
+    "sha256": "b772280e0506e487ce82f5102a93bf3a9143e58f57101b81adbdd2259f5b95fd"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000034.parquet": {
+    "bytes": 194125,
+    "sha256": "c1aa380eacb6f55e54bcad75e3bdd02d62eeb0b2cfbdcfcc571637b77ba539ac"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000034.mp4": {
+    "bytes": 1894046,
+    "sha256": "75a1816740ef4aa2eb9bd9e287ff2bf610be31ed884253e58a2cab14381f01cc"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000035.parquet": {
+    "bytes": 200052,
+    "sha256": "89ebfe8a43b572b0b33ece0b522d64cf7d030ea1159ea425d61f229bd656aea1"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000035.mp4": {
+    "bytes": 2038470,
+    "sha256": "84e35550eb33670371befe56128ddbb5c89c82b874769338a4435b8d8c8f5455"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000036.parquet": {
+    "bytes": 173152,
+    "sha256": "54bbc9f054c73f45523781d158c7f4ddf6260f7050a1f8512d12fc4c1278f7e9"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000036.mp4": {
+    "bytes": 1808162,
+    "sha256": "b2aa04bd6a88d0f5813584d1ed2b347ef42cf36713dacd427675eebc041f30b9"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000037.parquet": {
+    "bytes": 159827,
+    "sha256": "791912acb87b0c44955012e3ac4b99b2a2e15fd2faaa850c6fe60b90411384b2"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000037.mp4": {
+    "bytes": 1726564,
+    "sha256": "386e2fcf178876bd2f6967c49bd565bf95396ee64fc37058fb8af0198c60ab04"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000038.parquet": {
+    "bytes": 168875,
+    "sha256": "1bb72f6c3bfd6f1b794f6e11f20bd147c91de6e1e8e6a6e259afcd49e6fe04d4"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000038.mp4": {
+    "bytes": 1764213,
+    "sha256": "ca762ecee31b2fed0cda9241ca7f5ea7050292a86737d0b11938bc20e742cce8"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000039.parquet": {
+    "bytes": 336104,
+    "sha256": "e9a3104a42510024c67d33a03c303c5e55afd5ed0b28df758f76bca1399f23a6"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000039.mp4": {
+    "bytes": 3415360,
+    "sha256": "5824b81e351abb4bd9bad9b0e8601a059f32338a25f01e97080d5af34f1f62a1"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000040.parquet": {
+    "bytes": 347937,
+    "sha256": "9ca5f475c2824ca6f715e97c05643a171403d750df28532ac02f209f950d2a57"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000040.mp4": {
+    "bytes": 3458361,
+    "sha256": "4033ca0e1a6f2865390ef85589a59550a9800169c9fbd8bc26326b96fc70211f"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000041.parquet": {
+    "bytes": 249894,
+    "sha256": "0cb9f53f5d677332bc7a888867c189d23f61ccf1fd669a44a81b170b90e4f5fc"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000041.mp4": {
+    "bytes": 2289426,
+    "sha256": "3630543ba1178418e36b61aa7c50485276a1fe0e905c647919238bc82adce515"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000042.parquet": {
+    "bytes": 222401,
+    "sha256": "fc70f2c626ce33142f3aecee126e2c3f6b2c67a16bada9995fa713358b7d2a4e"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000042.mp4": {
+    "bytes": 2292279,
+    "sha256": "6792f36103bcf17a44ae8e65fca6b738711ba75381de5c13024aceb9302b9dd5"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000043.parquet": {
+    "bytes": 239555,
+    "sha256": "3eb09750e1729f9126291b691d40766317cdf27b672eacbd0a89ac5c35aa0082"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000043.mp4": {
+    "bytes": 2395877,
+    "sha256": "752fa28dfb1557f92dbef1d06f5dd65dd06ff0ca04f43f7a752f8343bf21eb2c"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000044.parquet": {
+    "bytes": 256142,
+    "sha256": "c3d873d297672561f8ebab3615163d76722bb3bf4dd5300ef49607d926a82797"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000044.mp4": {
+    "bytes": 2421977,
+    "sha256": "cd6b552a88390f49ef2ba70f84945f8cdaeb6fcdc83951575177e522d434cdc1"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000045.parquet": {
+    "bytes": 271295,
+    "sha256": "981a84bd44948eaf3bc44cb6c61ee34de1f40e895ba35bc134e742684e82d82a"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000045.mp4": {
+    "bytes": 2313811,
+    "sha256": "c8c2864acfb2fed296638f57643cb5c38a6ad9c6a5cc5dcc45ced7e79c8b54a0"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000046.parquet": {
+    "bytes": 185871,
+    "sha256": "a3a6216cede112ae561792ffaad3f807457813a01184acc2266503256f52d5d4"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000046.mp4": {
+    "bytes": 1728190,
+    "sha256": "310b08edc588166043277697a5fe2297448a777cdd224ae79a714ad8111eb5af"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000047.parquet": {
+    "bytes": 192024,
+    "sha256": "ae2e6bd5eafce24422f5bc138ace45e352e67a9351346ac8386cde41c55b0dcb"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000047.mp4": {
+    "bytes": 1853732,
+    "sha256": "6988bc33ec1137848a8da022a2d44714134088dde79830b632619023191cd6ff"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000048.parquet": {
+    "bytes": 179144,
+    "sha256": "c8015bc45505804607393c1e539b27ed025965b43d62c7688cef955460a2bd19"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000048.mp4": {
+    "bytes": 1708159,
+    "sha256": "3b29be96fa089682e26d16362a00dbbac10726f436d7138e4775d6d25e9ea2e4"
+  },
+  "kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000049.parquet": {
+    "bytes": 155012,
+    "sha256": "1edf2f750748c26d215991f041ab2324674419ee1e102b89910901752a97b1ce"
+  },
+  "kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000049.mp4": {
+    "bytes": 1615931,
+    "sha256": "43677eddad6a16d2b96f6f81dbc22dba2b69f8f1c04c1caa97cf7d13b25435c3"
+  },
+  "place_cushion_on_chair/30hz/meta/episodes.jsonl": {
+    "bytes": 5077,
+    "sha256": "aff778ed8bb5b477a2329e181a9a2b73ce3e9ee6e17926993ce0a695df30f177"
+  },
+  "place_cushion_on_chair/30hz/meta/episodes_stats.jsonl": {
+    "bytes": 619142,
+    "sha256": "3babd9026f16ca15c03bd06039279bd30e7ce59bf167b8124e1ee682d03bb816"
+  },
+  "place_cushion_on_chair/30hz/meta/info.json": {
+    "bytes": 5419,
+    "sha256": "392b4520b321a824f8331c2d97dd76805900b3a56f35d3e7ad6870f38a9293e7"
+  },
+  "place_cushion_on_chair/30hz/meta/modality.json": {
+    "bytes": 1356,
+    "sha256": "e0c42e9224190b79090507dbe813d509a8a62382908e9ca27b64bcb5dc2332bb"
+  },
+  "place_cushion_on_chair/30hz/meta/stats.json": {
+    "bytes": 16234,
+    "sha256": "6e17cb6695e33e7ed3e0b8498f8b3154770263e56a84f82646648d23d27d78a9"
+  },
+  "place_cushion_on_chair/30hz/meta/tasks.jsonl": {
+    "bytes": 79,
+    "sha256": "2ae1fa4698f03e34015960cc31f360bce5ef45dab1824519958c5d708b460fec"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000000.parquet": {
+    "bytes": 295376,
+    "sha256": "6cc868d6be88dca23bfe7d3f96075aff02fffb2bb0adcab48e5d567ea847ad97"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000000.mp4": {
+    "bytes": 2656669,
+    "sha256": "aed8bedba0ad951b6557ab70186e447dc8c6d9970a623bcae0a4259c060add22"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000001.parquet": {
+    "bytes": 317547,
+    "sha256": "08ef623c87d03239d98ed1cc4c8c2ca9ad87e465aa67d2b8e88e5915854da194"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000001.mp4": {
+    "bytes": 2746881,
+    "sha256": "443ad5dfd771af7590695563ba1545373a71a44d9d67985467a169b90d0c548a"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000002.parquet": {
+    "bytes": 478008,
+    "sha256": "3c33232e985c1280ada9e583da5fa06f8ba3a4c5d96d7a04ef3f42cf40c8a1c2"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000002.mp4": {
+    "bytes": 4265210,
+    "sha256": "fd2393fda78fb9509ffd499cccaac213e48b17336e940359f35ca9e8d15a5de1"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000003.parquet": {
+    "bytes": 263551,
+    "sha256": "aece40332d38c76916865f7fdbd5ca97370d0cbdb1e1d752e8b15d9de1eeed20"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000003.mp4": {
+    "bytes": 2333316,
+    "sha256": "5f7cacc37ab32c94bed4f66c677f32af9f7f8c340e0fe54a83496242a63b7f0e"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000004.parquet": {
+    "bytes": 307065,
+    "sha256": "3519206f8dd0d8712b2d0bbe58e9636e7c6a6aa583bcf97ea9c1975ce5fe5211"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000004.mp4": {
+    "bytes": 2603600,
+    "sha256": "d3a0cf9711a47ce4959611a6247716833ff205344d244f5214bfb7c0a406861c"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000005.parquet": {
+    "bytes": 329377,
+    "sha256": "d73cc1a194197248cf8ce29d251277ce1200a52943df3f4efe64d508df1c682a"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000005.mp4": {
+    "bytes": 2908902,
+    "sha256": "e7bb0388d013e2f9b64a9c5d6632ec26553c3d69523ee20e10023fed8a2accac"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000006.parquet": {
+    "bytes": 306356,
+    "sha256": "9dc564b43e87f81af5d142d87dd9acc12a90d212e3b0f3370717c5445b718df9"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000006.mp4": {
+    "bytes": 2577800,
+    "sha256": "d8064f50f2042a092060496a105fa9b4982883318aa16b11a8c3259d7b55266f"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000007.parquet": {
+    "bytes": 279943,
+    "sha256": "762443e5b2c68b00ae38cc648b8b57e910e0dbb4667065990f04512337ce4a5c"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000007.mp4": {
+    "bytes": 2555913,
+    "sha256": "d439ecd0d04fa64cd87b81acadb8a9b39a399dc7efa9d15f8b14db2f3375a77e"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000008.parquet": {
+    "bytes": 332937,
+    "sha256": "68dcd0ee87145bb49ce85ccaf28de16a5115f4befb5abd6819920c425c296b73"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000008.mp4": {
+    "bytes": 2921941,
+    "sha256": "feed044d13827bdb10f4940201e14a19f1b95b01dd1b718251bf9c01cc0b93d8"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000009.parquet": {
+    "bytes": 274180,
+    "sha256": "2a8c7de2024c9a27169e45a9d55be16c121b0610890201ec82b146caa8d4114a"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000009.mp4": {
+    "bytes": 2390576,
+    "sha256": "21ae619c094c43bd923247f8baf7b04af65bc7ca4787c97afbaeaeb32362d10d"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000010.parquet": {
+    "bytes": 274194,
+    "sha256": "593c60983a26bd9a366bc261f843a21524bbf2b4e085d99d134c653819e4a389"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000010.mp4": {
+    "bytes": 2511124,
+    "sha256": "743ec070a9b3a2d1a847451f144fbbb1c6fe4e4e2ff9ac73ac5c13ffb310978b"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000011.parquet": {
+    "bytes": 359827,
+    "sha256": "c5b4dd41f4c448f4541c1ee45d06a92a49a863948282b124e7565f0483b14e1c"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000011.mp4": {
+    "bytes": 3040924,
+    "sha256": "9773b3b3400da99972619b5e6bd5117daf2cb969d1abbc58a07ee6fa77c88381"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000012.parquet": {
+    "bytes": 262414,
+    "sha256": "ee00936097a3727cd86c133a3a99b1404448f07f544528a70876d3721048c1d2"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000012.mp4": {
+    "bytes": 2354303,
+    "sha256": "56b1ead77c4a674b50d8c5b9aad55089458b38df9bd3e1392a9db05127234727"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000013.parquet": {
+    "bytes": 243545,
+    "sha256": "33abdd0fa8f2a44a569a939ceb701e587ddb4d68b5783baf55bd94432df27d3a"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000013.mp4": {
+    "bytes": 2187263,
+    "sha256": "4e42a5cf5fa18bcf135496aa6dd88967fcfd2e66406ee69a50cbe55098811cd9"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000014.parquet": {
+    "bytes": 297460,
+    "sha256": "c49331ed84e7b857117833ab15bf3dcdced8d369aa5f1b149af4d9832b64fb54"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000014.mp4": {
+    "bytes": 2517596,
+    "sha256": "02e881c22b9049f4d43a85b638eea40e5f4b94dfeccb26f842866298e6449ffb"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000015.parquet": {
+    "bytes": 259800,
+    "sha256": "17d2f7417e5d80c8172ef76069ddf06698b9a771035295da61ac24c98ee5b355"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000015.mp4": {
+    "bytes": 2287181,
+    "sha256": "a007ee77750b556e2e34f2092a161553475c714505cbe90177dc6d05a59322d7"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000016.parquet": {
+    "bytes": 246662,
+    "sha256": "edd7f3bdaa6f524e2bf027e1a97591c2fe95708bce6519cb112b94811997c959"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000016.mp4": {
+    "bytes": 2182170,
+    "sha256": "f6ddcdc2a2d54a59ad86f5d4a4b8e6d216b8d7c1313759dcb28b800cb71cd39c"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000017.parquet": {
+    "bytes": 223944,
+    "sha256": "bfe6c29a7cf1877d7945b669aa7d3f2705053786e98da20cc6dde54965dd410d"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000017.mp4": {
+    "bytes": 1989727,
+    "sha256": "5757ae34dfe19140c7434a46bef1a919674e6db290f425b657d7fc0f5c9ff9ad"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000018.parquet": {
+    "bytes": 285758,
+    "sha256": "dc9fd8753cd6176903d2dfbf8e7a0df57c2e8924aff392b634cc5b13e001493d"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000018.mp4": {
+    "bytes": 2618737,
+    "sha256": "66927de56fa48793cfed7e61093e39ae2cf62287790f7b7cad5a5d344c8fa110"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000019.parquet": {
+    "bytes": 257296,
+    "sha256": "f44f025b9d0add54b072a26fa35b89406c44f0b062ba7739a06d8cb48882da03"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000019.mp4": {
+    "bytes": 2412248,
+    "sha256": "0667eeedfc7b2bd616312288570da4e3af1d0e277db7f8beaef6acc45c2fff6b"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000020.parquet": {
+    "bytes": 249384,
+    "sha256": "90b7f3f5ce911efe6f43101b4333d47d43eb0ee2592d5b6dc22e0fee996b35b6"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000020.mp4": {
+    "bytes": 2209439,
+    "sha256": "7f13361d7ab142827ffbe68b114f6ab5bf22a6c72af3ae170e6eb6d331193892"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000021.parquet": {
+    "bytes": 254993,
+    "sha256": "b0f76cdbcd87987d356a3bc7f1d0c8fa6522a4fb7a9eb7d88b55236c1d4301f2"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000021.mp4": {
+    "bytes": 2473521,
+    "sha256": "d54821bd9f61529e5b7a92d53e60b8adbe0cc180606d2deb9f70ed9557f80893"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000022.parquet": {
+    "bytes": 240826,
+    "sha256": "91fb93ad01da09b780a3c0f372e87e390b55f78074039478a9bc140b5edca804"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000022.mp4": {
+    "bytes": 2137605,
+    "sha256": "c416c4887f494d5ae304eaf7fcd888307373505afb95cf961f8f7b880cfdf30c"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000023.parquet": {
+    "bytes": 327142,
+    "sha256": "2ce396085397bc247376ee1733434fdda3e44f264b7ff0c11e323b8c5cfc00d6"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000023.mp4": {
+    "bytes": 2795573,
+    "sha256": "ba9ec00ff417fef1e028b68423bb9bc6a550c5c2544db797d07236170b1f2961"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000024.parquet": {
+    "bytes": 247428,
+    "sha256": "9d9e89528e6509c6e1bb7192908f7e0c7d88462def0027a4b6215bc8f61e17a7"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000024.mp4": {
+    "bytes": 2127092,
+    "sha256": "0fc9463899194fbe4924838d4992040c9778f1cea45eb52b2ac5a15c311d4fe0"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000025.parquet": {
+    "bytes": 374241,
+    "sha256": "8453822a8d2b417f079374bb68b3444b09adfa63b0a70d5cfd72a18bc37dbfdf"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000025.mp4": {
+    "bytes": 3300406,
+    "sha256": "7cdb4a1d0b3b1b3bca0d3de244437d6be9c578172deefa65a27782a574dc7223"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000026.parquet": {
+    "bytes": 286079,
+    "sha256": "775d6236b34a2f5c4c2f33fee0afc1a1ea23e7f0d76ba55add550cb678dd88e6"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000026.mp4": {
+    "bytes": 2415616,
+    "sha256": "34d2c38f7e1571a41588e52c10a38516bbdcd38313cf906bb941014859543acd"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000027.parquet": {
+    "bytes": 309854,
+    "sha256": "a8d2d792b3c36c7c0347bb82b3937fff83c296bf678e9d751757fd7bbff19db0"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000027.mp4": {
+    "bytes": 2733198,
+    "sha256": "33cef31453b4869a8be2cd95c47e95140a8c34c0ef48823bb86252136dc6784e"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000028.parquet": {
+    "bytes": 299533,
+    "sha256": "91ee5ef8c37ca333a5dd473836ffd625ab17cbd59580b08fc25a0fd331c5c7cf"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000028.mp4": {
+    "bytes": 2582948,
+    "sha256": "7c7eeb374a856eb4d1352e55a7a4edf6256e87e4a63b91d55db7baf97e36fef1"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000029.parquet": {
+    "bytes": 356144,
+    "sha256": "cc27fbd99506d9d2ad149b566f86cb1c339e385ca0aa0c4dca0a4086bd4f7a5e"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000029.mp4": {
+    "bytes": 3040011,
+    "sha256": "f12ee36edf82b59130547f10d9a37a0df0be4c4211255842e587bcfb28104d19"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000030.parquet": {
+    "bytes": 264132,
+    "sha256": "ce10646032893f6f37aeb88820bf73f23725363dad44e7af2d52cc7806adcadd"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000030.mp4": {
+    "bytes": 2212498,
+    "sha256": "60648ccc330823c1c44cffba3d7160ce2198bb908e086580378d3e9a5e7e3a1e"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000031.parquet": {
+    "bytes": 290300,
+    "sha256": "76dc83508fc82b20aeb93d85979d22759be5231e94387af10278ce650165b1fd"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000031.mp4": {
+    "bytes": 2497603,
+    "sha256": "ef5d8a53b7dc5ea7b95b14ef8eef5036c3615f5271437019576fa7ef1571e72d"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000032.parquet": {
+    "bytes": 265898,
+    "sha256": "53103f2c4aadb97a4fe495d925fdce825dac9a4b0e37195de2ac63e07af64b7b"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000032.mp4": {
+    "bytes": 2391846,
+    "sha256": "77679539af853cc85ce70f0d2faed45ec7d3ea340c26eac6e97c26ffed87cee8"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000033.parquet": {
+    "bytes": 219010,
+    "sha256": "085b8ec1ee338b39706cfe016bb17e66bb09620b2f2576274540769643fe8fa5"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000033.mp4": {
+    "bytes": 1991552,
+    "sha256": "0d4df8c96cc3bf724ff5e321116acdbba1a82772a944aa06cbd83a70906be738"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000034.parquet": {
+    "bytes": 300799,
+    "sha256": "a046c9789a8d8150530ae876cb9513dee4c0d83674c3d0d0662454c201726b89"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000034.mp4": {
+    "bytes": 2528501,
+    "sha256": "acb0eea4ca4a6e90ca73ea48d1df96a31f117c40d9323c9ea7a47650bf4283f2"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000035.parquet": {
+    "bytes": 259403,
+    "sha256": "e3990f8d410879dc185701cbce297c7ae3d29b3b1e2d271f81cf184cc481610a"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000035.mp4": {
+    "bytes": 2331697,
+    "sha256": "330bdcc36ee602fd0e107b81bd23bfde30f7873299f52d44521d84696fe5f285"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000036.parquet": {
+    "bytes": 267141,
+    "sha256": "5d96008c8fae3141403dd8571e97440d5838981d5cc577d87c899984e1431cdd"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000036.mp4": {
+    "bytes": 2244127,
+    "sha256": "8b063bb383756a8bfc2a7904c0ddbf339685a6fdae4d4cc4591ffee9e65d130d"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000037.parquet": {
+    "bytes": 250254,
+    "sha256": "0321b1a6403503a860e0367f1a5d117fad6a1d8001840749c6920516e7116024"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000037.mp4": {
+    "bytes": 2204016,
+    "sha256": "3d70e013d03363ea8bda0cec322fee6ea5558d451afd7547033e526515d0e216"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000038.parquet": {
+    "bytes": 260186,
+    "sha256": "57c316d053ce17b9eec0b4cf116b87c101204370e27c286b8aed179c482e8240"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000038.mp4": {
+    "bytes": 2184897,
+    "sha256": "98a166b666bfa30680398033ce30cc4447e4d16ef918798182d4582948756e59"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000039.parquet": {
+    "bytes": 326938,
+    "sha256": "1f3653b887f5d7fb8699a000863a57cf29ade43e8b8ad09a900b64284f8e631b"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000039.mp4": {
+    "bytes": 2908695,
+    "sha256": "ce8f1f211ae04d47780bea2f23457169aa398f1c85918f4e78896216fce2891c"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000040.parquet": {
+    "bytes": 203754,
+    "sha256": "115021cebce2cc7097c12d371db369819c81deae310eae693ba90a8b398b0d82"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000040.mp4": {
+    "bytes": 1891674,
+    "sha256": "1da983631cff54950159d3b3c5eb5a44ad7f04770fbd48113fe494b3e9e9d2fb"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000041.parquet": {
+    "bytes": 131337,
+    "sha256": "cdb1a5e9142b498cbb5e3e79ad5fcc31607e9be417f8230835a6cc6e579a2e01"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000041.mp4": {
+    "bytes": 1236429,
+    "sha256": "b8e0444a9a433a2c5dcd166b5e0c7368a9812d9a3ea5bee1ce434f9a126868ce"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000042.parquet": {
+    "bytes": 144896,
+    "sha256": "6f9c7d2234234213bd651d91ec1177acec60001d1d1a113418d0586c26824768"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000042.mp4": {
+    "bytes": 1355495,
+    "sha256": "388082011a114a7c02a71fc8e7ee8029344725d4877c32ad688dc1f42429e226"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000043.parquet": {
+    "bytes": 181115,
+    "sha256": "1b514624b398531b7acd7fb54a28240e46d1ecdc6f3abc78296b70a547fe9a87"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000043.mp4": {
+    "bytes": 1617399,
+    "sha256": "1cef475cc1774b9bdd7ad50d0c78c31d466fd966aac54aa4ddc01b424a2eb644"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000044.parquet": {
+    "bytes": 174798,
+    "sha256": "b1c85d0a833cbd4abab4b68c73cbd6b12f6d5feca75716f1186bd2a6cb0b93c1"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000044.mp4": {
+    "bytes": 1484814,
+    "sha256": "c5dcdc6f73402dba0858821e51fcd2d7b46b2f7f88b5a346226ab98843609bf4"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000045.parquet": {
+    "bytes": 195263,
+    "sha256": "1a611943fcc40760fe6e040fa662890ed4570668189e78d07a0d3efc2a96eb82"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000045.mp4": {
+    "bytes": 1647043,
+    "sha256": "782e543a734c8001ca46a7dc14def9313c963de2fa2f713f08d0797374fedaf9"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000046.parquet": {
+    "bytes": 150762,
+    "sha256": "fdc3b31854acfe90cbfe44354fd9abfe94047e71b4e33779f4b27b6b2ee245c1"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000046.mp4": {
+    "bytes": 1451975,
+    "sha256": "a3db06657dd0fc27d182985b6fa7ae4cc7eaa66d5cbf4c8fa0c9941f7c39fa8d"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000047.parquet": {
+    "bytes": 151891,
+    "sha256": "3f5443fc95d4c72735c6eb88a4e69dff2dfa9c1e684ca1130cba27ce3fdf9fe8"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000047.mp4": {
+    "bytes": 1418168,
+    "sha256": "b1f817b174cb81d65981ce7ed9ba58c50a3330f04742b27d36f4728667a249e4"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000048.parquet": {
+    "bytes": 181626,
+    "sha256": "fd1c7076468b852ce40189f30413fc8072ef3ce8fc254f68d554344dc97ba3c0"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000048.mp4": {
+    "bytes": 1573358,
+    "sha256": "25951c281c9b3b4b68fa4753e02825d1e6a7f6bca7b1c60eef6d9685968f58b2"
+  },
+  "place_cushion_on_chair/30hz/data/chunk-000/episode_000049.parquet": {
+    "bytes": 145310,
+    "sha256": "30dcd02b6d1d7d677be7d5dd8c6848b716afe06bb97f841bb56133fc2f657b52"
+  },
+  "place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000049.mp4": {
+    "bytes": 1258259,
+    "sha256": "c1ff95bfcfb138d9123975865d328689ae06f8a3e74f4bd6935201bb9177a95a"
+  },
+  "throw_trash_long_dis/30hz/meta/episodes.jsonl": {
+    "bytes": 7132,
+    "sha256": "a6b1437debe9cdcd7ae83aa6bfcc1c8e334406f217903f28aa8665221b9b55b6"
+  },
+  "throw_trash_long_dis/30hz/meta/episodes_stats.jsonl": {
+    "bytes": 609501,
+    "sha256": "e2b93d5f9e21aa52516794bf05d505c5d4dcca226e8afe5f270e7668f1413a17"
+  },
+  "throw_trash_long_dis/30hz/meta/info.json": {
+    "bytes": 5419,
+    "sha256": "872bf20cd9ce310a4acc365ca555c9acadc2f4e40ca0414e574844e5cdafd229"
+  },
+  "throw_trash_long_dis/30hz/meta/modality.json": {
+    "bytes": 1356,
+    "sha256": "e0c42e9224190b79090507dbe813d509a8a62382908e9ca27b64bcb5dc2332bb"
+  },
+  "throw_trash_long_dis/30hz/meta/stats.json": {
+    "bytes": 16239,
+    "sha256": "e7584f2a36d909678c87174b950941d71bee2b0872e859836db5213e339af499"
+  },
+  "throw_trash_long_dis/30hz/meta/tasks.jsonl": {
+    "bytes": 120,
+    "sha256": "1221659baf907948356fc573d18d9008d6cdd784b979d38f64dacc2825cf93d0"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000000.parquet": {
+    "bytes": 411433,
+    "sha256": "097327cb8ba311ee3c726d524d6138fe7889b9a61767989c12fdb2f3b5ac1219"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000000.mp4": {
+    "bytes": 4696340,
+    "sha256": "4b719a915ae285017a18fbd1323fb6b213c0d70a35be969890a4aee453531b6f"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000001.parquet": {
+    "bytes": 307091,
+    "sha256": "da14fd197326115c991fc8e95a0a02dcd816043984e35c836704358255014133"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000001.mp4": {
+    "bytes": 3764799,
+    "sha256": "8310ad335202031e186390f101b9b68c7dbab8c7774f8d6aaaf78a3dea615a8b"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000002.parquet": {
+    "bytes": 287697,
+    "sha256": "ade75aecf008d95886535cb548994d4d7cb4088fceba73842141633619e1c5fd"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000002.mp4": {
+    "bytes": 3395188,
+    "sha256": "6e4375cc54280a568196ae9f3389fa128b6d752c880cfb0b25e8454dac2aa9db"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000003.parquet": {
+    "bytes": 309633,
+    "sha256": "399564f2a98bad194464dfb6c76533736a744336f564570bd914142e7e550d61"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000003.mp4": {
+    "bytes": 3690089,
+    "sha256": "5a6c8858719ae942d77d682478088778fe093f0a49b736af4c05f67263f6e935"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000004.parquet": {
+    "bytes": 340800,
+    "sha256": "9bb1b7e81fcb7a1aabb62e0d1ac38627346cd5789d3e8edfe5d9c4b0a1096b81"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000004.mp4": {
+    "bytes": 3982093,
+    "sha256": "c2e7cac784dff60c9a16f4450b431a5b7a3a7f28b55e2e68ad6bbf2c95744c51"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000005.parquet": {
+    "bytes": 303786,
+    "sha256": "3194f9231048e91a6367a7a4ecd3ddb72805d4dad5972e4650781cca426e8d82"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000005.mp4": {
+    "bytes": 3335316,
+    "sha256": "50632599174c785d9a98eeff10be009abe5df0df4a2934e2ecc0856773344058"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000006.parquet": {
+    "bytes": 310974,
+    "sha256": "2df894a95c28403e69843f528848c72ceb342bf0b0e93ef5dadc3d76488e56d8"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000006.mp4": {
+    "bytes": 3663426,
+    "sha256": "292fae8b1aa9f8ab9f4911a4990505d598af1726914ddcd224db94dfc2b5e91e"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000007.parquet": {
+    "bytes": 293429,
+    "sha256": "e5a9b98dd27ef93c958047f58ad821f7bd48c0b5ab421eb796c9d0161dde849b"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000007.mp4": {
+    "bytes": 3406792,
+    "sha256": "33d20c0605543e01c751eef8158ce63d479021c0aec9c883f33a036f17c22592"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000008.parquet": {
+    "bytes": 320676,
+    "sha256": "80eee587bc6f931a58ead7bd491a1a5040f39eca8521e7e25679478416d89b52"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000008.mp4": {
+    "bytes": 3705146,
+    "sha256": "10181f09e7d574aa66b99feb88262a88a0036225bfcd812ee7e2b91c4022ce9f"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000009.parquet": {
+    "bytes": 321697,
+    "sha256": "0ce96e3edcca7e9557e9a5d225231d9d5115e1453a259cab94206e5cc3555349"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000009.mp4": {
+    "bytes": 3595206,
+    "sha256": "f94a2d9c2716c2a67fecc301c62ab20ea1a31f5f0ecec1a25231b679c24c1387"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000010.parquet": {
+    "bytes": 314233,
+    "sha256": "a0448a72d1ff53c644b8c680ba3341ec1dcfbce73a93bc6c3af7f14548dd0e18"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000010.mp4": {
+    "bytes": 3574804,
+    "sha256": "37357132491dae8afb2720c39c0a9a4816daee6029381bec7ecfe3f5688a852f"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000011.parquet": {
+    "bytes": 349560,
+    "sha256": "3049443bb476e1f941518f0561faf44a0dcb6cfcf2e4f9673eb9f4052f25a443"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000011.mp4": {
+    "bytes": 4123805,
+    "sha256": "61beed05b7db5fcbcd4acaf0f0e81eb8d2275dc5e0fe337a2b1e4b8a6bd03e09"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000012.parquet": {
+    "bytes": 295153,
+    "sha256": "83eb16b6f58503c571c073b6e59c4a06bd53e973ef3901f7b0da02ebff935b4c"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000012.mp4": {
+    "bytes": 3775855,
+    "sha256": "4c594b699508adc78683b4dbf6b69aedc694f605515e9c0a057e703f24f41a53"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000013.parquet": {
+    "bytes": 321371,
+    "sha256": "b7f2f334e1cd0e5b1ad4850c0c4e10ed0389b590c3058253f1ff66ce5ceccdef"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000013.mp4": {
+    "bytes": 4215068,
+    "sha256": "ba50628dcf55be9505a6f5265c6ecaca60fd46983fe87ffda6ade06d315cffc3"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000014.parquet": {
+    "bytes": 311173,
+    "sha256": "335314d8ebff40709bab62e110f762280512263ac1b2e2f6b86709e449496abc"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000014.mp4": {
+    "bytes": 4870685,
+    "sha256": "fee4b9e4609e851fa1beb59df05399280e4c4e171bb27b977ab15d6e790b637b"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000015.parquet": {
+    "bytes": 355515,
+    "sha256": "9a2ed2cd166a8b74a05fbc02b6710cf7379fb14657b4396e7681cfcf4272ab18"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000015.mp4": {
+    "bytes": 5670383,
+    "sha256": "bd66a4abcc136c64df1bba85014f2e3d49a59d683e4328cd5fd9e5500976d2b8"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000016.parquet": {
+    "bytes": 310842,
+    "sha256": "e22df591ea173f5e0919d982a15781b4e67dbb160fcce30fd6244473bb7b5426"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000016.mp4": {
+    "bytes": 4830897,
+    "sha256": "9231fd68b4b43abb88064613cf1e4504876d2378bf5cfadc0079888d7ad3fb67"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000017.parquet": {
+    "bytes": 306472,
+    "sha256": "efc71ab99e11377d09a67bf3cfdf11bc65c89721ca939d70cc3877ddbfb2d3e8"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000017.mp4": {
+    "bytes": 4854536,
+    "sha256": "588d34ab449b23272056615a660591d097cef9fe0fcd0fed61a5ff1ca752941b"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000018.parquet": {
+    "bytes": 357650,
+    "sha256": "b11af3e45124e8dc95a8705df35c42d84c8a0da9b8ca31c3b6437cd8fee962d2"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000018.mp4": {
+    "bytes": 4880873,
+    "sha256": "5671d2a24f0ce9a299e03013642e3eeced87721295563e2d25d7b0d63d90433a"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000019.parquet": {
+    "bytes": 414938,
+    "sha256": "ac0380fa72a2e7bbf7590b426f16268fda549d014b500f8fb38a1c2838b75d08"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000019.mp4": {
+    "bytes": 5565578,
+    "sha256": "b16468e1823d63c3658dd7824d15366d2ba5cf75921515db8d2a7f1ce5488bfe"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000020.parquet": {
+    "bytes": 384927,
+    "sha256": "6fc130a870c5c88c3c268bd53a5b7f9105c440a74698eeba2fa4c04563684058"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000020.mp4": {
+    "bytes": 4712706,
+    "sha256": "0633ae2bf9e2b5aacd2227d19a8e768a090ece677c02a90d8b89ca02a2c23499"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000021.parquet": {
+    "bytes": 375624,
+    "sha256": "94e5d41d5d171b7601f0e847ac68ac5451314b36f87fb393a6cb95ebaf6b755d"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000021.mp4": {
+    "bytes": 4547493,
+    "sha256": "ca941dc7c460dfae3cd334c2751f7ed313d9a4e8ff383dd64c8b8323dcd889b4"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000022.parquet": {
+    "bytes": 311551,
+    "sha256": "6fbba8ecc88d5827daecfd542a719b1a6b7a3bfea4157c6e66a5276237ab7344"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000022.mp4": {
+    "bytes": 3878900,
+    "sha256": "2bd4f8ab740b45e19ef3331ade35fc6c8e0c6e07c84a15d6ccc9e330865fc860"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000023.parquet": {
+    "bytes": 316164,
+    "sha256": "95a2cca836c239a61f6f2acd331d4fd2bf9695bac77652ab4b5236be8968554b"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000023.mp4": {
+    "bytes": 4057336,
+    "sha256": "2146f4f99fcc65ac43eef5a87b03ea440f5f8fa066a54a7a11b1fa207aceb16a"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000024.parquet": {
+    "bytes": 327000,
+    "sha256": "89240d06fcb88a2686da9e077668128964a324d4889c96822bc17fce4398b8ed"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000024.mp4": {
+    "bytes": 4228378,
+    "sha256": "3495e5e05a894b26e718d455b9e19457c0954824c05db06c905f000d4f0493a2"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000025.parquet": {
+    "bytes": 328856,
+    "sha256": "a79a9e10a58b17cd9869c968ec53b956e5f7ea5de3e41399fd7c4cb3e7cc6124"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000025.mp4": {
+    "bytes": 4016047,
+    "sha256": "863350da948b9c0a8f805cb294bd70f52d22e90a164b4992947104c2dd71150c"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000026.parquet": {
+    "bytes": 285075,
+    "sha256": "7d32e6258ebd4997d121ac08f1255c24699895436132ce0ff15878ada50838d7"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000026.mp4": {
+    "bytes": 3485866,
+    "sha256": "9b068812b95780f2e58f25eae967a06f88b5a362370ad6ba0e1ea43fdf69cee4"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000027.parquet": {
+    "bytes": 366739,
+    "sha256": "cbba500018c95b1c84ca2cbe8b46288cc146103a2d8d6405abd5e56b29aeb4f9"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000027.mp4": {
+    "bytes": 4288916,
+    "sha256": "610eccf09b7415d33d6e77a5a1fefd0f966b1568a4f585a34a06dbc350361bcc"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000028.parquet": {
+    "bytes": 336145,
+    "sha256": "5e7d0c2b5c25f46b0f2645646de0f0217a8a26df9140b38fa1256eba88be34a1"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000028.mp4": {
+    "bytes": 4153901,
+    "sha256": "14bcdab303e6c76bbf916301ab220bd9233ca3e1c70039d0d00974c2579e41fd"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000029.parquet": {
+    "bytes": 328894,
+    "sha256": "cf997606239e8e54c99a9f98c5eb8bab1e682ec085f9e3dc0fad46cdb8c731f0"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000029.mp4": {
+    "bytes": 3922732,
+    "sha256": "e1c74939eabe975071b92f55527806cff6ad2bdef4eb9c718a833d0b9232aa21"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000030.parquet": {
+    "bytes": 331550,
+    "sha256": "f88207cea10b9b63ad569341ae8039f94eab61cc0ada1c60f42d076dde2ab739"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000030.mp4": {
+    "bytes": 4242246,
+    "sha256": "09120e69c863a3a026160d2e360510a1907585831a060aa171a11e01d85c8c43"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000031.parquet": {
+    "bytes": 389906,
+    "sha256": "9dfc47247d0c22f60e4babbcee58689b6bbf7b1cf0842e93fdbb96811d74a4aa"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000031.mp4": {
+    "bytes": 4658308,
+    "sha256": "b5f162a859c573814498c745a8d526de095545b69f53241537ebacd4a62d958c"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000032.parquet": {
+    "bytes": 441657,
+    "sha256": "550fc1f2036864413a8de3282d098e292b84f0acbe62824d429873fcf2220d19"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000032.mp4": {
+    "bytes": 5187940,
+    "sha256": "9b496a259a52e956f4ea03373eb715edc3017d203403a743a1d0da69c59ad0e8"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000033.parquet": {
+    "bytes": 410704,
+    "sha256": "93cbe9dbfbf370a2b3ebe8d12f8573f4d1e292fff59c11eae5ce884e7944071e"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000033.mp4": {
+    "bytes": 4691405,
+    "sha256": "060777b4470e58afdf70dc92a905bdafe99501df69b5165ab8e3a48cacf63f0f"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000034.parquet": {
+    "bytes": 366524,
+    "sha256": "8f5e5a10ad66f8f03c3bcb7fe46f3412bef0b0b417027006ebee6c6e1d6bdb2b"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000034.mp4": {
+    "bytes": 4344952,
+    "sha256": "856689c275ad0f34a9676b91dae1e24e6142ce4517a6c44bce857eaf79a2e055"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000035.parquet": {
+    "bytes": 416674,
+    "sha256": "761949163b786e2875fbf9487571d129b027453ce2991d595f664f82fea4154c"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000035.mp4": {
+    "bytes": 5026084,
+    "sha256": "aa45b79e61f7906725ebc14dc13d83938dc066630433ec7eae473744bd9351df"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000036.parquet": {
+    "bytes": 347448,
+    "sha256": "a7c27afda656fd12364539f615248baa167d4247515ce5a6565b68a143b4ad6b"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000036.mp4": {
+    "bytes": 4758080,
+    "sha256": "bdcc98ddf028b53b268cd78891dee60637d2b7a1d0408ff0ed3e4ba39877d55f"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000037.parquet": {
+    "bytes": 345362,
+    "sha256": "f78c3905b0164441f21e2895f8cddebb1f53fc56eb2af7804a323a15d2a9c47d"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000037.mp4": {
+    "bytes": 4593601,
+    "sha256": "7a36eb4610370c390bfd4a66a3d23fc590ab4712fe6f01b7e3aa785f71b02c23"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000038.parquet": {
+    "bytes": 284020,
+    "sha256": "3ca7da9ca4eb69c8b09887b31060c487d34a7221783519f262781ddbd69cdfdb"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000038.mp4": {
+    "bytes": 3334187,
+    "sha256": "9bd62100498286e03c049845fb945959cc88ce62556852cd4ef050e0a339d6ec"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000039.parquet": {
+    "bytes": 296598,
+    "sha256": "c69f7bc580e1d90856f4d8d78a36ce39e587b566c5d8dd50567045b4c5e990af"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000039.mp4": {
+    "bytes": 3699176,
+    "sha256": "6e027872662562a1586c755dde5961045a838fc678f76ccd33811f9070f79595"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000040.parquet": {
+    "bytes": 165925,
+    "sha256": "fb4d7ad4980510377a905b33c7f0e58d548dfb0d2b3354bf2b58b89b8be22eae"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000040.mp4": {
+    "bytes": 1571650,
+    "sha256": "585bb72a3d3c911f1dc2ac1b38ae0a6325ae7a7aa2bef626b3806bc578f98a56"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000041.parquet": {
+    "bytes": 221914,
+    "sha256": "54cef7f63e98984f65e97fcf2edb311902e2417654aa2f0a08115831d34ab749"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000041.mp4": {
+    "bytes": 2094197,
+    "sha256": "0f9a3812bc43f2781d6ecccfeb20115476917ca819b1ec84559a22ee7db56688"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000042.parquet": {
+    "bytes": 148831,
+    "sha256": "90c322c30ecf1f45280dd38b6c149ec74f7a2547dc25a416341aed3cf46d87e4"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000042.mp4": {
+    "bytes": 1410775,
+    "sha256": "46226a8367dd523cd2e5a9100aed8aa51c04df2cde162386076ae12eca4ff14b"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000043.parquet": {
+    "bytes": 155082,
+    "sha256": "9e88dff461dc5ec3237d78772b596560c01db2ee76155da4ed8841d69eb430c1"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000043.mp4": {
+    "bytes": 1384650,
+    "sha256": "49e941c7531aeb7a8097aafb17f4fedf6ce39ed5fdd08b41c06d510aac96b01c"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000044.parquet": {
+    "bytes": 158505,
+    "sha256": "3f168886b69c3843889b92b128202fc77947d3870e8d551e199784d5a5a78aea"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000044.mp4": {
+    "bytes": 1317304,
+    "sha256": "61b5eb065e78add9c28972c1a9f1a08be64824ee536081f3c473a7c5cc5bf4a0"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000045.parquet": {
+    "bytes": 164908,
+    "sha256": "57230d7c0f676c25745a52fb43f398ad27452cb413312c35b6551fd76d54a13a"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000045.mp4": {
+    "bytes": 1440287,
+    "sha256": "2348cd8b057f4ebea8b55ceed508cc1024ef180770d8e414119aaa905e813547"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000046.parquet": {
+    "bytes": 193350,
+    "sha256": "c8b6b66622cf44635d7dcbcc864755fd016358e58fd1a4ff78c350206a1f792f"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000046.mp4": {
+    "bytes": 1801853,
+    "sha256": "a2b5c3eeed8769b01feeebd05194386d60c26ae1155bf9ccbc83c0a074a937e5"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000047.parquet": {
+    "bytes": 245627,
+    "sha256": "43c779b547f984de98affda2f580b5827f6b44bf9004958a176a50b23aa3cb88"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000047.mp4": {
+    "bytes": 2124336,
+    "sha256": "180487bfb2d38489605a5adcb8b49bc03d01a40985c0a08cb5c764fe921c4a1a"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000048.parquet": {
+    "bytes": 255946,
+    "sha256": "92fa4c6c3d95fefd269e28072c25414a473697e3145f58e22fc90318b13ea72b"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000048.mp4": {
+    "bytes": 3280194,
+    "sha256": "c05a779f89ac7d9ad15055fd382ac776db29d65c2af12e55e3f2ecf9e59460a7"
+  },
+  "throw_trash_long_dis/30hz/data/chunk-000/episode_000049.parquet": {
+    "bytes": 269464,
+    "sha256": "e890da5000bddfc43aecf98c635971815facb0542b7ca44d94d88145b8c14a34"
+  },
+  "throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000049.mp4": {
+    "bytes": 3346293,
+    "sha256": "9a3e77789d518d21955260ff5209730d23d14799987969ef36e62fe55877794e"
+  }
+}

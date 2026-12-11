@@ -1,0 +1,358 @@
+{
+  "schema": "humanoiddojo-postdit-cpu-diagnostics-v1",
+  "passed": true,
+  "cases": [
+    {
+      "model": "Psi0",
+      "suite": "Dex",
+      "mode": "validate",
+      "returncode": 0,
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/Psi0_postdit_dex_validate_v1",
+      "completion": {
+        "passed": true,
+        "mode": "validate",
+        "original_report": null,
+        "formal_training": false,
+        "formal_first_batch": false,
+        "model_reload_validated": false,
+        "gpu_used": false,
+        "real_hardware_connected": false
+      },
+      "source_bindings_sha256": "4c218e25089c13f5c852e5a5992155a99c491c06e37fc9aef4f454d415ec6683",
+      "source_manifest_sha256": "597dc7cd7f31a9fe54ee11eb170d722f0ee104507214ed4112d739524f87af6e",
+      "original_report": null,
+      "native_config_sha256": "80900017f863886fc00e8be760e842080dea04099fe1af8768b2be5755b8dd0a",
+      "formal_config_steps": 40000
+    },
+    {
+      "model": "Psi0",
+      "suite": "Tac",
+      "mode": "validate",
+      "returncode": 0,
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/Psi0_postdit_tac_validate_v1",
+      "completion": {
+        "passed": true,
+        "mode": "validate",
+        "original_report": null,
+        "formal_training": false,
+        "formal_first_batch": false,
+        "model_reload_validated": false,
+        "gpu_used": false,
+        "real_hardware_connected": false
+      },
+      "source_bindings_sha256": "a63d59e7c6b7d88bddfb993ddf9c6b24df1f19c70a8b2026c6514e319d934da9",
+      "source_manifest_sha256": "597dc7cd7f31a9fe54ee11eb170d722f0ee104507214ed4112d739524f87af6e",
+      "original_report": null,
+      "native_config_sha256": "63f1c9ea4712e0383b0bd871314beb8801e6d2645152cdca01bae550e53c94ff",
+      "formal_config_steps": 40000
+    },
+    {
+      "model": "XR1",
+      "suite": "Dex",
+      "mode": "validate",
+      "returncode": 0,
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/XR1_postdit_dex_validate_v1",
+      "completion": {
+        "passed": true,
+        "mode": "validate",
+        "original_report": null,
+        "formal_training": false,
+        "formal_first_batch": false,
+        "model_reload_validated": false,
+        "gpu_used": false,
+        "real_hardware_connected": false
+      },
+      "source_bindings_sha256": "a08791b6324f1882ec3809f50f282794cf611baf910a7681103d60275dd64f0a",
+      "source_manifest_sha256": "597dc7cd7f31a9fe54ee11eb170d722f0ee104507214ed4112d739524f87af6e",
+      "original_report": null,
+      "native_config_sha256": "388f42f550698f5ba3516b8c60ad4f6b35fb0f5691786e5530afa84630ffb911",
+      "formal_config_steps": 40000
+    },
+    {
+      "model": "XR1",
+      "suite": "Tac",
+      "mode": "validate",
+      "returncode": 0,
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/XR1_postdit_tac_validate_v1",
+      "completion": {
+        "passed": true,
+        "mode": "validate",
+        "original_report": null,
+        "formal_training": false,
+        "formal_first_batch": false,
+        "model_reload_validated": false,
+        "gpu_used": false,
+        "real_hardware_connected": false
+      },
+      "source_bindings_sha256": "5a8e93b8648c4b3db29b6687a17b4c9f1d42227276dcae1b2155371adf215809",
+      "source_manifest_sha256": "597dc7cd7f31a9fe54ee11eb170d722f0ee104507214ed4112d739524f87af6e",
+      "original_report": null,
+      "native_config_sha256": "bfb2d9811675da7e7a70ebc5d87d7e942a6e1f25746da54c571b99cae3bc56d8",
+      "formal_config_steps": 40000
+    },
+    {
+      "model": "Psi0",
+      "suite": "Dex",
+      "mode": "loader",
+      "returncode": 0,
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/Psi0_postdit_dex_loader_v1",
+      "completion": {
+        "passed": true,
+        "mode": "loader",
+        "original_report": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/Psi0_postdit_dex_loader_v1/source/overlay/results/psi0_no_tactile_30hz_loader_w1.json",
+        "formal_training": false,
+        "formal_first_batch": false,
+        "model_reload_validated": false,
+        "gpu_used": false,
+        "real_hardware_connected": false
+      },
+      "source_bindings_sha256": "dbd57dfa233dc0497b0deabf57ed6befe87c539408b81e2d9a04e98381ee313c",
+      "source_manifest_sha256": "597dc7cd7f31a9fe54ee11eb170d722f0ee104507214ed4112d739524f87af6e",
+      "original_report": {
+        "passed": true,
+        "frames": 138986,
+        "workers": 4,
+        "batch_size": 16,
+        "augmentation": true,
+        "tactile": false,
+        "elapsed_s": 21.380881309509277
+      },
+      "native_config_sha256": "3fa201103d71bd610e446309b4425b6d8d6eb931c5fef16bf08aeacfa3eccf2f",
+      "formal_config_steps": 40000
+    },
+    {
+      "model": "Psi0",
+      "suite": "Tac",
+      "mode": "loader",
+      "returncode": 0,
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/Psi0_postdit_tac_loader_v1",
+      "completion": {
+        "passed": true,
+        "mode": "loader",
+        "original_report": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/Psi0_postdit_tac_loader_v1/source/overlay/results/psi0_tactile_30hz_loader_w1.json",
+        "formal_training": false,
+        "formal_first_batch": false,
+        "model_reload_validated": false,
+        "gpu_used": false,
+        "real_hardware_connected": false
+      },
+      "source_bindings_sha256": "8e7094b51fa85a6e82e86826fa3cc43f7f62ab1888a2a49e6640e1e9a3eed8f2",
+      "source_manifest_sha256": "597dc7cd7f31a9fe54ee11eb170d722f0ee104507214ed4112d739524f87af6e",
+      "original_report": {
+        "passed": true,
+        "frames": 138986,
+        "workers": 4,
+        "batch_size": 16,
+        "augmentation": true,
+        "tactile": true,
+        "elapsed_s": 16.582449436187744
+      },
+      "native_config_sha256": "8a5c800604291550e6a67a329c875c5834d1b8b702d55427c0a3f2a4fa1148d7",
+      "formal_config_steps": 40000
+    },
+    {
+      "model": "XR1",
+      "suite": "Dex",
+      "mode": "loader",
+      "returncode": 0,
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/XR1_postdit_dex_loader_v1",
+      "completion": {
+        "passed": true,
+        "mode": "loader",
+        "original_report": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/XR1_postdit_dex_loader_v1/source/overlay/results/xr1_no_tactile_50hz_loader_w1.json",
+        "formal_training": false,
+        "formal_first_batch": false,
+        "model_reload_validated": false,
+        "gpu_used": false,
+        "real_hardware_connected": false
+      },
+      "source_bindings_sha256": "1c52b0a1b3317107bbc1bea72cb7f38dba585609e47024ef2ac93478bc222c0f",
+      "source_manifest_sha256": "597dc7cd7f31a9fe54ee11eb170d722f0ee104507214ed4112d739524f87af6e",
+      "original_report": {
+        "passed": true,
+        "frames": 231618,
+        "batch_size": 16,
+        "workers": 4,
+        "tactile": false,
+        "elapsed_s": 34.975181579589844
+      },
+      "native_config_sha256": "f632f701cc6755c11b69a54306784c466b4ddafeb8cfe12ae31b792a7c36bbc4",
+      "formal_config_steps": 40000
+    },
+    {
+      "model": "XR1",
+      "suite": "Tac",
+      "mode": "loader",
+      "returncode": 0,
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/XR1_postdit_tac_loader_v1",
+      "completion": {
+        "passed": true,
+        "mode": "loader",
+        "original_report": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/XR1_postdit_tac_loader_v1/source/overlay/results/xr1_tactile_50hz_loader_w1.json",
+        "formal_training": false,
+        "formal_first_batch": false,
+        "model_reload_validated": false,
+        "gpu_used": false,
+        "real_hardware_connected": false
+      },
+      "source_bindings_sha256": "f8adff33d83d8af5a08e28277db06244ff3c285468ad063a658a82fbe20386af",
+      "source_manifest_sha256": "597dc7cd7f31a9fe54ee11eb170d722f0ee104507214ed4112d739524f87af6e",
+      "original_report": {
+        "passed": true,
+        "frames": 231618,
+        "batch_size": 16,
+        "workers": 4,
+        "tactile": true,
+        "elapsed_s": 45.73452711105347
+      },
+      "native_config_sha256": "6b33838d0e00caa6fddec0860a9192398f93c82f8c55dfcd45aa5f5c3f158012",
+      "formal_config_steps": 40000
+    }
+  ],
+  "statistics_comparison": [
+    {
+      "model": "Psi0",
+      "original": "/gaozt-test1/guoerxin/guobench/jobs/dex_fivefinger_newS01_20261203/assets/30hz/stats_psi0.json",
+      "new": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/Psi0_postdit_dex_validate_v1/stats.json",
+      "compared": [
+        {
+          "field": "observation.state",
+          "stat": "min",
+          "shape": [
+            72
+          ],
+          "max_abs": 0.0
+        },
+        {
+          "field": "observation.state",
+          "stat": "max",
+          "shape": [
+            72
+          ],
+          "max_abs": 0.0
+        },
+        {
+          "field": "observation.state",
+          "stat": "mean",
+          "shape": [
+            72
+          ],
+          "max_abs": 0.0
+        },
+        {
+          "field": "observation.state",
+          "stat": "std",
+          "shape": [
+            72
+          ],
+          "max_abs": 0.0
+        },
+        {
+          "field": "action",
+          "stat": "min",
+          "shape": [
+            104
+          ],
+          "max_abs": 0.0
+        },
+        {
+          "field": "action",
+          "stat": "max",
+          "shape": [
+            104
+          ],
+          "max_abs": 0.0
+        },
+        {
+          "field": "action",
+          "stat": "mean",
+          "shape": [
+            104
+          ],
+          "max_abs": 0.0
+        },
+        {
+          "field": "action",
+          "stat": "std",
+          "shape": [
+            104
+          ],
+          "max_abs": 0.0
+        }
+      ],
+      "all_compared_values_exact": true,
+      "missing_in_new": [
+        {
+          "field": "observation.state",
+          "stat": "q01"
+        },
+        {
+          "field": "observation.state",
+          "stat": "q99"
+        },
+        {
+          "field": "action",
+          "stat": "q01"
+        },
+        {
+          "field": "action",
+          "stat": "q99"
+        }
+      ],
+      "native_normalization": "bounds_min_max",
+      "omitted_quantiles_not_used_by_accepted_default": true
+    },
+    {
+      "model": "XR1",
+      "original": "/gaozt-test1/guoerxin/guobench/jobs/dex_fivefinger_newS01_20261203/assets/50hz/stats_xr1.json",
+      "new": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/XR1_postdit_dex_validate_v1/stats.json",
+      "compared": [
+        {
+          "field": "observation.state",
+          "stat": "mean",
+          "shape": [
+            72
+          ],
+          "max_abs": 0.0
+        },
+        {
+          "field": "observation.state",
+          "stat": "std",
+          "shape": [
+            72
+          ],
+          "max_abs": 0.0
+        },
+        {
+          "field": "action",
+          "stat": "mean",
+          "shape": [
+            104
+          ],
+          "max_abs": 0.0
+        },
+        {
+          "field": "action",
+          "stat": "std",
+          "shape": [
+            104
+          ],
+          "max_abs": 0.0
+        }
+      ],
+      "all_compared_values_exact": true,
+      "missing_in_new": [],
+      "native_normalization": "population_mean_std",
+      "omitted_quantiles_not_used_by_accepted_default": true
+    }
+  ],
+  "scope": {
+    "model_weight_load": false,
+    "neural_forward": false,
+    "optimizer_updates": 0,
+    "raw_checksums_verified": false,
+    "formal_steps_unchanged": 40000,
+    "before_after_neural_equivalence": false,
+    "real_hardware_connected": false
+  }
+}

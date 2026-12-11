@@ -1,0 +1,1547 @@
+{
+  "passed": true,
+  "finite_full_physical_actions": true,
+  "complete_native_action_prediction": true,
+  "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_tac_fivefinger_after_50updates_v1",
+  "checkpoint": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_tac_fivefinger_after_50updates_v1/native/final_model",
+  "saved_original_training_step": 50,
+  "formal40000_model": false,
+  "strict_reload": {
+    "tensors": 1049,
+    "elements": 3459614848,
+    "dtype_counts": {
+      "torch.bfloat16": 1049
+    },
+    "all_expected_keys_loaded": true,
+    "all_saved_tensors_exact": true,
+    "all_saved_dtypes_retained": true,
+    "all_finite": true
+  },
+  "cases": [
+    {
+      "raw_index": 311,
+      "episode": 0,
+      "frame": 311,
+      "prompt": "Walk forward to the oden cooker and turn left. Pinch the bamboo stick of the beef meatball skewer in the lower-right corner of the target compartment and lift it. Place it into the red paper tube on the right-hand side",
+      "rgb_sha256": "71d1e98d750fb435bf60ca49527b38cac67d4c92106488beecb5b80a34abc8b6",
+      "tactile_nonzero": 8,
+      "modes": {
+        "real": {
+          "normalized_shape": [
+            1,
+            64,
+            132
+          ],
+          "physical_shape": [
+            1,
+            64,
+            104
+          ],
+          "processor_training": false,
+          "future_action_input": false,
+          "action_keys": [
+            "motion_token",
+            "left_hand_joints",
+            "right_hand_joints"
+          ],
+          "state_keys": [
+            "left_leg",
+            "right_leg",
+            "waist",
+            "left_arm",
+            "right_arm",
+            "left_hand",
+            "right_hand",
+            "projected_gravity"
+          ],
+          "action_sha256": "2ed196c658285f63a4fdfa936c7b563a0d2a0c2f309e1fe736c333f23c45f638",
+          "encoder_calls": 1,
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                24,
+                32
+              ],
+              "sum": 0.3216552734375,
+              "nonzero": 8
+            }
+          ],
+          "fusion_calls": 4,
+          "fusion_presence": [
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ]
+          ],
+          "finite": true
+        },
+        "repeat": {
+          "normalized_shape": [
+            1,
+            64,
+            132
+          ],
+          "physical_shape": [
+            1,
+            64,
+            104
+          ],
+          "processor_training": false,
+          "future_action_input": false,
+          "action_keys": [
+            "motion_token",
+            "left_hand_joints",
+            "right_hand_joints"
+          ],
+          "state_keys": [
+            "left_leg",
+            "right_leg",
+            "waist",
+            "left_arm",
+            "right_arm",
+            "left_hand",
+            "right_hand",
+            "projected_gravity"
+          ],
+          "action_sha256": "2ed196c658285f63a4fdfa936c7b563a0d2a0c2f309e1fe736c333f23c45f638",
+          "encoder_calls": 1,
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                24,
+                32
+              ],
+              "sum": 0.3216552734375,
+              "nonzero": 8
+            }
+          ],
+          "fusion_calls": 4,
+          "fusion_presence": [
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ]
+          ],
+          "finite": true
+        },
+        "zero": {
+          "normalized_shape": [
+            1,
+            64,
+            132
+          ],
+          "physical_shape": [
+            1,
+            64,
+            104
+          ],
+          "processor_training": false,
+          "future_action_input": false,
+          "action_keys": [
+            "motion_token",
+            "left_hand_joints",
+            "right_hand_joints"
+          ],
+          "state_keys": [
+            "left_leg",
+            "right_leg",
+            "waist",
+            "left_arm",
+            "right_arm",
+            "left_hand",
+            "right_hand",
+            "projected_gravity"
+          ],
+          "action_sha256": "08a09e45b81bfb9f82b4db6d9f93eada0ba84b63f8d9763effd5bb3f329abf6f",
+          "encoder_calls": 1,
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                24,
+                32
+              ],
+              "sum": 0.0,
+              "nonzero": 0
+            }
+          ],
+          "fusion_calls": 4,
+          "fusion_presence": [
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ]
+          ],
+          "finite": true
+        },
+        "masked": {
+          "normalized_shape": [
+            1,
+            64,
+            132
+          ],
+          "physical_shape": [
+            1,
+            64,
+            104
+          ],
+          "processor_training": false,
+          "future_action_input": false,
+          "action_keys": [
+            "motion_token",
+            "left_hand_joints",
+            "right_hand_joints"
+          ],
+          "state_keys": [
+            "left_leg",
+            "right_leg",
+            "waist",
+            "left_arm",
+            "right_arm",
+            "left_hand",
+            "right_hand",
+            "projected_gravity"
+          ],
+          "action_sha256": "04fc7e0e20884120b08409cb0f61c36ceafe4c0d33f2a4ff8d44ec99b03a5823",
+          "encoder_calls": 1,
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                24,
+                32
+              ],
+              "sum": 0.3216552734375,
+              "nonzero": 8
+            }
+          ],
+          "fusion_calls": 4,
+          "fusion_presence": [
+            [
+              [
+                false,
+                false
+              ]
+            ],
+            [
+              [
+                false,
+                false
+              ]
+            ],
+            [
+              [
+                false,
+                false
+              ]
+            ],
+            [
+              [
+                false,
+                false
+              ]
+            ]
+          ],
+          "finite": true
+        },
+        "masked_zero": {
+          "normalized_shape": [
+            1,
+            64,
+            132
+          ],
+          "physical_shape": [
+            1,
+            64,
+            104
+          ],
+          "processor_training": false,
+          "future_action_input": false,
+          "action_keys": [
+            "motion_token",
+            "left_hand_joints",
+            "right_hand_joints"
+          ],
+          "state_keys": [
+            "left_leg",
+            "right_leg",
+            "waist",
+            "left_arm",
+            "right_arm",
+            "left_hand",
+            "right_hand",
+            "projected_gravity"
+          ],
+          "action_sha256": "04fc7e0e20884120b08409cb0f61c36ceafe4c0d33f2a4ff8d44ec99b03a5823",
+          "encoder_calls": 1,
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                24,
+                32
+              ],
+              "sum": 0.0,
+              "nonzero": 0
+            }
+          ],
+          "fusion_calls": 4,
+          "fusion_presence": [
+            [
+              [
+                false,
+                false
+              ]
+            ],
+            [
+              [
+                false,
+                false
+              ]
+            ],
+            [
+              [
+                false,
+                false
+              ]
+            ],
+            [
+              [
+                false,
+                false
+              ]
+            ]
+          ],
+          "finite": true
+        }
+      },
+      "repeat_max_abs": 0.0,
+      "masked_vs_masked_zero_max_abs": 0.0,
+      "real_vs_zero_max_abs": 0.0013931989669799805,
+      "real_vs_masked_max_abs": 0.03327059745788574,
+      "deterministic": true,
+      "masked_tactile_ignored": true,
+      "visible_raw_tactile_sensitivity": true
+    },
+    {
+      "raw_index": 38030,
+      "episode": 50,
+      "frame": 272,
+      "prompt": "Walk forward to the grill and turn left. Grasp the bamboo stick of the rightmost sausage skewer. Lift the skewer off the sausage grill and place it in the tray on the right.",
+      "rgb_sha256": "83563da88446152c4022c454db9249a35bb8d4316395d84ca6f23e49139ce873",
+      "tactile_nonzero": 2,
+      "modes": {
+        "real": {
+          "normalized_shape": [
+            1,
+            64,
+            132
+          ],
+          "physical_shape": [
+            1,
+            64,
+            104
+          ],
+          "processor_training": false,
+          "future_action_input": false,
+          "action_keys": [
+            "motion_token",
+            "left_hand_joints",
+            "right_hand_joints"
+          ],
+          "state_keys": [
+            "left_leg",
+            "right_leg",
+            "waist",
+            "left_arm",
+            "right_arm",
+            "left_hand",
+            "right_hand",
+            "projected_gravity"
+          ],
+          "action_sha256": "dc716e1bc8b1e4cf5762cb82c236ae232eb6d81d9e46bfdc380cfbe0ba298429",
+          "encoder_calls": 1,
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                24,
+                32
+              ],
+              "sum": 0.225830078125,
+              "nonzero": 2
+            }
+          ],
+          "fusion_calls": 4,
+          "fusion_presence": [
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ]
+          ],
+          "finite": true
+        },
+        "repeat": {
+          "normalized_shape": [
+            1,
+            64,
+            132
+          ],
+          "physical_shape": [
+            1,
+            64,
+            104
+          ],
+          "processor_training": false,
+          "future_action_input": false,
+          "action_keys": [
+            "motion_token",
+            "left_hand_joints",
+            "right_hand_joints"
+          ],
+          "state_keys": [
+            "left_leg",
+            "right_leg",
+            "waist",
+            "left_arm",
+            "right_arm",
+            "left_hand",
+            "right_hand",
+            "projected_gravity"
+          ],
+          "action_sha256": "dc716e1bc8b1e4cf5762cb82c236ae232eb6d81d9e46bfdc380cfbe0ba298429",
+          "encoder_calls": 1,
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                24,
+                32
+              ],
+              "sum": 0.225830078125,
+              "nonzero": 2
+            }
+          ],
+          "fusion_calls": 4,
+          "fusion_presence": [
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ]
+          ],
+          "finite": true
+        },
+        "zero": {
+          "normalized_shape": [
+            1,
+            64,
+            132
+          ],
+          "physical_shape": [
+            1,
+            64,
+            104
+          ],
+          "processor_training": false,
+          "future_action_input": false,
+          "action_keys": [
+            "motion_token",
+            "left_hand_joints",
+            "right_hand_joints"
+          ],
+          "state_keys": [
+            "left_leg",
+            "right_leg",
+            "waist",
+            "left_arm",
+            "right_arm",
+            "left_hand",
+            "right_hand",
+            "projected_gravity"
+          ],
+          "action_sha256": "5013b74e6224eb824768c17412e6c36610c19c6dea8d2e08304cee052609bc76",
+          "encoder_calls": 1,
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                24,
+                32
+              ],
+              "sum": 0.0,
+              "nonzero": 0
+            }
+          ],
+          "fusion_calls": 4,
+          "fusion_presence": [
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ]
+          ],
+          "finite": true
+        },
+        "masked": {
+          "normalized_shape": [
+            1,
+            64,
+            132
+          ],
+          "physical_shape": [
+            1,
+            64,
+            104
+          ],
+          "processor_training": false,
+          "future_action_input": false,
+          "action_keys": [
+            "motion_token",
+            "left_hand_joints",
+            "right_hand_joints"
+          ],
+          "state_keys": [
+            "left_leg",
+            "right_leg",
+            "waist",
+            "left_arm",
+            "right_arm",
+            "left_hand",
+            "right_hand",
+            "projected_gravity"
+          ],
+          "action_sha256": "3e4fb105ef63b905362e491475d81d3f892fa78d1141197f3a45fb13abf21e1f",
+          "encoder_calls": 1,
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                24,
+                32
+              ],
+              "sum": 0.225830078125,
+              "nonzero": 2
+            }
+          ],
+          "fusion_calls": 4,
+          "fusion_presence": [
+            [
+              [
+                false,
+                false
+              ]
+            ],
+            [
+              [
+                false,
+                false
+              ]
+            ],
+            [
+              [
+                false,
+                false
+              ]
+            ],
+            [
+              [
+                false,
+                false
+              ]
+            ]
+          ],
+          "finite": true
+        },
+        "masked_zero": {
+          "normalized_shape": [
+            1,
+            64,
+            132
+          ],
+          "physical_shape": [
+            1,
+            64,
+            104
+          ],
+          "processor_training": false,
+          "future_action_input": false,
+          "action_keys": [
+            "motion_token",
+            "left_hand_joints",
+            "right_hand_joints"
+          ],
+          "state_keys": [
+            "left_leg",
+            "right_leg",
+            "waist",
+            "left_arm",
+            "right_arm",
+            "left_hand",
+            "right_hand",
+            "projected_gravity"
+          ],
+          "action_sha256": "3e4fb105ef63b905362e491475d81d3f892fa78d1141197f3a45fb13abf21e1f",
+          "encoder_calls": 1,
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                24,
+                32
+              ],
+              "sum": 0.0,
+              "nonzero": 0
+            }
+          ],
+          "fusion_calls": 4,
+          "fusion_presence": [
+            [
+              [
+                false,
+                false
+              ]
+            ],
+            [
+              [
+                false,
+                false
+              ]
+            ],
+            [
+              [
+                false,
+                false
+              ]
+            ],
+            [
+              [
+                false,
+                false
+              ]
+            ]
+          ],
+          "finite": true
+        }
+      },
+      "repeat_max_abs": 0.0,
+      "masked_vs_masked_zero_max_abs": 0.0,
+      "real_vs_zero_max_abs": 0.0014107227325439453,
+      "real_vs_masked_max_abs": 0.03215533494949341,
+      "deterministic": true,
+      "masked_tactile_ignored": true,
+      "visible_raw_tactile_sensitivity": true
+    },
+    {
+      "raw_index": 94804,
+      "episode": 100,
+      "frame": 1209,
+      "prompt": "Start in front of the short side of the counter. Pick up the dustpan with your left hand and the broom with your right hand. Turn around to your right and walk to the white table to the right of your initial facing direction. Sweep the white paper ball into the dustpan.",
+      "rgb_sha256": "4759fc780323c7291b847f875d6ee3732615149d4c516df1c73e1f61ae95047d",
+      "tactile_nonzero": 41,
+      "modes": {
+        "real": {
+          "normalized_shape": [
+            1,
+            64,
+            132
+          ],
+          "physical_shape": [
+            1,
+            64,
+            104
+          ],
+          "processor_training": false,
+          "future_action_input": false,
+          "action_keys": [
+            "motion_token",
+            "left_hand_joints",
+            "right_hand_joints"
+          ],
+          "state_keys": [
+            "left_leg",
+            "right_leg",
+            "waist",
+            "left_arm",
+            "right_arm",
+            "left_hand",
+            "right_hand",
+            "projected_gravity"
+          ],
+          "action_sha256": "289cb159f7850a353c850ec75ea43311bffbacb5eeadd48bd5127aa5893bc53e",
+          "encoder_calls": 1,
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                24,
+                32
+              ],
+              "sum": 0.6699213981628418,
+              "nonzero": 41
+            }
+          ],
+          "fusion_calls": 4,
+          "fusion_presence": [
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ]
+          ],
+          "finite": true
+        },
+        "repeat": {
+          "normalized_shape": [
+            1,
+            64,
+            132
+          ],
+          "physical_shape": [
+            1,
+            64,
+            104
+          ],
+          "processor_training": false,
+          "future_action_input": false,
+          "action_keys": [
+            "motion_token",
+            "left_hand_joints",
+            "right_hand_joints"
+          ],
+          "state_keys": [
+            "left_leg",
+            "right_leg",
+            "waist",
+            "left_arm",
+            "right_arm",
+            "left_hand",
+            "right_hand",
+            "projected_gravity"
+          ],
+          "action_sha256": "289cb159f7850a353c850ec75ea43311bffbacb5eeadd48bd5127aa5893bc53e",
+          "encoder_calls": 1,
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                24,
+                32
+              ],
+              "sum": 0.6699213981628418,
+              "nonzero": 41
+            }
+          ],
+          "fusion_calls": 4,
+          "fusion_presence": [
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ]
+          ],
+          "finite": true
+        },
+        "zero": {
+          "normalized_shape": [
+            1,
+            64,
+            132
+          ],
+          "physical_shape": [
+            1,
+            64,
+            104
+          ],
+          "processor_training": false,
+          "future_action_input": false,
+          "action_keys": [
+            "motion_token",
+            "left_hand_joints",
+            "right_hand_joints"
+          ],
+          "state_keys": [
+            "left_leg",
+            "right_leg",
+            "waist",
+            "left_arm",
+            "right_arm",
+            "left_hand",
+            "right_hand",
+            "projected_gravity"
+          ],
+          "action_sha256": "c83e9b86eecd6b3554ef01e9e649ad4db0e73a3ce38e726760753082023f1c08",
+          "encoder_calls": 1,
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                24,
+                32
+              ],
+              "sum": 0.0,
+              "nonzero": 0
+            }
+          ],
+          "fusion_calls": 4,
+          "fusion_presence": [
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ]
+          ],
+          "finite": true
+        },
+        "masked": {
+          "normalized_shape": [
+            1,
+            64,
+            132
+          ],
+          "physical_shape": [
+            1,
+            64,
+            104
+          ],
+          "processor_training": false,
+          "future_action_input": false,
+          "action_keys": [
+            "motion_token",
+            "left_hand_joints",
+            "right_hand_joints"
+          ],
+          "state_keys": [
+            "left_leg",
+            "right_leg",
+            "waist",
+            "left_arm",
+            "right_arm",
+            "left_hand",
+            "right_hand",
+            "projected_gravity"
+          ],
+          "action_sha256": "dc4a5b4c1280f88b6fbf4d2144a56a3c7b097b2d23e5bb01939d2d7b0d47bc8e",
+          "encoder_calls": 1,
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                24,
+                32
+              ],
+              "sum": 0.6699213981628418,
+              "nonzero": 41
+            }
+          ],
+          "fusion_calls": 4,
+          "fusion_presence": [
+            [
+              [
+                false,
+                false
+              ]
+            ],
+            [
+              [
+                false,
+                false
+              ]
+            ],
+            [
+              [
+                false,
+                false
+              ]
+            ],
+            [
+              [
+                false,
+                false
+              ]
+            ]
+          ],
+          "finite": true
+        },
+        "masked_zero": {
+          "normalized_shape": [
+            1,
+            64,
+            132
+          ],
+          "physical_shape": [
+            1,
+            64,
+            104
+          ],
+          "processor_training": false,
+          "future_action_input": false,
+          "action_keys": [
+            "motion_token",
+            "left_hand_joints",
+            "right_hand_joints"
+          ],
+          "state_keys": [
+            "left_leg",
+            "right_leg",
+            "waist",
+            "left_arm",
+            "right_arm",
+            "left_hand",
+            "right_hand",
+            "projected_gravity"
+          ],
+          "action_sha256": "dc4a5b4c1280f88b6fbf4d2144a56a3c7b097b2d23e5bb01939d2d7b0d47bc8e",
+          "encoder_calls": 1,
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                24,
+                32
+              ],
+              "sum": 0.0,
+              "nonzero": 0
+            }
+          ],
+          "fusion_calls": 4,
+          "fusion_presence": [
+            [
+              [
+                false,
+                false
+              ]
+            ],
+            [
+              [
+                false,
+                false
+              ]
+            ],
+            [
+              [
+                false,
+                false
+              ]
+            ],
+            [
+              [
+                false,
+                false
+              ]
+            ]
+          ],
+          "finite": true
+        }
+      },
+      "repeat_max_abs": 0.0,
+      "masked_vs_masked_zero_max_abs": 0.0,
+      "real_vs_zero_max_abs": 0.001912236213684082,
+      "real_vs_masked_max_abs": 0.03159761428833008,
+      "deterministic": true,
+      "masked_tactile_ignored": true,
+      "visible_raw_tactile_sensitivity": true
+    },
+    {
+      "raw_index": 160636,
+      "episode": 150,
+      "frame": 1000,
+      "prompt": "Walk forward to the coffee machine and turn left. Pinch a sugar cube from the bowl with your thumb and index finger, place it into the cup containing coffee, and release it.",
+      "rgb_sha256": "25ed8a7b6981798de7defdf6f0e164c561bbe77da6cf0cfbda3db1e757cd866d",
+      "tactile_nonzero": 11,
+      "modes": {
+        "real": {
+          "normalized_shape": [
+            1,
+            64,
+            132
+          ],
+          "physical_shape": [
+            1,
+            64,
+            104
+          ],
+          "processor_training": false,
+          "future_action_input": false,
+          "action_keys": [
+            "motion_token",
+            "left_hand_joints",
+            "right_hand_joints"
+          ],
+          "state_keys": [
+            "left_leg",
+            "right_leg",
+            "waist",
+            "left_arm",
+            "right_arm",
+            "left_hand",
+            "right_hand",
+            "projected_gravity"
+          ],
+          "action_sha256": "4754745fecc05fe2b0036fb5661eba8f1c50e5bc56f38e20805d68c7f9f0a3d7",
+          "encoder_calls": 1,
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                24,
+                32
+              ],
+              "sum": 0.01721954345703125,
+              "nonzero": 11
+            }
+          ],
+          "fusion_calls": 4,
+          "fusion_presence": [
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ]
+          ],
+          "finite": true
+        },
+        "repeat": {
+          "normalized_shape": [
+            1,
+            64,
+            132
+          ],
+          "physical_shape": [
+            1,
+            64,
+            104
+          ],
+          "processor_training": false,
+          "future_action_input": false,
+          "action_keys": [
+            "motion_token",
+            "left_hand_joints",
+            "right_hand_joints"
+          ],
+          "state_keys": [
+            "left_leg",
+            "right_leg",
+            "waist",
+            "left_arm",
+            "right_arm",
+            "left_hand",
+            "right_hand",
+            "projected_gravity"
+          ],
+          "action_sha256": "4754745fecc05fe2b0036fb5661eba8f1c50e5bc56f38e20805d68c7f9f0a3d7",
+          "encoder_calls": 1,
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                24,
+                32
+              ],
+              "sum": 0.01721954345703125,
+              "nonzero": 11
+            }
+          ],
+          "fusion_calls": 4,
+          "fusion_presence": [
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ]
+          ],
+          "finite": true
+        },
+        "zero": {
+          "normalized_shape": [
+            1,
+            64,
+            132
+          ],
+          "physical_shape": [
+            1,
+            64,
+            104
+          ],
+          "processor_training": false,
+          "future_action_input": false,
+          "action_keys": [
+            "motion_token",
+            "left_hand_joints",
+            "right_hand_joints"
+          ],
+          "state_keys": [
+            "left_leg",
+            "right_leg",
+            "waist",
+            "left_arm",
+            "right_arm",
+            "left_hand",
+            "right_hand",
+            "projected_gravity"
+          ],
+          "action_sha256": "979a8c3cdb12a5daceae22dc09b966ffd70947b013064b49508def56bb9010ed",
+          "encoder_calls": 1,
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                24,
+                32
+              ],
+              "sum": 0.0,
+              "nonzero": 0
+            }
+          ],
+          "fusion_calls": 4,
+          "fusion_presence": [
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ],
+            [
+              [
+                true,
+                true
+              ]
+            ]
+          ],
+          "finite": true
+        },
+        "masked": {
+          "normalized_shape": [
+            1,
+            64,
+            132
+          ],
+          "physical_shape": [
+            1,
+            64,
+            104
+          ],
+          "processor_training": false,
+          "future_action_input": false,
+          "action_keys": [
+            "motion_token",
+            "left_hand_joints",
+            "right_hand_joints"
+          ],
+          "state_keys": [
+            "left_leg",
+            "right_leg",
+            "waist",
+            "left_arm",
+            "right_arm",
+            "left_hand",
+            "right_hand",
+            "projected_gravity"
+          ],
+          "action_sha256": "75d245c8fd9c54bf39f4b35652d79b619a05fb192a9049bfcca4e5b774b1a6cb",
+          "encoder_calls": 1,
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                24,
+                32
+              ],
+              "sum": 0.01721954345703125,
+              "nonzero": 11
+            }
+          ],
+          "fusion_calls": 4,
+          "fusion_presence": [
+            [
+              [
+                false,
+                false
+              ]
+            ],
+            [
+              [
+                false,
+                false
+              ]
+            ],
+            [
+              [
+                false,
+                false
+              ]
+            ],
+            [
+              [
+                false,
+                false
+              ]
+            ]
+          ],
+          "finite": true
+        },
+        "masked_zero": {
+          "normalized_shape": [
+            1,
+            64,
+            132
+          ],
+          "physical_shape": [
+            1,
+            64,
+            104
+          ],
+          "processor_training": false,
+          "future_action_input": false,
+          "action_keys": [
+            "motion_token",
+            "left_hand_joints",
+            "right_hand_joints"
+          ],
+          "state_keys": [
+            "left_leg",
+            "right_leg",
+            "waist",
+            "left_arm",
+            "right_arm",
+            "left_hand",
+            "right_hand",
+            "projected_gravity"
+          ],
+          "action_sha256": "75d245c8fd9c54bf39f4b35652d79b619a05fb192a9049bfcca4e5b774b1a6cb",
+          "encoder_calls": 1,
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                24,
+                32
+              ],
+              "sum": 0.0,
+              "nonzero": 0
+            }
+          ],
+          "fusion_calls": 4,
+          "fusion_presence": [
+            [
+              [
+                false,
+                false
+              ]
+            ],
+            [
+              [
+                false,
+                false
+              ]
+            ],
+            [
+              [
+                false,
+                false
+              ]
+            ],
+            [
+              [
+                false,
+                false
+              ]
+            ]
+          ],
+          "finite": true
+        }
+      },
+      "repeat_max_abs": 0.0,
+      "masked_vs_masked_zero_max_abs": 0.0,
+      "real_vs_zero_max_abs": 0.001912236213684082,
+      "real_vs_masked_max_abs": 0.03466451168060303,
+      "deterministic": true,
+      "masked_tactile_ignored": true,
+      "visible_raw_tactile_sensitivity": true
+    }
+  ],
+  "elapsed_seconds": 83.03541048197076,
+  "gpu_visible": "1",
+  "model_devices": [
+    "cuda:0"
+  ],
+  "cuda_device_count": 1,
+  "native_bf16_precision": true,
+  "processor_eval": true,
+  "no_ground_truth_future_actions": true,
+  "augmentation": false,
+  "ddp": false,
+  "training_updates": 0,
+  "simulator": false,
+  "scoring": false,
+  "hardware_connected": false,
+  "foreign_venv_modules": {},
+  "module_sha256": "e84af24eb14d1b406be66bd013122244fba35d7ce6ec14368b6e279a1ebb37f5"
+}

@@ -1,0 +1,187 @@
+{
+  "schema": "humanoiddojo-wuji-entry-cpu-eight-case-v1",
+  "status": "passed",
+  "rows": [
+    {
+      "suite": "dex",
+      "task": "S01",
+      "trial": 0,
+      "physics_steps": 40,
+      "original_control_exact": {
+        "qpos": true,
+        "qvel": true,
+        "qacc_warmstart": true,
+        "ctrl": true,
+        "actuator_force": true,
+        "qfrc_constraint": true,
+        "cfrc_ext": true,
+        "command219": true,
+        "token64": true
+      },
+      "live_replay_exact_except_episode_uuid": true,
+      "stage_status": "invalid",
+      "formal_denominator": 0
+    },
+    {
+      "suite": "dex",
+      "task": "S02",
+      "trial": 0,
+      "physics_steps": 40,
+      "original_control_exact": {
+        "qpos": true,
+        "qvel": true,
+        "qacc_warmstart": true,
+        "ctrl": true,
+        "actuator_force": true,
+        "qfrc_constraint": true,
+        "cfrc_ext": true,
+        "command219": true,
+        "token64": true
+      },
+      "live_replay_exact_except_episode_uuid": true,
+      "stage_status": "invalid",
+      "formal_denominator": 0
+    },
+    {
+      "suite": "dex",
+      "task": "S03",
+      "trial": 0,
+      "physics_steps": 40,
+      "original_control_exact": {
+        "qpos": true,
+        "qvel": true,
+        "qacc_warmstart": true,
+        "ctrl": true,
+        "actuator_force": true,
+        "qfrc_constraint": true,
+        "cfrc_ext": true,
+        "command219": true,
+        "token64": true
+      },
+      "live_replay_exact_except_episode_uuid": true,
+      "stage_status": "invalid",
+      "formal_denominator": 0
+    },
+    {
+      "suite": "dex",
+      "task": "S04",
+      "trial": 0,
+      "physics_steps": 40,
+      "original_control_exact": {
+        "qpos": true,
+        "qvel": true,
+        "qacc_warmstart": true,
+        "ctrl": true,
+        "actuator_force": true,
+        "qfrc_constraint": true,
+        "cfrc_ext": true,
+        "command219": true,
+        "token64": true
+      },
+      "live_replay_exact_except_episode_uuid": true,
+      "stage_status": "invalid",
+      "formal_denominator": 0
+    },
+    {
+      "suite": "tac",
+      "task": "S01",
+      "trial": 0,
+      "physics_steps": 40,
+      "original_control_exact": {
+        "qpos": true,
+        "qvel": true,
+        "qacc_warmstart": true,
+        "ctrl": true,
+        "actuator_force": true,
+        "qfrc_constraint": true,
+        "cfrc_ext": true,
+        "command219": true,
+        "token64": true
+      },
+      "live_replay_exact_except_episode_uuid": true,
+      "stage_status": "invalid",
+      "formal_denominator": 0
+    },
+    {
+      "suite": "tac",
+      "task": "S02",
+      "trial": 0,
+      "physics_steps": 40,
+      "original_control_exact": {
+        "qpos": true,
+        "qvel": true,
+        "qacc_warmstart": true,
+        "ctrl": true,
+        "actuator_force": true,
+        "qfrc_constraint": true,
+        "cfrc_ext": true,
+        "command219": true,
+        "token64": true
+      },
+      "live_replay_exact_except_episode_uuid": true,
+      "stage_status": "invalid",
+      "formal_denominator": 0
+    },
+    {
+      "suite": "tac",
+      "task": "S03",
+      "trial": 0,
+      "physics_steps": 40,
+      "original_control_exact": {
+        "qpos": true,
+        "qvel": true,
+        "qacc_warmstart": true,
+        "ctrl": true,
+        "actuator_force": true,
+        "qfrc_constraint": true,
+        "cfrc_ext": true,
+        "command219": true,
+        "token64": true
+      },
+      "live_replay_exact_except_episode_uuid": true,
+      "stage_status": "invalid",
+      "formal_denominator": 0
+    },
+    {
+      "suite": "tac",
+      "task": "S04",
+      "trial": 0,
+      "physics_steps": 40,
+      "original_control_exact": {
+        "qpos": true,
+        "qvel": true,
+        "qacc_warmstart": true,
+        "ctrl": true,
+        "actuator_force": true,
+        "qfrc_constraint": true,
+        "cfrc_ext": true,
+        "command219": true,
+        "token64": true
+      },
+      "live_replay_exact_except_episode_uuid": true,
+      "stage_status": "invalid",
+      "formal_denominator": 0
+    }
+  ],
+  "gpu_used": false,
+  "vla_used": false,
+  "renderer_used": false,
+  "formal_suite_accepted": false,
+  "scope": "Eight explicit Dex/Tac task labels, original case0, two CPU SONIC control ticks each, byte-exact against same-env original control and original-stage live/replay. Not neural closed loop.",
+  "full_report_sha256": "e0bed0909bde7fb1f958fc9169c5d7191aa679825c3a49a0c049de934e6ce3d6",
+  "initial_state_version": "fixed-delivery",
+  "source_hashes": {
+    "runtime/suites/dex_tac/evaluate.py": "3b22b316fcda53c2c461ce47070d2a999d3c0305d0196fdf96cd1042e625e8ee",
+    "runtime/suites/dex_tac/policy_worker.py": "1ae86536c3770ec50a3566dfc16cf6483a1fea6205cb48604ff68abf68a7ba97",
+    "tools/evaluate_suite.py": "6ce1fc6da246daec402c090f5e1d771c32d8f5434e8a35943622d706dae471a6",
+    "tools/setup_wuji_evaluation.py": "7a8a6658e02cb8ccd46baf667cef061622dbd19b85ffa4cc778df4efcc1adb54",
+    "tests/test_wuji_suite_entry.py": "44169487225a021d78d5daaf33980b85756088e0ce792a6f76b2bbf3892b56b7",
+    "tools/prepare_wuji_scenes.py": "e9c41209e207cdc23c614070da6070888255884e62f8a17fcb299f5eec6d6299"
+  },
+  "unit_tests": {
+    "tests": 11,
+    "status": "passed",
+    "python": "3.11.18",
+    "scope": "CPU process/protocol/admission tests, not VLA acceptance"
+  }
+}

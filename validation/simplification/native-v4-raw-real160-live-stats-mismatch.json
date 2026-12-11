@@ -1,0 +1,126 @@
+{
+  "schema": "humanoiddojo-native-raw-real160-live-stats-mismatch-v1",
+  "converter_completed": true,
+  "raw_input_checksums_match": true,
+  "raw_input_files": 342,
+  "comparison_passed": false,
+  "array_files": 480,
+  "different_array_files": [],
+  "parquet_files": 160,
+  "different_parquet_files": [],
+  "only_mismatched_metadata": "meta/stats.json",
+  "new_stats_sha256": "9a605624d8f5e06c05fa5606853627f17488935f4c3c2967f3c887f79d21b29c",
+  "reference_stats_sha256": "4fad428401e64de1349a03b276011b6d1c9fb2d1095dcbbc2c050fc10df6edc0",
+  "reference_additional_fields": [
+    "__fingerprints__",
+    "timestamp"
+  ],
+  "numeric_differences": [
+    {
+      "field": "observation.state",
+      "stat": "min",
+      "max_abs": 0.0
+    },
+    {
+      "field": "observation.state",
+      "stat": "max",
+      "max_abs": 0.0
+    },
+    {
+      "field": "observation.state",
+      "stat": "mean",
+      "max_abs": 0.0005422717351931672
+    },
+    {
+      "field": "observation.state",
+      "stat": "std",
+      "max_abs": 4.1445285329566595e-05
+    },
+    {
+      "field": "observation.state",
+      "stat": "count",
+      "reference_missing": true
+    },
+    {
+      "field": "observation.state",
+      "stat": "q01",
+      "max_abs": 0.0
+    },
+    {
+      "field": "observation.state",
+      "stat": "q99",
+      "max_abs": 0.0
+    },
+    {
+      "field": "action",
+      "stat": "min",
+      "max_abs": 0.0
+    },
+    {
+      "field": "action",
+      "stat": "max",
+      "max_abs": 0.0
+    },
+    {
+      "field": "action",
+      "stat": "mean",
+      "max_abs": 0.0001991459184300104
+    },
+    {
+      "field": "action",
+      "stat": "std",
+      "max_abs": 0.0007036317227860911
+    },
+    {
+      "field": "action",
+      "stat": "count",
+      "reference_missing": true
+    },
+    {
+      "field": "action",
+      "stat": "q01",
+      "max_abs": 0.0
+    },
+    {
+      "field": "action",
+      "stat": "q99",
+      "max_abs": 0.0
+    }
+  ],
+  "source_binding": {
+    "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+    "original_files": {
+      "common.py": "876d633cddd7a4e5e91292518cd93540b7baabe12e38c8a3924e1fb875cec166",
+      "prepare_data.py": "1e5f05ddc8ffaef748dcbe801407431ab8fcd98836e363f7a1532e2945234bde"
+    },
+    "original_job": "real_groot_job",
+    "model": "GR00T",
+    "suite": "real",
+    "variant": "fivefinger",
+    "group": "real_robot",
+    "bindings": {
+      "BASE": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/raw_gr_real160_v1/project",
+      "JOB": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/raw_gr_real160_v1/job",
+      "SOURCE": "/gaozt-test1/guoerxin/guobench/Dataset.v3"
+    },
+    "canonical_read_binding": {
+      "original_path": "/gaozt-test1/guoerxin/guobench/Dataset.v3/dex/gripper/30hz/meta/info.json",
+      "bound_path": "/gaozt-test1/guoerxin/guobench/Dataset.v3/dex/gripper/30hz/meta/info.json",
+      "sha256": "86c7a394b257d749928abf0228248567b053114493aacf3b04a22cad12c783ca",
+      "original_version_manifest_matches": true,
+      "manifest_job": "real_groot_job",
+      "manifest_key": "dex/gripper/30hz/meta/info.json"
+    },
+    "original_function_source_modified": false,
+    "numeric_processing_changed": false,
+    "converter": "build(category,fps)",
+    "resampling": false,
+    "new_split": false,
+    "cuda_visible_devices": "",
+    "fastwam_text_cache_computed": false
+  },
+  "scope": "Original converter succeeded and preserved all array/parquet/task/episode/video values. Live reference stats metadata differs; strict comparison remains failed. No converter/normalization/threshold edits were made.",
+  "inference": "Extra timestamp/__fingerprints__ entries are consistent with upstream GR stats regeneration; provenance of the live-reference rewrite is not established.",
+  "training_started": false,
+  "gpu_used": false
+}

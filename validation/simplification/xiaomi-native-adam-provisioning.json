@@ -1,0 +1,37 @@
+{
+  "schema": "humanoiddojo-original-xiaomi-adam-artifact-provisioning-v1",
+  "passed": true,
+  "scope": "Actual exact artifact install into a new private directory and CPU import/ABI probe using the existing isolated Xiaomi Conda interpreter and freshly installed native-video runtime; not a fresh Xiaomi Conda environment or extra GPU optimizer test",
+  "artifact": {
+    "filename": "humanoiddojo-xiaomi-native-adam-cp311-cu128-v1.zip",
+    "directory": "humanoiddojo-xiaomi-native-adam-cp311-cu128-v1",
+    "bytes": 3067133,
+    "sha256": "c8146f64b875d88b26374dea9801d96b7c9202d197f1c135f544575d7d48ae31"
+  },
+  "artifact_uploaded": false,
+  "exact_original_binary_sha256": "68d7804878f0d07877e2e8bf76c5f39d8333a25fd7837ace6c56d0fa4b1278a4",
+  "original_train_sha_guard_unchanged": true,
+  "sources_and_licenses_preserved": true,
+  "source_files": 35,
+  "artifact_payload_files": 42,
+  "actual": {
+    "python": "3.11.18",
+    "torch": "2.8.0+cu128",
+    "torch_cuda": "12.8",
+    "deepspeed": "0.18.9"
+  },
+  "gpu_context_created": false,
+  "optimizer_created": false,
+  "neural_model_loaded": false,
+  "code_source_or_math_modified": false,
+  "binary_in_git": false,
+  "model_weights_in_artifact": false,
+  "installer": "tools/install_xiaomi_native_extension.py",
+  "installer_sha256": "7c40f76fe093d27bce3d5078b92ef9bf72849a9e894310d0ccb46301f1a86eef",
+  "lock_sha256": "7c11f5597d5225afbff03d39c437df471458722a725cf9e7135b332bb8fff55d",
+  "raw_receipt_sha256": "de96a5e4de48c7f9f220494c68c5e4e4916186ec1847d5862cbdad66686401f4",
+  "existing_gpu_training_evidence": [
+    "validation/simplification/XiaomiXR1-Dex-fivefinger-two-update-comparison-v1.json",
+    "validation/simplification/XiaomiXR1-Dex-fivefinger-original-repeat-comparison-v1.json"
+  ]
+}

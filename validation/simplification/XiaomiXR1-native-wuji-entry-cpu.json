@@ -1,0 +1,269 @@
+{
+  "schema": "humanoiddojo-xiaomi-native-wuji-entry-cpu-v1",
+  "status": "passed_cpu_admission_queue_and_prepare_only",
+  "profile": "XiaomiXR1-native-v4-wuji-noTac",
+  "actual_training_step": 2,
+  "target_recipe_steps": 40000,
+  "formal40000_model": false,
+  "source_files_verified": 110,
+  "checkpoint_tensor_keys": 1135,
+  "checkpoint_dtype_counts": {
+    "torch.bfloat16": 1135
+  },
+  "weight_files": [
+    {
+      "path": "model_states.pt",
+      "bytes": 11006136685,
+      "sha256": "8be328b7513ecd93a715f3a97fbebedfa982ac2931c748b1a189354e3ad86cfb",
+      "tensors": 1135
+    }
+  ],
+  "metadata": [
+    {
+      "path": "integrity.json",
+      "sha256": "267e553cdc44b1a30dee4dd505f4c0795329bbcefdac2e4672f738728f8e0780"
+    },
+    {
+      "path": "model_config.json",
+      "sha256": "6207e92073f3f2317649fae5d1e01edfdf08ca7a38f4adbc821e55820157756a"
+    },
+    {
+      "path": "normalization.json",
+      "sha256": "a70f8c53ac33d116ffe4f83d9dfb92d1e78244886e82e1376e4d533a3860be1a"
+    }
+  ],
+  "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+  "source_task_metadata": [
+    {
+      "path": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/five-finger/S01/30hz/meta/info.json",
+      "sha256": "8765d16720dfdcfdcfb1f9b0247fac3e4eaac031c0b12dafbece516e94f832cc"
+    },
+    {
+      "path": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/five-finger/S02/30hz/meta/info.json",
+      "sha256": "96dcfc78b4fc008f662db6afe18422023bcd0d8bdade517a1e1ca6a8189be193"
+    },
+    {
+      "path": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/five-finger/S03/30hz/meta/info.json",
+      "sha256": "d77d8836c2098807299b23f58c16018e666fb6f281c39153606f5eb30534f243"
+    },
+    {
+      "path": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/five-finger/S04/30hz/meta/info.json",
+      "sha256": "fa64206bc8ab4245e2fac7fb6c5efb86d071c729b0ce770af6f3ab11ca7174e6"
+    }
+  ],
+  "state_joint_order_matched": true,
+  "action_joint_order_matched": true,
+  "state_dim": 72,
+  "action_dim": 104,
+  "horizon": 30,
+  "policy_hz": 30,
+  "control_hz": 50,
+  "execution": "h30-native30hz-queue-hold50hz",
+  "schedule_scope": "new_explicit_native_schedule_not_old_R06_or_Wuji_equivalence",
+  "actual_saved_native_action_queue_checks": [
+    {
+      "original_data_index": 0,
+      "shape": [
+        30,
+        104
+      ],
+      "dtype": "float32",
+      "actions_sha256": "7487bc81915d97c4970d507c5feb6e8d1315f270907148460a83a460cf5e98c6",
+      "control_ticks": 50,
+      "native_rows_covered": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "every_selected_row_bytes_exact": true,
+      "last_row_preserved": true,
+      "empty_queue_hold_exact": true
+    },
+    {
+      "original_data_index": 22656,
+      "shape": [
+        30,
+        104
+      ],
+      "dtype": "float32",
+      "actions_sha256": "c9e7af5a915229decd8284d367587a79767d2f690afaedb3dad6c68556003e19",
+      "control_ticks": 50,
+      "native_rows_covered": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "every_selected_row_bytes_exact": true,
+      "last_row_preserved": true,
+      "empty_queue_hold_exact": true
+    },
+    {
+      "original_data_index": 56170,
+      "shape": [
+        30,
+        104
+      ],
+      "dtype": "float32",
+      "actions_sha256": "6e10671ce426c222f3f2c4e66e8a76cf62d526dbab1cab20ebe2f914afd37ca8",
+      "control_ticks": 50,
+      "native_rows_covered": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "every_selected_row_bytes_exact": true,
+      "last_row_preserved": true,
+      "empty_queue_hold_exact": true
+    },
+    {
+      "original_data_index": 95797,
+      "shape": [
+        30,
+        104
+      ],
+      "dtype": "float32",
+      "actions_sha256": "947d4659ec11d8a27ef3cb6400d2822a09fba8ac319c625f14448a028395b03d",
+      "control_ticks": 50,
+      "native_rows_covered": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "every_selected_row_bytes_exact": true,
+      "last_row_preserved": true,
+      "empty_queue_hold_exact": true
+    }
+  ],
+  "admission_sha256": "7b9ea138d0eb20c18f2279624bea0ac8076bcab0969d21bb32b0dd5f287f05ef",
+  "prepare_only_plan_sha256": "e8fb8621f4e9457df7c63a7ddc8c2008f41edd4d3f9253d5416b359588dfd9cc",
+  "existing_neural_evidence": {
+    "path": "validation/simplification/XiaomiXR1-Dex-fivefinger-native-two-step-prediction-v1.json",
+    "sha256": "d4fbefd966b049810d9cf2edd24026f168b11e951b410cacd684d4a2b2c03112",
+    "previous_actual_gpu_forwards": 8,
+    "repeated_as_new_proof": false
+  },
+  "new_gpu_used": false,
+  "cpu_admission_imports_torch": true,
+  "cpu_admission_constructs_model": false,
+  "cpu_admission_initializes_cuda": false,
+  "cpu_admission_full_strict_model_load": false,
+  "closed_loop_accepted": false,
+  "formal_denominator": 0,
+  "unit_tests": 27,
+  "source_hashes": {
+    "runtime/suites/dex_tac/evaluate.py": "dd012a5fc70640686dc2290059b974bbb47f04dd75e10584d094b4ca45600e3a",
+    "runtime/suites/dex_tac/policy_worker.py": "b15e5f76dbff814b164466dcd9dd7cc1279661321cdd3355137f119ddea8fdb6",
+    "runtime/suites/dex_tac/native_xiaomi.py": "d55810c80ac9d53d0c139b66b8348d58efc78d5f943a085bd4589b35d5015275",
+    "runtime/suites/dex_tac/native_policy.py": "054b5f297920348104e3f6aabef07ba8ab6b137e97433cafa3c19117bf417acd",
+    "tests/test_wuji_suite_entry.py": "61bf24047aada0d8a299fe5956168d29c6c1c9d8b7792cc3f5d114456f6202ed"
+  },
+  "scope": "Actual11GB checkpoint metadata/SHA in original model Conda,110 original AST path bindings, four raw source joint/prompt metadata, exact50Hz hold of previously captured real native model actions, and original fixed scene prepare-only. No new VLA/renderer/control loop or formal SR acceptance."
+}

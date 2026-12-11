@@ -19,9 +19,10 @@ import uuid
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from core import read, write, sha, verify, validate_model, validate_selection, validate_deadline, aggregate, grouped_summary, model_fingerprint
+from core import read, write, sha, verify, validate_model, validate_selection, validate_deadline, aggregate, grouped_summary, model_fingerprint, native_training_contract
 from prepare import prepare
 from configuration import configure, default_config, init_adapter
+import execution
 
 
 def select_cases(tasks, episodes=1):
@@ -39,9 +40,12 @@ def local_config(path):
     local = read(path)
     for key in ('reference_runtime', 'scene_bundle', 'workspace', 'isaac_python'):
         p = Path(local[key])
-        if not p.is_absolute() or ',' in str(p):
-            raise ValueError(key + ' must be an absolute path without commas')
+        if not p.is_absolute() or (local.get('backend', 'docker') == 'docker' and ',' in str(p)):
+            raise ValueError(key + ' must be an absolute path (legacy Docker paths cannot contain commas)')
         local[key] = str(p.resolve()) if key != 'isaac_python' else str(p.absolute())
+    local.setdefault('backend', 'docker')  # Existing v1 configurations retain their explicit image workflow.
+    if local['backend'] not in ('conda', 'docker'):
+        raise ValueError('backend must be conda or docker')
     if type(local.get('gpu', 0)) is not int or local.get('gpu', 0) < 0:
         raise ValueError('gpu must be a nonnegative integer')
     return local
@@ -65,6 +69,10 @@ def model_config(args):
         model = copy.deepcopy(models[key])
     if getattr(args, 'policy_image', None):
         model['image'] = args.policy_image
+    if getattr(args, 'policy_python', None):
+        model['policy_python'] = str(args.policy_python.expanduser().absolute())
+    if getattr(args, 'cuda_compat_lib', None):
+        model['cuda_compat_lib'] = execution.compat_library(args.cuda_compat_lib)
     resources = dict(model.get('resources', {}))
     for binding in getattr(args, 'resource', []) or []:
         name, sep, path = binding.partition('=')
@@ -85,6 +93,44 @@ def model_config(args):
 
 def image_id(image):
     return subprocess.check_output(['docker', 'image', 'inspect', '--format', '{{.Id}}', image], text=True).strip()
+
+
+def training_checkpoint(path, model):
+    """Accept a training output without inventing checkpoint files or statistics."""
+    path = Path(path).expanduser().absolute()
+    manifest = path/'checkpoint-manifest.json'
+    if not manifest.is_file():
+        return path, None
+    row = read(manifest)
+    if row.get('schema') != 'humanoiddojo-native-training-checkpoint-v1':
+        raise ValueError('Unsupported training checkpoint manifest')
+    if row.get('suite') != 'Main' or row.get('physical_action_dim') != 78:
+        raise ValueError('Training output requires its native suite evaluator; this entry implements Main only')
+    if model.get('checkpoint_format') and row.get('model') != model['checkpoint_format']:
+        raise ValueError('Training checkpoint model differs from selected evaluation adapter')
+    fps, horizon = native_training_contract(row)
+    model['action_rate_hz'] = fps
+    if row['model'] != 'FastWAM':
+        model['action_horizon'] = horizon
+    checkpoint = Path(row['checkpoint'])
+    if not checkpoint.is_absolute():
+        checkpoint = path/checkpoint
+    required = set(model.get('required_resources', []))
+    train_config = path/row.get('config', 'train-config.json')
+    if train_config.is_file() and not model.get('cuda_compat_lib'):
+        compat = read(train_config).get('cuda_compat_lib')
+        if compat:
+            model['cuda_compat_lib'] = execution.compat_library(compat)
+    for name, value in row.get('resources', {}).items():
+        # Only identical declared names are bridged. We never guess that a
+        # training weight path is a tokenizer/backbone/normalization resource.
+        if name in required and name not in model['resources']:
+            resource = Path(value)
+            if not resource.is_absolute():
+                resource = path/resource
+            model['resources'][name] = str(resource.resolve(strict=True))
+    return checkpoint.resolve(strict=True), dict(path=str(manifest), sha256=sha(manifest),
+                                                 evaluation_reload_validated=False)
 
 
 def snapshot_checkpoint(path, model):
@@ -195,7 +241,10 @@ def run_case(args, local, model, checkpoint_rows, checkpoint_hash, sim_image, po
     capture.update(assets_manifest=str(run/'assets-manifest.json'), export_outcomes_only=False,
                    master_seed=random_seed)
     write(run/'capture-config.json', capture)
-    write(run/'model.json', model)
+    native = local.get('backend', 'docker') == 'conda'
+    runtime_paths = execution.context(local, model, args.checkpoint.resolve() if args.checkpoint else None,
+                                      run, socket_alias/'exchange') if native else {}
+    write(run/'model.json', dict(model, runtime_paths=runtime_paths) if native else model)
     descriptor = dict(id=model['name'], backend='external_adapter_v1', checkpoint_sha256=checkpoint_hash,
                       spec=dict(native_rate_hz=model['action_rate_hz'], action_horizon=model['action_horizon'],
                                 raw_state_dim=model['state_dim'], input_joint_names=model['state_joint_names']),
@@ -208,18 +257,23 @@ def run_case(args, local, model, checkpoint_rows, checkpoint_hash, sim_image, po
                    max_control_steps=validate_deadline(args.max_seconds),
                    scene_bundle=local['scene_bundle'], gpu=local.get('gpu', 0),
                    batch_dir=capture['batch_dir'], assets_manifest=capture['assets_manifest'],
-                   render_socket=str(socket_alias/'exchange/figure.sock'), renderer_output=str(run/'renderer'))
+                   render_socket=str(socket_alias/'exchange/figure.sock'), renderer_output=str(run/'renderer'),
+                   policy_socket=str(socket_alias/'exchange/policy.sock') if native else '/exchange/policy.sock')
     write(run/'request.json', request)
     evidence = dict(public_task=public, internal_task=internal, trial=trial, model=model['name'],
                     initial_state_selection='fresh_spatial_randomization', random_seed=random_seed,
                     checkpoint=str(args.checkpoint.resolve()) if args.checkpoint else None,
                     checkpoint_sha256=checkpoint_hash, checkpoint_files=checkpoint_rows,
                     model_configuration=model, sim_image=sim_image, policy_image=policy_image,
+                    backend=local.get('backend', 'docker'), runtime_paths=runtime_paths,
+                    isaac_environment=local.get('isaac_environment'),
                     max_seconds=args.max_seconds, preflight_only=args.preflight_only,
                     rules_sha256=sha(service/'outcome_rules_v1/terminal_only_rules.json'),
                     toolkit_files={p.relative_to(HERE).as_posix(): sha(p) for p in sorted(HERE.rglob('*.py'))},
                     task_numbering_sha256=sha(Path(local['scene_bundle'])/'task-numbering.json'),
                     local_run=True, formal_baseline=False)
+    if getattr(args, 'training_manifest', None):
+        evidence['training_checkpoint_manifest'] = args.training_manifest
     if model.get('source'):
         source = HERE.parents[1]/model['source']
         evidence['source_files'] = {p.relative_to(source).as_posix(): sha(p) for p in sorted(source.rglob('*'))
@@ -237,16 +291,21 @@ def run_case(args, local, model, checkpoint_rows, checkpoint_hash, sim_image, po
     if model.get('adapter_dir'):
         adapter = Path(model['adapter_dir'])
         evidence['adapter_files'].update({'plugin/'+p.relative_to(adapter).as_posix(): sha(p) for p in sorted(adapter.rglob('*.py'))})
-    evidence['model_configuration_sha256'] = model_fingerprint(model, policy_image, evidence.get('adapter_files'))
+    runtime_identity = dict(policy=policy_image, simulation=sim_image, renderer=local.get('isaac_environment')) if native else policy_image
+    evidence['model_configuration_sha256'] = model_fingerprint(model, runtime_identity, evidence.get('adapter_files'))
     write(run/'provenance.json', evidence)
     names = {kind: 'dojo-eval-'+kind+'-'+uuid.uuid4().hex[:12] for kind in ('preflight', 'policy', 'simulation')}
     processes, logs = [], []
     failure = None
     outcome = None
     try:
-        pre = docker_command(names['preflight'], sim_image, local, run, 'simulation')+['--preflight']
+        pre = (execution.command(local['sim_python'], 'simulation', '--request', run/'request.json', '--preflight')
+               if native else docker_command(names['preflight'], sim_image, local, run, 'simulation')+['--preflight'])
+        sim_env = execution.environment(paths=runtime_paths, python=local['sim_python']) if native else None
+        if sim_env is not None:
+            sim_env.update(MUJOCO_GL='disable', GUOBENCH_RENDER_SOCKET=request['render_socket'])
         with (run/'preflight.log').open('w') as log:
-            proc = subprocess.Popen(pre, stdout=log, stderr=subprocess.STDOUT)
+            proc = subprocess.Popen(pre, env=sim_env, start_new_session=True, stdout=log, stderr=subprocess.STDOUT)
             processes.append(proc)
             if proc.wait(timeout=300):
                 raise RuntimeError('Preflight failed; inspect ' + str(run/'preflight.log'))
@@ -255,9 +314,12 @@ def run_case(args, local, model, checkpoint_rows, checkpoint_hash, sim_image, po
         if args.preflight_only:
             outcome = dict(status='PREFLIGHT_PASSED')
         else:
-            policy_cmd = docker_command(names['policy'], policy_image, local, run, 'policy', model, args.checkpoint.resolve())
+            policy_cmd = (execution.command(execution.policy_python(local, model), 'policy',
+                          '--spec', run/'model.json', '--socket', request['policy_socket']) if native else
+                          docker_command(names['policy'], policy_image, local, run, 'policy', model, args.checkpoint.resolve()))
             renderer_cmd = [local['isaac_python'], '-I', '-B', str(HERE/'renderer_worker.py'), '--request', str(run/'request.json')]
-            sim_cmd = docker_command(names['simulation'], sim_image, local, run, 'simulation')
+            sim_cmd = (execution.command(local['sim_python'], 'simulation', '--request', run/'request.json')
+                       if native else docker_command(names['simulation'], sim_image, local, run, 'simulation'))
             write(run/'commands.json', dict(policy=policy_cmd, renderer=renderer_cmd, simulation=sim_cmd))
             env = dict(os.environ, OMNI_KIT_ACCEPT_EULA='YES', MUJOCO_GL='disable', PYTHONUNBUFFERED='1',
                        XDG_CACHE_HOME=str(workspace/'cache'))
@@ -266,7 +328,13 @@ def run_case(args, local, model, checkpoint_rows, checkpoint_hash, sim_image, po
             for kind, command in (('renderer', renderer_cmd), ('policy', policy_cmd)):
                 log = (run/(kind+'.log')).open('w')
                 logs.append(log)
-                processes.append(subprocess.Popen(command, env=env if kind == 'renderer' else None,
+                if kind == 'renderer':
+                    child_env = env
+                elif native:
+                    child_env = execution.environment(model, runtime_paths, local.get('gpu', 0), execution.policy_python(local, model))
+                else:
+                    child_env = None
+                processes.append(subprocess.Popen(command, env=child_env, start_new_session=True,
                                                   stdout=log, stderr=subprocess.STDOUT))
             deadline = time.monotonic()+600
             while not ((run/'exchange/figure.sock').is_socket() and (run/'exchange/policy-ready.json').exists()):
@@ -277,7 +345,7 @@ def run_case(args, local, model, checkpoint_rows, checkpoint_hash, sim_image, po
                 time.sleep(.5)
             log = (run/'simulation.log').open('w')
             logs.append(log)
-            simulation = subprocess.Popen(sim_cmd, stdout=log, stderr=subprocess.STDOUT)
+            simulation = subprocess.Popen(sim_cmd, env=sim_env, start_new_session=True, stdout=log, stderr=subprocess.STDOUT)
             processes.append(simulation)
             print(json.dumps(dict(stage='closed_loop_running', task=public, random_seed=random_seed, run=str(run))), flush=True)
             deadline = time.monotonic()+args.wall_timeout
@@ -302,24 +370,17 @@ def run_case(args, local, model, checkpoint_rows, checkpoint_hash, sim_image, po
         failure = type(error).__name__ + ': ' + str(error)
         print(failure, file=sys.stderr, flush=True)
     finally:
-        for name in names.values():
+        for name in (() if native else names.values()):
             try:
                 subprocess.run(['docker', 'stop', '--time', '5', name], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=20)
             except subprocess.SubprocessError:
                 subprocess.run(['docker', 'kill', name], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=20)
-        for proc in processes:
-            if proc.poll() is None:
-                proc.terminate()
-                try:
-                    proc.wait(timeout=30)
-                except subprocess.TimeoutExpired:
-                    proc.kill()
-                    proc.wait()
+        processes_stopped = execution.stop_processes(processes)
         for log in logs:
             log.close()
         shutil.rmtree(socket_alias)
         try:
-            running = subprocess.check_output(['docker', 'ps', '--format', '{{.Names}}'], text=True, timeout=10).splitlines()
+            running = [] if native else subprocess.check_output(['docker', 'ps', '--format', '{{.Names}}'], text=True, timeout=10).splitlines()
             containers_stopped = not set(names.values()).intersection(running)
         except subprocess.SubprocessError:
             containers_stopped = False
@@ -335,8 +396,24 @@ def run_case(args, local, model, checkpoint_rows, checkpoint_hash, sim_image, po
                       max_seconds=args.max_seconds, preflight_only=args.preflight_only,
                       rules_sha256=evidence['rules_sha256'],
                       status='ERROR' if failure else outcome['status'] if outcome else 'ERROR',
-                      outcome=outcome, error=failure, run=str(run), workers_stopped=containers_stopped and all(p.poll() is not None for p in processes),
+                      outcome=outcome, error=failure, run=str(run), workers_stopped=containers_stopped and processes_stopped,
                       scope='Single selected case under the recorded reference outcome rules', formal_baseline=False)
+        if not args.preflight_only:
+            stage_path = run/'simulation/stage-score.json'
+            try:
+                stage = read(stage_path)
+                if not isinstance(stage, dict):
+                    raise ValueError('Invalid auxiliary stage report')
+                snapshot = stage.get('runtime_snapshot', {})
+                if not isinstance(snapshot, dict):
+                    raise ValueError('Invalid auxiliary stage report')
+                result['stage_score'] = dict(path=str(stage_path), protocol=stage.get('protocol'),
+                    status=stage.get('status'), error=stage.get('error'),
+                    official_score=snapshot.get('official_score'), success=snapshot.get('success'),
+                    terminal_outcome_is_separate=True)
+            except (OSError, ValueError, TypeError) as error:
+                result['stage_score'] = dict(status='unavailable', error=type(error).__name__+': '+str(error),
+                                            terminal_outcome_is_separate=True)
         write(run/'result.json', result)
         write(workspace/'latest-run.json', result)
     if failure and failure.startswith('KeyboardInterrupt'):
@@ -347,12 +424,17 @@ def run_case(args, local, model, checkpoint_rows, checkpoint_hash, sim_image, po
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('command', choices=('configure', 'init-adapter', 'tasks', 'models', 'prepare', 'run', 'summarize'))
+    p.add_argument('command', choices=('configure', 'init-adapter', 'export', 'tasks', 'models', 'prepare', 'run', 'summarize'))
     p.add_argument('--config', type=Path, default=default_config(), help='Machine configuration (default: runs/evaluation-config.json; HUMANOIDDOJO_EVAL_CONFIG overrides it)')
     p.add_argument('--reference-runtime', type=Path, help='Installed portable/xr1_h01 runtime directory (configure)')
     p.add_argument('--scene-bundle', type=Path, help='Assembled full40 delivery or its bundle/ directory (configure)')
     p.add_argument('--workspace', type=Path, help='Output directory disjoint from runtime and scenes (configure)')
-    p.add_argument('--isaac-python', type=Path, help='Isaac Sim Python 3.11 executable (configure)')
+    p.add_argument('--backend', choices=('conda', 'docker'), default=None, help='configure defaults to Conda; on run an explicit value overrides the saved backend')
+    p.add_argument('--sim-python', type=Path, help='Conda simulator Python executable (configure or run override)')
+    p.add_argument('--policy-python', type=Path, help='Explicit model Conda Python (configure or run); default: envs/<model>/bin/python')
+    p.add_argument('--cuda-compat-lib', type=Path, help='Explicit model-only CUDA compatibility library directory containing libcuda.so.1')
+    p.add_argument('--suite', type=str.capitalize, choices=('Main', 'Dex', 'Tac', 'Real'), default='Main', help='Suite backend; this entry currently implements Main only')
+    p.add_argument('--isaac-python', type=Path, help='Isaac Sim Python 3.11 executable (configure or run override)')
     p.add_argument('--gpu', type=int, default=0, help='GPU index (configure)')
     p.add_argument('--sim-image', default='humanoiddojo-xr1-h01-sim:741-v1', help='Simulator image (configure)')
     p.add_argument('--output', type=Path, help='New adapter directory (init-adapter)')
@@ -375,6 +457,8 @@ def main():
     p.add_argument('--wall-timeout', type=float, default=3600)
     args = p.parse_args()
     try:
+        if args.suite != 'Main':
+            raise ValueError(args.suite + ' has a different observation/action/scoring contract; its native evaluator is not connected to this Main entry. See the suite capability registry.')
         if args.command == 'configure':
             required = ('reference_runtime', 'scene_bundle', 'workspace', 'isaac_python')
             missing = [name for name in required if getattr(args, name) is None]
@@ -382,7 +466,8 @@ def main():
                 p.error('configure requires '+', '.join('--'+name.replace('_', '-') for name in missing))
             print(json.dumps(configure(args.config, reference_runtime=args.reference_runtime,
                   scene_bundle=args.scene_bundle, workspace=args.workspace, isaac_python=args.isaac_python,
-                  gpu=args.gpu, sim_image=args.sim_image), indent=2))
+                  gpu=args.gpu, sim_image=args.sim_image, backend=args.backend or 'conda',
+                  sim_python=args.sim_python, policy_python=args.policy_python), indent=2))
             return 0
         if args.command == 'init-adapter':
             if args.output is None or args.name is None:
@@ -392,7 +477,30 @@ def main():
         if args.command == 'models':
             print(json.dumps(read(HERE/'models.json'), indent=2))
             return 0
+        if args.command == 'export':
+            if not args.checkpoint or not args.output:
+                p.error('export requires --checkpoint TRAINING_OUTPUT and --output NEW_EXPORT_DIRECTORY')
+            model = model_config(args)
+            output = args.output.expanduser().absolute()
+            if output.exists():
+                raise ValueError('Export output already exists; choose a new directory')
+            # Use the model environment for its native serialization libraries.
+            python = execution.policy_python({}, model)
+            with tempfile.TemporaryDirectory(prefix='dojo-export-') as temporary:
+                spec = Path(temporary)/'model.json'
+                write(spec, model)
+                return subprocess.run([python, '-I', '-B', str(HERE/'export_checkpoint.py'),
+                    '--training-output', str(args.checkpoint.expanduser().absolute()),
+                    '--model-config', str(spec), '--output', str(output)],
+                    env=execution.environment(model, python=python)).returncode
         local = local_config(args.config)
+        if args.backend is not None:
+            local['backend'] = args.backend
+        if local['backend'] == 'conda':
+            if args.sim_python:
+                local['sim_python'] = execution.executable(args.sim_python, 'sim-python')
+            if args.isaac_python:
+                local['isaac_python'] = execution.executable(args.isaac_python, 'isaac-python')
         bundle = Path(local['scene_bundle'])
         numbering = read(bundle/'task-numbering.json')['public_to_runtime']
         if args.command == 'tasks':
@@ -420,6 +528,8 @@ def main():
         if not math.isfinite(args.wall_timeout) or args.wall_timeout <= 0:
             raise ValueError('wall-timeout must be positive and finite')
         model = model_config(args)
+        if args.checkpoint:
+            args.checkpoint, args.training_manifest = training_checkpoint(args.checkpoint, model)
         if not args.preflight_only:
             missing = set(model.get('required_resources', [])) - model['resources'].keys()
             if missing:
@@ -427,13 +537,21 @@ def main():
         if not args.preflight_only and not args.checkpoint:
             p.error('--checkpoint is required for closed-loop evaluation')
         checkpoint_rows, checkpoint_hash = snapshot_checkpoint(args.checkpoint, model) if args.checkpoint else ([], None)
-        sim_image = image_id(local['sim_image'])
-        policy_image = image_id(model['image']) if not args.preflight_only else None
+        if local['backend'] == 'conda':
+            local['sim_python'] = execution.executable(local.get('sim_python', HERE.parents[1]/'envs/eval-sim/bin/python'), 'sim-python')
+            sim_image = execution.identity(local['sim_python'])
+            policy_image = execution.identity(execution.policy_python(local, model)) if not args.preflight_only else None
+            local['isaac_environment'] = execution.identity(local['isaac_python']) if not args.preflight_only else None
+        else:
+            if not model.get('image') and not args.preflight_only:
+                raise ValueError('Legacy Docker requires a model image; use the Conda backend with --policy-python or declare image')
+            sim_image = image_id(local['sim_image'])
+            policy_image = image_id(model['image']) if not args.preflight_only else None
         request = dict(model=model['name'], checkpoint_sha256=checkpoint_hash, tasks=tasks,
                        episodes_per_task=args.episodes,
                        initial_state_selection='fresh_spatial_randomization',
                        max_seconds=args.max_seconds, action_rate_hz=model['action_rate_hz'],
-                       sim_image=sim_image, policy_image=policy_image, preflight_only=args.preflight_only)
+                       sim_image=sim_image, policy_image=policy_image, backend=local['backend'], preflight_only=args.preflight_only)
         if args.dry_run:
             print(json.dumps(request, ensure_ascii=False, indent=2))
             return 0

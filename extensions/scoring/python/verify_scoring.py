@@ -2,6 +2,7 @@
 import copy,hashlib,itertools,json,subprocess,sys
 from pathlib import Path
 B=Path('/bundle');O=Path('/output')
+SCENES=Path('/scenes');SCRATCH=Path('/tmp')
 def sha(p):
  h=hashlib.sha256()
  with p.open('rb') as f:
@@ -42,13 +43,13 @@ def metadata():
  return dict(records=len(rows),frozen_cases=80,needs_full_rate=320,negative_checks=mutations,real_stage_score_validation='pending_full_rate_trajectories')
 def physical(task):
  import numpy as np,mujoco
- sys.path.insert(0,'/scenes/python')
+ sys.path.insert(0,str(SCENES/'python'))
  import fivefinger,scoring
  from dense_reader import NativeSnapshot,frames,HEADER
  # Exact scene hashes are checked independently of earlier validation receipts.
  spec=next(x for x in json.loads((B/'scene-tasks.json').read_text())['tasks'] if x['id']==task)
- assert sha(Path('/scenes')/spec['model'])==spec['model_sha256']
- assert sha(Path('/scenes')/spec['cases'][0]['initial'])==spec['cases'][0]['initial_sha256']
+ assert sha(SCENES/spec['model'])==spec['model_sha256']
+ assert sha(SCENES/spec['cases'][0]['initial'])==spec['cases'][0]['initial_sha256']
  model=fivefinger.load_model(task);data=mujoco.MjData(model);fivefinger.restore(model,data,task,0)
  runtime=scoring.create_live(task,model,data,O,max_control_steps=2)
  from g1_stage_runtime import StageRuntime,RUBRIC
@@ -59,9 +60,9 @@ def physical(task):
  dense_result=None
  if task=='S01':
   import zstandard
-  dense=Path('/tmp/full-dense');dense.mkdir();chunk=dense/'physics.bin';stream=chunk.open('wb');stream.write(b'GBPHYS1\0')
-  (dense/'model.mjb').symlink_to(Path('/scenes')/spec['model'])
-  with np.load(Path('/scenes')/spec['cases'][0]['initial'],allow_pickle=False) as initial:
+  dense=SCRATCH/'full-dense';dense.mkdir();chunk=dense/'physics.bin';stream=chunk.open('wb');stream.write(b'GBPHYS1\0')
+  (dense/'model.mjb').symlink_to(SCENES/spec['model'])
+  with np.load(SCENES/spec['cases'][0]['initial'],allow_pickle=False) as initial:
    fields=[(k,getattr(model,k[6:])) for k in initial.files if k.startswith('model.')]
   schema=[dict(name=k,dtype=a.dtype.str,shape=list(a.shape),bytes=a.nbytes) for k,a in fields]
   compressor=zstandard.ZstdCompressor(level=1)
@@ -104,7 +105,7 @@ def physical(task):
  unknown=aggregate(dict(phases=[dict(id=str(i),budget=v,complete=None) for i,v in enumerate(budgets)]));assert unknown['process_score'] is None
  # Native reader exercised on a small synthetic stream; no rollout accuracy claim.
  import zstandard
- folder=Path('/tmp')/('dense-'+task);folder.mkdir();raw=native.pack(model,data);blob=zstandard.ZstdCompressor().compress(raw)
+ folder=SCRATCH/('dense-'+task);folder.mkdir();raw=native.pack(model,data);blob=zstandard.ZstdCompressor().compress(raw)
  file=folder/'physics.bin';file.write_bytes(b'GBPHYS1\0'+HEADER.pack(1,0,1,1,1,len(raw),len(blob))+blob)
  manifest=dict(chunks=[dict(path=file.name,bytes=file.stat().st_size,sha256=sha(file),frames=1)],frames=1)
  rec=list(frames(folder,manifest));assert rec[0]['state']==raw

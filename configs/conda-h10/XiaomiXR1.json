@@ -12,6 +12,6 @@
   "resources": {
     "weights": "{project}/models/xiaomi/weights",
     "qwen": "{project}/models/xiaomi/Qwen3-VL-4B-Instruct",
-    "adam": "{project}/envs/h10-xiaomixr1/native-extensions/fused_adam"
+    "adam": "{project}/envs/xiaomixr1/native-extensions/fused_adam"
   }
 }

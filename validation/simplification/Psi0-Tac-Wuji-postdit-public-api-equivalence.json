@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "comparison": "New stable API vs original direct call, same existing979 checkpoint, same trueCOFFEE observation/noise, five physicalaction modes",
+  "action_sha256_exact": {
+    "real": true,
+    "repeat": true,
+    "zero": true,
+    "masked": true,
+    "masked_zero": true
+  },
+  "actual_saved_training_step": 40000,
+  "inference_optimizer_updates": 0,
+  "real_or_sim_closed_loop": false
+}

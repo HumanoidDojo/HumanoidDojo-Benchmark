@@ -1,0 +1,203 @@
+{
+  "schema": "humanoiddojo-main-h10-measured-acceptance-progress-v1",
+  "status": "in_progress",
+  "public_task": "H10",
+  "internal_task": "H09",
+  "scope": "One controlled fresh valid local-reset H10 episode per policy source version, plus explicitly separated original XR1 repeat. Not all40 tasks or fixed-bank aggregate SR.",
+  "formal_baseline": false,
+  "primary_outcome_stop_authority_unchanged": true,
+  "auxiliary_phase_protocol": "installed-main-phase-completion-outcome-tap-v1",
+  "models": {
+    "XR1": {
+      "status": "paired_native_execution_and_replay_completed",
+      "checkpoint_kind": "same_actual_after_two_update_native_training_checkpoint",
+      "episodes": {
+        "before": {
+          "execution_status": "completed",
+          "task_verdict": "FAILURE",
+          "scored_simulated_seconds": 180.0,
+          "policy_calls": 900,
+          "workers_stopped": true,
+          "checkpoint_sha256": "10302a658304a2c4cc2bbb79eda185f50cb74d0bf11bba265af34505b08f1892",
+          "auxiliary_phase_score": 0.0,
+          "auxiliary_success": false,
+          "cli_runtime_snapshot_exact": true
+        },
+        "after": {
+          "execution_status": "completed",
+          "task_verdict": "FAILURE",
+          "scored_simulated_seconds": 180.0,
+          "policy_calls": 900,
+          "workers_stopped": true,
+          "checkpoint_sha256": "10302a658304a2c4cc2bbb79eda185f50cb74d0bf11bba265af34505b08f1892",
+          "auxiliary_phase_score": 0.0,
+          "auxiliary_success": false,
+          "cli_runtime_snapshot_exact": true
+        }
+      },
+      "all_controlled_fields_equal": true,
+      "first_observation_state_shape": [
+        46
+      ],
+      "native_prediction_shape": [
+        30,
+        78
+      ],
+      "pixel_or_trajectory_bitwise_equivalence": false,
+      "report": "XR1-Main-H10-closed-loop-comparison.json"
+    },
+    "Psi0": {
+      "status": "paired_native_execution_and_replay_completed",
+      "checkpoint_kind": "same_actual_after_two_update_native_training_checkpoint",
+      "episodes": {
+        "before": {
+          "execution_status": "completed",
+          "task_verdict": "FAILURE",
+          "scored_simulated_seconds": 180.0,
+          "policy_calls": 900,
+          "workers_stopped": true,
+          "checkpoint_sha256": "fa8bb497757b663ec468edf2c409d7cbd203adb72508cf4912db8d2ced478330",
+          "auxiliary_phase_score": 0.0,
+          "auxiliary_success": false,
+          "cli_runtime_snapshot_exact": true
+        },
+        "after": {
+          "execution_status": "completed",
+          "task_verdict": "FAILURE",
+          "scored_simulated_seconds": 180.0,
+          "policy_calls": 900,
+          "workers_stopped": true,
+          "checkpoint_sha256": "fa8bb497757b663ec468edf2c409d7cbd203adb72508cf4912db8d2ced478330",
+          "auxiliary_phase_score": 0.0,
+          "auxiliary_success": false,
+          "cli_runtime_snapshot_exact": true
+        }
+      },
+      "all_controlled_fields_equal": true,
+      "first_observation_state_shape": [
+        43
+      ],
+      "native_prediction_shape": [
+        30,
+        78
+      ],
+      "pixel_or_trajectory_bitwise_equivalence": false,
+      "report": "Psi0-Main-H10-closed-loop-comparison.json"
+    },
+    "GR00T": {
+      "status": "paired_native_execution_and_replay_completed",
+      "checkpoint_kind": "same_actual_after_two_update_native_training_checkpoint",
+      "episodes": {
+        "before": {
+          "execution_status": "completed",
+          "task_verdict": "FAILURE",
+          "scored_simulated_seconds": 180.0,
+          "policy_calls": 900,
+          "workers_stopped": true,
+          "checkpoint_sha256": "64d1057e611a407373073253808f8dc904d21e169d6f7a8e695264ac6b36814d",
+          "auxiliary_phase_score": 0.0,
+          "auxiliary_success": false,
+          "cli_runtime_snapshot_exact": true
+        },
+        "after": {
+          "execution_status": "completed",
+          "task_verdict": "FAILURE",
+          "scored_simulated_seconds": 180.0,
+          "policy_calls": 900,
+          "workers_stopped": true,
+          "checkpoint_sha256": "64d1057e611a407373073253808f8dc904d21e169d6f7a8e695264ac6b36814d",
+          "auxiliary_phase_score": 0.0,
+          "auxiliary_success": false,
+          "cli_runtime_snapshot_exact": true
+        }
+      },
+      "all_controlled_fields_equal": true,
+      "first_observation_state_shape": [
+        46
+      ],
+      "native_prediction_shape": [
+        40,
+        78
+      ],
+      "pixel_or_trajectory_bitwise_equivalence": false,
+      "report": "GR00T-Main-H10-closed-loop-comparison.json"
+    },
+    "FastWAM": {
+      "status": "native_legacy_pair_new_training_single_and_original_controls_completed; independent_closed_loop_outcomes_vary",
+      "benchmark_wide_acceptance": false,
+      "required_cases": [
+        "Original stride5/native32/physical160 original40000 checkpoint before+after pair",
+        "Actual after-two-update stride1/native32/physical32 standalone full episode; no nonexistent original stride1 equivalence claim"
+      ],
+      "old_stride5": {
+        "checkpoint_kind": "same original40000 full checkpoint",
+        "paired_native_execution_completed": true,
+        "all_control_fields_equal": true,
+        "primary_before": "REVIEW",
+        "primary_after": "REVIEW",
+        "primary_success_before": null,
+        "primary_success_after": null,
+        "auxiliary_phase_before": 42.857142857142854,
+        "auxiliary_phase_after": 0,
+        "phase_score_equivalence_passed": false,
+        "independent_cli_replay_each_exact": true,
+        "report": "FastWAM-stride5-Main-H10-closed-loop-comparison.json",
+        "ordered_900_input_replay": {
+          "status": "completed",
+          "reset_count_per_worker": 1,
+          "calls": 900,
+          "original_current_all_chunks_byte_exact": true,
+          "each_matches_original_stored_chunks_byte_exact": true,
+          "max_absolute_difference": 0.0,
+          "report": "FastWAM-stride5-900-input-sequence-replay-comparison.json",
+          "full_closed_loop_phase_equivalence_inferred": false
+        },
+        "original_full_repeat_status": "completed",
+        "original_full_repeat": {
+          "primary_verdict": "FAILURE",
+          "primary_success": false,
+          "auxiliary_phase_score": 0.0,
+          "policy_calls": 900,
+          "scored_simulated_seconds": 180.0,
+          "all12_control_fields_equal": true,
+          "cli_runtime_snapshot_exact": true,
+          "workers_stopped": true,
+          "report": "FastWAM-stride5-Main-H10-original-repeat-control.json"
+        },
+        "original_workflow_outcome_and_phase_variation_observed": true,
+        "statistical_equivalence_or_cause_inferred": false,
+        "physical_unit_report": "FastWAM-stride5-Main-H10-original-repeat-physical-comparison.json"
+      },
+      "new_stride1": {
+        "checkpoint_kind": "actual after-two-update FastWAM native training checkpoint, stride1; not the original40000 stride5 model",
+        "status": "native_full_episode_and_cli_replay_completed",
+        "policy_calls": 900,
+        "scored_simulated_seconds": 180.0,
+        "primary_verdict": "FAILURE",
+        "auxiliary_phase_score": 0.0,
+        "cli_runtime_snapshot_exact": true,
+        "all_action_values_finite": true,
+        "native_prediction_shape": [
+          32,
+          78
+        ],
+        "original_equivalence_claimed": false,
+        "report": "FastWAM-stride1-Main-H10-native-trained-episode.json"
+      }
+    },
+    "XiaomiXR1": {
+      "status": "not_run_yet",
+      "benchmark_wide_acceptance": false
+    },
+    "pi05": {
+      "status": "not_run_yet",
+      "benchmark_wide_acceptance": false
+    }
+  },
+  "model_task_success_not_inferred_from_execution": true,
+  "original_repeat_report": "XR1-Main-H10-original-repeat-physical-comparison.json",
+  "fresh_installation_reports": [
+    "simulator-provisioning.json",
+    "isaac-conda-provisioning.json"
+  ]
+}

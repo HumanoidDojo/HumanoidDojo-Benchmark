@@ -1,0 +1,66 @@
+{
+  "schema": "humanoiddojo-gripper-native-task-index-binding-v1",
+  "status": "passed_actual_saved_metadata_scope",
+  "rows": [
+    {
+      "profile": "pi05-gripper-tac",
+      "metadata_sha256": "2d38dfbfd1c3ce85919bfaff4bb803c1681df4fad6359ba28b6ebdac58871c73",
+      "saved_task_index_by_public": {
+        "I01": 1,
+        "H05": 0,
+        "O03": 2,
+        "R06": 3
+      },
+      "raw_metadata_modified": false,
+      "model_constructor_called": false
+    },
+    {
+      "profile": "FastWAM-gripper-tac",
+      "metadata_sha256": "2d38dfbfd1c3ce85919bfaff4bb803c1681df4fad6359ba28b6ebdac58871c73",
+      "saved_task_index_by_public": {
+        "I01": 1,
+        "H05": 0,
+        "O03": 2,
+        "R06": 3
+      },
+      "raw_metadata_modified": false,
+      "model_constructor_called": false
+    },
+    {
+      "profile": "XiaomiXR1-gripper-tac",
+      "metadata_sha256": "2d38dfbfd1c3ce85919bfaff4bb803c1681df4fad6359ba28b6ebdac58871c73",
+      "saved_task_index_by_public": {
+        "I01": 1,
+        "H05": 0,
+        "O03": 2,
+        "R06": 3
+      },
+      "raw_metadata_modified": false,
+      "model_constructor_called": false
+    },
+    {
+      "profile": "GR00T-exported-v4-gripper-tac",
+      "metadata_sha256": "2d38dfbfd1c3ce85919bfaff4bb803c1681df4fad6359ba28b6ebdac58871c73",
+      "saved_task_index_by_public": {
+        "I01": 1,
+        "H05": 0,
+        "O03": 2,
+        "R06": 3
+      },
+      "raw_metadata_modified": false,
+      "scope": "CPU original export plus separately linked20 real neural forwards"
+    }
+  ],
+  "source_public_task_prompt_sha256": "3ab6fcced15a1e0e01991720e70dd6155c34175108daa5471d2b0f6527d1dc20",
+  "source_original_task_order": [
+    "H05",
+    "I01",
+    "O03",
+    "R06"
+  ],
+  "public_display_order_not_used_as_training_index": true,
+  "old_R06_index3_unchanged": true,
+  "training_labels_renumbered": false,
+  "closed_loop_accepted": false,
+  "scope": "Correct original saved task-index/prompt binding; no dataset metadata edits or class/policy math changes. Earlier new shim used display position for I01/H05 and rejected them; corrected before any new VLA closed-loop acceptance."
+}

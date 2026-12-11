@@ -1,0 +1,82 @@
+{
+  "schema": "humanoid-clear-github-publication-v1",
+  "published": true,
+  "repository": "https://github.com/GuoErXing/Humanoid_clear",
+  "code_commit": "fc5a1ad104c08a1dcf77b59695d0812797b38415",
+  "code_parent": "ce36d8a1d55078a24b51b471947f7223ce142370",
+  "original_bbe_history_uploaded": false,
+  "anonymous_code_verification": [
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/GuoErXing/Humanoid_clear/fc5a1ad104c08a1dcf77b59695d0812797b38415/README.md",
+      "bytes": 25087,
+      "sha256": "1a1323c530a793194b2c631cc4028083c83a0852a845673b70db4a29d64db15e",
+      "anonymous_download": true,
+      "exact_local_bytes": true
+    },
+    {
+      "path": "docs/ACCEPTANCE.md",
+      "url": "https://raw.githubusercontent.com/GuoErXing/Humanoid_clear/fc5a1ad104c08a1dcf77b59695d0812797b38415/docs/ACCEPTANCE.md",
+      "bytes": 4280,
+      "sha256": "1647d097b48d8e2f1830e9aa8be3fdbe04e3a84008177b1fcd39a6b4030986c0",
+      "anonymous_download": true,
+      "exact_local_bytes": true
+    },
+    {
+      "path": "release/FILES.json",
+      "url": "https://raw.githubusercontent.com/GuoErXing/Humanoid_clear/fc5a1ad104c08a1dcf77b59695d0812797b38415/release/FILES.json",
+      "bytes": 1423418,
+      "sha256": "b7f3022e1989c5781e35a3113448e59b82a422628eb35736b4b50e1d2412de6f",
+      "anonymous_download": true,
+      "exact_local_bytes": true
+    }
+  ],
+  "runtime_release": {
+    "passed": true,
+    "release_url": "https://github.com/GuoErXing/Humanoid_clear/releases/tag/conda-runtime-v1",
+    "is_prerelease": true,
+    "assets": [
+      {
+        "name": "humanoiddojo-sim-cp311-linux-x86_64-v1.zip",
+        "bytes": 107907818,
+        "sha256": "be670fb3dde4a01e1bdb08ad030565d7d189f02ccd96c1fbf11ac785498475b6",
+        "anonymous_download": true,
+        "expected_bytes_and_sha256_matched": true,
+        "verification": "Completed earlier in this same verification run before the second download TLS retry",
+        "url": "https://github.com/GuoErXing/Humanoid_clear/releases/download/conda-runtime-v1/humanoiddojo-sim-cp311-linux-x86_64-v1.zip"
+      },
+      {
+        "name": "humanoiddojo-xiaomi-native-adam-cp311-cu128-v1.zip",
+        "bytes": 3067133,
+        "sha256": "c8146f64b875d88b26374dea9801d96b7c9202d197f1c135f544575d7d48ae31",
+        "anonymous_download": true,
+        "expected_bytes_and_sha256_matched": true,
+        "attempts": 1,
+        "prior_network_errors": [],
+        "url": "https://github.com/GuoErXing/Humanoid_clear/releases/download/conda-runtime-v1/humanoiddojo-xiaomi-native-adam-cp311-cu128-v1.zip"
+      }
+    ],
+    "training_data_or_weights_uploaded": false
+  },
+  "ci": {
+    "run_id": 48729065466,
+    "commit": "fc5a1ad104c08a1dcf77b59695d0812797b38415",
+    "conclusion": "success",
+    "jobs": {
+      "contracts": "success",
+      "native_portability": "success"
+    },
+    "url": "https://github.com/GuoErXing/Humanoid_clear/actions/runs/48729065466"
+  },
+  "training_data_uploaded": false,
+  "model_weights_uploaded": false,
+  "current_quick_acceptance": {
+    "total": 18,
+    "passed": 10,
+    "failed": 8,
+    "pending": 0
+  },
+  "full_behavior_equivalence_confirmed": false,
+  "scope": "Published source and fixed runtime dependencies; no claim of full benchmark equivalence or all training checks passing",
+  "generated_utc": "2026-12-11T06:37:10.402739+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "variant": "fivefinger",
+  "suite": "tac",
+  "tactile": true,
+  "tasks": [
+    "S01",
+    "S02",
+    "S03",
+    "S04"
+  ],
+  "state_dim": 72,
+  "action_dim": 104,
+  "tactile_shape": [
+    2,
+    1,
+    24,
+    32
+  ],
+  "state_contract": "wuji-body29-left20-right20-gravity3",
+  "action_contract": "sonic64-left20-right20",
+  "camera_profile": "wuji-training-rgb-640x480",
+  "horizon": 64,
+  "policy_hz": 50,
+  "actual_training_step": null,
+  "adapter_file": "adapter.py",
+  "class_name": "Adapter",
+  "checkpoint": "/absolute/path/to/your/checkpoint",
+  "checkpoint_files": [
+    "config.json",
+    "model.safetensors"
+  ]
+}

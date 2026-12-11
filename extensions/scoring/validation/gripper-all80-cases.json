@@ -1,0 +1,58 @@
+{
+  "schema": "humanoiddojo-gripper-all-frozen-cases-v1",
+  "status": "passed",
+  "python": "3.12.1",
+  "mujoco": "3.3.1",
+  "numpy": "2.2.5",
+  "tasks": 4,
+  "cases": 80,
+  "protocol": "gripper-archive-phase-completion-v1-20261203",
+  "source_pins": {
+    "robocasa-tools/g1_scoring_observer.py": "bbbd6ea3f85607fbf1c0ecd5bdc485b7170d91905bea7e3377d302b6c4e4bbe4",
+    "robocasa-tools/g1_task_scoring.py": "9f51a89e3e1eea0afa1fefeec6c4240812ecc78c2e4a4803795f504a5e3b2993",
+    "robocasa-tools/g1_phase_completion.py": "5a58508db874ff646caa2ec1ae97fa9e908eafb6221dacacd602cd5ea20cd114",
+    "robocasa-tools/g1_contact_visibility.py": "db028039cfceb80bb60e42120f3de58cb9ba9a9b741ec29c130000bb715d0084",
+    "robocasa-tools/configs/g1_task_scoring_rubric_20261203_industry_contact_settle.json": "9802333a14af17efffa3f15d6fa0a5869c708e1e98160381f5a15dfa13bf090a",
+    "robocasa-tools/configs/g1_task_scoring_thresholds_20261201_unified_equal_weights.json": "f2bee6d989a299f14a06000f2cb612c8b8687771e37580d36deb430d80570054",
+    "robocasa-tools/configs/humanoidbench_task_overrides.json": "f401e8b102b3d633fa379df15426e38825f8a2af027fdc5b98557ccad81dbe93"
+  },
+  "legacy_replay_sha256": "688b77549041aef288aab802c005f67d8b96b6862ea8fe863a13733a52f4ea77",
+  "assets_manifest_sha256": "883318d4ef07efaea7491c00117f0508e2489f7c53293a37cdd14c849672280a",
+  "frozen_task_assets_sha256": "ffbaec5022c3780b73e5cc251c9c254aa7e162aedc42996ad4583af168aa7993",
+  "observations_sha256": "93be88ee5f2f4551ab145ec84670ef4644260e4ca783f42a6e0e39ed8f9c7c7d",
+  "original_vs_native_exact_json": true,
+  "closed_loop_accepted": false,
+  "formal_policy_rollout": false,
+  "terminal_outcome_generated": false,
+  "scope": "All eighty initial identities, state46, original physical observer nonmutation and original archive finalizer vs native CLI. One uncontrolled step per case, no policy/SONIC/renderer or task SR acceptance.",
+  "full_report": "reports/acceptance/gripper-all80-cases-v3/verification.json",
+  "full_report_sha256": "71e529321757885721d12f40973fb2bbf3a3e42cee263b01944d0815fbc9c586",
+  "per_task": [
+    {
+      "task": "H04",
+      "cases": 20,
+      "native_observer_nonmutation": true,
+      "original_vs_native_exact_json": true
+    },
+    {
+      "task": "I01",
+      "cases": 20,
+      "native_observer_nonmutation": true,
+      "original_vs_native_exact_json": true
+    },
+    {
+      "task": "O02",
+      "cases": 20,
+      "native_observer_nonmutation": true,
+      "original_vs_native_exact_json": true
+    },
+    {
+      "task": "R05",
+      "cases": 20,
+      "native_observer_nonmutation": true,
+      "original_vs_native_exact_json": true
+    }
+  ],
+  "imported_original_python_files_verified_against_release_manifest": 27,
+  "probe_source_sha256": "164db9cbfefa8d0085b6ceaa24c0c5ef35e8d391f6f2f353cc397ab8a9e7291b"
+}

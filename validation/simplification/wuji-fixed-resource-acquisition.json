@@ -1,0 +1,71 @@
+{
+  "schema": "humanoiddojo-wuji-fixed-bank-install-v1",
+  "initial_state_version": "fixed-delivery",
+  "archive_sha256": "d6d488a8312d5b9939e53696b7914d158b6800fd5d3ea48ad6902cac4f069c85",
+  "archive_bytes": 1000592294,
+  "files_verified": 868,
+  "source_delivery_sha256": "eb698e5792803e96ad1b8074adc0d6be51085b8ed561cef07e99d26259fe9003",
+  "python_sources": [
+    {
+      "path": "bundle/bootstrap.py",
+      "git_source": "runtime/scene-bundles/fivefinger-cpu/bootstrap.py",
+      "sha256": "c18eae219ec953fa5b83e09a27606b2d0158dac005a216a9861dbd55f9de9b3b",
+      "archive_bytes_exact": true
+    },
+    {
+      "path": "bundle/python/contact_depth.py",
+      "git_source": "runtime/scene-bundles/fivefinger-cpu/python/contact_depth.py",
+      "sha256": "8abb310b412eb8a971edd0cdf9aa3cf7f5e069706eab89ce6630d002eb74b186",
+      "archive_bytes_exact": true
+    },
+    {
+      "path": "bundle/python/fivefinger.py",
+      "git_source": "runtime/scene-bundles/fivefinger-cpu/python/fivefinger.py",
+      "sha256": "5e46637ac6c0116d7f5fc3c02cbfb110375cc73e896393997c01ae115dc21ed4",
+      "archive_bytes_exact": true
+    },
+    {
+      "path": "bundle/python/g1_wuji/__init__.py",
+      "git_source": "runtime/scene-bundles/fivefinger-cpu/python/g1_wuji/__init__.py",
+      "sha256": "47dad5b357a557fcea3fb042d167b2c27cd68bab74b79f8139874c06aebbae98",
+      "archive_bytes_exact": true
+    },
+    {
+      "path": "bundle/python/g1_wuji/tactile.py",
+      "git_source": "runtime/scene-bundles/fivefinger-cpu/python/g1_wuji/tactile.py",
+      "sha256": "d6dde8b1887cdfd564680beda3c2781c8818e48bfcc18b1a3e05a03bc568a9aa",
+      "archive_bytes_exact": true
+    },
+    {
+      "path": "bundle/validate.py",
+      "git_source": "runtime/scene-bundles/fivefinger-cpu/validate.py",
+      "sha256": "d21406fc5ae0412b77d0eb651bc840e02efd2215267de4b6bb8d853cc8a68eb8",
+      "archive_bytes_exact": true
+    },
+    {
+      "path": "bundle/verify.py",
+      "git_source": "runtime/scene-bundles/fivefinger-cpu/verify.py",
+      "sha256": "0ef8cf40addff36b7212765e12a9202a7195eb4be65b167f6e421c6873d9a3d3",
+      "archive_bytes_exact": true
+    }
+  ],
+  "python_source_origin": "Exact frozen Git code; each archived .py must match before copying",
+  "original_delivery_and_task_metadata_unchanged": true,
+  "initial_bytes_transcoded": false,
+  "source_download_receipt_sha256": "e962ea6d0d9f83351042a7e17b62496b2619cfda8de36c4e471bdd8b8fa80c87",
+  "new_preparer_source_sha256": "e9c41209e207cdc23c614070da6070888255884e62f8a17fcb299f5eec6d6299",
+  "cpu_check": {
+    "task_id": "S04",
+    "trial": 0,
+    "physics_steps": 40,
+    "initial_sha256": "1603be8b374cf762c578ab98e8bef588d83295580752298dbc6f3440567b1f67",
+    "live_replay_exact_except_episode_uuid": true,
+    "formal_denominator": 0,
+    "vla_used": false,
+    "gpu_used": false
+  },
+  "scope": "Real immutable b2ba fixed archive, full d6d488 hash and868 per-file hashes; all7 executable Python files exactly equal frozen Git. Original metadata/initial bytes unchanged. Prepared output completed two CPU SONIC ticks plus exact original-stage replay; not VLA/SR.",
+  "models_started_during_preparation": false,
+  "new_download_cli_verified": true,
+  "new_download_receipt_sha256": "dc0b5f579c6b16bea06f2e074452bbe82a3e99248b4ca827e3c1e99888842d3b"
+}

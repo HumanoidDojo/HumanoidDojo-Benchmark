@@ -1,3 +1,5 @@
+> Current native entry points: `python tools/setup_training.py XiaomiXR1`, `python tools/train.py XiaomiXR1`, and `python evaluate.py export --model XiaomiXR1 --checkpoint TRAINING_RUN --output NEW_EXPORT`. Evaluate the exported `model.json` and checkpoint together to retain the saved FPS/horizon. See [Conda evaluation](../../portable/evaluation/README.md) and [migration evidence and remaining acceptance](../../docs/SIMPLIFICATION.md). The records below retain their original validation scope.
+
 # XiaomiXR1 training
 
 Use the independently configured Conda environment. Docker training is no longer exposed.

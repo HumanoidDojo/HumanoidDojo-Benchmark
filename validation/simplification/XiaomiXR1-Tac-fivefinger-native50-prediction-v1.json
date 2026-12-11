@@ -1,0 +1,140 @@
+{
+  "schema": "humanoiddojo-native-xiaomi-tac-prediction-v1",
+  "passed": true,
+  "actual_completed_updates": 50,
+  "strict_reload": {
+    "all_expected_keys_loaded": true,
+    "strict": true,
+    "tensors": 1153,
+    "parameter_elements": 5507309056,
+    "saved_values_dtypes_exact": true,
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "projection_expansion": false,
+    "foundation_weights_not_used": true,
+    "original_core_sha256": "c1ddb44748f1d1270a1bc8783ab6c448003aeff0b2bb851b9d14ff46e4bf49bf",
+    "original_core_path": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xiaomi_wuji_tac_native50_v2_after/source/project/jobs/xiaomi_xr1_oden50_40k_20261130/code/xr1/mibot/models/VLA/XR1.py",
+    "actual_completed_updates": 50,
+    "scheduler_steps": 40000,
+    "state_dim": 72,
+    "physical_action_dim": 104,
+    "horizon": 30,
+    "tactile": true,
+    "original_tactile_sources": {
+      "tactile_extension.py": "a330e6af478b019d9ac7a8ed3a0c9778dd4aaff3f61945f7776e22263a5e6b35",
+      "tactile_token_encoder.py": "e105d02b0364cbf74da7d8fa951667fe142f419e203b54410d213adb1104b189",
+      "bench2dex_fusion.py": "7ef7d5f1d489ae536fa1ba6817d94b587991c5781e0a52cfe72a839b0978558a"
+    },
+    "tactile_encoder_tensors": 10,
+    "tactile_fusion_tensors": 8,
+    "precision": "Original OLD constructor and deploy load_model global BF16; original auto_cast forward",
+    "optimizer_updates": 0
+  },
+  "cases": [
+    {
+      "index": 187,
+      "frame": 187,
+      "prompt": "Walk forward to the oden cooker and turn left. Pinch the bamboo stick of the beef meatball skewer in the lower-right corner of the target compartment and lift it. Place it into the red paper tube on the right-hand side",
+      "state_sha256": "e0b8e34d6ddaab4fc689c7c942ee4deffc639f9e3eae8157e7dd95cd9f222bed",
+      "rgb_sha256": "9cdbba5d472d44af19cf7583f8faf593ce7aba16f9edab642ccf7daf310000d3",
+      "tactile_nonzero": 10,
+      "shape": [
+        30,
+        104
+      ],
+      "all_finite": true,
+      "repeat_max_abs": 0.0,
+      "masked_vs_masked_zero_max_abs": 0.0,
+      "real_vs_zero_max_abs": 0.0,
+      "action_sha256": {
+        "real": "2a8683bae18615d4866ff68cd5000f6c74fb926c4beff023f4172d25c0f97cad",
+        "repeat": "2a8683bae18615d4866ff68cd5000f6c74fb926c4beff023f4172d25c0f97cad",
+        "zero": "2a8683bae18615d4866ff68cd5000f6c74fb926c4beff023f4172d25c0f97cad",
+        "masked": "56253afa86defdd1dc82c3142fbbe6fd0f3ee81db061ef68f949e3e25a710f4f",
+        "masked_zero": "56253afa86defdd1dc82c3142fbbe6fd0f3ee81db061ef68f949e3e25a710f4f"
+      }
+    },
+    {
+      "index": 22819,
+      "frame": 163,
+      "prompt": "Walk forward to the grill and turn left. Grasp the bamboo stick of the rightmost sausage skewer. Lift the skewer off the sausage grill and place it in the tray on the right.",
+      "state_sha256": "c2ae9cdb6c188994c2021f80f775eccdb905d16e885f85b7e8a9f9f44f401074",
+      "rgb_sha256": "06dfa3ce8773ca16ba56b716cc06d77dacf0fa96e72a34ee6dbb9d265bf52bfd",
+      "tactile_nonzero": 2,
+      "shape": [
+        30,
+        104
+      ],
+      "all_finite": true,
+      "repeat_max_abs": 0.0,
+      "masked_vs_masked_zero_max_abs": 0.0,
+      "real_vs_zero_max_abs": 0.0,
+      "action_sha256": {
+        "real": "c059fc29d51c669eabb7bf9be8e1bea1e06b547daa2b82f3b71fcce189ef45c0",
+        "repeat": "c059fc29d51c669eabb7bf9be8e1bea1e06b547daa2b82f3b71fcce189ef45c0",
+        "zero": "c059fc29d51c669eabb7bf9be8e1bea1e06b547daa2b82f3b71fcce189ef45c0",
+        "masked": "76b3563f43009e866a1f83964e22518933c6aee6be50f934f85f39baa7718337",
+        "masked_zero": "76b3563f43009e866a1f83964e22518933c6aee6be50f934f85f39baa7718337"
+      }
+    },
+    {
+      "index": 56833,
+      "frame": 663,
+      "prompt": "Start in front of the short side of the counter. Pick up the dustpan with your left hand and the broom with your right hand. Turn around to your right and walk to the white table to the right of your initial facing direction. Sweep the white paper ball into the dustpan.",
+      "state_sha256": "45b8276f74565129c0cabb61f3570621a94d296bf2ef24f3bdeeaedeef0457ed",
+      "rgb_sha256": "cf45c8c4959b4e6ec4963f77773ee9ec967317a232d523a3863156001eb78324",
+      "tactile_nonzero": 25,
+      "shape": [
+        30,
+        104
+      ],
+      "all_finite": true,
+      "repeat_max_abs": 0.0,
+      "masked_vs_masked_zero_max_abs": 0.0,
+      "real_vs_zero_max_abs": 0.0,
+      "action_sha256": {
+        "real": "ababea6d8238f6d6af7d90a79a427d073ebeddaf6b93f71199d46532f860a33d",
+        "repeat": "ababea6d8238f6d6af7d90a79a427d073ebeddaf6b93f71199d46532f860a33d",
+        "zero": "ababea6d8238f6d6af7d90a79a427d073ebeddaf6b93f71199d46532f860a33d",
+        "masked": "0b43fff4b92321967b9817519959348595ec0b70c546fead1552be933cb43663",
+        "masked_zero": "0b43fff4b92321967b9817519959348595ec0b70c546fead1552be933cb43663"
+      }
+    },
+    {
+      "index": 96397,
+      "frame": 600,
+      "prompt": "Walk forward to the coffee machine and turn left. Pinch a sugar cube from the bowl with your thumb and index finger, place it into the cup containing coffee, and release it.",
+      "state_sha256": "074cb8913de304187b062223374694dffd1450504610dce47c67e71ff35cd5c5",
+      "rgb_sha256": "746fbd38e9047a83ab36d917539f982799a68a6fe447c77294ace407e560a233",
+      "tactile_nonzero": 11,
+      "shape": [
+        30,
+        104
+      ],
+      "all_finite": true,
+      "repeat_max_abs": 0.0,
+      "masked_vs_masked_zero_max_abs": 0.0,
+      "real_vs_zero_max_abs": 0.0,
+      "action_sha256": {
+        "real": "ebd203108afb9ae68293aee84eaab4e3d5303cadbae35853993cdf2dc9327b8c",
+        "repeat": "ebd203108afb9ae68293aee84eaab4e3d5303cadbae35853993cdf2dc9327b8c",
+        "zero": "ebd203108afb9ae68293aee84eaab4e3d5303cadbae35853993cdf2dc9327b8c",
+        "masked": "c557099bcdbe7ab3add82dd40d9e81af2380da5e6f236dfb080fd994f878586d",
+        "masked_zero": "c557099bcdbe7ab3add82dd40d9e81af2380da5e6f236dfb080fd994f878586d"
+      }
+    }
+  ],
+  "all_four_task_values_have_visible_effect": false,
+  "parameter_versions_unchanged": true,
+  "original_flow_steps": 5,
+  "physical_gpu": 3,
+  "peak_allocated_bytes": 11086181376,
+  "elapsed_seconds": 100.34650726383552,
+  "optimizer_updates": 0,
+  "closed_loop": false,
+  "scoring": false,
+  "hardware": false,
+  "loader_sha256": "f2267c0c625a21832e9b8c3dcfd0802afcf7a687323c83116a2bb909c3d6ae8f",
+  "actions_sha256": "b99188452323b134283b3935851a1b7400a0de8604d33d312baefd9885a7331f",
+  "scope": "Actual complete saved Tac weights and four current observations; finite/repeat/mask admission separated from tactile sensitivity and training equivalence"
+}

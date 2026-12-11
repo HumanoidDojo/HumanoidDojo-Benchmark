@@ -1,0 +1,4791 @@
+{
+  "passed": true,
+  "added_support": true,
+  "original_complete_gripper_baseline": false,
+  "model": "XR1",
+  "loading": {
+    "base": {
+      "passed": true,
+      "state_tensors": 815,
+      "same_shape_exact_tensors": 811,
+      "expanded": [
+        {
+          "name": "stage2_model.state_proj.weight",
+          "original_shape": [
+            1024,
+            32
+          ],
+          "initialized_shape": [
+            1024,
+            46
+          ],
+          "retained_source_exact": true,
+          "new_region_exact_zero": true,
+          "new_elements": 14336
+        },
+        {
+          "name": "stage2_model.action_in_proj.weight",
+          "original_shape": [
+            1024,
+            32
+          ],
+          "initialized_shape": [
+            1024,
+            78
+          ],
+          "retained_source_exact": true,
+          "new_region_exact_zero": true,
+          "new_elements": 47104
+        },
+        {
+          "name": "stage2_model.action_out_proj.weight",
+          "original_shape": [
+            32,
+            1024
+          ],
+          "initialized_shape": [
+            78,
+            1024
+          ],
+          "retained_source_exact": true,
+          "new_region_exact_zero": true,
+          "new_elements": 47104
+        },
+        {
+          "name": "stage2_model.action_out_proj.bias",
+          "original_shape": [
+            32
+          ],
+          "initialized_shape": [
+            78
+          ],
+          "retained_source_exact": true,
+          "new_region_exact_zero": true,
+          "new_elements": 46
+        }
+      ],
+      "ignored_source_tensors": 658,
+      "ignored_source_prefixes": [
+        "stage1_model.",
+        "stage2_model.latent_queries.",
+        "stage2_model.latent_action_queries.",
+        "stage2_model.latent_img_queries.",
+        "stage2_model.latent_token_out_proj."
+      ],
+      "all_loaded_regions_exact": true,
+      "all_saved_dtypes_retained": true,
+      "no_meta_tensors": true,
+      "arbitrary_missing_or_randomly_initialized_parameters": false
+    },
+    "original_loading": {
+      "matched_tensors": 815,
+      "expanded_projections": [
+        {
+          "name": "stage2_model.state_proj.weight",
+          "pretrained_shape": [
+            1024,
+            32
+          ],
+          "training_shape": [
+            1024,
+            46
+          ]
+        },
+        {
+          "name": "stage2_model.action_in_proj.weight",
+          "pretrained_shape": [
+            1024,
+            32
+          ],
+          "training_shape": [
+            1024,
+            78
+          ]
+        },
+        {
+          "name": "stage2_model.action_out_proj.weight",
+          "pretrained_shape": [
+            32,
+            1024
+          ],
+          "training_shape": [
+            78,
+            1024
+          ]
+        },
+        {
+          "name": "stage2_model.action_out_proj.bias",
+          "pretrained_shape": [
+            32
+          ],
+          "training_shape": [
+            78
+          ]
+        }
+      ],
+      "unused_stage1_and_latent_supervision_tensors": 658,
+      "stage1_supervised": false,
+      "state_dim": 46,
+      "action_dim": 78,
+      "total_parameters": 3614919486,
+      "trainable_parameters": 3614919486,
+      "tactile_tokens": 8,
+      "tactile_width": 2048,
+      "added_point66": true,
+      "original_complete_gripper_baseline": false
+    },
+    "binding": {
+      "original_main_sha256": "7208600fb181fce9bbdd6aaec59de38c5d222254c9b44b71bb5bbd4927762b89",
+      "changes": [
+        {
+          "old": "ds.metadata()['state_dim'] == 72",
+          "new": "ds.metadata()['state_dim'] == cfg['state_dim']"
+        },
+        {
+          "old": "ds.fps == 50 and len(ds) == 231618 and (cfg['horizon'] == 30) and (cfg['effective_batch_size'] == 128)",
+          "new": "ds.fps == 50 and len(ds) == cfg['expected_frames'] and cfg['horizon'] == 30 and cfg['effective_batch_size'] == 128"
+        },
+        {
+          "old": "batch['action'].shape == (16, cfg['horizon'], 104)",
+          "new": "batch['action'].shape == (16, cfg['horizon'], cfg['action_dim'])"
+        },
+        {
+          "old": "batch['tactile'].shape == (16, 2, 1, 24, 32)",
+          "new": "batch['tactile'].shape == (16, 2, 1, 3, 11)"
+        }
+      ],
+      "loss_optimizer_scheduler_save_bodies_changed": false,
+      "original_source_bytes_changed": false
+    }
+  },
+  "cases": [
+    {
+      "contact": {
+        "task": "H05",
+        "episode": 29,
+        "frame": 496,
+        "index": 39988,
+        "depth_sum": 0.06349559128284454,
+        "nonzero": 3
+      },
+      "native_loss": 2.5505354404449463,
+      "loss_encoder_inputs": [
+        {
+          "shape": [
+            1,
+            2,
+            1,
+            3,
+            11
+          ],
+          "sum": 0.06349559128284454,
+          "nonzero": 3,
+          "sha256": "d3cb3f4360bf68d79edc1d46daf30e558bb658d165d0bc62022db3e41e7c12fe"
+        }
+      ],
+      "loss_fusion_inputs": [
+        {
+          "action_shape": [
+            1,
+            30,
+            1024
+          ],
+          "tokens_shape": [
+            1,
+            8,
+            2048
+          ],
+          "presence": [
+            [
+              true,
+              true
+            ]
+          ],
+          "enabled": true
+        }
+      ],
+      "modes": {
+        "real": {
+          "shape": [
+            30,
+            78
+          ],
+          "finite": true,
+          "sha256": "aa856020c2895f1c1890566e2a2bc7e9db96d55642d1ed19f1f88169a126d169",
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                3,
+                11
+              ],
+              "sum": 0.06349559128284454,
+              "nonzero": 3,
+              "sha256": "d3cb3f4360bf68d79edc1d46daf30e558bb658d165d0bc62022db3e41e7c12fe"
+            }
+          ],
+          "fusion_inputs": [
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            }
+          ]
+        },
+        "repeat": {
+          "shape": [
+            30,
+            78
+          ],
+          "finite": true,
+          "sha256": "aa856020c2895f1c1890566e2a2bc7e9db96d55642d1ed19f1f88169a126d169",
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                3,
+                11
+              ],
+              "sum": 0.06349559128284454,
+              "nonzero": 3,
+              "sha256": "d3cb3f4360bf68d79edc1d46daf30e558bb658d165d0bc62022db3e41e7c12fe"
+            }
+          ],
+          "fusion_inputs": [
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            }
+          ]
+        },
+        "zero": {
+          "shape": [
+            30,
+            78
+          ],
+          "finite": true,
+          "sha256": "aa856020c2895f1c1890566e2a2bc7e9db96d55642d1ed19f1f88169a126d169",
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                3,
+                11
+              ],
+              "sum": 0.0,
+              "nonzero": 0,
+              "sha256": "44b8aa4d28701168922acf61435ea4bb442f97b0b14ad7a2510ed68874ee2a72"
+            }
+          ],
+          "fusion_inputs": [
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            }
+          ]
+        },
+        "masked": {
+          "shape": [
+            30,
+            78
+          ],
+          "finite": true,
+          "sha256": "aa856020c2895f1c1890566e2a2bc7e9db96d55642d1ed19f1f88169a126d169",
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                3,
+                11
+              ],
+              "sum": 0.06349559128284454,
+              "nonzero": 3,
+              "sha256": "d3cb3f4360bf68d79edc1d46daf30e558bb658d165d0bc62022db3e41e7c12fe"
+            }
+          ],
+          "fusion_inputs": [
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            }
+          ]
+        },
+        "zero_modulation": {
+          "shape": [
+            30,
+            78
+          ],
+          "finite": true,
+          "sha256": "aa856020c2895f1c1890566e2a2bc7e9db96d55642d1ed19f1f88169a126d169",
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                3,
+                11
+              ],
+              "sum": 0.06349559128284454,
+              "nonzero": 3,
+              "sha256": "d3cb3f4360bf68d79edc1d46daf30e558bb658d165d0bc62022db3e41e7c12fe"
+            }
+          ],
+          "fusion_inputs": [
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            }
+          ]
+        },
+        "no_tactile_base": {
+          "shape": [
+            30,
+            78
+          ],
+          "finite": true,
+          "sha256": "aa856020c2895f1c1890566e2a2bc7e9db96d55642d1ed19f1f88169a126d169",
+          "encoder_inputs": [],
+          "fusion_inputs": []
+        }
+      },
+      "real_mode_max_abs": {
+        "real": 0.0,
+        "repeat": 0.0,
+        "zero": 0.0,
+        "masked": 0.0,
+        "zero_modulation": 0.0,
+        "no_tactile_base": 0.0
+      },
+      "initial_zero_gate_no_tactile_value_effect_expected": true
+    },
+    {
+      "contact": {
+        "task": "I01",
+        "episode": 45,
+        "frame": 682,
+        "index": 63616,
+        "depth_sum": 0.12897366285324097,
+        "nonzero": 2
+      },
+      "native_loss": 1.7197675704956055,
+      "loss_encoder_inputs": [
+        {
+          "shape": [
+            1,
+            2,
+            1,
+            3,
+            11
+          ],
+          "sum": 0.12897366285324097,
+          "nonzero": 2,
+          "sha256": "bec0b6ee763e7b345c5e58437e07efc2b09c6b93bde05d31f9834b37b35e16eb"
+        }
+      ],
+      "loss_fusion_inputs": [
+        {
+          "action_shape": [
+            1,
+            30,
+            1024
+          ],
+          "tokens_shape": [
+            1,
+            8,
+            2048
+          ],
+          "presence": [
+            [
+              true,
+              true
+            ]
+          ],
+          "enabled": true
+        }
+      ],
+      "modes": {
+        "real": {
+          "shape": [
+            30,
+            78
+          ],
+          "finite": true,
+          "sha256": "02c1ecc76757c42991f556d84d8e0ccf899c036b9d267b842d44d6019e89a700",
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                3,
+                11
+              ],
+              "sum": 0.12897366285324097,
+              "nonzero": 2,
+              "sha256": "bec0b6ee763e7b345c5e58437e07efc2b09c6b93bde05d31f9834b37b35e16eb"
+            }
+          ],
+          "fusion_inputs": [
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            }
+          ]
+        },
+        "repeat": {
+          "shape": [
+            30,
+            78
+          ],
+          "finite": true,
+          "sha256": "02c1ecc76757c42991f556d84d8e0ccf899c036b9d267b842d44d6019e89a700",
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                3,
+                11
+              ],
+              "sum": 0.12897366285324097,
+              "nonzero": 2,
+              "sha256": "bec0b6ee763e7b345c5e58437e07efc2b09c6b93bde05d31f9834b37b35e16eb"
+            }
+          ],
+          "fusion_inputs": [
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            }
+          ]
+        },
+        "zero": {
+          "shape": [
+            30,
+            78
+          ],
+          "finite": true,
+          "sha256": "02c1ecc76757c42991f556d84d8e0ccf899c036b9d267b842d44d6019e89a700",
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                3,
+                11
+              ],
+              "sum": 0.0,
+              "nonzero": 0,
+              "sha256": "44b8aa4d28701168922acf61435ea4bb442f97b0b14ad7a2510ed68874ee2a72"
+            }
+          ],
+          "fusion_inputs": [
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            }
+          ]
+        },
+        "masked": {
+          "shape": [
+            30,
+            78
+          ],
+          "finite": true,
+          "sha256": "02c1ecc76757c42991f556d84d8e0ccf899c036b9d267b842d44d6019e89a700",
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                3,
+                11
+              ],
+              "sum": 0.12897366285324097,
+              "nonzero": 2,
+              "sha256": "bec0b6ee763e7b345c5e58437e07efc2b09c6b93bde05d31f9834b37b35e16eb"
+            }
+          ],
+          "fusion_inputs": [
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            }
+          ]
+        },
+        "zero_modulation": {
+          "shape": [
+            30,
+            78
+          ],
+          "finite": true,
+          "sha256": "02c1ecc76757c42991f556d84d8e0ccf899c036b9d267b842d44d6019e89a700",
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                3,
+                11
+              ],
+              "sum": 0.12897366285324097,
+              "nonzero": 2,
+              "sha256": "bec0b6ee763e7b345c5e58437e07efc2b09c6b93bde05d31f9834b37b35e16eb"
+            }
+          ],
+          "fusion_inputs": [
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            }
+          ]
+        },
+        "no_tactile_base": {
+          "shape": [
+            30,
+            78
+          ],
+          "finite": true,
+          "sha256": "02c1ecc76757c42991f556d84d8e0ccf899c036b9d267b842d44d6019e89a700",
+          "encoder_inputs": [],
+          "fusion_inputs": []
+        }
+      },
+      "real_mode_max_abs": {
+        "real": 0.0,
+        "repeat": 0.0,
+        "zero": 0.0,
+        "masked": 0.0,
+        "zero_modulation": 0.0,
+        "no_tactile_base": 0.0
+      },
+      "initial_zero_gate_no_tactile_value_effect_expected": true
+    },
+    {
+      "contact": {
+        "task": "O03",
+        "episode": 16,
+        "frame": 672,
+        "index": 11372,
+        "depth_sum": 0.16280488669872284,
+        "nonzero": 3
+      },
+      "native_loss": 2.14461350440979,
+      "loss_encoder_inputs": [
+        {
+          "shape": [
+            1,
+            2,
+            1,
+            3,
+            11
+          ],
+          "sum": 0.16280488669872284,
+          "nonzero": 3,
+          "sha256": "b26d195b9ffe97692c291f3b2a83f14ee5b47a2d3092a8165883c94a913e407f"
+        }
+      ],
+      "loss_fusion_inputs": [
+        {
+          "action_shape": [
+            1,
+            30,
+            1024
+          ],
+          "tokens_shape": [
+            1,
+            8,
+            2048
+          ],
+          "presence": [
+            [
+              true,
+              true
+            ]
+          ],
+          "enabled": true
+        }
+      ],
+      "modes": {
+        "real": {
+          "shape": [
+            30,
+            78
+          ],
+          "finite": true,
+          "sha256": "fb2b59ea07edc26060ebef2897de5723da97e1d4f6581ae31daea8f4341a3826",
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                3,
+                11
+              ],
+              "sum": 0.16280488669872284,
+              "nonzero": 3,
+              "sha256": "b26d195b9ffe97692c291f3b2a83f14ee5b47a2d3092a8165883c94a913e407f"
+            }
+          ],
+          "fusion_inputs": [
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            }
+          ]
+        },
+        "repeat": {
+          "shape": [
+            30,
+            78
+          ],
+          "finite": true,
+          "sha256": "fb2b59ea07edc26060ebef2897de5723da97e1d4f6581ae31daea8f4341a3826",
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                3,
+                11
+              ],
+              "sum": 0.16280488669872284,
+              "nonzero": 3,
+              "sha256": "b26d195b9ffe97692c291f3b2a83f14ee5b47a2d3092a8165883c94a913e407f"
+            }
+          ],
+          "fusion_inputs": [
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            }
+          ]
+        },
+        "zero": {
+          "shape": [
+            30,
+            78
+          ],
+          "finite": true,
+          "sha256": "fb2b59ea07edc26060ebef2897de5723da97e1d4f6581ae31daea8f4341a3826",
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                3,
+                11
+              ],
+              "sum": 0.0,
+              "nonzero": 0,
+              "sha256": "44b8aa4d28701168922acf61435ea4bb442f97b0b14ad7a2510ed68874ee2a72"
+            }
+          ],
+          "fusion_inputs": [
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            }
+          ]
+        },
+        "masked": {
+          "shape": [
+            30,
+            78
+          ],
+          "finite": true,
+          "sha256": "fb2b59ea07edc26060ebef2897de5723da97e1d4f6581ae31daea8f4341a3826",
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                3,
+                11
+              ],
+              "sum": 0.16280488669872284,
+              "nonzero": 3,
+              "sha256": "b26d195b9ffe97692c291f3b2a83f14ee5b47a2d3092a8165883c94a913e407f"
+            }
+          ],
+          "fusion_inputs": [
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            }
+          ]
+        },
+        "zero_modulation": {
+          "shape": [
+            30,
+            78
+          ],
+          "finite": true,
+          "sha256": "fb2b59ea07edc26060ebef2897de5723da97e1d4f6581ae31daea8f4341a3826",
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                3,
+                11
+              ],
+              "sum": 0.16280488669872284,
+              "nonzero": 3,
+              "sha256": "b26d195b9ffe97692c291f3b2a83f14ee5b47a2d3092a8165883c94a913e407f"
+            }
+          ],
+          "fusion_inputs": [
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            }
+          ]
+        },
+        "no_tactile_base": {
+          "shape": [
+            30,
+            78
+          ],
+          "finite": true,
+          "sha256": "fb2b59ea07edc26060ebef2897de5723da97e1d4f6581ae31daea8f4341a3826",
+          "encoder_inputs": [],
+          "fusion_inputs": []
+        }
+      },
+      "real_mode_max_abs": {
+        "real": 0.0,
+        "repeat": 0.0,
+        "zero": 0.0,
+        "masked": 0.0,
+        "zero_modulation": 0.0,
+        "no_tactile_base": 0.0
+      },
+      "initial_zero_gate_no_tactile_value_effect_expected": true
+    },
+    {
+      "contact": {
+        "task": "R06",
+        "episode": 35,
+        "frame": 1502,
+        "index": 51700,
+        "depth_sum": 0.04416896402835846,
+        "nonzero": 3
+      },
+      "native_loss": 1.488306999206543,
+      "loss_encoder_inputs": [
+        {
+          "shape": [
+            1,
+            2,
+            1,
+            3,
+            11
+          ],
+          "sum": 0.04416896402835846,
+          "nonzero": 3,
+          "sha256": "9cbdda43221da7b014f678a92131352b79186c1d7cf5623e58c666ee11a63ae1"
+        }
+      ],
+      "loss_fusion_inputs": [
+        {
+          "action_shape": [
+            1,
+            30,
+            1024
+          ],
+          "tokens_shape": [
+            1,
+            8,
+            2048
+          ],
+          "presence": [
+            [
+              true,
+              true
+            ]
+          ],
+          "enabled": true
+        }
+      ],
+      "modes": {
+        "real": {
+          "shape": [
+            30,
+            78
+          ],
+          "finite": true,
+          "sha256": "c0d1235896d81e96f6aaa0ea432e35e4dd4dcae3669f30d61f76edc1751e13f7",
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                3,
+                11
+              ],
+              "sum": 0.04416896402835846,
+              "nonzero": 3,
+              "sha256": "9cbdda43221da7b014f678a92131352b79186c1d7cf5623e58c666ee11a63ae1"
+            }
+          ],
+          "fusion_inputs": [
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            }
+          ]
+        },
+        "repeat": {
+          "shape": [
+            30,
+            78
+          ],
+          "finite": true,
+          "sha256": "c0d1235896d81e96f6aaa0ea432e35e4dd4dcae3669f30d61f76edc1751e13f7",
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                3,
+                11
+              ],
+              "sum": 0.04416896402835846,
+              "nonzero": 3,
+              "sha256": "9cbdda43221da7b014f678a92131352b79186c1d7cf5623e58c666ee11a63ae1"
+            }
+          ],
+          "fusion_inputs": [
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            }
+          ]
+        },
+        "zero": {
+          "shape": [
+            30,
+            78
+          ],
+          "finite": true,
+          "sha256": "c0d1235896d81e96f6aaa0ea432e35e4dd4dcae3669f30d61f76edc1751e13f7",
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                3,
+                11
+              ],
+              "sum": 0.0,
+              "nonzero": 0,
+              "sha256": "44b8aa4d28701168922acf61435ea4bb442f97b0b14ad7a2510ed68874ee2a72"
+            }
+          ],
+          "fusion_inputs": [
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": true
+            }
+          ]
+        },
+        "masked": {
+          "shape": [
+            30,
+            78
+          ],
+          "finite": true,
+          "sha256": "c0d1235896d81e96f6aaa0ea432e35e4dd4dcae3669f30d61f76edc1751e13f7",
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                3,
+                11
+              ],
+              "sum": 0.04416896402835846,
+              "nonzero": 3,
+              "sha256": "9cbdda43221da7b014f678a92131352b79186c1d7cf5623e58c666ee11a63ae1"
+            }
+          ],
+          "fusion_inputs": [
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  false,
+                  false
+                ]
+              ],
+              "enabled": true
+            }
+          ]
+        },
+        "zero_modulation": {
+          "shape": [
+            30,
+            78
+          ],
+          "finite": true,
+          "sha256": "c0d1235896d81e96f6aaa0ea432e35e4dd4dcae3669f30d61f76edc1751e13f7",
+          "encoder_inputs": [
+            {
+              "shape": [
+                1,
+                2,
+                1,
+                3,
+                11
+              ],
+              "sum": 0.04416896402835846,
+              "nonzero": 3,
+              "sha256": "9cbdda43221da7b014f678a92131352b79186c1d7cf5623e58c666ee11a63ae1"
+            }
+          ],
+          "fusion_inputs": [
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            },
+            {
+              "action_shape": [
+                1,
+                30,
+                1024
+              ],
+              "tokens_shape": [
+                1,
+                8,
+                2048
+              ],
+              "presence": [
+                [
+                  true,
+                  true
+                ]
+              ],
+              "enabled": false
+            }
+          ]
+        },
+        "no_tactile_base": {
+          "shape": [
+            30,
+            78
+          ],
+          "finite": true,
+          "sha256": "c0d1235896d81e96f6aaa0ea432e35e4dd4dcae3669f30d61f76edc1751e13f7",
+          "encoder_inputs": [],
+          "fusion_inputs": []
+        }
+      },
+      "real_mode_max_abs": {
+        "real": 0.0,
+        "repeat": 0.0,
+        "zero": 0.0,
+        "masked": 0.0,
+        "zero_modulation": 0.0,
+        "no_tactile_base": 0.0
+      },
+      "initial_zero_gate_no_tactile_value_effect_expected": true
+    }
+  ],
+  "backward": {
+    "new_module_gradients": {
+      "stage2_model.tactile_encoder.queries": 0.0,
+      "stage2_model.tactile_encoder.point_mlp.0.weight": 0.0,
+      "stage2_model.tactile_encoder.point_mlp.0.bias": 0.0,
+      "stage2_model.tactile_encoder.point_mlp.2.weight": 0.0,
+      "stage2_model.tactile_encoder.point_mlp.2.bias": 0.0,
+      "stage2_model.tactile_encoder.taxel_embedding.weight": 0.0,
+      "stage2_model.tactile_encoder.sensor_embedding.weight": 0.0,
+      "stage2_model.tactile_encoder.point_attention.in_proj_weight": 0.0,
+      "stage2_model.tactile_encoder.point_attention.in_proj_bias": 0.0,
+      "stage2_model.tactile_encoder.point_attention.out_proj.weight": 0.0,
+      "stage2_model.tactile_encoder.point_attention.out_proj.bias": 0.0,
+      "stage2_model.tactile_encoder.output_projection.weight": 0.0,
+      "stage2_model.tactile_encoder.output_projection.bias": 0.0,
+      "stage2_model.tactile_fusion.query_norm.weight": 0.0,
+      "stage2_model.tactile_fusion.query_norm.bias": 0.0,
+      "stage2_model.tactile_fusion.key_norm.weight": 0.0,
+      "stage2_model.tactile_fusion.key_norm.bias": 0.0,
+      "stage2_model.tactile_fusion.cross_attn.q_proj_weight": 0.0,
+      "stage2_model.tactile_fusion.cross_attn.k_proj_weight": 0.0,
+      "stage2_model.tactile_fusion.cross_attn.v_proj_weight": 0.0,
+      "stage2_model.tactile_fusion.cross_attn.in_proj_bias": 0.0,
+      "stage2_model.tactile_fusion.cross_attn.out_proj.weight": 4.935529708862305,
+      "stage2_model.tactile_fusion.cross_attn.out_proj.bias": 0.7250574827194214
+    },
+    "missing_trainable_gradients": [
+      "stage2_model.paligemma_with_expert.paligemma.language_model.model.layers.17.self_attn.o_proj.weight",
+      "stage2_model.paligemma_with_expert.paligemma.language_model.model.layers.17.mlp.gate_proj.weight",
+      "stage2_model.paligemma_with_expert.paligemma.language_model.model.layers.17.mlp.up_proj.weight",
+      "stage2_model.paligemma_with_expert.paligemma.language_model.model.layers.17.mlp.down_proj.weight",
+      "stage2_model.paligemma_with_expert.paligemma.language_model.model.layers.17.post_attention_layernorm.weight",
+      "stage2_model.paligemma_with_expert.paligemma.language_model.model.norm.weight",
+      "stage2_model.paligemma_with_expert.gemma_expert.lm_head.weight"
+    ],
+    "encoder_zero_gradient_expected_at_original_zero_gate": true,
+    "optimizer_created": false,
+    "optimizer_updates": 0
+  },
+  "parameter_versions_unchanged": true,
+  "original_zero_gate_remains_zero": true,
+  "optimizer_created": false,
+  "optimizer_updates": 0,
+  "parameter_dtypes": [
+    "torch.float32"
+  ],
+  "original_buffers": {
+    "stage2_model.paligemma_with_expert.paligemma.vision_tower.vision_model.embeddings.position_ids": {
+      "dtype": "torch.int64",
+      "shape": [
+        1,
+        256
+      ]
+    },
+    "stage2_model.paligemma_with_expert.paligemma.language_model.model.rotary_emb.inv_freq": {
+      "dtype": "torch.float32",
+      "shape": [
+        128
+      ]
+    },
+    "stage2_model.paligemma_with_expert.gemma_expert.model.rotary_emb.inv_freq": {
+      "dtype": "torch.float32",
+      "shape": [
+        128
+      ]
+    }
+  },
+  "accepted_cpu_report_sha256": "b10a0cc94562d281f905c1be605b118604d97c2894db54015249c67780f84b32",
+  "source_worker_sha256": "10ae0cf107801ec4603ebacfa7174fd924b203e0c287239eb56210c6d0f1a097",
+  "physical_gpu": "3",
+  "cuda_device_count": 1,
+  "peak_allocated_gib": 29.087224006652832,
+  "peak_reserved_gib": 31.201171875,
+  "elapsed_seconds": 125.46352173294872,
+  "fresh_formal_training_passed": false,
+  "checkpoint_saved": false,
+  "checkpoint_reload_validated": false,
+  "scoring": false,
+  "hardware_connected": false,
+  "scope": "Added point66 recipe: actual warmstart, four diagnostic native losses/actions and one native backward; no formal first batch or optimizer update, and no learned tactile-effect claim."
+}

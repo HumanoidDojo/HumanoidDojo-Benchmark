@@ -136,12 +136,31 @@ def main():
     sys.modules['compact_recorder'] = types.SimpleNamespace(CompactRecorder=DenseRecorder)
     from collect_trial import collect
     output = Path(request['run_dir'])/'simulation'
+    restore_stage = None
+    stage_error = None
+    try:
+        import outcome_monitor
+        from stage_observer import install_outcome_tap
+        restore_stage = install_outcome_tap(outcome_monitor, config['scoring_dir'])
+    except Exception as error:
+        # Stage evidence is auxiliary. A missing package or failed source check
+        # never changes the original terminal protocol or prevents collection.
+        stage_error = type(error).__name__+': '+str(error)
     try:
         collect(types.SimpleNamespace(config=request['capture_config'], checkpoint=request['checkpoint_descriptor'],
                 task=request['internal_task'], trial=request['trial'], output=str(output),
-                policy_socket='/exchange/policy.sock', progress=str(Path(request['run_dir'])/'progress.json'),
+                policy_socket=request.get('policy_socket', '/exchange/policy.sock'), progress=str(Path(request['run_dir'])/'progress.json'),
                 max_control_steps=request['max_control_steps'], smoke=False, barrier=None))
     finally:
+        if restore_stage is not None:
+            try:
+                restore_stage()
+            except Exception as error:
+                stage_error = type(error).__name__+': '+str(error)
+        if stage_error is not None:
+            write(output/'stage-score.json', dict(schema='humanoiddojo-auxiliary-stage-score-v1',
+                  protocol='installed-main-phase-completion-outcome-tap-v1', status='unavailable',
+                  error=stage_error, terminal_outcome_is_separate=True, formal_baseline=False))
         # This recorder samples at 50 Hz; do not retain the reference recorder's
         # claims of a lossless 500 Hz trace or its separate 12 fps sample rate.
         for name in ('episode_manifest.json', 'collection.json', 'outcome.json'):

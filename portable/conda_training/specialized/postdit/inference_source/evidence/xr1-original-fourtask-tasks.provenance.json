@@ -1,0 +1,7 @@
+{
+  "path": "xr1-original-fourtask-tasks.json",
+  "origin": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_r02_40000_20261203/tasks.json",
+  "bytes": 79771,
+  "sha256": "2636c7a44c178beda212e40520b4950ff38bc4f68776613bf77ebad140e15c93",
+  "scope": "Only missing S02/S03/COFFEE task definitions may be added to the later ODEN-only profile; keep existing ODEN unchanged. Source identity is pinned here, not relabeled as a prior deployment manifest source entry."
+}

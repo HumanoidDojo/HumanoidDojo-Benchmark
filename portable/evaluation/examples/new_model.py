@@ -1,7 +1,7 @@
 """Copy this adapter and implement the two model-specific sections.
 
 This file is an integration template, not an implemented or evaluated model.
-All model libraries and weights must be present in the selected offline image
+All model libraries and weights must be present in the selected Conda environment
 and checkpoint directory; nothing is downloaded by the launcher.
 """
 from pathlib import Path
@@ -13,7 +13,7 @@ def create_policy(config):
 
 class MyPolicy:
     def __init__(self, config):
-        self.checkpoint = Path(config['checkpoint'])  # /checkpoint, mounted read-only
+        self.checkpoint = Path(config['checkpoint'])  # Explicit local checkpoint selected by the launcher
         self.parameters = config['parameters']
         self.spec = config['model']
         # Import your ML library, construct your model and load this checkpoint.

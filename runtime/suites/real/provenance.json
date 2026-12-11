@@ -1,0 +1,481 @@
+{
+  "schema": "humanoiddojo-real-frozen-python-software-sources-v1",
+  "reference_repository": "https://github.com/ale4638/guobench",
+  "reference_branch": "data-collection",
+  "reference_commit": "750269cbc570cba2ce63ea2b09422e4d2857da90",
+  "file_count": 57,
+  "source_bytes": 563845,
+  "files": [
+    {
+      "path": "GR00T-WholeBodyControl/LICENSE",
+      "bytes": 8886,
+      "sha256": "24ab66be50d1aca4fc5e029ef76ce4ceaac6557ea21665caf4b140695a76ffee",
+      "git_blob": "0cd7b5aa19ff53947f577023e2c3f1dc10076a7d",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/LICENSE",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/LICENSE"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/__init__.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/__init__.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/camera/__init__.py",
+      "bytes": 740,
+      "sha256": "6e0dff5d68fb8188c6207d944e6c54931f354eeb81df74c7ab2c99e26ddfaa4f",
+      "git_blob": "a7c6ea876a0cf9293836084de78a01a1a5a626dd",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/camera/__init__.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/camera/__init__.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/camera/composed_camera.py",
+      "bytes": 26216,
+      "sha256": "86e603ee644253c8e93207fbe31bc1ce57db0fe4f61a78329007d0847db6119d",
+      "git_blob": "d5f5607c2967ca445001aefe31889fc22ee5c84f",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/camera/composed_camera.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/camera/composed_camera.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/camera/drivers/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/camera/drivers/__init__.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/camera/drivers/__init__.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/camera/drivers/dummy.py",
+      "bytes": 2493,
+      "sha256": "89242f396c3987a98a4eaed82c56aaf509e5df435f331a96c32cf0e01241a474",
+      "git_blob": "19ac0cacde88ebba6c0c5a95590043d7ee5eb528",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/camera/drivers/dummy.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/camera/drivers/dummy.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/camera/drivers/oak.py",
+      "bytes": 16068,
+      "sha256": "fac8e9c782174a6e79366a80317c23774bd2ecfa0d7eb005e4ec5b6f55f5c8df",
+      "git_blob": "abba4eefcf455dad8c4c271f532bb712639dfdc2",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/camera/drivers/oak.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/camera/drivers/oak.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/camera/drivers/realsense.py",
+      "bytes": 5576,
+      "sha256": "1f80954faa863c88bf0f1c8982c7b2f4499a73881caa618534578255fa63fd87",
+      "git_blob": "7024594bbfa6ba41a57df2eb1ec992c397ca4028",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/camera/drivers/realsense.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/camera/drivers/realsense.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/camera/drivers/usb_camera.py",
+      "bytes": 3132,
+      "sha256": "3ab15d2661c6fe6f629f929b275026e08ea70038a203efc368d9db317e6ca8bc",
+      "git_blob": "9c196b5b646011cff3637751d74f8a76b77b8ad7",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/camera/drivers/usb_camera.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/camera/drivers/usb_camera.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/camera/sensor.py",
+      "bytes": 968,
+      "sha256": "36b73c91225e02cf13cd6b5313b53c036cd58bcae49ae459153212038d7cf3e7",
+      "git_blob": "5b6f22120cc796d974432d6d79dbc94d6c8f3bc6",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/camera/sensor.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/camera/sensor.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/camera/sensor_server.py",
+      "bytes": 8051,
+      "sha256": "cadaf157e02220b0f6a75f5daf95be207160fc013d560909492c1f49769331c1",
+      "git_blob": "7af89f68b841757d6759ae18c0b98d3859be57d1",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/camera/sensor_server.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/camera/sensor_server.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/data/exporter.py",
+      "bytes": 16641,
+      "sha256": "5ebabae815e2ce45a10674fd60bdcd97f9e948cb1c50517e5d851008a9be204c",
+      "git_blob": "2aa21ca9abf5cbcdaebcc57d222cd4c9bc5417c6",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/data/exporter.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/data/exporter.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/data/features_sonic_vla.py",
+      "bytes": 12965,
+      "sha256": "16c82be34abbc4dace19485e0f806cd4022a182115e51062e05a54786447fd5a",
+      "git_blob": "b59fd0f358677ab9253dc36510c024f9a79240bb",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/data/features_sonic_vla.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/data/features_sonic_vla.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/data/robot_model/__init__.py",
+      "bytes": 180,
+      "sha256": "3fe6ac461e6dba6997491d4bf71f41ac1e033ba6af6e492eb8d133bb39b4e04f",
+      "git_blob": "f6c7103708c9c6ca4bdbe270742c88f83c9fdfa3",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/data/robot_model/__init__.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/data/robot_model/__init__.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/data/robot_model/instantiation/__init__.py",
+      "bytes": 130,
+      "sha256": "f69483729a10cafcf569972ab3b530438d1aee71141811454c6a38727280087f",
+      "git_blob": "4639c1885aeebda4b5dcf5dce2ffa3eb9626592b",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/data/robot_model/instantiation/__init__.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/data/robot_model/instantiation/__init__.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/data/robot_model/instantiation/g1.py",
+      "bytes": 2270,
+      "sha256": "801fe771bd3a61ec74d59f73952d34605dca089cbca5e42d8333e344d342f864",
+      "git_blob": "a5cbaed89e2e8f8e6e7ed8eeaab668f190af1947",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/data/robot_model/instantiation/g1.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/data/robot_model/instantiation/g1.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/data/robot_model/robot_model.py",
+      "bytes": 35644,
+      "sha256": "f69e637da1df27441ef86a3dfafc33f35fab41216d2a44cc87515b287989455d",
+      "git_blob": "a22cb69df96ef729a5058078e978252fcc445d1a",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/data/robot_model/robot_model.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/data/robot_model/robot_model.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/data/robot_model/supplemental_info/__init__.py",
+      "bytes": 235,
+      "sha256": "e77f2d9d4cd77af7e9ec2e337b355a436a6e88ba6a3bb7b753c9261d520b68a8",
+      "git_blob": "4f71df6ca48c850d3368a63b4337e94c615b0529",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/data/robot_model/supplemental_info/__init__.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/data/robot_model/supplemental_info/__init__.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/data/robot_model/supplemental_info/g1/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/data/robot_model/supplemental_info/g1/__init__.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/data/robot_model/supplemental_info/g1/__init__.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/data/robot_model/supplemental_info/g1/g1_supplemental_info.py",
+      "bytes": 13099,
+      "sha256": "d9b07ca20228442f806e9bb85cd082b6952bffee9ce1fcec53288f01a09b49da",
+      "git_blob": "ba4dd2ea6c60a0b9c3460195034c6a176d8091f6",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/data/robot_model/supplemental_info/g1/g1_supplemental_info.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/data/robot_model/supplemental_info/g1/g1_supplemental_info.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/data/robot_model/supplemental_info/robot_supplemental_info.py",
+      "bytes": 2994,
+      "sha256": "57e15f85d92b6fd8fd0b978aadb5e24e9a1c53910024eda25d78fc07da932c41",
+      "git_blob": "8f311fdbf526d41306a1faae517a63c1f7b3d8c9",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/data/robot_model/supplemental_info/robot_supplemental_info.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/data/robot_model/supplemental_info/robot_supplemental_info.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/data/video_writer.py",
+      "bytes": 3263,
+      "sha256": "f4f18b22c222e8063cf3f61b480171b8ab49c68898ef7c76960ee2e12b45839e",
+      "git_blob": "777b6d28663417a01287b60f28e588cf75f6b383",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/data/video_writer.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/data/video_writer.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/isaac_utils/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/isaac_utils/__init__.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/isaac_utils/__init__.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/isaac_utils/maths.py",
+      "bytes": 1569,
+      "sha256": "6664aca11cf24e78d749a6c415422566a8c1c29ddd7b8221732874a423ce5bce",
+      "git_blob": "50efe6972e1787ace0401c0360f1f1848dab562f",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/isaac_utils/maths.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/isaac_utils/maths.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/isaac_utils/rotations.py",
+      "bytes": 23728,
+      "sha256": "b800cc97757ea452e04c12b16b70a2847b5cb08c041b521e32e7347b05479d99",
+      "git_blob": "71ac8208dcd8c8384a8925ee0621171d46361ee8",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/isaac_utils/rotations.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/isaac_utils/rotations.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/scripts/launch_data_collection.py",
+      "bytes": 16049,
+      "sha256": "4e8846c35a4cac43feff1db118b001f376ab37a9b6e283c6d9606df027bd6de5",
+      "git_blob": "e0a71763674c4dd4be8b06ef570a534c4dce6e13",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/scripts/launch_data_collection.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/scripts/launch_data_collection.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/scripts/pico_manager_thread_server.py",
+      "bytes": 91395,
+      "sha256": "3515b535c4f4c5dfa24cbd7fa7329a72a8c15d0756819b6eb91fa6e790b5d17e",
+      "git_blob": "3c60ab8847e94d594dcec61419357234e246f1c8",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/scripts/pico_manager_thread_server.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/scripts/pico_manager_thread_server.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/scripts/run_data_exporter.py",
+      "bytes": 38088,
+      "sha256": "9be05e9d03496a9e9c775349ab228e523146ef2d2f70f3a57244a3b5d0653bca",
+      "git_blob": "4737bcb0b8b891ff1d7d9223898eb31913d7e0d9",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/scripts/run_data_exporter.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/scripts/run_data_exporter.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/trl/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/trl/__init__.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/trl/__init__.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/trl/utils/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/trl/utils/__init__.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/trl/utils/__init__.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/trl/utils/kornia_transform.py",
+      "bytes": 36506,
+      "sha256": "576c2209f8f85f38c59c182d6f504cde34899adca68fea2ad50e626c5e03a0f1",
+      "git_blob": "307321813b3331440358ccee958235b79c4e90d9",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/trl/utils/kornia_transform.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/trl/utils/kornia_transform.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/trl/utils/rotation_conversion.py",
+      "bytes": 21160,
+      "sha256": "a2c350e42cc4e7eb906755867f1d977733d190925f22419e4b2e285ffac2bfa1",
+      "git_blob": "eec519cd5df8c2a5f550970a95ca1250152e69de",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/trl/utils/rotation_conversion.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/trl/utils/rotation_conversion.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/trl/utils/torch_transform.py",
+      "bytes": 20616,
+      "sha256": "4d40e3ac765cb2541aacd8af60f1162914e4ce97b4cc8fadc871a7c6a2fe7b41",
+      "git_blob": "4c03c758399ccff896b4684e1467b76444961492",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/trl/utils/torch_transform.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/trl/utils/torch_transform.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/utils/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/utils/__init__.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/utils/__init__.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/utils/data_collection/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/utils/data_collection/__init__.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/utils/data_collection/__init__.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/utils/data_collection/episode_state.py",
+      "bytes": 955,
+      "sha256": "bee11b69f6876932d0a7a16476c2d5f75b9471a202d47c9c2fe0ea669465a4a8",
+      "git_blob": "fafbd91d3c45aa9df10d1491b3900dd4f513d6d5",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/utils/data_collection/episode_state.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/utils/data_collection/episode_state.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/utils/data_collection/keyboard_subscriber.py",
+      "bytes": 1145,
+      "sha256": "1c2094fc7bd46a3a7e0a31b091bdff06f58d9d2044aa957c43c86006dd3567b2",
+      "git_blob": "73054667c942e78734be2cdf17f895315684c6cf",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/utils/data_collection/keyboard_subscriber.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/utils/data_collection/keyboard_subscriber.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/utils/data_collection/telemetry.py",
+      "bytes": 3750,
+      "sha256": "b554f415047016bb7d355ad42228e574037681a4852238ece20210e22f0f3d58",
+      "git_blob": "c9086f4f98bd1f819ac508cf4866820337d1805b",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/utils/data_collection/telemetry.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/utils/data_collection/telemetry.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/utils/data_collection/text_to_speech.py",
+      "bytes": 1503,
+      "sha256": "9a5d6904ef01f84d592436b322ea94514f94e4addb9fc449fe96b5921ff778e2",
+      "git_blob": "03c3a43cc6bdbf644205beb268806d1f6a601fa5",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/utils/data_collection/text_to_speech.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/utils/data_collection/text_to_speech.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/utils/data_collection/transforms.py",
+      "bytes": 3405,
+      "sha256": "879e1b9dfbecad90cd61d925886e1e22f368ead531c6b7a96de373d02dbc179d",
+      "git_blob": "17edaab008fb5469c1720ebaea17a0bd85feec86",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/utils/data_collection/transforms.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/utils/data_collection/transforms.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/utils/data_collection/zmq_state_subscriber.py",
+      "bytes": 4308,
+      "sha256": "0aac4b05168a7659098a3dae915e1d4f925abbab0101b942153dbb1c25bbe14f",
+      "git_blob": "5e3b900cccf211be4bb2c13c72f99fe7c7b0bd28",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/utils/data_collection/zmq_state_subscriber.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/utils/data_collection/zmq_state_subscriber.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/utils/teleop/solver/hand/g1_gripper_ik_solver.py",
+      "bytes": 5760,
+      "sha256": "1819bc011d022e2e9567e5209bc8c5b4f3f328c1275ab5cfeb0a8e0a2e9b9c25",
+      "git_blob": "3fe1dde3a5b8d62b25e24f2f57b3bb20518ad3ca",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/utils/teleop/solver/hand/g1_gripper_ik_solver.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/utils/teleop/solver/hand/g1_gripper_ik_solver.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/utils/teleop/solver/solver.py",
+      "bytes": 361,
+      "sha256": "f7bbf30d54de3f58c9f55e205dbdcf374e3215ce506847fb0347480a0a613c83",
+      "git_blob": "4ff90a81d03ec8a8eb8e6d447457fd6e95e1854e",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/utils/teleop/solver/solver.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/utils/teleop/solver/solver.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/utils/teleop/vis/vr3pt_pose_visualizer.py",
+      "bytes": 76939,
+      "sha256": "f223df8e7e1863e37a423aa80619e0ea42a67f1569df9c1d6e2487af08c4d3a6",
+      "git_blob": "205f03836c9e0bea9a822a05462a3bb25a83a78e",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/utils/teleop/vis/vr3pt_pose_visualizer.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/utils/teleop/vis/vr3pt_pose_visualizer.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/utils/teleop/zmq/zmq_planner_sender.py",
+      "bytes": 7942,
+      "sha256": "f33d7715d36cda8ae64b7ce48d4f5a4c74d73fb1eb9a6c17fe85b3456b023f63",
+      "git_blob": "caa33609c86a9d4066c25956994bd1e9c67ba1ea",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/utils/teleop/zmq/zmq_planner_sender.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/utils/teleop/zmq/zmq_planner_sender.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/gear_sonic/utils/teleop/zmq/zmq_poller.py",
+      "bytes": 1105,
+      "sha256": "2e445f7eb27691e075f47c81d915b420e3124f3bb278d106b7a7f00b49ef37b4",
+      "git_blob": "692fe6c3c3a5c3b042093bd806d4dd0b52728b4f",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/utils/teleop/zmq/zmq_poller.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/gear_sonic/utils/teleop/zmq/zmq_poller.py"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/legal/Apache License - GEAR-SONIC.txt",
+      "bytes": 5946,
+      "sha256": "4d42f1db12bb3b31150f735fdb3e18f40c7984f50f17bcad783e9bb5251e74b7",
+      "git_blob": "df6a4545492b07aae64dda378640fdbbe32e5e6b",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/legal/Apache License - GEAR-SONIC.txt",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/legal/Apache License - GEAR-SONIC.txt"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/legal/DCO - GEAR-SONIC.txt",
+      "bytes": 844,
+      "sha256": "ce79005e7860757336cd75dd2ea56c9a30b4b4d72cc0b336411aa15baee3ed57",
+      "git_blob": "9e03879207edb2b382285240a6de45eb3ea620df",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/legal/DCO - GEAR-SONIC.txt",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/legal/DCO - GEAR-SONIC.txt"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/legal/THIRD-PARTY SOFTWARE NOTICES - GEAR-SONIC.txt",
+      "bytes": 856,
+      "sha256": "f88d3638f4eee9e3f3e52c13eccca950755cbaaae4e9923a2d45435b2574d3be",
+      "git_blob": "3d4d065c72c93dd62ae6d136a5ca9c84b4249ec3",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/legal/THIRD-PARTY SOFTWARE NOTICES - GEAR-SONIC.txt",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/legal/THIRD-PARTY SOFTWARE NOTICES - GEAR-SONIC.txt"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/legal/THIRD-PARTY SOFTWARE NOTICES AND ASSET LICENSES - GEAR-SONIC.txt",
+      "bytes": 2786,
+      "sha256": "23fb2ecf02259d8fc78850e4f1466d44e01fbe514c5f2ffbab0578bd0054f0e0",
+      "git_blob": "347c97a331b41762815488e76d88252cef21d702",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/legal/THIRD-PARTY SOFTWARE NOTICES AND ASSET LICENSES - GEAR-SONIC.txt",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/legal/THIRD-PARTY SOFTWARE NOTICES AND ASSET LICENSES - GEAR-SONIC.txt"
+    },
+    {
+      "path": "GR00T-WholeBodyControl/psi_rtc_sonic_client.py",
+      "bytes": 17280,
+      "sha256": "082978f40f197ab1f8eab97ab2eae3df7121ed185c4d0b25ef0e4e94aefdc2ad",
+      "git_blob": "7a3af485e7cfeada7e50c3b52bdce34c2fd8686a",
+      "git_path": "Psi0/third_party/GR00T-WholeBodyControl/psi_rtc_sonic_client.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/Psi0/third_party/GR00T-WholeBodyControl/psi_rtc_sonic_client.py"
+    },
+    {
+      "path": "SIMPLE/license.md",
+      "bytes": 1045,
+      "sha256": "9d9e250c9e7e509c17754287646f6f99a958aba45bbabdeadb3e3c4f76350d98",
+      "git_blob": "935542d3652b3cd97f340a24c1dbc6756b8850fa",
+      "git_path": "projects/humanoidbench/third_party/SIMPLE/license.md",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/projects/humanoidbench/third_party/SIMPLE/license.md"
+    },
+    {
+      "path": "SIMPLE/src/simple/__init__.py",
+      "bytes": 957,
+      "sha256": "09066eb5c2946bf068edf9e3910a666a29692e73033736d9eb5611b695f6869c",
+      "git_blob": "d7c3f0aec6e032dff48f20a90b4436d7a0578434",
+      "git_path": "projects/humanoidbench/third_party/SIMPLE/src/simple/__init__.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/projects/humanoidbench/third_party/SIMPLE/src/simple/__init__.py"
+    },
+    {
+      "path": "SIMPLE/src/simple/teleop/pico/streaming.py",
+      "bytes": 3376,
+      "sha256": "51be7b0f2309dee8014a0e1347c634dfebcacd9acd8e540c4f52307466fc4ff9",
+      "git_blob": "34a6e95e89bb793b8aae6086fbcd1aaa03530672",
+      "git_path": "projects/humanoidbench/third_party/SIMPLE/src/simple/teleop/pico/streaming.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/projects/humanoidbench/third_party/SIMPLE/src/simple/teleop/pico/streaming.py"
+    },
+    {
+      "path": "SIMPLE/src/simple/teleop/pico/tcp_server.py",
+      "bytes": 6818,
+      "sha256": "d8dc5883e8f03211c515ec73fb09a6a921cdbbd1694620c35ed4558479d191bb",
+      "git_blob": "bcdefc518e21fce3b15ead18fc735c0bf5a4ed71",
+      "git_path": "projects/humanoidbench/third_party/SIMPLE/src/simple/teleop/pico/tcp_server.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/projects/humanoidbench/third_party/SIMPLE/src/simple/teleop/pico/tcp_server.py"
+    },
+    {
+      "path": "SIMPLE/src/simple/teleop/pico/tcp_video_sender.py",
+      "bytes": 4628,
+      "sha256": "23d6b98245d467cd2ac89c842a4784c30472be8edf99a7dca6af4e1ed6c4b00e",
+      "git_blob": "36ef732cc9b1bc1dc588170e586dd38aed05f910",
+      "git_path": "projects/humanoidbench/third_party/SIMPLE/src/simple/teleop/pico/tcp_video_sender.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/projects/humanoidbench/third_party/SIMPLE/src/simple/teleop/pico/tcp_video_sender.py"
+    },
+    {
+      "path": "SIMPLE/src/simple/teleop/pico/protocol.py",
+      "bytes": 3474,
+      "sha256": "62de5e236c1b2edb2428e7a95f264212c5b941b8aae605ef590a888c017d8c11",
+      "git_blob": "7a863be18306e9e57ff9490ef76340ccc899f95b",
+      "git_path": "projects/humanoidbench/third_party/SIMPLE/src/simple/teleop/pico/protocol.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/g1-data-collection/projects/humanoidbench/third_party/SIMPLE/src/simple/teleop/pico/protocol.py"
+    }
+  ],
+  "scope": "Unchanged original Python client/collection/exporter/PICO dependency sources plus minimal SIMPLE camera transport and original licenses/legal notices. No controller C++/weights/native libraries/environments copied.",
+  "licenses": {
+    "GR00T-WholeBodyControl": "Apache-2.0; original LICENSE and legal/ retained",
+    "SIMPLE": "MIT; original license.md and file SPDX notices retained"
+  },
+  "excluded": [
+    "gear_sonic_deploy C++ controller and thirdparty SDK trees",
+    "SONIC models/checkpoints/native binaries",
+    "Conda or virtual environments",
+    "Full SIMPLE engines, evaluation, notebooks and examples",
+    "Credentials/certificates and user recordings"
+  ],
+  "software_startup_accepted": false,
+  "hardware_connected": false,
+  "gpu_used": false
+}

@@ -1,0 +1,139 @@
+{
+  "passed_actual_file_header_inventory": true,
+  "cases": [
+    {
+      "id": "XR1-wuji-noTac-original-profile-r02",
+      "model": "XR1",
+      "architecture": "original_no_tactile",
+      "original_profile": "XR1-wuji",
+      "tactile": false,
+      "actual_checkpoint": "/gaozt-test1/guoerxin/guobench/alt/XR-1/dex_fourtask_20261201/xr1_no_tactile_50hz/r02/checkpoint-40000/pretrained_model/model.safetensors",
+      "actual_payload_exists": true,
+      "bytes": 8283697312,
+      "tensors": 815,
+      "dtype_counts": {
+        "BF16": 815
+      },
+      "tactile_tensor_count": 0,
+      "postdit_fusion_tensor_count": 0,
+      "neural_strict_load_verified": false,
+      "neural_forward_verified": false
+    },
+    {
+      "id": "XR1-wuji-Tac-postdit-original-profile",
+      "model": "XR1",
+      "architecture": "bench2dex_postdit",
+      "original_profile": "XR1-wuji",
+      "tactile": true,
+      "actual_checkpoint": "/gaozt-test1/guoerxin/guobench/jobs/psi0_xr1_bench2dex_smoke_20261204/formal_runs/xr1_20261203_180035_1646229/train/checkpoint-40000/pretrained_model/model.safetensors",
+      "actual_payload_exists": true,
+      "bytes": 16593941344,
+      "tensors": 835,
+      "dtype_counts": {
+        "F32": 835
+      },
+      "tactile_tensor_count": 20,
+      "postdit_fusion_tensor_count": 10,
+      "neural_strict_load_verified": false,
+      "neural_forward_verified": false
+    },
+    {
+      "id": "Psi0-wuji-noTac-original-profile-r01",
+      "model": "Psi0",
+      "architecture": "original_no_tactile",
+      "original_profile": "Psi0-wuji",
+      "tactile": false,
+      "actual_checkpoint": "/gaozt-test1/guoerxin/guobench/alt/Psi0/dex_fourtask_20261201/psi0_no_tactile_30hz/r01/checkpoints/ckpt_40000/model.safetensors",
+      "actual_payload_exists": true,
+      "bytes": 6958509736,
+      "tensors": 961,
+      "dtype_counts": {
+        "F32": 336,
+        "BF16": 625
+      },
+      "tactile_tensor_count": 0,
+      "postdit_fusion_tensor_count": 0,
+      "neural_strict_load_verified": false,
+      "neural_forward_verified": false
+    },
+    {
+      "id": "Psi0-wuji-Tac-concat-original-profile-r01",
+      "model": "Psi0",
+      "architecture": "original_layerwise_concat",
+      "original_profile": "Psi0-wuji",
+      "tactile": true,
+      "actual_checkpoint": "/gaozt-test1/guoerxin/guobench/alt/Psi0/dex_fourtask_20261201/psi0_tactile_30hz/r01/checkpoints/ckpt_40000/model.safetensors",
+      "actual_payload_exists": true,
+      "bytes": 6959713120,
+      "tensors": 971,
+      "dtype_counts": {
+        "F32": 346,
+        "BF16": 625
+      },
+      "tactile_tensor_count": 10,
+      "postdit_fusion_tensor_count": 0,
+      "neural_strict_load_verified": false,
+      "neural_forward_verified": false
+    },
+    {
+      "id": "Psi0-wuji-Tac-postdit-original-training",
+      "model": "Psi0",
+      "architecture": "bench2dex_postdit",
+      "original_profile": null,
+      "tactile": true,
+      "actual_checkpoint": "/gaozt-test1/guoerxin/guobench/jobs/psi0_xr1_bench2dex_smoke_20261204/formal_runs/psi0_20261203_182744_2887327/train/checkpoints/ckpt_40000/model.safetensors",
+      "actual_payload_exists": true,
+      "bytes": 6997512016,
+      "tensors": 979,
+      "dtype_counts": {
+        "F32": 354,
+        "BF16": 625
+      },
+      "tactile_tensor_count": 18,
+      "postdit_fusion_tensor_count": 8,
+      "neural_strict_load_verified": false,
+      "neural_forward_verified": false
+    }
+  ],
+  "current_full_tensor_payload_sha256_checked": true,
+  "gpu_used": false,
+  "training_started": false,
+  "source": "XR1-Psi0-Wuji-existing-artifacts-v1.json",
+  "local_output_model_weights_present": false,
+  "local_metadata_only_verified_manifests_are_not_current_weight_files": true,
+  "source_code_boundary": "Original Psi0-wuji code/psi/models/psi0.py SHA2c8457d55e9f9e266677e08d28dc64ef0a0a2090a5190823c4a7f2bcfdf8d683 differs from shared frozen Main source SHA8467da111434915f16f98fecf1eb98e9e59674d92bade9f19e1f2412015ac003; package/use exact original profile code, not a Main replacement.",
+  "loading_plan": [
+    {
+      "profile": "XR1-wuji",
+      "variants": [
+        "original_no_tactile",
+        "bench2dex_postdit"
+      ],
+      "method": "Original DexPolicy; tied embedding aliases mapped explicitly, all815BF16/noTac or835FP32/Tac tensors restored strictly with assign=True; original FP32 buffers and BF16 AMP preserved.",
+      "observations": "Four real native state72/RGB observations; tactile uses synchronized normalized[2,1,24,32] and valid mask, full30x104 physical action; same-noise repeat and real/zero/masked tests for Tac.",
+      "proposed_gpu": "one GPU1, sequential, roughly2-4min per variant including strictload; no optimizer update"
+    },
+    {
+      "profile": "Psi0-wuji",
+      "variants": [
+        "original_no_tactile",
+        "original_layerwise_concat"
+      ],
+      "method": "Original exact profile code and Psi0Model.from_pretrained; strict separate VLM/action-head load, BF16 backbone and FP32 head/rotary buffers preserved; use original CLIP per-task cache, original Wuji transform,8 flow steps.",
+      "observations": "Four real state72/RGB observations; original normalized realTac for concat branch; full64x104 actions and explicit optional original test-time RTC with previous chunk, no invented RTC-trained model.",
+      "proposed_gpu": "one GPU1, sequential, roughly2-4min per variant; no optimizer update"
+    },
+    {
+      "profile": "Psi0-wuji-postdit-new-profile-required",
+      "variants": [
+        "bench2dex_postdit"
+      ],
+      "method": "Install same original post-DiT fusion at original model construction before original strict action-head load, then restore all979tensors including8fusion keys. Keep old concat profile separate; do not silently ignoreextra or replace old checkpoint.",
+      "observations": "Four real task observations and genuine tactile with same repeat/ablation checks;64x104 native output.",
+      "proposed_gpu": "one GPU1, roughly2-4min after CPU constructor/source admission; not yet authorized"
+    }
+  ],
+  "fresh40000_training_accepted": false,
+  "closed_loop_scoring_accepted": false,
+  "full_payload_identity_report": "XR1-Psi0-Wuji-existing-full-payload-identities-v1.json"
+}

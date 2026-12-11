@@ -1,0 +1,15 @@
+{
+  "schema": "humanoiddojo-added-real-xr1-initial-diagnostic-failure-v1",
+  "passed": false,
+  "scope": "First diagnostic harness attempt; production training reader was not changed",
+  "failed_stage": "before native loss/action forward, after actual pretrained weight audit",
+  "error": "Actual neural sample differs from the accepted CPU sample",
+  "cause": "Harness kept variable-list Parquet action as float64; production reader explicitly casts float32",
+  "protection": "Exact accepted CPU sample SHA comparison rejected the altered diagnostic input",
+  "correction": "Cast action to contiguous float32 exactly like production reader; verify all four sample SHA before loading model",
+  "original_sources_changed": false,
+  "production_reader_changed": false,
+  "formal_optimizer_updates": 0,
+  "original_log": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/Real-XR1-added-native-neural-v1.log",
+  "retry_report": "Real-XR1-added-native-neural-v2.json"
+}

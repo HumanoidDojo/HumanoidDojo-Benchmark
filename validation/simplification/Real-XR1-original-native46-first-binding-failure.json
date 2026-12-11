@@ -1,0 +1,10 @@
+{
+  "passed": false,
+  "stage": "model constructor before actual parameter load or action forward",
+  "error": "Relative ../pretrained tokenizer lookup followed a source directory symlink into a staging parent",
+  "correction": "Physically copy116 byte-identical original sources into private models/XR-1/source, preserving original source/pretrained sibling relationship; do not patch model tokenizer behavior",
+  "original_sources_changed": false,
+  "optimizer_updates": 0,
+  "retry_report": "Real-XR1-original-native46-existing40000-prediction-v2.json",
+  "original_log": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/Real-XR1-original-native46-existing40000-prediction-v1.log"
+}

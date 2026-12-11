@@ -1,0 +1,14 @@
+{
+  "schema": "humanoiddojo-real-calibration-source-v1",
+  "files": [
+    {
+      "path": "dex1_virtual_mapping_stats.json",
+      "bytes": 904,
+      "sha256": "ed9d0c7bfb912cbdb069aaaba7c51f94fcedde73708450536171486f55808c0e",
+      "source": "/home/ale4638/workspace/huangyucheng/Psi0/real/SONIC/assets/dex1_virtual_mapping_stats.json",
+      "matching_independent_copy": "/home/ale4638/workspace/huangyucheng/Psi0_training/real/SONIC/assets/dex1_virtual_mapping_stats.json"
+    }
+  ],
+  "scope": "Original virtual Dex1 calibration restored byte-for-byte; no re-estimation or new hardware calibration",
+  "original_model_source_modified": false
+}

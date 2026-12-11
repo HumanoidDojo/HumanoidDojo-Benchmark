@@ -3,6 +3,8 @@ import hashlib
 from pathlib import Path
 import sys
 from common import EpisodePolicy, resource
+from paths import path
+from core import validate_fastwam_timebase as validate_timebase
 
 PROMPT_TEMPLATE = "A video recorded from a robot's point of view executing the following instruction: {task}"
 ACTION_LAYOUT = [('motion_token', 64), ('left_hand_joints', 7), ('right_hand_joints', 7)]
@@ -64,7 +66,8 @@ class FastWAMPolicy(EpisodePolicy):
     def __init__(self, config):
         import numpy as np
         import torch
-        sys.path[:0] = ['/model-source/src', '/model-source']
+        source = path(config, 'source', '/model-source')
+        sys.path[:0] = [str(source/'src'), str(source)]
         from hydra.utils import instantiate
         from omegaconf import OmegaConf
         from fastwam.utils.config_resolvers import register_default_resolvers
@@ -73,8 +76,6 @@ class FastWAMPolicy(EpisodePolicy):
         if not torch.cuda.is_available():
             raise RuntimeError('FastWAM inference requires CUDA; CPU fallback is disabled')
         parameters, spec = config['parameters'], config['model']
-        if (spec['action_rate_hz'], spec['action_horizon'], spec['state_dim']) != (50, 160, 43):
-            raise ValueError('FastWAM SONIC preset requires 50 Hz / 160 outputs / 43 raw joints')
         self.hand_order = parameters.get('hand_order', CONTROL_HAND_ORDER)
         canonical_actions(np.zeros((1, 78)), self.hand_order)
         checkpoint = Path(config['checkpoint'])
@@ -89,8 +90,7 @@ class FastWAMPolicy(EpisodePolicy):
         if cfg.model._target_ != 'fastwam.runtime.create_fastwam':
             raise ValueError('This adapter supports native SONIC FastWAM, not HEFT/SMPL/joint/IDM variants')
         self.native_horizon = int(cfg.data.train.num_frames)-1
-        if self.native_horizon != 32 or int(cfg.data.train.global_sample_stride) != 5:
-            raise ValueError('FastWAM checkpoint must use 32 native actions with training stride 5')
+        self.stride = validate_timebase(spec, self.native_horizon, int(cfg.data.train.global_sample_stride))
         processor_cfg = cfg.data.train.processor
         if processor_cfg._target_ != 'fastwam.datasets.lerobot.processors.fastwam_processor.FastWAMProcessor':
             raise ValueError('Unexpected FastWAM processor class')
@@ -173,7 +173,7 @@ class FastWAMPolicy(EpisodePolicy):
             pieces.append(self.processor.normalizer.normalizers['action'][key].backward(normalized[:, offset:offset+width]).numpy())
             offset += width
         physical = np.concatenate(pieces, axis=-1)
-        return canonical_actions(upsample_actions(physical), self.hand_order)
+        return canonical_actions(upsample_actions(physical, self.stride), self.hand_order)
 
     def close(self):
         self.embeddings = {}

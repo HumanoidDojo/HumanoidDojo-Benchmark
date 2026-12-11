@@ -1,0 +1,298 @@
+{
+  "schema": "humanoiddojo-v4-legacy-vs-conda-video-decode-contact-v1",
+  "status": "passed",
+  "scope": "Original Frames.image on16 contact/middle/final/last-horizon-valid frames from four task-first episodes; old mixed TorchCodec versus current Conda PyAV, same source/videos, GPU hidden. No model/training/renderer/hardware; not full corpus equivalence.",
+  "comparisons": [
+    {
+      "index": 311,
+      "episode": 0,
+      "frame": 311,
+      "video": "/gaozt-test1/guoerxin/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz/videos/chunk-000/observation.images.ego_view/episode_000000.mp4",
+      "video_sha256": "c3c40fd00953c93b975cd552fece848fe19a169c03740fabdf409aecababd391",
+      "legacy_sha256": "71d1e98d750fb435bf60ca49527b38cac67d4c92106488beecb5b80a34abc8b6",
+      "conda_sha256": "71d1e98d750fb435bf60ca49527b38cac67d4c92106488beecb5b80a34abc8b6",
+      "exact_equal": true,
+      "max_abs_difference": 0,
+      "mean_abs_difference": 0.0,
+      "different_channels": 0
+    },
+    {
+      "index": 430,
+      "episode": 0,
+      "frame": 430,
+      "video": "/gaozt-test1/guoerxin/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz/videos/chunk-000/observation.images.ego_view/episode_000000.mp4",
+      "video_sha256": "c3c40fd00953c93b975cd552fece848fe19a169c03740fabdf409aecababd391",
+      "legacy_sha256": "c399ab37fc57d212d7f17f11f4f4e05f8f4e591e0f9e06676686f5e52a53c3c8",
+      "conda_sha256": "c399ab37fc57d212d7f17f11f4f4e05f8f4e591e0f9e06676686f5e52a53c3c8",
+      "exact_equal": true,
+      "max_abs_difference": 0,
+      "mean_abs_difference": 0.0,
+      "different_channels": 0
+    },
+    {
+      "index": 860,
+      "episode": 0,
+      "frame": 860,
+      "video": "/gaozt-test1/guoerxin/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz/videos/chunk-000/observation.images.ego_view/episode_000000.mp4",
+      "video_sha256": "c3c40fd00953c93b975cd552fece848fe19a169c03740fabdf409aecababd391",
+      "legacy_sha256": "23ec4d2b2c879621de68ff3873c6539d7e7cce0bdd82500183775bd3dd777284",
+      "conda_sha256": "23ec4d2b2c879621de68ff3873c6539d7e7cce0bdd82500183775bd3dd777284",
+      "exact_equal": true,
+      "max_abs_difference": 0,
+      "mean_abs_difference": 0.0,
+      "different_channels": 0
+    },
+    {
+      "index": 797,
+      "episode": 0,
+      "frame": 797,
+      "video": "/gaozt-test1/guoerxin/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz/videos/chunk-000/observation.images.ego_view/episode_000000.mp4",
+      "video_sha256": "c3c40fd00953c93b975cd552fece848fe19a169c03740fabdf409aecababd391",
+      "legacy_sha256": "f4b9183f00779c7556a8e9efc0ee11b8c03b92b752981c3684b938668e95c833",
+      "conda_sha256": "f4b9183f00779c7556a8e9efc0ee11b8c03b92b752981c3684b938668e95c833",
+      "exact_equal": true,
+      "max_abs_difference": 0,
+      "mean_abs_difference": 0.0,
+      "different_channels": 0
+    },
+    {
+      "index": 38030,
+      "episode": 50,
+      "frame": 272,
+      "video": "/gaozt-test1/guoerxin/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz/videos/chunk-000/observation.images.ego_view/episode_000050.mp4",
+      "video_sha256": "e1c7c2c4a349dc8cd0658b3566a8581a2e85cab672b1139d74a7d77e78bd4eef",
+      "legacy_sha256": "83563da88446152c4022c454db9249a35bb8d4316395d84ca6f23e49139ce873",
+      "conda_sha256": "83563da88446152c4022c454db9249a35bb8d4316395d84ca6f23e49139ce873",
+      "exact_equal": true,
+      "max_abs_difference": 0,
+      "mean_abs_difference": 0.0,
+      "different_channels": 0
+    },
+    {
+      "index": 38376,
+      "episode": 50,
+      "frame": 618,
+      "video": "/gaozt-test1/guoerxin/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz/videos/chunk-000/observation.images.ego_view/episode_000050.mp4",
+      "video_sha256": "e1c7c2c4a349dc8cd0658b3566a8581a2e85cab672b1139d74a7d77e78bd4eef",
+      "legacy_sha256": "413e08095d2987a1d8de9183ef9012452640f6a9b09e368ea5cabd4bde9dffe5",
+      "conda_sha256": "413e08095d2987a1d8de9183ef9012452640f6a9b09e368ea5cabd4bde9dffe5",
+      "exact_equal": true,
+      "max_abs_difference": 0,
+      "mean_abs_difference": 0.0,
+      "different_channels": 0
+    },
+    {
+      "index": 38993,
+      "episode": 50,
+      "frame": 1235,
+      "video": "/gaozt-test1/guoerxin/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz/videos/chunk-000/observation.images.ego_view/episode_000050.mp4",
+      "video_sha256": "e1c7c2c4a349dc8cd0658b3566a8581a2e85cab672b1139d74a7d77e78bd4eef",
+      "legacy_sha256": "1666f6d33416bd112749b1bbb2a39aeb61d0f6d647563028d190273d3c5dfbe2",
+      "conda_sha256": "1666f6d33416bd112749b1bbb2a39aeb61d0f6d647563028d190273d3c5dfbe2",
+      "exact_equal": true,
+      "max_abs_difference": 0,
+      "mean_abs_difference": 0.0,
+      "different_channels": 0
+    },
+    {
+      "index": 38930,
+      "episode": 50,
+      "frame": 1172,
+      "video": "/gaozt-test1/guoerxin/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz/videos/chunk-000/observation.images.ego_view/episode_000050.mp4",
+      "video_sha256": "e1c7c2c4a349dc8cd0658b3566a8581a2e85cab672b1139d74a7d77e78bd4eef",
+      "legacy_sha256": "fd2b9329efbb4a20535625d5d2f8a023c75e2ea13d6f63b27cac55e7fbf1a069",
+      "conda_sha256": "fd2b9329efbb4a20535625d5d2f8a023c75e2ea13d6f63b27cac55e7fbf1a069",
+      "exact_equal": true,
+      "max_abs_difference": 0,
+      "mean_abs_difference": 0.0,
+      "different_channels": 0
+    },
+    {
+      "index": 94804,
+      "episode": 100,
+      "frame": 1209,
+      "video": "/gaozt-test1/guoerxin/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz/videos/chunk-000/observation.images.ego_view/episode_000100.mp4",
+      "video_sha256": "b96d9f30cf991545372c3ed77e0c71deef3371f964dd935452bbc8ff4f04700f",
+      "legacy_sha256": "4759fc780323c7291b847f875d6ee3732615149d4c516df1c73e1f61ae95047d",
+      "conda_sha256": "4759fc780323c7291b847f875d6ee3732615149d4c516df1c73e1f61ae95047d",
+      "exact_equal": true,
+      "max_abs_difference": 0,
+      "mean_abs_difference": 0.0,
+      "different_channels": 0
+    },
+    {
+      "index": 94616,
+      "episode": 100,
+      "frame": 1021,
+      "video": "/gaozt-test1/guoerxin/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz/videos/chunk-000/observation.images.ego_view/episode_000100.mp4",
+      "video_sha256": "b96d9f30cf991545372c3ed77e0c71deef3371f964dd935452bbc8ff4f04700f",
+      "legacy_sha256": "3a6b8f0ce223046de8cdf648ad1c97a799e7f95706453231f4cac46de8a8f589",
+      "conda_sha256": "3a6b8f0ce223046de8cdf648ad1c97a799e7f95706453231f4cac46de8a8f589",
+      "exact_equal": true,
+      "max_abs_difference": 0,
+      "mean_abs_difference": 0.0,
+      "different_channels": 0
+    },
+    {
+      "index": 95636,
+      "episode": 100,
+      "frame": 2041,
+      "video": "/gaozt-test1/guoerxin/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz/videos/chunk-000/observation.images.ego_view/episode_000100.mp4",
+      "video_sha256": "b96d9f30cf991545372c3ed77e0c71deef3371f964dd935452bbc8ff4f04700f",
+      "legacy_sha256": "fce1612063cb93740a0f8826b158a07f2abcf2d6975cda5bef4256d807afbdd7",
+      "conda_sha256": "fce1612063cb93740a0f8826b158a07f2abcf2d6975cda5bef4256d807afbdd7",
+      "exact_equal": true,
+      "max_abs_difference": 0,
+      "mean_abs_difference": 0.0,
+      "different_channels": 0
+    },
+    {
+      "index": 95573,
+      "episode": 100,
+      "frame": 1978,
+      "video": "/gaozt-test1/guoerxin/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz/videos/chunk-000/observation.images.ego_view/episode_000100.mp4",
+      "video_sha256": "b96d9f30cf991545372c3ed77e0c71deef3371f964dd935452bbc8ff4f04700f",
+      "legacy_sha256": "f5b0700bedbb4b9dbaaf13f8882b45590e6b5413c30fb99493a8e673aa6167f4",
+      "conda_sha256": "f5b0700bedbb4b9dbaaf13f8882b45590e6b5413c30fb99493a8e673aa6167f4",
+      "exact_equal": true,
+      "max_abs_difference": 0,
+      "mean_abs_difference": 0.0,
+      "different_channels": 0
+    },
+    {
+      "index": 160636,
+      "episode": 150,
+      "frame": 1000,
+      "video": "/gaozt-test1/guoerxin/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz/videos/chunk-000/observation.images.ego_view/episode_000150.mp4",
+      "video_sha256": "fd080057f32cfca70fcaa5e40e4c707869216678bd6ca3dd5455e6f15cdd3555",
+      "legacy_sha256": "25ed8a7b6981798de7defdf6f0e164c561bbe77da6cf0cfbda3db1e757cd866d",
+      "conda_sha256": "25ed8a7b6981798de7defdf6f0e164c561bbe77da6cf0cfbda3db1e757cd866d",
+      "exact_equal": true,
+      "max_abs_difference": 0,
+      "mean_abs_difference": 0.0,
+      "different_channels": 0
+    },
+    {
+      "index": 160383,
+      "episode": 150,
+      "frame": 747,
+      "video": "/gaozt-test1/guoerxin/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz/videos/chunk-000/observation.images.ego_view/episode_000150.mp4",
+      "video_sha256": "fd080057f32cfca70fcaa5e40e4c707869216678bd6ca3dd5455e6f15cdd3555",
+      "legacy_sha256": "cdf63ba0fec4af67106ad6e4bd383e9ca34eed3ec693e2dfbd7ef3f71c65eb26",
+      "conda_sha256": "cdf63ba0fec4af67106ad6e4bd383e9ca34eed3ec693e2dfbd7ef3f71c65eb26",
+      "exact_equal": true,
+      "max_abs_difference": 0,
+      "mean_abs_difference": 0.0,
+      "different_channels": 0
+    },
+    {
+      "index": 161129,
+      "episode": 150,
+      "frame": 1493,
+      "video": "/gaozt-test1/guoerxin/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz/videos/chunk-000/observation.images.ego_view/episode_000150.mp4",
+      "video_sha256": "fd080057f32cfca70fcaa5e40e4c707869216678bd6ca3dd5455e6f15cdd3555",
+      "legacy_sha256": "f132d657f912f776d4b45108f91972ac6d9eadde5554a16e912abda2a268290a",
+      "conda_sha256": "f132d657f912f776d4b45108f91972ac6d9eadde5554a16e912abda2a268290a",
+      "exact_equal": true,
+      "max_abs_difference": 0,
+      "mean_abs_difference": 0.0,
+      "different_channels": 0
+    },
+    {
+      "index": 161066,
+      "episode": 150,
+      "frame": 1430,
+      "video": "/gaozt-test1/guoerxin/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz/videos/chunk-000/observation.images.ego_view/episode_000150.mp4",
+      "video_sha256": "fd080057f32cfca70fcaa5e40e4c707869216678bd6ca3dd5455e6f15cdd3555",
+      "legacy_sha256": "db62961859a124c208318be7aaad505441f835fc47a87be385f83303ae57f0d2",
+      "conda_sha256": "db62961859a124c208318be7aaad505441f835fc47a87be385f83303ae57f0d2",
+      "exact_equal": true,
+      "max_abs_difference": 0,
+      "mean_abs_difference": 0.0,
+      "different_channels": 0
+    }
+  ],
+  "legacy": {
+    "status": "passed",
+    "python": "3.12.1",
+    "executable": "/gaozt-test1/guoerxin/guobench/models/XR-1/.venv/bin/python",
+    "selected_backend": "torchcodec",
+    "versions": {
+      "av": {
+        "spec_origin": null,
+        "version": null
+      },
+      "torchcodec": {
+        "spec_origin": "/gaozt-test1/guoerxin/guobench/Isaac-GR00T/.venv_shared_backup/lib/python3.12/site-packages/torchcodec/__init__.py",
+        "version": "0.8.0"
+      },
+      "numpy": {
+        "spec_origin": "/gaozt-test1/guoerxin/guobench/Isaac-GR00T/.venv_shared_backup/lib/python3.12/site-packages/numpy/__init__.py",
+        "version": "1.26.4"
+      }
+    },
+    "inputs_source_sha256": "78bc691e339dee6c2776409780feadd1e52822b1c04f687b6b68d847f3f81f31",
+    "cuda_visible_devices": ""
+  },
+  "conda": {
+    "status": "passed",
+    "python": "3.12.16",
+    "executable": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/bin/python",
+    "selected_backend": "av",
+    "versions": {
+      "av": {
+        "spec_origin": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/lib/python3.12/site-packages/av/__init__.py",
+        "version": "17.0.0",
+        "library_versions": {
+          "libavutil": [
+            60,
+            8,
+            100
+          ],
+          "libavcodec": [
+            62,
+            11,
+            100
+          ],
+          "libavformat": [
+            62,
+            3,
+            100
+          ],
+          "libavdevice": [
+            62,
+            1,
+            100
+          ],
+          "libavfilter": [
+            11,
+            4,
+            100
+          ],
+          "libswscale": [
+            9,
+            1,
+            100
+          ],
+          "libswresample": [
+            6,
+            1,
+            100
+          ]
+        }
+      },
+      "torchcodec": {
+        "spec_origin": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/lib/python3.12/site-packages/torchcodec/__init__.py",
+        "version": "0.8.0"
+      },
+      "numpy": {
+        "spec_origin": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/lib/python3.12/site-packages/numpy/__init__.py",
+        "version": "1.26.4"
+      }
+    },
+    "inputs_source_sha256": "78bc691e339dee6c2776409780feadd1e52822b1c04f687b6b68d847f3f81f31",
+    "cuda_visible_devices": ""
+  },
+  "environment_source_sha256": "e78f5d4d0ab30cfd8b5a31da26bd5f69a0b636bfa8eefcfff1df8c4bbb390448",
+  "full_report_sha256": "e9e29ef1b7b46fca75036c7fdb109606140e4fc003c76cd4412b0f9c099e2614"
+}

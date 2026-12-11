@@ -61,9 +61,42 @@ class CondaTraining(unittest.TestCase):
             run.assert_not_called()
             self.assertEqual(list(Path(tmp).iterdir()), [])
 
+    def test_nvidia_stub_frontend_can_resolve_its_build_backend(self):
+        _, commands = setup.installation_plan('GR00T', Path('/project'), 'conda')
+        vendor = [cmd for cmd in commands if any(arg.startswith('tensorrt-cu12==') for arg in cmd)]
+        self.assertEqual(len(vendor), 1)
+        self.assertNotIn('--no-build-isolation', vendor[0])
+        self.assertIn('https://pypi.nvidia.com', vendor[0])
+        _, commands = setup.installation_plan('GR00T', Path('/project'), 'conda', Path('/wheels'), True)
+        vendor = next(cmd for cmd in commands if any(arg.startswith('tensorrt-cu12==') for arg in cmd))
+        self.assertIn('--no-index', vendor)
+        self.assertNotIn('--extra-index-url', vendor)
+
+    def test_general_dependencies_do_not_use_the_gpu_wheel_index(self):
+        for model,profile in setup.PROFILES.items():
+            _,commands=setup.installation_plan(model,Path('/project'),'conda')
+            for command in commands[1:]:
+                if any(arg.startswith('torch==') for arg in command):
+                    self.assertIn(profile['torch_index'],command)
+                else:
+                    self.assertNotIn(profile['torch_index'],command)
+
+    def test_conda_cuda_target_headers_and_libraries_are_visible_to_host_compiler(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            home=Path(tmp)
+            include=home/'targets/x86_64-linux/include';include.mkdir(parents=True)
+            (include/'cuda_runtime_api.h').write_text('header fixture')
+            lib=home/'targets/x86_64-linux/lib';lib.mkdir()
+            original={'CPATH':'/existing/include','LIBRARY_PATH':'/existing/lib','CUDA_HOME':str(home)}
+            bound=setup.cuda_build_environment(original,home)
+            self.assertEqual(bound['CPATH'],str(include)+':/existing/include')
+            self.assertEqual(bound['LIBRARY_PATH'],str(lib)+':/existing/lib')
+            self.assertEqual(original['CPATH'],'/existing/include')
+            self.assertNotIn('CFLAGS',bound)
+
     def test_existing_unowned_environment_is_not_modified(self):
         with tempfile.TemporaryDirectory() as tmp:
-            prefix = Path(tmp) / 'envs/h10-xr1'
+            prefix = Path(tmp) / 'envs/xr1'
             prefix.mkdir(parents=True)
             args = mock.Mock(project=Path(tmp), conda='conda', wheelhouse=None,
                              offline=False, clone_from=None, dry_run=False, resume=True)
@@ -82,14 +115,21 @@ class CondaTraining(unittest.TestCase):
                                '/foundation-extra', 'x="/project/models/with space"'])
 
     def fixture(self, project, model):
-        prefix = project / 'envs' / ('h10-' + model.lower())
+        prefix = project / 'envs' / model.lower()
         (prefix / 'bin').mkdir(parents=True)
         (prefix / 'bin/python').touch()
         (prefix / 'conda-meta').mkdir()
         cfg = json.loads((ROOT / 'configs/conda-h10' / (model + '.json')).read_text())
         data = project / 'data/dataset/Humanoid-Main%20/Apartment/H10' / f"{cfg['fps']}hz/meta"
         data.mkdir(parents=True, exist_ok=True)
-        (data / 'info.json').write_text(json.dumps({'fps': cfg['fps'], 'total_episodes': 50}))
+        registry = json.loads((ROOT / 'benchmark/public/tasks.json').read_text())
+        prompt = next(row['runtime_prompt'] for row in registry['tasks'] if row['task_id'] == 'H10')
+        (data / 'info.json').write_text(json.dumps({'fps': cfg['fps'], 'total_episodes': 50,
+             'total_frames': 200, 'codebase_version': 'v2.1', 'features': {'action': {'shape': [78]}}}))
+        (data / 'tasks.jsonl').write_text(json.dumps({'task_index': 37, 'task': prompt}) + '\n')
+        catalogue = project / 'benchmark/public/tasks.json'
+        catalogue.parent.mkdir(parents=True, exist_ok=True)
+        catalogue.write_text(json.dumps(registry))
         for resource in cfg['resources'].values():
             Path(resource.format(project=project)).mkdir(parents=True, exist_ok=True)
         return cfg
@@ -106,16 +146,16 @@ class CondaTraining(unittest.TestCase):
                 self.assertEqual(report['gpus'], [2, 5])
                 self.assertEqual(report['config']['global_batch'], 2)
                 self.assertEqual(report['config']['checkpoint_every'], 1)
-                self.assertTrue(report['conda_prefix'].endswith('h10-' + model.lower()))
+                self.assertEqual(Path(report['conda_prefix']), project / 'envs' / model.lower())
                 self.assertFalse(report['docker_used'])
                 gpu.assert_not_called()
                 self.assertFalse((project / 'runs').exists())
 
-    def test_refuses_duplicate_gpus_unsupported_length_and_input_overwrite(self):
+    def test_refuses_duplicate_gpus_invalid_length_and_input_overwrite(self):
         with tempfile.TemporaryDirectory() as tmp:
             project = Path(tmp)
             self.fixture(project, 'XR1')
-            for extra in [['--gpus', '0,0'], ['--steps', '51'], ['--output', str(project / 'models/xr1/stage2/new')]]:
+            for extra in [['--gpus', '0,0'], ['--steps', '0'], ['--output', str(project / 'models/xr1/stage2/new')]]:
                 with self.subTest(extra=extra), mock.patch.object(sys, 'argv', ['train', 'XR1', '--project', tmp, '--dry-run', *extra]), contextlib.redirect_stderr(io.StringIO()):
                     with self.assertRaises(SystemExit) as exc:
                         launcher.main()

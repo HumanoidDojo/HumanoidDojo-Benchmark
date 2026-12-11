@@ -1,0 +1,40 @@
+{
+  "model": "XiaomiXR1",
+  "scope": "Original OLD constructor/deploy/inference helper source identities; no new GPU result.",
+  "original_model_constructor_global_bf16": true,
+  "original_deploy_global_bf16_before_strict_load": true,
+  "original_flow_steps": 5,
+  "weights_all_keys_strict_no_resize": true,
+  "normalization": "Original normalize_quantile and denormalize_action shared helpers, full saved dimensions",
+  "single_view_prompt": "Original SONIC PROMPT_TEMPLATE with /no_cot and <cot></cot>, no state/action training turns or image augmentation",
+  "source_files": {
+    "mibot/models/VLA/XR1.py": {
+      "bytes": 21719,
+      "sha256": "c1ddb44748f1d1270a1bc8783ab6c448003aeff0b2bb851b9d14ff46e4bf49bf"
+    },
+    "mibot/models/VLM/qwen3vl.py": {
+      "bytes": 69985,
+      "sha256": "e440a69c3c79b84e7c3133787786de4d30045e379ace72487fb438928ef41fb5"
+    },
+    "mibot/server/deploy.py": {
+      "bytes": 2433,
+      "sha256": "04c10076a0c5b351df4d2a2cd3daf6a65c39b1ff23daa4441f611ccf96ffcc8f"
+    },
+    "mibot/server/runtime/server.py": {
+      "bytes": 4662,
+      "sha256": "d017f218621841b421782b93146e9fe10b777ab2615f088d4e12e8ed1959fac4"
+    },
+    "mibot/utils/io.py": {
+      "bytes": 9003,
+      "sha256": "a0e1a603343bc8bf01b60e29635d2050d767bb6e6837237e27ddc408b140852c"
+    },
+    "mibot/data/datasets/json_dataset.py": {
+      "bytes": 10876,
+      "sha256": "c39e175661330a609676d2fe39e0b02371c64a059aa267461453fd56ed3bf602"
+    },
+    "scripts/data/locomanilab_sonic_to_xr1_json.py": {
+      "bytes": 9421,
+      "sha256": "ded0b06215f06dc1d5d2005aa5e2230179c7259e3ed56ee408f538250ae95b72"
+    }
+  }
+}

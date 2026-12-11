@@ -1,0 +1,791 @@
+{
+  "schema": "humanoiddojo-dex-tac-neural-policy-references-v1",
+  "status": "source-recovered-not-policy-accepted",
+  "profiles": [
+    {
+      "id": "XR1-wuji",
+      "model": "XR1",
+      "hand": "wuji",
+      "tactile": "checkpoint_config",
+      "state_dim": 72,
+      "action_dim": 104,
+      "horizon": 30,
+      "policy_hz": 50,
+      "original_class": "DexPolicy",
+      "original_root": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204",
+      "explicit_policy_task_arguments": [
+        "S01",
+        "S02",
+        "S03",
+        "S04"
+      ],
+      "recovered_source_only": true,
+      "neural_inference_verified": false,
+      "closed_loop_accepted": false,
+      "source_resources": [
+        {
+          "path": "code",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code",
+          "exists": true,
+          "is_symlink": false,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/code"
+        },
+        {
+          "path": "processor",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/processor",
+          "exists": true,
+          "is_symlink": true,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_r02_40000_20261203/processor"
+        }
+      ]
+    },
+    {
+      "id": "Psi0-wuji",
+      "model": "Psi0",
+      "hand": "wuji",
+      "tactile": "checkpoint_config",
+      "state_dim": 72,
+      "action_dim": 104,
+      "horizon": 64,
+      "policy_hz": 30,
+      "original_class": "DexPolicy",
+      "original_root": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202",
+      "explicit_policy_task_arguments": [
+        "S01",
+        "S02",
+        "S03",
+        "S04"
+      ],
+      "recovered_source_only": true,
+      "neural_inference_verified": false,
+      "closed_loop_accepted": false,
+      "source_resources": [
+        {
+          "path": "code",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code",
+          "exists": true,
+          "is_symlink": false,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/code"
+        },
+        {
+          "path": "processor",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/processor",
+          "exists": true,
+          "is_symlink": false,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/processor"
+        }
+      ],
+      "rtc": "Original test-time RTC on non-RTC horizon64 checkpoint; delay/previous chunk preserved in policy.py and rtc_timing.py."
+    },
+    {
+      "id": "pi05-wuji-noTac",
+      "model": "pi05",
+      "hand": "wuji",
+      "tactile": false,
+      "state_dim": 72,
+      "action_dim": 104,
+      "horizon": 16,
+      "policy_hz": 50,
+      "original_class": "Pi05Policy",
+      "original_root": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_without_tac_S04_5trials_20261207",
+      "explicit_policy_task_arguments": [
+        "S04"
+      ],
+      "recovered_source_only": true,
+      "neural_inference_verified": false,
+      "closed_loop_accepted": false,
+      "source_resources": [
+        {
+          "path": "source",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_without_tac_S04_5trials_20261207/source",
+          "exists": true,
+          "is_symlink": false,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_without_tac_S04_5trials_20261207/source"
+        },
+        {
+          "path": "model",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_without_tac_S04_5trials_20261207/model",
+          "exists": true,
+          "is_symlink": true,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_xiaomi_40000_20261207/models/pi05/no_tactile"
+        },
+        {
+          "path": "model/assets/paligemma_tokenizer.model",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_without_tac_S04_5trials_20261207/model/assets/paligemma_tokenizer.model",
+          "exists": true,
+          "is_symlink": false,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_xiaomi_40000_20261207/models/pi05/no_tactile/assets/paligemma_tokenizer.model"
+        }
+      ],
+      "task_limit": "Original constructor hardcodes COFFEE/S04 or R06 prompt; all-task prompt adaptation remains unverified.",
+      "scene_version_note": "Original five-trial scene assets are NOT the public frozen80 scene assets; policy source is recovered independently, no scene/controller source selected from this profile."
+    },
+    {
+      "id": "pi05-wuji-tac",
+      "model": "pi05",
+      "hand": "wuji",
+      "tactile": true,
+      "state_dim": 72,
+      "action_dim": 104,
+      "horizon": 16,
+      "policy_hz": 50,
+      "original_class": "Pi05Policy",
+      "original_root": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_with_tac_S04_20261207",
+      "explicit_policy_task_arguments": [
+        "S04"
+      ],
+      "recovered_source_only": true,
+      "neural_inference_verified": false,
+      "closed_loop_accepted": false,
+      "source_resources": [
+        {
+          "path": "source",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_with_tac_S04_20261207/source",
+          "exists": true,
+          "is_symlink": false,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_with_tac_S04_20261207/source"
+        },
+        {
+          "path": "model",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_with_tac_S04_20261207/model",
+          "exists": true,
+          "is_symlink": true,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_xiaomi_40000_20261207/models/pi05/tactile"
+        },
+        {
+          "path": "model/assets/paligemma_tokenizer.model",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_with_tac_S04_20261207/model/assets/paligemma_tokenizer.model",
+          "exists": true,
+          "is_symlink": false,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_xiaomi_40000_20261207/models/pi05/tactile/assets/paligemma_tokenizer.model"
+        }
+      ],
+      "task_limit": "Original constructor hardcodes COFFEE/S04 or R06 prompt; all-task prompt adaptation remains unverified.",
+      "scene_version_note": "Original five-trial scene assets are NOT the public frozen80 scene assets; policy source is recovered independently, no scene/controller source selected from this profile."
+    },
+    {
+      "id": "FastWAM-wuji-noTac",
+      "model": "FastWAM",
+      "hand": "wuji",
+      "tactile": false,
+      "state_dim": 72,
+      "action_dim": 104,
+      "horizon": 32,
+      "policy_hz": 50,
+      "original_class": "FastWAMPolicy",
+      "original_root": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_without_tac_S04_5trials_20261207",
+      "explicit_policy_task_arguments": [
+        "S01",
+        "S02",
+        "S03",
+        "S04"
+      ],
+      "recovered_source_only": true,
+      "neural_inference_verified": false,
+      "closed_loop_accepted": false,
+      "source_resources": [
+        {
+          "path": "source",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_without_tac_S04_5trials_20261207/source",
+          "exists": true,
+          "is_symlink": false,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_without_tac_S04_5trials_20261207/source"
+        },
+        {
+          "path": "model",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_without_tac_S04_5trials_20261207/model",
+          "exists": true,
+          "is_symlink": false,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_without_tac_S04_5trials_20261207/model"
+        },
+        {
+          "path": "text",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_without_tac_S04_5trials_20261207/text",
+          "exists": true,
+          "is_symlink": false,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_without_tac_S04_5trials_20261207/text"
+        },
+        {
+          "path": "../realrobot_fastwam_machingV2_40000_20261206/assets",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_without_tac_S04_5trials_20261207/../realrobot_fastwam_machingV2_40000_20261206/assets",
+          "exists": true,
+          "is_symlink": false,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/realrobot_fastwam_machingV2_40000_20261206/assets",
+          "role": "Original VAE/tokenizer assets; relative parent topology preserved by source"
+        }
+      ],
+      "task_limit": "infer accepts the saved training-task index; original live main hardcodes index3. Other task indices require original model input_meta prompt/order validation.",
+      "scene_version_note": "Original five-trial scene assets are NOT the public frozen80 scene assets; policy source is recovered independently, no scene/controller source selected from this profile."
+    },
+    {
+      "id": "FastWAM-wuji-tac",
+      "model": "FastWAM",
+      "hand": "wuji",
+      "tactile": true,
+      "state_dim": 72,
+      "action_dim": 104,
+      "horizon": 32,
+      "policy_hz": 50,
+      "original_class": "FastWAMPolicy",
+      "original_root": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_with_tac_S04_5trials_20261207",
+      "explicit_policy_task_arguments": [
+        "S01",
+        "S02",
+        "S03",
+        "S04"
+      ],
+      "recovered_source_only": true,
+      "neural_inference_verified": false,
+      "closed_loop_accepted": false,
+      "source_resources": [
+        {
+          "path": "source",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_with_tac_S04_5trials_20261207/source",
+          "exists": true,
+          "is_symlink": true,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_without_tac_S04_5trials_20261207/source"
+        },
+        {
+          "path": "model",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_with_tac_S04_5trials_20261207/model",
+          "exists": true,
+          "is_symlink": false,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_with_tac_S04_5trials_20261207/model"
+        },
+        {
+          "path": "text",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_with_tac_S04_5trials_20261207/text",
+          "exists": true,
+          "is_symlink": true,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_without_tac_S04_5trials_20261207/text"
+        },
+        {
+          "path": "../realrobot_fastwam_machingV2_40000_20261206/assets",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_with_tac_S04_5trials_20261207/../realrobot_fastwam_machingV2_40000_20261206/assets",
+          "exists": true,
+          "is_symlink": false,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/realrobot_fastwam_machingV2_40000_20261206/assets",
+          "role": "Original VAE/tokenizer assets; relative parent topology preserved by source"
+        }
+      ],
+      "task_limit": "infer accepts the saved training-task index; original live main hardcodes index3. Other task indices require original model input_meta prompt/order validation.",
+      "scene_version_note": "Original five-trial scene assets are NOT the public frozen80 scene assets; policy source is recovered independently, no scene/controller source selected from this profile."
+    },
+    {
+      "id": "pi05-gripper-noTac",
+      "model": "pi05",
+      "hand": "gripper",
+      "tactile": false,
+      "state_dim": 46,
+      "action_dim": 78,
+      "horizon": 16,
+      "policy_hz": 50,
+      "original_class": "Pi05Policy",
+      "original_root": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_without_tac_R06_5trials_20261207",
+      "explicit_policy_task_arguments": [
+        "R06"
+      ],
+      "recovered_source_only": true,
+      "neural_inference_verified": false,
+      "closed_loop_accepted": false,
+      "source_resources": [
+        {
+          "path": "source",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_without_tac_R06_5trials_20261207/source",
+          "exists": true,
+          "is_symlink": false,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_without_tac_R06_5trials_20261207/source"
+        },
+        {
+          "path": "model",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_without_tac_R06_5trials_20261207/model",
+          "exists": true,
+          "is_symlink": false,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_without_tac_R06_5trials_20261207/model"
+        },
+        {
+          "path": "model/assets/paligemma_tokenizer.model",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_without_tac_R06_5trials_20261207/model/assets/paligemma_tokenizer.model",
+          "exists": true,
+          "is_symlink": false,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_without_tac_R06_5trials_20261207/model/assets/paligemma_tokenizer.model"
+        }
+      ],
+      "task_limit": "Original constructor hardcodes COFFEE/S04 or R06 prompt; all-task prompt adaptation remains unverified.",
+      "numbering_note": "Original policy task R06 corresponds to public/runtime numbering only through explicit benchmark registry; do not infer from this historical label.",
+      "scene_version_note": "Original five-trial scene assets are NOT the public frozen80 scene assets; policy source is recovered independently, no scene/controller source selected from this profile."
+    },
+    {
+      "id": "pi05-gripper-tac",
+      "model": "pi05",
+      "hand": "gripper",
+      "tactile": true,
+      "state_dim": 46,
+      "action_dim": 78,
+      "horizon": 16,
+      "policy_hz": 50,
+      "original_class": "Pi05Policy",
+      "original_root": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_with_tac_R06_5trials_20261207",
+      "explicit_policy_task_arguments": [
+        "R06"
+      ],
+      "recovered_source_only": true,
+      "neural_inference_verified": false,
+      "closed_loop_accepted": false,
+      "source_resources": [
+        {
+          "path": "source",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_with_tac_R06_5trials_20261207/source",
+          "exists": true,
+          "is_symlink": false,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_with_tac_R06_5trials_20261207/source"
+        },
+        {
+          "path": "model",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_with_tac_R06_5trials_20261207/model",
+          "exists": true,
+          "is_symlink": false,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_with_tac_R06_5trials_20261207/model"
+        },
+        {
+          "path": "model/assets/paligemma_tokenizer.model",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_with_tac_R06_5trials_20261207/model/assets/paligemma_tokenizer.model",
+          "exists": true,
+          "is_symlink": false,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_with_tac_R06_5trials_20261207/model/assets/paligemma_tokenizer.model"
+        }
+      ],
+      "task_limit": "Original constructor hardcodes COFFEE/S04 or R06 prompt; all-task prompt adaptation remains unverified.",
+      "numbering_note": "Original policy task R06 corresponds to public/runtime numbering only through explicit benchmark registry; do not infer from this historical label.",
+      "scene_version_note": "Original five-trial scene assets are NOT the public frozen80 scene assets; policy source is recovered independently, no scene/controller source selected from this profile."
+    },
+    {
+      "id": "FastWAM-gripper-noTac",
+      "model": "FastWAM",
+      "hand": "gripper",
+      "tactile": false,
+      "state_dim": 46,
+      "action_dim": 78,
+      "horizon": 32,
+      "policy_hz": 50,
+      "original_class": "FastWAMPolicy",
+      "original_root": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_without_tac_R06_5trials_20261208",
+      "explicit_policy_task_arguments": [
+        "R06"
+      ],
+      "recovered_source_only": true,
+      "neural_inference_verified": false,
+      "closed_loop_accepted": false,
+      "source_resources": [
+        {
+          "path": "source",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_without_tac_R06_5trials_20261208/source",
+          "exists": true,
+          "is_symlink": true,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_without_tac_S04_5trials_20261207/source"
+        },
+        {
+          "path": "model",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_without_tac_R06_5trials_20261208/model",
+          "exists": true,
+          "is_symlink": true,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex3_six_models_40000_20261207/jobs/fastwam_no_tactile/model"
+        },
+        {
+          "path": "text",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_without_tac_R06_5trials_20261208/text",
+          "exists": true,
+          "is_symlink": true,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_with_tac_R06_5trials_20261208/text"
+        },
+        {
+          "path": "../realrobot_fastwam_machingV2_40000_20261206/assets",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_without_tac_R06_5trials_20261208/../realrobot_fastwam_machingV2_40000_20261206/assets",
+          "exists": true,
+          "is_symlink": false,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/realrobot_fastwam_machingV2_40000_20261206/assets",
+          "role": "Original VAE/tokenizer assets; relative parent topology preserved by source"
+        }
+      ],
+      "task_limit": "infer accepts the saved training-task index; original live main hardcodes index3. Other task indices require original model input_meta prompt/order validation.",
+      "numbering_note": "Original policy task R06 corresponds to public/runtime numbering only through explicit benchmark registry; do not infer from this historical label.",
+      "scene_version_note": "Original five-trial scene assets are NOT the public frozen80 scene assets; policy source is recovered independently, no scene/controller source selected from this profile."
+    },
+    {
+      "id": "FastWAM-gripper-tac",
+      "model": "FastWAM",
+      "hand": "gripper",
+      "tactile": true,
+      "state_dim": 46,
+      "action_dim": 78,
+      "horizon": 32,
+      "policy_hz": 50,
+      "original_class": "FastWAMPolicy",
+      "original_root": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_with_tac_R06_5trials_20261208",
+      "explicit_policy_task_arguments": [
+        "R06"
+      ],
+      "recovered_source_only": true,
+      "neural_inference_verified": false,
+      "closed_loop_accepted": false,
+      "source_resources": [
+        {
+          "path": "source",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_with_tac_R06_5trials_20261208/source",
+          "exists": true,
+          "is_symlink": true,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_without_tac_S04_5trials_20261207/source"
+        },
+        {
+          "path": "model",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_with_tac_R06_5trials_20261208/model",
+          "exists": true,
+          "is_symlink": true,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex3_six_models_40000_20261207/jobs/fastwam_tactile/model"
+        },
+        {
+          "path": "text",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_with_tac_R06_5trials_20261208/text",
+          "exists": true,
+          "is_symlink": false,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_with_tac_R06_5trials_20261208/text"
+        },
+        {
+          "path": "../realrobot_fastwam_machingV2_40000_20261206/assets",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_with_tac_R06_5trials_20261208/../realrobot_fastwam_machingV2_40000_20261206/assets",
+          "exists": true,
+          "is_symlink": false,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/realrobot_fastwam_machingV2_40000_20261206/assets",
+          "role": "Original VAE/tokenizer assets; relative parent topology preserved by source"
+        }
+      ],
+      "task_limit": "infer accepts the saved training-task index; original live main hardcodes index3. Other task indices require original model input_meta prompt/order validation.",
+      "numbering_note": "Original policy task R06 corresponds to public/runtime numbering only through explicit benchmark registry; do not infer from this historical label.",
+      "scene_version_note": "Original five-trial scene assets are NOT the public frozen80 scene assets; policy source is recovered independently, no scene/controller source selected from this profile."
+    },
+    {
+      "id": "XiaomiXR1-gripper-noTac",
+      "model": "XiaomiXR1",
+      "hand": "gripper",
+      "tactile": false,
+      "state_dim": 46,
+      "action_dim": 78,
+      "horizon": 30,
+      "policy_hz": 30,
+      "original_class": "XiaomiPolicy",
+      "original_root": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xiaomi_without_tac_R06_5trials_20261208",
+      "explicit_policy_task_arguments": [
+        "R06"
+      ],
+      "recovered_source_only": true,
+      "neural_inference_verified": false,
+      "closed_loop_accepted": false,
+      "source_resources": [
+        {
+          "path": "source",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xiaomi_without_tac_R06_5trials_20261208/source",
+          "exists": true,
+          "is_symlink": true,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/realrobot_three_models_machingV2_20261206/source/xiaomi_native"
+        },
+        {
+          "path": "model",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xiaomi_without_tac_R06_5trials_20261208/model",
+          "exists": true,
+          "is_symlink": true,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex3_six_models_40000_20261207/jobs/xiaomi_no_tactile/model"
+        }
+      ],
+      "numbering_note": "Original policy task R06 corresponds to public/runtime numbering only through explicit benchmark registry; do not infer from this historical label.",
+      "scene_version_note": "Original five-trial scene assets are NOT the public frozen80 scene assets; policy source is recovered independently, no scene/controller source selected from this profile."
+    },
+    {
+      "id": "XiaomiXR1-gripper-tac",
+      "model": "XiaomiXR1",
+      "hand": "gripper",
+      "tactile": true,
+      "state_dim": 46,
+      "action_dim": 78,
+      "horizon": 30,
+      "policy_hz": 30,
+      "original_class": "XiaomiPolicy",
+      "original_root": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xiaomi_with_tac_R06_5trials_20261208",
+      "explicit_policy_task_arguments": [
+        "R06"
+      ],
+      "recovered_source_only": true,
+      "neural_inference_verified": false,
+      "closed_loop_accepted": false,
+      "source_resources": [
+        {
+          "path": "source",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xiaomi_with_tac_R06_5trials_20261208/source",
+          "exists": true,
+          "is_symlink": true,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/realrobot_three_models_machingV2_20261206/source/xiaomi_native"
+        },
+        {
+          "path": "model",
+          "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xiaomi_with_tac_R06_5trials_20261208/model",
+          "exists": true,
+          "is_symlink": true,
+          "resolved_source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex3_six_models_40000_20261207/jobs/xiaomi_tactile/model"
+        }
+      ],
+      "numbering_note": "Original policy task R06 corresponds to public/runtime numbering only through explicit benchmark registry; do not infer from this historical label.",
+      "scene_version_note": "Original five-trial scene assets are NOT the public frozen80 scene assets; policy source is recovered independently, no scene/controller source selected from this profile."
+    }
+  ],
+  "files": [
+    {
+      "path": "XR1-wuji/policy.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/policy.py",
+      "bytes": 8793,
+      "sha256": "2f58d9796569f51debeb166635c9e9024dfc9ec6121056ca34378dc3676f07e7"
+    },
+    {
+      "path": "XR1-wuji/tasks.json",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/tasks.json",
+      "bytes": 19845,
+      "sha256": "e5395aba421fe9d298929071b06713c0fab780c300a1c2ded5b367463d503ba8"
+    },
+    {
+      "path": "XR1-wuji/trial_plan.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/trial_plan.py",
+      "bytes": 2016,
+      "sha256": "b54eddfcd3823e294f44cfecca0d072b67dc20b33582ff8c37dc755a9d09ae29"
+    },
+    {
+      "path": "XR1-wuji/common.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/common.py",
+      "bytes": 2165,
+      "sha256": "89316b433f95f88a8f5d4aabf16ab9b1ae08953e34b2ef793eb1186f50ff74d2"
+    },
+    {
+      "path": "Psi0-wuji/policy.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/policy.py",
+      "bytes": 9146,
+      "sha256": "94e0f909399939bb1ccde2c56fd850ee76d8582a301c6c397e019a74833e5706"
+    },
+    {
+      "path": "Psi0-wuji/tasks.json",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/tasks.json",
+      "bytes": 79819,
+      "sha256": "048d9ccc1af168f65b27e61de631d4719d35084a5d44c47cdb4a20d5636cf1d5"
+    },
+    {
+      "path": "Psi0-wuji/trial_plan.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/trial_plan.py",
+      "bytes": 2016,
+      "sha256": "b54eddfcd3823e294f44cfecca0d072b67dc20b33582ff8c37dc755a9d09ae29"
+    },
+    {
+      "path": "Psi0-wuji/common.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/common.py",
+      "bytes": 1415,
+      "sha256": "f57c25b749c709fa260b8562d2a7cf6dbf2093287bd5ddb2750bdc496766088b"
+    },
+    {
+      "path": "Psi0-wuji/rtc_timing.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/rtc_timing.py",
+      "bytes": 1028,
+      "sha256": "5638c82b261c894ea43f02ec69ccd1a2f6db2b446156b46e2345863f9864a72d"
+    },
+    {
+      "path": "pi05-wuji-noTac/policy.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_without_tac_S04_5trials_20261207/policy.py",
+      "bytes": 5891,
+      "sha256": "9448178dbe84edda8b4b5d50dbecaf67ab8e83be7cb7f5ce05ee96525a9e96b6"
+    },
+    {
+      "path": "pi05-wuji-noTac/tasks.json",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_without_tac_S04_5trials_20261207/tasks.json",
+      "bytes": 20078,
+      "sha256": "0724d0b52dd2b23243d55be891548c4cb2d7666fb3cd9ec2e5d2d071f0c471dd"
+    },
+    {
+      "path": "pi05-wuji-noTac/trial_plan.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_without_tac_S04_5trials_20261207/trial_plan.py",
+      "bytes": 2016,
+      "sha256": "b54eddfcd3823e294f44cfecca0d072b67dc20b33582ff8c37dc755a9d09ae29"
+    },
+    {
+      "path": "pi05-wuji-tac/policy.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_with_tac_S04_20261207/policy.py",
+      "bytes": 6389,
+      "sha256": "cc8c4bf57fd9e1cb5cc41372dc5eebecf084683a2368ce1e8fc334f644e0f327"
+    },
+    {
+      "path": "pi05-wuji-tac/tasks.json",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_with_tac_S04_20261207/tasks.json",
+      "bytes": 20078,
+      "sha256": "0724d0b52dd2b23243d55be891548c4cb2d7666fb3cd9ec2e5d2d071f0c471dd"
+    },
+    {
+      "path": "pi05-wuji-tac/trial_plan.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_with_tac_S04_20261207/trial_plan.py",
+      "bytes": 2016,
+      "sha256": "b54eddfcd3823e294f44cfecca0d072b67dc20b33582ff8c37dc755a9d09ae29"
+    },
+    {
+      "path": "FastWAM-wuji-noTac/policy.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_without_tac_S04_5trials_20261207/policy.py",
+      "bytes": 6189,
+      "sha256": "8cecf1b5766710c82f37eb5b5c3e59b305daceb10d5e05f9459783e02c0fe050"
+    },
+    {
+      "path": "FastWAM-wuji-noTac/tasks.json",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_without_tac_S04_5trials_20261207/tasks.json",
+      "bytes": 20078,
+      "sha256": "0724d0b52dd2b23243d55be891548c4cb2d7666fb3cd9ec2e5d2d071f0c471dd"
+    },
+    {
+      "path": "FastWAM-wuji-noTac/trial_plan.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_without_tac_S04_5trials_20261207/trial_plan.py",
+      "bytes": 2016,
+      "sha256": "b54eddfcd3823e294f44cfecca0d072b67dc20b33582ff8c37dc755a9d09ae29"
+    },
+    {
+      "path": "FastWAM-wuji-tac/policy.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_with_tac_S04_5trials_20261207/policy.py",
+      "bytes": 8354,
+      "sha256": "dd3374b479840ad5b8b40b1c58177f8511c1453de65beebebdcd5ebcf12dc177"
+    },
+    {
+      "path": "FastWAM-wuji-tac/tasks.json",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_with_tac_S04_5trials_20261207/tasks.json",
+      "bytes": 20078,
+      "sha256": "0724d0b52dd2b23243d55be891548c4cb2d7666fb3cd9ec2e5d2d071f0c471dd"
+    },
+    {
+      "path": "FastWAM-wuji-tac/trial_plan.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_with_tac_S04_5trials_20261207/trial_plan.py",
+      "bytes": 2016,
+      "sha256": "b54eddfcd3823e294f44cfecca0d072b67dc20b33582ff8c37dc755a9d09ae29"
+    },
+    {
+      "path": "pi05-gripper-noTac/policy.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_without_tac_R06_5trials_20261207/policy.py",
+      "bytes": 5877,
+      "sha256": "963903fc38ec628fed5322fcc1419a887878ab8bbdadddaf8736f1fb3381e9e9"
+    },
+    {
+      "path": "pi05-gripper-noTac/tasks.json",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_without_tac_R06_5trials_20261207/tasks.json",
+      "bytes": 213,
+      "sha256": "466f86f0f069006eb5a8f949935a16c80060d2287b96b8ac5aa59f7cbd7633fe"
+    },
+    {
+      "path": "pi05-gripper-noTac/trial_plan.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_without_tac_R06_5trials_20261207/trial_plan.py",
+      "bytes": 2016,
+      "sha256": "b54eddfcd3823e294f44cfecca0d072b67dc20b33582ff8c37dc755a9d09ae29"
+    },
+    {
+      "path": "pi05-gripper-tac/policy.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_with_tac_R06_5trials_20261207/policy.py",
+      "bytes": 6374,
+      "sha256": "b375cf963d5495f35a1d3d12082bf9913af24ebfccb71c89d2a1713dd70daa13"
+    },
+    {
+      "path": "pi05-gripper-tac/tasks.json",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_with_tac_R06_5trials_20261207/tasks.json",
+      "bytes": 213,
+      "sha256": "466f86f0f069006eb5a8f949935a16c80060d2287b96b8ac5aa59f7cbd7633fe"
+    },
+    {
+      "path": "pi05-gripper-tac/trial_plan.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_with_tac_R06_5trials_20261207/trial_plan.py",
+      "bytes": 2016,
+      "sha256": "b54eddfcd3823e294f44cfecca0d072b67dc20b33582ff8c37dc755a9d09ae29"
+    },
+    {
+      "path": "FastWAM-gripper-noTac/policy.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_without_tac_R06_5trials_20261208/policy.py",
+      "bytes": 6406,
+      "sha256": "3a0c9a5e4e4772bd54a13ae6c5c932deec62b1b6893869a1fd757067439c7d6d"
+    },
+    {
+      "path": "FastWAM-gripper-noTac/tasks.json",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_without_tac_R06_5trials_20261208/tasks.json",
+      "bytes": 213,
+      "sha256": "466f86f0f069006eb5a8f949935a16c80060d2287b96b8ac5aa59f7cbd7633fe"
+    },
+    {
+      "path": "FastWAM-gripper-noTac/trial_plan.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_without_tac_R06_5trials_20261208/trial_plan.py",
+      "bytes": 2016,
+      "sha256": "b54eddfcd3823e294f44cfecca0d072b67dc20b33582ff8c37dc755a9d09ae29"
+    },
+    {
+      "path": "FastWAM-gripper-tac/policy.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_with_tac_R06_5trials_20261208/policy.py",
+      "bytes": 8451,
+      "sha256": "cbfce328d216ab136fc4faecb0410a2184a94c05aced4545a63ce44c9b503fee"
+    },
+    {
+      "path": "FastWAM-gripper-tac/tasks.json",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_with_tac_R06_5trials_20261208/tasks.json",
+      "bytes": 213,
+      "sha256": "466f86f0f069006eb5a8f949935a16c80060d2287b96b8ac5aa59f7cbd7633fe"
+    },
+    {
+      "path": "FastWAM-gripper-tac/trial_plan.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_with_tac_R06_5trials_20261208/trial_plan.py",
+      "bytes": 2016,
+      "sha256": "b54eddfcd3823e294f44cfecca0d072b67dc20b33582ff8c37dc755a9d09ae29"
+    },
+    {
+      "path": "XiaomiXR1-gripper-noTac/policy.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xiaomi_without_tac_R06_5trials_20261208/policy.py",
+      "bytes": 5308,
+      "sha256": "88956ea7f456ee7741296772ee0b5a80a559a5b5058a56899071da03891724b5"
+    },
+    {
+      "path": "XiaomiXR1-gripper-noTac/tasks.json",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xiaomi_without_tac_R06_5trials_20261208/tasks.json",
+      "bytes": 213,
+      "sha256": "466f86f0f069006eb5a8f949935a16c80060d2287b96b8ac5aa59f7cbd7633fe"
+    },
+    {
+      "path": "XiaomiXR1-gripper-noTac/trial_plan.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xiaomi_without_tac_R06_5trials_20261208/trial_plan.py",
+      "bytes": 2016,
+      "sha256": "b54eddfcd3823e294f44cfecca0d072b67dc20b33582ff8c37dc755a9d09ae29"
+    },
+    {
+      "path": "XiaomiXR1-gripper-tac/policy.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xiaomi_with_tac_R06_5trials_20261208/policy.py",
+      "bytes": 5832,
+      "sha256": "29ede5fbccf17b45a6952370087b2b3c78fbf59ef5a630d6067c1dd7a228c5cb"
+    },
+    {
+      "path": "XiaomiXR1-gripper-tac/tasks.json",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xiaomi_with_tac_R06_5trials_20261208/tasks.json",
+      "bytes": 213,
+      "sha256": "466f86f0f069006eb5a8f949935a16c80060d2287b96b8ac5aa59f7cbd7633fe"
+    },
+    {
+      "path": "XiaomiXR1-gripper-tac/trial_plan.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xiaomi_with_tac_R06_5trials_20261208/trial_plan.py",
+      "bytes": 2016,
+      "sha256": "b54eddfcd3823e294f44cfecca0d072b67dc20b33582ff8c37dc755a9d09ae29"
+    },
+    {
+      "path": "XiaomiXR1-gripper-tac/tactile_native.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xiaomi_with_tac_R06_5trials_20261208/tactile_native.py",
+      "bytes": 2716,
+      "sha256": "d3097119edd9e3fb40d302b202f836c7f42cf4f4247a29b25b2a866783f46b87"
+    }
+  ],
+  "file_count": 40,
+  "source_bytes": 295780,
+  "scope": "Original policy-only files, helpers and prompt metadata. No weights, scenes, rollout states, launch/queue/SSH/DDS scripts or credentials copied. Original neural source bytes remain unchanged.",
+  "upstream_source_dependency": "Selected model source/extension/config/weights must be provided explicitly and separately. native_v4 contains four-model original training dependencies; XR1/Psi0 retain their native specialized sources.",
+  "limitations": [
+    "This source inventory does not establish six-model all-task serving or closed-loop acceptance.",
+    "GR00T Wuji official no-tactile server located separately; tactile serving requires original extension installation.",
+    "XiaomiXR1 Wuji serving entry not yet established; gripper source must not be reused by truncating or padding Wuji actions.",
+    "Original task metadata is provenance/prompt reference only and is not installed as public frozen80 scene configuration."
+  ]
+}

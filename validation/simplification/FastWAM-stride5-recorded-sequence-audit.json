@@ -1,0 +1,173 @@
+{
+  "schema": "fastwam-recorded-full-sequence-audit-v1",
+  "status": "passed_input_and_static_contract_audit",
+  "input_audit": {
+    "schema": "humanoiddojo-lossless-policy-input-sequence-v1",
+    "status": "passed",
+    "calls": 900,
+    "state_shape": [
+      900,
+      43
+    ],
+    "action_shape": [
+      900,
+      160,
+      78
+    ],
+    "rgb_shape": [
+      480,
+      640,
+      3
+    ],
+    "rgb_dtype": "uint8",
+    "state_dtype": "float32",
+    "seed_dtype": "int64",
+    "rgb_codec": "PNG; decoded directly in RGB mode; no conversion, resize, or video reconstruction",
+    "policy_hz": 5,
+    "physics_hz": 500,
+    "first_scored_global_step": 1000,
+    "first_packet_matches": {
+      "rgb": true,
+      "state": true,
+      "seed": true,
+      "actions": true
+    },
+    "episode_seed_stream_exact": true,
+    "instruction": "Pick up the teddy bear from the table with the lamp on the left and put it into the storage box on the stool. Then lift the box with both arms, place it on the desk, and release it.",
+    "requests_npz_sha256": "e318ebe5b1754d32bd74ecbab4709f79a1cca3581e577288f5c05546f3dd3216",
+    "first_packet_npz_sha256": "749925778e5c462d205e49f4093f116b2e1bc3d5b644be7669a5cb832feca895",
+    "packet_wire_bytes_retained": false,
+    "scope": "Exact semantic RGB/state/seed arrays captured at each native inference; original serialized wire bytes were not captured",
+    "ordered_input_sequence_sha256": "715ad974625b76a9d1b666d888d9959fc82a88f69dd69cacf7286a72c269a45b"
+  },
+  "effective_contract_audit": {
+    "schema": "fastwam-legacy-effective-contract-audit-v1",
+    "model_configuration_equal": true,
+    "checkpoint_equal": true,
+    "checkpoint_sha_equal": true,
+    "policy_environment_equal": true,
+    "resources_equal": true,
+    "model_contract": {
+      "state_dim": 43,
+      "native_horizon": 32,
+      "stride": 5,
+      "physical_horizon": 160,
+      "action_rate_hz": 50,
+      "inference_steps": 10,
+      "state_hand_order": "index-first",
+      "action_hand_order": "thumb-first"
+    },
+    "predict_ast_equal_when_explicit_stride5_is_substituted": true,
+    "reset_ast_equal": true,
+    "history_review": {
+      "python_wrapper": "reset assigns instruction and prompt/context. Embeddings cache stores fixed prompt tensors. predict uses current RGB/state and request seed; no action/observation queue or history in FastWAM wrapper. This does not assume the native model is stateless; complete ordered replay is required.",
+      "worker": "one reset, sequence enforced, no per-call reset",
+      "cadence": "native collect_trial executes first10 control targets per5Hz replan,50Hzcontrol,500Hzphysics;160futuretargetchunk untouched"
+    },
+    "source_diffs": "path/context binding, guarded timebase validation and explicit factor. Native model sources/inference parameters not edited.",
+    "original_resources_rehash": {
+      "status": "passed",
+      "all_original_resources_unchanged": true,
+      "resources": [
+        {
+          "path": "/gaozt-test1/guoerxin/guobench/alt/FastWAM/apartment_v3_20261130/H01_H10/train40k_batch128_8gpu_q-2a1d4736326741d3-a1_di-20261106193805-4ntth/config.yaml",
+          "bytes": 5886,
+          "expected_sha256": "84178883373de8bdae875a38acb0d8aa4a9790aff4e3d5741169f521d086a034",
+          "actual_sha256": "84178883373de8bdae875a38acb0d8aa4a9790aff4e3d5741169f521d086a034",
+          "same": true
+        },
+        {
+          "path": "/gaozt-test1/guoerxin/guobench/alt/FastWAM/apartment_v3_20261130/H01_H10/train40k_batch128_8gpu_q-2a1d4736326741d3-a1_di-20261106193805-4ntth/dataset_stats.json",
+          "bytes": 366439,
+          "expected_sha256": "e8a5ebcfd404599330d83a2ac630225a301b01e1f5cb0f97a71ea498d87ca8cd",
+          "actual_sha256": "e8a5ebcfd404599330d83a2ac630225a301b01e1f5cb0f97a71ea498d87ca8cd",
+          "same": true
+        },
+        {
+          "path": "/gaozt-test1/guoerxin/guobench/alt/FastWAM/apartment_v3_20261130/H01_H10/train40k_batch128_8gpu_q-2a1d4736326741d3-a1_di-20261106193805-4ntth/checkpoints/weights/step_040000.pt",
+          "bytes": 12042313209,
+          "expected_sha256": "fa602c74603cd4ce4071f92516923f34e65708fea798b18b59d2374336774a47",
+          "actual_sha256": "fa602c74603cd4ce4071f92516923f34e65708fea798b18b59d2374336774a47",
+          "same": true
+        },
+        {
+          "path": "/gaozt-test1/wenff/robotics_finetune/models/fastwam/Wan-AI/Wan2.2-TI2V-5B/Wan2.2_VAE.pth",
+          "bytes": 2818839170,
+          "expected_sha256": "20eb789667fa5e60e7516bf509512f6cb61f01b0aa0695eadaea930c13892b36",
+          "actual_sha256": "20eb789667fa5e60e7516bf509512f6cb61f01b0aa0695eadaea930c13892b36",
+          "same": true
+        },
+        {
+          "path": "/gaozt-test1/guoerxin/guobench/jobs/apartment_v3_7models_20261130/assets/fastwam/cache_t5/3f38ce3e2a963567620d5a1e8eb886784c1e04a579f4d3869ea9db3a3a279f36.t5_len128.wan22ti2v5b.pt",
+          "bytes": 1051869,
+          "expected_sha256": "f78bd7d7ba2ef5b261b4a1fb65c8df5d2952a6825c914a4e6abf060d7cf640fb",
+          "actual_sha256": "f78bd7d7ba2ef5b261b4a1fb65c8df5d2952a6825c914a4e6abf060d7cf640fb",
+          "same": true
+        }
+      ],
+      "actual_job_models": {
+        "before-002": {
+          "model_resources": {
+            "wan": "/gaozt-test1/wenff/robotics_finetune/models/fastwam/Wan-AI/Wan2.2-TI2V-5B",
+            "text_cache": "/gaozt-test1/guoerxin/guobench/jobs/apartment_v3_7models_20261130/assets/fastwam/cache_t5"
+          },
+          "runtime_resources": {
+            "wan": "/gaozt-test1/wenff/robotics_finetune/models/fastwam/Wan-AI/Wan2.2-TI2V-5B",
+            "text_cache": "/gaozt-test1/guoerxin/guobench/jobs/apartment_v3_7models_20261130/assets/fastwam/cache_t5"
+          },
+          "parameters": {
+            "inference_steps": 10,
+            "hand_order": [
+              "thumb_0",
+              "thumb_1",
+              "thumb_2",
+              "index_0",
+              "index_1",
+              "middle_0",
+              "middle_1"
+            ],
+            "checkpoint_file": "checkpoints/weights/step_040000.pt"
+          },
+          "action_rate_hz": 50,
+          "action_horizon": 160
+        },
+        "after-001": {
+          "model_resources": {
+            "wan": "/gaozt-test1/wenff/robotics_finetune/models/fastwam/Wan-AI/Wan2.2-TI2V-5B",
+            "text_cache": "/gaozt-test1/guoerxin/guobench/jobs/apartment_v3_7models_20261130/assets/fastwam/cache_t5"
+          },
+          "runtime_resources": {
+            "wan": "/gaozt-test1/wenff/robotics_finetune/models/fastwam/Wan-AI/Wan2.2-TI2V-5B",
+            "text_cache": "/gaozt-test1/guoerxin/guobench/jobs/apartment_v3_7models_20261130/assets/fastwam/cache_t5"
+          },
+          "parameters": {
+            "inference_steps": 10,
+            "hand_order": [
+              "thumb_0",
+              "thumb_1",
+              "thumb_2",
+              "index_0",
+              "index_1",
+              "middle_0",
+              "middle_1"
+            ],
+            "checkpoint_file": "checkpoints/weights/step_040000.pt"
+          },
+          "action_rate_hz": 50,
+          "action_horizon": 160
+        }
+      }
+    },
+    "ordered_input_audit": "/media/ale4638/My PSSD/WorkSpace/HumanoidDojo-Benchmark/runs/acceptance-main-rtx/FastWAM-stride5-before-ordered-input-audit.json",
+    "stage_score_equivalence_passed": false,
+    "cause": "not established"
+  },
+  "recorder_source": {
+    "file": "portable/evaluation/simulation_worker.py",
+    "sha256": "9a205663c7dafb11081dee535131db31fd7890a53003c62cb957777c57a65f7e",
+    "capture_semantics": "DenseRecorder.inference invokes Image.fromarray(rgb).save(PNG) on every native inference, preserves state/actions/seed in policy-requests.npz; first request also retained independently as NPZ. No color conversion or video codec."
+  },
+  "replay_status": "completed; all900 original/current and original-stored action chunks byte-exact; see FastWAM-stride5-900-input-sequence-replay-comparison.json",
+  "closed_loop_phase_equivalence_passed": false,
+  "limits": "Input preservation and matching static contract do not establish equal native model outputs, physical trajectories or phase scores. Original legacy5 PS42.857142857/current0 remains unresolved."
+}

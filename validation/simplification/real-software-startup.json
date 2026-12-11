@@ -1,0 +1,156 @@
+{
+  "schema": "humanoiddojo-real-software-startup-acceptance-v1",
+  "passed": true,
+  "reference_commit": "bbe7659c36217ceb8dddc7bd1b8e72df3f73090c",
+  "original_psi0_source_files": 1038,
+  "original_psi0_source_pair_exact": true,
+  "frozen_dependency_sources": {
+    "path": "runtime/suites/real/provenance.json",
+    "sha256": "b007060b57c973c5d1e0ffe4ec369f6a475981341ae2a0d8f4639d0ce4e01dd8"
+  },
+  "calibration": {
+    "path": "resources/real/provenance.json",
+    "sha256": "2c3b762ef300b6b3ab2c71b96edbea53950cc0a8035291b2c5ca5d790df8283e"
+  },
+  "collection_software": {
+    "passed": true,
+    "checks": [
+      "original collection launcher --help",
+      "original exporter --help",
+      "original RealSense driver/module import only"
+    ],
+    "before_report": {
+      "path": "reports/acceptance/real-before-bundled-check-v1/verification.json",
+      "sha256": "b05a8101217cb43a68dd98921b678ba1d5f3c300805aa78b08ab526f1dab2a11"
+    },
+    "after_report": {
+      "path": "reports/acceptance/real-after-bundled-check-v1/verification.json",
+      "sha256": "6d5f8568b9c05b71e627e9ccebdf09e261c393c8cb50223d35644b7e9b8d61d1"
+    },
+    "conda_python": "3.10.20",
+    "torch_build": "2.6.0+cpu",
+    "dependency_lock": {
+      "path": "environments/conda/real-software/requirements.txt",
+      "sha256": "cd9d9c121289d3589dc7a1d81a9377966342425133062ba5d4ea32dae4ab6415"
+    },
+    "pip_check_passed": true,
+    "independent_conda_prefix": true,
+    "foreign_site_packages_used": false,
+    "camera_pipeline_started": false,
+    "depth_contract": "Original zero placeholder, not measured depth"
+  },
+  "deployment_client": {
+    "passed": true,
+    "mode": "Original --check; live control remains disabled",
+    "before_report": {
+      "path": "reports/acceptance/real-before-bundled-check-v1/deployment-client.json",
+      "sha256": "84d078a8bebc30ce06101706728b90112e876b14cf4fea968ce9863b67a5cc3d"
+    },
+    "after_report": {
+      "path": "reports/acceptance/real-after-bundled-check-v1/deployment-client.json",
+      "sha256": "84d078a8bebc30ce06101706728b90112e876b14cf4fea968ce9863b67a5cc3d"
+    },
+    "conda_python": "3.10.20",
+    "unitree_sdk_types_imported": true,
+    "dds_initialized": false
+  },
+  "offline_virtual_hand_tests": {
+    "passed": true,
+    "tests_each": 6,
+    "original_test_source_sha256": "c5f49a22a3bf5ab5d1912ebd1b736f08a4b23db14aee8bcaa37ad545b0741242",
+    "before_report": {
+      "path": "reports/acceptance/real-remote-software/before-virtual14-tests.json",
+      "sha256": "4907bc9580f952704ddb9a2dcede3000fbeb336b89897d5d27d8119619dd49ee"
+    },
+    "after_report": {
+      "path": "reports/acceptance/real-remote-software/after-virtual14-tests.json",
+      "sha256": "868f1efb06a8c46ab1c27582e1f5e9f481467987f24536ddcbd983dbda4250df"
+    }
+  },
+  "original_psi0_real_policy_service": {
+    "passed": true,
+    "checkpoint_step": 40000,
+    "checkpoint_bytes": 6957822168,
+    "checkpoint_sha256": "64d9a7a8ab2dd0bf97f407cfe189661e3abe0686d524896cfeb566ab3e367af7",
+    "health_equal": true,
+    "info_contract_equal": true,
+    "excluded_info_fields": [
+      "run_dir"
+    ],
+    "info_contract": {
+      "policy": "psi",
+      "timestamp": "run",
+      "ckpt_step": 40000,
+      "dataset_name": "sonic",
+      "transforms": [
+        {
+          "name": "resize",
+          "size": [
+            240,
+            320
+          ]
+        },
+        {
+          "name": "center_crop",
+          "size": [
+            240,
+            320
+          ]
+        }
+      ],
+      "no_aug": true,
+      "expected_keys": {
+        "image": {
+          "observation.images.egocentric": "HxWx3 uint8 image array"
+        },
+        "state": {
+          "states": "1x45 unnormalized state vector"
+        }
+      },
+      "observation": {
+        "state_dim": 45,
+        "normalize_state": true
+      },
+      "action": {
+        "action_dim": 80,
+        "action_chunk_size": 30,
+        "action_exec_horizon": 30
+      },
+      "rtc_enabled": true,
+      "rtc": {
+        "prediction_horizon": 30,
+        "min_exec_horizon": 15,
+        "delay_buffer_size": 6,
+        "d_init": 6,
+        "ctrl_period_sec": 0.03333333333333333,
+        "mode": "test_time",
+        "init_prev_enabled": false,
+        "max_delay": 8
+      }
+    },
+    "local_resource_binding": "Original QWEN3VL_VARIANT resolves to explicitly supplied local foundation; no model source or tensors changed",
+    "qwen_config_sha256": "f5329543933c8de56fdee52c4fdba02cfb0bf28abad0b271f298c1606c12afcb",
+    "before_report": {
+      "path": "reports/acceptance/real-remote-software/before-policy-server-v2/verification.json",
+      "sha256": "e681fc2eb0b7f133d069eb69c60db7e6eb8700f5b191c43548a1c294973cd0a0"
+    },
+    "after_report": {
+      "path": "reports/acceptance/real-remote-software/after-policy-server-v2/verification.json",
+      "sha256": "b33450dec0e0e25f4334e98e9eca07e254cc53147039f7ecade2465b39bc769c"
+    },
+    "shutdown": "Controlled SIGINT; original Server.run finally exits 1 on both sides",
+    "websocket_observations_sent": false,
+    "policy_actions_generated": false
+  },
+  "initial_failures_retained": [
+    "Missing original calibration in raw Git tree; restored exact original 904 bytes to private software only",
+    "Policy source hardcoded HF model id had no offline cache; both private services use explicit local Qwen resource binding",
+    "Policy training Conda lacks collection zmq; used independent collection software Conda",
+    "Native evdev compiler split a Conda prefix containing spaces; final software prefix has no spaces",
+    "Initial collection environment lacked pinocchio/msgpack_numpy; complete frozen dependency lock installed and pip check passed"
+  ],
+  "hardware_connected": false,
+  "live_robot_acceptance_required": false,
+  "real_scoring_required": false,
+  "scope": "Original common Real software startup and offline contracts, plus existing original Psi0 40k checkpoint HTTP service only; not six-method fresh Real training, VLA control inference, recorded physical capture, C++ controller build or hardware validation."
+}

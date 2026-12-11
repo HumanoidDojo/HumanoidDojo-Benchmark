@@ -1,0 +1,86 @@
+{
+  "schema": "humanoiddojo-wuji-all-frozen-cases-v1",
+  "status": "passed",
+  "tasks": 4,
+  "cases": 80,
+  "formal_policy_rollout": false,
+  "covers": [
+    "Dex Wuji four tasks",
+    "Tac Wuji four-task subset"
+  ],
+  "gripper_subset_included": false,
+  "closed_loop_accepted": false,
+  "scope": "80 case identities and one uncontrolled physical measurement step per case; no policy, SONIC, renderer or task success-rate acceptance.",
+  "per_task": [
+    {
+      "task": "S01",
+      "cases": 20,
+      "model_sha256": "7bc1182b980073227ddc2d8dff3e8b7df62f0e58254921dad341657f70fc68b7",
+      "tactile_contract_sha256": {
+        "30": "0e9fe7e3634934fa12c4c9ff2d62c7cd69f2d8d5d1002a1e8a6fdc62fc33e7bb",
+        "50": "d7e107e2817a533a8bc149df9ea909243e9cc61925f6b0bf3224f566cc9b782e"
+      },
+      "all_case_hashes_verified": true,
+      "all_state72_finite": true,
+      "all_native_tactile_valid": true,
+      "all_original_observers_available": true,
+      "all_original_vs_wrapper_equal": true,
+      "all_observer_native_state_unchanged": true,
+      "uncontrolled_physics_steps": 20,
+      "report_sha256": "6b750b12511d2b58b716cd94435e505cc752c284687129389c39c782d8a3730b"
+    },
+    {
+      "task": "S02",
+      "cases": 20,
+      "model_sha256": "7dda73c4fafe5e7731daa1f4cad4b088b811e47e5872dc22aa957df83bf86575",
+      "tactile_contract_sha256": {
+        "30": "0e9fe7e3634934fa12c4c9ff2d62c7cd69f2d8d5d1002a1e8a6fdc62fc33e7bb",
+        "50": "d7e107e2817a533a8bc149df9ea909243e9cc61925f6b0bf3224f566cc9b782e"
+      },
+      "all_case_hashes_verified": true,
+      "all_state72_finite": true,
+      "all_native_tactile_valid": true,
+      "all_original_observers_available": true,
+      "all_original_vs_wrapper_equal": true,
+      "all_observer_native_state_unchanged": true,
+      "uncontrolled_physics_steps": 20,
+      "report_sha256": "b2959a42fdce11f5a792fe2f1736ae87fdb494bd390dfc39f6e54a35c4a7ad58"
+    },
+    {
+      "task": "S03",
+      "cases": 20,
+      "model_sha256": "df473f2cb6eba5cd47c9ebbb5f3cb0bf119c094fb2157b11e3f4714ba77d8e81",
+      "tactile_contract_sha256": {
+        "30": "0e9fe7e3634934fa12c4c9ff2d62c7cd69f2d8d5d1002a1e8a6fdc62fc33e7bb",
+        "50": "d7e107e2817a533a8bc149df9ea909243e9cc61925f6b0bf3224f566cc9b782e"
+      },
+      "all_case_hashes_verified": true,
+      "all_state72_finite": true,
+      "all_native_tactile_valid": true,
+      "all_original_observers_available": true,
+      "all_original_vs_wrapper_equal": true,
+      "all_observer_native_state_unchanged": true,
+      "uncontrolled_physics_steps": 20,
+      "report_sha256": "cea895c5e54aebcbac4eb604f12f409d3d58ec358fca1a5ef465e22b970f024d"
+    },
+    {
+      "task": "S04",
+      "cases": 20,
+      "model_sha256": "85893f252078e2c774591bb71ca97b787d11476d152b26a58b21fd747b5cdd6d",
+      "tactile_contract_sha256": {
+        "30": "0e9fe7e3634934fa12c4c9ff2d62c7cd69f2d8d5d1002a1e8a6fdc62fc33e7bb",
+        "50": "d7e107e2817a533a8bc149df9ea909243e9cc61925f6b0bf3224f566cc9b782e"
+      },
+      "all_case_hashes_verified": true,
+      "all_state72_finite": true,
+      "all_native_tactile_valid": true,
+      "all_original_observers_available": true,
+      "all_original_vs_wrapper_equal": true,
+      "all_observer_native_state_unchanged": true,
+      "uncontrolled_physics_steps": 20,
+      "report_sha256": "9c8f7c31b358e4e9d0833ee9aa6b40725f217dff41a6af659bfbb506335f531b"
+    }
+  ],
+  "evidence": "reports/acceptance/wuji-all80-cases-v1/verification.json",
+  "audit_source_sha256": "e0b1fb2f194fb4fb5c7b1f3e459d4382e674a5f77a8c36529817f9b2fbfd82f2"
+}

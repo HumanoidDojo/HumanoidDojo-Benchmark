@@ -1,0 +1,372 @@
+{
+  "schema": "humanoiddojo-full-ordered-policy-source-replay-comparison-v1",
+  "status": "completed",
+  "classification": "exact_on_entire_retained_original900_input_history",
+  "calls": 900,
+  "reset_count_per_worker": 1,
+  "native_shape": [
+    900,
+    160,
+    78
+  ],
+  "ordered_input_sequence_sha256": "715ad974625b76a9d1b666d888d9959fc82a88f69dd69cacf7286a72c269a45b",
+  "all_input_audits_equal": true,
+  "controlled_fields_equal": {
+    "model": true,
+    "checkpoint": true,
+    "checkpoint_sha256": true,
+    "policy_environment": true
+  },
+  "original_current_actions": {
+    "shape": [
+      900,
+      160,
+      78
+    ],
+    "dtype": "float32",
+    "same_shape_and_dtype": true,
+    "bytes_equal": true,
+    "max_absolute_difference": 0.0,
+    "rms_difference": 0.0
+  },
+  "all900_original_current_chunks_exact": true,
+  "episodes": {
+    "before": {
+      "replay": {
+        "schema": "humanoiddojo-ordered-policy-replay-v1",
+        "status": "completed",
+        "reset_count": 1,
+        "requests": 900,
+        "ordered_input_sequence_sha256": "715ad974625b76a9d1b666d888d9959fc82a88f69dd69cacf7286a72c269a45b",
+        "output_shape": [
+          900,
+          160,
+          78
+        ],
+        "finite": true,
+        "recorded_action_comparison": {
+          "shape": [
+            900,
+            160,
+            78
+          ],
+          "dtype": "float32",
+          "same_shape_and_dtype": true,
+          "bytes_equal": true,
+          "max_absolute_difference": 0.0,
+          "rms_difference": 0.0
+        },
+        "exact_calls": 900,
+        "actions_sha256": "c210f3a9dc19e6b0232da6ff665b3ff1699f5010104d67814d4854b315e9b6df",
+        "seconds": 468.3508776938543,
+        "scope": "One reset then complete ordered native inference sequence, with retained original input arrays. No simulator, renderer or new task verdict."
+      },
+      "input_audit": {
+        "schema": "humanoiddojo-lossless-policy-input-sequence-v1",
+        "status": "passed",
+        "calls": 900,
+        "state_shape": [
+          900,
+          43
+        ],
+        "action_shape": [
+          900,
+          160,
+          78
+        ],
+        "rgb_shape": [
+          480,
+          640,
+          3
+        ],
+        "rgb_dtype": "uint8",
+        "state_dtype": "float32",
+        "seed_dtype": "int64",
+        "rgb_codec": "PNG; decoded directly in RGB mode; no conversion, resize, or video reconstruction",
+        "policy_hz": 5,
+        "physics_hz": 500,
+        "first_scored_global_step": 1000,
+        "first_packet_matches": {
+          "rgb": true,
+          "state": true,
+          "seed": true,
+          "actions": true
+        },
+        "episode_seed_stream_exact": true,
+        "instruction": "Pick up the teddy bear from the table with the lamp on the left and put it into the storage box on the stool. Then lift the box with both arms, place it on the desk, and release it.",
+        "requests_npz_sha256": "e318ebe5b1754d32bd74ecbab4709f79a1cca3581e577288f5c05546f3dd3216",
+        "first_packet_npz_sha256": "749925778e5c462d205e49f4093f116b2e1bc3d5b644be7669a5cb832feca895",
+        "packet_wire_bytes_retained": false,
+        "scope": "Exact semantic RGB/state/seed arrays captured at each native inference; original serialized wire bytes were not captured",
+        "ordered_input_sequence_sha256": "715ad974625b76a9d1b666d888d9959fc82a88f69dd69cacf7286a72c269a45b"
+      },
+      "gpu": 4,
+      "checkpoint_sha256": "c077da759578c73c11a09345219265f920c8c86e0e3d161854647ff495141a49",
+      "checkpoint": "/gaozt-test1/guoerxin/guobench/alt/FastWAM/apartment_v3_20261130/H01_H10/train40k_batch128_8gpu_q-2a1d4736326741d3-a1_di-20261106193805-4ntth",
+      "policy_environment_sha256": "ee287f0b715b254024555f377c16323f9cca55d88cfcab380101b8ee467e1050",
+      "model": {
+        "schema": "humanoiddojo-eval-model-v1",
+        "name": "FastWAM",
+        "factory": "fastwam_adapter:create_policy",
+        "image": "humanoiddojo-fastwam-inference:eval-v1",
+        "source": "portable/native/sources/fastwam-source",
+        "action_space": "sonic64+hands14",
+        "action_rate_hz": 50,
+        "action_horizon": 160,
+        "state_dim": 43,
+        "state_joint_names": [
+          "left_hip_pitch_joint",
+          "left_hip_roll_joint",
+          "left_hip_yaw_joint",
+          "left_knee_joint",
+          "left_ankle_pitch_joint",
+          "left_ankle_roll_joint",
+          "right_hip_pitch_joint",
+          "right_hip_roll_joint",
+          "right_hip_yaw_joint",
+          "right_knee_joint",
+          "right_ankle_pitch_joint",
+          "right_ankle_roll_joint",
+          "waist_yaw_joint",
+          "waist_roll_joint",
+          "waist_pitch_joint",
+          "left_shoulder_pitch_joint",
+          "left_shoulder_roll_joint",
+          "left_shoulder_yaw_joint",
+          "left_elbow_joint",
+          "left_wrist_roll_joint",
+          "left_wrist_pitch_joint",
+          "left_wrist_yaw_joint",
+          "left_hand_index_0_joint",
+          "left_hand_index_1_joint",
+          "left_hand_middle_0_joint",
+          "left_hand_middle_1_joint",
+          "left_hand_thumb_0_joint",
+          "left_hand_thumb_1_joint",
+          "left_hand_thumb_2_joint",
+          "right_shoulder_pitch_joint",
+          "right_shoulder_roll_joint",
+          "right_shoulder_yaw_joint",
+          "right_elbow_joint",
+          "right_wrist_roll_joint",
+          "right_wrist_pitch_joint",
+          "right_wrist_yaw_joint",
+          "right_hand_index_0_joint",
+          "right_hand_index_1_joint",
+          "right_hand_middle_0_joint",
+          "right_hand_middle_1_joint",
+          "right_hand_thumb_0_joint",
+          "right_hand_thumb_1_joint",
+          "right_hand_thumb_2_joint"
+        ],
+        "required_resources": [
+          "wan",
+          "text_cache"
+        ],
+        "parameters": {
+          "inference_steps": 10,
+          "hand_order": [
+            "thumb_0",
+            "thumb_1",
+            "thumb_2",
+            "index_0",
+            "index_1",
+            "middle_0",
+            "middle_1"
+          ],
+          "checkpoint_file": "checkpoints/weights/step_040000.pt"
+        },
+        "checkpoint_format": "FastWAM",
+        "environment": {
+          "DIFFSYNTH_SKIP_DOWNLOAD": "true"
+        },
+        "resources": {
+          "wan": "/gaozt-test1/wenff/robotics_finetune/models/fastwam/Wan-AI/Wan2.2-TI2V-5B",
+          "text_cache": "/gaozt-test1/guoerxin/guobench/jobs/apartment_v3_7models_20261130/assets/fastwam/cache_t5"
+        },
+        "policy_python": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/envs/h10-fastwam/bin/python"
+      },
+      "original_source_worker_sha256": "cb302f75e70d7ec2506252da9adf3b3c1f76008075b39dc50bc6b7c26f670bd4",
+      "selected_worker_sha256": "ce798af2e5a57b6c64ebab37b0abfdc1a9684167e676e0bd839a1c47dc014262",
+      "selected_adapter_sha256": "94fee70de764ad2b265769dc884444e684288eb85bc530c6b661f78282371cc0",
+      "exit": {
+        "returncode": 0,
+        "gpu_process_exited": true
+      },
+      "remote_job": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/ordered-replay-h10/FastWAM-stride5-before-001"
+    },
+    "after": {
+      "replay": {
+        "schema": "humanoiddojo-ordered-policy-replay-v1",
+        "status": "completed",
+        "reset_count": 1,
+        "requests": 900,
+        "ordered_input_sequence_sha256": "715ad974625b76a9d1b666d888d9959fc82a88f69dd69cacf7286a72c269a45b",
+        "output_shape": [
+          900,
+          160,
+          78
+        ],
+        "finite": true,
+        "recorded_action_comparison": {
+          "shape": [
+            900,
+            160,
+            78
+          ],
+          "dtype": "float32",
+          "same_shape_and_dtype": true,
+          "bytes_equal": true,
+          "max_absolute_difference": 0.0,
+          "rms_difference": 0.0
+        },
+        "exact_calls": 900,
+        "actions_sha256": "c210f3a9dc19e6b0232da6ff665b3ff1699f5010104d67814d4854b315e9b6df",
+        "seconds": 443.24199534999207,
+        "scope": "One reset then complete ordered native inference sequence, with retained original input arrays. No simulator, renderer or new task verdict."
+      },
+      "input_audit": {
+        "schema": "humanoiddojo-lossless-policy-input-sequence-v1",
+        "status": "passed",
+        "calls": 900,
+        "state_shape": [
+          900,
+          43
+        ],
+        "action_shape": [
+          900,
+          160,
+          78
+        ],
+        "rgb_shape": [
+          480,
+          640,
+          3
+        ],
+        "rgb_dtype": "uint8",
+        "state_dtype": "float32",
+        "seed_dtype": "int64",
+        "rgb_codec": "PNG; decoded directly in RGB mode; no conversion, resize, or video reconstruction",
+        "policy_hz": 5,
+        "physics_hz": 500,
+        "first_scored_global_step": 1000,
+        "first_packet_matches": {
+          "rgb": true,
+          "state": true,
+          "seed": true,
+          "actions": true
+        },
+        "episode_seed_stream_exact": true,
+        "instruction": "Pick up the teddy bear from the table with the lamp on the left and put it into the storage box on the stool. Then lift the box with both arms, place it on the desk, and release it.",
+        "requests_npz_sha256": "e318ebe5b1754d32bd74ecbab4709f79a1cca3581e577288f5c05546f3dd3216",
+        "first_packet_npz_sha256": "749925778e5c462d205e49f4093f116b2e1bc3d5b644be7669a5cb832feca895",
+        "packet_wire_bytes_retained": false,
+        "scope": "Exact semantic RGB/state/seed arrays captured at each native inference; original serialized wire bytes were not captured",
+        "ordered_input_sequence_sha256": "715ad974625b76a9d1b666d888d9959fc82a88f69dd69cacf7286a72c269a45b"
+      },
+      "gpu": 5,
+      "checkpoint_sha256": "c077da759578c73c11a09345219265f920c8c86e0e3d161854647ff495141a49",
+      "checkpoint": "/gaozt-test1/guoerxin/guobench/alt/FastWAM/apartment_v3_20261130/H01_H10/train40k_batch128_8gpu_q-2a1d4736326741d3-a1_di-20261106193805-4ntth",
+      "policy_environment_sha256": "ee287f0b715b254024555f377c16323f9cca55d88cfcab380101b8ee467e1050",
+      "model": {
+        "schema": "humanoiddojo-eval-model-v1",
+        "name": "FastWAM",
+        "factory": "fastwam_adapter:create_policy",
+        "image": "humanoiddojo-fastwam-inference:eval-v1",
+        "source": "portable/native/sources/fastwam-source",
+        "action_space": "sonic64+hands14",
+        "action_rate_hz": 50,
+        "action_horizon": 160,
+        "state_dim": 43,
+        "state_joint_names": [
+          "left_hip_pitch_joint",
+          "left_hip_roll_joint",
+          "left_hip_yaw_joint",
+          "left_knee_joint",
+          "left_ankle_pitch_joint",
+          "left_ankle_roll_joint",
+          "right_hip_pitch_joint",
+          "right_hip_roll_joint",
+          "right_hip_yaw_joint",
+          "right_knee_joint",
+          "right_ankle_pitch_joint",
+          "right_ankle_roll_joint",
+          "waist_yaw_joint",
+          "waist_roll_joint",
+          "waist_pitch_joint",
+          "left_shoulder_pitch_joint",
+          "left_shoulder_roll_joint",
+          "left_shoulder_yaw_joint",
+          "left_elbow_joint",
+          "left_wrist_roll_joint",
+          "left_wrist_pitch_joint",
+          "left_wrist_yaw_joint",
+          "left_hand_index_0_joint",
+          "left_hand_index_1_joint",
+          "left_hand_middle_0_joint",
+          "left_hand_middle_1_joint",
+          "left_hand_thumb_0_joint",
+          "left_hand_thumb_1_joint",
+          "left_hand_thumb_2_joint",
+          "right_shoulder_pitch_joint",
+          "right_shoulder_roll_joint",
+          "right_shoulder_yaw_joint",
+          "right_elbow_joint",
+          "right_wrist_roll_joint",
+          "right_wrist_pitch_joint",
+          "right_wrist_yaw_joint",
+          "right_hand_index_0_joint",
+          "right_hand_index_1_joint",
+          "right_hand_middle_0_joint",
+          "right_hand_middle_1_joint",
+          "right_hand_thumb_0_joint",
+          "right_hand_thumb_1_joint",
+          "right_hand_thumb_2_joint"
+        ],
+        "required_resources": [
+          "wan",
+          "text_cache"
+        ],
+        "parameters": {
+          "inference_steps": 10,
+          "hand_order": [
+            "thumb_0",
+            "thumb_1",
+            "thumb_2",
+            "index_0",
+            "index_1",
+            "middle_0",
+            "middle_1"
+          ],
+          "checkpoint_file": "checkpoints/weights/step_040000.pt"
+        },
+        "checkpoint_format": "FastWAM",
+        "environment": {
+          "DIFFSYNTH_SKIP_DOWNLOAD": "true"
+        },
+        "resources": {
+          "wan": "/gaozt-test1/wenff/robotics_finetune/models/fastwam/Wan-AI/Wan2.2-TI2V-5B",
+          "text_cache": "/gaozt-test1/guoerxin/guobench/jobs/apartment_v3_7models_20261130/assets/fastwam/cache_t5"
+        },
+        "policy_python": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/envs/h10-fastwam/bin/python"
+      },
+      "original_source_worker_sha256": "f7988c8b952c2b5ad08985c1852621e08a04c2d544e71dd5076a92fc8079a85f",
+      "selected_worker_sha256": "f7988c8b952c2b5ad08985c1852621e08a04c2d544e71dd5076a92fc8079a85f",
+      "selected_adapter_sha256": "0eb038dff160459026aef2fdd7c26d80a238ee897367c3601d4d6db51808e6bb",
+      "exit": {
+        "returncode": 0,
+        "gpu_process_exited": true
+      },
+      "remote_job": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/ordered-replay-h10/FastWAM-stride5-after-002"
+    }
+  },
+  "source_replay_tool_sha256": "82b4e21f75cbf76c697da94d1a8d01af991b5852a3bf79b7413334281db33ffe",
+  "devices": [
+    "4, NVIDIA A800-SXM4-80GB, GPU-83ce6008-7f0d-b4e2-22a8-abc3c9aec30b, 550.127.05",
+    "5, NVIDIA A800-SXM4-80GB, GPU-bf945265-84d6-bdae-a676-7e07cc73f08e, 550.127.05"
+  ],
+  "transport": "Native local Unix policy_api socket in each isolated remote model worker; original simulator observations loaded without image or numeric conversion",
+  "scope": "One actual original40000-stride5 checkpoint, original saved H10 RGB/state/seed sequence, one reset then all900 sequential predictions. Original/current and each versus original stored closed-loop chunks exactly equal.",
+  "closed_loop_phase_equivalence_passed": false,
+  "limits": "This input-history conditional forward equality does not assert equal rendered pixels, physical trajectories, independent closed-loop phase scores, all-task acceptance, or a general statistical equivalence. Original/current full-episode PS42.857142857/0 remains a separate unresolved measurement."
+}

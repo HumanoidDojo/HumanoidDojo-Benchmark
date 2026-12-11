@@ -1,0 +1,163 @@
+{
+  "schema": "humanoiddojo-native-tactile-batch-result-v1",
+  "cases": [
+    {
+      "model": "XiaomiXR1",
+      "role": "before",
+      "updates": 50,
+      "process_returncode": 2,
+      "native_exit": {
+        "returncode": 1
+      },
+      "result": {
+        "passed": true,
+        "global_batch": 64,
+        "world_size": 8,
+        "micro_batch": 4,
+        "gradient_accumulation": 2,
+        "tactile": true,
+        "native_fixed_parameter_names": [
+          "model.vlm.model.language_model.embed_tokens.weight"
+        ],
+        "encoder_updates": {
+          "shared_cnn.0.weight": 0.0,
+          "shared_cnn.0.bias": 0.0,
+          "shared_cnn.2.weight": 3.0517578125e-05,
+          "shared_cnn.2.bias": 6.103515625e-05,
+          "shared_cnn.4.weight": 3.0517578125e-05,
+          "shared_cnn.4.bias": 6.103515625e-05,
+          "output_projection.weight": 3.0517578125e-05,
+          "output_projection.bias": 6.103515625e-05,
+          "sensor_embedding.weight": 6.103515625e-05,
+          "spatial_embedding.weight": 6.103515625e-05
+        },
+        "tactile_ablation": {
+          "same_input_difference": 0.0,
+          "masked_values_difference": 0.0,
+          "real_zero_difference": 1.9073486328125e-06
+        },
+        "step": 50,
+        "full_model_checkpoint_roundtrip": true
+      },
+      "final_integrity": {
+        "step": 50,
+        "global_batch": 64,
+        "tensors": 1153,
+        "resume_state_saved": true,
+        "checkpoint_interval": 5000
+      },
+      "training_log_sha256": "9a1264755ae30fa4b19e8ae0bdde2b1bf6fded6727d4373ddaad3f217d3e8e7c",
+      "errors": [
+        "[rank4]: AssertionError",
+        "[rank2]: AssertionError",
+        "[rank2]:[E1210 23:40:08.680633586 ProcessGroupNCCL.cpp:1870] [PG ID 0 PG GUID 0(default_pg) Rank 2] ProcessGroupNCCL's watchdog got stuck for 480 seconds without making progress in monitoring enqueued collectives. This typically indicates a NCCL/CUDA API (e.g., CudaEventDestroy) hang blocking the watchdog, and could be triggered by another thread holding the GIL inside a CUDA api (for example, CudaEventDestroy), or other deadlock-prone behaviors.If you suspect the watchdog is not actually stuck and a longer timeout would help, you can either increase the timeout (TORCH_NCCL_HEARTBEAT_TIMEOUT_SEC) to a larger value or disable the heartbeat monitor (TORCH_NCCL_ENABLE_MONITORING=0).If either of aforementioned helps, feel free to file an issue to PyTorch about the short timeout or false positive abort; otherwise, please attempt to debug the hang. ",
+        "[rank4]:[E1210 23:40:08.680637683 ProcessGroupNCCL.cpp:1870] [PG ID 0 PG GUID 0(default_pg) Rank 4] ProcessGroupNCCL's watchdog got stuck for 480 seconds without making progress in monitoring enqueued collectives. This typically indicates a NCCL/CUDA API (e.g., CudaEventDestroy) hang blocking the watchdog, and could be triggered by another thread holding the GIL inside a CUDA api (for example, CudaEventDestroy), or other deadlock-prone behaviors.If you suspect the watchdog is not actually stuck and a longer timeout would help, you can either increase the timeout (TORCH_NCCL_HEARTBEAT_TIMEOUT_SEC) to a larger value or disable the heartbeat monitor (TORCH_NCCL_ENABLE_MONITORING=0).If either of aforementioned helps, feel free to file an issue to PyTorch about the short timeout or false positive abort; otherwise, please attempt to debug the hang. "
+      ],
+      "all_rank_training_process_success": false,
+      "successful_rank0_does_not_override_distributed_failure": true
+    },
+    {
+      "model": "XiaomiXR1",
+      "role": "after",
+      "updates": 50,
+      "process_returncode": 0,
+      "native_exit": {
+        "returncode": 0
+      },
+      "result": {
+        "passed": true,
+        "global_batch": 64,
+        "world_size": 8,
+        "micro_batch": 4,
+        "gradient_accumulation": 2,
+        "tactile": true,
+        "native_fixed_parameter_names": [
+          "model.vlm.model.language_model.embed_tokens.weight"
+        ],
+        "encoder_updates": {
+          "shared_cnn.0.weight": 0.0,
+          "shared_cnn.0.bias": 0.0,
+          "shared_cnn.2.weight": 3.0517578125e-05,
+          "shared_cnn.2.bias": 6.103515625e-05,
+          "shared_cnn.4.weight": 6.103515625e-05,
+          "shared_cnn.4.bias": 6.103515625e-05,
+          "output_projection.weight": 3.0517578125e-05,
+          "output_projection.bias": 6.103515625e-05,
+          "sensor_embedding.weight": 6.103515625e-05,
+          "spatial_embedding.weight": 6.103515625e-05
+        },
+        "tactile_ablation": {
+          "same_input_difference": 0.0,
+          "masked_values_difference": 0.0,
+          "real_zero_difference": 0.00390625
+        },
+        "step": 50,
+        "full_model_checkpoint_roundtrip": true
+      },
+      "final_integrity": {
+        "step": 50,
+        "global_batch": 64,
+        "tensors": 1153,
+        "resume_state_saved": true,
+        "checkpoint_interval": 5000
+      },
+      "training_log_sha256": "4c23ad636a035b09ccd7e282aff967201ae79f63f9f0387a80d60fca59539a79",
+      "errors": [],
+      "all_rank_training_process_success": true,
+      "successful_rank0_does_not_override_distributed_failure": true
+    },
+    {
+      "model": "FastWAM",
+      "role": "before",
+      "updates": 2,
+      "process_returncode": 2,
+      "native_exit": {
+        "returncode": 1
+      },
+      "result": null,
+      "final_integrity": null,
+      "training_log_sha256": "d00e9a49c3c9ce63a27a8ccc9e98dbd12d077a7b9d7f6fdb87575439c55012d6",
+      "errors": [
+        "[rank0]: AssertionError: {'same_input_difference': 0.0, 'masked_values_difference': 0.0, 'real_zero_difference': 0.0, 'prediction_shape': [1, 32, 104]}",
+        "[rank2]: AssertionError: {'same_input_difference': 0.0, 'masked_values_difference': 0.0, 'real_zero_difference': 0.0, 'prediction_shape': [1, 32, 104]}",
+        "[rank3]: AssertionError: {'same_input_difference': 0.0, 'masked_values_difference': 0.0, 'real_zero_difference': 0.0, 'prediction_shape': [1, 32, 104]}",
+        "[rank6]: AssertionError: {'same_input_difference': 0.0, 'masked_values_difference': 0.0, 'real_zero_difference': 0.0, 'prediction_shape': [1, 32, 104]}",
+        "[rank4]: AssertionError: {'same_input_difference': 0.0, 'masked_values_difference': 0.0, 'real_zero_difference': 0.0, 'prediction_shape': [1, 32, 104]}",
+        "[rank1]: AssertionError: {'same_input_difference': 0.0, 'masked_values_difference': 0.0, 'real_zero_difference': 0.0, 'prediction_shape': [1, 32, 104]}",
+        "[rank7]: AssertionError: {'same_input_difference': 0.0, 'masked_values_difference': 0.0, 'real_zero_difference': 0.0, 'prediction_shape': [1, 32, 104]}",
+        "[rank5]: AssertionError: {'same_input_difference': 0.0, 'masked_values_difference': 0.0, 'real_zero_difference': 0.0, 'prediction_shape': [1, 32, 104]}"
+      ],
+      "all_rank_training_process_success": false,
+      "successful_rank0_does_not_override_distributed_failure": true
+    },
+    {
+      "model": "FastWAM",
+      "role": "after",
+      "updates": 2,
+      "process_returncode": 2,
+      "native_exit": {
+        "returncode": 1
+      },
+      "result": null,
+      "final_integrity": null,
+      "training_log_sha256": "dfe174acc0ec4fba1d3dcbc3ee8c0d68ccdf66777d32e3f72e25d2ecfc62bea0",
+      "errors": [
+        "[rank1]: AssertionError: {'same_input_difference': 0.0, 'masked_values_difference': 0.0, 'real_zero_difference': 0.0, 'prediction_shape': [1, 32, 104]}",
+        "[rank2]: AssertionError: {'same_input_difference': 0.0, 'masked_values_difference': 0.0, 'real_zero_difference': 0.0, 'prediction_shape': [1, 32, 104]}",
+        "[rank7]: AssertionError: {'same_input_difference': 0.0, 'masked_values_difference': 0.0, 'real_zero_difference': 0.0, 'prediction_shape': [1, 32, 104]}",
+        "[rank0]: AssertionError: {'same_input_difference': 0.0, 'masked_values_difference': 0.0, 'real_zero_difference': 0.0, 'prediction_shape': [1, 32, 104]}",
+        "[rank6]: AssertionError: {'same_input_difference': 0.0, 'masked_values_difference': 0.0, 'real_zero_difference': 0.0, 'prediction_shape': [1, 32, 104]}",
+        "[rank4]: AssertionError: {'same_input_difference': 0.0, 'masked_values_difference': 0.0, 'real_zero_difference': 0.0, 'prediction_shape': [1, 32, 104]}",
+        "[rank3]: AssertionError: {'same_input_difference': 0.0, 'masked_values_difference': 0.0, 'real_zero_difference': 0.0, 'prediction_shape': [1, 32, 104]}",
+        "[rank5]: AssertionError: {'same_input_difference': 0.0, 'masked_values_difference': 0.0, 'real_zero_difference': 0.0, 'prediction_shape': [1, 32, 104]}"
+      ],
+      "all_rank_training_process_success": false,
+      "successful_rank0_does_not_override_distributed_failure": true
+    }
+  ],
+  "passed": false,
+  "all_original_assertions_enabled": true,
+  "scheduler_updates": 40000,
+  "batch_finished": true,
+  "scope": "Actual batch exits and original assertion evidence; not tensor numerical equivalence"
+}

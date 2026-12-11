@@ -1,0 +1,208 @@
+{
+  "schema": "humanoiddojo-refactor-verification-v1",
+  "reference_commit": "bbe7659c36217ceb8dddc7bd1b8e72df3f73090c",
+  "timestamp_utc": "2026-12-10T17:42:11.678838+00:00",
+  "python": "3.10.20 | packaged by conda-forge | (main, Mar  5 2026, 16:42:22) [GCC 14.3.0]",
+  "protected_source": {
+    "model_algorithms": {
+      "expected": {
+        "files": 2410,
+        "sha256": "0fea91ccf1f176e08a1464e82d2c6b9c50ff617c94ec4463b0adbe70d050c69a"
+      },
+      "actual": {
+        "files": 2410,
+        "sha256": "0fea91ccf1f176e08a1464e82d2c6b9c50ff617c94ec4463b0adbe70d050c69a"
+      },
+      "passed": true
+    },
+    "training_workers": {
+      "expected": {
+        "files": 9,
+        "sha256": "87863eb333ff45a195398e469c9b8589ec974a39a9ab33d8133781dafddac265"
+      },
+      "actual": {
+        "files": 9,
+        "sha256": "87863eb333ff45a195398e469c9b8589ec974a39a9ab33d8133781dafddac265"
+      },
+      "passed": true
+    },
+    "physics_controllers_scenes": {
+      "expected": {
+        "files": 1816,
+        "sha256": "372e697bcc5fcd447dd67a8880817a8c9cbac2e1491b5571ba2ad263b1d0c8f2"
+      },
+      "actual": {
+        "files": 1816,
+        "sha256": "372e697bcc5fcd447dd67a8880817a8c9cbac2e1491b5571ba2ad263b1d0c8f2"
+      },
+      "passed": true
+    },
+    "original_data_contracts": {
+      "expected": {
+        "files": 5,
+        "sha256": "171eb48674a114a864818af5655e9c4279ae204af57b65b6469db968c633d98c"
+      },
+      "actual": {
+        "files": 5,
+        "sha256": "171eb48674a114a864818af5655e9c4279ae204af57b65b6469db968c633d98c"
+      },
+      "passed": true
+    },
+    "task_numbers_and_training_recipes": {
+      "expected": {
+        "files": 40,
+        "sha256": "f5efca1ced8ad2c7e1e51de36619d529d5024d97952c6fb32155c38447538069"
+      },
+      "actual": {
+        "files": 40,
+        "sha256": "f5efca1ced8ad2c7e1e51de36619d529d5024d97952c6fb32155c38447538069"
+      },
+      "passed": true
+    }
+  },
+  "baseline_source": {
+    "model_algorithms": {
+      "expected": {
+        "files": 2410,
+        "sha256": "0fea91ccf1f176e08a1464e82d2c6b9c50ff617c94ec4463b0adbe70d050c69a"
+      },
+      "actual": {
+        "files": 2410,
+        "sha256": "0fea91ccf1f176e08a1464e82d2c6b9c50ff617c94ec4463b0adbe70d050c69a"
+      },
+      "passed": true
+    },
+    "training_workers": {
+      "expected": {
+        "files": 9,
+        "sha256": "87863eb333ff45a195398e469c9b8589ec974a39a9ab33d8133781dafddac265"
+      },
+      "actual": {
+        "files": 9,
+        "sha256": "87863eb333ff45a195398e469c9b8589ec974a39a9ab33d8133781dafddac265"
+      },
+      "passed": true
+    },
+    "physics_controllers_scenes": {
+      "expected": {
+        "files": 1816,
+        "sha256": "372e697bcc5fcd447dd67a8880817a8c9cbac2e1491b5571ba2ad263b1d0c8f2"
+      },
+      "actual": {
+        "files": 1816,
+        "sha256": "372e697bcc5fcd447dd67a8880817a8c9cbac2e1491b5571ba2ad263b1d0c8f2"
+      },
+      "passed": true
+    },
+    "original_data_contracts": {
+      "expected": {
+        "files": 5,
+        "sha256": "171eb48674a114a864818af5655e9c4279ae204af57b65b6469db968c633d98c"
+      },
+      "actual": {
+        "files": 5,
+        "sha256": "171eb48674a114a864818af5655e9c4279ae204af57b65b6469db968c633d98c"
+      },
+      "passed": true
+    },
+    "task_numbers_and_training_recipes": {
+      "expected": {
+        "files": 40,
+        "sha256": "f5efca1ced8ad2c7e1e51de36619d529d5024d97952c6fb32155c38447538069"
+      },
+      "actual": {
+        "files": 40,
+        "sha256": "f5efca1ced8ad2c7e1e51de36619d529d5024d97952c6fb32155c38447538069"
+      },
+      "passed": true
+    }
+  },
+  "source_reconstruction_cli": {
+    "status": "not_run",
+    "reason": "Requires a separately verified source snapshot and explicit --source; not an importable CPU discovery test."
+  },
+  "protected_source_unchanged": true,
+  "cpu_checks_passed": true,
+  "full_behavior_equivalence_confirmed": false,
+  "status": "cpu_and_source_checks_passed",
+  "limits": [
+    "No real-weight model numerical parity is inferred from CPU tests.",
+    "No six-model GPU training acceptance or true-robot acceptance is inferred.",
+    "Preserved bytes do not prove compatibility with different dependencies."
+  ],
+  "tests": {
+    "repository_before": {
+      "command": [
+        "-c",
+        "import pathlib,unittest,sys; sys.path.insert(0,str(pathlib.Path('portable/psi0').absolute())); loader=unittest.TestLoader(); suite=unittest.TestSuite(loader.discover('tests',pattern=p.name) for p in sorted(pathlib.Path('tests').glob('test_*.py')) if p.name!='test_source_reconstruction.py'); result=unittest.TextTestRunner(verbosity=2).run(suite); raise SystemExit(not result.wasSuccessful())"
+      ],
+      "returncode": 0,
+      "passed": true,
+      "tests_run": 62,
+      "skipped": 0,
+      "log_sha256": "b7cf36eb045ecaae3941e59d2589a42d41aabbc31a4926e26b46ba6ed180791a"
+    },
+    "repository_after": {
+      "command": [
+        "-c",
+        "import pathlib,unittest,sys; sys.path.insert(0,str(pathlib.Path('portable/psi0').absolute())); loader=unittest.TestLoader(); suite=unittest.TestSuite(loader.discover('tests',pattern=p.name) for p in sorted(pathlib.Path('tests').glob('test_*.py')) if p.name!='test_source_reconstruction.py'); result=unittest.TextTestRunner(verbosity=2).run(suite); raise SystemExit(not result.wasSuccessful())"
+      ],
+      "returncode": 0,
+      "passed": true,
+      "tests_run": 112,
+      "skipped": 0,
+      "log_sha256": "c2f6c25930fcabea683fde50e8651e4babac17d4770a377a11ba1bd7bb900316"
+    },
+    "evaluation_before": {
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "portable/evaluation/tests",
+        "-v"
+      ],
+      "returncode": 0,
+      "passed": true,
+      "tests_run": 46,
+      "skipped": 0,
+      "log_sha256": "895b44c787b092b99d0a529c2dc21974d0b85282d4e827c59b793217a33659f5"
+    },
+    "evaluation_after": {
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "portable/evaluation/tests",
+        "-v"
+      ],
+      "returncode": 0,
+      "passed": true,
+      "tests_run": 64,
+      "skipped": 0,
+      "log_sha256": "7e0d8915338938a44de11fb6cac440512dc91005adae95367b4abe23b21a242c"
+    },
+    "dataset_before": {
+      "command": [
+        "tools/test_dataset.py"
+      ],
+      "returncode": 0,
+      "passed": true,
+      "tests_run": null,
+      "skipped": 0,
+      "log_sha256": "f8936f9c9928bd221560a5cf8c1afa13f1950fa89f992de0ef6d4ef9cb2837ec"
+    },
+    "dataset_after": {
+      "command": [
+        "tools/test_dataset.py"
+      ],
+      "returncode": 0,
+      "passed": true,
+      "tests_run": null,
+      "skipped": 0,
+      "log_sha256": "f8936f9c9928bd221560a5cf8c1afa13f1950fa89f992de0ef6d4ef9cb2837ec"
+    }
+  },
+  "full_log_location": "reports/simplification/paired-cpu-release/ (local generated logs excluded from source inventory)"
+}

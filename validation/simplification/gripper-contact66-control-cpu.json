@@ -1,0 +1,150 @@
+{
+  "status": "passed",
+  "schema": "humanoiddojo-gripper-control66-original-pair-v1",
+  "python": "3.11.18",
+  "numpy": "2.2.5",
+  "mujoco": "3.3.1",
+  "onnxruntime": "1.32.0",
+  "before_report_sha256": "bb07311c37e790200f7014cdeaf613a3afb6bc0ab2a7b1abf76f9308c9a1425e",
+  "after_report_sha256": "33b428b5e2f60aed6d217532e82e867edc2823df1dda9e8d704282c2ac9a1094",
+  "tasks": 4,
+  "state_dim": 46,
+  "action_dim": 78,
+  "tactile_values": 66,
+  "control_hz": 50,
+  "physics_hz": 500,
+  "arrays_per_task": 13,
+  "before_after_all_arrays_byte_exact": true,
+  "gpu_used": false,
+  "formal_denominator": 0,
+  "vla_executed": false,
+  "closed_loop_accepted": false,
+  "scope": "Same-environment CPU ONNX SONIC with original frozen trial0 per task, original Full40 controller/body29+Dex3hand14, original read-only contact-depth66 and bounded three-second standing/finger motion. Not VLA/RTX/official SR or cross-ORT migration proof.",
+  "control_checks": [
+    {
+      "public_task": "I01",
+      "runtime_task": "I01",
+      "model_sha256": "23d12dd328d48b14a2f8b141eec313ce61867f9dc2f82d9a4d633df264c2bd4b",
+      "initial_sha256": "7087477ea4ebea811cc3758bc15ea013de569eeabe445102428849c6bafcf662",
+      "physics_steps_per_side": 1500,
+      "control_ticks_per_side": 150,
+      "responding_channels": 14
+    },
+    {
+      "public_task": "H05",
+      "runtime_task": "H04",
+      "model_sha256": "16a45efb6fff0b3a18bf76d95147e00d609937ba9d92fdacbb0e836357513d63",
+      "initial_sha256": "8e1eec996a41cdf3d6ea500164470ddfd3976af5c929416c9559aee792a75391",
+      "physics_steps_per_side": 1500,
+      "control_ticks_per_side": 150,
+      "responding_channels": 14
+    },
+    {
+      "public_task": "O03",
+      "runtime_task": "O02",
+      "model_sha256": "c5c3b23cea465362a9691505795d4e616c615f7a49bae2a008be61393fd0a8a5",
+      "initial_sha256": "1d5bdf02ec842c25655e3e785a8199b789ffecc2fc07f084db76a17f454d8c88",
+      "physics_steps_per_side": 1500,
+      "control_ticks_per_side": 150,
+      "responding_channels": 14
+    },
+    {
+      "public_task": "R06",
+      "runtime_task": "R05",
+      "model_sha256": "869b69c32ea01a1e4181464fddd4a2c4d893dc98af031e5c6b7d459d6bbc68b8",
+      "initial_sha256": "e0e4780c29287d16a486d1a01b3a430ecbc892e809518735d4bd163865bbf26c",
+      "physics_steps_per_side": 1500,
+      "control_ticks_per_side": 150,
+      "responding_channels": 14
+    }
+  ],
+  "control_report_sha256": "eb4b43d2e98c58a6ed8f96b0e67e5f6cd9d86f09033ff73e11de77d1089f85b4",
+  "real_archive_contact": {
+    "python": "3.11.18",
+    "numpy": "2.2.5",
+    "mujoco": "3.3.1",
+    "actual_nonzero_contact_tasks": 2,
+    "checks": [
+      {
+        "task": "I01",
+        "archive_manifest_sha256": "d53e3e2150f10a3ecb7da8a538b8c0bacb72bde350346d80c3bdc5eb749afa25",
+        "archived_model_sha256": "23d12dd328d48b14a2f8b141eec313ce61867f9dc2f82d9a4d633df264c2bd4b",
+        "restored_frames_examined": 85,
+        "original_method_vs_binding_exact": true,
+        "native_state_unchanged": true,
+        "model_fields_unchanged": true,
+        "contact": {
+          "scored_step": 3500,
+          "global_step": 4500,
+          "sim_time": 8.999999999999675,
+          "nonzero_values": 1,
+          "nonzero_left": 0,
+          "nonzero_right": 1,
+          "maximum": 0.0033771335147321224,
+          "tactile_sha256": "28178d96ceac98e34de46808691592d01aea29c9fbadec7060eba3acdd401649",
+          "presence": [
+            true,
+            true
+          ]
+        }
+      },
+      {
+        "task": "H04",
+        "archive_manifest_sha256": "58eca46cfb375eaff001d4a051d5af19d012d3339d39a6b58d535661575f0329",
+        "archived_model_sha256": "16a45efb6fff0b3a18bf76d95147e00d609937ba9d92fdacbb0e836357513d63",
+        "restored_frames_examined": 2161,
+        "original_method_vs_binding_exact": true,
+        "native_state_unchanged": true,
+        "model_fields_unchanged": true,
+        "contact": null
+      },
+      {
+        "task": "O02",
+        "archive_manifest_sha256": "cfe71bbe570607f52fd7a2d3f14a2cb76314b76ab6a623091644c5fe228c76c7",
+        "archived_model_sha256": "c5c3b23cea465362a9691505795d4e616c615f7a49bae2a008be61393fd0a8a5",
+        "restored_frames_examined": 97,
+        "original_method_vs_binding_exact": true,
+        "native_state_unchanged": true,
+        "model_fields_unchanged": true,
+        "contact": {
+          "scored_step": 4000,
+          "global_step": 5000,
+          "sim_time": 10.000000000000009,
+          "nonzero_values": 1,
+          "nonzero_left": 0,
+          "nonzero_right": 1,
+          "maximum": 0.0039571113884449005,
+          "tactile_sha256": "bdfb52ad7e1b0130dfab673fbaa7dab491d9c6cc59e377776a23799f445b345e",
+          "presence": [
+            true,
+            true
+          ]
+        }
+      },
+      {
+        "task": "R05",
+        "archive_manifest_sha256": "f76be481df84cb01687f6ba145c787b2b48995572ef1926a54d7739b44fe2665",
+        "archived_model_sha256": "869b69c32ea01a1e4181464fddd4a2c4d893dc98af031e5c6b7d459d6bbc68b8",
+        "restored_frames_examined": 2161,
+        "original_method_vs_binding_exact": true,
+        "native_state_unchanged": true,
+        "model_fields_unchanged": true,
+        "contact": null
+      }
+    ],
+    "source_provenance_sha256": "e23a5b309f97eb700d74c56e6bc32eba8a86998c7d58e5e0290e0b93528be799",
+    "scope": "Selected original physical states through first nonzero hand contact per task; not a full archive or model rollout acceptance."
+  },
+  "real_archive_report_sha256": "9fd8a26f8a80f30aaf1fcaa8be46f2a65d4866dd934086ff6b2992aaf411ea71",
+  "source_sha256": {
+    "runtime/suites/gripper/runtime.py": "cbaf10a42e7b8ff5ea6dcc61e28f59602369557545880e72d096838b60fc4064",
+    "runtime/suites/gripper/tactile.py": "3473f64c6e8f3821ef796e790f51212b19d55be3988f767007c89e9751a7bc38",
+    "runtime/suites/gripper/check_physics.py": "a52cb7abb1c541486cf18aae5ee8e92ca079df9bd195917157070093d3cb4e68"
+  },
+  "notes": [
+    "Original failed H04/R05 archives genuinely contain no hand contact. Those complete restored states remain zero; both hands stay present. Positive physical contact is verified for I01/O02 only.",
+    "Initial GBPHYS1 decoding mismatch and missing private-reader zstandard dependency failures were retained in external logs; the final check invokes unchanged GBPHYS2 decoding functions and a private CPU reader environment.",
+    "Control state46 uses original Full40 DDS thumb-first hand order. Native training views can be index-first; each inference adapter must explicitly map its saved names before normalization.",
+    "Neither a VLA nor Isaac nor robot process ran. No formal task/SR or all-suite acceptance."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "humanoiddojo-source-package-bootstrap-v1",
+  "build_and_install_passed": true,
+  "dependencies_installed_into_verification_environment": false,
+  "installation_scope": "Private runs/target directory, with isolated build dependencies",
+  "package_version": "0.1.0rc7",
+  "installed_source_files": [
+    {
+      "path": "src/humanoiddojo/cli.py",
+      "installed_bytes_equal": true,
+      "sha256": "59deb33963bd5ce31a4d2b76028ac2628aedac43fdbf03831637c9c275e0ea07"
+    },
+    {
+      "path": "src/humanoiddojo/__init__.py",
+      "installed_bytes_equal": true,
+      "sha256": "3bfdff7085bf90576b9a1ee2556c93644025ba0e684b835e0fe6d585cc82d6e0"
+    }
+  ],
+  "installed_cli_doctor_passed": true,
+  "doctor_scope": "Checkout command entry availability only; not full training, scoring, resources or GPU acceptance",
+  "legacy_prebuilt_dist_wheel_required": false,
+  "ci_install_command": "python -m pip install --no-deps ."
+}

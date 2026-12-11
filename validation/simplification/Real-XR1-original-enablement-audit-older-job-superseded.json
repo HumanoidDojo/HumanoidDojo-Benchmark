@@ -1,0 +1,69 @@
+{
+  "schema": "humanoiddojo-real-xr1-original-enablement-audit-v1",
+  "readonly": true,
+  "observed": {
+    "reader_source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/toolkit/postdit_v1/benchmark/sources/models/XR-1/h01_data.py",
+    "reader_source_sha256": "ea9c44b9c97a5eb48cfeee30680c9c285191ec21c5510496541cab2d095ad49a",
+    "real_reader_result": {
+      "type": "ValueError",
+      "message": "/gaozt-test1/guoerxin/guobench/jobs/realrobot_v3_maching_20261202/data/native/real_robot must be LeRobot v2.1 at 50 Hz"
+    },
+    "view_info": {
+      "fps": 30,
+      "total_episodes": 160,
+      "total_frames": 158911
+    },
+    "resources": [
+      {
+        "path": "/gaozt-test1/guoerxin/guobench/jobs/realrobot_v3_maching_20261202/train_xr1.sh",
+        "exists": false,
+        "bytes": null
+      },
+      {
+        "path": "/gaozt-test1/guoerxin/guobench/jobs/realrobot_v3_maching_20261202/data/native/real_robot/meta/xr1_norm.json",
+        "exists": false,
+        "bytes": null
+      },
+      {
+        "path": "/gaozt-test1/guoerxin/guobench/models/XR-1/XR-1-Stage2/model.safetensors",
+        "exists": true,
+        "bytes": 16423335872
+      },
+      {
+        "path": "/gaozt-test1/guoerxin/guobench/models/XR-1/pretrained/paligemma-3b-pt-224/tokenizer.model",
+        "exists": true,
+        "bytes": 4264023
+      }
+    ]
+  },
+  "local_source_sha256": {
+    "portable/conda_training/specialized/real_psi0/source/launch.py": "bb7ccadaa95d9116cbf865f7ac331a8439cf8717928a1787effecf6c2886ab85",
+    "portable/conda_training/specialized/real_psi0/source/prepare_data.py": "d56fde76fdff3d40e583a6704e870c80c4eab5b2b9c8aff84e49911deb212b44",
+    "benchmark/sources/models/XR-1/h01_data.py": "ea9c44b9c97a5eb48cfeee30680c9c285191ec21c5510496541cab2d095ad49a",
+    "benchmark/sources/models/XR-1/h01_training.py": "25a8e10b3caf76c04f1bd0367cefce7bafc8cb5d27dd03007e74d391abf84c5d"
+  },
+  "existing": {
+    "original_xr1_config_function": true,
+    "original_native_30hz_real_view": true,
+    "stage2_weights": true,
+    "prepared_raw_data_160": true
+  },
+  "implementation_gaps": [
+    "Current original plan enables GR00T and Psi0 only; no complete active XR1 recipe or train_xr1.sh is present.",
+    "Original xr1_config reads native/meta/xr1_norm.json, which is absent; original prepare_data does not write that file.",
+    "Frozen shared H01Dataset hardcodes fps50 and rejects the existing original native30Hz Real view, reproduced in selected Conda.",
+    "Frozen shared H01Dataset defaults horizon50; shared build_policy uses n_action_steps/action_chunk_size50, whereas xr1_config declares action_horizon30.",
+    "Frozen shared train fixes set_seed(42); xr1_config provides a seed field that it would not consume.",
+    "Frozen shared trainer checkpoint includes optimizer/RNG resume state; original Real retention declares final inference weights only and needs an explicit matching exporter/entry."
+  ],
+  "conclusion": "Original Real job has XR1 configuration and native-data scaffolding. Enabling XR1 with the shared frozen model and existing Stage2 is feasible as added support, requiring explicit fps/horizon/normalization/seed/checkpoint/startup adaptation and fresh validation; it cannot be claimed to preserve an already-enabled original Real XR1 training path.",
+  "validation": {
+    "cpu_reader_probe": true,
+    "model_constructed": false,
+    "neural_forward": false,
+    "optimizer_updates": 0,
+    "gpu_used": false,
+    "real_hardware_connected": false,
+    "training_accepted": false
+  }
+}

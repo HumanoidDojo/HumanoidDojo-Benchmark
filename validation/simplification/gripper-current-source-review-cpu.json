@@ -1,0 +1,66 @@
+{
+  "schema": "humanoiddojo-gripper-current-source-review-v1",
+  "status": "passed_cpu_scope",
+  "checks": [
+    {
+      "task": "I01",
+      "physical_steps": 20,
+      "observation_rows": 2,
+      "current_original_direct_vs_cli_exact": true,
+      "current_vs_previous_stage_json_exact": true,
+      "physics_evidence_equal_except_observer_wallclock": true,
+      "observations_sha256": "39887e9f9de7d66c6131840a71d4fb3b3fa767feb01d5c33d93fa44c435f7807",
+      "stage_sha256": "5af13c03562c280881139aff8d1442b2adddba3f9867003bc83bbc11a4d29de3"
+    },
+    {
+      "task": "H05",
+      "physical_steps": 100,
+      "observation_rows": 4,
+      "current_original_direct_vs_cli_exact": true,
+      "current_vs_previous_stage_json_exact": true,
+      "physics_evidence_equal_except_observer_wallclock": true,
+      "observations_sha256": "d976f01e6b52d3f76d6234ebad31340bebc194ebeda7f8434e233f2f4696481d",
+      "stage_sha256": "d83ac90929d0c37f45a957ddeb5a046ec80555ce4d93fa091c7f6654c40b2e7a"
+    },
+    {
+      "task": "O03",
+      "physical_steps": 100,
+      "observation_rows": 4,
+      "current_original_direct_vs_cli_exact": true,
+      "current_vs_previous_stage_json_exact": true,
+      "physics_evidence_equal_except_observer_wallclock": true,
+      "observations_sha256": "482e7bb4dad6bae50d31752e77757c05bc2c13b5af2c170928833f16c4be64dd",
+      "stage_sha256": "e5792ac5d429eb09df806ffae6cf3ed96658e65c9f6861993e8f6017cd6d7326"
+    },
+    {
+      "task": "R06",
+      "physical_steps": 100,
+      "observation_rows": 4,
+      "current_original_direct_vs_cli_exact": true,
+      "current_vs_previous_stage_json_exact": true,
+      "physics_evidence_equal_except_observer_wallclock": true,
+      "observations_sha256": "7a57166f0d582658c191fa25c86e29e264d929c65af87b61ff7d815663b9d819",
+      "stage_sha256": "4353e4402498c66e84e3ed268488618b15a29cf2aab624a2b07483c463377889"
+    }
+  ],
+  "source_sha256": {
+    "runtime/suites/gripper/score_rollout.py": "069072575521d3a30553cb564984f737e97eeb7b938dae8b579c554f091e6297",
+    "runtime/suites/gripper/tactile.py": "e046190892a3407e5049d90e0654693a8be08fe79620f6f76748b33350220bb0",
+    "runtime/suites/gripper/runtime.py": "de5cd1a79f83e241b9a6ea30fd96e61765aa5a4c61c780a9ea27269f63961955",
+    "runtime/suites/gripper/reference/provenance.json": "12ecab1fb3c6914be1a54cd561034ee727cca1028e3320418388f9908d8acdf4"
+  },
+  "diagnostic_field_not_compared": [
+    "observations[*].metrics.observer_elapsed_ms"
+  ],
+  "stage_algorithm_or_timestamp_changed": false,
+  "suite_tests": {
+    "python": "3.10.20",
+    "count": 31,
+    "passed": true
+  },
+  "gpu_used": false,
+  "neural_policy_calls": 0,
+  "closed_loop_accepted": false,
+  "formal_denominator": 0,
+  "scope": "Fresh read-only rescore of four prior real frozen-physics CPU archives with current guarded wrapper/source layout. No rerun simulation or VLA. Each standard CLI stage JSON equals live original result and prior stage JSON. Only measured observer wall-clock differs in raw observations; actual physical and stage evidence unchanged."
+}

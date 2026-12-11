@@ -1,0 +1,17 @@
+{
+  "schema": "humanoiddojo-gripper-fourtask-contact-helper-audit-v1",
+  "original_path": "benchmark/sources/evaluation/service/gripper4_runtime_20261203/gripper_observation.py",
+  "bytes": 2888,
+  "sha256": "bd11e85c8105f680ed171874a635f9688dcdc760a5475fa230ad1255ef0be3f3",
+  "original_disposition": "hold_third_party_source",
+  "metadata_sources": [
+    "release/OMITTED.json",
+    "benchmark/manifests/package-files.json"
+  ],
+  "original_helper_restored": false,
+  "search_scope": "Known local historical project trees and bounded existing evalue source/runtime metadata; broad remote search stopped. No source or original manifests were edited.",
+  "new_shim": "runtime/suites/gripper/tactile.py",
+  "new_shim_original_source_provenance": "runtime/suites/gripper/reference/provenance.json",
+  "legacy_byte_equivalence_claim": false,
+  "scope": "Preserves missing original source identity and distinguishes explicit new R06-derived four-task support."
+}

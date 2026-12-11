@@ -1,0 +1,2228 @@
+{
+  "layout_id": "dex3_1_public33_surface_bins_v2",
+  "source": "https://www.unitree.com/cn/Dex3-1/",
+  "arrays_per_hand": 9,
+  "taxels_per_hand": 33,
+  "geometry_status": "estimated from local Unitree meshes; NOT factory calibration",
+  "hardware_channel_mapping": null,
+  "measurement": "MuJoCo mj_contactForce normal N, assigned once by contact position in body-local tactile surface bins; these are Python virtual sensors, not native touch readings or calibrated pressure",
+  "ordering": "left then right; patches in listed order; row-major. Rows follow finger length, columns span width. Palm array positions and 3x1 orientation are estimates.",
+  "patches": [
+    {
+      "name": "palm_middle",
+      "link": "palm",
+      "shape": [
+        2,
+        2
+      ],
+      "center_right_m": [
+        0.056,
+        0.019,
+        -0.027
+      ],
+      "u_right": [
+        1,
+        0,
+        0
+      ],
+      "v_right": [
+        0,
+        0,
+        -1
+      ],
+      "pitch_m": [
+        0.014,
+        0.011
+      ],
+      "half_size_m": [
+        0.0068,
+        0.0053,
+        0.0004
+      ],
+      "normal_min_cosine": -1e-06,
+      "normal_bounds_m": [
+        -0.02,
+        0.012
+      ]
+    },
+    {
+      "name": "palm_center",
+      "link": "palm",
+      "shape": [
+        2,
+        2
+      ],
+      "center_right_m": [
+        0.056,
+        0.019,
+        0
+      ],
+      "u_right": [
+        1,
+        0,
+        0
+      ],
+      "v_right": [
+        0,
+        0,
+        -1
+      ],
+      "pitch_m": [
+        0.014,
+        0.011
+      ],
+      "half_size_m": [
+        0.0068,
+        0.0053,
+        0.0004
+      ],
+      "normal_min_cosine": -1e-06,
+      "normal_bounds_m": [
+        -0.02,
+        0.012
+      ]
+    },
+    {
+      "name": "palm_index",
+      "link": "palm",
+      "shape": [
+        2,
+        2
+      ],
+      "center_right_m": [
+        0.056,
+        0.019,
+        0.027
+      ],
+      "u_right": [
+        1,
+        0,
+        0
+      ],
+      "v_right": [
+        0,
+        0,
+        -1
+      ],
+      "pitch_m": [
+        0.014,
+        0.011
+      ],
+      "half_size_m": [
+        0.0068,
+        0.0053,
+        0.0004
+      ],
+      "normal_min_cosine": -1e-06,
+      "normal_bounds_m": [
+        -0.02,
+        0.012
+      ]
+    },
+    {
+      "name": "thumb_pad",
+      "link": "thumb_1",
+      "shape": [
+        2,
+        2
+      ],
+      "center_right_m": [
+        0.009,
+        0.032,
+        0
+      ],
+      "u_right": [
+        0,
+        1,
+        0
+      ],
+      "v_right": [
+        0,
+        0,
+        1
+      ],
+      "pitch_m": [
+        0.015,
+        0.0135
+      ],
+      "half_size_m": [
+        0.0072,
+        0.0064,
+        0.0004
+      ],
+      "normal_min_cosine": -1e-06,
+      "normal_bounds_m": [
+        -0.02,
+        0.012
+      ]
+    },
+    {
+      "name": "index_pad",
+      "link": "index_0",
+      "shape": [
+        2,
+        2
+      ],
+      "center_right_m": [
+        0.032,
+        0.0145,
+        0
+      ],
+      "u_right": [
+        1,
+        0,
+        0
+      ],
+      "v_right": [
+        0,
+        0,
+        -1
+      ],
+      "pitch_m": [
+        0.015,
+        0.0135
+      ],
+      "half_size_m": [
+        0.0072,
+        0.0064,
+        0.0004
+      ],
+      "normal_min_cosine": -1e-06,
+      "normal_bounds_m": [
+        -0.02,
+        0.012
+      ]
+    },
+    {
+      "name": "middle_pad",
+      "link": "middle_0",
+      "shape": [
+        2,
+        2
+      ],
+      "center_right_m": [
+        0.032,
+        0.0145,
+        0
+      ],
+      "u_right": [
+        1,
+        0,
+        0
+      ],
+      "v_right": [
+        0,
+        0,
+        -1
+      ],
+      "pitch_m": [
+        0.015,
+        0.0135
+      ],
+      "half_size_m": [
+        0.0072,
+        0.0064,
+        0.0004
+      ],
+      "normal_min_cosine": -1e-06,
+      "normal_bounds_m": [
+        -0.02,
+        0.012
+      ]
+    },
+    {
+      "name": "thumb_tip",
+      "link": "thumb_2",
+      "shape": [
+        3,
+        1
+      ],
+      "center_right_m": [
+        0.0065,
+        0.033,
+        0
+      ],
+      "u_right": [
+        0,
+        1,
+        0
+      ],
+      "v_right": [
+        0,
+        0,
+        1
+      ],
+      "pitch_m": [
+        0.014,
+        0.027
+      ],
+      "half_size_m": [
+        0.0067,
+        0.0128,
+        0.0004
+      ],
+      "normal_min_cosine": -1e-06,
+      "normal_bounds_m": [
+        -0.02,
+        0.012
+      ],
+      "row_normal_offset_m": [
+        0.0021,
+        0.001,
+        -0.003
+      ],
+      "row_tilt_rad": [
+        0.04,
+        0.14,
+        0.55
+      ]
+    },
+    {
+      "name": "index_tip",
+      "link": "index_1",
+      "shape": [
+        3,
+        1
+      ],
+      "center_right_m": [
+        0.033,
+        0.0065,
+        0
+      ],
+      "u_right": [
+        1,
+        0,
+        0
+      ],
+      "v_right": [
+        0,
+        0,
+        -1
+      ],
+      "pitch_m": [
+        0.014,
+        0.027
+      ],
+      "half_size_m": [
+        0.0067,
+        0.0128,
+        0.0004
+      ],
+      "normal_min_cosine": -1e-06,
+      "normal_bounds_m": [
+        -0.02,
+        0.012
+      ],
+      "row_normal_offset_m": [
+        0.0021,
+        0.001,
+        -0.003
+      ],
+      "row_tilt_rad": [
+        0.04,
+        0.14,
+        0.55
+      ]
+    },
+    {
+      "name": "middle_tip",
+      "link": "middle_1",
+      "shape": [
+        3,
+        1
+      ],
+      "center_right_m": [
+        0.033,
+        0.0065,
+        0
+      ],
+      "u_right": [
+        1,
+        0,
+        0
+      ],
+      "v_right": [
+        0,
+        0,
+        -1
+      ],
+      "pitch_m": [
+        0.014,
+        0.027
+      ],
+      "half_size_m": [
+        0.0067,
+        0.0128,
+        0.0004
+      ],
+      "normal_min_cosine": -1e-06,
+      "normal_bounds_m": [
+        -0.02,
+        0.012
+      ],
+      "row_normal_offset_m": [
+        0.0021,
+        0.001,
+        -0.003
+      ],
+      "row_tilt_rad": [
+        0.04,
+        0.14,
+        0.55
+      ]
+    }
+  ],
+  "sensor_backend": "contact_surface_bins",
+  "surface_rule": "Continuous row/column bins inside each patch; fingertip front and side rim including distal end; backside normals rejected. Single contact belongs to at most one taxel per hand link. Native touch reprojection is not used.",
+  "read_api": "g1_tactile.SimTaxels(model, data).sample(); logical sensor IDs are not mjData.sensordata channels",
+  "taxels": [
+    {
+      "index": 0,
+      "side": "left",
+      "patch": "palm_middle",
+      "row": 0,
+      "col": 0,
+      "body": "left_hand_palm_link",
+      "sensor": "left_dex3_touch_palm_middle_r0_c0",
+      "site": "left_dex3_touch_palm_middle_r0_c0_site",
+      "pos_m": [
+        0.049,
+        -0.019,
+        -0.0325
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        1
+      ],
+      "half_size_m": [
+        0.0068,
+        0.0053,
+        0.0004
+      ]
+    },
+    {
+      "index": 1,
+      "side": "left",
+      "patch": "palm_middle",
+      "row": 0,
+      "col": 1,
+      "body": "left_hand_palm_link",
+      "sensor": "left_dex3_touch_palm_middle_r0_c1",
+      "site": "left_dex3_touch_palm_middle_r0_c1_site",
+      "pos_m": [
+        0.049,
+        -0.019,
+        -0.0215
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        1
+      ],
+      "half_size_m": [
+        0.0068,
+        0.0053,
+        0.0004
+      ]
+    },
+    {
+      "index": 2,
+      "side": "left",
+      "patch": "palm_middle",
+      "row": 1,
+      "col": 0,
+      "body": "left_hand_palm_link",
+      "sensor": "left_dex3_touch_palm_middle_r1_c0",
+      "site": "left_dex3_touch_palm_middle_r1_c0_site",
+      "pos_m": [
+        0.063,
+        -0.019,
+        -0.0325
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        1
+      ],
+      "half_size_m": [
+        0.0068,
+        0.0053,
+        0.0004
+      ]
+    },
+    {
+      "index": 3,
+      "side": "left",
+      "patch": "palm_middle",
+      "row": 1,
+      "col": 1,
+      "body": "left_hand_palm_link",
+      "sensor": "left_dex3_touch_palm_middle_r1_c1",
+      "site": "left_dex3_touch_palm_middle_r1_c1_site",
+      "pos_m": [
+        0.063,
+        -0.019,
+        -0.0215
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        1
+      ],
+      "half_size_m": [
+        0.0068,
+        0.0053,
+        0.0004
+      ]
+    },
+    {
+      "index": 4,
+      "side": "left",
+      "patch": "palm_center",
+      "row": 0,
+      "col": 0,
+      "body": "left_hand_palm_link",
+      "sensor": "left_dex3_touch_palm_center_r0_c0",
+      "site": "left_dex3_touch_palm_center_r0_c0_site",
+      "pos_m": [
+        0.049,
+        -0.019,
+        -0.0055
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        1
+      ],
+      "half_size_m": [
+        0.0068,
+        0.0053,
+        0.0004
+      ]
+    },
+    {
+      "index": 5,
+      "side": "left",
+      "patch": "palm_center",
+      "row": 0,
+      "col": 1,
+      "body": "left_hand_palm_link",
+      "sensor": "left_dex3_touch_palm_center_r0_c1",
+      "site": "left_dex3_touch_palm_center_r0_c1_site",
+      "pos_m": [
+        0.049,
+        -0.019,
+        0.0055
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        1
+      ],
+      "half_size_m": [
+        0.0068,
+        0.0053,
+        0.0004
+      ]
+    },
+    {
+      "index": 6,
+      "side": "left",
+      "patch": "palm_center",
+      "row": 1,
+      "col": 0,
+      "body": "left_hand_palm_link",
+      "sensor": "left_dex3_touch_palm_center_r1_c0",
+      "site": "left_dex3_touch_palm_center_r1_c0_site",
+      "pos_m": [
+        0.063,
+        -0.019,
+        -0.0055
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        1
+      ],
+      "half_size_m": [
+        0.0068,
+        0.0053,
+        0.0004
+      ]
+    },
+    {
+      "index": 7,
+      "side": "left",
+      "patch": "palm_center",
+      "row": 1,
+      "col": 1,
+      "body": "left_hand_palm_link",
+      "sensor": "left_dex3_touch_palm_center_r1_c1",
+      "site": "left_dex3_touch_palm_center_r1_c1_site",
+      "pos_m": [
+        0.063,
+        -0.019,
+        0.0055
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        1
+      ],
+      "half_size_m": [
+        0.0068,
+        0.0053,
+        0.0004
+      ]
+    },
+    {
+      "index": 8,
+      "side": "left",
+      "patch": "palm_index",
+      "row": 0,
+      "col": 0,
+      "body": "left_hand_palm_link",
+      "sensor": "left_dex3_touch_palm_index_r0_c0",
+      "site": "left_dex3_touch_palm_index_r0_c0_site",
+      "pos_m": [
+        0.049,
+        -0.019,
+        0.0215
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        1
+      ],
+      "half_size_m": [
+        0.0068,
+        0.0053,
+        0.0004
+      ]
+    },
+    {
+      "index": 9,
+      "side": "left",
+      "patch": "palm_index",
+      "row": 0,
+      "col": 1,
+      "body": "left_hand_palm_link",
+      "sensor": "left_dex3_touch_palm_index_r0_c1",
+      "site": "left_dex3_touch_palm_index_r0_c1_site",
+      "pos_m": [
+        0.049,
+        -0.019,
+        0.0325
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        1
+      ],
+      "half_size_m": [
+        0.0068,
+        0.0053,
+        0.0004
+      ]
+    },
+    {
+      "index": 10,
+      "side": "left",
+      "patch": "palm_index",
+      "row": 1,
+      "col": 0,
+      "body": "left_hand_palm_link",
+      "sensor": "left_dex3_touch_palm_index_r1_c0",
+      "site": "left_dex3_touch_palm_index_r1_c0_site",
+      "pos_m": [
+        0.063,
+        -0.019,
+        0.0215
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        1
+      ],
+      "half_size_m": [
+        0.0068,
+        0.0053,
+        0.0004
+      ]
+    },
+    {
+      "index": 11,
+      "side": "left",
+      "patch": "palm_index",
+      "row": 1,
+      "col": 1,
+      "body": "left_hand_palm_link",
+      "sensor": "left_dex3_touch_palm_index_r1_c1",
+      "site": "left_dex3_touch_palm_index_r1_c1_site",
+      "pos_m": [
+        0.063,
+        -0.019,
+        0.0325
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        1
+      ],
+      "half_size_m": [
+        0.0068,
+        0.0053,
+        0.0004
+      ]
+    },
+    {
+      "index": 12,
+      "side": "left",
+      "patch": "thumb_pad",
+      "row": 0,
+      "col": 0,
+      "body": "left_hand_thumb_1_link",
+      "sensor": "left_dex3_touch_thumb_pad_r0_c0",
+      "site": "left_dex3_touch_thumb_pad_r0_c0_site",
+      "pos_m": [
+        0.009,
+        -0.0245,
+        0.00675
+      ],
+      "xyaxes": [
+        0.0,
+        -1.0,
+        0.0,
+        0,
+        0,
+        -1
+      ],
+      "half_size_m": [
+        0.0072,
+        0.0064,
+        0.0004
+      ]
+    },
+    {
+      "index": 13,
+      "side": "left",
+      "patch": "thumb_pad",
+      "row": 0,
+      "col": 1,
+      "body": "left_hand_thumb_1_link",
+      "sensor": "left_dex3_touch_thumb_pad_r0_c1",
+      "site": "left_dex3_touch_thumb_pad_r0_c1_site",
+      "pos_m": [
+        0.009,
+        -0.0245,
+        -0.00675
+      ],
+      "xyaxes": [
+        0.0,
+        -1.0,
+        0.0,
+        0,
+        0,
+        -1
+      ],
+      "half_size_m": [
+        0.0072,
+        0.0064,
+        0.0004
+      ]
+    },
+    {
+      "index": 14,
+      "side": "left",
+      "patch": "thumb_pad",
+      "row": 1,
+      "col": 0,
+      "body": "left_hand_thumb_1_link",
+      "sensor": "left_dex3_touch_thumb_pad_r1_c0",
+      "site": "left_dex3_touch_thumb_pad_r1_c0_site",
+      "pos_m": [
+        0.009,
+        -0.0395,
+        0.00675
+      ],
+      "xyaxes": [
+        0.0,
+        -1.0,
+        0.0,
+        0,
+        0,
+        -1
+      ],
+      "half_size_m": [
+        0.0072,
+        0.0064,
+        0.0004
+      ]
+    },
+    {
+      "index": 15,
+      "side": "left",
+      "patch": "thumb_pad",
+      "row": 1,
+      "col": 1,
+      "body": "left_hand_thumb_1_link",
+      "sensor": "left_dex3_touch_thumb_pad_r1_c1",
+      "site": "left_dex3_touch_thumb_pad_r1_c1_site",
+      "pos_m": [
+        0.009,
+        -0.0395,
+        -0.00675
+      ],
+      "xyaxes": [
+        0.0,
+        -1.0,
+        0.0,
+        0,
+        0,
+        -1
+      ],
+      "half_size_m": [
+        0.0072,
+        0.0064,
+        0.0004
+      ]
+    },
+    {
+      "index": 16,
+      "side": "left",
+      "patch": "index_pad",
+      "row": 0,
+      "col": 0,
+      "body": "left_hand_index_0_link",
+      "sensor": "left_dex3_touch_index_pad_r0_c0",
+      "site": "left_dex3_touch_index_pad_r0_c0_site",
+      "pos_m": [
+        0.0245,
+        -0.0145,
+        -0.00675
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        1
+      ],
+      "half_size_m": [
+        0.0072,
+        0.0064,
+        0.0004
+      ]
+    },
+    {
+      "index": 17,
+      "side": "left",
+      "patch": "index_pad",
+      "row": 0,
+      "col": 1,
+      "body": "left_hand_index_0_link",
+      "sensor": "left_dex3_touch_index_pad_r0_c1",
+      "site": "left_dex3_touch_index_pad_r0_c1_site",
+      "pos_m": [
+        0.0245,
+        -0.0145,
+        0.00675
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        1
+      ],
+      "half_size_m": [
+        0.0072,
+        0.0064,
+        0.0004
+      ]
+    },
+    {
+      "index": 18,
+      "side": "left",
+      "patch": "index_pad",
+      "row": 1,
+      "col": 0,
+      "body": "left_hand_index_0_link",
+      "sensor": "left_dex3_touch_index_pad_r1_c0",
+      "site": "left_dex3_touch_index_pad_r1_c0_site",
+      "pos_m": [
+        0.0395,
+        -0.0145,
+        -0.00675
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        1
+      ],
+      "half_size_m": [
+        0.0072,
+        0.0064,
+        0.0004
+      ]
+    },
+    {
+      "index": 19,
+      "side": "left",
+      "patch": "index_pad",
+      "row": 1,
+      "col": 1,
+      "body": "left_hand_index_0_link",
+      "sensor": "left_dex3_touch_index_pad_r1_c1",
+      "site": "left_dex3_touch_index_pad_r1_c1_site",
+      "pos_m": [
+        0.0395,
+        -0.0145,
+        0.00675
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        1
+      ],
+      "half_size_m": [
+        0.0072,
+        0.0064,
+        0.0004
+      ]
+    },
+    {
+      "index": 20,
+      "side": "left",
+      "patch": "middle_pad",
+      "row": 0,
+      "col": 0,
+      "body": "left_hand_middle_0_link",
+      "sensor": "left_dex3_touch_middle_pad_r0_c0",
+      "site": "left_dex3_touch_middle_pad_r0_c0_site",
+      "pos_m": [
+        0.0245,
+        -0.0145,
+        -0.00675
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        1
+      ],
+      "half_size_m": [
+        0.0072,
+        0.0064,
+        0.0004
+      ]
+    },
+    {
+      "index": 21,
+      "side": "left",
+      "patch": "middle_pad",
+      "row": 0,
+      "col": 1,
+      "body": "left_hand_middle_0_link",
+      "sensor": "left_dex3_touch_middle_pad_r0_c1",
+      "site": "left_dex3_touch_middle_pad_r0_c1_site",
+      "pos_m": [
+        0.0245,
+        -0.0145,
+        0.00675
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        1
+      ],
+      "half_size_m": [
+        0.0072,
+        0.0064,
+        0.0004
+      ]
+    },
+    {
+      "index": 22,
+      "side": "left",
+      "patch": "middle_pad",
+      "row": 1,
+      "col": 0,
+      "body": "left_hand_middle_0_link",
+      "sensor": "left_dex3_touch_middle_pad_r1_c0",
+      "site": "left_dex3_touch_middle_pad_r1_c0_site",
+      "pos_m": [
+        0.0395,
+        -0.0145,
+        -0.00675
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        1
+      ],
+      "half_size_m": [
+        0.0072,
+        0.0064,
+        0.0004
+      ]
+    },
+    {
+      "index": 23,
+      "side": "left",
+      "patch": "middle_pad",
+      "row": 1,
+      "col": 1,
+      "body": "left_hand_middle_0_link",
+      "sensor": "left_dex3_touch_middle_pad_r1_c1",
+      "site": "left_dex3_touch_middle_pad_r1_c1_site",
+      "pos_m": [
+        0.0395,
+        -0.0145,
+        0.00675
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        1
+      ],
+      "half_size_m": [
+        0.0072,
+        0.0064,
+        0.0004
+      ]
+    },
+    {
+      "index": 24,
+      "side": "left",
+      "patch": "thumb_tip",
+      "row": 0,
+      "col": 0,
+      "body": "left_hand_thumb_2_link",
+      "sensor": "left_dex3_touch_thumb_tip_r0_c0",
+      "site": "left_dex3_touch_thumb_tip_r0_c0_site",
+      "pos_m": [
+        0.0086,
+        -0.019000000000000003,
+        0.0
+      ],
+      "xyaxes": [
+        -0.03998933418663416,
+        -0.9992001066609779,
+        0.0,
+        0,
+        0,
+        -1
+      ],
+      "half_size_m": [
+        0.0067,
+        0.0128,
+        0.0004
+      ]
+    },
+    {
+      "index": 25,
+      "side": "left",
+      "patch": "thumb_tip",
+      "row": 1,
+      "col": 0,
+      "body": "left_hand_thumb_2_link",
+      "sensor": "left_dex3_touch_thumb_tip_r1_c0",
+      "site": "left_dex3_touch_thumb_tip_r1_c0_site",
+      "pos_m": [
+        0.0075,
+        -0.033,
+        0.0
+      ],
+      "xyaxes": [
+        -0.1395431146442365,
+        -0.9902159962126371,
+        0.0,
+        0,
+        0,
+        -1
+      ],
+      "half_size_m": [
+        0.0067,
+        0.0128,
+        0.0004
+      ]
+    },
+    {
+      "index": 26,
+      "side": "left",
+      "patch": "thumb_tip",
+      "row": 2,
+      "col": 0,
+      "body": "left_hand_thumb_2_link",
+      "sensor": "left_dex3_touch_thumb_tip_r2_c0",
+      "site": "left_dex3_touch_thumb_tip_r2_c0_site",
+      "pos_m": [
+        0.0034999999999999996,
+        -0.047,
+        0.0
+      ],
+      "xyaxes": [
+        -0.5226872289306592,
+        -0.8525245220595057,
+        0.0,
+        0,
+        0,
+        -1
+      ],
+      "half_size_m": [
+        0.0067,
+        0.0128,
+        0.0004
+      ]
+    },
+    {
+      "index": 27,
+      "side": "left",
+      "patch": "index_tip",
+      "row": 0,
+      "col": 0,
+      "body": "left_hand_index_1_link",
+      "sensor": "left_dex3_touch_index_tip_r0_c0",
+      "site": "left_dex3_touch_index_tip_r0_c0_site",
+      "pos_m": [
+        0.019000000000000003,
+        -0.0086,
+        0.0
+      ],
+      "xyaxes": [
+        0.9992001066609779,
+        0.03998933418663416,
+        0.0,
+        0,
+        0,
+        1
+      ],
+      "half_size_m": [
+        0.0067,
+        0.0128,
+        0.0004
+      ]
+    },
+    {
+      "index": 28,
+      "side": "left",
+      "patch": "index_tip",
+      "row": 1,
+      "col": 0,
+      "body": "left_hand_index_1_link",
+      "sensor": "left_dex3_touch_index_tip_r1_c0",
+      "site": "left_dex3_touch_index_tip_r1_c0_site",
+      "pos_m": [
+        0.033,
+        -0.0075,
+        0.0
+      ],
+      "xyaxes": [
+        0.9902159962126371,
+        0.1395431146442365,
+        0.0,
+        0,
+        0,
+        1
+      ],
+      "half_size_m": [
+        0.0067,
+        0.0128,
+        0.0004
+      ]
+    },
+    {
+      "index": 29,
+      "side": "left",
+      "patch": "index_tip",
+      "row": 2,
+      "col": 0,
+      "body": "left_hand_index_1_link",
+      "sensor": "left_dex3_touch_index_tip_r2_c0",
+      "site": "left_dex3_touch_index_tip_r2_c0_site",
+      "pos_m": [
+        0.047,
+        -0.0034999999999999996,
+        0.0
+      ],
+      "xyaxes": [
+        0.8525245220595057,
+        0.5226872289306592,
+        0.0,
+        0,
+        0,
+        1
+      ],
+      "half_size_m": [
+        0.0067,
+        0.0128,
+        0.0004
+      ]
+    },
+    {
+      "index": 30,
+      "side": "left",
+      "patch": "middle_tip",
+      "row": 0,
+      "col": 0,
+      "body": "left_hand_middle_1_link",
+      "sensor": "left_dex3_touch_middle_tip_r0_c0",
+      "site": "left_dex3_touch_middle_tip_r0_c0_site",
+      "pos_m": [
+        0.019000000000000003,
+        -0.0086,
+        0.0
+      ],
+      "xyaxes": [
+        0.9992001066609779,
+        0.03998933418663416,
+        0.0,
+        0,
+        0,
+        1
+      ],
+      "half_size_m": [
+        0.0067,
+        0.0128,
+        0.0004
+      ]
+    },
+    {
+      "index": 31,
+      "side": "left",
+      "patch": "middle_tip",
+      "row": 1,
+      "col": 0,
+      "body": "left_hand_middle_1_link",
+      "sensor": "left_dex3_touch_middle_tip_r1_c0",
+      "site": "left_dex3_touch_middle_tip_r1_c0_site",
+      "pos_m": [
+        0.033,
+        -0.0075,
+        0.0
+      ],
+      "xyaxes": [
+        0.9902159962126371,
+        0.1395431146442365,
+        0.0,
+        0,
+        0,
+        1
+      ],
+      "half_size_m": [
+        0.0067,
+        0.0128,
+        0.0004
+      ]
+    },
+    {
+      "index": 32,
+      "side": "left",
+      "patch": "middle_tip",
+      "row": 2,
+      "col": 0,
+      "body": "left_hand_middle_1_link",
+      "sensor": "left_dex3_touch_middle_tip_r2_c0",
+      "site": "left_dex3_touch_middle_tip_r2_c0_site",
+      "pos_m": [
+        0.047,
+        -0.0034999999999999996,
+        0.0
+      ],
+      "xyaxes": [
+        0.8525245220595057,
+        0.5226872289306592,
+        0.0,
+        0,
+        0,
+        1
+      ],
+      "half_size_m": [
+        0.0067,
+        0.0128,
+        0.0004
+      ]
+    },
+    {
+      "index": 33,
+      "side": "right",
+      "patch": "palm_middle",
+      "row": 0,
+      "col": 0,
+      "body": "right_hand_palm_link",
+      "sensor": "right_dex3_touch_palm_middle_r0_c0",
+      "site": "right_dex3_touch_palm_middle_r0_c0_site",
+      "pos_m": [
+        0.049,
+        0.019,
+        -0.0215
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        -1
+      ],
+      "half_size_m": [
+        0.0068,
+        0.0053,
+        0.0004
+      ]
+    },
+    {
+      "index": 34,
+      "side": "right",
+      "patch": "palm_middle",
+      "row": 0,
+      "col": 1,
+      "body": "right_hand_palm_link",
+      "sensor": "right_dex3_touch_palm_middle_r0_c1",
+      "site": "right_dex3_touch_palm_middle_r0_c1_site",
+      "pos_m": [
+        0.049,
+        0.019,
+        -0.0325
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        -1
+      ],
+      "half_size_m": [
+        0.0068,
+        0.0053,
+        0.0004
+      ]
+    },
+    {
+      "index": 35,
+      "side": "right",
+      "patch": "palm_middle",
+      "row": 1,
+      "col": 0,
+      "body": "right_hand_palm_link",
+      "sensor": "right_dex3_touch_palm_middle_r1_c0",
+      "site": "right_dex3_touch_palm_middle_r1_c0_site",
+      "pos_m": [
+        0.063,
+        0.019,
+        -0.0215
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        -1
+      ],
+      "half_size_m": [
+        0.0068,
+        0.0053,
+        0.0004
+      ]
+    },
+    {
+      "index": 36,
+      "side": "right",
+      "patch": "palm_middle",
+      "row": 1,
+      "col": 1,
+      "body": "right_hand_palm_link",
+      "sensor": "right_dex3_touch_palm_middle_r1_c1",
+      "site": "right_dex3_touch_palm_middle_r1_c1_site",
+      "pos_m": [
+        0.063,
+        0.019,
+        -0.0325
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        -1
+      ],
+      "half_size_m": [
+        0.0068,
+        0.0053,
+        0.0004
+      ]
+    },
+    {
+      "index": 37,
+      "side": "right",
+      "patch": "palm_center",
+      "row": 0,
+      "col": 0,
+      "body": "right_hand_palm_link",
+      "sensor": "right_dex3_touch_palm_center_r0_c0",
+      "site": "right_dex3_touch_palm_center_r0_c0_site",
+      "pos_m": [
+        0.049,
+        0.019,
+        0.0055
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        -1
+      ],
+      "half_size_m": [
+        0.0068,
+        0.0053,
+        0.0004
+      ]
+    },
+    {
+      "index": 38,
+      "side": "right",
+      "patch": "palm_center",
+      "row": 0,
+      "col": 1,
+      "body": "right_hand_palm_link",
+      "sensor": "right_dex3_touch_palm_center_r0_c1",
+      "site": "right_dex3_touch_palm_center_r0_c1_site",
+      "pos_m": [
+        0.049,
+        0.019,
+        -0.0055
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        -1
+      ],
+      "half_size_m": [
+        0.0068,
+        0.0053,
+        0.0004
+      ]
+    },
+    {
+      "index": 39,
+      "side": "right",
+      "patch": "palm_center",
+      "row": 1,
+      "col": 0,
+      "body": "right_hand_palm_link",
+      "sensor": "right_dex3_touch_palm_center_r1_c0",
+      "site": "right_dex3_touch_palm_center_r1_c0_site",
+      "pos_m": [
+        0.063,
+        0.019,
+        0.0055
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        -1
+      ],
+      "half_size_m": [
+        0.0068,
+        0.0053,
+        0.0004
+      ]
+    },
+    {
+      "index": 40,
+      "side": "right",
+      "patch": "palm_center",
+      "row": 1,
+      "col": 1,
+      "body": "right_hand_palm_link",
+      "sensor": "right_dex3_touch_palm_center_r1_c1",
+      "site": "right_dex3_touch_palm_center_r1_c1_site",
+      "pos_m": [
+        0.063,
+        0.019,
+        -0.0055
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        -1
+      ],
+      "half_size_m": [
+        0.0068,
+        0.0053,
+        0.0004
+      ]
+    },
+    {
+      "index": 41,
+      "side": "right",
+      "patch": "palm_index",
+      "row": 0,
+      "col": 0,
+      "body": "right_hand_palm_link",
+      "sensor": "right_dex3_touch_palm_index_r0_c0",
+      "site": "right_dex3_touch_palm_index_r0_c0_site",
+      "pos_m": [
+        0.049,
+        0.019,
+        0.0325
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        -1
+      ],
+      "half_size_m": [
+        0.0068,
+        0.0053,
+        0.0004
+      ]
+    },
+    {
+      "index": 42,
+      "side": "right",
+      "patch": "palm_index",
+      "row": 0,
+      "col": 1,
+      "body": "right_hand_palm_link",
+      "sensor": "right_dex3_touch_palm_index_r0_c1",
+      "site": "right_dex3_touch_palm_index_r0_c1_site",
+      "pos_m": [
+        0.049,
+        0.019,
+        0.0215
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        -1
+      ],
+      "half_size_m": [
+        0.0068,
+        0.0053,
+        0.0004
+      ]
+    },
+    {
+      "index": 43,
+      "side": "right",
+      "patch": "palm_index",
+      "row": 1,
+      "col": 0,
+      "body": "right_hand_palm_link",
+      "sensor": "right_dex3_touch_palm_index_r1_c0",
+      "site": "right_dex3_touch_palm_index_r1_c0_site",
+      "pos_m": [
+        0.063,
+        0.019,
+        0.0325
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        -1
+      ],
+      "half_size_m": [
+        0.0068,
+        0.0053,
+        0.0004
+      ]
+    },
+    {
+      "index": 44,
+      "side": "right",
+      "patch": "palm_index",
+      "row": 1,
+      "col": 1,
+      "body": "right_hand_palm_link",
+      "sensor": "right_dex3_touch_palm_index_r1_c1",
+      "site": "right_dex3_touch_palm_index_r1_c1_site",
+      "pos_m": [
+        0.063,
+        0.019,
+        0.0215
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        -1
+      ],
+      "half_size_m": [
+        0.0068,
+        0.0053,
+        0.0004
+      ]
+    },
+    {
+      "index": 45,
+      "side": "right",
+      "patch": "thumb_pad",
+      "row": 0,
+      "col": 0,
+      "body": "right_hand_thumb_1_link",
+      "sensor": "right_dex3_touch_thumb_pad_r0_c0",
+      "site": "right_dex3_touch_thumb_pad_r0_c0_site",
+      "pos_m": [
+        0.009,
+        0.0245,
+        -0.00675
+      ],
+      "xyaxes": [
+        0.0,
+        1.0,
+        0.0,
+        0,
+        0,
+        1
+      ],
+      "half_size_m": [
+        0.0072,
+        0.0064,
+        0.0004
+      ]
+    },
+    {
+      "index": 46,
+      "side": "right",
+      "patch": "thumb_pad",
+      "row": 0,
+      "col": 1,
+      "body": "right_hand_thumb_1_link",
+      "sensor": "right_dex3_touch_thumb_pad_r0_c1",
+      "site": "right_dex3_touch_thumb_pad_r0_c1_site",
+      "pos_m": [
+        0.009,
+        0.0245,
+        0.00675
+      ],
+      "xyaxes": [
+        0.0,
+        1.0,
+        0.0,
+        0,
+        0,
+        1
+      ],
+      "half_size_m": [
+        0.0072,
+        0.0064,
+        0.0004
+      ]
+    },
+    {
+      "index": 47,
+      "side": "right",
+      "patch": "thumb_pad",
+      "row": 1,
+      "col": 0,
+      "body": "right_hand_thumb_1_link",
+      "sensor": "right_dex3_touch_thumb_pad_r1_c0",
+      "site": "right_dex3_touch_thumb_pad_r1_c0_site",
+      "pos_m": [
+        0.009,
+        0.0395,
+        -0.00675
+      ],
+      "xyaxes": [
+        0.0,
+        1.0,
+        0.0,
+        0,
+        0,
+        1
+      ],
+      "half_size_m": [
+        0.0072,
+        0.0064,
+        0.0004
+      ]
+    },
+    {
+      "index": 48,
+      "side": "right",
+      "patch": "thumb_pad",
+      "row": 1,
+      "col": 1,
+      "body": "right_hand_thumb_1_link",
+      "sensor": "right_dex3_touch_thumb_pad_r1_c1",
+      "site": "right_dex3_touch_thumb_pad_r1_c1_site",
+      "pos_m": [
+        0.009,
+        0.0395,
+        0.00675
+      ],
+      "xyaxes": [
+        0.0,
+        1.0,
+        0.0,
+        0,
+        0,
+        1
+      ],
+      "half_size_m": [
+        0.0072,
+        0.0064,
+        0.0004
+      ]
+    },
+    {
+      "index": 49,
+      "side": "right",
+      "patch": "index_pad",
+      "row": 0,
+      "col": 0,
+      "body": "right_hand_index_0_link",
+      "sensor": "right_dex3_touch_index_pad_r0_c0",
+      "site": "right_dex3_touch_index_pad_r0_c0_site",
+      "pos_m": [
+        0.0245,
+        0.0145,
+        0.00675
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        -1
+      ],
+      "half_size_m": [
+        0.0072,
+        0.0064,
+        0.0004
+      ]
+    },
+    {
+      "index": 50,
+      "side": "right",
+      "patch": "index_pad",
+      "row": 0,
+      "col": 1,
+      "body": "right_hand_index_0_link",
+      "sensor": "right_dex3_touch_index_pad_r0_c1",
+      "site": "right_dex3_touch_index_pad_r0_c1_site",
+      "pos_m": [
+        0.0245,
+        0.0145,
+        -0.00675
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        -1
+      ],
+      "half_size_m": [
+        0.0072,
+        0.0064,
+        0.0004
+      ]
+    },
+    {
+      "index": 51,
+      "side": "right",
+      "patch": "index_pad",
+      "row": 1,
+      "col": 0,
+      "body": "right_hand_index_0_link",
+      "sensor": "right_dex3_touch_index_pad_r1_c0",
+      "site": "right_dex3_touch_index_pad_r1_c0_site",
+      "pos_m": [
+        0.0395,
+        0.0145,
+        0.00675
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        -1
+      ],
+      "half_size_m": [
+        0.0072,
+        0.0064,
+        0.0004
+      ]
+    },
+    {
+      "index": 52,
+      "side": "right",
+      "patch": "index_pad",
+      "row": 1,
+      "col": 1,
+      "body": "right_hand_index_0_link",
+      "sensor": "right_dex3_touch_index_pad_r1_c1",
+      "site": "right_dex3_touch_index_pad_r1_c1_site",
+      "pos_m": [
+        0.0395,
+        0.0145,
+        -0.00675
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        -1
+      ],
+      "half_size_m": [
+        0.0072,
+        0.0064,
+        0.0004
+      ]
+    },
+    {
+      "index": 53,
+      "side": "right",
+      "patch": "middle_pad",
+      "row": 0,
+      "col": 0,
+      "body": "right_hand_middle_0_link",
+      "sensor": "right_dex3_touch_middle_pad_r0_c0",
+      "site": "right_dex3_touch_middle_pad_r0_c0_site",
+      "pos_m": [
+        0.0245,
+        0.0145,
+        0.00675
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        -1
+      ],
+      "half_size_m": [
+        0.0072,
+        0.0064,
+        0.0004
+      ]
+    },
+    {
+      "index": 54,
+      "side": "right",
+      "patch": "middle_pad",
+      "row": 0,
+      "col": 1,
+      "body": "right_hand_middle_0_link",
+      "sensor": "right_dex3_touch_middle_pad_r0_c1",
+      "site": "right_dex3_touch_middle_pad_r0_c1_site",
+      "pos_m": [
+        0.0245,
+        0.0145,
+        -0.00675
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        -1
+      ],
+      "half_size_m": [
+        0.0072,
+        0.0064,
+        0.0004
+      ]
+    },
+    {
+      "index": 55,
+      "side": "right",
+      "patch": "middle_pad",
+      "row": 1,
+      "col": 0,
+      "body": "right_hand_middle_0_link",
+      "sensor": "right_dex3_touch_middle_pad_r1_c0",
+      "site": "right_dex3_touch_middle_pad_r1_c0_site",
+      "pos_m": [
+        0.0395,
+        0.0145,
+        0.00675
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        -1
+      ],
+      "half_size_m": [
+        0.0072,
+        0.0064,
+        0.0004
+      ]
+    },
+    {
+      "index": 56,
+      "side": "right",
+      "patch": "middle_pad",
+      "row": 1,
+      "col": 1,
+      "body": "right_hand_middle_0_link",
+      "sensor": "right_dex3_touch_middle_pad_r1_c1",
+      "site": "right_dex3_touch_middle_pad_r1_c1_site",
+      "pos_m": [
+        0.0395,
+        0.0145,
+        -0.00675
+      ],
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        -1
+      ],
+      "half_size_m": [
+        0.0072,
+        0.0064,
+        0.0004
+      ]
+    },
+    {
+      "index": 57,
+      "side": "right",
+      "patch": "thumb_tip",
+      "row": 0,
+      "col": 0,
+      "body": "right_hand_thumb_2_link",
+      "sensor": "right_dex3_touch_thumb_tip_r0_c0",
+      "site": "right_dex3_touch_thumb_tip_r0_c0_site",
+      "pos_m": [
+        0.0086,
+        0.019000000000000003,
+        0.0
+      ],
+      "xyaxes": [
+        -0.03998933418663416,
+        0.9992001066609779,
+        0.0,
+        0,
+        0,
+        1
+      ],
+      "half_size_m": [
+        0.0067,
+        0.0128,
+        0.0004
+      ]
+    },
+    {
+      "index": 58,
+      "side": "right",
+      "patch": "thumb_tip",
+      "row": 1,
+      "col": 0,
+      "body": "right_hand_thumb_2_link",
+      "sensor": "right_dex3_touch_thumb_tip_r1_c0",
+      "site": "right_dex3_touch_thumb_tip_r1_c0_site",
+      "pos_m": [
+        0.0075,
+        0.033,
+        0.0
+      ],
+      "xyaxes": [
+        -0.1395431146442365,
+        0.9902159962126371,
+        0.0,
+        0,
+        0,
+        1
+      ],
+      "half_size_m": [
+        0.0067,
+        0.0128,
+        0.0004
+      ]
+    },
+    {
+      "index": 59,
+      "side": "right",
+      "patch": "thumb_tip",
+      "row": 2,
+      "col": 0,
+      "body": "right_hand_thumb_2_link",
+      "sensor": "right_dex3_touch_thumb_tip_r2_c0",
+      "site": "right_dex3_touch_thumb_tip_r2_c0_site",
+      "pos_m": [
+        0.0034999999999999996,
+        0.047,
+        0.0
+      ],
+      "xyaxes": [
+        -0.5226872289306592,
+        0.8525245220595057,
+        0.0,
+        0,
+        0,
+        1
+      ],
+      "half_size_m": [
+        0.0067,
+        0.0128,
+        0.0004
+      ]
+    },
+    {
+      "index": 60,
+      "side": "right",
+      "patch": "index_tip",
+      "row": 0,
+      "col": 0,
+      "body": "right_hand_index_1_link",
+      "sensor": "right_dex3_touch_index_tip_r0_c0",
+      "site": "right_dex3_touch_index_tip_r0_c0_site",
+      "pos_m": [
+        0.019000000000000003,
+        0.0086,
+        0.0
+      ],
+      "xyaxes": [
+        0.9992001066609779,
+        -0.03998933418663416,
+        0.0,
+        0,
+        0,
+        -1
+      ],
+      "half_size_m": [
+        0.0067,
+        0.0128,
+        0.0004
+      ]
+    },
+    {
+      "index": 61,
+      "side": "right",
+      "patch": "index_tip",
+      "row": 1,
+      "col": 0,
+      "body": "right_hand_index_1_link",
+      "sensor": "right_dex3_touch_index_tip_r1_c0",
+      "site": "right_dex3_touch_index_tip_r1_c0_site",
+      "pos_m": [
+        0.033,
+        0.0075,
+        0.0
+      ],
+      "xyaxes": [
+        0.9902159962126371,
+        -0.1395431146442365,
+        0.0,
+        0,
+        0,
+        -1
+      ],
+      "half_size_m": [
+        0.0067,
+        0.0128,
+        0.0004
+      ]
+    },
+    {
+      "index": 62,
+      "side": "right",
+      "patch": "index_tip",
+      "row": 2,
+      "col": 0,
+      "body": "right_hand_index_1_link",
+      "sensor": "right_dex3_touch_index_tip_r2_c0",
+      "site": "right_dex3_touch_index_tip_r2_c0_site",
+      "pos_m": [
+        0.047,
+        0.0034999999999999996,
+        0.0
+      ],
+      "xyaxes": [
+        0.8525245220595057,
+        -0.5226872289306592,
+        0.0,
+        0,
+        0,
+        -1
+      ],
+      "half_size_m": [
+        0.0067,
+        0.0128,
+        0.0004
+      ]
+    },
+    {
+      "index": 63,
+      "side": "right",
+      "patch": "middle_tip",
+      "row": 0,
+      "col": 0,
+      "body": "right_hand_middle_1_link",
+      "sensor": "right_dex3_touch_middle_tip_r0_c0",
+      "site": "right_dex3_touch_middle_tip_r0_c0_site",
+      "pos_m": [
+        0.019000000000000003,
+        0.0086,
+        0.0
+      ],
+      "xyaxes": [
+        0.9992001066609779,
+        -0.03998933418663416,
+        0.0,
+        0,
+        0,
+        -1
+      ],
+      "half_size_m": [
+        0.0067,
+        0.0128,
+        0.0004
+      ]
+    },
+    {
+      "index": 64,
+      "side": "right",
+      "patch": "middle_tip",
+      "row": 1,
+      "col": 0,
+      "body": "right_hand_middle_1_link",
+      "sensor": "right_dex3_touch_middle_tip_r1_c0",
+      "site": "right_dex3_touch_middle_tip_r1_c0_site",
+      "pos_m": [
+        0.033,
+        0.0075,
+        0.0
+      ],
+      "xyaxes": [
+        0.9902159962126371,
+        -0.1395431146442365,
+        0.0,
+        0,
+        0,
+        -1
+      ],
+      "half_size_m": [
+        0.0067,
+        0.0128,
+        0.0004
+      ]
+    },
+    {
+      "index": 65,
+      "side": "right",
+      "patch": "middle_tip",
+      "row": 2,
+      "col": 0,
+      "body": "right_hand_middle_1_link",
+      "sensor": "right_dex3_touch_middle_tip_r2_c0",
+      "site": "right_dex3_touch_middle_tip_r2_c0_site",
+      "pos_m": [
+        0.047,
+        0.0034999999999999996,
+        0.0
+      ],
+      "xyaxes": [
+        0.8525245220595057,
+        -0.5226872289306592,
+        0.0,
+        0,
+        0,
+        -1
+      ],
+      "half_size_m": [
+        0.0067,
+        0.0128,
+        0.0004
+      ]
+    }
+  ]
+}

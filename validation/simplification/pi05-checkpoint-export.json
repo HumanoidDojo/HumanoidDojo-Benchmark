@@ -1,0 +1,256 @@
+{
+  "schema": "humanoiddojo-evaluation-export-v1",
+  "model": "pi05",
+  "suite": "Main",
+  "training_manifest": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoint-manifest.json",
+  "training_manifest_sha256": "85008947033cc5ea3f34eedf5ce617b151c2a52371779d9d5bdd29e225fb6ec1",
+  "training_report_sha256": "cd2b8f8bf66347bf7c97415935f2aa1210b0cd39381e310bc9292e497fad74fc",
+  "completed_optimizer_steps": 2,
+  "checkpoint": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint",
+  "model_config": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/model.json",
+  "files": [
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/_METADATA",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/_METADATA",
+      "sha256": "242e37d92af6ad9c5c5d975a2d8000ef241efd1b7ddfd43547dc8ebc870e9ec9",
+      "bytes": 23495
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/_sharding",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/_sharding",
+      "sha256": "63f4c57ba6ff10f4132a639b9942eabcc26942eb34081be1d93bf7ddab816501",
+      "bytes": 17952
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/array_metadatas/process_0",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/array_metadatas/process_0",
+      "sha256": "55d33092bd75e18bf0c38ca84cb9bb769b726224bcce50f317d2fd63a967a1be",
+      "bytes": 9066
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/d/1b2f4b048006a6be6dc0f3768dcea53d",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/d/1b2f4b048006a6be6dc0f3768dcea53d",
+      "sha256": "5e4982af3a697beb01005ebeaa6779d0f2ccea5b52059a8f94f2d26dd6be49a5",
+      "bytes": 42036
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/manifest.ocdbt",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/manifest.ocdbt",
+      "sha256": "8d05d991fbb7285df3e30c169ec1c25abde0de4b9b3961125c0e3a96e55e8fa3",
+      "bytes": 120
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/ocdbt.process_0/d/040d1e7d2b6a0e2a6e0e1de33a522bf3",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/ocdbt.process_0/d/040d1e7d2b6a0e2a6e0e1de33a522bf3",
+      "sha256": "5e5efff912ff0fe56e30746a14a260db8c64dd0e95cf3079ba430cbff459f42e",
+      "bytes": 446673504
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/ocdbt.process_0/d/10684cf95075af74543fbac5f5974101",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/ocdbt.process_0/d/10684cf95075af74543fbac5f5974101",
+      "sha256": "63719cb033af1219d2c2adecdf67471b415185dbc750ecc37c1fee7d2b569d51",
+      "bytes": 456005113
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/ocdbt.process_0/d/12c74c8a287606f757cd19463e19084a",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/ocdbt.process_0/d/12c74c8a287606f757cd19463e19084a",
+      "sha256": "283316fa43c7fa0b63e2cb9c5419d48e5344d0b320fc69c6501a9d807d9dcced",
+      "bytes": 333996974
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/ocdbt.process_0/d/1336a5ffb76f3e55c351adcb09bd2ba2",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/ocdbt.process_0/d/1336a5ffb76f3e55c351adcb09bd2ba2",
+      "sha256": "af5c9e6b8baa3c7885e3bc33d9a0f8079d7f2af84d270129528d23f7cb2f00a9",
+      "bytes": 209728619
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/ocdbt.process_0/d/1dde7e4da86fcceea8462d27e31650ab",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/ocdbt.process_0/d/1dde7e4da86fcceea8462d27e31650ab",
+      "sha256": "4143c71a2e0d70107ed69f041f9810ae5f8ce08f22278a53a595f62f7bbf0eb3",
+      "bytes": 248574321
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/ocdbt.process_0/d/2f024d4ff7d069a1d2a959e1373eef1e",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/ocdbt.process_0/d/2f024d4ff7d069a1d2a959e1373eef1e",
+      "sha256": "52c8e19acfb80dd37e186885ac88b428bcda00ecd5ec95c40e5ce1856ef7d55f",
+      "bytes": 4019055
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/ocdbt.process_0/d/31b137cdbcfb1c0356f709e14bdb7f34",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/ocdbt.process_0/d/31b137cdbcfb1c0356f709e14bdb7f34",
+      "sha256": "56901eccf2cb258d02a9bf972a9eab735f8076d0d05fd9893fd96a6741bb35b4",
+      "bytes": 280117316
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/ocdbt.process_0/d/341f33fb0f66d0478b6967c9d6dff751",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/ocdbt.process_0/d/341f33fb0f66d0478b6967c9d6dff751",
+      "sha256": "a8b89288a45e3614ab4fb0d594c4cf86d76f5c756fa2457726a2adfe686de40d",
+      "bytes": 124371870
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/ocdbt.process_0/d/3c3f119332017fc589274a2cc52e59b1",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/ocdbt.process_0/d/3c3f119332017fc589274a2cc52e59b1",
+      "sha256": "d8800ea612c6d655d52b5c07df4a52efe5cc98ca0ae1d83545cc174e18031e48",
+      "bytes": 17551172
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/ocdbt.process_0/d/4156cece96a3957093ae2d49babc2ec1",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/ocdbt.process_0/d/4156cece96a3957093ae2d49babc2ec1",
+      "sha256": "2512511e237c32277912d92ea8c49f9a323e23b6f8289a494d2b2a90e48e562e",
+      "bytes": 5554
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/ocdbt.process_0/d/49d08d528d0bfe2f2a13c788b697faa9",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/ocdbt.process_0/d/49d08d528d0bfe2f2a13c788b697faa9",
+      "sha256": "2e90a1e178be8bd4ba06daed7c4b325024fa2251892367093724cb067a72091a",
+      "bytes": 1080
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/ocdbt.process_0/d/4e6689e4ed332eb0d52c5253931f93c2",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/ocdbt.process_0/d/4e6689e4ed332eb0d52c5253931f93c2",
+      "sha256": "9f132df2eb4d5eb47c0ceb9cc1f7f09e13678f9a75558246e9885c7f498b41fc",
+      "bytes": 2272490424
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/ocdbt.process_0/d/4fbdd80c122c3ca529e5c04226eadce9",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/ocdbt.process_0/d/4fbdd80c122c3ca529e5c04226eadce9",
+      "sha256": "1e99d5876e6b8db2e12c43c8079f6b98cffac2c26bbd84e59cc505e983d146d2",
+      "bytes": 217
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/ocdbt.process_0/d/60cc1363902219ed857728226d9f683d",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/ocdbt.process_0/d/60cc1363902219ed857728226d9f683d",
+      "sha256": "432fe3ff8eeb2a9c803dba65168a608b4e50228d2f183e5a69577de9e9151488",
+      "bytes": 18326571
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/ocdbt.process_0/d/67e780e66d0da43ab1d233037c9a54a5",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/ocdbt.process_0/d/67e780e66d0da43ab1d233037c9a54a5",
+      "sha256": "ade171af3e959dc5fbdfefef39fe379cbe0b7cece1d264069a1a14718c0465b2",
+      "bytes": 186451045
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/ocdbt.process_0/d/6da71332af489bb4a382f37f2b786f0e",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/ocdbt.process_0/d/6da71332af489bb4a382f37f2b786f0e",
+      "sha256": "95b01e813e6c2cf5b490eeb1a9bca69da219413264b460bd0b2e08430c037db3",
+      "bytes": 148827834
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/ocdbt.process_0/d/73b47b95613b7fb0bf1468878cc9e3dc",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/ocdbt.process_0/d/73b47b95613b7fb0bf1468878cc9e3dc",
+      "sha256": "7ec0a3fa1cc385c25fe9b00954ed3fd334c47f33d5ca1ea53bc254c189e7a442",
+      "bytes": 560144332
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/ocdbt.process_0/d/75d3560cb1f31b2e44cf399120e8cf6a",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/ocdbt.process_0/d/75d3560cb1f31b2e44cf399120e8cf6a",
+      "sha256": "191a8efbde07691711fd6636b4a2d1ed33fcef39a362bafc4db4a26b65bdedd3",
+      "bytes": 394186762
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/ocdbt.process_0/d/7c3f69d16c1b42a5410c7a1354878af0",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/ocdbt.process_0/d/7c3f69d16c1b42a5410c7a1354878af0",
+      "sha256": "6daf12b25962aa19b4db6eec5efc6618d0b7b44e55b0addbae06d33cf0f42feb",
+      "bytes": 367839467
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/ocdbt.process_0/d/7fe2ec23a29ac26921de7ad95ae17264",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/ocdbt.process_0/d/7fe2ec23a29ac26921de7ad95ae17264",
+      "sha256": "ba82efb3b722ddcefccab25eb6b8ab3ffba32ee98e2301d977f8314328f38198",
+      "bytes": 1680352888
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/ocdbt.process_0/d/896b4ffc976d8566783256c2b1bf6853",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/ocdbt.process_0/d/896b4ffc976d8566783256c2b1bf6853",
+      "sha256": "134b79ed91df23ac5dcce950aa3544da56958fdd00fde037c393012b6d7ccaef",
+      "bytes": 244704317
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/ocdbt.process_0/d/942819fee6c5cdc519513fa91b7f0a7d",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/ocdbt.process_0/d/942819fee6c5cdc519513fa91b7f0a7d",
+      "sha256": "de89638445f63bbd518e4a2ea21d56ed9d1aa158d27aa0ccfcc09f4d27a5737c",
+      "bytes": 62207433
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/ocdbt.process_0/d/960bf52f5b21d561332b5a2f768c55ab",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/ocdbt.process_0/d/960bf52f5b21d561332b5a2f768c55ab",
+      "sha256": "ab8df5f9fe21d638da8ea193697a19b414bdedb94b3f3c382ac21fe240532593",
+      "bytes": 1400419051
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/ocdbt.process_0/d/a1963e091e553cdb8eefbd0cdd57806a",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/ocdbt.process_0/d/a1963e091e553cdb8eefbd0cdd57806a",
+      "sha256": "26ba35d4826670f831ac7bf96cb41403ea59b343b243d9ff6ddd383b64b39b27",
+      "bytes": 41597
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/ocdbt.process_0/d/a7d9acc65aa98acb2a78fa9ce3c361f8",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/ocdbt.process_0/d/a7d9acc65aa98acb2a78fa9ce3c361f8",
+      "sha256": "58416e785dfbfeab04b453f6d5bbbe26bfe048068b5603e0620ba97cf66918ca",
+      "bytes": 35038680
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/ocdbt.process_0/d/a9a72128f6de577b0092c345f6ee79fb",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/ocdbt.process_0/d/a9a72128f6de577b0092c345f6ee79fb",
+      "sha256": "cad6bc8c758d17e7dd48f3e02efc08d55c14ac1fae912c4233c82d96f92a9cf1",
+      "bytes": 133120487
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/ocdbt.process_0/d/d136d70a89c68d51776aae26de97e111",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/ocdbt.process_0/d/d136d70a89c68d51776aae26de97e111",
+      "sha256": "80f7db1739a2c2d7d4bac0a1392051000b4acd0b7fc2872953abeaf3fc1204b7",
+      "bytes": 37537338
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/ocdbt.process_0/d/d3978206af77603c888d887d29a55ef3",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/ocdbt.process_0/d/d3978206af77603c888d887d29a55ef3",
+      "sha256": "deef4d2f48c223b795b8126e1a02dde9677823ffa79b3d7eac9c51b68ade1886",
+      "bytes": 62195624
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/ocdbt.process_0/d/d468dca7f6b77337c60b2ab6735ee119",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/ocdbt.process_0/d/d468dca7f6b77337c60b2ab6735ee119",
+      "sha256": "98db235f22bffb379d185b71ea76c7ddbede8e0cd711bbd0af73c020f77a72e1",
+      "bytes": 62174291
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/ocdbt.process_0/d/dcf2f9f6be4c157c0a5c270cae8ef68a",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/ocdbt.process_0/d/dcf2f9f6be4c157c0a5c270cae8ef68a",
+      "sha256": "f442da643c914f15f745f21fccb5d242945bc37f2b0e84e4b6f799885b0d56aa",
+      "bytes": 169275767
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/ocdbt.process_0/d/e2491e24d4d21fbc4ea7cd94bce08c93",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/ocdbt.process_0/d/e2491e24d4d21fbc4ea7cd94bce08c93",
+      "sha256": "b92b8382773905c5c81afb4ff4db5167c7b232da927bc8d31b747bca84942983",
+      "bytes": 2240402880
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/ocdbt.process_0/d/ec3c164bac53917159d034b162df3409",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/ocdbt.process_0/d/ec3c164bac53917159d034b162df3409",
+      "sha256": "fc0ff838c67aeed5cd01fa28b3a4d51b2e3f70d1ddf4f587392d93b2106114e2",
+      "bytes": 139834816
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/ocdbt.process_0/d/f7a18c3680b4dbc16d2fd3bfb4127cd2",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/ocdbt.process_0/d/f7a18c3680b4dbc16d2fd3bfb4127cd2",
+      "sha256": "4c323145c3caaefbc0c36bcb82e29d82ae2b76b30c8157f52780ddc1c2178500",
+      "bytes": 105059233
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/params/ocdbt.process_0/manifest.ocdbt",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/params/ocdbt.process_0/manifest.ocdbt",
+      "sha256": "d9e6a184ffb81adc1c1f78ef37171a32f90f0b648da4de629f06ed446548bd45",
+      "bytes": 817
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/pi05-two-update/checkpoints/humanoiddojo_native/train/2/assets/train/norm_stats.json",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/pi05-export/checkpoint/assets/train/norm_stats.json",
+      "sha256": "eb449e70a11b07610bc75ede875ca4d50f92f580a073bdf7d9514a4913e7a5db",
+      "bytes": 12108
+    }
+  ],
+  "transformations": [],
+  "evaluation_reload_validated": false,
+  "statistics_recomputed": false
+}

@@ -4,6 +4,8 @@ Six independent Conda environments replace the Docker training interfaces. Comma
 
 ## What was validated
 
+The table below records the pre-refactor installation and two-update training checks already shipped with the reference repository. It does not report this refactor's before/after numerical comparison. Current paired results, including unresolved differences, are recorded in [SIMPLIFICATION.md](SIMPLIFICATION.md) and [the acceptance matrix](../resources/acceptance-matrix.json).
+
 | Model | Python | PyTorch / CUDA | GPUs | Optimizer updates | Result |
 |---|---|---|---:|---:|---|
 | XR1 | 3.11.18 | 2.7.0 / 12.6 | 8 | 2 | Passed |
@@ -20,10 +22,10 @@ These runs used A800-SXM4-80GB GPUs and the complete H10 training view (50 demon
 Prerequisites: Linux x86-64, Miniconda or Anaconda on `PATH`, a compatible NVIDIA driver, Git, FFmpeg, and C/C++ build tools. Conda installs a model-specific CUDA toolkit; it does not install or upgrade the system driver.
 
 ```bash
-cd HumanoidDojo-Benchmark
+cd Humanoid_clear
 export PROJECT="$PWD"
 python tools/setup_training.py XR1
-conda activate "$PROJECT/envs/h10-xr1"
+conda activate "$PROJECT/envs/xr1"
 ```
 
 To install all six environments sequentially:
@@ -34,12 +36,12 @@ python tools/setup_training.py all
 
 | Model argument | Environment directory |
 |---|---|
-| `XR1` | `envs/h10-xr1` |
-| `Psi0` | `envs/h10-psi0` |
-| `pi05` | `envs/h10-pi05` |
-| `FastWAM` | `envs/h10-fastwam` |
-| `GR00T` | `envs/h10-gr00t` |
-| `XiaomiXR1` | `envs/h10-xiaomixr1` |
+| `XR1` | `envs/xr1` |
+| `Psi0` | `envs/psi0` |
+| `pi05` | `envs/pi05` |
+| `FastWAM` | `envs/fastwam` |
+| `GR00T` | `envs/gr00t` |
+| `XiaomiXR1` | `envs/xiaomixr1` |
 
 The installer creates a new prefix, installs pinned dependencies in build order, applies the accepted XR1/pi05 DeepSpeed patch, checks package versions and `pip check`, and builds Xiaomi's FusedAdam using that environment's Torch/CUDA ABI. Flash Attention builds can take time. No model training or weight download starts during installation.
 
@@ -86,7 +88,7 @@ For Psi0, the pinned acquisition helper downloads both required snapshots:
 python -I -B portable/psi0/weights/manage.py download --output "$PROJECT/models/psi0"
 ```
 
-Provide the following existing resources for other models, or change the `resources` paths in the corresponding [JSON configuration](../configs/conda-h10/). Model weights are not included in Git or the scene packages.
+Download or prepare the following resources using [MODEL-INPUTS.md](MODEL-INPUTS.md), or bind existing identical resources and change the `resources` paths in the corresponding [JSON configuration](../configs/conda-h10/). Model weights are not included in Git or the scene packages.
 
 | Model | Paths relative to `$PROJECT` | Input contract |
 |---|---|---|
@@ -97,12 +99,12 @@ Provide the following existing resources for other models, or change the `resour
 | GR00T | `models/gr00t/weights`, `models/gr00t/Cosmos-Reason2-2B` | [GR00T-N1.7-3B](https://huggingface.co/nvidia/GR00T-N1.7-3B), [Cosmos-Reason2-2B](https://huggingface.co/nvidia/Cosmos-Reason2-2B); obtain upstream access first |
 | XiaomiXR1 | `models/xiaomi/weights`, `models/xiaomi/Qwen3-VL-4B-Instruct` | Adapted `model_states_sonic80.pt` and Qwen tokenizer/config. The unmodified official base checkpoint is **not** a drop-in SONIC-80 checkpoint. |
 
-Xiaomi also uses `envs/h10-xiaomixr1/native-extensions/fused_adam`, built by the installer. Existing users may explicitly bind an already validated ABI-compatible extension in their JSON config.
+Main Xiaomi also uses `envs/xiaomixr1/native-extensions/fused_adam`, built by the installer. The separate historical native-v4 trainer requires the exact original binary and keeps its SHA guard. See [the step-by-step fixed-input guide](MODEL-INPUTS.md) for GR00T/Cosmos/Wan/Qwen/base downloads, the retained original FastWAM/Xiaomi conversion commands, and installation of the native-v4 extension artifact. The artifact is prepared but has not yet been uploaded to Releases.
 
 ## 3. Start a short training run
 
 ```bash
-conda activate "$PROJECT/envs/h10-xr1"
+conda activate "$PROJECT/envs/xr1"
 python tools/train.py XR1 --gpus 0,1,2,3,4,5,6,7 --steps 2
 ```
 

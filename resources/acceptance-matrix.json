@@ -1,0 +1,2246 @@
+{
+  "schema": "humanoiddojo-required-acceptance-matrix-v1",
+  "reference_commit": "bbe7659c36217ceb8dddc7bd1b8e72df3f73090c",
+  "release_acceptance_complete": false,
+  "task_totals": {
+    "main": 40,
+    "dex": 4,
+    "tac": 8,
+    "real": 4
+  },
+  "entries": [
+    {
+      "model": "XR1",
+      "suite": "main",
+      "required_final_acceptance": true,
+      "task_metadata_registered": true,
+      "training_entry": "native_main",
+      "closed_loop_entry": "native_main",
+      "gpu_training_before_after": {
+        "scope": "H10 only, two updates, seed42",
+        "comparison_passed": true,
+        "parameter_comparison_passed": true,
+        "parameters_exact_equal": true,
+        "parameters_finite_checked": true,
+        "tensor_count": 815,
+        "max_abs_difference": 0,
+        "loss_exact_equal": true,
+        "loss_available": true,
+        "loss_precision": "native_scalar_log",
+        "evidence": "validation/simplification/XR1-comparison.json",
+        "different_tensor_count": 0
+      },
+      "real_weight_inference_before_after": {
+        "scope": "One recorded observation; not a closed-loop task or RTX acceptance",
+        "exact_equal": true,
+        "max_abs_delta": 0.0,
+        "shape": [
+          30,
+          78
+        ],
+        "evidence": "validation/simplification/XR1-inference-comparison.json"
+      },
+      "full_suite_closed_loop": "pending",
+      "hardware_required": false,
+      "accepted": false,
+      "offline_scoring": {
+        "protocol": "installed-main-phase-completion",
+        "source_lock": "extensions/scoring/current-source-lock.json",
+        "terminal_outcome": "separate original protocol; not replaced"
+      },
+      "reset_and_controller_before_after": {
+        "tasks": 40,
+        "requests_passed": 80,
+        "all_pairs_exact": true,
+        "max_abs_delta": 0,
+        "policy_or_renderer_run": false,
+        "evidence": "validation/simplification/Main-preflight-comparison.json"
+      },
+      "stage_observer_diagnostic": {
+        "protocol": "installed-main-phase-completion-outcome-tap-v1",
+        "original_terminal_unchanged": true,
+        "scope": "H01 40 physics steps only; not full ScoringRuntime or all-task rollout acceptance",
+        "evidence": "extensions/scoring/validation/main-stage-observer-comparison.json"
+      },
+      "training_behavior_acceptance": {
+        "passed": true,
+        "scope": "H10, same data/config/seed, two updates each; not full-suite or convergence acceptance",
+        "criterion": "exact_native_pair",
+        "strict_tensor_equality": true,
+        "raw_evidence": "validation/simplification/XR1-comparison.json",
+        "decision_evidence": "resources/acceptance-policy.json"
+      },
+      "main_h10_closed_loop_execution": {
+        "evidence": "validation/simplification/XR1-Main-H10-closed-loop-comparison.json",
+        "evidence_sha256": "cee6dee12dab2f0a924f17274f472208a415dda89a7ead063ee9dc1d51f06947",
+        "completed": true,
+        "public_task": "H10",
+        "runtime_task": "H09",
+        "episodes_each": 1,
+        "simulated_seconds_each": 180,
+        "vla_calls_each": 900,
+        "scored_physics_steps_each": 90000,
+        "same_controlled_fields": true,
+        "original_terminal_outcome_each": {
+          "before": "FAILURE",
+          "after": "FAILURE"
+        },
+        "auxiliary_stage_score_each": {
+          "before": 0.0,
+          "after": 0.0
+        },
+        "each_native_score_replay_exact": true,
+        "full_trajectory_bitwise_equal": false,
+        "scope": "Paired original/current policy source with the same frozen native physics/renderer and actual short-trained checkpoint; remote-policy SSH byte transport, not old Docker backend or all-task equivalence",
+        "formal_baseline": false,
+        "whole_suite_accepted": false,
+        "original_repeat_control": {
+          "evidence": "validation/simplification/XR1-Main-H10-original-repeat-physical-comparison.json",
+          "evidence_sha256": "37e48c413c78580103365415f3dd32478b98bc4f3fff35463403f47b7c95057f",
+          "statistical_equivalence_proven": false,
+          "note": "Original/original 180s repeat and physical-unit differences retained; no predeclared trajectory tolerance or repeated-run distribution acceptance"
+        }
+      }
+    },
+    {
+      "model": "XR1",
+      "suite": "dex",
+      "required_final_acceptance": true,
+      "task_metadata_registered": true,
+      "training_entry": "opt_in_original_wuji_postdit",
+      "closed_loop_entry": "independent_native_wuji_entry_pending_full_acceptance",
+      "gpu_training_before_after": "pending_remote_comparison",
+      "real_weight_inference_before_after": "pending_remote_comparison",
+      "full_suite_closed_loop": "pending",
+      "hardware_required": false,
+      "accepted": false,
+      "training_scope": "Original four-task S01-S04 recipe; no full GPU run yet",
+      "offline_scoring": {
+        "protocol": "s01-s04-stage-only-image-20261203",
+        "source_lock": "extensions/scoring/source-lock.json",
+        "tasks": 4,
+        "scope": "Original evidence scoring only; does not accept any policy closed-loop cell"
+      },
+      "cpu_suite_control_acceptance": {
+        "evidence": "validation/simplification/wuji104-sonic-cpu.json",
+        "scope": "Common CPU source/state/control/scoring checks only; no VLA policy/renderer or task SR claim"
+      },
+      "closed_loop_entry_path": "tools/evaluate_suite.py",
+      "closed_loop_entry_scope": "Profile-specific Wuji72/104 support; all six methods/all tasks and Tac gripper are separate pending requirements",
+      "current_quick_checks": [
+        {
+          "model": "XR1",
+          "suite": "dex",
+          "variant": "fivefinger",
+          "status": "passed",
+          "training_run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xr1_fivefinger_dex_quick10_native3_v2",
+          "status_evidence": "validation/simplification/quick10-postdit-v3-reload-status.json",
+          "complete_demonstrations": 10,
+          "optimizer_updates_requested": 3,
+          "original_assertions_retained": true,
+          "before_after_equivalence_proven": false,
+          "strict_checkpoint_reload_and_three_predictions_passed": true,
+          "predictions": 3,
+          "inference_evidence": "validation/simplification/xr1_fivefinger_dex_quick10_native3_v2-inference3.json",
+          "inference_evidence_sha256": "ac1c39a5128d0389a2d9f8ccfc88ac36080af1526e3594a72d7a25e2846b2918"
+        }
+      ]
+    },
+    {
+      "model": "XR1",
+      "suite": "tac",
+      "required_final_acceptance": true,
+      "task_metadata_registered": true,
+      "training_entry": "original_wuji_postdit_plus_explicit_new_gripper_point66",
+      "closed_loop_entry": "independent_native_wuji_entry_pending_full_acceptance",
+      "gpu_training_before_after": "pending_remote_comparison",
+      "real_weight_inference_before_after": "pending_remote_comparison",
+      "full_suite_closed_loop": "pending",
+      "hardware_required": false,
+      "accepted": false,
+      "training_scope": "Original four-task S01-S04 recipe; no full GPU run yet",
+      "offline_scoring": {
+        "variants": {
+          "fivefinger": {
+            "protocol": "s01-s04-stage-only-image-20261203",
+            "source_lock": "extensions/scoring/source-lock.json",
+            "tasks": 4
+          },
+          "gripper": {
+            "protocol": "gripper-archive-phase-completion-v1-20261203",
+            "protocol_binding": "extensions/scoring/gripper-protocol.json",
+            "tasks": 4
+          }
+        },
+        "scope": "Each variant covers four of eight Tac configurations; evidence scoring does not accept any policy closed-loop cell"
+      },
+      "cpu_suite_control_acceptance": {
+        "evidence": "extensions/scoring/validation/wuji-all80-cases.json",
+        "scope": "Common CPU source/state/control/scoring checks only; no VLA policy/renderer or task SR claim"
+      },
+      "closed_loop_entry_path": "tools/evaluate_suite.py",
+      "closed_loop_entry_scope": "Wuji original/native profiles and independent gripper entry; new point66 inference/export and learned training still separately pending",
+      "added_gripper_point66_neural_check": {
+        "evidence": "validation/simplification/XR1-Tac-gripper-point-native-neural-v1.json",
+        "evidence_sha256": "83c13e35862cbda102baa5b4826933cba2aaf28663fc1bce79c1a65b31697a77",
+        "passed": true,
+        "added_support": true,
+        "actual_native_losses_and_actions": true,
+        "original_zero_gate_remains_zero": true,
+        "optimizer_updates": 0,
+        "checkpoint_saved": false,
+        "checkpoint_reload_validated": false,
+        "fresh_formal_training_passed": false,
+        "learned_tactile_effect_claimed": false,
+        "scope": "Added point66 recipe: actual warmstart, four diagnostic native losses/actions and one native backward; no formal first batch or optimizer update, and no learned tactile-effect claim."
+      },
+      "current_quick_checks": [
+        {
+          "model": "XR1",
+          "suite": "tac",
+          "variant": "fivefinger",
+          "status": "passed",
+          "training_run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xr1_fivefinger_tac_quick10_native3_v2",
+          "status_evidence": "validation/simplification/quick10-postdit-v2-status.json",
+          "complete_demonstrations": 10,
+          "optimizer_updates_requested": 3,
+          "original_assertions_retained": true,
+          "before_after_equivalence_proven": false,
+          "strict_checkpoint_reload_and_three_predictions_passed": true,
+          "predictions": 3,
+          "inference_evidence": "validation/simplification/xr1_fivefinger_tac_quick10_native3_v2-inference3.json",
+          "inference_evidence_sha256": "562771eb392ea20815a1d266b46ef4682f998cc31f4cc5d06feb9ea21275ab84"
+        },
+        {
+          "model": "XR1",
+          "suite": "tac",
+          "variant": "gripper",
+          "status": "passed",
+          "training_run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xr1_gripper_tac_quick10_native3_v1",
+          "status_evidence": "validation/simplification/quick10-postdit-v1-status.json",
+          "complete_demonstrations": 10,
+          "optimizer_updates_requested": 3,
+          "original_assertions_retained": true,
+          "before_after_equivalence_proven": false,
+          "strict_checkpoint_reload_and_three_predictions_passed": true,
+          "predictions": 3,
+          "inference_evidence": "validation/simplification/xr1_gripper_tac_quick10_native3_v1-inference3.json",
+          "inference_evidence_sha256": "7c9bdac21468a981efd35cdaffdd67c7f60f2386817cbc476fa1286947d88615"
+        }
+      ]
+    },
+    {
+      "model": "XR1",
+      "suite": "real",
+      "required_final_acceptance": true,
+      "task_metadata_registered": true,
+      "training_entry": "opt_in_original_native_v4_real46",
+      "closed_loop_entry": "not_accepted",
+      "gpu_training_before_after": "pending_remote_comparison",
+      "real_weight_inference_before_after": "pending_remote_comparison",
+      "full_suite_closed_loop": "not_required_as_a_scored_hardware_benchmark",
+      "hardware_required": false,
+      "accepted": false,
+      "offline_scoring": "not_required_by_owner_real_software_and_training_scope",
+      "original_training_source": {
+        "status": "Original BeijingXR1 alias connected in the model Conda; original native Real46 data/source verified; fresh training pending",
+        "path": "portable/conda_training/specialized/native_v4/source/real_job/xr1",
+        "original_full_baseline_available": true,
+        "episodes": 200,
+        "state_dim": 46,
+        "action_dim": 78,
+        "fps": 30,
+        "horizon": 30,
+        "existing_saved_step": 40000,
+        "evidence": "validation/simplification/Real-XR1-original-native46-baseline-identity.json",
+        "evidence_sha256": "accf4caa9f396e3c5bcf0c0299923ed47f23ad32ae7254bcc3179b6a2a759ce1",
+        "existing_checkpoint_not_fresh_training": true
+      },
+      "acceptance_scope": "software_startup_offline_data_and_training_only",
+      "requirements": {
+        "deployment_software": true,
+        "collection_software_and_offline_data": true,
+        "training": true,
+        "scoring": false,
+        "live_hardware": false
+      },
+      "hardware_required_for_live_use": true,
+      "real_workflow_acceptance": {
+        "deployment_software": "pending",
+        "collection_software_and_offline_data": "passed_common_original_contract",
+        "training": "original_entry_connected_cpu_and_existing40000_prediction_passed_fresh_training_pending",
+        "scoring": "not_required",
+        "live_hardware": "not_required"
+      },
+      "offline_data_acceptance": {
+        "passed": true,
+        "tasks": 4,
+        "episodes": 200,
+        "frames": 187929,
+        "full_videos_decoded": 200,
+        "official_snapshot_hashes_verified": true,
+        "native_converter_products_equal": 1009,
+        "evidence": "validation/simplification/real-fourtask-offline-data.json",
+        "scope": "Common existing 30Hz input data and original four-method native conversion; not method-specific training/model/hardware acceptance"
+      },
+      "common_real_software": {
+        "passed": true,
+        "evidence": "validation/simplification/real-software-startup.json",
+        "scope": "Shared collection Python CLI/camera import and original Psi0/Dex1 deployment --check; not all model-specific services or hardware"
+      },
+      "real_training_neural_preflight": {
+        "evidence": "validation/simplification/Real-XR1-added-native-neural-v2.json",
+        "evidence_sha256": "d9f9761b857c6dd29d065b259d6f51e72c708580cb8bb569d38752e326e51347",
+        "passed": true,
+        "strict_pretrained_load": true,
+        "loaded_tensor_count": 815,
+        "real_task_losses_and_actions": 4,
+        "physical_action_shape": [
+          1,
+          30,
+          78
+        ],
+        "gradient_tensors_finite": 807,
+        "optimizer_updates": 0,
+        "fresh_formal_training": "pending",
+        "actual_saved_checkpoint_reload": "pending",
+        "scope": "Explicit optional new Real43 extension only; not the original native-v4 Real46 recipe or baseline equivalence"
+      },
+      "original_real46_checkpoint": {
+        "existing_saved_step": 40000,
+        "strict_full_tensor_reload": true,
+        "tensor_count": 815,
+        "all_saved_dtypes_retained": true,
+        "real_task_prediction_count": 4,
+        "same_input_repeat_exact": true,
+        "optimizer_updates_this_check": 0,
+        "fresh_training_proven": false,
+        "robot_deployment_or_hardware_proven": false,
+        "evidence": "validation/simplification/Real-XR1-original-native46-existing40000-prediction-v2.json",
+        "evidence_sha256": "8f1a0336c1a1518d457b867159b3f0268c169bcd5f3d42aba6bb261debdb0722"
+      }
+    },
+    {
+      "model": "Psi0",
+      "suite": "main",
+      "required_final_acceptance": true,
+      "task_metadata_registered": true,
+      "training_entry": "native_main",
+      "closed_loop_entry": "native_main",
+      "gpu_training_before_after": {
+        "scope": "H10 only, two updates, seed42",
+        "comparison_passed": true,
+        "parameter_comparison_passed": true,
+        "parameters_exact_equal": true,
+        "parameters_finite_checked": true,
+        "tensor_count": 961,
+        "max_abs_difference": 0,
+        "loss_exact_equal": true,
+        "loss_available": true,
+        "loss_precision": "native_formatted_display_not_full_scalar",
+        "evidence": "validation/simplification/Psi0-comparison.json",
+        "different_tensor_count": 0
+      },
+      "real_weight_inference_before_after": {
+        "scope": "One recorded observation; not a closed-loop task or RTX acceptance",
+        "exact_equal": true,
+        "max_abs_delta": 0.0,
+        "shape": [
+          30,
+          78
+        ],
+        "evidence": "validation/simplification/Psi0-inference-comparison.json"
+      },
+      "full_suite_closed_loop": "pending",
+      "hardware_required": false,
+      "accepted": false,
+      "offline_scoring": {
+        "protocol": "installed-main-phase-completion",
+        "source_lock": "extensions/scoring/current-source-lock.json",
+        "terminal_outcome": "separate original protocol; not replaced"
+      },
+      "reset_and_controller_before_after": {
+        "tasks": 40,
+        "requests_passed": 80,
+        "all_pairs_exact": true,
+        "max_abs_delta": 0,
+        "policy_or_renderer_run": false,
+        "evidence": "validation/simplification/Main-preflight-comparison.json"
+      },
+      "stage_observer_diagnostic": {
+        "protocol": "installed-main-phase-completion-outcome-tap-v1",
+        "original_terminal_unchanged": true,
+        "scope": "H01 40 physics steps only; not full ScoringRuntime or all-task rollout acceptance",
+        "evidence": "extensions/scoring/validation/main-stage-observer-comparison.json"
+      },
+      "training_behavior_acceptance": {
+        "passed": true,
+        "scope": "H10, same data/config/seed, two updates each; not full-suite or convergence acceptance",
+        "criterion": "exact_native_pair",
+        "strict_tensor_equality": true,
+        "raw_evidence": "validation/simplification/Psi0-comparison.json",
+        "decision_evidence": "resources/acceptance-policy.json"
+      },
+      "main_h10_closed_loop_execution": {
+        "evidence": "validation/simplification/Psi0-Main-H10-closed-loop-comparison.json",
+        "evidence_sha256": "b5dce7233a10c9ba294e5b2452c17a55ed5886edfd5ecc7e1ea361bb962ca26e",
+        "completed": true,
+        "public_task": "H10",
+        "runtime_task": "H09",
+        "episodes_each": 1,
+        "simulated_seconds_each": 180,
+        "vla_calls_each": 900,
+        "scored_physics_steps_each": 90000,
+        "same_controlled_fields": true,
+        "original_terminal_outcome_each": {
+          "before": "FAILURE",
+          "after": "FAILURE"
+        },
+        "auxiliary_stage_score_each": {
+          "before": 0.0,
+          "after": 0.0
+        },
+        "each_native_score_replay_exact": true,
+        "full_trajectory_bitwise_equal": false,
+        "scope": "Paired original/current policy source with the same frozen native physics/renderer and actual short-trained checkpoint; remote-policy SSH byte transport, not old Docker backend or all-task equivalence",
+        "formal_baseline": false,
+        "whole_suite_accepted": false
+      }
+    },
+    {
+      "model": "Psi0",
+      "suite": "dex",
+      "required_final_acceptance": true,
+      "task_metadata_registered": true,
+      "training_entry": "opt_in_original_wuji_postdit",
+      "closed_loop_entry": "independent_native_wuji_entry_pending_full_acceptance",
+      "gpu_training_before_after": "pending_remote_comparison",
+      "real_weight_inference_before_after": "pending_remote_comparison",
+      "full_suite_closed_loop": "pending",
+      "hardware_required": false,
+      "accepted": false,
+      "training_scope": "Original four-task S01-S04 recipe; no full GPU run yet",
+      "offline_scoring": {
+        "protocol": "s01-s04-stage-only-image-20261203",
+        "source_lock": "extensions/scoring/source-lock.json",
+        "tasks": 4,
+        "scope": "Original evidence scoring only; does not accept any policy closed-loop cell"
+      },
+      "cpu_suite_control_acceptance": {
+        "evidence": "validation/simplification/wuji104-sonic-cpu.json",
+        "scope": "Common CPU source/state/control/scoring checks only; no VLA policy/renderer or task SR claim"
+      },
+      "closed_loop_entry_path": "tools/evaluate_suite.py",
+      "closed_loop_entry_scope": "Profile-specific Wuji72/104 support; all six methods/all tasks and Tac gripper are separate pending requirements",
+      "current_quick_checks": [
+        {
+          "model": "Psi0",
+          "suite": "dex",
+          "variant": "fivefinger",
+          "status": "passed",
+          "training_run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/psi0_fivefinger_dex_quick10_native3_v2",
+          "status_evidence": "validation/simplification/quick10-postdit-v2-status.json",
+          "complete_demonstrations": 10,
+          "optimizer_updates_requested": 3,
+          "original_assertions_retained": true,
+          "before_after_equivalence_proven": false,
+          "strict_checkpoint_reload_and_three_predictions_passed": true,
+          "predictions": 3,
+          "inference_evidence": "validation/simplification/psi0_fivefinger_dex_quick10_native3_v2-inference3.json",
+          "inference_evidence_sha256": "1bca8de74369c625f425766e91fd09b650fcca20a2ac1427616e4602eee20598"
+        }
+      ]
+    },
+    {
+      "model": "Psi0",
+      "suite": "tac",
+      "required_final_acceptance": true,
+      "task_metadata_registered": true,
+      "training_entry": "original_wuji_postdit_plus_explicit_new_gripper_point66",
+      "closed_loop_entry": "independent_native_wuji_entry_pending_full_acceptance",
+      "gpu_training_before_after": "pending_remote_comparison",
+      "real_weight_inference_before_after": "pending_remote_comparison",
+      "full_suite_closed_loop": "pending",
+      "hardware_required": false,
+      "accepted": false,
+      "training_scope": "Original four-task S01-S04 recipe; no full GPU run yet",
+      "offline_scoring": {
+        "variants": {
+          "fivefinger": {
+            "protocol": "s01-s04-stage-only-image-20261203",
+            "source_lock": "extensions/scoring/source-lock.json",
+            "tasks": 4
+          },
+          "gripper": {
+            "protocol": "gripper-archive-phase-completion-v1-20261203",
+            "protocol_binding": "extensions/scoring/gripper-protocol.json",
+            "tasks": 4
+          }
+        },
+        "scope": "Each variant covers four of eight Tac configurations; evidence scoring does not accept any policy closed-loop cell"
+      },
+      "cpu_suite_control_acceptance": {
+        "evidence": "extensions/scoring/validation/wuji-all80-cases.json",
+        "scope": "Common CPU source/state/control/scoring checks only; no VLA policy/renderer or task SR claim"
+      },
+      "closed_loop_entry_path": "tools/evaluate_suite.py",
+      "closed_loop_entry_scope": "Wuji original/native profiles and independent gripper entry; new point66 inference/export and learned training still separately pending",
+      "added_gripper_point66_neural_check": {
+        "evidence": "validation/simplification/Psi0-Tac-gripper-point-native-neural-v1.json",
+        "evidence_sha256": "5f91a7ce2feba89e2d9c75a73b2e62aae077358c9d76e8fc491f5b6a8d4fe459",
+        "passed": true,
+        "added_support": true,
+        "actual_native_losses_and_actions": true,
+        "original_zero_gate_remains_zero": true,
+        "optimizer_updates": 0,
+        "checkpoint_saved": false,
+        "checkpoint_reload_validated": false,
+        "fresh_formal_training_passed": false,
+        "learned_tactile_effect_claimed": false,
+        "scope": "Added point66 recipe: actual warmstart, four diagnostic native losses/actions and one native backward; no formal first batch or optimizer update, and no learned tactile-effect claim."
+      },
+      "current_quick_checks": [
+        {
+          "model": "Psi0",
+          "suite": "tac",
+          "variant": "fivefinger",
+          "status": "passed",
+          "training_run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/psi0_fivefinger_tac_quick10_native3_v2",
+          "status_evidence": "validation/simplification/quick10-postdit-v2-status.json",
+          "complete_demonstrations": 10,
+          "optimizer_updates_requested": 3,
+          "original_assertions_retained": true,
+          "before_after_equivalence_proven": false,
+          "strict_checkpoint_reload_and_three_predictions_passed": true,
+          "predictions": 3,
+          "inference_evidence": "validation/simplification/psi0_fivefinger_tac_quick10_native3_v2-inference3.json",
+          "inference_evidence_sha256": "5ee70db7bf918527288bf7ab6bc23a9531466724d739aae2ac5524d615ffb990"
+        },
+        {
+          "model": "Psi0",
+          "suite": "tac",
+          "variant": "gripper",
+          "status": "passed",
+          "training_run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/psi0_gripper_tac_quick10_native3_v1",
+          "status_evidence": "validation/simplification/quick10-postdit-v1-status.json",
+          "complete_demonstrations": 10,
+          "optimizer_updates_requested": 3,
+          "original_assertions_retained": true,
+          "before_after_equivalence_proven": false,
+          "strict_checkpoint_reload_and_three_predictions_passed": true,
+          "predictions": 3,
+          "inference_evidence": "validation/simplification/psi0_gripper_tac_quick10_native3_v1-inference3.json",
+          "inference_evidence_sha256": "203d744da14636bf3beadc036c63e026f63d76e6c0b6a5eb6b1d154fbec57db6"
+        }
+      ]
+    },
+    {
+      "model": "Psi0",
+      "suite": "real",
+      "required_final_acceptance": true,
+      "task_metadata_registered": true,
+      "training_entry": "opt_in_original_real_psi0_160episodes",
+      "closed_loop_entry": "not_accepted",
+      "gpu_training_before_after": "pending_remote_comparison",
+      "real_weight_inference_before_after": "pending_remote_comparison",
+      "full_suite_closed_loop": "not_required_as_a_scored_hardware_benchmark",
+      "hardware_required": false,
+      "accepted": false,
+      "offline_scoring": "not_required_by_owner_real_software_and_training_scope",
+      "acceptance_scope": "software_startup_offline_data_and_training_only",
+      "requirements": {
+        "deployment_software": true,
+        "collection_software_and_offline_data": true,
+        "training": true,
+        "scoring": false,
+        "live_hardware": false
+      },
+      "hardware_required_for_live_use": true,
+      "real_workflow_acceptance": {
+        "deployment_software": "passed_original_psi0_40k_checkpoint_health_info_and_client_check",
+        "collection_software_and_offline_data": "passed_common_original_contract",
+        "training": "pending",
+        "scoring": "not_required",
+        "live_hardware": "not_required"
+      },
+      "offline_data_acceptance": {
+        "passed": true,
+        "tasks": 4,
+        "episodes": 200,
+        "frames": 187929,
+        "full_videos_decoded": 200,
+        "official_snapshot_hashes_verified": true,
+        "native_converter_products_equal": 1009,
+        "evidence": "validation/simplification/real-fourtask-offline-data.json",
+        "scope": "Common existing 30Hz input data and original four-method native conversion; not method-specific training/model/hardware acceptance"
+      },
+      "original_training_source": {
+        "status": "Restored and explicitly connected original Real160 recipe; CPU software/data preflight passed, fresh training pending",
+        "path": "portable/conda_training/specialized/real_psi0",
+        "provenance": "portable/conda_training/specialized/real_psi0/provenance.json",
+        "episodes": 160,
+        "frames": 158911,
+        "evidence": "validation/simplification/Real-Psi0-original-conda-preflight.json",
+        "evidence_sha256": "81852e13e69fd9a9842891d8de103f83fcf4640e813040537516ddcc6f97bf93"
+      },
+      "common_real_software": {
+        "passed": true,
+        "evidence": "validation/simplification/real-software-startup.json",
+        "scope": "Shared collection Python CLI/camera import and original Psi0/Dex1 deployment --check; not all model-specific services or hardware"
+      }
+    },
+    {
+      "model": "pi05",
+      "suite": "main",
+      "required_final_acceptance": true,
+      "task_metadata_registered": true,
+      "training_entry": "native_main",
+      "closed_loop_entry": "native_main",
+      "gpu_training_before_after": {
+        "scope": "H10 only, two updates, seed42",
+        "comparison_passed": true,
+        "parameter_comparison_passed": true,
+        "parameters_exact_equal": true,
+        "parameters_finite_checked": true,
+        "tensor_count": 51,
+        "max_abs_difference": 0,
+        "loss_exact_equal": true,
+        "loss_available": true,
+        "loss_precision": "native_scalar_log",
+        "evidence": "validation/simplification/pi05-comparison.json",
+        "different_tensor_count": 0
+      },
+      "real_weight_inference_before_after": {
+        "scope": "One recorded observation; not a closed-loop task or RTX acceptance",
+        "exact_equal": false,
+        "max_abs_delta": 0.00254058837890625,
+        "shape": [
+          16,
+          78
+        ],
+        "evidence": "validation/simplification/pi05-inference-comparison.json",
+        "independent_process_bitwise_equivalence": "not_passed",
+        "original_adapter_cross_process_variation": "observed",
+        "numerical_variation_cause": "unresolved",
+        "shared_sampler_wrapper_exact_equal": true,
+        "controls_evidence": [
+          "validation/simplification/pi05-native-variation-controls.json",
+          "validation/simplification/pi05-shared-wrapper-control.json"
+        ]
+      },
+      "full_suite_closed_loop": "pending",
+      "hardware_required": false,
+      "accepted": false,
+      "offline_scoring": {
+        "protocol": "installed-main-phase-completion",
+        "source_lock": "extensions/scoring/current-source-lock.json",
+        "terminal_outcome": "separate original protocol; not replaced"
+      },
+      "reset_and_controller_before_after": {
+        "tasks": 40,
+        "requests_passed": 80,
+        "all_pairs_exact": true,
+        "max_abs_delta": 0,
+        "policy_or_renderer_run": false,
+        "evidence": "validation/simplification/Main-preflight-comparison.json"
+      },
+      "stage_observer_diagnostic": {
+        "protocol": "installed-main-phase-completion-outcome-tap-v1",
+        "original_terminal_unchanged": true,
+        "scope": "H01 40 physics steps only; not full ScoringRuntime or all-task rollout acceptance",
+        "evidence": "extensions/scoring/validation/main-stage-observer-comparison.json"
+      },
+      "training_behavior_acceptance": {
+        "passed": true,
+        "scope": "H10, same data/config/seed, two updates each; not full-suite or convergence acceptance",
+        "criterion": "exact_native_pair",
+        "strict_tensor_equality": true,
+        "raw_evidence": "validation/simplification/pi05-comparison.json",
+        "decision_evidence": "resources/acceptance-policy.json"
+      }
+    },
+    {
+      "model": "pi05",
+      "suite": "dex",
+      "required_final_acceptance": true,
+      "task_metadata_registered": true,
+      "training_entry": "opt_in_native_v4_conda",
+      "closed_loop_entry": "independent_native_wuji_entry_pending_full_acceptance",
+      "gpu_training_before_after": "pending_remote_comparison",
+      "real_weight_inference_before_after": "pending_remote_comparison",
+      "full_suite_closed_loop": "pending",
+      "hardware_required": false,
+      "accepted": false,
+      "offline_scoring": {
+        "protocol": "s01-s04-stage-only-image-20261203",
+        "source_lock": "extensions/scoring/source-lock.json",
+        "tasks": 4,
+        "scope": "Original evidence scoring only; does not accept any policy closed-loop cell"
+      },
+      "original_training_source": {
+        "path": "portable/conda_training/specialized/native_v4/source/dex_job",
+        "provenance": "portable/conda_training/specialized/native_v4/provenance.json",
+        "source_bytes_unchanged": true,
+        "gpu_acceptance": false,
+        "private_path_materialization": {
+          "passed": true,
+          "model_interpreter": true,
+          "training_started": false,
+          "all_dependencies_accepted": false,
+          "evidence": "validation/simplification/native-v4-materialization.json"
+        }
+      },
+      "cpu_suite_control_acceptance": {
+        "evidence": "validation/simplification/wuji104-sonic-cpu.json",
+        "scope": "Common CPU source/state/control/scoring checks only; no VLA policy/renderer or task SR claim"
+      },
+      "training_data_preflight": {
+        "passed": true,
+        "evidence": "validation/simplification/native-v4-suite-cpu-preflight.json",
+        "scope": "Original four-task data/import probes only; no neural model/training/GPU proof"
+      },
+      "closed_loop_entry_path": "tools/evaluate_suite.py",
+      "closed_loop_entry_scope": "Profile-specific Wuji72/104 support; all six methods/all tasks and Tac gripper are separate pending requirements",
+      "current_quick_checks": [
+        {
+          "model": "pi05",
+          "suite": "dex",
+          "variant": "fivefinger",
+          "status": "passed",
+          "training_run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/pi05_wuji_notac_quick10_native3_v2",
+          "status_evidence": "validation/simplification/quick10-native-v2-status.json",
+          "complete_demonstrations": 10,
+          "optimizer_updates_requested": 3,
+          "original_assertions_retained": true,
+          "before_after_equivalence_proven": false,
+          "strict_checkpoint_reload_and_three_predictions_passed": true,
+          "predictions": 3,
+          "inference_evidence": "validation/simplification/pi05_wuji_notac_quick10_native3_v2-inference3.json",
+          "inference_evidence_sha256": "e6bc2f2d0e5c7749a3d094af6337473ac5f84635be912c1e16966bb3d31a41bb"
+        }
+      ]
+    },
+    {
+      "model": "pi05",
+      "suite": "tac",
+      "required_final_acceptance": true,
+      "task_metadata_registered": true,
+      "training_entry": "opt_in_native_v4_conda",
+      "closed_loop_entry": "independent_native_wuji_entry_pending_full_acceptance",
+      "gpu_training_before_after": "pending_remote_comparison",
+      "real_weight_inference_before_after": "pending_remote_comparison",
+      "full_suite_closed_loop": "pending",
+      "hardware_required": false,
+      "accepted": false,
+      "offline_scoring": {
+        "variants": {
+          "fivefinger": {
+            "protocol": "s01-s04-stage-only-image-20261203",
+            "source_lock": "extensions/scoring/source-lock.json",
+            "tasks": 4
+          },
+          "gripper": {
+            "protocol": "gripper-archive-phase-completion-v1-20261203",
+            "protocol_binding": "extensions/scoring/gripper-protocol.json",
+            "tasks": 4
+          }
+        },
+        "scope": "Each variant covers four of eight Tac configurations; evidence scoring does not accept any policy closed-loop cell"
+      },
+      "original_training_source": {
+        "path": "portable/conda_training/specialized/native_v4/source/dex_job",
+        "provenance": "portable/conda_training/specialized/native_v4/provenance.json",
+        "source_bytes_unchanged": true,
+        "gpu_acceptance": false,
+        "private_path_materialization": {
+          "passed": true,
+          "model_interpreter": true,
+          "training_started": false,
+          "all_dependencies_accepted": false,
+          "evidence": "validation/simplification/native-v4-materialization.json"
+        }
+      },
+      "cpu_suite_control_acceptance": {
+        "evidence": "extensions/scoring/validation/wuji-all80-cases.json",
+        "scope": "Common CPU source/state/control/scoring checks only; no VLA policy/renderer or task SR claim"
+      },
+      "training_data_preflight": {
+        "passed": true,
+        "evidence": "validation/simplification/native-v4-suite-cpu-preflight.json",
+        "scope": "Original four-task data/import probes only; no neural model/training/GPU proof"
+      },
+      "closed_loop_entry_path": "tools/evaluate_suite.py",
+      "closed_loop_entry_scope": "Profile-specific Wuji72/104 support; all six methods/all tasks and Tac gripper are separate pending requirements",
+      "current_quick_checks": [
+        {
+          "model": "pi05",
+          "suite": "tac",
+          "variant": "fivefinger",
+          "status": "failed_training",
+          "training_run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/pi05_wuji_tac_quick10_native3_v2",
+          "status_evidence": "validation/simplification/quick10-native-v2-status.json",
+          "complete_demonstrations": 10,
+          "optimizer_updates_requested": 3,
+          "original_assertions_retained": true,
+          "before_after_equivalence_proven": false,
+          "strict_checkpoint_reload_and_three_predictions_passed": false,
+          "predictions": null,
+          "failure": "Preserved original native tactile health/ablation assertion",
+          "failure_evidence": "validation/simplification/quick10-native3-original-health-failures.json"
+        },
+        {
+          "model": "pi05",
+          "suite": "tac",
+          "variant": "gripper",
+          "status": "failed_training",
+          "training_run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/pi05_gripper_tac_quick10_native3_v2",
+          "status_evidence": "validation/simplification/quick10-native-v2-status.json",
+          "complete_demonstrations": 10,
+          "optimizer_updates_requested": 3,
+          "original_assertions_retained": true,
+          "before_after_equivalence_proven": false,
+          "strict_checkpoint_reload_and_three_predictions_passed": false,
+          "predictions": null,
+          "failure": "Preserved original native tactile health/ablation assertion",
+          "failure_evidence": "validation/simplification/quick10-native3-original-health-failures.json"
+        }
+      ]
+    },
+    {
+      "model": "pi05",
+      "suite": "real",
+      "required_final_acceptance": true,
+      "task_metadata_registered": true,
+      "training_entry": "opt_in_native_v4_conda",
+      "closed_loop_entry": "not_accepted",
+      "gpu_training_before_after": "pending_remote_comparison",
+      "real_weight_inference_before_after": "pending_remote_comparison",
+      "full_suite_closed_loop": "not_required_as_a_scored_hardware_benchmark",
+      "hardware_required": false,
+      "accepted": false,
+      "offline_scoring": "not_required_by_owner_real_software_and_training_scope",
+      "original_training_source": {
+        "path": "portable/conda_training/specialized/native_v4/source/real_job",
+        "provenance": "portable/conda_training/specialized/native_v4/provenance.json",
+        "source_bytes_unchanged": true,
+        "gpu_acceptance": false,
+        "hardware_evaluation": false,
+        "private_path_materialization": {
+          "passed": true,
+          "model_interpreter": true,
+          "training_started": false,
+          "all_dependencies_accepted": false,
+          "evidence": "validation/simplification/native-v4-materialization.json"
+        }
+      },
+      "acceptance_scope": "software_startup_offline_data_and_training_only",
+      "requirements": {
+        "deployment_software": true,
+        "collection_software_and_offline_data": true,
+        "training": true,
+        "scoring": false,
+        "live_hardware": false
+      },
+      "hardware_required_for_live_use": true,
+      "real_workflow_acceptance": {
+        "deployment_software": "pending",
+        "collection_software_and_offline_data": "passed_common_original_contract",
+        "training": "pending",
+        "scoring": "not_required",
+        "live_hardware": "not_required"
+      },
+      "offline_data_acceptance": {
+        "passed": true,
+        "tasks": 4,
+        "episodes": 200,
+        "frames": 187929,
+        "full_videos_decoded": 200,
+        "official_snapshot_hashes_verified": true,
+        "native_converter_products_equal": 1009,
+        "evidence": "validation/simplification/real-fourtask-offline-data.json",
+        "scope": "Common existing 30Hz input data and original four-method native conversion; not method-specific training/model/hardware acceptance"
+      },
+      "common_real_software": {
+        "passed": true,
+        "evidence": "validation/simplification/real-software-startup.json",
+        "scope": "Shared collection Python CLI/camera import and original Psi0/Dex1 deployment --check; not all model-specific services or hardware"
+      }
+    },
+    {
+      "model": "GR00T",
+      "suite": "main",
+      "required_final_acceptance": true,
+      "task_metadata_registered": true,
+      "training_entry": "native_main",
+      "closed_loop_entry": "native_main",
+      "gpu_training_before_after": {
+        "scope": "H10 only, two updates, seed42",
+        "comparison_passed": false,
+        "parameter_comparison_passed": false,
+        "parameters_exact_equal": false,
+        "parameters_finite_checked": true,
+        "tensor_count": 1030,
+        "max_abs_difference": 0.0001973174512386322,
+        "loss_exact_equal": true,
+        "loss_available": true,
+        "loss_precision": "native_scalar_log",
+        "evidence": "validation/simplification/GR00T-comparison.json",
+        "strict_numerical_equivalence": "not_passed",
+        "variation_cause": "unresolved; original code itself is not bitwise repeatable in this case",
+        "original_repeat_control": {
+          "status": "completed_original_self_variation_observed",
+          "parameters_exact_equal": false,
+          "max_abs_difference": 0.00019949628040194511,
+          "loss_records_equal": true,
+          "evidence": "validation/simplification/GR00T-original-repeat-comparison.json"
+        },
+        "different_tensor_count": 1025
+      },
+      "real_weight_inference_before_after": {
+        "scope": "One recorded observation; not a closed-loop task or RTX acceptance",
+        "exact_equal": true,
+        "max_abs_delta": 0.0,
+        "shape": [
+          40,
+          78
+        ],
+        "evidence": "validation/simplification/GR00T-inference-comparison.json"
+      },
+      "full_suite_closed_loop": "pending",
+      "hardware_required": false,
+      "accepted": false,
+      "offline_scoring": {
+        "protocol": "installed-main-phase-completion",
+        "source_lock": "extensions/scoring/current-source-lock.json",
+        "terminal_outcome": "separate original protocol; not replaced"
+      },
+      "reset_and_controller_before_after": {
+        "tasks": 40,
+        "requests_passed": 80,
+        "all_pairs_exact": true,
+        "max_abs_delta": 0,
+        "policy_or_renderer_run": false,
+        "evidence": "validation/simplification/Main-preflight-comparison.json"
+      },
+      "stage_observer_diagnostic": {
+        "protocol": "installed-main-phase-completion-outcome-tap-v1",
+        "original_terminal_unchanged": true,
+        "scope": "H01 40 physics steps only; not full ScoringRuntime or all-task rollout acceptance",
+        "evidence": "extensions/scoring/validation/main-stage-observer-comparison.json"
+      },
+      "training_behavior_acceptance": {
+        "passed": true,
+        "scope": "H10, same data/config/seed, two updates each; not full-suite or convergence acceptance",
+        "criterion": "explicit_user_accepted_native_self_variation",
+        "strict_tensor_equality": false,
+        "raw_evidence": "validation/simplification/GR00T-comparison.json",
+        "decision_evidence": "resources/acceptance-policy.json"
+      },
+      "main_h10_closed_loop_execution": {
+        "evidence": "validation/simplification/GR00T-Main-H10-closed-loop-comparison.json",
+        "evidence_sha256": "813a8fdc1e2cfc4d5bbcc0f7927b638f29aa897bd44d70d36bebfb51801d00e1",
+        "completed": true,
+        "public_task": "H10",
+        "runtime_task": "H09",
+        "episodes_each": 1,
+        "simulated_seconds_each": 180,
+        "vla_calls_each": 900,
+        "scored_physics_steps_each": 90000,
+        "same_controlled_fields": true,
+        "original_terminal_outcome_each": {
+          "before": "FAILURE",
+          "after": "FAILURE"
+        },
+        "auxiliary_stage_score_each": {
+          "before": 0.0,
+          "after": 0.0
+        },
+        "each_native_score_replay_exact": true,
+        "full_trajectory_bitwise_equal": false,
+        "scope": "Paired original/current policy source with the same frozen native physics/renderer and actual short-trained checkpoint; remote-policy SSH byte transport, not old Docker backend or all-task equivalence",
+        "formal_baseline": false,
+        "whole_suite_accepted": false
+      }
+    },
+    {
+      "model": "GR00T",
+      "suite": "dex",
+      "required_final_acceptance": true,
+      "task_metadata_registered": true,
+      "training_entry": "opt_in_native_v4_conda",
+      "closed_loop_entry": "independent_native_wuji_entry_pending_full_acceptance",
+      "gpu_training_before_after": {
+        "evidence": "validation/simplification/GR00T-Dex-fivefinger-training-comparison.json",
+        "evidence_sha256": "9e4d48773c80556c748f40cfc5d8c8cf4200c24899762932b045bf31fe4bb1aa",
+        "scope": "Four-task fivefinger noTac, 2 updates each, 8 GPUs/full batch128/original scheduler40000",
+        "completed": true,
+        "tensor_count": 1031,
+        "max_abs_difference": 5.960464477539063e-08,
+        "parameters_exact_equal": false,
+        "loss_records_equal": true,
+        "all_parameters_finite": true,
+        "strict_equivalence": false
+      },
+      "real_weight_inference_before_after": "pending_remote_comparison",
+      "full_suite_closed_loop": "pending",
+      "hardware_required": false,
+      "accepted": false,
+      "offline_scoring": {
+        "protocol": "s01-s04-stage-only-image-20261203",
+        "source_lock": "extensions/scoring/source-lock.json",
+        "tasks": 4,
+        "scope": "Original evidence scoring only; does not accept any policy closed-loop cell"
+      },
+      "original_training_source": {
+        "path": "portable/conda_training/specialized/native_v4/source/dex_job",
+        "provenance": "portable/conda_training/specialized/native_v4/provenance.json",
+        "source_bytes_unchanged": true,
+        "gpu_acceptance": false,
+        "private_path_materialization": {
+          "passed": true,
+          "model_interpreter": true,
+          "training_started": false,
+          "all_dependencies_accepted": false,
+          "evidence": "validation/simplification/native-v4-materialization.json"
+        }
+      },
+      "cpu_suite_control_acceptance": {
+        "evidence": "validation/simplification/wuji104-sonic-cpu.json",
+        "scope": "Common CPU source/state/control/scoring checks only; no VLA policy/renderer or task SR claim"
+      },
+      "training_data_preflight": {
+        "passed": true,
+        "evidence": "validation/simplification/native-v4-suite-cpu-preflight.json",
+        "scope": "Original four-task data/import probes only; no neural model/training/GPU proof"
+      },
+      "closed_loop_entry_path": "tools/evaluate_suite.py",
+      "closed_loop_entry_scope": "Profile-specific Wuji72/104 support; all six methods/all tasks and Tac gripper are separate pending requirements",
+      "checkpoint_reload": {
+        "evidence": "validation/simplification/GR00T-Dex-fivefinger-native-reload.json",
+        "evidence_sha256": "e41e3ea449ab33e241ab1bf549a5d4c62494c880f4b6d1cd089927bdd1cdf468",
+        "strict_all_saved_tensors_equal": true,
+        "tensor_count": 1031,
+        "neural_forward": false
+      },
+      "current_quick_checks": [
+        {
+          "model": "GR00T",
+          "suite": "dex",
+          "variant": "fivefinger",
+          "status": "passed",
+          "training_run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_wuji_notac_quick10_native3_v1",
+          "status_evidence": "validation/simplification/quick10-native-v1-status.json",
+          "complete_demonstrations": 10,
+          "optimizer_updates_requested": 3,
+          "original_assertions_retained": true,
+          "before_after_equivalence_proven": false,
+          "strict_checkpoint_reload_and_three_predictions_passed": true,
+          "predictions": 3,
+          "inference_evidence": "validation/simplification/gr00t_wuji_notac_quick10_native3_v1-inference3.json",
+          "inference_evidence_sha256": "c654c742948a5001c236053a890afaae1c572f0e1de413ec80689bfb1be0b468"
+        }
+      ]
+    },
+    {
+      "model": "GR00T",
+      "suite": "tac",
+      "required_final_acceptance": true,
+      "task_metadata_registered": true,
+      "training_entry": "opt_in_native_v4_conda",
+      "closed_loop_entry": "independent_native_wuji_entry_pending_full_acceptance",
+      "gpu_training_before_after": "pending_remote_comparison",
+      "real_weight_inference_before_after": "pending_remote_comparison",
+      "full_suite_closed_loop": "pending",
+      "hardware_required": false,
+      "accepted": false,
+      "offline_scoring": {
+        "variants": {
+          "fivefinger": {
+            "protocol": "s01-s04-stage-only-image-20261203",
+            "source_lock": "extensions/scoring/source-lock.json",
+            "tasks": 4
+          },
+          "gripper": {
+            "protocol": "gripper-archive-phase-completion-v1-20261203",
+            "protocol_binding": "extensions/scoring/gripper-protocol.json",
+            "tasks": 4
+          }
+        },
+        "scope": "Each variant covers four of eight Tac configurations; evidence scoring does not accept any policy closed-loop cell"
+      },
+      "original_training_source": {
+        "path": "portable/conda_training/specialized/native_v4/source/dex_job",
+        "provenance": "portable/conda_training/specialized/native_v4/provenance.json",
+        "source_bytes_unchanged": true,
+        "gpu_acceptance": false,
+        "private_path_materialization": {
+          "passed": true,
+          "model_interpreter": true,
+          "training_started": false,
+          "all_dependencies_accepted": false,
+          "evidence": "validation/simplification/native-v4-materialization.json"
+        }
+      },
+      "cpu_suite_control_acceptance": {
+        "evidence": "extensions/scoring/validation/wuji-all80-cases.json",
+        "scope": "Common CPU source/state/control/scoring checks only; no VLA policy/renderer or task SR claim"
+      },
+      "training_data_preflight": {
+        "passed": true,
+        "evidence": "validation/simplification/native-v4-suite-cpu-preflight.json",
+        "scope": "Original four-task data/import probes only; no neural model/training/GPU proof"
+      },
+      "closed_loop_entry_path": "tools/evaluate_suite.py",
+      "closed_loop_entry_scope": "Profile-specific Wuji72/104 support; all six methods/all tasks and Tac gripper are separate pending requirements",
+      "variants_training_acceptance": {
+        "fivefinger": {
+          "evidence": "validation/simplification/GR00T-Tac-fivefinger-native-variation-control.json",
+          "evidence_sha256": "902c4b5e1b2eab80712674740374016ac49e47f9fb52ec036e1413fde3cc9fd2",
+          "completed_updates_each": 50,
+          "original_self_repeat_updates": 50,
+          "all_tactile_assertions_passed": true,
+          "tensor_count": 1049,
+          "different_tensor_count": 537,
+          "migration_max_abs_difference": 0.0001220703125,
+          "original_repeat_max_abs_difference": 0.0001220703125,
+          "strict_tensor_equality": false,
+          "limited_short_training_accepted": true,
+          "criterion": "Engineering review of the same-protocol original repeat, not an extra user approval or exact equality",
+          "full_training_convergence_accepted": false,
+          "checkpoint_reload_evidence": [
+            "validation/simplification/GR00T-Tac-fivefinger-before50-native-reload-v1.json",
+            "validation/simplification/GR00T-Tac-fivefinger-after50-native-reload-v1.json"
+          ],
+          "native_prediction": {
+            "evidence": "validation/simplification/GR00T-Tac-fivefinger-native-prediction-v1.json",
+            "evidence_sha256": "0f0aeeaf03a212733276f4f68e6018783a63f48b0a5f3dd2dd73ec83f232240d",
+            "passed": true,
+            "real_contact_tasks": 4,
+            "predictions": 20,
+            "physical_shape": [
+              1,
+              64,
+              104
+            ],
+            "masked_tactile_ignored": true,
+            "real_tactile_affects_actions": true,
+            "closed_loop": false
+          }
+        },
+        "gripper": {
+          "original_entry_connected": true,
+          "cpu_data_preflight": true,
+          "gpu_training_and_native_reload": "pending"
+        }
+      },
+      "new_wuji_entry_cpu": {
+        "evidence": "validation/simplification/GR00T-native-wuji-entry-cpu.json",
+        "evidence_sha256": "158309905a56c909ba3fa5c641b4d961af7807f54487cd0e04048c14c27bdb98",
+        "profile": "GR00T-native-v4-wuji",
+        "actual_saved_step": 50,
+        "explicit_new_execution_schedule": "h64-queue-hold-50hz",
+        "prepare_only_passed": true,
+        "complete_policy_render_physics_score_rollout": "pending",
+        "old_runtime_equivalence_claimed": false
+      },
+      "current_quick_checks": [
+        {
+          "model": "GR00T",
+          "suite": "tac",
+          "variant": "fivefinger",
+          "status": "failed_training",
+          "training_run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_wuji_tac_quick10_native3_v1",
+          "status_evidence": "validation/simplification/quick10-native-v1-status.json",
+          "complete_demonstrations": 10,
+          "optimizer_updates_requested": 3,
+          "original_assertions_retained": true,
+          "before_after_equivalence_proven": false,
+          "strict_checkpoint_reload_and_three_predictions_passed": false,
+          "predictions": null,
+          "failure": "Preserved original native tactile health/ablation assertion",
+          "failure_evidence": "validation/simplification/quick10-native3-original-health-failures.json"
+        },
+        {
+          "model": "GR00T",
+          "suite": "tac",
+          "variant": "gripper",
+          "status": "failed_training",
+          "training_run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_gripper_tac_quick10_native3_v1",
+          "status_evidence": "validation/simplification/quick10-native-v1-status.json",
+          "complete_demonstrations": 10,
+          "optimizer_updates_requested": 3,
+          "original_assertions_retained": true,
+          "before_after_equivalence_proven": false,
+          "strict_checkpoint_reload_and_three_predictions_passed": false,
+          "predictions": null,
+          "failure": "Preserved original native tactile health/ablation assertion",
+          "failure_evidence": "validation/simplification/quick10-native3-original-health-failures.json"
+        }
+      ]
+    },
+    {
+      "model": "GR00T",
+      "suite": "real",
+      "required_final_acceptance": true,
+      "task_metadata_registered": true,
+      "training_entry": "opt_in_native_v4_conda",
+      "closed_loop_entry": "not_accepted",
+      "gpu_training_before_after": "pending_remote_comparison",
+      "real_weight_inference_before_after": "pending_remote_comparison",
+      "full_suite_closed_loop": "not_required_as_a_scored_hardware_benchmark",
+      "hardware_required": false,
+      "accepted": false,
+      "offline_scoring": "not_required_by_owner_real_software_and_training_scope",
+      "original_training_source": {
+        "path": "portable/conda_training/specialized/native_v4/source/real_groot_job",
+        "provenance": "portable/conda_training/specialized/native_v4/provenance.json",
+        "source_bytes_unchanged": true,
+        "gpu_acceptance": false,
+        "hardware_evaluation": false,
+        "private_path_materialization": {
+          "passed": true,
+          "model_interpreter": true,
+          "training_started": false,
+          "all_dependencies_accepted": false,
+          "evidence": "validation/simplification/native-v4-materialization.json"
+        }
+      },
+      "acceptance_scope": "software_startup_offline_data_and_training_only",
+      "requirements": {
+        "deployment_software": true,
+        "collection_software_and_offline_data": true,
+        "training": true,
+        "scoring": false,
+        "live_hardware": false
+      },
+      "hardware_required_for_live_use": true,
+      "real_workflow_acceptance": {
+        "deployment_software": "pending",
+        "collection_software_and_offline_data": "passed_common_original_contract",
+        "training": "pending",
+        "scoring": "not_required",
+        "live_hardware": "not_required"
+      },
+      "offline_data_acceptance": {
+        "passed": true,
+        "tasks": 4,
+        "episodes": 200,
+        "frames": 187929,
+        "full_videos_decoded": 200,
+        "official_snapshot_hashes_verified": true,
+        "native_converter_products_equal": 1009,
+        "evidence": "validation/simplification/real-fourtask-offline-data.json",
+        "scope": "Common existing 30Hz input data and original four-method native conversion; not method-specific training/model/hardware acceptance"
+      },
+      "common_real_software": {
+        "passed": true,
+        "evidence": "validation/simplification/real-software-startup.json",
+        "scope": "Shared collection Python CLI/camera import and original Psi0/Dex1 deployment --check; not all model-specific services or hardware"
+      }
+    },
+    {
+      "model": "FastWAM",
+      "suite": "main",
+      "required_final_acceptance": true,
+      "task_metadata_registered": true,
+      "training_entry": "native_main",
+      "closed_loop_entry": "native_main",
+      "gpu_training_before_after": {
+        "scope": "H10 only, two updates, seed42",
+        "comparison_passed": false,
+        "parameter_comparison_passed": false,
+        "parameters_exact_equal": false,
+        "parameters_finite_checked": true,
+        "tensor_count": 1651,
+        "max_abs_difference": 0.00048828125,
+        "loss_exact_equal": null,
+        "loss_available": false,
+        "loss_precision": [],
+        "evidence": "validation/simplification/FastWAM-comparison.json",
+        "strict_numerical_equivalence": "not_passed",
+        "variation_cause": "unresolved; original code itself is not bitwise repeatable in this case",
+        "original_repeat_control": {
+          "status": "completed_original_self_variation_observed",
+          "parameters_exact_equal": false,
+          "max_abs_difference": 0.00048828125,
+          "different_tensor_count": 1351,
+          "loss_records_available": false,
+          "evidence": "validation/simplification/FastWAM-original-repeat-comparison.json"
+        },
+        "different_tensor_count": 1350,
+        "derived_input_checks": {
+          "t5_tensors_exact": true,
+          "active_min_max_normalization_fields_exact": true,
+          "inactive_mean_std_max_abs_difference": 2.384185791015625e-07,
+          "training_parameter_difference_cause_established": false,
+          "evidence": "validation/simplification/FastWAM-derived-input-comparison.json"
+        }
+      },
+      "real_weight_inference_before_after": {
+        "scope": "Original stride5 contract; actual legacy40000-step weight; one H10 observation; no closed-loop rollout",
+        "exact_equal": true,
+        "max_abs_delta": 0.0,
+        "shape": [
+          160,
+          78
+        ],
+        "evidence": "validation/simplification/FastWAM-stride5-inference-comparison.json",
+        "new_training_contract_reload": {
+          "stride": 1,
+          "shape": [
+            32,
+            78
+          ],
+          "finite": true,
+          "equivalence_to_original_stride5": "not_claimed",
+          "evidence": "validation/simplification/FastWAM-stride1-reload.json"
+        }
+      },
+      "full_suite_closed_loop": "pending",
+      "hardware_required": false,
+      "accepted": false,
+      "offline_scoring": {
+        "protocol": "installed-main-phase-completion",
+        "source_lock": "extensions/scoring/current-source-lock.json",
+        "terminal_outcome": "separate original protocol; not replaced"
+      },
+      "reset_and_controller_before_after": {
+        "tasks": 40,
+        "requests_passed": 80,
+        "all_pairs_exact": true,
+        "max_abs_delta": 0,
+        "policy_or_renderer_run": false,
+        "evidence": "validation/simplification/Main-preflight-comparison.json"
+      },
+      "stage_observer_diagnostic": {
+        "protocol": "installed-main-phase-completion-outcome-tap-v1",
+        "original_terminal_unchanged": true,
+        "scope": "H01 40 physics steps only; not full ScoringRuntime or all-task rollout acceptance",
+        "evidence": "extensions/scoring/validation/main-stage-observer-comparison.json"
+      },
+      "training_behavior_acceptance": {
+        "passed": true,
+        "scope": "H10, same data/config/seed, two updates each; not full-suite or convergence acceptance",
+        "criterion": "explicit_user_accepted_native_self_variation",
+        "strict_tensor_equality": false,
+        "raw_evidence": "validation/simplification/FastWAM-comparison.json",
+        "decision_evidence": "resources/acceptance-policy.json"
+      },
+      "main_h10_legacy_stride5_closed_loop_execution": {
+        "evidence": "validation/simplification/FastWAM-stride5-Main-H10-closed-loop-comparison.json",
+        "evidence_sha256": "edc4f7228e7e986355c8ff531f35724c2a1ad37512574eda1f67ccaecaba0d0d",
+        "completed": true,
+        "contract": "original40000/native32/global_stride5/physical160/fps50",
+        "simulated_seconds_each": 180,
+        "vla_calls_each": 900,
+        "original_terminal_outcome_each": {
+          "before": "REVIEW",
+          "after": "REVIEW"
+        },
+        "original_success_each": {
+          "before": null,
+          "after": null
+        },
+        "auxiliary_stage_score_each": {
+          "before": 42.857142857142854,
+          "after": 0.0
+        },
+        "controlled_fields_equal": {
+          "checkpoint_sha256": true,
+          "initial_state_sha256": true,
+          "physics_model_sha256": true,
+          "case_seed": true,
+          "source_config_sha256": true,
+          "renderer_worker_sha256": true,
+          "simulation_worker_sha256": true,
+          "policy_environment_sha256": true,
+          "simulation_environment_sha256": true,
+          "isaac_environment_sha256": true,
+          "max_control_steps": true,
+          "primary_ruleset": true
+        },
+        "phase_score_equivalence_passed": false,
+        "investigation": "Full900 same-input source predictions exact including original stored actions; original native180s repeat alsochanges terminal and phase outcome. Raw independent phase equality remains false; no general statistics or solecause claim.",
+        "formal_baseline": false,
+        "whole_suite_accepted": false,
+        "original_repeat_control": {
+          "evidence": "validation/simplification/FastWAM-stride5-Main-H10-original-repeat-control.json",
+          "evidence_sha256": "41058c2d5369c07a7a726b7c364990047548ab951175b6a65406d52aa53f8075",
+          "original_repeat_completed": true,
+          "original_repeat_terminal_outcome": "FAILURE",
+          "original_repeat_stage_score": 0,
+          "original_native_phase_and_terminal_self_variation_observed": true,
+          "statistical_equivalence_proven": false,
+          "sole_cause_identified": false
+        }
+      },
+      "main_h10_native_stride1_trained_single_episode": {
+        "evidence": "validation/simplification/FastWAM-stride1-Main-H10-native-trained-episode.json",
+        "evidence_sha256": "6760662a26f4fa7ad9314a87cde2a4ac9305ca481f78524b024a85b23334a167",
+        "execution_completed": true,
+        "contract": {
+          "native_horizon": 32,
+          "global_sample_stride": 1,
+          "physical_action_horizon": 32,
+          "action_rate_hz": 50,
+          "state_dim": 43,
+          "physical_action_dim": 78
+        },
+        "action_chunks_shape": [
+          900,
+          32,
+          78
+        ],
+        "all_action_values_finite": true,
+        "original_terminal_outcome": "FAILURE",
+        "original_stage_score": 0.0,
+        "independent_cli_score_replay_exact": true,
+        "original_stride5_equivalence_claimed": false,
+        "whole_suite_accepted": false
+      },
+      "full_recorded_input_sequence_source_comparison": {
+        "evidence": "validation/simplification/FastWAM-stride5-900-input-sequence-replay-comparison.json",
+        "evidence_sha256": "bf64d2d4ccb02d44dcaf289dee216d7bb532531051f4aa73202de3bbec71c92a",
+        "calls": 900,
+        "reset_count_each": 1,
+        "physical_action_chunks_shape": [
+          900,
+          160,
+          78
+        ],
+        "all_action_bytes_exact": true,
+        "max_abs_difference": 0.0,
+        "each_also_exact_to_original_closed_loop_saved_actions": true,
+        "independent_closed_loop_phase_equivalence_passed": false
+      }
+    },
+    {
+      "model": "FastWAM",
+      "suite": "dex",
+      "required_final_acceptance": true,
+      "task_metadata_registered": true,
+      "training_entry": "opt_in_native_v4_conda",
+      "closed_loop_entry": "independent_native_wuji_entry_pending_full_acceptance",
+      "gpu_training_before_after": "pending_remote_comparison",
+      "real_weight_inference_before_after": "pending_remote_comparison",
+      "full_suite_closed_loop": "pending",
+      "hardware_required": false,
+      "accepted": false,
+      "offline_scoring": {
+        "protocol": "s01-s04-stage-only-image-20261203",
+        "source_lock": "extensions/scoring/source-lock.json",
+        "tasks": 4,
+        "scope": "Original evidence scoring only; does not accept any policy closed-loop cell"
+      },
+      "original_training_source": {
+        "path": "portable/conda_training/specialized/native_v4/source/dex_job",
+        "provenance": "portable/conda_training/specialized/native_v4/provenance.json",
+        "source_bytes_unchanged": true,
+        "gpu_acceptance": false,
+        "private_path_materialization": {
+          "passed": true,
+          "model_interpreter": true,
+          "training_started": false,
+          "all_dependencies_accepted": false,
+          "evidence": "validation/simplification/native-v4-materialization.json"
+        }
+      },
+      "cpu_suite_control_acceptance": {
+        "evidence": "validation/simplification/wuji104-sonic-cpu.json",
+        "scope": "Common CPU source/state/control/scoring checks only; no VLA policy/renderer or task SR claim"
+      },
+      "training_data_preflight": {
+        "passed": true,
+        "evidence": "validation/simplification/native-v4-suite-cpu-preflight.json",
+        "scope": "Original four-task data/import probes only; no neural model/training/GPU proof"
+      },
+      "closed_loop_entry_path": "tools/evaluate_suite.py",
+      "closed_loop_entry_scope": "Profile-specific Wuji72/104 support; all six methods/all tasks and Tac gripper are separate pending requirements",
+      "current_quick_checks": [
+        {
+          "model": "FastWAM",
+          "suite": "dex",
+          "variant": "fivefinger",
+          "status": "passed",
+          "training_run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/fastwam_wuji_notac_quick10_native3_v1",
+          "status_evidence": "validation/simplification/quick10-native-v1-status.json",
+          "complete_demonstrations": 10,
+          "optimizer_updates_requested": 3,
+          "original_assertions_retained": true,
+          "before_after_equivalence_proven": false,
+          "strict_checkpoint_reload_and_three_predictions_passed": true,
+          "predictions": 3,
+          "inference_evidence": "validation/simplification/fastwam_wuji_notac_quick10_native3_v1-inference3.json",
+          "inference_evidence_sha256": "443c3bad72d25689ae41241197fe2e81450dd8f9d6a56a0f3092339938b70149"
+        }
+      ]
+    },
+    {
+      "model": "FastWAM",
+      "suite": "tac",
+      "required_final_acceptance": true,
+      "task_metadata_registered": true,
+      "training_entry": "opt_in_native_v4_conda",
+      "closed_loop_entry": "independent_native_wuji_entry_pending_full_acceptance",
+      "gpu_training_before_after": "pending_remote_comparison",
+      "real_weight_inference_before_after": "pending_remote_comparison",
+      "full_suite_closed_loop": "pending",
+      "hardware_required": false,
+      "accepted": false,
+      "offline_scoring": {
+        "variants": {
+          "fivefinger": {
+            "protocol": "s01-s04-stage-only-image-20261203",
+            "source_lock": "extensions/scoring/source-lock.json",
+            "tasks": 4
+          },
+          "gripper": {
+            "protocol": "gripper-archive-phase-completion-v1-20261203",
+            "protocol_binding": "extensions/scoring/gripper-protocol.json",
+            "tasks": 4
+          }
+        },
+        "scope": "Each variant covers four of eight Tac configurations; evidence scoring does not accept any policy closed-loop cell"
+      },
+      "original_training_source": {
+        "path": "portable/conda_training/specialized/native_v4/source/dex_job",
+        "provenance": "portable/conda_training/specialized/native_v4/provenance.json",
+        "source_bytes_unchanged": true,
+        "gpu_acceptance": false,
+        "private_path_materialization": {
+          "passed": true,
+          "model_interpreter": true,
+          "training_started": false,
+          "all_dependencies_accepted": false,
+          "evidence": "validation/simplification/native-v4-materialization.json"
+        }
+      },
+      "cpu_suite_control_acceptance": {
+        "evidence": "extensions/scoring/validation/wuji-all80-cases.json",
+        "scope": "Common CPU source/state/control/scoring checks only; no VLA policy/renderer or task SR claim"
+      },
+      "training_data_preflight": {
+        "passed": true,
+        "evidence": "validation/simplification/native-v4-suite-cpu-preflight.json",
+        "scope": "Original four-task data/import probes only; no neural model/training/GPU proof"
+      },
+      "closed_loop_entry_path": "tools/evaluate_suite.py",
+      "closed_loop_entry_scope": "Profile-specific Wuji72/104 support; all six methods/all tasks and Tac gripper are separate pending requirements",
+      "current_quick_checks": [
+        {
+          "model": "FastWAM",
+          "suite": "tac",
+          "variant": "fivefinger",
+          "status": "failed_training",
+          "training_run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/fastwam_wuji_tac_quick10_native3_v1",
+          "status_evidence": "validation/simplification/quick10-native-v1-status.json",
+          "complete_demonstrations": 10,
+          "optimizer_updates_requested": 3,
+          "original_assertions_retained": true,
+          "before_after_equivalence_proven": false,
+          "strict_checkpoint_reload_and_three_predictions_passed": false,
+          "predictions": null,
+          "failure": "Preserved original native tactile health/ablation assertion",
+          "failure_evidence": "validation/simplification/quick10-native3-original-health-failures.json"
+        },
+        {
+          "model": "FastWAM",
+          "suite": "tac",
+          "variant": "gripper",
+          "status": "failed_training",
+          "training_run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/fastwam_gripper_tac_quick10_native3_v1",
+          "status_evidence": "validation/simplification/quick10-native-v1-status.json",
+          "complete_demonstrations": 10,
+          "optimizer_updates_requested": 3,
+          "original_assertions_retained": true,
+          "before_after_equivalence_proven": false,
+          "strict_checkpoint_reload_and_three_predictions_passed": false,
+          "predictions": null,
+          "failure": "Preserved original native tactile health/ablation assertion",
+          "failure_evidence": "validation/simplification/quick10-native3-original-health-failures.json"
+        }
+      ]
+    },
+    {
+      "model": "FastWAM",
+      "suite": "real",
+      "required_final_acceptance": true,
+      "task_metadata_registered": true,
+      "training_entry": "opt_in_native_v4_conda",
+      "closed_loop_entry": "not_accepted",
+      "gpu_training_before_after": "pending_remote_comparison",
+      "real_weight_inference_before_after": "pending_remote_comparison",
+      "full_suite_closed_loop": "not_required_as_a_scored_hardware_benchmark",
+      "hardware_required": false,
+      "accepted": false,
+      "offline_scoring": "not_required_by_owner_real_software_and_training_scope",
+      "original_training_source": {
+        "path": "portable/conda_training/specialized/native_v4/source/real_job",
+        "provenance": "portable/conda_training/specialized/native_v4/provenance.json",
+        "source_bytes_unchanged": true,
+        "gpu_acceptance": false,
+        "hardware_evaluation": false,
+        "private_path_materialization": {
+          "passed": true,
+          "model_interpreter": true,
+          "training_started": false,
+          "all_dependencies_accepted": false,
+          "evidence": "validation/simplification/native-v4-materialization.json"
+        }
+      },
+      "acceptance_scope": "software_startup_offline_data_and_training_only",
+      "requirements": {
+        "deployment_software": true,
+        "collection_software_and_offline_data": true,
+        "training": true,
+        "scoring": false,
+        "live_hardware": false
+      },
+      "hardware_required_for_live_use": true,
+      "real_workflow_acceptance": {
+        "deployment_software": "pending",
+        "collection_software_and_offline_data": "passed_common_original_contract",
+        "training": "pending",
+        "scoring": "not_required",
+        "live_hardware": "not_required"
+      },
+      "offline_data_acceptance": {
+        "passed": true,
+        "tasks": 4,
+        "episodes": 200,
+        "frames": 187929,
+        "full_videos_decoded": 200,
+        "official_snapshot_hashes_verified": true,
+        "native_converter_products_equal": 1009,
+        "evidence": "validation/simplification/real-fourtask-offline-data.json",
+        "scope": "Common existing 30Hz input data and original four-method native conversion; not method-specific training/model/hardware acceptance"
+      },
+      "common_real_software": {
+        "passed": true,
+        "evidence": "validation/simplification/real-software-startup.json",
+        "scope": "Shared collection Python CLI/camera import and original Psi0/Dex1 deployment --check; not all model-specific services or hardware"
+      }
+    },
+    {
+      "model": "XiaomiXR1",
+      "suite": "main",
+      "required_final_acceptance": true,
+      "task_metadata_registered": true,
+      "training_entry": "native_main",
+      "closed_loop_entry": "native_main",
+      "gpu_training_before_after": {
+        "scope": "H10 only, two updates, seed42",
+        "comparison_passed": false,
+        "parameter_comparison_passed": false,
+        "parameters_exact_equal": false,
+        "parameters_finite_checked": true,
+        "tensor_count": 1135,
+        "different_tensor_count": 728,
+        "max_abs_difference": 3.814697265625e-06,
+        "loss_exact_equal": null,
+        "loss_available": false,
+        "loss_precision": [],
+        "evidence": "validation/simplification/XiaomiXR1-comparison.json",
+        "strict_numerical_equivalence": "not_passed",
+        "variation_cause": "unresolved; original code itself is not bitwise repeatable in this case",
+        "original_repeat_control": {
+          "status": "completed_original_self_variation_observed",
+          "parameters_exact_equal": false,
+          "max_abs_difference": 3.814697265625e-06,
+          "different_tensor_count": 728,
+          "loss_records_available": false,
+          "evidence": "validation/simplification/XiaomiXR1-original-repeat-comparison.json"
+        },
+        "normalization_before_after_exact": true,
+        "normalization_evidence": "validation/simplification/XiaomiXR1-normalization-comparison.json"
+      },
+      "real_weight_inference_before_after": {
+        "scope": "One recorded observation; actual two-update50Hz DScheckpoint, not a claim about the historical30Hz preset, closed-loop task or RTX acceptance",
+        "exact_equal": true,
+        "max_abs_delta": 0.0,
+        "shape": [
+          30,
+          78
+        ],
+        "evidence": "validation/simplification/XiaomiXR1-inference-comparison.json",
+        "training_timebase": "50Hz, horizon30",
+        "historical_builtin_30hz_gpu_acceptance": false
+      },
+      "full_suite_closed_loop": "pending",
+      "hardware_required": false,
+      "accepted": false,
+      "offline_scoring": {
+        "protocol": "installed-main-phase-completion",
+        "source_lock": "extensions/scoring/current-source-lock.json",
+        "terminal_outcome": "separate original protocol; not replaced"
+      },
+      "reset_and_controller_before_after": {
+        "tasks": 40,
+        "requests_passed": 80,
+        "all_pairs_exact": true,
+        "max_abs_delta": 0,
+        "policy_or_renderer_run": false,
+        "evidence": "validation/simplification/Main-preflight-comparison.json"
+      },
+      "stage_observer_diagnostic": {
+        "protocol": "installed-main-phase-completion-outcome-tap-v1",
+        "original_terminal_unchanged": true,
+        "scope": "H01 40 physics steps only; not full ScoringRuntime or all-task rollout acceptance",
+        "evidence": "extensions/scoring/validation/main-stage-observer-comparison.json"
+      },
+      "training_behavior_acceptance": {
+        "passed": true,
+        "scope": "H10, same data/config/seed, two updates each; not full-suite or convergence acceptance",
+        "criterion": "explicit_user_accepted_native_self_variation",
+        "strict_tensor_equality": false,
+        "raw_evidence": "validation/simplification/XiaomiXR1-comparison.json",
+        "decision_evidence": "resources/acceptance-policy.json"
+      },
+      "main_h10_closed_loop_execution": {
+        "evidence": "validation/simplification/XiaomiXR1-Main-H10-closed-loop-comparison.json",
+        "evidence_sha256": "6604b62586e45431350172d709a9afbb0874e44607fcb822a83f18824f856f04",
+        "completed": true,
+        "public_task": "H10",
+        "runtime_task": "H09",
+        "episodes_each": 1,
+        "simulated_seconds_each": 180,
+        "vla_calls_each": 900,
+        "scored_physics_steps_each": 90000,
+        "same_controlled_fields": true,
+        "original_terminal_outcome_each": {
+          "before": "FAILURE",
+          "after": "FAILURE"
+        },
+        "auxiliary_stage_score_each": {
+          "before": 0.0,
+          "after": 0.0
+        },
+        "each_native_score_replay_exact": true,
+        "full_trajectory_bitwise_equal": false,
+        "formal_baseline": false,
+        "whole_suite_accepted": false,
+        "scope": "Paired original/current policy source, actual same short-trained checkpoint, frozen native physics/renderer and SSH byte transport. Two independent concurrent renderers on one RTX; not all-task or historical Docker-backend equivalence.",
+        "concurrency": {
+          "independent_processes_and_cache": true,
+          "barrier_added": false,
+          "observed_peak_rtx_mib": 11108,
+          "peak_sampling_seconds": 1,
+          "whole_episode_constant_two_renderer_overlap_claimed": false
+        }
+      }
+    },
+    {
+      "model": "XiaomiXR1",
+      "suite": "dex",
+      "required_final_acceptance": true,
+      "task_metadata_registered": true,
+      "training_entry": "opt_in_native_v4_conda",
+      "closed_loop_entry": "independent_native_wuji_entry_pending_full_acceptance",
+      "gpu_training_before_after": "pending_remote_comparison",
+      "real_weight_inference_before_after": "pending_remote_comparison",
+      "full_suite_closed_loop": "pending",
+      "hardware_required": false,
+      "accepted": false,
+      "offline_scoring": {
+        "protocol": "s01-s04-stage-only-image-20261203",
+        "source_lock": "extensions/scoring/source-lock.json",
+        "tasks": 4,
+        "scope": "Original evidence scoring only; does not accept any policy closed-loop cell"
+      },
+      "original_training_source": {
+        "path": "portable/conda_training/specialized/native_v4/source/dex_job",
+        "provenance": "portable/conda_training/specialized/native_v4/provenance.json",
+        "source_bytes_unchanged": true,
+        "gpu_acceptance": false,
+        "private_path_materialization": {
+          "passed": true,
+          "model_interpreter": true,
+          "training_started": false,
+          "all_dependencies_accepted": false,
+          "evidence": "validation/simplification/native-v4-materialization.json"
+        }
+      },
+      "cpu_suite_control_acceptance": {
+        "evidence": "validation/simplification/wuji104-sonic-cpu.json",
+        "scope": "Common CPU source/state/control/scoring checks only; no VLA policy/renderer or task SR claim"
+      },
+      "training_data_preflight": {
+        "passed": true,
+        "evidence": "validation/simplification/native-v4-suite-cpu-preflight.json",
+        "scope": "Original four-task data/import probes only; no neural model/training/GPU proof"
+      },
+      "closed_loop_entry_path": "tools/evaluate_suite.py",
+      "closed_loop_entry_scope": "Profile-specific Wuji72/104 support; all six methods/all tasks and Tac gripper are separate pending requirements",
+      "current_quick_checks": [
+        {
+          "model": "XiaomiXR1",
+          "suite": "dex",
+          "variant": "fivefinger",
+          "status": "passed",
+          "training_run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xiaomixr1_wuji_notac_quick10_native3_v1",
+          "status_evidence": "validation/simplification/quick10-native-v1-status.json",
+          "complete_demonstrations": 10,
+          "optimizer_updates_requested": 3,
+          "original_assertions_retained": true,
+          "before_after_equivalence_proven": false,
+          "strict_checkpoint_reload_and_three_predictions_passed": true,
+          "predictions": 3,
+          "inference_evidence": "validation/simplification/xiaomixr1_wuji_notac_quick10_native3_v1-inference3.json",
+          "inference_evidence_sha256": "84c5af2dd65e86daa6e88707f69ba536646306eaadc67ff6d9c8e844e2a2d49c"
+        }
+      ]
+    },
+    {
+      "model": "XiaomiXR1",
+      "suite": "tac",
+      "required_final_acceptance": true,
+      "task_metadata_registered": true,
+      "training_entry": "opt_in_native_v4_conda",
+      "closed_loop_entry": "independent_native_wuji_entry_pending_full_acceptance",
+      "gpu_training_before_after": "pending_remote_comparison",
+      "real_weight_inference_before_after": "pending_remote_comparison",
+      "full_suite_closed_loop": "pending",
+      "hardware_required": false,
+      "accepted": false,
+      "offline_scoring": {
+        "variants": {
+          "fivefinger": {
+            "protocol": "s01-s04-stage-only-image-20261203",
+            "source_lock": "extensions/scoring/source-lock.json",
+            "tasks": 4
+          },
+          "gripper": {
+            "protocol": "gripper-archive-phase-completion-v1-20261203",
+            "protocol_binding": "extensions/scoring/gripper-protocol.json",
+            "tasks": 4
+          }
+        },
+        "scope": "Each variant covers four of eight Tac configurations; evidence scoring does not accept any policy closed-loop cell"
+      },
+      "original_training_source": {
+        "path": "portable/conda_training/specialized/native_v4/source/dex_job",
+        "provenance": "portable/conda_training/specialized/native_v4/provenance.json",
+        "source_bytes_unchanged": true,
+        "gpu_acceptance": false,
+        "private_path_materialization": {
+          "passed": true,
+          "model_interpreter": true,
+          "training_started": false,
+          "all_dependencies_accepted": false,
+          "evidence": "validation/simplification/native-v4-materialization.json"
+        }
+      },
+      "cpu_suite_control_acceptance": {
+        "evidence": "extensions/scoring/validation/wuji-all80-cases.json",
+        "scope": "Common CPU source/state/control/scoring checks only; no VLA policy/renderer or task SR claim"
+      },
+      "training_data_preflight": {
+        "passed": true,
+        "evidence": "validation/simplification/native-v4-suite-cpu-preflight.json",
+        "scope": "Original four-task data/import probes only; no neural model/training/GPU proof"
+      },
+      "closed_loop_entry_path": "tools/evaluate_suite.py",
+      "closed_loop_entry_scope": "Profile-specific Wuji72/104 support; all six methods/all tasks and Tac gripper are separate pending requirements",
+      "current_quick_checks": [
+        {
+          "model": "XiaomiXR1",
+          "suite": "tac",
+          "variant": "fivefinger",
+          "status": "failed_training",
+          "training_run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xiaomixr1_wuji_tac_quick10_native3_v1",
+          "status_evidence": "validation/simplification/quick10-native-v1-status.json",
+          "complete_demonstrations": 10,
+          "optimizer_updates_requested": 3,
+          "original_assertions_retained": true,
+          "before_after_equivalence_proven": false,
+          "strict_checkpoint_reload_and_three_predictions_passed": false,
+          "predictions": null,
+          "failure": "Preserved original native tactile health/ablation assertion",
+          "failure_evidence": "validation/simplification/quick10-native3-original-health-failures.json"
+        },
+        {
+          "model": "XiaomiXR1",
+          "suite": "tac",
+          "variant": "gripper",
+          "status": "failed_training",
+          "training_run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xiaomixr1_gripper_tac_quick10_native3_v1",
+          "status_evidence": "validation/simplification/quick10-native-v1-status.json",
+          "complete_demonstrations": 10,
+          "optimizer_updates_requested": 3,
+          "original_assertions_retained": true,
+          "before_after_equivalence_proven": false,
+          "strict_checkpoint_reload_and_three_predictions_passed": false,
+          "predictions": null,
+          "failure": "Preserved original native tactile health/ablation assertion",
+          "failure_evidence": "validation/simplification/quick10-native3-original-health-failures.json"
+        }
+      ]
+    },
+    {
+      "model": "XiaomiXR1",
+      "suite": "real",
+      "required_final_acceptance": true,
+      "task_metadata_registered": true,
+      "training_entry": "opt_in_native_v4_conda",
+      "closed_loop_entry": "not_accepted",
+      "gpu_training_before_after": "pending_remote_comparison",
+      "real_weight_inference_before_after": "pending_remote_comparison",
+      "full_suite_closed_loop": "not_required_as_a_scored_hardware_benchmark",
+      "hardware_required": false,
+      "accepted": false,
+      "offline_scoring": "not_required_by_owner_real_software_and_training_scope",
+      "original_training_source": {
+        "path": "portable/conda_training/specialized/native_v4/source/real_job",
+        "provenance": "portable/conda_training/specialized/native_v4/provenance.json",
+        "source_bytes_unchanged": true,
+        "gpu_acceptance": false,
+        "hardware_evaluation": false,
+        "private_path_materialization": {
+          "passed": true,
+          "model_interpreter": true,
+          "training_started": false,
+          "all_dependencies_accepted": false,
+          "evidence": "validation/simplification/native-v4-materialization.json"
+        }
+      },
+      "acceptance_scope": "software_startup_offline_data_and_training_only",
+      "requirements": {
+        "deployment_software": true,
+        "collection_software_and_offline_data": true,
+        "training": true,
+        "scoring": false,
+        "live_hardware": false
+      },
+      "hardware_required_for_live_use": true,
+      "real_workflow_acceptance": {
+        "deployment_software": "pending",
+        "collection_software_and_offline_data": "passed_common_original_contract",
+        "training": "pending",
+        "scoring": "not_required",
+        "live_hardware": "not_required"
+      },
+      "offline_data_acceptance": {
+        "passed": true,
+        "tasks": 4,
+        "episodes": 200,
+        "frames": 187929,
+        "full_videos_decoded": 200,
+        "official_snapshot_hashes_verified": true,
+        "native_converter_products_equal": 1009,
+        "evidence": "validation/simplification/real-fourtask-offline-data.json",
+        "scope": "Common existing 30Hz input data and original four-method native conversion; not method-specific training/model/hardware acceptance"
+      },
+      "common_real_software": {
+        "passed": true,
+        "evidence": "validation/simplification/real-software-startup.json",
+        "scope": "Shared collection Python CLI/camera import and original Psi0/Dex1 deployment --check; not all model-specific services or hardware"
+      }
+    },
+    {
+      "model": "StarVLA",
+      "suite": "main",
+      "required_final_acceptance": false,
+      "task_metadata_registered": true,
+      "training_entry": "method_archive_only",
+      "closed_loop_entry": "not_accepted",
+      "gpu_training_before_after": "pending_remote_comparison",
+      "real_weight_inference_before_after": "pending_remote_comparison",
+      "full_suite_closed_loop": "pending",
+      "hardware_required": false,
+      "accepted": false,
+      "offline_scoring": {
+        "protocol": "installed-main-phase-completion",
+        "source_lock": "extensions/scoring/current-source-lock.json",
+        "terminal_outcome": "separate original protocol; not replaced"
+      },
+      "reset_and_controller_before_after": {
+        "tasks": 40,
+        "requests_passed": 80,
+        "all_pairs_exact": true,
+        "max_abs_delta": 0,
+        "policy_or_renderer_run": false,
+        "evidence": "validation/simplification/Main-preflight-comparison.json"
+      },
+      "stage_observer_diagnostic": {
+        "protocol": "installed-main-phase-completion-outcome-tap-v1",
+        "original_terminal_unchanged": true,
+        "scope": "H01 40 physics steps only; not full ScoringRuntime or all-task rollout acceptance",
+        "evidence": "extensions/scoring/validation/main-stage-observer-comparison.json"
+      }
+    },
+    {
+      "model": "StarVLA",
+      "suite": "dex",
+      "required_final_acceptance": false,
+      "task_metadata_registered": true,
+      "training_entry": "method_archive_only",
+      "closed_loop_entry": "independent_native_wuji_entry_pending_full_acceptance",
+      "gpu_training_before_after": "pending_remote_comparison",
+      "real_weight_inference_before_after": "pending_remote_comparison",
+      "full_suite_closed_loop": "pending",
+      "hardware_required": false,
+      "accepted": false,
+      "offline_scoring": {
+        "protocol": "s01-s04-stage-only-image-20261203",
+        "source_lock": "extensions/scoring/source-lock.json",
+        "tasks": 4,
+        "scope": "Original evidence scoring only; does not accept any policy closed-loop cell"
+      },
+      "cpu_suite_control_acceptance": {
+        "evidence": "validation/simplification/wuji104-sonic-cpu.json",
+        "scope": "Common CPU source/state/control/scoring checks only; no VLA policy/renderer or task SR claim"
+      },
+      "closed_loop_entry_path": "tools/evaluate_suite.py",
+      "closed_loop_entry_scope": "Profile-specific Wuji72/104 support; all six methods/all tasks and Tac gripper are separate pending requirements"
+    },
+    {
+      "model": "StarVLA",
+      "suite": "tac",
+      "required_final_acceptance": false,
+      "task_metadata_registered": true,
+      "training_entry": "method_archive_only",
+      "closed_loop_entry": "independent_native_wuji_entry_pending_full_acceptance",
+      "gpu_training_before_after": "pending_remote_comparison",
+      "real_weight_inference_before_after": "pending_remote_comparison",
+      "full_suite_closed_loop": "pending",
+      "hardware_required": false,
+      "accepted": false,
+      "offline_scoring": {
+        "variants": {
+          "fivefinger": {
+            "protocol": "s01-s04-stage-only-image-20261203",
+            "source_lock": "extensions/scoring/source-lock.json",
+            "tasks": 4
+          },
+          "gripper": {
+            "protocol": "gripper-archive-phase-completion-v1-20261203",
+            "protocol_binding": "extensions/scoring/gripper-protocol.json",
+            "tasks": 4
+          }
+        },
+        "scope": "Each variant covers four of eight Tac configurations; evidence scoring does not accept any policy closed-loop cell"
+      },
+      "cpu_suite_control_acceptance": {
+        "evidence": "extensions/scoring/validation/wuji-all80-cases.json",
+        "scope": "Common CPU source/state/control/scoring checks only; no VLA policy/renderer or task SR claim"
+      },
+      "closed_loop_entry_path": "tools/evaluate_suite.py",
+      "closed_loop_entry_scope": "Profile-specific Wuji72/104 support; all six methods/all tasks and Tac gripper are separate pending requirements"
+    },
+    {
+      "model": "StarVLA",
+      "suite": "real",
+      "required_final_acceptance": false,
+      "task_metadata_registered": true,
+      "training_entry": "opt_in_native_v4_conda",
+      "closed_loop_entry": "not_accepted",
+      "gpu_training_before_after": "pending_remote_comparison",
+      "real_weight_inference_before_after": "pending_remote_comparison",
+      "full_suite_closed_loop": "not_required_as_a_scored_hardware_benchmark",
+      "hardware_required": false,
+      "accepted": false,
+      "offline_scoring": "not_required_by_owner_real_software_and_training_scope",
+      "acceptance_scope": "software_startup_offline_data_and_training_only",
+      "requirements": {
+        "deployment_software": true,
+        "collection_software_and_offline_data": true,
+        "training": true,
+        "scoring": false,
+        "live_hardware": false
+      },
+      "hardware_required_for_live_use": true,
+      "real_workflow_acceptance": {
+        "deployment_software": "pending",
+        "collection_software_and_offline_data": "passed_common_original_contract",
+        "training": "pending",
+        "scoring": "not_required",
+        "live_hardware": "not_required"
+      },
+      "offline_data_acceptance": {
+        "passed": true,
+        "tasks": 4,
+        "episodes": 200,
+        "frames": 187929,
+        "full_videos_decoded": 200,
+        "official_snapshot_hashes_verified": true,
+        "native_converter_products_equal": 1009,
+        "evidence": "validation/simplification/real-fourtask-offline-data.json",
+        "scope": "Common existing 30Hz input data and original four-method native conversion; not method-specific training/model/hardware acceptance"
+      },
+      "common_real_software": {
+        "passed": true,
+        "evidence": "validation/simplification/real-software-startup.json",
+        "scope": "Shared collection Python CLI/camera import and original Psi0/Dex1 deployment --check; not all model-specific services or hardware"
+      }
+    },
+    {
+      "model": "OpenWAM",
+      "suite": "main",
+      "required_final_acceptance": false,
+      "task_metadata_registered": true,
+      "training_entry": "method_archive_only",
+      "closed_loop_entry": "not_accepted",
+      "gpu_training_before_after": "pending_remote_comparison",
+      "real_weight_inference_before_after": "pending_remote_comparison",
+      "full_suite_closed_loop": "pending",
+      "hardware_required": false,
+      "accepted": false,
+      "offline_scoring": {
+        "protocol": "installed-main-phase-completion",
+        "source_lock": "extensions/scoring/current-source-lock.json",
+        "terminal_outcome": "separate original protocol; not replaced"
+      },
+      "reset_and_controller_before_after": {
+        "tasks": 40,
+        "requests_passed": 80,
+        "all_pairs_exact": true,
+        "max_abs_delta": 0,
+        "policy_or_renderer_run": false,
+        "evidence": "validation/simplification/Main-preflight-comparison.json"
+      },
+      "stage_observer_diagnostic": {
+        "protocol": "installed-main-phase-completion-outcome-tap-v1",
+        "original_terminal_unchanged": true,
+        "scope": "H01 40 physics steps only; not full ScoringRuntime or all-task rollout acceptance",
+        "evidence": "extensions/scoring/validation/main-stage-observer-comparison.json"
+      }
+    },
+    {
+      "model": "OpenWAM",
+      "suite": "dex",
+      "required_final_acceptance": false,
+      "task_metadata_registered": true,
+      "training_entry": "method_archive_only",
+      "closed_loop_entry": "independent_native_wuji_entry_pending_full_acceptance",
+      "gpu_training_before_after": "pending_remote_comparison",
+      "real_weight_inference_before_after": "pending_remote_comparison",
+      "full_suite_closed_loop": "pending",
+      "hardware_required": false,
+      "accepted": false,
+      "offline_scoring": {
+        "protocol": "s01-s04-stage-only-image-20261203",
+        "source_lock": "extensions/scoring/source-lock.json",
+        "tasks": 4,
+        "scope": "Original evidence scoring only; does not accept any policy closed-loop cell"
+      },
+      "cpu_suite_control_acceptance": {
+        "evidence": "validation/simplification/wuji104-sonic-cpu.json",
+        "scope": "Common CPU source/state/control/scoring checks only; no VLA policy/renderer or task SR claim"
+      },
+      "closed_loop_entry_path": "tools/evaluate_suite.py",
+      "closed_loop_entry_scope": "Profile-specific Wuji72/104 support; all six methods/all tasks and Tac gripper are separate pending requirements"
+    },
+    {
+      "model": "OpenWAM",
+      "suite": "tac",
+      "required_final_acceptance": false,
+      "task_metadata_registered": true,
+      "training_entry": "method_archive_only",
+      "closed_loop_entry": "independent_native_wuji_entry_pending_full_acceptance",
+      "gpu_training_before_after": "pending_remote_comparison",
+      "real_weight_inference_before_after": "pending_remote_comparison",
+      "full_suite_closed_loop": "pending",
+      "hardware_required": false,
+      "accepted": false,
+      "offline_scoring": {
+        "variants": {
+          "fivefinger": {
+            "protocol": "s01-s04-stage-only-image-20261203",
+            "source_lock": "extensions/scoring/source-lock.json",
+            "tasks": 4
+          },
+          "gripper": {
+            "protocol": "gripper-archive-phase-completion-v1-20261203",
+            "protocol_binding": "extensions/scoring/gripper-protocol.json",
+            "tasks": 4
+          }
+        },
+        "scope": "Each variant covers four of eight Tac configurations; evidence scoring does not accept any policy closed-loop cell"
+      },
+      "cpu_suite_control_acceptance": {
+        "evidence": "extensions/scoring/validation/wuji-all80-cases.json",
+        "scope": "Common CPU source/state/control/scoring checks only; no VLA policy/renderer or task SR claim"
+      },
+      "closed_loop_entry_path": "tools/evaluate_suite.py",
+      "closed_loop_entry_scope": "Profile-specific Wuji72/104 support; all six methods/all tasks and Tac gripper are separate pending requirements"
+    },
+    {
+      "model": "OpenWAM",
+      "suite": "real",
+      "required_final_acceptance": false,
+      "task_metadata_registered": true,
+      "training_entry": "opt_in_native_v4_conda",
+      "closed_loop_entry": "not_accepted",
+      "gpu_training_before_after": "pending_remote_comparison",
+      "real_weight_inference_before_after": "pending_remote_comparison",
+      "full_suite_closed_loop": "not_required_as_a_scored_hardware_benchmark",
+      "hardware_required": false,
+      "accepted": false,
+      "offline_scoring": "not_required_by_owner_real_software_and_training_scope",
+      "acceptance_scope": "software_startup_offline_data_and_training_only",
+      "requirements": {
+        "deployment_software": true,
+        "collection_software_and_offline_data": true,
+        "training": true,
+        "scoring": false,
+        "live_hardware": false
+      },
+      "hardware_required_for_live_use": true,
+      "real_workflow_acceptance": {
+        "deployment_software": "pending",
+        "collection_software_and_offline_data": "passed_common_original_contract",
+        "training": "pending",
+        "scoring": "not_required",
+        "live_hardware": "not_required"
+      },
+      "offline_data_acceptance": {
+        "passed": true,
+        "tasks": 4,
+        "episodes": 200,
+        "frames": 187929,
+        "full_videos_decoded": 200,
+        "official_snapshot_hashes_verified": true,
+        "native_converter_products_equal": 1009,
+        "evidence": "validation/simplification/real-fourtask-offline-data.json",
+        "scope": "Common existing 30Hz input data and original four-method native conversion; not method-specific training/model/hardware acceptance"
+      },
+      "common_real_software": {
+        "passed": true,
+        "evidence": "validation/simplification/real-software-startup.json",
+        "scope": "Shared collection Python CLI/camera import and original Psi0/Dex1 deployment --check; not all model-specific services or hardware"
+      }
+    }
+  ],
+  "note": "Metadata, CPU fixture parity and source recovery never imply a model/suite cell is fully accepted.",
+  "offline_scoring_evidence": [
+    "extensions/scoring/validation/gripper-archive-comparison.json",
+    "tests/fixtures/main_scoring_reference.json"
+  ],
+  "current_required_suites": [
+    "main",
+    "dex",
+    "tac",
+    "real"
+  ],
+  "preserved_optional_suites": [],
+  "scope_decision_evidence": "resources/acceptance-policy.json",
+  "required_scoring_suites": [
+    "main",
+    "dex",
+    "tac"
+  ],
+  "acceptance_policy": "resources/acceptance-policy.json",
+  "last_updated_utc": "2026-12-10T23:24:18.890377+00:00",
+  "current_quick_acceptance": {
+    "policy": "resources/acceptance-policy.json",
+    "status": "checks_completed_with_failures",
+    "episodes": 10,
+    "optimizer_updates": 3,
+    "predictions_after_reload": 3,
+    "passed": 10,
+    "failed": 8,
+    "pending": 0,
+    "report": "validation/simplification/quick10-acceptance-status.json",
+    "full_behavior_equivalence_inferred": false
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schema": "humanoiddojo-own-native-xiaomi-worker-socket-v1",
+  "passed": true,
+  "actual_training_step": 50,
+  "native_strict_reload": {
+    "all_expected_keys_loaded": true,
+    "strict": true,
+    "tensors": 1153,
+    "parameter_elements": 5507309056,
+    "saved_values_dtypes_exact": true,
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "projection_expansion": false,
+    "foundation_weights_not_used": true,
+    "original_core_sha256": "c1ddb44748f1d1270a1bc8783ab6c448003aeff0b2bb851b9d14ff46e4bf49bf",
+    "original_core_path": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xiaomi_wuji_tac_native50_v2_after/source/project/jobs/xiaomi_xr1_oden50_40k_20261130/code/xr1/mibot/models/VLA/XR1.py",
+    "actual_completed_updates": 50,
+    "scheduler_steps": 40000,
+    "state_dim": 72,
+    "physical_action_dim": 104,
+    "horizon": 30,
+    "tactile": true,
+    "original_tactile_sources": {
+      "tactile_extension.py": "a330e6af478b019d9ac7a8ed3a0c9778dd4aaff3f61945f7776e22263a5e6b35",
+      "tactile_token_encoder.py": "e105d02b0364cbf74da7d8fa951667fe142f419e203b54410d213adb1104b189",
+      "bench2dex_fusion.py": "7ef7d5f1d489ae536fa1ba6817d94b587991c5781e0a52cfe72a839b0978558a"
+    },
+    "tactile_encoder_tensors": 10,
+    "tactile_fusion_tensors": 8,
+    "precision": "Original OLD constructor and deploy load_model global BF16; original auto_cast forward",
+    "optimizer_updates": 0
+  },
+  "own_saved_prompt": "Walk forward to the oden cooker and turn left. Pinch the bamboo stick of the beef meatball skewer in the lower-right corner of the target compartment and lift it. Place it into the red paper tube on the right-hand side",
+  "socket_predictions": [
+    {
+      "sequence": 0,
+      "shape": [
+        30,
+        104
+      ],
+      "finite": true,
+      "sha256": "9d5b9d892dfda639802f0c99c0d1e8b72356e67cb78c7708186e2974b4dfcd46"
+    },
+    {
+      "sequence": 1,
+      "shape": [
+        30,
+        104
+      ],
+      "finite": true,
+      "sha256": "3d9d0194aee3d0692ed8d60669e2b2eb751dbe91c11486853211d933c1372c4d"
+    },
+    {
+      "sequence": 2,
+      "shape": [
+        30,
+        104
+      ],
+      "finite": true,
+      "sha256": "c39d3820a0ab4389ff756d5ced3c46563f36a103aa0f5764c3165d45c1f720f2"
+    }
+  ],
+  "source_identity": "dfd0cb45cc5e23b0e85d62136d710831f9cec683ad5de103228aea283b864e67",
+  "no_renderer": true,
+  "no_physics": true,
+  "no_task_score": true
+}

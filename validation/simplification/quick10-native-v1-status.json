@@ -1,0 +1,143 @@
+{
+  "status": "completed",
+  "started": 1796958581.047801,
+  "scope": "10 complete demonstrations / 3 optimizer updates / 3 predictions",
+  "cases": [
+    {
+      "model": "GR00T",
+      "suite": "dex",
+      "variant": "fivefinger",
+      "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_wuji_notac_quick10_native3_v1",
+      "status": "passed",
+      "started": 1796958581.0495312,
+      "native_training_returncode": 0,
+      "inference_returncode": 0,
+      "finished": 1796958668.3790233
+    },
+    {
+      "model": "GR00T",
+      "suite": "tac",
+      "variant": "fivefinger",
+      "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_wuji_tac_quick10_native3_v1",
+      "status": "failed_training",
+      "started": 1796958668.3795002,
+      "launcher_returncode": 2,
+      "native_training_returncode": 1,
+      "finished": 1796958785.0421479
+    },
+    {
+      "model": "GR00T",
+      "suite": "tac",
+      "variant": "gripper",
+      "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_gripper_tac_quick10_native3_v1",
+      "status": "failed_training",
+      "started": 1796958785.0425203,
+      "launcher_returncode": 2,
+      "native_training_returncode": 1,
+      "finished": 1796958899.6918652
+    },
+    {
+      "model": "XiaomiXR1",
+      "suite": "dex",
+      "variant": "fivefinger",
+      "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xiaomixr1_wuji_notac_quick10_native3_v1",
+      "status": "passed",
+      "started": 1796958899.692239,
+      "launcher_returncode": 0,
+      "native_training_returncode": 0,
+      "inference_returncode": 0,
+      "finished": 1796959176.3241887
+    },
+    {
+      "model": "XiaomiXR1",
+      "suite": "tac",
+      "variant": "fivefinger",
+      "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xiaomixr1_wuji_tac_quick10_native3_v1",
+      "status": "failed_training",
+      "started": 1796959176.324662,
+      "launcher_returncode": 2,
+      "native_training_returncode": 1,
+      "finished": 1796959283.1036065
+    },
+    {
+      "model": "XiaomiXR1",
+      "suite": "tac",
+      "variant": "gripper",
+      "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xiaomixr1_gripper_tac_quick10_native3_v1",
+      "status": "failed_training",
+      "started": 1796959283.1040158,
+      "launcher_returncode": 2,
+      "native_training_returncode": 1,
+      "finished": 1796959367.9772382
+    },
+    {
+      "model": "FastWAM",
+      "suite": "dex",
+      "variant": "fivefinger",
+      "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/fastwam_wuji_notac_quick10_native3_v1",
+      "status": "passed",
+      "started": 1796959367.9776735,
+      "launcher_returncode": 0,
+      "native_training_returncode": 0,
+      "inference_returncode": 0,
+      "finished": 1796959893.4044127
+    },
+    {
+      "model": "FastWAM",
+      "suite": "tac",
+      "variant": "fivefinger",
+      "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/fastwam_wuji_tac_quick10_native3_v1",
+      "status": "failed_training",
+      "started": 1796959893.4051242,
+      "launcher_returncode": 2,
+      "native_training_returncode": 1,
+      "finished": 1796960285.1316173
+    },
+    {
+      "model": "FastWAM",
+      "suite": "tac",
+      "variant": "gripper",
+      "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/fastwam_gripper_tac_quick10_native3_v1",
+      "status": "failed_training",
+      "started": 1796960285.1320548,
+      "launcher_returncode": 2,
+      "native_training_returncode": 1,
+      "finished": 1796960652.7195714
+    },
+    {
+      "model": "pi05",
+      "suite": "dex",
+      "variant": "fivefinger",
+      "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/pi05_wuji_notac_quick10_native3_v1",
+      "status": "failed_training",
+      "started": 1796960652.7200112,
+      "launcher_returncode": 2,
+      "native_training_returncode": 1,
+      "finished": 1796960703.5558336
+    },
+    {
+      "model": "pi05",
+      "suite": "tac",
+      "variant": "fivefinger",
+      "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/pi05_wuji_tac_quick10_native3_v1",
+      "status": "failed_training",
+      "started": 1796960703.5687208,
+      "launcher_returncode": 2,
+      "native_training_returncode": 1,
+      "finished": 1796960728.9871194
+    },
+    {
+      "model": "pi05",
+      "suite": "tac",
+      "variant": "gripper",
+      "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/pi05_gripper_tac_quick10_native3_v1",
+      "status": "failed_training",
+      "started": 1796960728.9976327,
+      "launcher_returncode": 2,
+      "native_training_returncode": 1,
+      "finished": 1796960753.8693082
+    }
+  ],
+  "finished": 1796960753.8852727,
+  "all_passed": false
+}

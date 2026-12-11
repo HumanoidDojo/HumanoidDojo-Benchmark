@@ -1,0 +1,386 @@
+{
+  "schema": "specialized-training-save-reload-audit-v1",
+  "scope": "six methods x Wuji noTac/Wuji Tac/gripper Tac/Real; Main acceptance excluded",
+  "rows": [
+    {
+      "model": "XR1",
+      "group": "fivefinger_no_tactile",
+      "cpu_entry": "admitted_or_added_cpu_contract_checked",
+      "fresh_formal_first_batch_training": "not_run",
+      "existing_checkpoint_evidence": "actual_original40000_full_saved_weights_and_four_real_observation_forwards",
+      "new_neural_evidence": "not_freshly_verified",
+      "native_bounded_stop": "new_private_ast_stop_after_updates_preserves_target40000",
+      "formal_world_size": 8,
+      "formal_target_updates": 40000,
+      "original_complete_baseline": true,
+      "fresh_save_to_evaluation_chain_passed": false
+    },
+    {
+      "model": "XR1",
+      "group": "fivefinger_tactile",
+      "cpu_entry": "admitted_or_added_cpu_contract_checked",
+      "fresh_formal_first_batch_training": "not_run",
+      "existing_checkpoint_evidence": "actual_original40000_full_saved_weights_and_four_real_observation_forwards",
+      "new_neural_evidence": "not_freshly_verified",
+      "native_bounded_stop": "new_private_ast_stop_after_updates_preserves_target40000",
+      "formal_world_size": 8,
+      "formal_target_updates": 40000,
+      "original_complete_baseline": true,
+      "fresh_save_to_evaluation_chain_passed": false
+    },
+    {
+      "model": "XR1",
+      "group": "gripper_tactile",
+      "cpu_entry": "admitted_or_added_cpu_contract_checked",
+      "fresh_formal_first_batch_training": "not_run",
+      "existing_checkpoint_evidence": "not_asserted_here",
+      "new_neural_evidence": "added_support_original_foundation_full_load_native_loss_action_backward_zero_updates_no_save",
+      "native_bounded_stop": "new_private_ast_stop_after_updates_preserves_target40000",
+      "formal_world_size": 8,
+      "formal_target_updates": 40000,
+      "original_complete_baseline": false,
+      "fresh_save_to_evaluation_chain_passed": false
+    },
+    {
+      "model": "XR1",
+      "group": "real_robot",
+      "cpu_entry": "admitted_or_added_cpu_contract_checked",
+      "fresh_formal_first_batch_training": "not_run",
+      "existing_checkpoint_evidence": "actual_original_native46_40000_complete815_and_four_real_observation_forwards",
+      "new_neural_evidence": "not_freshly_verified",
+      "native_bounded_stop": "original_steps_control",
+      "formal_world_size": 8,
+      "formal_target_updates": 40000,
+      "original_complete_baseline": true,
+      "fresh_save_to_evaluation_chain_passed": false
+    },
+    {
+      "model": "Psi0",
+      "group": "fivefinger_no_tactile",
+      "cpu_entry": "admitted_or_added_cpu_contract_checked",
+      "fresh_formal_first_batch_training": "not_run",
+      "existing_checkpoint_evidence": "actual_original40000_full_saved_weights_and_four_real_observation_forwards",
+      "new_neural_evidence": "not_freshly_verified",
+      "native_bounded_stop": "new_private_ast_stop_after_updates_preserves_target40000",
+      "formal_world_size": 8,
+      "formal_target_updates": 40000,
+      "original_complete_baseline": true,
+      "fresh_save_to_evaluation_chain_passed": false
+    },
+    {
+      "model": "Psi0",
+      "group": "fivefinger_tactile",
+      "cpu_entry": "admitted_or_added_cpu_contract_checked",
+      "fresh_formal_first_batch_training": "not_run",
+      "existing_checkpoint_evidence": "actual_original40000_full_saved_weights_and_four_real_observation_forwards",
+      "new_neural_evidence": "not_freshly_verified",
+      "native_bounded_stop": "new_private_ast_stop_after_updates_preserves_target40000",
+      "formal_world_size": 8,
+      "formal_target_updates": 40000,
+      "original_complete_baseline": true,
+      "fresh_save_to_evaluation_chain_passed": false
+    },
+    {
+      "model": "Psi0",
+      "group": "gripper_tactile",
+      "cpu_entry": "admitted_or_added_cpu_contract_checked",
+      "fresh_formal_first_batch_training": "not_run",
+      "existing_checkpoint_evidence": "not_asserted_here",
+      "new_neural_evidence": "added_support_original_foundation_full_load_native_loss_action_backward_zero_updates_no_save",
+      "native_bounded_stop": "new_private_ast_stop_after_updates_preserves_target40000",
+      "formal_world_size": 8,
+      "formal_target_updates": 40000,
+      "original_complete_baseline": false,
+      "fresh_save_to_evaluation_chain_passed": false
+    },
+    {
+      "model": "Psi0",
+      "group": "real_robot",
+      "cpu_entry": "admitted_or_added_cpu_contract_checked",
+      "fresh_formal_first_batch_training": "not_run",
+      "existing_checkpoint_evidence": "root_owned_original_real40000_software_service_loading_no_hardware",
+      "new_neural_evidence": "not_freshly_verified",
+      "native_bounded_stop": "new_private_ast_stop_after_updates_preserves_target40000",
+      "formal_world_size": 8,
+      "formal_target_updates": 40000,
+      "original_complete_baseline": true,
+      "fresh_save_to_evaluation_chain_passed": false
+    },
+    {
+      "model": "pi05",
+      "group": "fivefinger_no_tactile",
+      "cpu_entry": "admitted_or_added_cpu_contract_checked",
+      "fresh_formal_first_batch_training": "not_run",
+      "existing_checkpoint_evidence": "actual_original40000_orbax_resource_inventory_not_neural_equivalence",
+      "new_neural_evidence": "not_freshly_verified",
+      "native_bounded_stop": "original_steps_control",
+      "formal_world_size": 8,
+      "formal_target_updates": 40000,
+      "original_complete_baseline": true,
+      "fresh_save_to_evaluation_chain_passed": false
+    },
+    {
+      "model": "pi05",
+      "group": "fivefinger_tactile",
+      "cpu_entry": "admitted_or_added_cpu_contract_checked",
+      "fresh_formal_first_batch_training": "not_run",
+      "existing_checkpoint_evidence": "actual_original40000_orbax_resource_inventory_not_neural_equivalence",
+      "new_neural_evidence": "not_freshly_verified",
+      "native_bounded_stop": "original_steps_control",
+      "formal_world_size": 8,
+      "formal_target_updates": 40000,
+      "original_complete_baseline": true,
+      "fresh_save_to_evaluation_chain_passed": false
+    },
+    {
+      "model": "pi05",
+      "group": "gripper_tactile",
+      "cpu_entry": "admitted_or_added_cpu_contract_checked",
+      "fresh_formal_first_batch_training": "not_run",
+      "existing_checkpoint_evidence": "actual_original40000_orbax_resource_inventory_not_neural_equivalence",
+      "new_neural_evidence": "not_freshly_verified",
+      "native_bounded_stop": "original_steps_control",
+      "formal_world_size": 8,
+      "formal_target_updates": 40000,
+      "original_complete_baseline": true,
+      "fresh_save_to_evaluation_chain_passed": false
+    },
+    {
+      "model": "pi05",
+      "group": "real_robot",
+      "cpu_entry": "admitted_or_added_cpu_contract_checked",
+      "fresh_formal_first_batch_training": "not_run",
+      "existing_checkpoint_evidence": "actual_original40000_orbax_resource_inventory_not_neural_equivalence",
+      "new_neural_evidence": "not_freshly_verified",
+      "native_bounded_stop": "original_steps_control",
+      "formal_world_size": 8,
+      "formal_target_updates": 40000,
+      "original_complete_baseline": true,
+      "fresh_save_to_evaluation_chain_passed": false
+    },
+    {
+      "model": "GR00T",
+      "group": "fivefinger_no_tactile",
+      "cpu_entry": "admitted_or_added_cpu_contract_checked",
+      "fresh_formal_first_batch_training": "original_vs_bound_2_updates_complete_strict_reload",
+      "existing_checkpoint_evidence": "not_asserted_here",
+      "new_neural_evidence": "complete1031_strict_reload",
+      "native_bounded_stop": "original_steps_control",
+      "formal_world_size": 8,
+      "formal_target_updates": 40000,
+      "original_complete_baseline": true,
+      "fresh_save_to_evaluation_chain_passed": "see_scoped_report_not_full_suite"
+    },
+    {
+      "model": "GR00T",
+      "group": "fivefinger_tactile",
+      "cpu_entry": "admitted_or_added_cpu_contract_checked",
+      "fresh_formal_first_batch_training": "original_vs_bound_50_updates_and_one_original_repeat",
+      "existing_checkpoint_evidence": "not_asserted_here",
+      "new_neural_evidence": "complete1049_strict_reload_and_actual4task_tactile_action_forward",
+      "native_bounded_stop": "original_steps_control",
+      "formal_world_size": 8,
+      "formal_target_updates": 40000,
+      "original_complete_baseline": true,
+      "fresh_save_to_evaluation_chain_passed": "see_scoped_report_not_full_suite"
+    },
+    {
+      "model": "GR00T",
+      "group": "gripper_tactile",
+      "cpu_entry": "admitted_or_added_cpu_contract_checked",
+      "fresh_formal_first_batch_training": "not_run",
+      "existing_checkpoint_evidence": "actual_original40000_1049_header_scoring_agent_owns_gpu_loader_check",
+      "new_neural_evidence": "not_freshly_verified",
+      "native_bounded_stop": "original_steps_control",
+      "formal_world_size": 8,
+      "formal_target_updates": 40000,
+      "original_complete_baseline": true,
+      "fresh_save_to_evaluation_chain_passed": false
+    },
+    {
+      "model": "GR00T",
+      "group": "real_robot",
+      "cpu_entry": "admitted_or_added_cpu_contract_checked",
+      "fresh_formal_first_batch_training": "not_run",
+      "existing_checkpoint_evidence": "older_original40000_exists_but_matching_native160_recipe_export_not_bound",
+      "new_neural_evidence": "not_freshly_verified",
+      "native_bounded_stop": "original_steps_control",
+      "formal_world_size": 8,
+      "formal_target_updates": 40000,
+      "original_complete_baseline": true,
+      "fresh_save_to_evaluation_chain_passed": false
+    },
+    {
+      "model": "FastWAM",
+      "group": "fivefinger_no_tactile",
+      "cpu_entry": "admitted_or_added_cpu_contract_checked",
+      "fresh_formal_first_batch_training": "not_run",
+      "existing_checkpoint_evidence": "original40000_payload_not_present_on_server",
+      "new_neural_evidence": "not_freshly_verified",
+      "native_bounded_stop": "original_steps_control",
+      "formal_world_size": 8,
+      "formal_target_updates": 40000,
+      "original_complete_baseline": true,
+      "fresh_save_to_evaluation_chain_passed": false
+    },
+    {
+      "model": "FastWAM",
+      "group": "fivefinger_tactile",
+      "cpu_entry": "admitted_or_added_cpu_contract_checked",
+      "fresh_formal_first_batch_training": "not_run",
+      "existing_checkpoint_evidence": "original40000_payload_not_present_on_server",
+      "new_neural_evidence": "not_freshly_verified",
+      "native_bounded_stop": "original_steps_control",
+      "formal_world_size": 8,
+      "formal_target_updates": 40000,
+      "original_complete_baseline": true,
+      "fresh_save_to_evaluation_chain_passed": false
+    },
+    {
+      "model": "FastWAM",
+      "group": "gripper_tactile",
+      "cpu_entry": "admitted_or_added_cpu_contract_checked",
+      "fresh_formal_first_batch_training": "not_run",
+      "existing_checkpoint_evidence": "not_asserted_here",
+      "new_neural_evidence": "not_freshly_verified",
+      "native_bounded_stop": "original_steps_control",
+      "formal_world_size": 8,
+      "formal_target_updates": 40000,
+      "original_complete_baseline": true,
+      "fresh_save_to_evaluation_chain_passed": false
+    },
+    {
+      "model": "FastWAM",
+      "group": "real_robot",
+      "cpu_entry": "admitted_or_added_cpu_contract_checked",
+      "fresh_formal_first_batch_training": "not_run",
+      "existing_checkpoint_evidence": "actual_original40000_resource_inventory_not_neural_equivalence",
+      "new_neural_evidence": "not_freshly_verified",
+      "native_bounded_stop": "original_steps_control",
+      "formal_world_size": 8,
+      "formal_target_updates": 40000,
+      "original_complete_baseline": true,
+      "fresh_save_to_evaluation_chain_passed": false
+    },
+    {
+      "model": "XiaomiXR1",
+      "group": "fivefinger_no_tactile",
+      "cpu_entry": "admitted_or_added_cpu_contract_checked",
+      "fresh_formal_first_batch_training": "original_vs_bound_2_updates_and_one_original_repeat_equivalence_not_accepted",
+      "existing_checkpoint_evidence": "not_asserted_here",
+      "new_neural_evidence": "complete1135_strict_reload_and_actual4task104_action_forward",
+      "native_bounded_stop": "original_steps_control",
+      "formal_world_size": 8,
+      "formal_target_updates": 40000,
+      "original_complete_baseline": true,
+      "fresh_save_to_evaluation_chain_passed": "see_scoped_report_not_full_suite"
+    },
+    {
+      "model": "XiaomiXR1",
+      "group": "fivefinger_tactile",
+      "cpu_entry": "admitted_or_added_cpu_contract_checked",
+      "fresh_formal_first_batch_training": "not_run",
+      "existing_checkpoint_evidence": "original40000_payload_not_present_on_server",
+      "new_neural_evidence": "not_freshly_verified",
+      "native_bounded_stop": "original_steps_control",
+      "formal_world_size": 8,
+      "formal_target_updates": 40000,
+      "original_complete_baseline": true,
+      "fresh_save_to_evaluation_chain_passed": false
+    },
+    {
+      "model": "XiaomiXR1",
+      "group": "gripper_tactile",
+      "cpu_entry": "admitted_or_added_cpu_contract_checked",
+      "fresh_formal_first_batch_training": "not_run",
+      "existing_checkpoint_evidence": "original40000_payload_not_present_on_server",
+      "new_neural_evidence": "not_freshly_verified",
+      "native_bounded_stop": "original_steps_control",
+      "formal_world_size": 8,
+      "formal_target_updates": 40000,
+      "original_complete_baseline": true,
+      "fresh_save_to_evaluation_chain_passed": false
+    },
+    {
+      "model": "XiaomiXR1",
+      "group": "real_robot",
+      "cpu_entry": "admitted_or_added_cpu_contract_checked",
+      "fresh_formal_first_batch_training": "not_run",
+      "existing_checkpoint_evidence": "actual_original40000_resource_inventory_not_neural_equivalence",
+      "new_neural_evidence": "not_freshly_verified",
+      "native_bounded_stop": "original_steps_control",
+      "formal_world_size": 8,
+      "formal_target_updates": 40000,
+      "original_complete_baseline": true,
+      "fresh_save_to_evaluation_chain_passed": false
+    }
+  ],
+  "original_sources": [
+    {
+      "path": "portable/conda_training/specialized/postdit/stop_control.py",
+      "sha256": "d834339a0ec7cf4769d3b8b5643e94d155365856656704cee5b6ef55efcb8388"
+    },
+    {
+      "path": "portable/conda_training/specialized/postdit/source/overlay/xr1/dex_entry.py",
+      "sha256": "3ded4ae8c78d4a0c7b8cab8a385316608c4be95a417bfd596d1f2cb39f626998"
+    },
+    {
+      "path": "portable/conda_training/specialized/postdit/source/overlay/psi/train_core.py",
+      "sha256": "68a9fd8a99ad947ed69e199f376df5097bed37ceba6832f82ce1ed11f4652670"
+    },
+    {
+      "path": "portable/conda_training/specialized/native_v4/source/dependencies/fastwam/src/fastwam/trainer.py",
+      "sha256": "8586dec2f3cf779ed67351ada312c206f11e9503d84e5e0d0a73750578cf4074"
+    },
+    {
+      "path": "portable/conda_training/specialized/native_v4/source/dex_job/pi05/train.py",
+      "sha256": "03305f050a5be2f67afc252de11c306c35844393593f57d2fddece5704070176"
+    }
+  ],
+  "complete_fresh_pairs": 3,
+  "accepted_limited_fresh_pairs": 2,
+  "remaining_fresh_formal_groups": 21,
+  "no_gpu_launched_for_this_audit": true,
+  "formal40000_convergence_or_complete_suite_claim": false,
+  "next_priority": [
+    {
+      "model": "XiaomiXR1",
+      "group": "fivefinger_tactile",
+      "updates": 50,
+      "world_size": 8,
+      "reason": "Missing original40k export and native new full1153 tactile save/load chain",
+      "estimated_pair_minutes": "15-25; estimate, not promised"
+    },
+    {
+      "model": "FastWAM",
+      "group": "fivefinger_tactile",
+      "updates": 2,
+      "world_size": 8,
+      "reason": "Missing original40k export; full mot/proprio includes tactile; validate native save and new actual-step inference",
+      "estimated_pair_minutes": "8-15; estimate, not promised"
+    },
+    {
+      "models": [
+        "XR1",
+        "Psi0"
+      ],
+      "groups": [
+        "fivefinger_tactile",
+        "gripper_tactile"
+      ],
+      "updates": 2,
+      "world_size": 8,
+      "reason": "New independent bounded stop and original native saver; point is added support with no old complete baseline",
+      "estimated_minutes_per_execution": "3-8; startup/save and compilation can vary"
+    }
+  ],
+  "no_automatic_followup_gpu_jobs": true,
+  "limitations": [
+    "CPU data/import admission is not a fresh optimizer/save test.",
+    "An existing40000 checkpoint loader test is not a new training test.",
+    "Contact diagnostics are not the formal first minibatch.",
+    "One same-protocol repeat is not a statistical upper bound.",
+    "XiaomiWu migration strictfalse and max1.455x single repeat remain unaccepted.",
+    "All true original Health/encoder/mask assertions remain enabled."
+  ]
+}

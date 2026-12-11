@@ -1,0 +1,188 @@
+{
+  "schema": "humanoiddojo-real-psi0-original-source-v1",
+  "source_root": "/gaozt-test1/guoerxin/guobench",
+  "job": "jobs/realrobot_v3_maching_20261202",
+  "files": [
+    {
+      "path": "audit_report.json",
+      "bytes": 757,
+      "sha256": "c21eaece7eb166dc985c20337affd006a643cdc674a610b9d09341c97825fee6",
+      "historical_pin_matches": true,
+      "archived_path": "benchmark/sources/training/realrobot_v3_maching_20261202/audit_report.json"
+    },
+    {
+      "path": "build_state.json",
+      "bytes": 104,
+      "sha256": "88e7a92ce99de652fb77dfc417c827803ba1eb4f28b3c93dbc787093387585ac",
+      "historical_pin_matches": true,
+      "archived_path": "benchmark/sources/training/realrobot_v3_maching_20261202/build_state.json"
+    },
+    {
+      "path": "cache_task_paths.py",
+      "bytes": 633,
+      "sha256": "ae3773d8c1d7c1bef8e03d9ce0644eaa576b1f31053bb6e01d95b8346776b7d4",
+      "historical_pin_matches": true,
+      "archived_path": "benchmark/sources/training/realrobot_v3_maching_20261202/cache_task_paths.py"
+    },
+    {
+      "path": "common.py",
+      "bytes": 13668,
+      "sha256": "a38080fbe9ca936f251917bcd7a288d873fca73d0aa7ac2e9bca489587b55f90",
+      "historical_pin_matches": true,
+      "archived_path": "benchmark/sources/training/realrobot_v3_maching_20261202/common.py"
+    },
+    {
+      "path": "data_preprocessing.json",
+      "bytes": 866,
+      "sha256": "500acbc19e6bd23792ac8ebbb7b4b837c4a03c60842bc1b65691fbdbd74402ca",
+      "historical_pin_matches": true,
+      "archived_path": "benchmark/sources/training/realrobot_v3_maching_20261202/data_preprocessing.json"
+    },
+    {
+      "path": "dataset_sha256.json",
+      "bytes": 118384,
+      "sha256": "d6efa89bda6d397085fcd33b51c1e4733efd6d94e1c845760195c93989b2843b",
+      "historical_pin_matches": true,
+      "archived_path": "benchmark/sources/training/realrobot_v3_maching_20261202/dataset_sha256.json"
+    },
+    {
+      "path": "extra_models.py",
+      "bytes": 7470,
+      "sha256": "e05bbfec984335719d2f3cf0cec32bb81f0cf3fc10f4b805aa54122437e8a3cf",
+      "historical_pin_matches": true,
+      "archived_path": "benchmark/sources/training/realrobot_v3_maching_20261202/extra_models.py"
+    },
+    {
+      "path": "groot_entry.py",
+      "bytes": 4106,
+      "sha256": "95f3810f87e929b68cfd06f647bf59a6c03b42c796ef319b833d45f8ec49493a",
+      "historical_pin_matches": true,
+      "archived_path": "benchmark/sources/training/realrobot_v3_maching_20261202/groot_entry.py"
+    },
+    {
+      "path": "joint_runtime.py",
+      "bytes": 6400,
+      "sha256": "fbeb7cd633c58a66272cce6771d5ff5c55cf108e49018468a236fb639a93a388",
+      "historical_pin_matches": true,
+      "archived_path": "benchmark/sources/training/realrobot_v3_maching_20261202/joint_runtime.py"
+    },
+    {
+      "path": "joint_train.py",
+      "bytes": 5862,
+      "sha256": "e90e7e2163b1ea30f6017d3d876f1ba70926a1fad2441e5f04717593b17ef0e5",
+      "historical_pin_matches": true,
+      "archived_path": "benchmark/sources/training/realrobot_v3_maching_20261202/joint_train.py"
+    },
+    {
+      "path": "launch.py",
+      "bytes": 21591,
+      "sha256": "bb7ccadaa95d9116cbf865f7ac331a8439cf8717928a1787effecf6c2886ab85",
+      "historical_pin_matches": true,
+      "archived_path": "benchmark/sources/training/realrobot_v3_maching_20261202/launch.py"
+    },
+    {
+      "path": "package_sha256.json",
+      "bytes": 2051,
+      "sha256": "5afa3bb23d451b9903191e074461ddac3cbb00e47a2e5ec67f670ffc9866fcbf",
+      "historical_pin_matches": true,
+      "archived_path": "benchmark/sources/training/realrobot_v3_maching_20261202/package_sha256.json"
+    },
+    {
+      "path": "prepare_data.py",
+      "bytes": 19545,
+      "sha256": "d56fde76fdff3d40e583a6704e870c80c4eab5b2b9c8aff84e49911deb212b44",
+      "historical_pin_matches": true,
+      "archived_path": "benchmark/sources/training/realrobot_v3_maching_20261202/prepare_data.py"
+    },
+    {
+      "path": "psi0_defaults.json",
+      "bytes": 1000,
+      "sha256": "052619964eba7b9861b6ae434796e2c0f81c61c23a170163ac28131122c8f395",
+      "historical_pin_matches": true,
+      "archived_path": "benchmark/sources/training/realrobot_v3_maching_20261202/psi0_defaults.json"
+    },
+    {
+      "path": "qwen_grid_cache.py",
+      "bytes": 5625,
+      "sha256": "a6d534b64bc1f203cc40106f19001b692d2f78c4cf1251e00c4da3ccb38a38bf",
+      "historical_pin_matches": true,
+      "archived_path": "benchmark/sources/training/realrobot_v3_maching_20261202/qwen_grid_cache.py"
+    },
+    {
+      "path": "ram_inputs.py",
+      "bytes": 2899,
+      "sha256": "06dd785479c6a4068c57d230371996bbf65161beddf5063db191a8bcc08bab9b",
+      "historical_pin_matches": true,
+      "archived_path": "benchmark/sources/training/realrobot_v3_maching_20261202/ram_inputs.py"
+    },
+    {
+      "path": "real_data.py",
+      "bytes": 2953,
+      "sha256": "0c753c270baa096a47c44a2d555d8cec8650093964efbeb87872c657501dd897",
+      "historical_pin_matches": true,
+      "archived_path": "benchmark/sources/training/realrobot_v3_maching_20261202/real_data.py"
+    },
+    {
+      "path": "row_equivalence.py",
+      "bytes": 2487,
+      "sha256": "fa96b0795c184632530ea13a072653dd53868171c5ca0aecb7f8b7e77a2000ad",
+      "historical_pin_matches": true,
+      "archived_path": "benchmark/sources/training/realrobot_v3_maching_20261202/row_equivalence.py"
+    },
+    {
+      "path": "runtime_settings.py",
+      "bytes": 630,
+      "sha256": "6b8eed7449d5614da7aeefa70d3236008556a833d18752e722340b1c60bda013",
+      "historical_pin_matches": true,
+      "archived_path": "benchmark/sources/training/realrobot_v3_maching_20261202/runtime_settings.py"
+    },
+    {
+      "path": "source_audit.py",
+      "bytes": 2981,
+      "sha256": "654466519621f4ccfc790a8b68d2833b1a7b560a1fdb06cadf33487d8546d703",
+      "historical_pin_matches": true,
+      "archived_path": "benchmark/sources/training/realrobot_v3_maching_20261202/source_audit.py"
+    },
+    {
+      "path": "source_sha256.json",
+      "bytes": 54025,
+      "sha256": "95464e14b2ad33b8b43894d3c578d517abadcf7d3e660b863e48a40bc5880a35",
+      "historical_pin_matches": true,
+      "archived_path": "benchmark/sources/training/realrobot_v3_maching_20261202/source_sha256.json"
+    },
+    {
+      "path": "train_entry.py",
+      "bytes": 20090,
+      "sha256": "670b972849d6f7185b368f98731dcc756dd56d3c36407a3fef5e71ecf462bc6a",
+      "historical_pin_matches": true,
+      "archived_path": "benchmark/sources/training/realrobot_v3_maching_20261202/train_entry.py"
+    },
+    {
+      "path": "train_gr00t.sh",
+      "bytes": 1198,
+      "sha256": "082a48245105f679071589368bdfcc29b316863460c05c6f30751835048d61fe",
+      "historical_pin_matches": true,
+      "archived_path": "benchmark/sources/training/realrobot_v3_maching_20261202/train_gr00t.sh"
+    },
+    {
+      "path": "train_psi0.sh",
+      "bytes": 7998,
+      "sha256": "20f1acfdf6c18be98777f79fd9258532b2e2ff302d86f565c83270917325db77",
+      "historical_pin_matches": true,
+      "archived_path": "benchmark/sources/training/realrobot_v3_maching_20261202/train_psi0.sh"
+    },
+    {
+      "path": "validate_inputs.py",
+      "bytes": 4521,
+      "sha256": "6a10189fc85b534850f54df6169ec4129c9726b0bd497497ed9b54a147c5bbe7",
+      "historical_pin_matches": true,
+      "archived_path": "benchmark/sources/training/realrobot_v3_maching_20261202/validate_inputs.py"
+    }
+  ],
+  "shared_model_source_manifest": "source/source_sha256.json",
+  "shared_psi0_files": 105,
+  "shared_psi0_files_match_existing_frozen_source": true,
+  "source_bytes_modified": false,
+  "training_validated": false,
+  "real_hardware_connected": false
+}

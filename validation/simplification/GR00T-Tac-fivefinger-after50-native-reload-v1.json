@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_tac_fivefinger_after_50updates_v1",
+  "checkpoint": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_tac_fivefinger_after_50updates_v1/native/final_model",
+  "tensors": 1049,
+  "elements": 3459614848,
+  "dtype_counts": {
+    "torch.bfloat16": 1049
+  },
+  "all_expected_keys_loaded": true,
+  "all_saved_tensors_exact": true,
+  "all_saved_dtypes_retained": true,
+  "all_finite": true,
+  "tactile": true,
+  "encoder_tensors": 10,
+  "fusion_tensors": 8,
+  "processor_class": "Gr00tN1d7Processor",
+  "processor_loaded": true,
+  "old_model_module": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_tac_fivefinger_after_50updates_v1/source/project/jobs/oden_wuji104_newstore50_groot17_40k_20261129_8gpu/code/gr00t/model/__init__.py",
+  "foreign_venv_modules": {},
+  "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+  "verifier_sha256": "e55f71899ff53c039ba9e5786fa540d98e3188cb7152997211bc468d47921da6",
+  "neural_forward": false,
+  "cuda_visible_devices": "1",
+  "cuda_context_initialized": false,
+  "model_tensor_devices": [
+    "cpu"
+  ],
+  "complete_policy_inference_validated": false,
+  "simulation": false,
+  "scoring": false,
+  "real_hardware_connected": false
+}

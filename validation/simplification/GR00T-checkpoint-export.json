@@ -1,0 +1,70 @@
+{
+  "schema": "humanoiddojo-evaluation-export-v1",
+  "model": "GR00T",
+  "suite": "Main",
+  "training_manifest": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/gr00t-two-update/checkpoint-manifest.json",
+  "training_manifest_sha256": "06b5dfe9484e6e3c0417eb793f44602f4d4a6bb07be60a1f684058c4233b1152",
+  "training_report_sha256": "25d1bbeae7b22800893b7e8b8aeaf37d2285fc7957ba6e4a21ae38774370f582",
+  "completed_optimizer_steps": 2,
+  "checkpoint": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/gr00t-export/checkpoint",
+  "model_config": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/gr00t-export/model.json",
+  "files": [
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/gr00t-two-update/train/config.json",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/gr00t-export/checkpoint/config.json",
+      "sha256": "680f2849b2e4196a519e59ffc76017de5454aaceba2310d920a2a0449b31f25f",
+      "bytes": 2336
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/gr00t-two-update/train/model-00001-of-00003.safetensors",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/gr00t-export/checkpoint/model-00001-of-00003.safetensors",
+      "sha256": "4f2c198c002fc7c332c69a92218891b26f44a37a0b59992df4c4ce7d13aeeebe",
+      "bytes": 4986649584
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/gr00t-two-update/train/model-00002-of-00003.safetensors",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/gr00t-export/checkpoint/model-00002-of-00003.safetensors",
+      "sha256": "927b21aad61b2de4350702cbae639e1633054a14a9f4507e0cf86c6251f7fd5c",
+      "bytes": 4970792616
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/gr00t-two-update/train/model-00003-of-00003.safetensors",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/gr00t-export/checkpoint/model-00003-of-00003.safetensors",
+      "sha256": "eb5ba6c9c89c80391c0a0f624e875fdb351abc163ba65ce189e4850a65a6c3ce",
+      "bytes": 2618758696
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/gr00t-two-update/train/model.safetensors.index.json",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/gr00t-export/checkpoint/model.safetensors.index.json",
+      "sha256": "12117379d91d029c5979a585d07ba794001730c9516d6de5512e3dedfee30730",
+      "bytes": 104913
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/gr00t-two-update/train/wandb_config.json",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/gr00t-export/checkpoint/wandb_config.json",
+      "sha256": "02c23d2e3c66e2328f693d0339247f8872b7da5dd3a90c3fd921fcd78341bf97",
+      "bytes": 53
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/gr00t-two-update/train/processor/embodiment_id.json",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/gr00t-export/checkpoint/processor/embodiment_id.json",
+      "sha256": "c8af3d61fe9ca5508c4a5b9e8be6ad4d0d1eb2c68cec76620ea089b894a3ee22",
+      "bytes": 2226
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/gr00t-two-update/train/processor/processor_config.json",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/gr00t-export/checkpoint/processor/processor_config.json",
+      "sha256": "a71108ae0bc0c75a4c7238125becbc1ad425c723c6644e85fc22a6b527ea8754",
+      "bytes": 27429
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/gr00t-two-update/train/processor/statistics.json",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/gr00t-export/checkpoint/processor/statistics.json",
+      "sha256": "fc5f75c27939e00a891dba7e00f4088e42c54aafee45a72ed9bc06e5cb0b2a3a",
+      "bytes": 4314065
+    }
+  ],
+  "transformations": [],
+  "evaluation_reload_validated": false,
+  "statistics_recomputed": false
+}

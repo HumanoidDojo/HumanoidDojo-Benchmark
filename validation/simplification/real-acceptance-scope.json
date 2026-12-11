@@ -1,0 +1,45 @@
+{
+  "schema": "humanoiddojo-real-acceptance-scope-v1",
+  "checked_utc": "2026-12-10T18:07:40.288060+00:00",
+  "upstream": "git@github.com:HumanoidDojo/HumanoidDojo-Benchmark.git",
+  "branch": "main",
+  "commit": "bbe7659c36217ceb8dddc7bd1b8e72df3f73090c",
+  "access": "Authenticated Git SSH fetch; browser fetch unavailable",
+  "real_deployment_and_collection_present": true,
+  "real_training_recipe_present": true,
+  "complete_real4_judge_or_hardware_acceptance_found": false,
+  "task_name_match_paths": [
+    "benchmark/recipes/realrobot_v3_maching_20261202.json",
+    "datasets/v1.0/files.json",
+    "resources/file-destinations.json"
+  ],
+  "reviewed_sources": [
+    "benchmark/sources/models/Psi0/real/README.md",
+    "benchmark/sources/models/Psi0/real/SONIC/DEPLOYMENT.md",
+    "docs",
+    "release",
+    "validation",
+    "tools"
+  ],
+  "download_receipts": {
+    "paths": [
+      "validation/methods-real-download.json",
+      "validation/rc5-real-download.json"
+    ],
+    "actual_scope": "Main H01 30Hz episode0 dataset download; not real-robot acceptance"
+  },
+  "current_user_scope_decision": "Real deployment/collection software startup, offline data checks and training required; scoring and live hardware are not required",
+  "required_suites": [
+    "main",
+    "dex",
+    "tac",
+    "real"
+  ],
+  "real_source_sync_evidence": "validation/simplification/real-source-sync.json",
+  "training_or_hardware_started": false,
+  "previous_user_scope_decision": "Exclude new Real/hardware acceptance; retain original Real sources and metadata without marking accepted",
+  "latest_scope_update_utc": "2026-12-10T18:20:09.622589+00:00",
+  "real_scoring_required": false,
+  "real_live_hardware_required": false,
+  "policy": "resources/acceptance-policy.json"
+}

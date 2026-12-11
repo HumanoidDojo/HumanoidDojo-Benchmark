@@ -1,0 +1,10 @@
+{
+  "schema": "humanoiddojo-added-real-xr1-neural-weight-identity-v1",
+  "weight_file": "/gaozt-test1/guoerxin/guobench/models/XR-1/XR-1-Stage2/model.safetensors",
+  "bytes": 16423335872,
+  "sha256": "9ad846e3601d2449bfd9038e88a779c3b9e72947f69e956e761c74f58a3c95ce",
+  "full_file_checksum_computed": true,
+  "report": "Real-XR1-added-native-neural-v2.json",
+  "report_sha256": "d9f9761b857c6dd29d065b259d6f51e72c708580cb8bb569d38752e326e51347",
+  "gpu_used_for_checksum": false
+}

@@ -1,0 +1,49 @@
+{
+  "schema": "humanoiddojo-original-wuji-model-source-binding-v1",
+  "status": "passed_source_and_path_scope_only",
+  "profiles": [
+    {
+      "profile": "XR1-wuji",
+      "original_source_files_verified": 107,
+      "bundled_source": "/media/ale4638/My PSSD/WorkSpace/HumanoidDojo-Benchmark/portable/conda_training/specialized/postdit/inference_source/xr1",
+      "original_source_bytes": 1308100,
+      "source_binding_only": true,
+      "task_binding": {
+        "version": "xr1-original-missing-prompts-binding-v1",
+        "retained_original_aliases": [
+          "ODEN"
+        ],
+        "added_prompt_aliases": [
+          "S02",
+          "S03",
+          "COFFEE"
+        ],
+        "source_sha256": "2636c7a44c178beda212e40520b4950ff38bc4f68776613bf77ebad140e15c93",
+        "source_fields_used": [
+          "prompt"
+        ],
+        "source_original_oden_ignored": true,
+        "scenes_initial_states_or_model_hashes_replaced": false,
+        "scope": "Explicit new missing-task prompt binding; original frozen ODEN/profile files remain byte unchanged. Not original four-task runtime equivalence."
+      },
+      "neural_model_constructed": false,
+      "model_weights_loaded": false
+    },
+    {
+      "profile": "Psi0-wuji",
+      "original_source_files_verified": 108,
+      "bundled_source": "/media/ale4638/My PSSD/WorkSpace/HumanoidDojo-Benchmark/portable/conda_training/specialized/postdit/inference_source/psi0",
+      "original_source_bytes": 1284290,
+      "source_binding_only": true,
+      "task_binding": null,
+      "neural_model_constructed": false,
+      "model_weights_loaded": false
+    }
+  ],
+  "source_provenance_sha256": "6831da7e12680151e0015a029cc671fd6087ef9534a124981f8dd52e72c183d5",
+  "binding_module_sha256": "6f479847b924a1eaaa91c0c23fdbd71a4a0d760b449b90be0be099bb026eb2fe",
+  "gpu_used": false,
+  "ml_packages_imported": false,
+  "closed_loop_accepted": false,
+  "scope": "All215 exact original XR/Psi source/license files verified and actual original policy definitions imported with bundled CODE binding. XR retains existing ODEN unchanged and adds only three missing prompt fields from originalr02 source; original scenes/initial/model hashes not imported. No neural model/weight/forward."
+}

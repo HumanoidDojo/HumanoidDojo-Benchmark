@@ -1,0 +1,22 @@
+{
+  "schema": "humanoiddojo-publication-doc-redactions-v1",
+  "reference_commit": "bbe7659c36217ceb8dddc7bd1b8e72df3f73090c",
+  "redactions": [
+    {
+      "path": "benchmark/sources/models/pi05/external/lerobot/README.md",
+      "before_sha256": "04cb0f18066c8d591b81b88a8bc403c76f0493473a2eb5952aa822b37e1de4c5",
+      "after_sha256": "e04aa10652db524b6236e1afb7e4d3dd59793363596f0f4f7aaae7fb6138517d",
+      "removed_parameters": [
+        {
+          "name": "token",
+          "count": 1
+        },
+        {
+          "name": "X-Amz-Signature",
+          "count": 1
+        }
+      ],
+      "non_executable_doc_only": true
+    }
+  ]
+}

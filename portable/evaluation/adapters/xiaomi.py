@@ -5,6 +5,7 @@ from pathlib import Path
 import shutil
 import sys
 from common import EpisodePolicy, resource, seed_torch, replace_once
+from paths import path, scratch
 
 
 def create_policy(config):
@@ -13,8 +14,8 @@ def create_policy(config):
 
 class XiaomiPolicy(EpisodePolicy):
     def __init__(self, config):
-        source = Path('/tmp/xiaomi-source')
-        shutil.copytree('/model-source', source)
+        source = scratch(config, 'xiaomi-source')
+        shutil.copytree(path(config, 'source', '/model-source'), source)
         qwen = str(resource(config, 'qwen'))
         for rel in ('mibot/models/VLA/XR1.py', 'mibot/data/collate/custom_collate.py'):
             replace_once(source/rel, '"Qwen/Qwen3-VL-4B-Instruct"', repr(qwen))

@@ -1,0 +1,154 @@
+{
+  "passed": true,
+  "policy": "Beijing Open-X-Humanoid XR-1",
+  "canonical_model": "XR1",
+  "suite": "Real",
+  "original_recipe_state_dim": 46,
+  "checkpoint": "/gaozt-test1/guoerxin/guobench/alt/XR-1/real_priority_machingV2_20261205/q-real-1d952ee7e0b6-r04/final_model",
+  "checkpoint_step": 40000,
+  "existing_checkpoint_not_fresh_training": true,
+  "strict_reload": {
+    "passed": true,
+    "tensors": 815,
+    "all_saved_tensors_exact": true,
+    "all_saved_dtypes_retained": true,
+    "dtype_counts": {
+      "torch.bfloat16": 815
+    },
+    "ignored_keys": 0,
+    "new_expansions": 0,
+    "architecture_saved_config_matches": true,
+    "actual_existing_step": 40000,
+    "native_builder": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xr1_original_real46_cpu_v2/source/project/jobs/real_priority_3models_20261205/xr1/native/h01_training.py",
+    "nonpersistent_buffers": {
+      "stage2_model.paligemma_with_expert.paligemma.vision_tower.vision_model.embeddings.position_ids": {
+        "dtype": "torch.int64",
+        "shape": [
+          1,
+          256
+        ]
+      },
+      "stage2_model.paligemma_with_expert.paligemma.language_model.model.rotary_emb.inv_freq": {
+        "dtype": "torch.float32",
+        "shape": [
+          128
+        ]
+      },
+      "stage2_model.paligemma_with_expert.gemma_expert.model.rotary_emb.inv_freq": {
+        "dtype": "torch.float32",
+        "shape": [
+          128
+        ]
+      }
+    },
+    "global_bf16_module_cast": false,
+    "original_parameter_dtypes_preserved": true,
+    "source_loading_report": {
+      "matched_tensors": 815,
+      "expanded_projections": [],
+      "unused_stage1_and_latent_supervision_tensors": 0,
+      "stage1_supervised": false,
+      "state_dim": 46,
+      "action_dim": 78,
+      "total_parameters": 3614919486,
+      "trainable_parameters": 3614919486
+    }
+  },
+  "cases": [
+    {
+      "raw_index": 0,
+      "episode": 0,
+      "frame": 0,
+      "prompt": "Open the drawer in front of you and take out the small toy.",
+      "state_shape": [
+        46
+      ],
+      "image_sha256": "d410b2544889c377fa2caa772e2d9783f05612512901b47370c0e1e95c68b151",
+      "state_sha256": "9c1a3ff5fba6b0e3ffd553ddb576957a29e63f58a273fbb661a055f12eb9e67f",
+      "action_shape": [
+        30,
+        78
+      ],
+      "action_sha256": "a2488e9ef99cacb3ff19eb15a86f5f4e9803f680ecd5cdf4545cddfde493e61e",
+      "all_finite": true,
+      "repeat_max_abs": 0.0
+    },
+    {
+      "raw_index": 30738,
+      "episode": 50,
+      "frame": 0,
+      "prompt": "Walk forward, kneel on one knee, and pick up the toy on the box. Turn around to the right, walk forward, and place the toy in the basket.",
+      "state_shape": [
+        46
+      ],
+      "image_sha256": "223c12f475bcf478c3a90dd58974fc355b4ec3b23f432f0770ab252a9c2363be",
+      "state_sha256": "89aeecee770e238ebdae5e5e5ed4409e597a9aee9c86b4fd465c0f4168842bf4",
+      "action_shape": [
+        30,
+        78
+      ],
+      "action_sha256": "cad94c0863092443662b58cd62cdaa6089ad20b1e12fbaedb14ca63593f64d60",
+      "all_finite": true,
+      "repeat_max_abs": 0.0
+    },
+    {
+      "raw_index": 72613,
+      "episode": 100,
+      "frame": 0,
+      "prompt": "pick the pillow, step back , ptut it on the chair",
+      "state_shape": [
+        46
+      ],
+      "image_sha256": "f61bb1e61b2c3093d196449b3ab60f197c911321d1e3c54cdf6c88849cf28552",
+      "state_sha256": "fe7eecbc556d4dabcbb9820a656cc77d9816db22b9f5de0a5489585d4b207e68",
+      "action_shape": [
+        30,
+        78
+      ],
+      "action_sha256": "21666e9e3fa932f169bd418f0baf6c0fbce894325d45325a52a561c7100a74e1",
+      "all_finite": true,
+      "repeat_max_abs": 0.0
+    },
+    {
+      "raw_index": 127264,
+      "episode": 150,
+      "frame": 0,
+      "prompt": "pick up the bottle on the desk, step on the pedal and throw the bottle into the trash bin.",
+      "state_shape": [
+        46
+      ],
+      "image_sha256": "bfb88d37afe78736feaab45672b7eb75df2b9cadefd659652545b0eb2ec41570",
+      "state_sha256": "37fc09af18e627bab9ea56bcb3ed0365ed00830088f116ea4846c3bdda507699",
+      "action_shape": [
+        30,
+        78
+      ],
+      "action_sha256": "2669240fbf3f5680b9ab368baa19b0d006b47cb8cbf8e4cdaeb380368d0f710a",
+      "all_finite": true,
+      "repeat_max_abs": 0.0
+    }
+  ],
+  "full_native_physical_action_dim": 78,
+  "horizon": 30,
+  "sampling_steps": 10,
+  "normalization": "Original saved mean/std; float32 stats and native minimum std1e-6",
+  "parameter_dtype_counts": {
+    "torch.bfloat16": 815
+  },
+  "inference": "original native select_action with saved dtypes; original XR40k BF16 AMP sampler convention",
+  "dedicated_real_deployment_equivalence_claim": false,
+  "complete_native_neural_inference": true,
+  "optimizer_created": false,
+  "optimizer_updates": 0,
+  "fresh_training_validated": false,
+  "checkpoint_write": false,
+  "cuda_visible_devices": "1",
+  "cuda_device_count": 1,
+  "peak_cuda_allocated_gib": 6.753322601318359,
+  "peak_cuda_reserved_gib": 6.76171875,
+  "elapsed_seconds": 64.11642129905522,
+  "foreign_venv_modules": {},
+  "hardware_connected": false,
+  "scoring": false,
+  "inference_module_sha256": "1b911ffc4c3c171188795734f4e78a30936447028bb45f698cdeb79a516bb08b"
+}

@@ -1,0 +1,380 @@
+[
+  {
+    "task": "ODEN",
+    "index": 187,
+    "source_prompt": "Walk forward to the oden cooker and turn left. Pinch the bamboo stick of the beef meatball skewer in the lower-right corner of the target compartment and lift it. Place it into the red paper tube on the right-hand side",
+    "original_profile_prompt": "\u5939\u4f4f\u76ee\u6807\u683c\u53f3\u4e0b\u89d2\u725b\u8089\u4e38\u4e32\u7684\u7af9\u7b7e\u5e76\u63d0\u8d77\uff0c\u7a33\u5b9a\u4fdd\u6301 1 \u79d2\uff1b\u53ef\u7ee7\u7eed\u653e\u5165\u65c1\u8fb9\u7684\u7ea2\u8272\u7eb8\u7b52\u3002\u5f53\u524d\u81ea\u52a8\u5224\u5b9a\u4ec5\u4e3a\u6307\u5b9a\u4e32\u7684\u6293\u53d6\u6d4b\u8bd5\u3002",
+    "task_configuration_source": "frozen_profile",
+    "source_prompt_matches_profile": false,
+    "rgb_sha256": "9cdbba5d472d44af19cf7583f8faf593ce7aba16f9edab642ccf7daf310000d3",
+    "state_sha256": "e0b8e34d6ddaab4fc689c7c942ee4deffc639f9e3eae8157e7dd95cd9f222bed",
+    "modes": {
+      "real": {
+        "action_sha256": "b543226dc46a634e6114ddc89a0ea5d761642001f94e95a753afb9017c1388d1",
+        "shape": [
+          64,
+          104
+        ],
+        "finite": true,
+        "tactile_encoder_calls": [
+          {
+            "shape": [
+              1,
+              2,
+              1,
+              24,
+              32
+            ],
+            "sum": 0.16916710138320923,
+            "nonzero": 10
+          }
+        ],
+        "original_presence_argument": "original_all_true"
+      },
+      "repeat": {
+        "action_sha256": "b543226dc46a634e6114ddc89a0ea5d761642001f94e95a753afb9017c1388d1",
+        "shape": [
+          64,
+          104
+        ],
+        "finite": true,
+        "tactile_encoder_calls": [
+          {
+            "shape": [
+              1,
+              2,
+              1,
+              24,
+              32
+            ],
+            "sum": 0.16916710138320923,
+            "nonzero": 10
+          }
+        ],
+        "original_presence_argument": "original_all_true"
+      },
+      "zero": {
+        "action_sha256": "51b39b3e57c5a008c9559958eab06d7b0ecaa9b0748bf4776b6c21766a8ef819",
+        "shape": [
+          64,
+          104
+        ],
+        "finite": true,
+        "tactile_encoder_calls": [
+          {
+            "shape": [
+              1,
+              2,
+              1,
+              24,
+              32
+            ],
+            "sum": 0.0,
+            "nonzero": 0
+          }
+        ],
+        "original_presence_argument": "original_all_true"
+      },
+      "masked": {
+        "action_sha256": "ac7f68a0f44ad8f4a48b20ba7823b84ce5b931920d0628b2811853ea13a3a2de",
+        "shape": [
+          64,
+          104
+        ],
+        "finite": true,
+        "tactile_encoder_calls": [
+          {
+            "shape": [
+              1,
+              2,
+              1,
+              24,
+              32
+            ],
+            "sum": 0.16916710138320923,
+            "nonzero": 10
+          }
+        ],
+        "original_presence_argument": "all_false"
+      },
+      "masked_zero": {
+        "action_sha256": "ac7f68a0f44ad8f4a48b20ba7823b84ce5b931920d0628b2811853ea13a3a2de",
+        "shape": [
+          64,
+          104
+        ],
+        "finite": true,
+        "tactile_encoder_calls": [
+          {
+            "shape": [
+              1,
+              2,
+              1,
+              24,
+              32
+            ],
+            "sum": 0.0,
+            "nonzero": 0
+          }
+        ],
+        "original_presence_argument": "all_false"
+      }
+    },
+    "repeat_max_abs": 0.0,
+    "real_zero_max_abs": 0.007195591926574707,
+    "masked_maskedzero_max_abs": 0.0,
+    "actual_tactile_nonzero": 10
+  },
+  {
+    "task": "S02",
+    "index": 22819,
+    "source_prompt": "Walk forward to the grill and turn left. Grasp the bamboo stick of the rightmost sausage skewer. Lift the skewer off the sausage grill and place it in the tray on the right.",
+    "original_profile_prompt": "\u6293\u4f4f\u64cd\u4f5c\u4fa7\u6700\u53f3\u624b\u70e4\u80a0\u4e32\u7684\u7af9\u7b7e\uff0c\u5c06\u8be5\u4e32\u4ece\u70e4\u80a0\u673a\u63d0\u8d77\uff0c\u653e\u5165\u53f3\u4fa7\u9521\u7eb8\u76d8\uff0c\u677e\u624b\u540e\u7a33\u5b9a\u505c\u7559 2 \u79d2\u3002",
+    "task_configuration_source": "frozen_profile",
+    "source_prompt_matches_profile": false,
+    "rgb_sha256": "06dfa3ce8773ca16ba56b716cc06d77dacf0fa96e72a34ee6dbb9d265bf52bfd",
+    "state_sha256": "c2ae9cdb6c188994c2021f80f775eccdb905d16e885f85b7e8a9f9f44f401074",
+    "modes": {
+      "real": {
+        "action_sha256": "d9064e77f39be194bf23f05077525b6ecbf03bc37c469d6fae2e45a008a91e7a",
+        "shape": [
+          64,
+          104
+        ],
+        "finite": true,
+        "tactile_encoder_calls": [
+          {
+            "shape": [
+              1,
+              2,
+              1,
+              24,
+              32
+            ],
+            "sum": 0.23287346959114075,
+            "nonzero": 2
+          }
+        ],
+        "original_presence_argument": "original_all_true"
+      },
+      "repeat": {
+        "action_sha256": "d9064e77f39be194bf23f05077525b6ecbf03bc37c469d6fae2e45a008a91e7a",
+        "shape": [
+          64,
+          104
+        ],
+        "finite": true,
+        "tactile_encoder_calls": [
+          {
+            "shape": [
+              1,
+              2,
+              1,
+              24,
+              32
+            ],
+            "sum": 0.23287346959114075,
+            "nonzero": 2
+          }
+        ],
+        "original_presence_argument": "original_all_true"
+      },
+      "zero": {
+        "action_sha256": "b29c3a480f4b149c9359e6c10427b0fd51361d006c8ff1c0e51201af5eea4816",
+        "shape": [
+          64,
+          104
+        ],
+        "finite": true,
+        "tactile_encoder_calls": [
+          {
+            "shape": [
+              1,
+              2,
+              1,
+              24,
+              32
+            ],
+            "sum": 0.0,
+            "nonzero": 0
+          }
+        ],
+        "original_presence_argument": "original_all_true"
+      },
+      "masked": {
+        "action_sha256": "42cf324439b603758b5c1d66962b6c83ff50dc29b74e45f2a3c1409bfc2f1f0d",
+        "shape": [
+          64,
+          104
+        ],
+        "finite": true,
+        "tactile_encoder_calls": [
+          {
+            "shape": [
+              1,
+              2,
+              1,
+              24,
+              32
+            ],
+            "sum": 0.23287346959114075,
+            "nonzero": 2
+          }
+        ],
+        "original_presence_argument": "all_false"
+      },
+      "masked_zero": {
+        "action_sha256": "42cf324439b603758b5c1d66962b6c83ff50dc29b74e45f2a3c1409bfc2f1f0d",
+        "shape": [
+          64,
+          104
+        ],
+        "finite": true,
+        "tactile_encoder_calls": [
+          {
+            "shape": [
+              1,
+              2,
+              1,
+              24,
+              32
+            ],
+            "sum": 0.0,
+            "nonzero": 0
+          }
+        ],
+        "original_presence_argument": "all_false"
+      }
+    },
+    "repeat_max_abs": 0.0,
+    "real_zero_max_abs": 0.0065149664878845215,
+    "masked_maskedzero_max_abs": 0.0,
+    "actual_tactile_nonzero": 2
+  },
+  {
+    "task": "S03",
+    "index": 56833,
+    "source_prompt": "Start in front of the short side of the counter. Pick up the dustpan with your left hand and the broom with your right hand. Turn around to your right and walk to the white table to the right of your initial facing direction. Sweep the white paper ball into the dustpan.",
+    "original_profile_prompt": "\u4ece\u67dc\u53f0\u77ed\u8fb9\u524d\u51fa\u53d1\uff0c\u5de6\u624b\u62ff\u8d77\u7c38\u7b95\u3001\u53f3\u624b\u62ff\u8d77\u626b\u5e1a\uff0c\u8f6c\u8eab\u8d70\u5230\u521d\u59cb\u671d\u5411\u53f3\u624b\u8fb9\u7684\u767d\u8272\u684c\u5b50\uff0c\u5c06\u767d\u8272\u7eb8\u56e2\u626b\u5165\u7c38\u7b95\u5e76\u7a33\u5b9a\u4fdd\u6301 1 \u79d2\u3002",
+    "task_configuration_source": "frozen_profile",
+    "source_prompt_matches_profile": false,
+    "rgb_sha256": "cf45c8c4959b4e6ec4963f77773ee9ec967317a232d523a3863156001eb78324",
+    "state_sha256": "45b8276f74565129c0cabb61f3570621a94d296bf2ef24f3bdeeaedeef0457ed",
+    "modes": {
+      "real": {
+        "action_sha256": "a47e3e9a24031f333c67b83467276b4404083204b53271d4d03f5d1153c31045",
+        "shape": [
+          64,
+          104
+        ],
+        "finite": true,
+        "tactile_encoder_calls": [
+          {
+            "shape": [
+              1,
+              2,
+              1,
+              24,
+              32
+            ],
+            "sum": 0.6014329195022583,
+            "nonzero": 25
+          }
+        ],
+        "original_presence_argument": "original_all_true"
+      },
+      "repeat": {
+        "action_sha256": "a47e3e9a24031f333c67b83467276b4404083204b53271d4d03f5d1153c31045",
+        "shape": [
+          64,
+          104
+        ],
+        "finite": true,
+        "tactile_encoder_calls": [
+          {
+            "shape": [
+              1,
+              2,
+              1,
+              24,
+              32
+            ],
+            "sum": 0.6014329195022583,
+            "nonzero": 25
+          }
+        ],
+        "original_presence_argument": "original_all_true"
+      },
+      "zero": {
+        "action_sha256": "07fb4aec17cac79b47ff331725f841e575224944753b051c4269403b5359a54f",
+        "shape": [
+          64,
+          104
+        ],
+        "finite": true,
+        "tactile_encoder_calls": [
+          {
+            "shape": [
+              1,
+              2,
+              1,
+              24,
+              32
+            ],
+            "sum": 0.0,
+            "nonzero": 0
+          }
+        ],
+        "original_presence_argument": "original_all_true"
+      },
+      "masked": {
+        "action_sha256": "010b7cd59ce0a43a673c25c3193e32caa49d80621bdc4248e3a088a4481146ad",
+        "shape": [
+          64,
+          104
+        ],
+        "finite": true,
+        "tactile_encoder_calls": [
+          {
+            "shape": [
+              1,
+              2,
+              1,
+              24,
+              32
+            ],
+            "sum": 0.6014329195022583,
+            "nonzero": 25
+          }
+        ],
+        "original_presence_argument": "all_false"
+      },
+      "masked_zero": {
+        "action_sha256": "010b7cd59ce0a43a673c25c3193e32caa49d80621bdc4248e3a088a4481146ad",
+        "shape": [
+          64,
+          104
+        ],
+        "finite": true,
+        "tactile_encoder_calls": [
+          {
+            "shape": [
+              1,
+              2,
+              1,
+              24,
+              32
+            ],
+            "sum": 0.0,
+            "nonzero": 0
+          }
+        ],
+        "original_presence_argument": "all_false"
+      }
+    },
+    "repeat_max_abs": 0.0,
+    "real_zero_max_abs": 0.006852388381958008,
+    "masked_maskedzero_max_abs": 0.0,
+    "actual_tactile_nonzero": 25
+  }
+]

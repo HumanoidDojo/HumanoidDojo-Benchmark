@@ -1,0 +1,10 @@
+{
+  "path": "psi0-postdit-fourtask-prompts.json",
+  "bytes": 2789,
+  "sha256": "60a89bf7534d2f30aec8e4907730c487871b5eb2f2215c48c6fd284bb134a741",
+  "model": "Psi0",
+  "architecture": "bench2dex_postdit",
+  "source": "Original run_config dataset paths and stored CLIP cache",
+  "deployment_initial_state_bank_assumed": false,
+  "scope": "Prompt-only source admission for original979-tensor postdit checkpoint, separate from olderChinese concat profile."
+}

@@ -1,0 +1,33 @@
+{
+  "schema": "humanoiddojo-old-gr-real-default-normalization-v1",
+  "passed": true,
+  "original_build_config_used": true,
+  "use_percentiles": true,
+  "mean_std_embedding_keys": null,
+  "checks": [
+    {
+      "clip_outliers": false,
+      "frames": 158911,
+      "episodes": 160,
+      "normalized_state_action_exact": true,
+      "max_abs": 0
+    },
+    {
+      "clip_outliers": true,
+      "frames": 158911,
+      "episodes": 160,
+      "normalized_state_action_exact": true,
+      "max_abs": 0
+    }
+  ],
+  "live_metadata_byte_comparison_passed": false,
+  "metadata_stats_rewritten": false,
+  "model_constructed": false,
+  "neural_forward": false,
+  "optimizer_updates": 0,
+  "cuda_initialized": false,
+  "original_train_source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/GR00T_real_fivefinger_cpu_v1/source/project/jobs/dex_real_fourmodels_16runs_20261204/groot/train.py",
+  "normalizer_source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/GR00T_real_fivefinger_cpu_v1/source/project/jobs/oden_wuji104_newstore50_groot17_40k_20261129_8gpu/code/gr00t/data/state_action/state_action_processor.py",
+  "normalizer_sha256": "0151dd0bb6cb727fd401bf78121efc532e7184f2575e6ef25294085f629ac145",
+  "scope": "All rows through the original default state/action normalization; no model forward, pixel or long-training conclusion."
+}

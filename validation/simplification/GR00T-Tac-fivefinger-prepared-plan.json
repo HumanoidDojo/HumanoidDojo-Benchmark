@@ -1,0 +1,144 @@
+{
+  "schema": "humanoiddojo-native-v4-paired-acceptance-plan-v1",
+  "model": "GR00T",
+  "suite": "Tac",
+  "variant": "fivefinger",
+  "group": "fivefinger_tactile",
+  "state_dim": 72,
+  "action_dim": 104,
+  "horizon": 64,
+  "seed": 292285,
+  "global_batch": 128,
+  "micro_batch": 4,
+  "gradient_accumulation": 4,
+  "scheduler_steps": 40000,
+  "optimizer_updates": 2,
+  "runner": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/toolkit/native_v4_cpu_retry/run.py",
+  "runner_sha256": "90f8d68c810b0e90ec84f79bcc5544156e189dbd14d6826c8fb3cbabedcde7a9",
+  "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+  "contacts": [
+    {
+      "index": 311,
+      "episode": 0,
+      "frame": 311,
+      "tactile_shape": [
+        2,
+        1,
+        24,
+        32
+      ],
+      "tactile_nonzero": 8,
+      "tactile_sum": 0.32176434993743896,
+      "tactile_max": 0.07662264257669449,
+      "tactile_sha256": "cf3d86b6242da323ea4a48c428dd838d126dc1ca4d3e89223b14ab626ad764ce"
+    },
+    {
+      "index": 38030,
+      "episode": 50,
+      "frame": 272,
+      "tactile_shape": [
+        2,
+        1,
+        24,
+        32
+      ],
+      "tactile_nonzero": 2,
+      "tactile_sum": 0.22554627060890198,
+      "tactile_max": 0.19207440316677094,
+      "tactile_sha256": "78901e7f3ff83e47801bf7f12cbe0c5a36e3607b6a87c6f915539fd6a7cb1a33"
+    },
+    {
+      "index": 94804,
+      "episode": 100,
+      "frame": 1209,
+      "tactile_shape": [
+        2,
+        1,
+        24,
+        32
+      ],
+      "tactile_nonzero": 41,
+      "tactile_sum": 0.6702547669410706,
+      "tactile_max": 0.05232875049114227,
+      "tactile_sha256": "7f4f62e92854b6ac4ccc89a520ea94a201297c799b1dee3dfcc959214f2c4e8a"
+    },
+    {
+      "index": 160636,
+      "episode": 150,
+      "frame": 1000,
+      "tactile_shape": [
+        2,
+        1,
+        24,
+        32
+      ],
+      "tactile_nonzero": 11,
+      "tactile_sum": 0.01719951443374157,
+      "tactile_max": 0.0037943029310554266,
+      "tactile_sha256": "840a07592550fb266ae4bb5fa4ff5139b1c9d7da68c2abcd08a0f719a9db1c27"
+    }
+  ],
+  "training_started": false,
+  "gpu_reserved": false,
+  "requires_parent_gpu_window": true,
+  "checks_in_original_worker": [
+    "all 8 ranks real encoder gradients and BF16 visible parameter updates",
+    "original full-FP32 first-CNN master update audit",
+    "same-noise real/zero/masked tactile loss ablation on nonzero contact positions",
+    "strict encoder component roundtrip",
+    "native final_model and saved processor"
+  ],
+  "pending_checks": [
+    "paired tensor comparison",
+    "native complete model reload including fusion"
+  ],
+  "commands": {
+    "before": [
+      "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/bin/python",
+      "-B",
+      "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/toolkit/native_v4_cpu_retry/run.py",
+      "--model",
+      "GR00T",
+      "--suite",
+      "tac",
+      "--variant",
+      "fivefinger",
+      "--env-prefix",
+      "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t",
+      "--legacy-root",
+      "/gaozt-test1/guoerxin/guobench",
+      "--prepared-data",
+      "/gaozt-test1/guoerxin/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz",
+      "--steps",
+      "2",
+      "--gpus",
+      "0,1,2,3,4,5,6,7",
+      "--output",
+      "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_tac_fivefinger_before_2updates_v1",
+      "--reference-original"
+    ],
+    "after": [
+      "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/bin/python",
+      "-B",
+      "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/toolkit/native_v4_cpu_retry/run.py",
+      "--model",
+      "GR00T",
+      "--suite",
+      "tac",
+      "--variant",
+      "fivefinger",
+      "--env-prefix",
+      "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t",
+      "--legacy-root",
+      "/gaozt-test1/guoerxin/guobench",
+      "--prepared-data",
+      "/gaozt-test1/guoerxin/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz",
+      "--steps",
+      "2",
+      "--gpus",
+      "0,1,2,3,4,5,6,7",
+      "--output",
+      "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_tac_fivefinger_after_2updates_v1"
+    ]
+  }
+}

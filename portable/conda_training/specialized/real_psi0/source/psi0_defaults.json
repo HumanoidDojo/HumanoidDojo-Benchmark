@@ -1,0 +1,31 @@
+{
+  "root": "/gaozt-test1/guoerxin/guobench/models/Psi0",
+  "python": "/gaozt-test1/guoerxin/guobench/models/Psi0/.venv-psi/bin/python",
+  "entry_script": "train_psi0.sh",
+  "backend": "torch_ddp",
+  "global_batch": 128,
+  "per_gpu_batch": 16,
+  "action_horizon": 30,
+  "state_dim": 45,
+  "action_dim": 80,
+  "learning_rate": 0.0001,
+  "trainable_scope": "action_header",
+  "data_kind": "psi0",
+  "pretrained": "/gaozt-test1/guoerxin/guobench/models/Psi0/psi0/postpre.sonic1.0.unifolm.2609092156.40k",
+  "output_root": "/gaozt-test1/guoerxin/guobench/alt/Psi0/realrobot_v3_20261202",
+  "final_weight": "checkpoints/ckpt_40000/model.safetensors",
+  "data_workers": 4,
+  "batch_policy": "fixed_128",
+  "data_worker_scope": "per_gpu",
+  "startup_validation_steps": 0,
+  "source_fps": 30,
+  "training_group": "real_robot",
+  "gpus_per_experiment": 8,
+  "steps": 40000,
+  "prefetch_factor": 2,
+  "qwen_grid_cache": true,
+  "video_cache": {
+    "storage": "host_ram",
+    "verify_source_bytes": true
+  }
+}

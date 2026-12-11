@@ -1,0 +1,101 @@
+{
+  "schema": "humanoiddojo-real-four-task-data-acceptance-v1",
+  "status": "passed",
+  "tasks": [
+    "drawer_pick_toy",
+    "kneel_pick_toy_to_basket",
+    "place_cushion_on_chair",
+    "throw_trash_long_dis"
+  ],
+  "episodes": 200,
+  "frames": 187929,
+  "fps": 30,
+  "state_dim": 46,
+  "action_dim": 78,
+  "all_numeric_finite": true,
+  "all_numeric_fields_checked": true,
+  "video_count": 200,
+  "video_frames_fully_decoded": 187929,
+  "all_videos_fully_cpu_decoded": true,
+  "input_identities_sha256": "07c7abbd43e0c1a4354dbfa73d7b292ead95079a44d827e44e419735aa53c0da",
+  "episode_checks_sha256": "b846caad3facbadab7219409cf1cf3dd1e5e8c744d02660a54a2ac5f0a7144c2",
+  "video_checks_sha256": "f06be69a13bef42ce26d12eaf43578e1129c3f80a8aacebaab5905c6ddffe237",
+  "converter_comparison": {
+    "status": "passed",
+    "original_converter_sha256": "6e851561ef6d025180f8ca07ecb390041df0d6e511968b2f7eaffe9b1878c902",
+    "common_sha256": "bd25e9d91fe06a2498dce6cb716a31a494f1e36502a18149c72ac1cfdd608bd5",
+    "provenance_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+    "files": 1009,
+    "episodes": 200,
+    "fps": 30,
+    "state_dim": 46,
+    "action_dim": 78,
+    "original_input_identities_unchanged": true,
+    "canonical_state_info_sha256": "0faa74d9889cac693dad885af4cfc8fa0c4e81f27d76a129687089d63ae5d107",
+    "split_changed": false,
+    "resampling": false,
+    "scope": "Unchanged original native V4 real data converter vs restored source, same interpreter and Dataset.v4 input; only SOURCE/JOB paths rebound to private outputs."
+  },
+  "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:21:38) [GCC 14.3.0]",
+  "numpy": "1.26.4",
+  "pyarrow": "23.0.1",
+  "ffmpeg_version": "ffmpeg version 4.4.2-0ubuntu0.22.04.1 Copyright (c) 2000-2021 the FFmpeg developers",
+  "ffprobe_version": "ffprobe version 4.4.2-0ubuntu0.22.04.1 Copyright (c) 2007-2021 the FFmpeg developers",
+  "source_sha256": "89f500ccb47fcfb1024556e6a718ecadff44f5b8f4d539b5ed2cfd131117d87d",
+  "original_data_write_operations": false,
+  "original_source_write_operations": false,
+  "hardware_connected": false,
+  "model_imported": false,
+  "gpu_used": false,
+  "scoring_performed": false,
+  "split_changed": false,
+  "resampling": false,
+  "training_accepted": false,
+  "scope": "All existing four-task 30 Hz numeric frames and videos, with optional unchanged native converter parity; no model/training, hardware, or Real scoring acceptance.",
+  "per_task": [
+    {
+      "task": "drawer_pick_toy",
+      "episodes": 50,
+      "frames": 30738
+    },
+    {
+      "task": "kneel_pick_toy_to_basket",
+      "episodes": 50,
+      "frames": 41875
+    },
+    {
+      "task": "place_cushion_on_chair",
+      "episodes": 50,
+      "frames": 54651
+    },
+    {
+      "task": "throw_trash_long_dis",
+      "episodes": 50,
+      "frames": 60665
+    }
+  ],
+  "published_dataset_identity": {
+    "status": "passed",
+    "checked": 424,
+    "mismatches": [],
+    "snapshot_id": "HumanoidDojo-Dataset.v4-sha256-c7b231a194bce8e3",
+    "published_content_sha256": "c7b231a194bce8e32ebf663f590449cb2f5d0c7d893885a31aba3e9cb4a7d71c",
+    "manifest_sha256": "0196c11924c95b1f53b1205722b2807807662f3601f94b3b49940f566cd7de81",
+    "scope": "All raw Real source metadata/parquet/video identities checked against independently frozen published dataset manifest."
+  },
+  "converter_comparison_counts": {
+    "exact_file_sha256": 803,
+    "exact_json_except_explicit_private_prefix_and_prepared_wall_clock": 6,
+    "same_original_video_symlink": 200
+  },
+  "reference_relocation_verified": true,
+  "canonical_state_resource_explicitly_bound": true,
+  "tests": {
+    "command": "python -I -B tests/test_real_data.py",
+    "tests": 4,
+    "status": "passed",
+    "scope": "NaN/index corruption rejection, real full-video frame mismatch rejection, output separation, relocated original source and self/changed reference rejection."
+  },
+  "full_report": "reports/acceptance/real-data-v2/verification.json",
+  "full_report_sha256": "acb6bbe11cd4d48dc638838fd884bd928ad436cbd0b0bb829b9e5e9fffed9eb7"
+}

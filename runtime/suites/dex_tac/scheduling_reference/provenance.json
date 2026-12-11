@@ -1,0 +1,66 @@
+{
+  "schema": "humanoiddojo-original-wuji-scheduling-source-v1",
+  "files": [
+    {
+      "path": "XR1/scene.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xr1_bench2dex_40000_20261204/scene.py",
+      "bytes": 15350,
+      "sha256": "90dc712f98793b60d265e8bf870fe335d1d4cfce7bab4e0f60353fba4e9fdde9"
+    },
+    {
+      "path": "Psi0/scene.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_psi0_40000_20261202/scene.py",
+      "bytes": 15083,
+      "sha256": "0eca5f30f31ca0b19fbd14add1420dc796838f013a1c2de32bcf3a00c2073d9d"
+    },
+    {
+      "path": "FastWAM/scene.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_without_tac_S04_5trials_20261207/scene.py",
+      "bytes": 17083,
+      "sha256": "58145fdbb65f422a213ba68820616d9f18a6fd2072edffa245fd90d924856587"
+    },
+    {
+      "path": "FastWAM/action_queue.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_fastwam_without_tac_S04_5trials_20261207/action_queue.py",
+      "bytes": 1413,
+      "sha256": "906e63e3f01d439ce2f728ea8a7f287083d5839096e8e0df49779fff88ecf296"
+    },
+    {
+      "path": "pi05/scene.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_without_tac_S04_5trials_20261207/scene.py",
+      "bytes": 17081,
+      "sha256": "aad95ec5a3e1d98e86c7ab4d927fadac6523e74997c3fd7b901bfcdb301353d8"
+    },
+    {
+      "path": "pi05/action_queue.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_without_tac_S04_5trials_20261207/action_queue.py",
+      "bytes": 1413,
+      "sha256": "3caa4bb8fea54db3a4ff38955ec64ad00af01e798122b66a5120b43dd5ca01ce"
+    },
+    {
+      "path": "GR00T-S02/launch.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/tabletop_grill/inference/launch.py",
+      "bytes": 8129,
+      "sha256": "817496e6661d470757e52b39ee543c1df2d1898ec19767ec6213d4bf2376d707"
+    },
+    {
+      "path": "GR00T-S02/scene.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/tabletop_grill/inference/scene.py",
+      "bytes": 14754,
+      "sha256": "2327bae98a602aed16f7c58034594a49fe3bc8d0e438af98a77760ba625b9496"
+    },
+    {
+      "path": "GR00T-S02/common.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/tabletop_grill/inference/common.py",
+      "bytes": 1792,
+      "sha256": "5bbbbb7c02697e5461c9522c7d9d85f64d74d8473e595053ecb7981bff73fda1"
+    },
+    {
+      "path": "GR00T-S02/policy_client.py",
+      "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/tabletop_grill/inference/policy_client.py",
+      "bytes": 2286,
+      "sha256": "dbfad6e63cd4426504a4f0e0e4c25d0d038a3698bad977078045dadb826fb6fb"
+    }
+  ],
+  "scope": "Original scheduling references only; legacy launch/scene scripts are never executed by the new entry. GR00T-S02 documents a no-tactile 20261123 S02 scheduling reference, not the newer Tac runtime."
+}

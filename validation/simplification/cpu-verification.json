@@ -1,0 +1,282 @@
+{
+  "schema": "humanoiddojo-refactor-verification-v1",
+  "reference_commit": "bbe7659c36217ceb8dddc7bd1b8e72df3f73090c",
+  "timestamp_utc": "2026-12-11T06:17:52.007451+00:00",
+  "python": "3.10.20 | packaged by conda-forge | (main, Mar  5 2026, 16:42:22) [GCC 14.3.0]",
+  "executable": "/media/ale4638/My PSSD/WorkSpace/.dojo-verification-env/bin/python",
+  "protected_source": {
+    "model_algorithms": {
+      "expected": {
+        "files": 2410,
+        "sha256": "0fea91ccf1f176e08a1464e82d2c6b9c50ff617c94ec4463b0adbe70d050c69a"
+      },
+      "actual": {
+        "files": 2410,
+        "sha256": "73147f5574bb420dad20e87eacdbd266baaffe7b3b57e0d73f2ee99be905b949"
+      },
+      "passed": false,
+      "normalized_actual": {
+        "files": 2410,
+        "sha256": "0fea91ccf1f176e08a1464e82d2c6b9c50ff617c94ec4463b0adbe70d050c69a"
+      },
+      "algorithm_source_matched": true
+    },
+    "training_workers": {
+      "expected": {
+        "files": 9,
+        "sha256": "87863eb333ff45a195398e469c9b8589ec974a39a9ab33d8133781dafddac265"
+      },
+      "actual": {
+        "files": 9,
+        "sha256": "87863eb333ff45a195398e469c9b8589ec974a39a9ab33d8133781dafddac265"
+      },
+      "passed": true,
+      "normalized_actual": {
+        "files": 9,
+        "sha256": "87863eb333ff45a195398e469c9b8589ec974a39a9ab33d8133781dafddac265"
+      },
+      "algorithm_source_matched": true
+    },
+    "physics_controllers_scenes": {
+      "expected": {
+        "files": 1816,
+        "sha256": "372e697bcc5fcd447dd67a8880817a8c9cbac2e1491b5571ba2ad263b1d0c8f2"
+      },
+      "actual": {
+        "files": 1816,
+        "sha256": "372e697bcc5fcd447dd67a8880817a8c9cbac2e1491b5571ba2ad263b1d0c8f2"
+      },
+      "passed": true,
+      "normalized_actual": {
+        "files": 1816,
+        "sha256": "372e697bcc5fcd447dd67a8880817a8c9cbac2e1491b5571ba2ad263b1d0c8f2"
+      },
+      "algorithm_source_matched": true
+    },
+    "original_data_contracts": {
+      "expected": {
+        "files": 5,
+        "sha256": "171eb48674a114a864818af5655e9c4279ae204af57b65b6469db968c633d98c"
+      },
+      "actual": {
+        "files": 5,
+        "sha256": "171eb48674a114a864818af5655e9c4279ae204af57b65b6469db968c633d98c"
+      },
+      "passed": true,
+      "normalized_actual": {
+        "files": 5,
+        "sha256": "171eb48674a114a864818af5655e9c4279ae204af57b65b6469db968c633d98c"
+      },
+      "algorithm_source_matched": true
+    },
+    "task_numbers_and_training_recipes": {
+      "expected": {
+        "files": 40,
+        "sha256": "f5efca1ced8ad2c7e1e51de36619d529d5024d97952c6fb32155c38447538069"
+      },
+      "actual": {
+        "files": 40,
+        "sha256": "f5efca1ced8ad2c7e1e51de36619d529d5024d97952c6fb32155c38447538069"
+      },
+      "passed": true,
+      "normalized_actual": {
+        "files": 40,
+        "sha256": "f5efca1ced8ad2c7e1e51de36619d529d5024d97952c6fb32155c38447538069"
+      },
+      "algorithm_source_matched": true
+    }
+  },
+  "documented_doc_redaction": {
+    "path": "benchmark/sources/models/pi05/external/lerobot/README.md",
+    "before_sha256": "04cb0f18066c8d591b81b88a8bc403c76f0493473a2eb5952aa822b37e1de4c5",
+    "after_sha256": "e04aa10652db524b6236e1afb7e4d3dd59793363596f0f4f7aaae7fb6138517d",
+    "removed_parameters": [
+      {
+        "name": "token",
+        "count": 1
+      },
+      {
+        "name": "X-Amz-Signature",
+        "count": 1
+      }
+    ],
+    "non_executable_doc_only": true
+  },
+  "tests": {
+    "repository_before": {
+      "command": [
+        "-c",
+        "import pathlib,unittest,sys; sys.path.insert(0,str(pathlib.Path('portable/psi0').absolute())); loader=unittest.TestLoader(); suite=unittest.TestSuite(loader.discover('tests',pattern=p.name) for p in sorted(pathlib.Path('tests').glob('test_*.py')) if p.name!='test_source_reconstruction.py'); result=unittest.TextTestRunner(verbosity=2).run(suite); raise SystemExit(not result.wasSuccessful())"
+      ],
+      "returncode": 0,
+      "passed": true,
+      "tests_run": 62,
+      "skipped": 0,
+      "log": "/media/ale4638/My PSSD/WorkSpace/HumanoidDojo-Benchmark/reports/simplification/paired-cpu-current-20261211-v12/repository-before.log",
+      "log_sha256": "127bfc5d12b9656eab896f6847448821a7cad84a93b934113e88ab0255e49932"
+    },
+    "repository_after": {
+      "command": [
+        "-c",
+        "import pathlib,unittest,sys; sys.path.insert(0,str(pathlib.Path('portable/psi0').absolute())); loader=unittest.TestLoader(); suite=unittest.TestSuite(loader.discover('tests',pattern=p.name) for p in sorted(pathlib.Path('tests').glob('test_*.py')) if p.name!='test_source_reconstruction.py'); result=unittest.TextTestRunner(verbosity=2).run(suite); raise SystemExit(not result.wasSuccessful())"
+      ],
+      "returncode": 0,
+      "passed": true,
+      "tests_run": 213,
+      "skipped": 0,
+      "log": "/media/ale4638/My PSSD/WorkSpace/HumanoidDojo-Benchmark/reports/simplification/paired-cpu-current-20261211-v12/repository-after.log",
+      "log_sha256": "c669822a01fded64d8ac4d91f1cf431791c49b91050a7d199d9691e121d9689e"
+    },
+    "evaluation_before": {
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "portable/evaluation/tests",
+        "-v"
+      ],
+      "returncode": 0,
+      "passed": true,
+      "tests_run": 46,
+      "skipped": 0,
+      "log": "/media/ale4638/My PSSD/WorkSpace/HumanoidDojo-Benchmark/reports/simplification/paired-cpu-current-20261211-v12/evaluation-before.log",
+      "log_sha256": "1c61f2649c6e6ebdbdc6c6d0e844fc0ccbb2c8cbd57f85b2fa4d092ddd9ce90a"
+    },
+    "evaluation_after": {
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "portable/evaluation/tests",
+        "-v"
+      ],
+      "returncode": 0,
+      "passed": true,
+      "tests_run": 88,
+      "skipped": 0,
+      "log": "/media/ale4638/My PSSD/WorkSpace/HumanoidDojo-Benchmark/reports/simplification/paired-cpu-current-20261211-v12/evaluation-after.log",
+      "log_sha256": "c803fd948c8b36220f648fed6d76c83e1d72fb07949de7333367f63b44ff7e6a"
+    },
+    "dataset_before": {
+      "command": [
+        "tools/test_dataset.py"
+      ],
+      "returncode": 0,
+      "passed": true,
+      "tests_run": null,
+      "skipped": 0,
+      "log": "/media/ale4638/My PSSD/WorkSpace/HumanoidDojo-Benchmark/reports/simplification/paired-cpu-current-20261211-v12/dataset-before.log",
+      "log_sha256": "f8936f9c9928bd221560a5cf8c1afa13f1950fa89f992de0ef6d4ef9cb2837ec"
+    },
+    "dataset_after": {
+      "command": [
+        "tools/test_dataset.py"
+      ],
+      "returncode": 0,
+      "passed": true,
+      "tests_run": null,
+      "skipped": 0,
+      "log": "/media/ale4638/My PSSD/WorkSpace/HumanoidDojo-Benchmark/reports/simplification/paired-cpu-current-20261211-v12/dataset-after.log",
+      "log_sha256": "f8936f9c9928bd221560a5cf8c1afa13f1950fa89f992de0ef6d4ef9cb2837ec"
+    }
+  },
+  "limits": [
+    "No real-weight model numerical parity is inferred from CPU tests.",
+    "No six-model GPU training acceptance or true-robot acceptance is inferred.",
+    "Preserved bytes do not prove compatibility with different dependencies."
+  ],
+  "source_reconstruction_cli": {
+    "status": "not_run",
+    "reason": "Requires a separately verified source snapshot and explicit --source; not an importable CPU discovery test."
+  },
+  "baseline_source": {
+    "model_algorithms": {
+      "expected": {
+        "files": 2410,
+        "sha256": "0fea91ccf1f176e08a1464e82d2c6b9c50ff617c94ec4463b0adbe70d050c69a"
+      },
+      "actual": {
+        "files": 2410,
+        "sha256": "0fea91ccf1f176e08a1464e82d2c6b9c50ff617c94ec4463b0adbe70d050c69a"
+      },
+      "passed": true,
+      "normalized_actual": {
+        "files": 2410,
+        "sha256": "0fea91ccf1f176e08a1464e82d2c6b9c50ff617c94ec4463b0adbe70d050c69a"
+      },
+      "algorithm_source_matched": true
+    },
+    "training_workers": {
+      "expected": {
+        "files": 9,
+        "sha256": "87863eb333ff45a195398e469c9b8589ec974a39a9ab33d8133781dafddac265"
+      },
+      "actual": {
+        "files": 9,
+        "sha256": "87863eb333ff45a195398e469c9b8589ec974a39a9ab33d8133781dafddac265"
+      },
+      "passed": true,
+      "normalized_actual": {
+        "files": 9,
+        "sha256": "87863eb333ff45a195398e469c9b8589ec974a39a9ab33d8133781dafddac265"
+      },
+      "algorithm_source_matched": true
+    },
+    "physics_controllers_scenes": {
+      "expected": {
+        "files": 1816,
+        "sha256": "372e697bcc5fcd447dd67a8880817a8c9cbac2e1491b5571ba2ad263b1d0c8f2"
+      },
+      "actual": {
+        "files": 1816,
+        "sha256": "372e697bcc5fcd447dd67a8880817a8c9cbac2e1491b5571ba2ad263b1d0c8f2"
+      },
+      "passed": true,
+      "normalized_actual": {
+        "files": 1816,
+        "sha256": "372e697bcc5fcd447dd67a8880817a8c9cbac2e1491b5571ba2ad263b1d0c8f2"
+      },
+      "algorithm_source_matched": true
+    },
+    "original_data_contracts": {
+      "expected": {
+        "files": 5,
+        "sha256": "171eb48674a114a864818af5655e9c4279ae204af57b65b6469db968c633d98c"
+      },
+      "actual": {
+        "files": 5,
+        "sha256": "171eb48674a114a864818af5655e9c4279ae204af57b65b6469db968c633d98c"
+      },
+      "passed": true,
+      "normalized_actual": {
+        "files": 5,
+        "sha256": "171eb48674a114a864818af5655e9c4279ae204af57b65b6469db968c633d98c"
+      },
+      "algorithm_source_matched": true
+    },
+    "task_numbers_and_training_recipes": {
+      "expected": {
+        "files": 40,
+        "sha256": "f5efca1ced8ad2c7e1e51de36619d529d5024d97952c6fb32155c38447538069"
+      },
+      "actual": {
+        "files": 40,
+        "sha256": "f5efca1ced8ad2c7e1e51de36619d529d5024d97952c6fb32155c38447538069"
+      },
+      "passed": true,
+      "normalized_actual": {
+        "files": 40,
+        "sha256": "f5efca1ced8ad2c7e1e51de36619d529d5024d97952c6fb32155c38447538069"
+      },
+      "algorithm_source_matched": true
+    }
+  },
+  "protected_source_unchanged": false,
+  "algorithm_source_matched": true,
+  "source_identity_scope": "source with documented doc redaction",
+  "cpu_checks_passed": true,
+  "full_behavior_equivalence_confirmed": false,
+  "status": "cpu_and_source_checks_passed_with_documented_doc_redaction"
+}

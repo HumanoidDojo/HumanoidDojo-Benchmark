@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "task": "S04",
+  "trial": 0,
+  "renderer_used": true,
+  "pixels_sha256": "b93adda511b6aea4cf2d7e0ac63cad7e97684ced97e549f47ac9d3ef662b69e5",
+  "mean": 62.82952365451389,
+  "std": 53.92653112132441,
+  "shape": [
+    480,
+    640,
+    3
+  ],
+  "dtype": "uint8",
+  "formal_denominator": 0,
+  "neural_policy_used": false,
+  "controller_used": false,
+  "scope": "Original Isaac5.1 Wuji renderer real initialized S04 single frame, not VLA/SR.",
+  "report_sha256": "fa5e4d310f13caafefec1d8a3a4ab7fd1591c11fdd0243936664c9be4cd3a743",
+  "original_renderer_source_sha256": "1458f785c8a011562730ce778327b2df8162d1ce4cbf0eb36e42d4392646b599",
+  "isaac_version": "5.1.0",
+  "original_visualization_assets_copied_after_exact_sha_check": true,
+  "initial_failed_attempt_retained": true
+}

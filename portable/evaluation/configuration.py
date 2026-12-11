@@ -17,7 +17,10 @@ def default_config():
 
 
 def configure(path, *, reference_runtime, scene_bundle, workspace, isaac_python, gpu=0,
-              sim_image='humanoiddojo-xr1-h01-sim:741-v1'):
+              sim_image='humanoiddojo-xr1-h01-sim:741-v1', backend='conda',
+              sim_python=None, policy_python=None):
+    if backend not in ('conda', 'docker'):
+        raise ValueError('backend must be conda or docker')
     reference = Path(reference_runtime).expanduser().resolve(strict=True)
     bundle = Path(scene_bundle).expanduser().resolve(strict=True)
     if not (bundle/'assets-manifest.json').is_file() and (bundle/'bundle/assets-manifest.json').is_file():
@@ -41,12 +44,18 @@ def configure(path, *, reference_runtime, scene_bundle, workspace, isaac_python,
     for source in (reference, bundle):
         if output == source or output.is_relative_to(source) or source.is_relative_to(output):
             raise ValueError('Evaluation workspace must be disjoint from installed runtime and scene assets')
-    for item in (reference, bundle, output, python):
+    for item in (reference, bundle, output, python) if backend == 'docker' else ():
         if ',' in str(item):
             raise ValueError('Commas in Docker mount paths are unsupported')
     config = dict(schema='humanoiddojo-eval-local-v1', reference_runtime=str(reference),
                   scene_bundle=str(bundle), workspace=str(output), isaac_python=str(python),
-                  sim_image=sim_image, gpu=gpu)
+                  sim_image=sim_image, gpu=gpu, backend=backend)
+    if backend == 'conda':
+        from execution import executable
+        config['sim_python'] = (executable(sim_python, 'sim-python') if sim_python else
+                                str(REPO/'envs/eval-sim/bin/python'))
+        if policy_python:
+            config['policy_python'] = executable(policy_python, 'policy-python')
     path = Path(path).expanduser().absolute()
     if path.is_relative_to(REPO) and not path.is_relative_to(REPO/'runs'):
         raise ValueError('Keep machine-specific configuration outside the checkout or under runs/')
@@ -78,5 +87,5 @@ def init_adapter(output, name, from_model=None):
     write(output/'model.json', model)
     return dict(status='created', model_config=str(output/'model.json'), name=name,
                 loader_implemented=bool(from_model),
-                next_step='Provide compatible weights and runtime image' if from_model else
-                          'Implement new_model.py and set the image and input/action contract in model.json')
+                next_step='Provide compatible weights and --policy-python from this model\'s Conda environment' if from_model else
+                          'Implement new_model.py and set policy_python and the input/action contract in model.json')

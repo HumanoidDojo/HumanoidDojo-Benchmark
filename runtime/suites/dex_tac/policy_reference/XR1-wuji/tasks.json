@@ -1,0 +1,357 @@
+{
+  "ODEN": {
+    "prompt": "Walk forward to the oden cooker and turn left. Pinch the bamboo stick of the beef meatball skewer in the lower-right corner of the target compartment and lift it. Place it into the red paper tube on the right-hand side",
+    "resets": [
+      {
+        "training_episode": 0,
+        "scene_reset_index": 0,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_120431_12928/episodes/episode_20261203_120558_54db66e1",
+        "reset_sha256": "5c6eb0225a3537b4a3d64bbf0c83f91d150a2868c53f3792c3f01ef4e55c2877",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 1,
+        "scene_reset_index": 1,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_120431_12928/episodes/episode_20261203_120932_5533bf4e",
+        "reset_sha256": "77f6385db1eed0558399cb235395c1c7d27309dfc186b1b7b8ccb132c82572bf",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 2,
+        "scene_reset_index": 2,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_120431_12928/episodes/episode_20261203_121047_9953e241",
+        "reset_sha256": "af384c45cd3a7388fd99c1fba59dadb704f3c234e9d9917235c9db77956e5a1b",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 3,
+        "scene_reset_index": 3,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_120431_12928/episodes/episode_20261203_121154_859e6d54",
+        "reset_sha256": "68332c714695cb182641aa01b760daf5aff3e26886accb889ee8cef175961f5c",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 4,
+        "scene_reset_index": 4,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_120431_12928/episodes/episode_20261203_121254_b9ae68cc",
+        "reset_sha256": "3f7dedcf4f769c8e9c51717843d43ca6bd854e618fa6fe44f1c10cf64bd221be",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 5,
+        "scene_reset_index": 5,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_120431_12928/episodes/episode_20261203_121405_23edcd11",
+        "reset_sha256": "a2465a15802e56920477d978731fe7908640651bb0087e334fa323798e46b093",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 6,
+        "scene_reset_index": 6,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_124728_13304/episodes/episode_20261203_125139_e67f7533",
+        "reset_sha256": "966169a77d86f3130cc1cf9f3f14d11477394d068e98ea82c76ab836341dda56",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 7,
+        "scene_reset_index": 7,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_124728_13304/episodes/episode_20261203_125820_2a74b123",
+        "reset_sha256": "f67285f752f78e0bc28eaddccdc681928e6c16e16c7fa374099c128c9d135b26",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 8,
+        "scene_reset_index": 8,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_124728_13304/episodes/episode_20261203_130003_31e328f2",
+        "reset_sha256": "2e744364fd6ef140d51a604a692c6a4223fee18ced0885dc1372adc376136242",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 9,
+        "scene_reset_index": 9,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_124728_13304/episodes/episode_20261203_130138_5e805a49",
+        "reset_sha256": "ed5eb2398851a4174ed539ae8b89fe1a093cadec8f6b784cdacf9e17a666cb97",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 10,
+        "scene_reset_index": 10,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_124728_13304/episodes/episode_20261203_130415_3485b6eb",
+        "reset_sha256": "6fa9a0c60fbc224fba100b2e745d6e40a370cc7712add340a74769048e8632d6",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 11,
+        "scene_reset_index": 11,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_124728_13304/episodes/episode_20261203_130514_b4382234",
+        "reset_sha256": "87e6166e83d5293088ade0fcec65274da8af67277d37b6cc6b264ab6b5733313",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 12,
+        "scene_reset_index": 12,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_124728_13304/episodes/episode_20261203_130945_db105045",
+        "reset_sha256": "4b84591015f5f139e5085ba3eeb39583a24583576bff25961c2bc2daeccc50b7",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 13,
+        "scene_reset_index": 13,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_124728_13304/episodes/episode_20261203_131232_e4312d22",
+        "reset_sha256": "d833e523418f49a2d5233447f30ade98e91a092a09cbdd4b9aea4a839a32e90d",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 14,
+        "scene_reset_index": 14,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_124728_13304/episodes/episode_20261203_131429_30129b4b",
+        "reset_sha256": "a45cd1f1bcbfc7b8328753cdb37c75ddf0a8ca490eff183e6b2ddde27a4e3af8",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 15,
+        "scene_reset_index": 15,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_124728_13304/episodes/episode_20261203_131835_c9af744e",
+        "reset_sha256": "6c80773c25dcca77242dcdf87bbc69b32c2c2c53a62ae04fced7c24d552611ed",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 16,
+        "scene_reset_index": 16,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_132144_db3df044",
+        "reset_sha256": "aa2e0291d9f36040a4c541c62c92f5b0e52fe5d5d844a020aae396e627216af0",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 17,
+        "scene_reset_index": 17,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_133046_aea8186b",
+        "reset_sha256": "cda0b8c4acbce2fe380ff5ab89e53c513d74ba7a6955720087fa485ee7971061",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 18,
+        "scene_reset_index": 18,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_133448_9bfb256c",
+        "reset_sha256": "a9d1d5564746bddbeab28968d7be75152e537fc13f7e96ee2432f040b561b61a",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 19,
+        "scene_reset_index": 19,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_133558_c426ec64",
+        "reset_sha256": "99ef91bc41aa59438aa379c1818aa9ac4cc5a4cfc9d96f793479e55aa1baf22a",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 20,
+        "scene_reset_index": 20,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_133728_dfb463ff",
+        "reset_sha256": "6a79a1b86e40cb3c75c7969c7fa7723b15f9df203bbc59b94d2a433fbd8a3338",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 21,
+        "scene_reset_index": 21,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_133832_5d8125d3",
+        "reset_sha256": "76e8123793317e5f81cf1e91ba3fd57c92804d8d49826f0ad345ed5fa223b6ea",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 22,
+        "scene_reset_index": 22,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_133939_505e5919",
+        "reset_sha256": "e9c1ecddff5826ad6dd135b8afd041d866a90da648cfb6ba03e1edaf47c2e89e",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 23,
+        "scene_reset_index": 23,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_134049_ec78aafb",
+        "reset_sha256": "45819f8ed0ba7e328a6448feae57ec443bc7a5c324c8ea8278914dea4097462c",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 24,
+        "scene_reset_index": 24,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_134152_454b1c8e",
+        "reset_sha256": "2b0f501c3d69bbf6394fe6b5fa4290bc285483db3f0b0300ddfd5148640be9f2",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 25,
+        "scene_reset_index": 25,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_134254_ee3da268",
+        "reset_sha256": "e7ee02aeaebb167b07ddf680e0862486f9783bba3475b72509ba06bc5b798363",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 26,
+        "scene_reset_index": 26,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_134409_43cfdfc2",
+        "reset_sha256": "2e5d868031ee68faa348786cda5e72eca5adeb27613085fc9f82ef51feab4525",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 27,
+        "scene_reset_index": 27,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_134531_4bd16e3a",
+        "reset_sha256": "0a5a8231fb522e1869f0c2ff4ba70b294fe872132a40fd5096fccf7c0574aa8a",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 28,
+        "scene_reset_index": 28,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_135234_eca2388b",
+        "reset_sha256": "844d7ca6185416c24ebd5ddf6ea8da193d49711e68545d1e8ec80fde93c34866",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 29,
+        "scene_reset_index": 29,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_135710_869bbfff",
+        "reset_sha256": "ab5cfb4b33976aa0e63f6dedb11fb59d195b9dfc95723a3deed739f9afffecb9",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 30,
+        "scene_reset_index": 30,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_135818_110fb233",
+        "reset_sha256": "e076ae8cf1847b75498797cc2fe57fffcdc46882616ced9ebe55559a5c08a877",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 31,
+        "scene_reset_index": 31,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_135921_fd11c771",
+        "reset_sha256": "2387e5d23e82d5255f703ff85a92a0eb279485d9b7f02af447c3dc3fa296f935",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 32,
+        "scene_reset_index": 32,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_140137_04465317",
+        "reset_sha256": "a908ee062b651386dcf0ed09ad35d45eed9839c2a48419ffbd53bfc623a1ad3a",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 33,
+        "scene_reset_index": 33,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_140241_9a631fe1",
+        "reset_sha256": "b725751c82c2d1119fa2f23f54b57f7a2710b7e12a080d8e2693b54da9e44953",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 34,
+        "scene_reset_index": 34,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_140342_128db90a",
+        "reset_sha256": "2fbe89b96b72a9de10ee5a0723519177cd7e7e1611d805a60ab57e7aac8b1273",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 35,
+        "scene_reset_index": 35,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_140604_2d67f101",
+        "reset_sha256": "af027c1a4e9fb865106a752d5d8e5eb7313b362da2e42ec4313b0c02aa24dab7",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 36,
+        "scene_reset_index": 36,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_140715_5ccb3bfe",
+        "reset_sha256": "5cb4c8efd21752b78144fe32eef8388f21596f9f1f6a6c686783ae15e806f8b2",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 37,
+        "scene_reset_index": 37,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_131906_16368/episodes/episode_20261203_140820_99104f2b",
+        "reset_sha256": "bfce6476e30f033306b8cbe7d9363297c6ee4d4ff5805ee2ffb5fdfb3b461359",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 38,
+        "scene_reset_index": 38,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_141159_8958/episodes/episode_20261203_141457_4b616f07",
+        "reset_sha256": "78ac30a566a15f7d5f6584d5af1981488f4abbfc295bce22b9642fb6a4e7e44f",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 39,
+        "scene_reset_index": 39,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_141159_8958/episodes/episode_20261203_141705_0a2bb13d",
+        "reset_sha256": "2e9a781f13e2557a7932dc47c13945fb1ea2728340e30197dc0e5dc0bba70652",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 40,
+        "scene_reset_index": 40,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_141159_8958/episodes/episode_20261203_141809_602ab370",
+        "reset_sha256": "1b50b5422bb5a5482879f238a27db60708bc26ed9d4dfeb9f402c4b3791c160d",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 41,
+        "scene_reset_index": 41,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_141159_8958/episodes/episode_20261203_142035_a60e4e31",
+        "reset_sha256": "0e79af528db67deeeeae864253ef13881add975ada12d7ccd2f106cbbd332305",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 42,
+        "scene_reset_index": 42,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_141159_8958/episodes/episode_20261203_142136_575d5da7",
+        "reset_sha256": "5da043d41d724abfd4351638a0b363968052022e5b3efce4206e9ba453295003",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 43,
+        "scene_reset_index": 43,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_141159_8958/episodes/episode_20261203_142335_af30d274",
+        "reset_sha256": "026968f81ce571822bd4ff2652434b440daccb70d363c655e30a808e619a5766",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 44,
+        "scene_reset_index": 44,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_141159_8958/episodes/episode_20261203_142621_3b61e41d",
+        "reset_sha256": "4ec5d1ff0ac52fd998475c377a7a610b49ec2f6f7c60fee7a45fcf4f5e376763",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 45,
+        "scene_reset_index": 45,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_141159_8958/episodes/episode_20261203_142727_d53c64ac",
+        "reset_sha256": "fc4847797e213d197b848ba9b0ada952db6583e580c544695a5b87a12efd60e9",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 46,
+        "scene_reset_index": 46,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_141159_8958/episodes/episode_20261203_142832_371582ff",
+        "reset_sha256": "8454c1893b37457098ed633bbe5df1237838e44b185efd0b595247d702109053",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 47,
+        "scene_reset_index": 47,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_141159_8958/episodes/episode_20261203_142938_7d8b26ad",
+        "reset_sha256": "33dd1ce051da27954a565d56488cde1b45a7564498a60d9b0baeac77d1a84d83",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 48,
+        "scene_reset_index": 48,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_141159_8958/episodes/episode_20261203_143137_5d89909f",
+        "reset_sha256": "454d2acfd7cb85f1abee28a4d06c67af8376ffc4d6017737c059fc118980c358",
+        "gravity_mode": "pre"
+      },
+      {
+        "training_episode": 49,
+        "scene_reset_index": 49,
+        "source_episode": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/scenes/retail_unified/teleop/runs/ODEN_wuji_20261203_141159_8958/episodes/episode_20261203_143254_3a4847d9",
+        "reset_sha256": "30cde33d778013671b027fe93a0394ab36ed4704705a3333047d24fc39bd51f5",
+        "gravity_mode": "pre"
+      }
+    ]
+  }
+}

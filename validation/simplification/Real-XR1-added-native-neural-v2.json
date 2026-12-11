@@ -1,0 +1,364 @@
+{
+  "passed": true,
+  "added_support": true,
+  "original_complete_real_baseline": false,
+  "actual_pretrained_load": {
+    "passed": true,
+    "state_tensors": 815,
+    "same_shape_exact_tensors": 811,
+    "expanded": [
+      {
+        "name": "stage2_model.state_proj.weight",
+        "original_shape": [
+          1024,
+          32
+        ],
+        "initialized_shape": [
+          1024,
+          43
+        ],
+        "retained_source_exact": true,
+        "new_region_exact_zero": true,
+        "new_elements": 11264
+      },
+      {
+        "name": "stage2_model.action_in_proj.weight",
+        "original_shape": [
+          1024,
+          32
+        ],
+        "initialized_shape": [
+          1024,
+          78
+        ],
+        "retained_source_exact": true,
+        "new_region_exact_zero": true,
+        "new_elements": 47104
+      },
+      {
+        "name": "stage2_model.action_out_proj.weight",
+        "original_shape": [
+          32,
+          1024
+        ],
+        "initialized_shape": [
+          78,
+          1024
+        ],
+        "retained_source_exact": true,
+        "new_region_exact_zero": true,
+        "new_elements": 47104
+      },
+      {
+        "name": "stage2_model.action_out_proj.bias",
+        "original_shape": [
+          32
+        ],
+        "initialized_shape": [
+          78
+        ],
+        "retained_source_exact": true,
+        "new_region_exact_zero": true,
+        "new_elements": 46
+      }
+    ],
+    "ignored_source_tensors": 658,
+    "ignored_source_prefixes": [
+      "stage1_model.",
+      "stage2_model.latent_queries.",
+      "stage2_model.latent_action_queries.",
+      "stage2_model.latent_img_queries.",
+      "stage2_model.latent_token_out_proj."
+    ],
+    "all_loaded_regions_exact": true,
+    "all_saved_dtypes_retained": true,
+    "no_meta_tensors": true,
+    "arbitrary_missing_or_randomly_initialized_parameters": false
+  },
+  "original_loading_report": {
+    "matched_tensors": 815,
+    "expanded_projections": [
+      {
+        "name": "stage2_model.state_proj.weight",
+        "pretrained_shape": [
+          1024,
+          32
+        ],
+        "training_shape": [
+          1024,
+          43
+        ]
+      },
+      {
+        "name": "stage2_model.action_in_proj.weight",
+        "pretrained_shape": [
+          1024,
+          32
+        ],
+        "training_shape": [
+          1024,
+          78
+        ]
+      },
+      {
+        "name": "stage2_model.action_out_proj.weight",
+        "pretrained_shape": [
+          32,
+          1024
+        ],
+        "training_shape": [
+          78,
+          1024
+        ]
+      },
+      {
+        "name": "stage2_model.action_out_proj.bias",
+        "pretrained_shape": [
+          32
+        ],
+        "training_shape": [
+          78
+        ]
+      }
+    ],
+    "unused_stage1_and_latent_supervision_tensors": 658,
+    "stage1_supervised": false,
+    "state_dim": 43,
+    "action_dim": 78,
+    "total_parameters": 3614916414,
+    "trainable_parameters": 3614916414,
+    "added_real_support": true,
+    "no_original_complete_real_baseline": true,
+    "action_horizon": 30,
+    "weight_initialization": "Original strict pretrained matching and zero-expanded projections"
+  },
+  "weight_file": "/gaozt-test1/guoerxin/guobench/models/XR-1/XR-1-Stage2/model.safetensors",
+  "source_worker_sha256": "946462010abfd2a2f06c27f071d0ff4cb6c1d9f00dff03dab123530d66ead433",
+  "accepted_cpu_report_sha256": "8cd854e0ac5f706d139596c413c9a49160a59800814c8ab5c790f480f5592fc0",
+  "cpu_run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xr1_real_added_cpu_v2",
+  "cases": [
+    {
+      "dataset": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/machingV2/drawer_pick_toy/30hz",
+      "episode": 0,
+      "frame": 0,
+      "parquet": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/machingV2/drawer_pick_toy/30hz/data/chunk-000/episode_000000.parquet",
+      "video": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/machingV2/drawer_pick_toy/30hz/videos/chunk-000/observation.images.ego_view/episode_000000.mp4",
+      "state_sha256": "e4e52a7294a576c5be8244d6a9fe2e405cb1315558cc177ad14a839b96423121",
+      "action_sha256": "ed4c479104e5a7b78c8dde4b5c4f20e074980b4f9cc05da4023305d8206156a4",
+      "original_decoder_inherited": true,
+      "accepted_statistics_reused": true,
+      "native_loss": 1.6602108478546143,
+      "loss_components": {
+        "latent_action_loss": 0.0,
+        "image_latent_loss": 0.0,
+        "recons_actions_loss": 1.6602108478546143
+      },
+      "normalized_action_shape": [
+        1,
+        30,
+        78
+      ],
+      "physical_action_shape": [
+        1,
+        30,
+        78
+      ],
+      "physical_action_sha256": "ea7a15cad3bf707738776f3fd8549a7ea8651eb39215c022aacd37ff3069b403",
+      "actions_finite": true,
+      "loss_autocast": "native training BF16",
+      "inference_autocast": false,
+      "physical_action_dimensions_truncated": false
+    },
+    {
+      "dataset": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/machingV2/kneel_pick_toy_to_basket/30hz",
+      "episode": 0,
+      "frame": 0,
+      "parquet": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/machingV2/kneel_pick_toy_to_basket/30hz/data/chunk-000/episode_000000.parquet",
+      "video": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/machingV2/kneel_pick_toy_to_basket/30hz/videos/chunk-000/observation.images.ego_view/episode_000000.mp4",
+      "state_sha256": "f8b878b0ebc506fcc6eed29d528d65186dca7c7d8a26b0c160409c394abaa35a",
+      "action_sha256": "f7253f5b917d49dacab311f02da7762e5f6270726ee97736dcd1bd4060982a94",
+      "original_decoder_inherited": true,
+      "accepted_statistics_reused": true,
+      "native_loss": 1.6596301794052124,
+      "loss_components": {
+        "latent_action_loss": 0.0,
+        "image_latent_loss": 0.0,
+        "recons_actions_loss": 1.6596301794052124
+      },
+      "normalized_action_shape": [
+        1,
+        30,
+        78
+      ],
+      "physical_action_shape": [
+        1,
+        30,
+        78
+      ],
+      "physical_action_sha256": "3a91c7ab677035f9eac4148c2b55bef7b855de68174a6a18d9d46c0ac073aa73",
+      "actions_finite": true,
+      "loss_autocast": "native training BF16",
+      "inference_autocast": false,
+      "physical_action_dimensions_truncated": false
+    },
+    {
+      "dataset": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/machingV2/place_cushion_on_chair/30hz",
+      "episode": 0,
+      "frame": 0,
+      "parquet": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/machingV2/place_cushion_on_chair/30hz/data/chunk-000/episode_000000.parquet",
+      "video": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/machingV2/place_cushion_on_chair/30hz/videos/chunk-000/observation.images.ego_view/episode_000000.mp4",
+      "state_sha256": "9a4e8a5259811fad94ad2e1a12125c3d81255f7ebd87c9ab0b342c49f56cc3e1",
+      "action_sha256": "68dc2c81932a39444f238a443e9e3e90f1677c1a4a9ef5d3df6b21de1bd14d1e",
+      "original_decoder_inherited": true,
+      "accepted_statistics_reused": true,
+      "native_loss": 1.6601612567901611,
+      "loss_components": {
+        "latent_action_loss": 0.0,
+        "image_latent_loss": 0.0,
+        "recons_actions_loss": 1.6601612567901611
+      },
+      "normalized_action_shape": [
+        1,
+        30,
+        78
+      ],
+      "physical_action_shape": [
+        1,
+        30,
+        78
+      ],
+      "physical_action_sha256": "6f93a23128ccb303ba4929134a00bba3c9ed21dff9cfe7248717a54de825fbed",
+      "actions_finite": true,
+      "loss_autocast": "native training BF16",
+      "inference_autocast": false,
+      "physical_action_dimensions_truncated": false
+    },
+    {
+      "dataset": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/machingV2/throw_trash_long_dis/30hz",
+      "episode": 0,
+      "frame": 0,
+      "parquet": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/machingV2/throw_trash_long_dis/30hz/data/chunk-000/episode_000000.parquet",
+      "video": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/machingV2/throw_trash_long_dis/30hz/videos/chunk-000/observation.images.ego_view/episode_000000.mp4",
+      "state_sha256": "4df797161b5aa8f1bb950474d7e65592e5a33d7bdaf31ad71f611924e521f1dd",
+      "action_sha256": "841fa5f3e2f584f13889c19951dd9182f33c6796ac88175bdbdb11146cc2bc09",
+      "original_decoder_inherited": true,
+      "accepted_statistics_reused": true,
+      "native_loss": 1.5425094366073608,
+      "loss_components": {
+        "latent_action_loss": 0.0,
+        "image_latent_loss": 0.0,
+        "recons_actions_loss": 1.5425094366073608
+      },
+      "normalized_action_shape": [
+        1,
+        30,
+        78
+      ],
+      "physical_action_shape": [
+        1,
+        30,
+        78
+      ],
+      "physical_action_sha256": "f781a6226415cdf6f9f872cbbad2521493a2da32c00265ddaed444fdc462d095",
+      "actions_finite": true,
+      "loss_autocast": "native training BF16",
+      "inference_autocast": false,
+      "physical_action_dimensions_truncated": false
+    }
+  ],
+  "backward": {
+    "passed": true,
+    "native_loss": 1.6602108478546143,
+    "gradient_tensors": 807,
+    "gradient_elements": 3246731070,
+    "missing_gradient_parameters": [
+      "stage2_model.paligemma_with_expert.paligemma.language_model.model.layers.17.self_attn.o_proj.weight",
+      "stage2_model.paligemma_with_expert.paligemma.language_model.model.layers.17.mlp.gate_proj.weight",
+      "stage2_model.paligemma_with_expert.paligemma.language_model.model.layers.17.mlp.up_proj.weight",
+      "stage2_model.paligemma_with_expert.paligemma.language_model.model.layers.17.mlp.down_proj.weight",
+      "stage2_model.paligemma_with_expert.paligemma.language_model.model.layers.17.post_attention_layernorm.weight",
+      "stage2_model.paligemma_with_expert.paligemma.language_model.model.norm.weight",
+      "stage2_model.paligemma_with_expert.gemma_expert.lm_head.weight"
+    ],
+    "projection_gradients": {
+      "stage2_model.state_proj.weight": {
+        "shape": [
+          1024,
+          43
+        ],
+        "norm": 0.27456268668174744,
+        "extra_dimension_norm": 0.1229662373661995
+      },
+      "stage2_model.action_in_proj.weight": {
+        "shape": [
+          1024,
+          78
+        ],
+        "norm": 0.1528531312942505,
+        "extra_dimension_norm": 0.11071491986513138
+      },
+      "stage2_model.action_out_proj.weight": {
+        "shape": [
+          78,
+          1024
+        ],
+        "norm": 5.636096477508545,
+        "extra_dimension_norm": 3.5736746788024902
+      },
+      "stage2_model.action_out_proj.bias": {
+        "shape": [
+          78
+        ],
+        "norm": 0.19522349536418915,
+        "extra_dimension_norm": 0.12363596260547638
+      }
+    },
+    "batch_size": 1,
+    "optimizer_created": false,
+    "optimizer_steps": 0,
+    "formal_eight_gpu_training": false
+  },
+  "parameter_dtypes": [
+    "torch.float32"
+  ],
+  "parameter_versions_unchanged": true,
+  "startup_binding": {
+    "original_train_function_sha256": "72fd774549dc4d278859faae0937539ee3b03c58c08d47b7009fcaa31610f01f",
+    "changed_startup_seed": "42 -> explicitly recorded config[seed]",
+    "changes": 1,
+    "loss_optimizer_scheduler_checkpoint_bodies_changed": false
+  },
+  "nonpersistent_buffers": {
+    "stage2_model.paligemma_with_expert.paligemma.vision_tower.vision_model.embeddings.position_ids": {
+      "dtype": "torch.int64",
+      "shape": [
+        1,
+        256
+      ]
+    },
+    "stage2_model.paligemma_with_expert.paligemma.language_model.model.rotary_emb.inv_freq": {
+      "dtype": "torch.float32",
+      "shape": [
+        128
+      ]
+    },
+    "stage2_model.paligemma_with_expert.gemma_expert.model.rotary_emb.inv_freq": {
+      "dtype": "torch.float32",
+      "shape": [
+        128
+      ]
+    }
+  },
+  "peak_cuda_allocated_gib": 29.04306173324585,
+  "peak_cuda_reserved_gib": 31.1796875,
+  "elapsed_seconds": 33.32767518796027,
+  "cuda_visible_devices": "1",
+  "cuda_device_count": 1,
+  "optimizer_steps": 0,
+  "formal_training_passed": false,
+  "checkpoint_saved": false,
+  "checkpoint_reload_validated": false,
+  "hardware_connected": false,
+  "scoring": false,
+  "foreign_venv_modules": {}
+}

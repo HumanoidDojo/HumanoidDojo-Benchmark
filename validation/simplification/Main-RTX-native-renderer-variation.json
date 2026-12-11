@@ -1,0 +1,176 @@
+{
+  "schema": "humanoiddojo-original-renderer-independent-process-controls-v1",
+  "scope": "Original PathTracing source/profile independent first frames at the same original prepared physical state; no renderer algorithm changes",
+  "original_controls": {
+    "original_repeat_1": {
+      "status": "passed",
+      "png_sha256": "0e96ed3661816bf6a3543076002ca93835bd21530c8dadceb3be91c3332b3b20",
+      "renderer_worker_sha256": "0dcb6f520f3eefb6d1e20597be65d67824fb6954790260bea2294acf9a413c55",
+      "original_renderer_sha256": "3ffc671a13d92e6535feabc2aaa8e438b6938b709f2c5d2cab0e6531fea8af71",
+      "sim_time": 2.0000000000000013,
+      "shape": [
+        480,
+        640,
+        3
+      ],
+      "dtype": "uint8",
+      "renderer": "PathTracing",
+      "reference_render_settings": {
+        "backend": "isaac",
+        "startup_timeout_s": 600,
+        "request_timeout_s": 600,
+        "warmup_frames": 16,
+        "rt_subframes": 4,
+        "save_observations": false,
+        "lighting": {
+          "headlight_intensity": 500,
+          "dome_intensity": 100,
+          "ambient_intensity": 1000,
+          "authored_light_intensity": 3000
+        }
+      },
+      "initialization_order": "Original collect_trial: camera open, 1000-step settle, first RGB request",
+      "render_input_sha256": {
+        "qpos": "80e5d1d1e9710c10f3a9b8631261bfbddf0f42a0c7cb28891c61fa1c468b4289",
+        "qvel": "01a034b0813dad2b22ea190480fd8dfade9335fd834b200f0be4dcfe6b1f7b7c",
+        "ctrl": "8f3b86deb2dc3756302745fb3fda6cf17d011ce5ae326fbcb79a7e685780639c"
+      },
+      "renderer_stopped": true
+    },
+    "original_repeat_2": {
+      "status": "passed",
+      "png_sha256": "b579e37888b1bb716dd256b89717473e1b633858b1945bcbb2b07001fab7285a",
+      "renderer_worker_sha256": "0dcb6f520f3eefb6d1e20597be65d67824fb6954790260bea2294acf9a413c55",
+      "original_renderer_sha256": "3ffc671a13d92e6535feabc2aaa8e438b6938b709f2c5d2cab0e6531fea8af71",
+      "sim_time": 2.0000000000000013,
+      "shape": [
+        480,
+        640,
+        3
+      ],
+      "dtype": "uint8",
+      "renderer": "PathTracing",
+      "reference_render_settings": {
+        "backend": "isaac",
+        "startup_timeout_s": 600,
+        "request_timeout_s": 600,
+        "warmup_frames": 16,
+        "rt_subframes": 4,
+        "save_observations": false,
+        "lighting": {
+          "headlight_intensity": 500,
+          "dome_intensity": 100,
+          "ambient_intensity": 1000,
+          "authored_light_intensity": 3000
+        }
+      },
+      "initialization_order": "Original collect_trial: camera open, 1000-step settle, first RGB request",
+      "render_input_sha256": {
+        "qpos": "80e5d1d1e9710c10f3a9b8631261bfbddf0f42a0c7cb28891c61fa1c468b4289",
+        "qvel": "01a034b0813dad2b22ea190480fd8dfade9335fd834b200f0be4dcfe6b1f7b7c",
+        "ctrl": "8f3b86deb2dc3756302745fb3fda6cf17d011ce5ae326fbcb79a7e685780639c"
+      },
+      "renderer_stopped": true
+    }
+  },
+  "pairwise_rgb_differences": {
+    "original_repeat_1__original_repeat_2": {
+      "bytes_equal": false,
+      "max_absolute_uint8_delta": 22.0,
+      "rms_uint8_delta": 1.6171719839566985,
+      "mean_absolute_uint8_delta": 0.7813975694444445
+    },
+    "original_repeat_1__before": {
+      "bytes_equal": false,
+      "max_absolute_uint8_delta": 27.0,
+      "rms_uint8_delta": 1.6550139517706657,
+      "mean_absolute_uint8_delta": 0.85091796875
+    },
+    "original_repeat_1__after": {
+      "bytes_equal": false,
+      "max_absolute_uint8_delta": 12.0,
+      "rms_uint8_delta": 0.297792806420094,
+      "mean_absolute_uint8_delta": 0.06458333333333334
+    },
+    "original_repeat_2__before": {
+      "bytes_equal": false,
+      "max_absolute_uint8_delta": 22.0,
+      "rms_uint8_delta": 0.47069503868688106,
+      "mean_absolute_uint8_delta": 0.18281032986111112
+    },
+    "original_repeat_2__after": {
+      "bytes_equal": false,
+      "max_absolute_uint8_delta": 22.0,
+      "rms_uint8_delta": 1.6231005191111514,
+      "mean_absolute_uint8_delta": 0.7778862847222222
+    },
+    "before__after": {
+      "bytes_equal": false,
+      "max_absolute_uint8_delta": 27.0,
+      "rms_uint8_delta": 1.6422548121578318,
+      "mean_absolute_uint8_delta": 0.8349761284722222
+    }
+  },
+  "full_episode_first_frame_state_matches_controls": {
+    "before__original_repeat_1": {
+      "qpos": {
+        "bytes_equal": true,
+        "max_absolute_delta": 0.0
+      },
+      "qvel": {
+        "bytes_equal": true,
+        "max_absolute_delta": 0.0
+      },
+      "ctrl": {
+        "bytes_equal": true,
+        "max_absolute_delta": 0.0
+      }
+    },
+    "before__original_repeat_2": {
+      "qpos": {
+        "bytes_equal": true,
+        "max_absolute_delta": 0.0
+      },
+      "qvel": {
+        "bytes_equal": true,
+        "max_absolute_delta": 0.0
+      },
+      "ctrl": {
+        "bytes_equal": true,
+        "max_absolute_delta": 0.0
+      }
+    },
+    "after__original_repeat_1": {
+      "qpos": {
+        "bytes_equal": true,
+        "max_absolute_delta": 0.0
+      },
+      "qvel": {
+        "bytes_equal": true,
+        "max_absolute_delta": 0.0
+      },
+      "ctrl": {
+        "bytes_equal": true,
+        "max_absolute_delta": 0.0
+      }
+    },
+    "after__original_repeat_2": {
+      "qpos": {
+        "bytes_equal": true,
+        "max_absolute_delta": 0.0
+      },
+      "qvel": {
+        "bytes_equal": true,
+        "max_absolute_delta": 0.0
+      },
+      "ctrl": {
+        "bytes_equal": true,
+        "max_absolute_delta": 0.0
+      }
+    }
+  },
+  "original_profile_changed": false,
+  "renderer_bitwise_equivalence": false,
+  "native_difference_cause": "Not established; original renderer independent processes already differ. Do not infer adapter changes from different image inputs.",
+  "formal_baseline": false
+}

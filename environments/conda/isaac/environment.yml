@@ -1,0 +1,7 @@
+name: dojo-eval-isaac
+channels:
+  - defaults
+dependencies:
+  - python=3.11.18
+  - pip
+# Install Python packages using tools/setup_evaluation.py.

@@ -14,6 +14,13 @@ def sha(path):
         for b in iter(lambda:f.read(8<<20),b''):h.update(b)
     return h.hexdigest()
 
+def validate_output_paths(repo,out,receipt):
+    if out.exists() or receipt.exists() or repo.is_relative_to(out) or receipt.is_relative_to(out):
+        raise ValueError('New disjoint payload and receipt paths required')
+    for path in (out,receipt):
+        if path.is_relative_to(repo) and not path.is_relative_to(repo/'models'):
+            raise ValueError('Model inputs and receipts must be under models/ or outside the checkout')
+
 def fetch(row,root):
     rel=Path(row['path']);u=urlsplit(row['url'])
     if rel.is_absolute() or '..' in rel.parts or u.scheme!='https' or u.hostname!='storage.googleapis.com' or parse_qs(u.query).get('generation')!=[row['gcs_generation']]:
@@ -53,7 +60,8 @@ def main():
     p.add_argument('--output',type=Path,required=True)
     p.add_argument('--receipt',type=Path,required=True)
     a=p.parse_args();repo=a.repo.resolve(strict=True);out=a.output.resolve();receipt=a.receipt.resolve()
-    if out.exists() or receipt.exists() or out.is_relative_to(repo) or repo.is_relative_to(out) or receipt.is_relative_to(repo) or receipt.is_relative_to(out):p.error('New disjoint workspace paths required')
+    try:validate_output_paths(repo,out,receipt)
+    except ValueError as error:p.error(str(error))
     m=repo/'portable/pi05'/f'{a.bundle}-files.json';d=json.loads(m.read_text())
     out.mkdir(parents=True)
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:rows=list(pool.map(lambda row:fetch(row,out),d['files']))

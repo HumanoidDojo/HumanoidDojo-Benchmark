@@ -1,0 +1,31 @@
+{
+  "schema": "humanoiddojo-real-frozen-python-software-sources-v1",
+  "reference_repository": "https://github.com/ale4638/guobench",
+  "reference_branch": "data-collection",
+  "reference_commit": "750269cbc570cba2ce63ea2b09422e4d2857da90",
+  "file_count": 57,
+  "source_bytes": 563845,
+  "scope": "Unchanged original Python client/collection/exporter/PICO dependency sources plus minimal SIMPLE camera transport and original licenses/legal notices. No controller C++/weights/native libraries/environments copied.",
+  "licenses": {
+    "GR00T-WholeBodyControl": "Apache-2.0; original LICENSE and legal/ retained",
+    "SIMPLE": "MIT; original license.md and file SPDX notices retained"
+  },
+  "excluded": [
+    "gear_sonic_deploy C++ controller and thirdparty SDK trees",
+    "SONIC models/checkpoints/native binaries",
+    "Conda or virtual environments",
+    "Full SIMPLE engines, evaluation, notebooks and examples",
+    "Credentials/certificates and user recordings"
+  ],
+  "software_startup_accepted": true,
+  "hardware_connected": false,
+  "gpu_used": false,
+  "status": "restored-exact-source-hashes-verified",
+  "provenance": "runtime/suites/real/provenance.json",
+  "provenance_sha256": "b007060b57c973c5d1e0ffe4ec369f6a475981341ae2a0d8f4639d0ce4e01dd8",
+  "WBC_root": "runtime/suites/real/GR00T-WholeBodyControl",
+  "SIMPLE_root": "runtime/suites/real/SIMPLE",
+  "source_math_changed": false,
+  "software_startup_scope": "Bundled Python closure used in paired original collection CLI/camera import and original client --check; no C++ build, live camera, DDS or robot",
+  "software_startup_evidence": "validation/simplification/real-software-startup.json"
+}

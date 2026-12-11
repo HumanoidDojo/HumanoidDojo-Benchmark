@@ -1,0 +1,105 @@
+{
+  "resource_id": "wan22-original-foundation-inputs",
+  "repository": "Wan-AI/Wan2.2-TI2V-5B",
+  "revision": "921dbaf3f1674a56f47e83fb80a34bac8a8f203e",
+  "files": [
+    {
+      "path": "config.json",
+      "bytes": 251,
+      "sha256": "d1fea36899d00c2501b836c13ad65af56e2f9529ba622e50886d3f5c3e6c02bc",
+      "url": "https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B/resolve/921dbaf3f1674a56f47e83fb80a34bac8a8f203e/config.json",
+      "verification": "actual_original_file_bytes_and_original_download_etag",
+      "original_metadata_sha256": "f1db8f3a3c8b75d259884f9cc15776bd17618aa6816e6854bbbd13dbc94ec864"
+    },
+    {
+      "path": "configuration.json",
+      "bytes": 43,
+      "sha256": "a6b66993e9da0feaba8d42d06b21ad9cfaf7d8b591f32fd639ae35b7f5d2d859",
+      "url": "https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B/resolve/921dbaf3f1674a56f47e83fb80a34bac8a8f203e/configuration.json",
+      "verification": "actual_original_file_bytes_and_original_download_etag",
+      "original_metadata_sha256": "8c6c1e0ec164cc53c1a1fe84055c5511a04159977959cf311552ed6bdd2a5370"
+    },
+    {
+      "path": "diffusion_pytorch_model.safetensors.index.json",
+      "bytes": 72865,
+      "sha256": "bfa2337f1163e195d24151a72298daf34a620543898109be47e414c8daa5b3fe",
+      "url": "https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B/resolve/921dbaf3f1674a56f47e83fb80a34bac8a8f203e/diffusion_pytorch_model.safetensors.index.json",
+      "verification": "actual_original_file_bytes_and_original_download_etag",
+      "original_metadata_sha256": "d4151166bbb39d485c9528d17fd05d6a2630b64c22d2097a56282cdbd15b499d"
+    },
+    {
+      "path": "diffusion_pytorch_model-00001-of-00003.safetensors",
+      "bytes": 9825014472,
+      "sha256": "720b06c4ade5e87c1246bba8ac95b664c638749cd9b102cf84d823bb44c026a1",
+      "url": "https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B/resolve/921dbaf3f1674a56f47e83fb80a34bac8a8f203e/diffusion_pytorch_model-00001-of-00003.safetensors",
+      "verification": "actual_original_file_bytes_and_original_download_etag",
+      "original_metadata_sha256": "864e42e8fdf64a9f50ff8b3b1cb99683a468417d3cf76d018c8c9fbcf02d9a9e"
+    },
+    {
+      "path": "diffusion_pytorch_model-00002-of-00003.safetensors",
+      "bytes": 9995661736,
+      "sha256": "09ec5ef720d8396f6cfa51fbdcbdb2327e37722afd6e89fd38f1e7e5e782c283",
+      "url": "https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B/resolve/921dbaf3f1674a56f47e83fb80a34bac8a8f203e/diffusion_pytorch_model-00002-of-00003.safetensors",
+      "verification": "actual_original_file_bytes_and_original_download_etag",
+      "original_metadata_sha256": "291af6a959cf294573aeca81feb29a13f569c902ebf661e9bad2e70af90e9698"
+    },
+    {
+      "path": "diffusion_pytorch_model-00003-of-00003.safetensors",
+      "bytes": 178558176,
+      "sha256": "6306f7894c345de9093ad588771c2abfaeb668a81f7a6d9a918bd26ba3568e49",
+      "url": "https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B/resolve/921dbaf3f1674a56f47e83fb80a34bac8a8f203e/diffusion_pytorch_model-00003-of-00003.safetensors",
+      "verification": "actual_original_file_bytes_and_original_download_etag",
+      "original_metadata_sha256": "0cfe56d0f724632e72e4bbf89ba18fec3a4e5233aba95cd3992af306087bd62f"
+    },
+    {
+      "path": "Wan2.2_VAE.pth",
+      "bytes": 2818839170,
+      "sha256": "20eb789667fa5e60e7516bf509512f6cb61f01b0aa0695eadaea930c13892b36",
+      "url": "https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B/resolve/921dbaf3f1674a56f47e83fb80a34bac8a8f203e/Wan2.2_VAE.pth",
+      "verification": "actual_original_file_bytes_and_original_download_etag",
+      "original_metadata_sha256": "cb7874d8322a6570bf475f74b3c5e283da7f34c3bc87cc424ef3848da792be0b"
+    },
+    {
+      "path": "models_t5_umt5-xxl-enc-bf16.pth",
+      "bytes": 11361920418,
+      "sha256": "7cace0da2b446bbbbc57d031ab6cf163a3d59b366da94e5afe36745b746fd81d",
+      "url": "https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B/resolve/921dbaf3f1674a56f47e83fb80a34bac8a8f203e/models_t5_umt5-xxl-enc-bf16.pth",
+      "verification": "actual_original_file_bytes_and_original_download_etag",
+      "original_metadata_sha256": "7be43a79cfe27c70894804671856ae0db9d2ed64ec70dbaf0fd36b9392a9a80c"
+    },
+    {
+      "path": "google/umt5-xxl/special_tokens_map.json",
+      "bytes": 6623,
+      "sha256": "7b8a9f5040adb67b5805abdfd42c1f8d0f3d0e711f10726580eb3789cd0ad61d",
+      "url": "https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B/resolve/921dbaf3f1674a56f47e83fb80a34bac8a8f203e/google/umt5-xxl/special_tokens_map.json",
+      "verification": "actual_original_file_bytes_and_original_download_etag",
+      "original_metadata_sha256": "ac993c355192a3389c7cf90831f8c84e26045fd516cc7e893ea7b97a753a4a10"
+    },
+    {
+      "path": "google/umt5-xxl/spiece.model",
+      "bytes": 4548313,
+      "sha256": "e3909a67b780650b35cf529ac782ad2b6b26e6d1f849d3fbb6a872905f452458",
+      "url": "https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B/resolve/921dbaf3f1674a56f47e83fb80a34bac8a8f203e/google/umt5-xxl/spiece.model",
+      "verification": "actual_original_file_bytes_and_original_download_etag",
+      "original_metadata_sha256": "12ea1c959a3f3e1a9eb05bc918544789b0b31a3b4382e634a87a6d1a3814ce32"
+    },
+    {
+      "path": "google/umt5-xxl/tokenizer.json",
+      "bytes": 16837417,
+      "sha256": "6e197b4d3dbd71da14b4eb255f4fa91c9c1f2068b20a2de2472967ca3d22602b",
+      "url": "https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B/resolve/921dbaf3f1674a56f47e83fb80a34bac8a8f203e/google/umt5-xxl/tokenizer.json",
+      "verification": "actual_original_file_bytes_and_original_download_etag",
+      "original_metadata_sha256": "1b447bdbc5e14c6cbaaccb156488080ee515f7a3e70a7081d0f8f47a7ec78d6a"
+    },
+    {
+      "path": "google/umt5-xxl/tokenizer_config.json",
+      "bytes": 61728,
+      "sha256": "ed9a3a8b0faa71a70a32847e0435fe036e6e112d4df4edb7bb48a921e344dc05",
+      "url": "https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B/resolve/921dbaf3f1674a56f47e83fb80a34bac8a8f203e/google/umt5-xxl/tokenizer_config.json",
+      "verification": "actual_original_file_bytes_and_original_download_etag",
+      "original_metadata_sha256": "631d4ba71109238c98c985ef227a3d3393a1405c0578f46de8285195562a7d6b"
+    }
+  ],
+  "total_bytes": 34201521212,
+  "scope": "Original runtime-required Wan DiT shards/VAE/T5/tokenizer/config; excludes examples/marketing images and model weights from Git. Source files all match original HF download etags."
+}

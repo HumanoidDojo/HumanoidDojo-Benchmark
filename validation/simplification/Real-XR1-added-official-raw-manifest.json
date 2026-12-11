@@ -1,0 +1,9 @@
+{
+  "mode": "manifest",
+  "checksums_verified": true,
+  "files": 424,
+  "inventory_sha256": "0196c11924c95b1f53b1205722b2807807662f3601f94b3b49940f566cd7de81",
+  "passed": true,
+  "raw_root": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/machingV2",
+  "gpu_used": false
+}

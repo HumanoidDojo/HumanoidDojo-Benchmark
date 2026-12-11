@@ -1,0 +1,156 @@
+[
+  {
+    "model": "GR00T",
+    "suite": "tac",
+    "variant": "fivefinger",
+    "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_wuji_tac_quick10_native3_v1",
+    "native_exit": {
+      "returncode": 1
+    },
+    "errors": [
+      "[rank6]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_wuji_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/groot/train.py\", line 135, in on_train_end\n[rank6]:     assert max(grads)>0 and max(changes.values())>0\n[rank6]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank6]: AssertionError",
+      "[rank7]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_wuji_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/groot/train.py\", line 135, in on_train_end\n[rank7]:     assert max(grads)>0 and max(changes.values())>0\n[rank7]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank7]: AssertionError",
+      "[rank0]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_wuji_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/groot/train.py\", line 135, in on_train_end\n[rank0]:     assert max(grads)>0 and max(changes.values())>0\n[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank0]: AssertionError",
+      "[rank4]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_wuji_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/groot/train.py\", line 135, in on_train_end\n[rank4]:     assert max(grads)>0 and max(changes.values())>0\n[rank4]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank4]: AssertionError",
+      "[rank5]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_wuji_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/groot/train.py\", line 135, in on_train_end\n[rank5]:     assert max(grads)>0 and max(changes.values())>0\n[rank5]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank5]: AssertionError",
+      "[rank3]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_wuji_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/groot/train.py\", line 135, in on_train_end\n[rank3]:     assert max(grads)>0 and max(changes.values())>0\n[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank3]: AssertionError",
+      "[rank2]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_wuji_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/groot/train.py\", line 135, in on_train_end\n[rank2]:     assert max(grads)>0 and max(changes.values())>0\n[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank2]: AssertionError",
+      "[rank1]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_wuji_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/groot/train.py\", line 135, in on_train_end\n[rank1]:     assert max(grads)>0 and max(changes.values())>0\n[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank1]: AssertionError"
+    ],
+    "training_progress": []
+  },
+  {
+    "model": "GR00T",
+    "suite": "tac",
+    "variant": "gripper",
+    "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_gripper_tac_quick10_native3_v1",
+    "native_exit": {
+      "returncode": 1
+    },
+    "errors": [
+      "[rank0]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_gripper_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/groot/train.py\", line 135, in on_train_end\n[rank0]:     assert max(grads)>0 and max(changes.values())>0\n[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank0]: AssertionError",
+      "[rank7]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_gripper_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/groot/train.py\", line 135, in on_train_end\n[rank7]:     assert max(grads)>0 and max(changes.values())>0\n[rank7]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank7]: AssertionError",
+      "[rank6]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_gripper_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/groot/train.py\", line 135, in on_train_end\n[rank6]:     assert max(grads)>0 and max(changes.values())>0\n[rank6]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank6]: AssertionError",
+      "[rank5]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_gripper_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/groot/train.py\", line 135, in on_train_end\n[rank5]:     assert max(grads)>0 and max(changes.values())>0\n[rank5]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank5]: AssertionError",
+      "[rank3]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_gripper_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/groot/train.py\", line 135, in on_train_end\n[rank3]:     assert max(grads)>0 and max(changes.values())>0\n[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank3]: AssertionError",
+      "[rank2]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_gripper_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/groot/train.py\", line 135, in on_train_end\n[rank2]:     assert max(grads)>0 and max(changes.values())>0\n[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank2]: AssertionError",
+      "[rank1]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_gripper_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/groot/train.py\", line 135, in on_train_end\n[rank1]:     assert max(grads)>0 and max(changes.values())>0\n[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank1]: AssertionError",
+      "[rank4]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_gripper_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/groot/train.py\", line 135, in on_train_end\n[rank4]:     assert max(grads)>0 and max(changes.values())>0\n[rank4]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank4]: AssertionError"
+    ],
+    "training_progress": []
+  },
+  {
+    "model": "XiaomiXR1",
+    "suite": "tac",
+    "variant": "fivefinger",
+    "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xiaomixr1_wuji_tac_quick10_native3_v1",
+    "native_exit": {
+      "returncode": 1
+    },
+    "errors": [
+      "[rank4]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xiaomixr1_wuji_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/xiaomi/train.py\", line 126, in on_train_end\n[rank4]:     assert distance(\"real\",\"repeat\")==0 and distance(\"masked\",\"masked_zero\")==0 and distance(\"real\",\"zero\")>0\n[rank4]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank4]: AssertionError",
+      "[rank3]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xiaomixr1_wuji_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/xiaomi/train.py\", line 126, in on_train_end\n[rank3]:     assert distance(\"real\",\"repeat\")==0 and distance(\"masked\",\"masked_zero\")==0 and distance(\"real\",\"zero\")>0\n[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank3]: AssertionError",
+      "[rank0]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xiaomixr1_wuji_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/xiaomi/train.py\", line 126, in on_train_end\n[rank0]:     assert distance(\"real\",\"repeat\")==0 and distance(\"masked\",\"masked_zero\")==0 and distance(\"real\",\"zero\")>0\n[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank0]: AssertionError",
+      "[rank2]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xiaomixr1_wuji_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/xiaomi/train.py\", line 126, in on_train_end\n[rank2]:     assert distance(\"real\",\"repeat\")==0 and distance(\"masked\",\"masked_zero\")==0 and distance(\"real\",\"zero\")>0\n[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank2]: AssertionError",
+      "[rank7]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xiaomixr1_wuji_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/xiaomi/train.py\", line 126, in on_train_end\n[rank7]:     assert distance(\"real\",\"repeat\")==0 and distance(\"masked\",\"masked_zero\")==0 and distance(\"real\",\"zero\")>0\n[rank7]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank7]: AssertionError",
+      "[rank5]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xiaomixr1_wuji_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/xiaomi/train.py\", line 126, in on_train_end\n[rank5]:     assert distance(\"real\",\"repeat\")==0 and distance(\"masked\",\"masked_zero\")==0 and distance(\"real\",\"zero\")>0\n[rank5]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank5]: AssertionError",
+      "[rank1]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xiaomixr1_wuji_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/xiaomi/train.py\", line 126, in on_train_end\n[rank1]:     assert distance(\"real\",\"repeat\")==0 and distance(\"masked\",\"masked_zero\")==0 and distance(\"real\",\"zero\")>0\n[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank1]: AssertionError",
+      "[rank6]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xiaomixr1_wuji_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/xiaomi/train.py\", line 126, in on_train_end\n[rank6]:     assert distance(\"real\",\"repeat\")==0 and distance(\"masked\",\"masked_zero\")==0 and distance(\"real\",\"zero\")>0\n[rank6]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank6]: AssertionError"
+    ],
+    "training_progress": [
+      "TRAIN_PROGRESS {\"step\": 3, \"loss\": 5.468601226806641, \"target_steps\": 3, \"elapsed_training_seconds\": 40.78924215491861, \"time\": \"2026-12-11T11:21:08+08:00\", \"model\": \"XiaomiXR1\", \"group\": \"fivefinger_tactile\"}"
+    ]
+  },
+  {
+    "model": "XiaomiXR1",
+    "suite": "tac",
+    "variant": "gripper",
+    "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xiaomixr1_gripper_tac_quick10_native3_v1",
+    "native_exit": {
+      "returncode": 1
+    },
+    "errors": [
+      "[rank1]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xiaomixr1_gripper_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/xiaomi/train.py\", line 126, in on_train_end\n[rank1]:     assert distance(\"real\",\"repeat\")==0 and distance(\"masked\",\"masked_zero\")==0 and distance(\"real\",\"zero\")>0\n[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank1]: AssertionError",
+      "[rank2]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xiaomixr1_gripper_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/xiaomi/train.py\", line 126, in on_train_end\n[rank2]:     assert distance(\"real\",\"repeat\")==0 and distance(\"masked\",\"masked_zero\")==0 and distance(\"real\",\"zero\")>0\n[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank2]: AssertionError",
+      "[rank3]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xiaomixr1_gripper_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/xiaomi/train.py\", line 126, in on_train_end\n[rank3]:     assert distance(\"real\",\"repeat\")==0 and distance(\"masked\",\"masked_zero\")==0 and distance(\"real\",\"zero\")>0\n[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank3]: AssertionError",
+      "[rank5]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xiaomixr1_gripper_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/xiaomi/train.py\", line 126, in on_train_end\n[rank5]:     assert distance(\"real\",\"repeat\")==0 and distance(\"masked\",\"masked_zero\")==0 and distance(\"real\",\"zero\")>0\n[rank5]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank5]: AssertionError",
+      "[rank6]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xiaomixr1_gripper_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/xiaomi/train.py\", line 126, in on_train_end\n[rank6]:     assert distance(\"real\",\"repeat\")==0 and distance(\"masked\",\"masked_zero\")==0 and distance(\"real\",\"zero\")>0\n[rank6]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank6]: AssertionError",
+      "[rank4]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xiaomixr1_gripper_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/xiaomi/train.py\", line 126, in on_train_end\n[rank4]:     assert distance(\"real\",\"repeat\")==0 and distance(\"masked\",\"masked_zero\")==0 and distance(\"real\",\"zero\")>0\n[rank4]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank4]: AssertionError",
+      "[rank7]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xiaomixr1_gripper_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/xiaomi/train.py\", line 126, in on_train_end\n[rank7]:     assert distance(\"real\",\"repeat\")==0 and distance(\"masked\",\"masked_zero\")==0 and distance(\"real\",\"zero\")>0\n[rank7]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank7]: AssertionError",
+      "[rank0]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xiaomixr1_gripper_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/xiaomi/train.py\", line 126, in on_train_end\n[rank0]:     assert distance(\"real\",\"repeat\")==0 and distance(\"masked\",\"masked_zero\")==0 and distance(\"real\",\"zero\")>0\n[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank0]: AssertionError"
+    ],
+    "training_progress": [
+      "TRAIN_PROGRESS {\"step\": 3, \"loss\": 4.701140880584717, \"target_steps\": 3, \"elapsed_training_seconds\": 22.777088998351246, \"time\": \"2026-12-11T11:22:33+08:00\", \"model\": \"XiaomiXR1\", \"group\": \"gripper_tactile\"}"
+    ]
+  },
+  {
+    "model": "FastWAM",
+    "suite": "tac",
+    "variant": "fivefinger",
+    "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/fastwam_wuji_tac_quick10_native3_v1",
+    "native_exit": {
+      "returncode": 1
+    },
+    "errors": [
+      "[rank7]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/fastwam_wuji_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/fastwam/train.py\", line 145, in main\n[rank7]:     assert ablation[\"same_input_difference\"]==0 and ablation[\"masked_values_difference\"]==0 and ablation[\"real_zero_difference\"]>0,ablation\n[rank7]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank7]: AssertionError: {'same_input_difference': 0.0, 'masked_values_difference': 0.0, 'real_zero_difference': 0.0, 'prediction_shape': [1, 32, 104]}",
+      "[rank0]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/fastwam_wuji_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/fastwam/train.py\", line 145, in main\n[rank0]:     assert ablation[\"same_input_difference\"]==0 and ablation[\"masked_values_difference\"]==0 and ablation[\"real_zero_difference\"]>0,ablation\n[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank0]: AssertionError: {'same_input_difference': 0.0, 'masked_values_difference': 0.0, 'real_zero_difference': 0.0, 'prediction_shape': [1, 32, 104]}",
+      "[rank2]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/fastwam_wuji_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/fastwam/train.py\", line 145, in main\n[rank2]:     assert ablation[\"same_input_difference\"]==0 and ablation[\"masked_values_difference\"]==0 and ablation[\"real_zero_difference\"]>0,ablation\n[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank2]: AssertionError: {'same_input_difference': 0.0, 'masked_values_difference': 0.0, 'real_zero_difference': 0.0, 'prediction_shape': [1, 32, 104]}",
+      "[rank6]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/fastwam_wuji_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/fastwam/train.py\", line 145, in main\n[rank6]:     assert ablation[\"same_input_difference\"]==0 and ablation[\"masked_values_difference\"]==0 and ablation[\"real_zero_difference\"]>0,ablation\n[rank6]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank6]: AssertionError: {'same_input_difference': 0.0, 'masked_values_difference': 0.0, 'real_zero_difference': 0.0, 'prediction_shape': [1, 32, 104]}",
+      "[rank4]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/fastwam_wuji_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/fastwam/train.py\", line 145, in main\n[rank4]:     assert ablation[\"same_input_difference\"]==0 and ablation[\"masked_values_difference\"]==0 and ablation[\"real_zero_difference\"]>0,ablation\n[rank4]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank4]: AssertionError: {'same_input_difference': 0.0, 'masked_values_difference': 0.0, 'real_zero_difference': 0.0, 'prediction_shape': [1, 32, 104]}",
+      "[rank1]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/fastwam_wuji_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/fastwam/train.py\", line 145, in main\n[rank1]:     assert ablation[\"same_input_difference\"]==0 and ablation[\"masked_values_difference\"]==0 and ablation[\"real_zero_difference\"]>0,ablation\n[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank1]: AssertionError: {'same_input_difference': 0.0, 'masked_values_difference': 0.0, 'real_zero_difference': 0.0, 'prediction_shape': [1, 32, 104]}",
+      "[rank5]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/fastwam_wuji_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/fastwam/train.py\", line 145, in main\n[rank5]:     assert ablation[\"same_input_difference\"]==0 and ablation[\"masked_values_difference\"]==0 and ablation[\"real_zero_difference\"]>0,ablation\n[rank5]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank5]: AssertionError: {'same_input_difference': 0.0, 'masked_values_difference': 0.0, 'real_zero_difference': 0.0, 'prediction_shape': [1, 32, 104]}",
+      "[rank3]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/fastwam_wuji_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/fastwam/train.py\", line 145, in main\n[rank3]:     assert ablation[\"same_input_difference\"]==0 and ablation[\"masked_values_difference\"]==0 and ablation[\"real_zero_difference\"]>0,ablation\n[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank3]: AssertionError: {'same_input_difference': 0.0, 'masked_values_difference': 0.0, 'real_zero_difference': 0.0, 'prediction_shape': [1, 32, 104]}"
+    ],
+    "training_progress": []
+  },
+  {
+    "model": "FastWAM",
+    "suite": "tac",
+    "variant": "gripper",
+    "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/fastwam_gripper_tac_quick10_native3_v1",
+    "native_exit": {
+      "returncode": 1
+    },
+    "errors": [
+      "[rank0]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/fastwam_gripper_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/fastwam/train.py\", line 145, in main\n[rank0]:     assert ablation[\"same_input_difference\"]==0 and ablation[\"masked_values_difference\"]==0 and ablation[\"real_zero_difference\"]>0,ablation\n[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank0]: AssertionError: {'same_input_difference': 0.0, 'masked_values_difference': 0.0, 'real_zero_difference': 0.0, 'prediction_shape': [1, 32, 78]}",
+      "[rank1]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/fastwam_gripper_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/fastwam/train.py\", line 145, in main\n[rank1]:     assert ablation[\"same_input_difference\"]==0 and ablation[\"masked_values_difference\"]==0 and ablation[\"real_zero_difference\"]>0,ablation\n[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank1]: AssertionError: {'same_input_difference': 0.0, 'masked_values_difference': 0.0, 'real_zero_difference': 0.0, 'prediction_shape': [1, 32, 78]}",
+      "[rank3]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/fastwam_gripper_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/fastwam/train.py\", line 145, in main\n[rank3]:     assert ablation[\"same_input_difference\"]==0 and ablation[\"masked_values_difference\"]==0 and ablation[\"real_zero_difference\"]>0,ablation\n[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank3]: AssertionError: {'same_input_difference': 0.0, 'masked_values_difference': 0.0, 'real_zero_difference': 0.0, 'prediction_shape': [1, 32, 78]}",
+      "[rank5]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/fastwam_gripper_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/fastwam/train.py\", line 145, in main\n[rank5]:     assert ablation[\"same_input_difference\"]==0 and ablation[\"masked_values_difference\"]==0 and ablation[\"real_zero_difference\"]>0,ablation\n[rank5]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank5]: AssertionError: {'same_input_difference': 0.0, 'masked_values_difference': 0.0, 'real_zero_difference': 0.0, 'prediction_shape': [1, 32, 78]}",
+      "[rank2]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/fastwam_gripper_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/fastwam/train.py\", line 145, in main\n[rank2]:     assert ablation[\"same_input_difference\"]==0 and ablation[\"masked_values_difference\"]==0 and ablation[\"real_zero_difference\"]>0,ablation\n[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank2]: AssertionError: {'same_input_difference': 0.0, 'masked_values_difference': 0.0, 'real_zero_difference': 0.0, 'prediction_shape': [1, 32, 78]}",
+      "[rank6]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/fastwam_gripper_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/fastwam/train.py\", line 145, in main\n[rank6]:     assert ablation[\"same_input_difference\"]==0 and ablation[\"masked_values_difference\"]==0 and ablation[\"real_zero_difference\"]>0,ablation\n[rank6]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank6]: AssertionError: {'same_input_difference': 0.0, 'masked_values_difference': 0.0, 'real_zero_difference': 0.0, 'prediction_shape': [1, 32, 78]}",
+      "[rank4]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/fastwam_gripper_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/fastwam/train.py\", line 145, in main\n[rank4]:     assert ablation[\"same_input_difference\"]==0 and ablation[\"masked_values_difference\"]==0 and ablation[\"real_zero_difference\"]>0,ablation\n[rank4]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank4]: AssertionError: {'same_input_difference': 0.0, 'masked_values_difference': 0.0, 'real_zero_difference': 0.0, 'prediction_shape': [1, 32, 78]}",
+      "[rank7]:   File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/fastwam_gripper_tac_quick10_native3_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/fastwam/train.py\", line 145, in main\n[rank7]:     assert ablation[\"same_input_difference\"]==0 and ablation[\"masked_values_difference\"]==0 and ablation[\"real_zero_difference\"]>0,ablation\n[rank7]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[rank7]: AssertionError: {'same_input_difference': 0.0, 'masked_values_difference': 0.0, 'real_zero_difference': 0.0, 'prediction_shape': [1, 32, 78]}"
+    ],
+    "training_progress": []
+  },
+  {
+    "model": "pi05",
+    "suite": "tac",
+    "variant": "fivefinger",
+    "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/pi05_wuji_tac_quick10_native3_v2",
+    "native_exit": {
+      "returncode": 1
+    },
+    "errors": [
+      "  File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/pi05_wuji_tac_quick10_native3_v2/source/project/jobs/dex_bench2dex_v4_16runs_20261205/pi05/train.py\", line 114, in main\n    assert tests[\"real\"]==tests[\"repeat\"] and tests[\"masked\"]==tests[\"masked_zero\"] and tests[\"real\"]!=tests[\"zero\"]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+    ],
+    "training_progress": [
+      "TRAIN_PROGRESS {\"step\": 3, \"loss\": 1.3838590383529663, \"target_steps\": 3, \"elapsed_training_seconds\": 126.52617356693372, \"time\": \"2026-12-11T14:00:36+08:00\", \"model\": \"pi05\", \"group\": \"fivefinger_tactile\"}"
+    ]
+  },
+  {
+    "model": "pi05",
+    "suite": "tac",
+    "variant": "gripper",
+    "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/pi05_gripper_tac_quick10_native3_v2",
+    "native_exit": {
+      "returncode": 1
+    },
+    "errors": [
+      "  File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/pi05_gripper_tac_quick10_native3_v2/source/project/jobs/dex_bench2dex_v4_16runs_20261205/pi05/train.py\", line 114, in main\n    assert tests[\"real\"]==tests[\"repeat\"] and tests[\"masked\"]==tests[\"masked_zero\"] and tests[\"real\"]!=tests[\"zero\"]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+    ],
+    "training_progress": [
+      "TRAIN_PROGRESS {\"step\": 3, \"loss\": 1.522674798965454, \"target_steps\": 3, \"elapsed_training_seconds\": 118.24630995001644, \"time\": \"2026-12-11T14:06:37+08:00\", \"model\": \"pi05\", \"group\": \"gripper_tactile\"}"
+    ]
+  }
+]

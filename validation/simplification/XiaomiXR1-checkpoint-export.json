@@ -1,0 +1,38 @@
+{
+  "schema": "humanoiddojo-evaluation-export-v1",
+  "model": "XiaomiXR1",
+  "suite": "Main",
+  "training_manifest": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/xiaomixr1-two-update/checkpoint-manifest.json",
+  "training_manifest_sha256": "ac3b67290ada42917600a47ea7a5d69677d42f22b1b138dc67ae40479dc82be9",
+  "training_report_sha256": "3d28d9fbad6de62815de31dbae787f7ef0ce70ba86e582688a5fb23dbaba82a1",
+  "completed_optimizer_steps": 2,
+  "checkpoint": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/xiaomi-export/checkpoint",
+  "model_config": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/xiaomi-export/model.json",
+  "files": [
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/xiaomixr1-two-update/normalization.json",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/xiaomi-export/checkpoint/normalization.json",
+      "sha256": "9603a5e680fcdcb1de481cdb0ac8114d8403a66dbef53219b8dbf9ea827a9cc0",
+      "bytes": 129528
+    },
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/xiaomixr1-two-update/effective-config.json",
+      "source_sha256": "daff20d1e566aa45bfbe2cbdf4ccd464992e960ca7c240a17345d5adec44b473",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/xiaomi-export/checkpoint/model-config.json",
+      "transformation": "saved model sub-object only"
+    }
+  ],
+  "transformations": [
+    {
+      "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/xiaomixr1-two-update/checkpoints/final-step-000002.ckpt/checkpoint/mp_rank_00_model_states.pt",
+      "source_sha256": "16421a309fabc40d1135d8ec826805abdd9b54183b245c3802228c95e72226fc",
+      "output_sha256": "de023a0f09c560f3241e47673c67a921a36f0f475014fe6c7d5a75e8f228b5f5",
+      "tensors": 1135,
+      "lightning_wrapper_removed": false,
+      "native_deepspeed_model_states": true,
+      "transformation": "complete native model state -> module envelope; tensor values and dtypes unchanged"
+    }
+  ],
+  "evaluation_reload_validated": false,
+  "statistics_recomputed": false
+}

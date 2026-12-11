@@ -1,0 +1,775 @@
+{
+  "schema": "humanoiddojo-native-tac-two-update-diagnostic-failure-pair-v1",
+  "model": "GR00T",
+  "suite": "Tac",
+  "group": "fivefinger_tactile",
+  "runs": [
+    {
+      "edition": "before",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_tac_fivefinger_before_2updates_v1",
+      "exit": {
+        "returncode": 1
+      },
+      "command": {
+        "command": [
+          "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/bin/python",
+          "-B",
+          "-m",
+          "torch.distributed.run",
+          "--standalone",
+          "--nnodes=1",
+          "--nproc_per_node=8",
+          "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_tac_fivefinger_before_2updates_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/groot/train.py",
+          "--group",
+          "fivefinger_tactile",
+          "--output",
+          "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_tac_fivefinger_before_2updates_v1/native",
+          "--steps",
+          "2",
+          "--checkpoint-every",
+          "5000"
+        ],
+        "gpus": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "steps": 2,
+        "scheduler_steps": 40000,
+        "original_checkpoint_interval": 5000,
+        "training_started": true
+      },
+      "plan": {
+        "model": "GR00T",
+        "suite": "tac",
+        "variant": "fivefinger",
+        "job_key": "dex_job",
+        "job": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_tac_fivefinger_before_2updates_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205",
+        "specification": {
+          "batch": 128,
+          "micro": 4,
+          "accum": 4,
+          "horizon": 64,
+          "fps": 50,
+          "directory": "GR00T-N1.7-3B",
+          "category": "five-finger",
+          "tactile": true,
+          "episodes": 200,
+          "state": 72,
+          "action": 104,
+          "shape": [
+            2,
+            1,
+            24,
+            32
+          ],
+          "model": "GR00T",
+          "group": "fivefinger_tactile",
+          "steps": 40000,
+          "seed": 292285,
+          "checkpoint_interval": 5000,
+          "source_root": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex",
+          "architecture": "Bench2Dex_post_DiT_residual",
+          "view": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_tac_fivefinger_before_2updates_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz"
+        },
+        "python": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/bin/python",
+        "conda_prefix": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t",
+        "native_output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_tac_fivefinger_before_2updates_v1/native",
+        "resources": {
+          "runtime": "/gaozt-test1/guoerxin/guobench/deps/a800_n1.7_20261105/ffmpeg6",
+          "hub": "/gaozt-test1/guoerxin/guobench/models/hub",
+          "groot_weights": "/gaozt-test1/guoerxin/guobench/models/GR00T-N1.7-3B"
+        },
+        "removed_foreign_environment_paths": [
+          "/gaozt-test1/guoerxin/guobench/Isaac-GR00T/.venv_shared_backup/lib/python3.12/site-packages"
+        ],
+        "explicit_recovered_python_dependencies": [],
+        "functions": {
+          "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/toolkit/native_v4_cpu_retry/source/dex_job/launch.py",
+          "source_sha256": "e78f5d4d0ab30cfd8b5a31da26bd5f69a0b636bfa8eefcfff1df8c4bbb390448",
+          "path_changes": [],
+          "unbound_paths": [
+            {
+              "line": 32,
+              "value": "/tmp"
+            },
+            {
+              "line": 44,
+              "value": "/gaozt-test1/projects/xr1_locomanilab/hf"
+            },
+            {
+              "line": 46,
+              "value": "/bin:"
+            },
+            {
+              "line": 57,
+              "value": "/usr/local/cuda-13.0/compat:"
+            }
+          ],
+          "executed_functions": [
+            "command",
+            "environment"
+          ],
+          "queue_or_remote_orchestration_executed": false
+        },
+        "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+        "original_source_bytes_modified": false,
+        "algorithm_changes": false,
+        "docker_used": false,
+        "real_hardware_connected": false,
+        "scoring_started": false,
+        "reference_original": true
+      },
+      "preflight": {
+        "passed": true,
+        "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:21:38) [GCC 14.3.0]",
+        "prefix": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t",
+        "modules": {
+          "numpy": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/lib/python3.12/site-packages/numpy/__init__.py",
+          "torch": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/lib/python3.12/site-packages/torch/__init__.py",
+          "transformers": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/lib/python3.12/site-packages/transformers/__init__.py",
+          "gr00t": "/gaozt-test1/guoerxin/guobench/jobs/oden_wuji104_newstore50_groot17_40k_20261129_8gpu/code/gr00t/__init__.py"
+        },
+        "episodes": 200,
+        "frames": 231618,
+        "samples": [
+          {
+            "index": 0,
+            "state_shape": [
+              72
+            ],
+            "action_shape": [
+              64,
+              104
+            ],
+            "state_sha256": "16d769dd67d35c5a904b1b31c778e3c2c1a87325223675f947bcc47bd3d61a52",
+            "actions_sha256": "204a50e8a4b42aa4ae563e6b34ba4d189a804fc9ec04e9961093f3a46e50dd4d",
+            "tactile_sha256": "fd9243e1ba57263ed469c3bdbd7ade6ec5254e7ed924a9f5737fa44749933cc0",
+            "image_shape": [
+              480,
+              640,
+              3
+            ],
+            "image_sha256": "fd2f9a0660e406986951d2756c18a7286488b8b66604eb95a3d972982ca45c12"
+          },
+          {
+            "index": 37758,
+            "state_shape": [
+              72
+            ],
+            "action_shape": [
+              64,
+              104
+            ],
+            "state_sha256": "2511bc9df40c203b1de4cfba7c00502a178c0e069d5b75bf5e175955a378115a",
+            "actions_sha256": "bd7459a1778f299fe4bbbd4c7b0c9049ddc6783dac65ea41b502c7b5d63ba862",
+            "tactile_sha256": "fd9243e1ba57263ed469c3bdbd7ade6ec5254e7ed924a9f5737fa44749933cc0",
+            "image_shape": [
+              480,
+              640,
+              3
+            ],
+            "image_sha256": "6193697af55e5deae3417e965bf875e98ba58436a88ef312d719475f022af4dd"
+          },
+          {
+            "index": 93595,
+            "state_shape": [
+              72
+            ],
+            "action_shape": [
+              64,
+              104
+            ],
+            "state_sha256": "d8c4893ce538fdb88c5f172f9c0721cbabd9a7074d3449ebb63457ce1037c5b8",
+            "actions_sha256": "d9d6678895265b9386a2a30f5d45b423b52d7872148faa09f3fc8ff4a654530e",
+            "tactile_sha256": "fd9243e1ba57263ed469c3bdbd7ade6ec5254e7ed924a9f5737fa44749933cc0",
+            "image_shape": [
+              480,
+              640,
+              3
+            ],
+            "image_sha256": "76c9c0930187d4adc2a3fe2f598c43edb0706a70fdbfea0451ede074fbb46f16"
+          },
+          {
+            "index": 159636,
+            "state_shape": [
+              72
+            ],
+            "action_shape": [
+              64,
+              104
+            ],
+            "state_sha256": "70de9a77e8fd3af449768296c1a97c20ae8ffcc37a7e6b2cddfdd02f8ef4b46f",
+            "actions_sha256": "ffa8e7f57da1cb9f5f30152ab990edcb2a610a8a6b608130e74fd4d14ab182b6",
+            "tactile_sha256": "fd9243e1ba57263ed469c3bdbd7ade6ec5254e7ed924a9f5737fa44749933cc0",
+            "image_shape": [
+              480,
+              640,
+              3
+            ],
+            "image_sha256": "ea1f539505e829da85ff942fe4e0284b7dbe623613ea0151d02c67ab387aba67"
+          }
+        ],
+        "critical_imports": [
+          "torch",
+          "transformers",
+          "gr00t.model",
+          "gr00t.experiment.trainer"
+        ],
+        "foreign_venv_modules": {},
+        "model_constructed": false,
+        "training_started": false
+      },
+      "optimizer_coverage": {
+        "passed": true,
+        "trainable_parameters": 1624949888,
+        "tactile_parameters_in_optimizer": true
+      },
+      "rank_audits": {
+        "tactile_numeric_audit_rank0.json": {
+          "bf16_visible_updates": {
+            "shared_cnn.0.weight": 0.0,
+            "shared_cnn.0.bias": 0.0,
+            "shared_cnn.2.weight": 0.0,
+            "shared_cnn.2.bias": 0.0,
+            "shared_cnn.4.weight": 0.0,
+            "shared_cnn.4.bias": 0.0,
+            "output_projection.weight": 0.0,
+            "output_projection.bias": 0.0,
+            "sensor_embedding.weight": 0.0,
+            "spatial_embedding.weight": 0.0
+          },
+          "first_cnn_fp32_master_change": 0.0,
+          "first_cnn_gradient_norm_max": 0.0,
+          "native_precision_preserved": true
+        },
+        "tactile_numeric_audit_rank1.json": {
+          "bf16_visible_updates": {
+            "shared_cnn.0.weight": 0.0,
+            "shared_cnn.0.bias": 0.0,
+            "shared_cnn.2.weight": 0.0,
+            "shared_cnn.2.bias": 0.0,
+            "shared_cnn.4.weight": 0.0,
+            "shared_cnn.4.bias": 0.0,
+            "output_projection.weight": 0.0,
+            "output_projection.bias": 0.0,
+            "sensor_embedding.weight": 0.0,
+            "spatial_embedding.weight": 0.0
+          },
+          "first_cnn_fp32_master_change": 0.0,
+          "first_cnn_gradient_norm_max": 0.0,
+          "native_precision_preserved": true
+        },
+        "tactile_numeric_audit_rank2.json": {
+          "bf16_visible_updates": {
+            "shared_cnn.0.weight": 0.0,
+            "shared_cnn.0.bias": 0.0,
+            "shared_cnn.2.weight": 0.0,
+            "shared_cnn.2.bias": 0.0,
+            "shared_cnn.4.weight": 0.0,
+            "shared_cnn.4.bias": 0.0,
+            "output_projection.weight": 0.0,
+            "output_projection.bias": 0.0,
+            "sensor_embedding.weight": 0.0,
+            "spatial_embedding.weight": 0.0
+          },
+          "first_cnn_fp32_master_change": 0.0,
+          "first_cnn_gradient_norm_max": 0.0,
+          "native_precision_preserved": true
+        },
+        "tactile_numeric_audit_rank3.json": {
+          "bf16_visible_updates": {
+            "shared_cnn.0.weight": 0.0,
+            "shared_cnn.0.bias": 0.0,
+            "shared_cnn.2.weight": 0.0,
+            "shared_cnn.2.bias": 0.0,
+            "shared_cnn.4.weight": 0.0,
+            "shared_cnn.4.bias": 0.0,
+            "output_projection.weight": 0.0,
+            "output_projection.bias": 0.0,
+            "sensor_embedding.weight": 0.0,
+            "spatial_embedding.weight": 0.0
+          },
+          "first_cnn_fp32_master_change": 0.0,
+          "first_cnn_gradient_norm_max": 0.0,
+          "native_precision_preserved": true
+        },
+        "tactile_numeric_audit_rank4.json": {
+          "bf16_visible_updates": {
+            "shared_cnn.0.weight": 0.0,
+            "shared_cnn.0.bias": 0.0,
+            "shared_cnn.2.weight": 0.0,
+            "shared_cnn.2.bias": 0.0,
+            "shared_cnn.4.weight": 0.0,
+            "shared_cnn.4.bias": 0.0,
+            "output_projection.weight": 0.0,
+            "output_projection.bias": 0.0,
+            "sensor_embedding.weight": 0.0,
+            "spatial_embedding.weight": 0.0
+          },
+          "first_cnn_fp32_master_change": 0.0,
+          "first_cnn_gradient_norm_max": 0.0,
+          "native_precision_preserved": true
+        },
+        "tactile_numeric_audit_rank5.json": {
+          "bf16_visible_updates": {
+            "shared_cnn.0.weight": 0.0,
+            "shared_cnn.0.bias": 0.0,
+            "shared_cnn.2.weight": 0.0,
+            "shared_cnn.2.bias": 0.0,
+            "shared_cnn.4.weight": 0.0,
+            "shared_cnn.4.bias": 0.0,
+            "output_projection.weight": 0.0,
+            "output_projection.bias": 0.0,
+            "sensor_embedding.weight": 0.0,
+            "spatial_embedding.weight": 0.0
+          },
+          "first_cnn_fp32_master_change": 0.0,
+          "first_cnn_gradient_norm_max": 0.0,
+          "native_precision_preserved": true
+        },
+        "tactile_numeric_audit_rank6.json": {
+          "bf16_visible_updates": {
+            "shared_cnn.0.weight": 0.0,
+            "shared_cnn.0.bias": 0.0,
+            "shared_cnn.2.weight": 0.0,
+            "shared_cnn.2.bias": 0.0,
+            "shared_cnn.4.weight": 0.0,
+            "shared_cnn.4.bias": 0.0,
+            "output_projection.weight": 0.0,
+            "output_projection.bias": 0.0,
+            "sensor_embedding.weight": 0.0,
+            "spatial_embedding.weight": 0.0
+          },
+          "first_cnn_fp32_master_change": 0.0,
+          "first_cnn_gradient_norm_max": 0.0,
+          "native_precision_preserved": true
+        },
+        "tactile_numeric_audit_rank7.json": {
+          "bf16_visible_updates": {
+            "shared_cnn.0.weight": 0.0,
+            "shared_cnn.0.bias": 0.0,
+            "shared_cnn.2.weight": 0.0,
+            "shared_cnn.2.bias": 0.0,
+            "shared_cnn.4.weight": 0.0,
+            "shared_cnn.4.bias": 0.0,
+            "output_projection.weight": 0.0,
+            "output_projection.bias": 0.0,
+            "sensor_embedding.weight": 0.0,
+            "spatial_embedding.weight": 0.0
+          },
+          "first_cnn_fp32_master_change": 0.0,
+          "first_cnn_gradient_norm_max": 0.0,
+          "native_precision_preserved": true
+        }
+      },
+      "losses": [
+        {
+          "step": null,
+          "values": {
+            "train_loss": 1.24609375
+          },
+          "precision": "native_scalar_log"
+        }
+      ],
+      "failure": "Original Health.on_train_end: assert max(grads)>0 and max(changes.values())>0",
+      "saved_final_model": false,
+      "training_log_sha256": "7dd1fa49f7e4e1753757e3673e33d61237f62a6ef78a116572cd43f813fffad5"
+    },
+    {
+      "edition": "after",
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_tac_fivefinger_after_2updates_v1",
+      "exit": {
+        "returncode": 1
+      },
+      "command": {
+        "command": [
+          "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/bin/python",
+          "-B",
+          "-m",
+          "torch.distributed.run",
+          "--standalone",
+          "--nnodes=1",
+          "--nproc_per_node=8",
+          "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_tac_fivefinger_after_2updates_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/groot/train.py",
+          "--group",
+          "fivefinger_tactile",
+          "--output",
+          "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_tac_fivefinger_after_2updates_v1/native",
+          "--steps",
+          "2",
+          "--checkpoint-every",
+          "5000"
+        ],
+        "gpus": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "steps": 2,
+        "scheduler_steps": 40000,
+        "original_checkpoint_interval": 5000,
+        "training_started": true
+      },
+      "plan": {
+        "model": "GR00T",
+        "suite": "tac",
+        "variant": "fivefinger",
+        "job_key": "dex_job",
+        "job": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_tac_fivefinger_after_2updates_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205",
+        "specification": {
+          "batch": 128,
+          "micro": 4,
+          "accum": 4,
+          "horizon": 64,
+          "fps": 50,
+          "directory": "GR00T-N1.7-3B",
+          "category": "five-finger",
+          "tactile": true,
+          "episodes": 200,
+          "state": 72,
+          "action": 104,
+          "shape": [
+            2,
+            1,
+            24,
+            32
+          ],
+          "model": "GR00T",
+          "group": "fivefinger_tactile",
+          "steps": 40000,
+          "seed": 292285,
+          "checkpoint_interval": 5000,
+          "source_root": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_tac_fivefinger_after_2updates_v1/source/project/dataset_v4_clear/dex",
+          "architecture": "Bench2Dex_post_DiT_residual",
+          "view": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_tac_fivefinger_after_2updates_v1/source/project/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz"
+        },
+        "python": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/bin/python",
+        "conda_prefix": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t",
+        "native_output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_tac_fivefinger_after_2updates_v1/native",
+        "resources": {
+          "runtime": "/gaozt-test1/guoerxin/guobench/deps/a800_n1.7_20261105/ffmpeg6",
+          "hub": "/gaozt-test1/guoerxin/guobench/models/hub",
+          "groot_weights": "/gaozt-test1/guoerxin/guobench/models/GR00T-N1.7-3B"
+        },
+        "removed_foreign_environment_paths": [
+          "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_tac_fivefinger_after_2updates_v1/source/project/Isaac-GR00T/.venv_shared_backup/lib/python3.12/site-packages"
+        ],
+        "explicit_recovered_python_dependencies": [],
+        "functions": {
+          "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/toolkit/native_v4_cpu_retry/source/dex_job/launch.py",
+          "source_sha256": "e78f5d4d0ab30cfd8b5a31da26bd5f69a0b636bfa8eefcfff1df8c4bbb390448",
+          "path_changes": [],
+          "unbound_paths": [
+            {
+              "line": 32,
+              "value": "/tmp"
+            },
+            {
+              "line": 44,
+              "value": "/gaozt-test1/projects/xr1_locomanilab/hf"
+            },
+            {
+              "line": 46,
+              "value": "/bin:"
+            },
+            {
+              "line": 57,
+              "value": "/usr/local/cuda-13.0/compat:"
+            }
+          ],
+          "executed_functions": [
+            "command",
+            "environment"
+          ],
+          "queue_or_remote_orchestration_executed": false
+        },
+        "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+        "original_source_bytes_modified": false,
+        "algorithm_changes": false,
+        "docker_used": false,
+        "real_hardware_connected": false,
+        "scoring_started": false,
+        "reference_original": false
+      },
+      "preflight": {
+        "passed": true,
+        "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:21:38) [GCC 14.3.0]",
+        "prefix": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t",
+        "modules": {
+          "numpy": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/lib/python3.12/site-packages/numpy/__init__.py",
+          "torch": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/lib/python3.12/site-packages/torch/__init__.py",
+          "transformers": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/lib/python3.12/site-packages/transformers/__init__.py",
+          "gr00t": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/gr00t_tac_fivefinger_after_2updates_v1/source/project/jobs/oden_wuji104_newstore50_groot17_40k_20261129_8gpu/code/gr00t/__init__.py"
+        },
+        "episodes": 200,
+        "frames": 231618,
+        "samples": [
+          {
+            "index": 0,
+            "state_shape": [
+              72
+            ],
+            "action_shape": [
+              64,
+              104
+            ],
+            "state_sha256": "16d769dd67d35c5a904b1b31c778e3c2c1a87325223675f947bcc47bd3d61a52",
+            "actions_sha256": "204a50e8a4b42aa4ae563e6b34ba4d189a804fc9ec04e9961093f3a46e50dd4d",
+            "tactile_sha256": "fd9243e1ba57263ed469c3bdbd7ade6ec5254e7ed924a9f5737fa44749933cc0",
+            "image_shape": [
+              480,
+              640,
+              3
+            ],
+            "image_sha256": "fd2f9a0660e406986951d2756c18a7286488b8b66604eb95a3d972982ca45c12"
+          },
+          {
+            "index": 37758,
+            "state_shape": [
+              72
+            ],
+            "action_shape": [
+              64,
+              104
+            ],
+            "state_sha256": "2511bc9df40c203b1de4cfba7c00502a178c0e069d5b75bf5e175955a378115a",
+            "actions_sha256": "bd7459a1778f299fe4bbbd4c7b0c9049ddc6783dac65ea41b502c7b5d63ba862",
+            "tactile_sha256": "fd9243e1ba57263ed469c3bdbd7ade6ec5254e7ed924a9f5737fa44749933cc0",
+            "image_shape": [
+              480,
+              640,
+              3
+            ],
+            "image_sha256": "6193697af55e5deae3417e965bf875e98ba58436a88ef312d719475f022af4dd"
+          },
+          {
+            "index": 93595,
+            "state_shape": [
+              72
+            ],
+            "action_shape": [
+              64,
+              104
+            ],
+            "state_sha256": "d8c4893ce538fdb88c5f172f9c0721cbabd9a7074d3449ebb63457ce1037c5b8",
+            "actions_sha256": "d9d6678895265b9386a2a30f5d45b423b52d7872148faa09f3fc8ff4a654530e",
+            "tactile_sha256": "fd9243e1ba57263ed469c3bdbd7ade6ec5254e7ed924a9f5737fa44749933cc0",
+            "image_shape": [
+              480,
+              640,
+              3
+            ],
+            "image_sha256": "76c9c0930187d4adc2a3fe2f598c43edb0706a70fdbfea0451ede074fbb46f16"
+          },
+          {
+            "index": 159636,
+            "state_shape": [
+              72
+            ],
+            "action_shape": [
+              64,
+              104
+            ],
+            "state_sha256": "70de9a77e8fd3af449768296c1a97c20ae8ffcc37a7e6b2cddfdd02f8ef4b46f",
+            "actions_sha256": "ffa8e7f57da1cb9f5f30152ab990edcb2a610a8a6b608130e74fd4d14ab182b6",
+            "tactile_sha256": "fd9243e1ba57263ed469c3bdbd7ade6ec5254e7ed924a9f5737fa44749933cc0",
+            "image_shape": [
+              480,
+              640,
+              3
+            ],
+            "image_sha256": "ea1f539505e829da85ff942fe4e0284b7dbe623613ea0151d02c67ab387aba67"
+          }
+        ],
+        "critical_imports": [
+          "torch",
+          "transformers",
+          "gr00t.model",
+          "gr00t.experiment.trainer"
+        ],
+        "foreign_venv_modules": {},
+        "model_constructed": false,
+        "training_started": false
+      },
+      "optimizer_coverage": {
+        "passed": true,
+        "trainable_parameters": 1624949888,
+        "tactile_parameters_in_optimizer": true
+      },
+      "rank_audits": {
+        "tactile_numeric_audit_rank0.json": {
+          "bf16_visible_updates": {
+            "shared_cnn.0.weight": 0.0,
+            "shared_cnn.0.bias": 0.0,
+            "shared_cnn.2.weight": 0.0,
+            "shared_cnn.2.bias": 0.0,
+            "shared_cnn.4.weight": 0.0,
+            "shared_cnn.4.bias": 0.0,
+            "output_projection.weight": 0.0,
+            "output_projection.bias": 0.0,
+            "sensor_embedding.weight": 0.0,
+            "spatial_embedding.weight": 0.0
+          },
+          "first_cnn_fp32_master_change": 0.0,
+          "first_cnn_gradient_norm_max": 0.0,
+          "native_precision_preserved": true
+        },
+        "tactile_numeric_audit_rank1.json": {
+          "bf16_visible_updates": {
+            "shared_cnn.0.weight": 0.0,
+            "shared_cnn.0.bias": 0.0,
+            "shared_cnn.2.weight": 0.0,
+            "shared_cnn.2.bias": 0.0,
+            "shared_cnn.4.weight": 0.0,
+            "shared_cnn.4.bias": 0.0,
+            "output_projection.weight": 0.0,
+            "output_projection.bias": 0.0,
+            "sensor_embedding.weight": 0.0,
+            "spatial_embedding.weight": 0.0
+          },
+          "first_cnn_fp32_master_change": 0.0,
+          "first_cnn_gradient_norm_max": 0.0,
+          "native_precision_preserved": true
+        },
+        "tactile_numeric_audit_rank2.json": {
+          "bf16_visible_updates": {
+            "shared_cnn.0.weight": 0.0,
+            "shared_cnn.0.bias": 0.0,
+            "shared_cnn.2.weight": 0.0,
+            "shared_cnn.2.bias": 0.0,
+            "shared_cnn.4.weight": 0.0,
+            "shared_cnn.4.bias": 0.0,
+            "output_projection.weight": 0.0,
+            "output_projection.bias": 0.0,
+            "sensor_embedding.weight": 0.0,
+            "spatial_embedding.weight": 0.0
+          },
+          "first_cnn_fp32_master_change": 0.0,
+          "first_cnn_gradient_norm_max": 0.0,
+          "native_precision_preserved": true
+        },
+        "tactile_numeric_audit_rank3.json": {
+          "bf16_visible_updates": {
+            "shared_cnn.0.weight": 0.0,
+            "shared_cnn.0.bias": 0.0,
+            "shared_cnn.2.weight": 0.0,
+            "shared_cnn.2.bias": 0.0,
+            "shared_cnn.4.weight": 0.0,
+            "shared_cnn.4.bias": 0.0,
+            "output_projection.weight": 0.0,
+            "output_projection.bias": 0.0,
+            "sensor_embedding.weight": 0.0,
+            "spatial_embedding.weight": 0.0
+          },
+          "first_cnn_fp32_master_change": 0.0,
+          "first_cnn_gradient_norm_max": 0.0,
+          "native_precision_preserved": true
+        },
+        "tactile_numeric_audit_rank4.json": {
+          "bf16_visible_updates": {
+            "shared_cnn.0.weight": 0.0,
+            "shared_cnn.0.bias": 0.0,
+            "shared_cnn.2.weight": 0.0,
+            "shared_cnn.2.bias": 0.0,
+            "shared_cnn.4.weight": 0.0,
+            "shared_cnn.4.bias": 0.0,
+            "output_projection.weight": 0.0,
+            "output_projection.bias": 0.0,
+            "sensor_embedding.weight": 0.0,
+            "spatial_embedding.weight": 0.0
+          },
+          "first_cnn_fp32_master_change": 0.0,
+          "first_cnn_gradient_norm_max": 0.0,
+          "native_precision_preserved": true
+        },
+        "tactile_numeric_audit_rank5.json": {
+          "bf16_visible_updates": {
+            "shared_cnn.0.weight": 0.0,
+            "shared_cnn.0.bias": 0.0,
+            "shared_cnn.2.weight": 0.0,
+            "shared_cnn.2.bias": 0.0,
+            "shared_cnn.4.weight": 0.0,
+            "shared_cnn.4.bias": 0.0,
+            "output_projection.weight": 0.0,
+            "output_projection.bias": 0.0,
+            "sensor_embedding.weight": 0.0,
+            "spatial_embedding.weight": 0.0
+          },
+          "first_cnn_fp32_master_change": 0.0,
+          "first_cnn_gradient_norm_max": 0.0,
+          "native_precision_preserved": true
+        },
+        "tactile_numeric_audit_rank6.json": {
+          "bf16_visible_updates": {
+            "shared_cnn.0.weight": 0.0,
+            "shared_cnn.0.bias": 0.0,
+            "shared_cnn.2.weight": 0.0,
+            "shared_cnn.2.bias": 0.0,
+            "shared_cnn.4.weight": 0.0,
+            "shared_cnn.4.bias": 0.0,
+            "output_projection.weight": 0.0,
+            "output_projection.bias": 0.0,
+            "sensor_embedding.weight": 0.0,
+            "spatial_embedding.weight": 0.0
+          },
+          "first_cnn_fp32_master_change": 0.0,
+          "first_cnn_gradient_norm_max": 0.0,
+          "native_precision_preserved": true
+        },
+        "tactile_numeric_audit_rank7.json": {
+          "bf16_visible_updates": {
+            "shared_cnn.0.weight": 0.0,
+            "shared_cnn.0.bias": 0.0,
+            "shared_cnn.2.weight": 0.0,
+            "shared_cnn.2.bias": 0.0,
+            "shared_cnn.4.weight": 0.0,
+            "shared_cnn.4.bias": 0.0,
+            "output_projection.weight": 0.0,
+            "output_projection.bias": 0.0,
+            "sensor_embedding.weight": 0.0,
+            "spatial_embedding.weight": 0.0
+          },
+          "first_cnn_fp32_master_change": 0.0,
+          "first_cnn_gradient_norm_max": 0.0,
+          "native_precision_preserved": true
+        }
+      },
+      "losses": [
+        {
+          "step": null,
+          "values": {
+            "train_loss": 1.24609375
+          },
+          "precision": "native_scalar_log"
+        }
+      ],
+      "failure": "Original Health.on_train_end: assert max(grads)>0 and max(changes.values())>0",
+      "saved_final_model": false,
+      "training_log_sha256": "6b41a7ea8c1eeca51b34711168d4fbb124a09ff2d250ece1b7fec52d88a3cdf4"
+    }
+  ],
+  "same_original_failure": true,
+  "loss_records_equal": true,
+  "training_accepted": false,
+  "parameter_equivalence_measured": false,
+  "tactile_ablation_reached": false,
+  "full_checkpoint_reload_possible": false,
+  "scope": "Both exact original-source control and path-bound source reached requested two updates but failed the same preserved encoder-update assertion; not a training acceptance pass.",
+  "explanation": {
+    "code_consistent_hypothesis": "Original post-DiT output projection is zero-initialized and original warmup starts at lr0; this can delay encoder gradients beyond two updates.",
+    "causal_optimizer_trace_measured": false,
+    "no_precision_scheduler_optimizer_or_assertion_changes": true
+  },
+  "next_run": "Separate 50-update pair with original40000 scheduler, same batch/seed/precision; two-update evidence retained."
+}

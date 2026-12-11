@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "audit": "Independent read-only review by scoring_package",
+  "scope": "Message, image resize and numeric I/O formulas, CPU only; actual neural verification is a separate report.",
+  "actual_completed_updates": 2,
+  "full_action_dim": 104,
+  "original_source_roles": {
+    "messages": "Original native SONIC PROMPT_TEMPLATE + JsonDataset._messages",
+    "reference": "Original R06 noTac oneRGB policy; semantics only, never its46/78/40000 dimensions"
+  },
+  "checks": {
+    "oneRGB_message_structure_equal": true,
+    "no_cot_and_assistant_cot_equal": true,
+    "resize_factor32_maxpixels160000_equal": true,
+    "processor_do_resize_false_equal": true,
+    "state_quantile_shape_and_formula_equal": true,
+    "action_mean_std_eps_formula_equal": true,
+    "prefix_length_zero_equals_original_eval_default": true,
+    "no_ground_truth_future_actions": true
+  },
+  "gpu_used": false,
+  "source_paths": [
+    "portable/conda_training/specialized/native_v4/xiaomi_inference.py",
+    "runtime/suites/dex_tac/policy_reference/XiaomiXR1-gripper-noTac/policy.py"
+  ]
+}

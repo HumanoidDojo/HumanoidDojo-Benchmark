@@ -1,4 +1,4 @@
-"""Prepare complete H10 model-specific views without modifying source data."""
+"""Prepare complete existing single-task model-specific views without modifying source data."""
 import argparse
 import hashlib
 import importlib.util
@@ -53,6 +53,7 @@ def main():
     p.add_argument('--data', type=Path, required=True)
     p.add_argument('--output', type=Path, required=True)
     p.add_argument('--resources', required=True)
+    p.add_argument('--task', default='H10', help='Public Main task ID; numeric task_index is preserved')
     a = p.parse_args()
     resources = json.loads(a.resources)
     bindings = dict(resources, output=str(a.output), data=str(a.data), repo=str(a.repo),
@@ -65,14 +66,14 @@ def main():
     elif a.model == 'Psi0':
         module = load('psi0_convert', a.repo / 'portable/psi0/convert.py')
         version = json.loads((a.repo / 'portable/psi0/contract.json').read_text())['numbering_version']
-        module.convert(a.data, a.output / 'data-input', 'H10', version)
+        module.convert(a.data, a.output / 'data-input', a.task, version)
         bindings['data'] = str(a.output / 'data-input')
         bindings['source'] = str(a.repo / 'benchmark/sources/models/Psi0')
     elif a.model in ['FastWAM', 'pi05', 'XiaomiXR1']:
         module = load('legacy_data_view', a.repo / 'portable/native/scripts/data_view.py')
         view = module.create(a.data, a.output / 'data-input')
         proof = json.loads((a.output / 'conversion.json').read_text())
-        proof.update(task='H10', fps=50)
+        proof.update(task=a.task, fps=50)
         write(a.output / 'conversion.json', proof)
         bindings['data'] = str(view)
         if a.model == 'pi05':
@@ -125,7 +126,7 @@ def main():
     else:
         raise ValueError('Unknown model')
     write(a.output / 'prepared-bindings.json', bindings)
-    write(a.output / 'data-selection.json', {'task': 'H10', 'episodes': 50,
+    write(a.output / 'data-selection.json', {'task': a.task, 'episodes': json.loads((a.data / 'meta/info.json').read_text())['total_episodes'],
           'fps': 30 if a.model == 'Psi0' else 50, 'source': str(a.data),
           'selection': 'all source training episodes; short runs sample from the full dataset'})
 

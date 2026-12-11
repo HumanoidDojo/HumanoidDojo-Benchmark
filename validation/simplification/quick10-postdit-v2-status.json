@@ -1,0 +1,50 @@
+{
+  "status": "completed",
+  "cases": [
+    {
+      "model": "XR1",
+      "suite": "dex",
+      "variant": "fivefinger",
+      "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xr1_fivefinger_dex_quick10_native3_v2",
+      "status": "failed_reload_or_inference",
+      "started": 1796969320.908995,
+      "training_returncode": 0,
+      "inference_returncode": 1,
+      "finished": 1796969545.745541
+    },
+    {
+      "model": "XR1",
+      "suite": "tac",
+      "variant": "fivefinger",
+      "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xr1_fivefinger_tac_quick10_native3_v2",
+      "status": "passed",
+      "started": 1796969545.7459846,
+      "training_returncode": 0,
+      "inference_returncode": 0,
+      "finished": 1796969771.618524
+    },
+    {
+      "model": "Psi0",
+      "suite": "dex",
+      "variant": "fivefinger",
+      "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/psi0_fivefinger_dex_quick10_native3_v2",
+      "status": "passed",
+      "started": 1796969771.6191068,
+      "training_returncode": 0,
+      "inference_returncode": 0,
+      "finished": 1796970111.7172856
+    },
+    {
+      "model": "Psi0",
+      "suite": "tac",
+      "variant": "fivefinger",
+      "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/psi0_fivefinger_tac_quick10_native3_v2",
+      "status": "passed",
+      "started": 1796970111.7177613,
+      "training_returncode": 0,
+      "inference_returncode": 0,
+      "finished": 1796970364.4627335
+    }
+  ],
+  "all_passed": false
+}

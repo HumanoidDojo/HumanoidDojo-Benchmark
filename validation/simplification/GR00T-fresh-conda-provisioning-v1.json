@@ -1,0 +1,47 @@
+{
+  "schema": "humanoiddojo-fresh-gr00t-conda-provisioning-v1",
+  "install_passed": true,
+  "project_owned_prefix": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/fresh_model_installs/envs/h10-gr00t",
+  "environment_created_fresh": true,
+  "cloned_from_existing_environment": false,
+  "python": "3.12.16",
+  "pytorch": "2.9.0",
+  "cuda": "12.8",
+  "package_pin_verification_passed": true,
+  "pip_check_passed": true,
+  "flash_attention_compiled": true,
+  "flash_attention": "2.8.3",
+  "deepspeed": "0.17.6",
+  "compile_header_repair": "Expose existing Conda NVIDIA target headers/libraries through CPATH/LIBRARY_PATH; no original model math or versions changed",
+  "tensorrt_installer_repair": "Use original pinned NVIDIA stub build backend and NVIDIA wheel index",
+  "native_fixed_observation_comparison": {
+    "shape": [
+      40,
+      78
+    ],
+    "finite": true,
+    "bytes_equal": true,
+    "max_abs_difference": 0.0,
+    "rms_difference": 0.0
+  },
+  "actual_trained_checkpoint_loaded": true,
+  "original_native_action_shape": [
+    40,
+    78
+  ],
+  "gpu": 2,
+  "gpu_process_exited": true,
+  "source_model_algorithm_changed": false,
+  "model_training_started": false,
+  "all_six_fresh_environment_training_validated": false,
+  "raw_install_status_sha256": "de5527e55594f6226379c1b951ea9299a6c0619bf89abbac7cc7dda1950f2c91",
+  "raw_inference_sha256": "1b7412a6c918b39bf598ead3ebb950b591a1b0a26faf77039fba211aa42519f9",
+  "raw_comparison_sha256": "a66f4e06fe2ea8e8f6c05e727a4c7516ba478ae58b9172ff747b0729d2b1d695",
+  "retained_failed_attempts": [
+    "v1 missing NVIDIA stub backend",
+    "v2 CUDA target include path",
+    "native_fixed_input_v1 incomplete sparse repo path",
+    "native_fixed_input_v2 missing explicit Cosmos resource"
+  ],
+  "scope": "Actual fresh installation and one real-weight fixed-input GPU prediction identical to original working environment. No fresh training or full suite equivalence inferred"
+}

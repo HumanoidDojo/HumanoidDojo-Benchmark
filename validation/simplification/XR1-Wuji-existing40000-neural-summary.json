@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "report": "XR1-Dex-Wuji-existing40000-prediction-v3.json",
+      "report_sha256": "04957f2c6cd1cfbeffb95dc91a8e97dacd9f0cac16aa528518eb7a7c21ebc42d",
+      "model": "XR1",
+      "tactile": false,
+      "saved_step": 40000,
+      "all_saved_tensors": 815,
+      "all_keys_values_strict": true,
+      "dtypes": {
+        "torch.bfloat16": 815
+      },
+      "original_fp32_rotary_buffers_retained": true,
+      "full_physical_action_shape": [
+        30,
+        104
+      ],
+      "real_tasks": 4,
+      "neural_forwards": 8,
+      "inference_optimizer_updates": 0,
+      "seconds": 37.86333366017789,
+      "peak_allocated_gib": 6.76607084274292,
+      "task_configuration": "Original ODEN plus explicit source-pinned r02 S02/S03/COFFEE additions",
+      "fresh_training": false,
+      "closed_loop_scoring": false
+    },
+    {
+      "report": "XR1-Tac-Wuji-existing40000-prediction-v1.json",
+      "report_sha256": "dc4e5afd09dcedb5928ff490e409d6f4abb2fd71615175cf7b5877c725da13a5",
+      "model": "XR1",
+      "tactile": true,
+      "saved_step": 40000,
+      "all_saved_tensors": 835,
+      "all_keys_values_strict": true,
+      "dtypes": {
+        "torch.float32": 835
+      },
+      "original_fp32_rotary_buffers_retained": true,
+      "full_physical_action_shape": [
+        30,
+        104
+      ],
+      "real_tasks": 4,
+      "neural_forwards": 20,
+      "inference_optimizer_updates": 0,
+      "seconds": 74.45216963021085,
+      "peak_allocated_gib": 13.58831787109375,
+      "task_configuration": "Original ODEN plus explicit source-pinned r02 S02/S03/COFFEE additions",
+      "fresh_training": false,
+      "closed_loop_scoring": false
+    }
+  ],
+  "scope": "Existing original40000 checkpoints, full strict load and offline action checks only. No fresh optimizer updates or simulation scoring."
+}

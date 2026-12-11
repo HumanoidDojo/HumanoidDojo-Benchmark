@@ -1,0 +1,101 @@
+{
+  "passed": true,
+  "python": "3.11.18 (main, Oct 26 2026, 18:19:35) [GCC 14.3.0]",
+  "prefix": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-xr1",
+  "modules": {
+    "numpy": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-xr1/lib/python3.11/site-packages/numpy/__init__.py",
+    "torch": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-xr1/lib/python3.11/site-packages/torch/__init__.py",
+    "transformers": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-xr1/lib/python3.11/site-packages/transformers/__init__.py"
+  },
+  "episodes": 200,
+  "frames": 187929,
+  "samples": [
+    {
+      "index": 0,
+      "state_shape": [
+        46
+      ],
+      "action_shape": [
+        30,
+        78
+      ],
+      "state_sha256": "9c1a3ff5fba6b0e3ffd553ddb576957a29e63f58a273fbb661a055f12eb9e67f",
+      "actions_sha256": "7809e57c726b4e06f152d20c31dc81d07628921d38ab6d981e9bd96216eb95b2",
+      "tactile_sha256": null,
+      "image_shape": [
+        480,
+        640,
+        3
+      ],
+      "image_sha256": "d410b2544889c377fa2caa772e2d9783f05612512901b47370c0e1e95c68b151"
+    },
+    {
+      "index": 30738,
+      "state_shape": [
+        46
+      ],
+      "action_shape": [
+        30,
+        78
+      ],
+      "state_sha256": "89aeecee770e238ebdae5e5e5ed4409e597a9aee9c86b4fd465c0f4168842bf4",
+      "actions_sha256": "ef3e29b37a79cddf2218a9c76c9c10594ec0e79f67653ae570432e3fe3b96aac",
+      "tactile_sha256": null,
+      "image_shape": [
+        480,
+        640,
+        3
+      ],
+      "image_sha256": "223c12f475bcf478c3a90dd58974fc355b4ec3b23f432f0770ab252a9c2363be"
+    },
+    {
+      "index": 72613,
+      "state_shape": [
+        46
+      ],
+      "action_shape": [
+        30,
+        78
+      ],
+      "state_sha256": "fe7eecbc556d4dabcbb9820a656cc77d9816db22b9f5de0a5489585d4b207e68",
+      "actions_sha256": "6c0a4fed2152edc5795e02082bd1a3edd629924eb24f06ebc73390c8cfc238b0",
+      "tactile_sha256": null,
+      "image_shape": [
+        480,
+        640,
+        3
+      ],
+      "image_sha256": "f61bb1e61b2c3093d196449b3ab60f197c911321d1e3c54cdf6c88849cf28552"
+    },
+    {
+      "index": 127264,
+      "state_shape": [
+        46
+      ],
+      "action_shape": [
+        30,
+        78
+      ],
+      "state_sha256": "37fc09af18e627bab9ea56bcb3ed0365ed00830088f116ea4846c3bdda507699",
+      "actions_sha256": "8e8288383b52b047e359dc36f47de70081ffad41ed5eb91cde69fc39df78976c",
+      "tactile_sha256": null,
+      "image_shape": [
+        480,
+        640,
+        3
+      ],
+      "image_sha256": "bfb88d37afe78736feaab45672b7eb75df2b9cadefd659652545b0eb2ec41570"
+    }
+  ],
+  "critical_imports": [
+    "torch",
+    "transformers",
+    "accelerate",
+    "native.h01_training",
+    "lerobot.common.policies.xr1.modeling_xr1_stage2"
+  ],
+  "foreign_venv_modules": {},
+  "text_cache": null,
+  "model_constructed": false,
+  "training_started": false
+}

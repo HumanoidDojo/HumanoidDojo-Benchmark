@@ -1,0 +1,57 @@
+{
+  "schema": "humanoiddojo-native-variation-control-v1",
+  "model": "XiaomiXR1",
+  "suite": "Dex",
+  "variant": "fivefinger_no_tactile",
+  "actual_updates": 2,
+  "original_scheduler_updates": 40000,
+  "world_size": 8,
+  "global_batch": 64,
+  "micro_batch": 4,
+  "gradient_accumulation": 2,
+  "seed": 292285,
+  "original_fused_adam_bf16": true,
+  "same_selected_conda": true,
+  "comparisons": {
+    "migration": {
+      "all_contracts_passed": true,
+      "strict_numerical_equality": false,
+      "different_tensors": 713,
+      "tensors": 1135,
+      "different_elements": 7822760,
+      "parameter_elements": 5502875136,
+      "max_abs_difference": 2.86102294921875e-06,
+      "finite": true,
+      "before_loss": 5.209115982055664,
+      "after_loss": 5.210371017456055,
+      "loss_abs_difference": 0.001255035400390625,
+      "loss_relative_difference": 0.00024093059258307255
+    },
+    "original_repeat": {
+      "all_contracts_passed": true,
+      "strict_numerical_equality": false,
+      "different_tensors": 726,
+      "tensors": 1135,
+      "different_elements": 9909520,
+      "parameter_elements": 5502875136,
+      "max_abs_difference": 1.9669532775878906e-06,
+      "finite": true,
+      "before_loss": 5.209115982055664,
+      "after_loss": 5.208798408508301,
+      "loss_abs_difference": 0.00031757354736328125,
+      "loss_relative_difference": 6.0964959977327625e-05
+    }
+  },
+  "max_abs_migration_over_repeat": 1.4545454545454546,
+  "different_elements_migration_over_repeat": 0.7894186600360058,
+  "loss_delta_migration_over_repeat": 3.951951951951952,
+  "interpretation": "Both independent comparisons show small differences of the same order; the migration maximum and loss delta exceed this one self-repeat. One repeat does not establish a statistical upper bound or prove exact reproducibility. Raw strict equality remains false.",
+  "short_training_equivalence_accepted": false,
+  "acceptance_decision": "Await explicit limited engineering acceptance; no tolerance silently inferred.",
+  "long_training_convergence_accepted": false,
+  "closed_loop_evaluation_accepted": false,
+  "sources": {
+    "XiaomiXR1-Dex-fivefinger-two-update-comparison-v1.json": "0d434e4817a51bd9d5672e4fe450190bc6d529c1b6f6b669f2de1ef9078ce1e5",
+    "XiaomiXR1-Dex-fivefinger-original-repeat-comparison-v1.json": "c34341dc8fb086cf96b47eed7be12387be89d2ae9a585fdfd4b5572698b04646"
+  }
+}

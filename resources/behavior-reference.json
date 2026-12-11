@@ -1,0 +1,62 @@
+{
+  "schema": "humanoiddojo-behavior-reference-v1",
+  "commit": "bbe7659c36217ceb8dddc7bd1b8e72df3f73090c",
+  "groups": {
+    "model_algorithms": {
+      "paths": [
+        "benchmark/sources/models",
+        "portable/native/sources"
+      ],
+      "identity": {
+        "files": 2410,
+        "sha256": "0fea91ccf1f176e08a1464e82d2c6b9c50ff617c94ec4463b0adbe70d050c69a"
+      }
+    },
+    "training_workers": {
+      "paths": [
+        "portable/conda_training/workers"
+      ],
+      "identity": {
+        "files": 9,
+        "sha256": "87863eb333ff45a195398e469c9b8589ec974a39a9ab33d8133781dafddac265"
+      }
+    },
+    "physics_controllers_scenes": {
+      "paths": [
+        "runtime/scene-bundles",
+        "portable/xr1_h01/runtime-template"
+      ],
+      "identity": {
+        "files": 1816,
+        "sha256": "372e697bcc5fcd447dd67a8880817a8c9cbac2e1491b5571ba2ad263b1d0c8f2"
+      }
+    },
+    "original_data_contracts": {
+      "paths": [
+        "datasets/v1.0",
+        "portable/psi0/convert.py",
+        "portable/psi0/contract.json"
+      ],
+      "identity": {
+        "files": 5,
+        "sha256": "171eb48674a114a864818af5655e9c4279ae204af57b65b6469db968c633d98c"
+      }
+    },
+    "task_numbers_and_training_recipes": {
+      "paths": [
+        "benchmark/manifests/task-numbering.json",
+        "benchmark/public",
+        "benchmark/recipes"
+      ],
+      "identity": {
+        "files": 40,
+        "sha256": "f5efca1ced8ad2c7e1e51de36619d529d5024d97952c6fb32155c38447538069"
+      }
+    }
+  },
+  "scope": "Source identity only. Training, inference, physics and hardware equivalence require execution.",
+  "baseline_source_tree": {
+    "files": 4993,
+    "sha256": "6a394d0772d894b0735f72b2ba0d5cb852de5e27e39c6a0b0056448b05948955"
+  }
+}

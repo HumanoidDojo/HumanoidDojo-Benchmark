@@ -1,0 +1,7 @@
+name: dojo-eval-sim
+channels:
+  - defaults
+dependencies:
+  - python=3.12.16
+  - pip
+# Install Python packages using tools/setup_evaluation.py.

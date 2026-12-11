@@ -1,0 +1,4 @@
+# Entire original Wuji cp311 control dependency set, without changing pins.
+-r ../../../runtime/scene-bundles/fivefinger-render-control/runtime/requirements.lock.txt
+# Lossless native scoring archive support; not a model dependency.
+zstandard==0.25.0

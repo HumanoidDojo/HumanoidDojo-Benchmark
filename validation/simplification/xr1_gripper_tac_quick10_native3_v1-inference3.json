@@ -1,0 +1,117 @@
+{
+  "passed": true,
+  "model": "XR1",
+  "suite": "tac",
+  "variant": "gripper",
+  "complete_episodes": 10,
+  "actual_training_updates": 3,
+  "predictions": 3,
+  "strict_reload": {
+    "strict_reload": {
+      "strict": true,
+      "all_expected_keys_loaded": true,
+      "all_saved_values_dtypes_exact": true,
+      "saved_tensors": 838,
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "foundation_weights_used_to_fill_missing": false,
+      "original_fp32_parameters_bf16_amp": true,
+      "model": "XR1",
+      "added_support": true,
+      "original_complete_gripper_baseline": false,
+      "actual_completed_updates": 3,
+      "configured_target_updates": 40000,
+      "native_input_state46_names": [
+        "left_hip_pitch_joint",
+        "left_hip_roll_joint",
+        "left_hip_yaw_joint",
+        "left_knee_joint",
+        "left_ankle_pitch_joint",
+        "left_ankle_roll_joint",
+        "right_hip_pitch_joint",
+        "right_hip_roll_joint",
+        "right_hip_yaw_joint",
+        "right_knee_joint",
+        "right_ankle_pitch_joint",
+        "right_ankle_roll_joint",
+        "waist_yaw_joint",
+        "waist_roll_joint",
+        "waist_pitch_joint",
+        "left_shoulder_pitch_joint",
+        "left_shoulder_roll_joint",
+        "left_shoulder_yaw_joint",
+        "left_elbow_joint",
+        "left_wrist_roll_joint",
+        "left_wrist_pitch_joint",
+        "left_wrist_yaw_joint",
+        "right_shoulder_pitch_joint",
+        "right_shoulder_roll_joint",
+        "right_shoulder_yaw_joint",
+        "right_elbow_joint",
+        "right_wrist_roll_joint",
+        "right_wrist_pitch_joint",
+        "right_wrist_yaw_joint",
+        "left_hand_index_0_joint",
+        "left_hand_index_1_joint",
+        "left_hand_middle_0_joint",
+        "left_hand_middle_1_joint",
+        "left_hand_thumb_0_joint",
+        "left_hand_thumb_1_joint",
+        "left_hand_thumb_2_joint",
+        "right_hand_index_0_joint",
+        "right_hand_index_1_joint",
+        "right_hand_middle_0_joint",
+        "right_hand_middle_1_joint",
+        "right_hand_thumb_0_joint",
+        "right_hand_thumb_1_joint",
+        "right_hand_thumb_2_joint",
+        "gravity_x",
+        "gravity_y",
+        "gravity_z"
+      ],
+      "physical_action_dim": 78,
+      "horizon": 30,
+      "optimizer_updates": 0,
+      "original_training_source_files_modified": false,
+      "cache_reencoded": false
+    },
+    "actual_training_step": 3,
+    "added_support": true,
+    "own_saved_prompt": "Set the fallen soap dispenser bottle upright on the countertop and release it so it remains stable."
+  },
+  "records": [
+    {
+      "index": 867,
+      "episode": 0,
+      "frame": 867,
+      "shape": [
+        30,
+        78
+      ],
+      "all_finite": true
+    },
+    {
+      "index": 4785,
+      "episode": 3,
+      "frame": 467,
+      "shape": [
+        30,
+        78
+      ],
+      "all_finite": true
+    },
+    {
+      "index": 9305,
+      "episode": 6,
+      "frame": 465,
+      "shape": [
+        30,
+        78
+      ],
+      "all_finite": true
+    }
+  ],
+  "added_point_support": true,
+  "benchmark_closed_loop": false,
+  "before_after_equivalence_proven": false
+}

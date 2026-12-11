@@ -1,0 +1,111 @@
+{
+  "schema": "humanoiddojo-fresh-isaac-conda-provisioning-v1",
+  "status": "passed_installation_and_real_frame",
+  "scope": "Fresh Conda SDK installation, dependency closure and one original Main RTX frame; not a policy rollout or benchmark-wide task-success acceptance",
+  "installation": {
+    "entry": "tools/setup_evaluation.py isaac --offline --wheelhouse <verified-local-wheelhouse>",
+    "conda_python": "3.11.18",
+    "isaacsim": "5.1.0.0",
+    "numpy": "1.26.0",
+    "torch": "2.7.0",
+    "wheel": "0.45.1",
+    "packaging": "23.0",
+    "pip_check_exit_code": 0,
+    "owned_installer_status": "complete",
+    "install_log_sha256": "7bac143de96d7dc11c47766508bf64b3fdb59f5982f26f2e7c685cde7291f452"
+  },
+  "wheelhouse": {
+    "wheels": 147,
+    "bytes": 7955750343,
+    "nvidia_official_sha256_verified_wheels": 39,
+    "previous_local_cache_or_pip_built_wheels": 108,
+    "repacked": false,
+    "uploaded": false,
+    "receipt_sha256": "3cb7333023c10ef0823f7b489bb9a0c9381e2592e15e71e238c8b678bd81475f"
+  },
+  "observed_host": {
+    "gpu": "NVIDIA RTX 4090",
+    "driver": "580.196.11",
+    "glibc": "2.35",
+    "required_sdk_glibc_minimum": "2.35"
+  },
+  "original_sdk_key_file_comparison": [
+    {
+      "path": "isaacsim/__init__.py",
+      "original_sha256": "c4b28c7191f50c030b8f67f30ed4091b3ec12406f7f6c9543aeda21398584588",
+      "fresh_sha256": "c4b28c7191f50c030b8f67f30ed4091b3ec12406f7f6c9543aeda21398584588",
+      "bytes_equal": true
+    },
+    {
+      "path": "isaacsim/kit/libcarb.so",
+      "original_sha256": "873c1d7c3947c8e6e3c039a8ff6a531f2b54424f91698bba46211649c962a548",
+      "fresh_sha256": "873c1d7c3947c8e6e3c039a8ff6a531f2b54424f91698bba46211649c962a548",
+      "bytes_equal": true
+    }
+  ],
+  "real_frame": {
+    "status": "passed",
+    "shape": [
+      480,
+      640,
+      3
+    ],
+    "dtype": "uint8",
+    "renderer": "PathTracing",
+    "rgb_std": 34.856732074264386,
+    "frame_wall_seconds": 24.817228383151814,
+    "sim_time": 2.0000000000000013,
+    "sim_time_after": 2.0000000000000013,
+    "renderer_stopped": true,
+    "render_input_sha256": {
+      "qpos": "80e5d1d1e9710c10f3a9b8631261bfbddf0f42a0c7cb28891c61fa1c468b4289",
+      "qvel": "01a034b0813dad2b22ea190480fd8dfade9335fd834b200f0be4dcfe6b1f7b7c",
+      "ctrl": "8f3b86deb2dc3756302745fb3fda6cf17d011ce5ae326fbcb79a7e685780639c"
+    },
+    "renderer_worker_sha256": "0dcb6f520f3eefb6d1e20597be65d67824fb6954790260bea2294acf9a413c55",
+    "original_renderer_sha256": "3ffc671a13d92e6535feabc2aaa8e438b6938b709f2c5d2cab0e6531fea8af71",
+    "initialization_order": "Original collect_trial: camera open, 1000-step settle, first RGB request"
+  },
+  "same_original_physical_inputs": true,
+  "settings": {
+    "backend": "isaac",
+    "startup_timeout_s": 600,
+    "request_timeout_s": 600,
+    "warmup_frames": 16,
+    "rt_subframes": 4,
+    "save_observations": false,
+    "lighting": {
+      "headlight_intensity": 500,
+      "dome_intensity": 100,
+      "ambient_intensity": 1000,
+      "authored_light_intensity": 3000
+    }
+  },
+  "fresh_vs_original_control_rgb": {
+    "bytes_equal": false,
+    "max_absolute_uint8_difference": 26.0,
+    "rms_uint8_difference": 1.6415493427831118,
+    "pixel_equivalence_claimed": false
+  },
+  "retained_failures_and_fixes": [
+    "Original profile with current Conda wheel0.48 failed pip check against SDK packaging23; only build frontend was pinned to wheel0.45.1. SDK/torch/numpy pins retained.",
+    "Network index retries had TLS EOF/readtimeout and ChunkedEncoding failures; original exact SDK wheels were subsequently downloaded and hash/CRC checked, then installed offline.",
+    "Initial installer unpack temporary storage defaulted to nearly full root filesystem; future installer temporary/cache defaults use ignored project/runs path.",
+    "Initial one-frame helper relative output path was invalid from renderer working directory; helper paths are normalized, original renderer code/profile unchanged."
+  ],
+  "unverified": [
+    "A default online installation from scratch did not complete after the frontend fix because network index requests failed; successful fresh installation used the public offline/wheelhouse route.",
+    "Only two SDK key files were compared to the old SDK; whole historical environment byte equality is not claimed.",
+    "Native independent-process PathTracing is not bitwise deterministic in these observations.",
+    "One real frame is not a full policy episode, task success, or acceptance of every host/driver combination."
+  ],
+  "owned_resume_validation": {
+    "dry_run_exit_code": 0,
+    "dry_run_marker_bytes_unchanged": true,
+    "actual_resume_exit_code": 0,
+    "actual_owner_status": "complete",
+    "actual_owner_attempts": 2,
+    "conda_creation_repeated": false,
+    "scope": "Real owned completed SDK installation retry; failed-state/foreign-profile guards additionally covered by CPU tests"
+  }
+}

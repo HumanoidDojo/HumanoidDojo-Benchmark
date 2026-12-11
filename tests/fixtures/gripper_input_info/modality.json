@@ -1,0 +1,71 @@
+{
+  "state": {
+    "left_leg": {
+      "start": 0,
+      "end": 6,
+      "original_key": "observation.state"
+    },
+    "right_leg": {
+      "start": 6,
+      "end": 12,
+      "original_key": "observation.state"
+    },
+    "waist": {
+      "start": 12,
+      "end": 15,
+      "original_key": "observation.state"
+    },
+    "left_arm": {
+      "start": 15,
+      "end": 22,
+      "original_key": "observation.state"
+    },
+    "right_arm": {
+      "start": 22,
+      "end": 29,
+      "original_key": "observation.state"
+    },
+    "left_hand": {
+      "start": 29,
+      "end": 36,
+      "original_key": "observation.state"
+    },
+    "right_hand": {
+      "start": 36,
+      "end": 43,
+      "original_key": "observation.state"
+    },
+    "projected_gravity": {
+      "start": 43,
+      "end": 46,
+      "original_key": "observation.state"
+    }
+  },
+  "action": {
+    "motion_token": {
+      "start": 0,
+      "end": 64,
+      "original_key": "action"
+    },
+    "left_hand_joints": {
+      "start": 64,
+      "end": 71,
+      "original_key": "action"
+    },
+    "right_hand_joints": {
+      "start": 71,
+      "end": 78,
+      "original_key": "action"
+    }
+  },
+  "video": {
+    "ego_view": {
+      "original_key": "observation.images.ego_view"
+    }
+  },
+  "annotation": {
+    "human.task_description": {
+      "original_key": "task_index"
+    }
+  }
+}

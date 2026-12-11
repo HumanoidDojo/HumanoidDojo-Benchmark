@@ -1,0 +1,194 @@
+{
+  "schema": "humanoiddojo-original-gripper-cadence-audit-v1",
+  "status": "passed",
+  "original_format": "guobench-replay-frame-physics-v2",
+  "physics_hz": 500,
+  "physical_observer_call_hz": 12,
+  "video_fps_is_not_the_only_basis": true,
+  "schedule": "(2*frame_index*500+12)//24 (nearest integer, half ties up), boundary0 plus non-grid final physical state",
+  "source_sampled_archive_sha256": "d5c2ded0b09ac296effbef076cd19471205c1aa4d06c36793761e1f1dbbbcf15",
+  "source_scheduled_step_sha256": "7ee7b7646cb69d879c545be763718ff394a0dc17d4017a5e2536b72ff7c5fadb",
+  "new_entry_default": "legacy-archive-12hz",
+  "optional_new_20hz_is_separate": true,
+  "checks": [
+    {
+      "task": "I01",
+      "observer_rows": 328,
+      "first_steps": [
+        0,
+        42,
+        83,
+        125,
+        167
+      ],
+      "last_step": 13593,
+      "non_grid_final_steps": [
+        13593
+      ],
+      "start_sim_time": 2.0000000000000013,
+      "max_abs_float_integration_clock_error_s": 5.297096095091547e-12,
+      "all_original_step_selection_matched": true,
+      "source_observations_sha256": "c9bba511fa4d4ba8acbc96f5cec4daa2efcc7a77bb0cc3257b34d4f599df9052",
+      "observations_modified": false
+    },
+    {
+      "task": "H04",
+      "observer_rows": 2161,
+      "first_steps": [
+        0,
+        42,
+        83,
+        125,
+        167
+      ],
+      "last_step": 90000,
+      "non_grid_final_steps": [],
+      "start_sim_time": 2.0000000000000013,
+      "max_abs_float_integration_clock_error_s": 1.4091483535594307e-10,
+      "all_original_step_selection_matched": true,
+      "source_observations_sha256": "51ab0c9551c53954fa9da4a2e2c6d8073ab9e10ee428c21a7c05d48959d0b6a7",
+      "observations_modified": false
+    },
+    {
+      "task": "O02",
+      "observer_rows": 161,
+      "first_steps": [
+        0,
+        42,
+        83,
+        125,
+        167
+      ],
+      "last_step": 6632,
+      "non_grid_final_steps": [
+        6632
+      ],
+      "start_sim_time": 2.0000000000000013,
+      "max_abs_float_integration_clock_error_s": 1.7639223415244487e-12,
+      "all_original_step_selection_matched": true,
+      "source_observations_sha256": "516e3a0fd3dc8fc3f09e2ab1fb9c6ea4a202f15556fad0732ef177110a8b461c",
+      "observations_modified": false
+    },
+    {
+      "task": "R05",
+      "observer_rows": 571,
+      "first_steps": [
+        0,
+        42,
+        83,
+        125,
+        167
+      ],
+      "last_step": 23750,
+      "non_grid_final_steps": [],
+      "start_sim_time": 2.0000000000000013,
+      "max_abs_float_integration_clock_error_s": 1.4530598946294049e-11,
+      "all_original_step_selection_matched": true,
+      "source_observations_sha256": "afb4f2f1536e2804f26ed9fd356277fe5746d69b129c5ab8e24dc86bca2ed676",
+      "observations_modified": false
+    }
+  ],
+  "scope": "Original four physical observer evidence files with3221 preserved events vs original locked sample-step function and actual MuJoCo timestamps. These original JSONL files are read-only; native12Hz archive replay is unchanged. No GPU/model rerun or SR acceptance.",
+  "original_archive_manifests": [
+    {
+      "task": "I01",
+      "manifest_sha256": "d53e3e2150f10a3ecb7da8a538b8c0bacb72bde350346d80c3bdc5eb749afa25",
+      "sampling": {
+        "schema": "guobench-replay-frame-physics-v2",
+        "physics_timestep_s": 0.002,
+        "control_substeps": 10,
+        "sampling": {
+          "fps": 12,
+          "integration_hz": 500,
+          "schedule": "round(frame_index * 500 / 12), ties up",
+          "clock_origin": "first scored state after preparation",
+          "frame_zero_kind": "boundary",
+          "extra_anchors": [
+            "initial preparation state",
+            "terminal state if outside the replay grid"
+          ],
+          "saved_frame_precision": "original native bytes",
+          "control_hz": 50
+        },
+        "integrated_physics_steps": 14593,
+        "frames": 329,
+        "physics_frames": 326
+      }
+    },
+    {
+      "task": "H04",
+      "manifest_sha256": "58eca46cfb375eaff001d4a051d5af19d012d3339d39a6b58d535661575f0329",
+      "sampling": {
+        "schema": "guobench-replay-frame-physics-v2",
+        "physics_timestep_s": 0.002,
+        "control_substeps": 10,
+        "sampling": {
+          "fps": 12,
+          "integration_hz": 500,
+          "schedule": "round(frame_index * 500 / 12), ties up",
+          "clock_origin": "first scored state after preparation",
+          "frame_zero_kind": "boundary",
+          "extra_anchors": [
+            "initial preparation state",
+            "terminal state if outside the replay grid"
+          ],
+          "saved_frame_precision": "original native bytes",
+          "control_hz": 50
+        },
+        "integrated_physics_steps": 91000,
+        "frames": 2162,
+        "physics_frames": 2160
+      }
+    },
+    {
+      "task": "O02",
+      "manifest_sha256": "cfe71bbe570607f52fd7a2d3f14a2cb76314b76ab6a623091644c5fe228c76c7",
+      "sampling": {
+        "schema": "guobench-replay-frame-physics-v2",
+        "physics_timestep_s": 0.002,
+        "control_substeps": 10,
+        "sampling": {
+          "fps": 12,
+          "integration_hz": 500,
+          "schedule": "round(frame_index * 500 / 12), ties up",
+          "clock_origin": "first scored state after preparation",
+          "frame_zero_kind": "boundary",
+          "extra_anchors": [
+            "initial preparation state",
+            "terminal state if outside the replay grid"
+          ],
+          "saved_frame_precision": "original native bytes",
+          "control_hz": 50
+        },
+        "integrated_physics_steps": 7632,
+        "frames": 162,
+        "physics_frames": 159
+      }
+    },
+    {
+      "task": "R05",
+      "manifest_sha256": "f76be481df84cb01687f6ba145c787b2b48995572ef1926a54d7739b44fe2665",
+      "sampling": {
+        "schema": "guobench-replay-frame-physics-v2",
+        "physics_timestep_s": 0.002,
+        "control_substeps": 10,
+        "sampling": {
+          "fps": 12,
+          "integration_hz": 500,
+          "schedule": "round(frame_index * 500 / 12), ties up",
+          "clock_origin": "first scored state after preparation",
+          "frame_zero_kind": "boundary",
+          "extra_anchors": [
+            "initial preparation state",
+            "terminal state if outside the replay grid"
+          ],
+          "saved_frame_precision": "original native bytes",
+          "control_hz": 50
+        },
+        "integrated_physics_steps": 91000,
+        "frames": 2162,
+        "physics_frames": 2160
+      }
+    }
+  ]
+}

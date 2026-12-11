@@ -1,3 +1,5 @@
+> Current local refactor status: [SIMPLIFICATION.md](SIMPLIFICATION.md). The records below describe the earlier release and do not certify the new Conda evaluation backend.
+
 # Current Repository Scope
 
 ## 1. XR-1 H01/01 Closed-Loop Reproduction

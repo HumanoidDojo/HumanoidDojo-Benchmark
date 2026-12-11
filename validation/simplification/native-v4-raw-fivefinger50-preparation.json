@@ -1,0 +1,97 @@
+{
+  "passed": true,
+  "prepared_view": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/raw_gr_tac_fivefinger50_v1/job/data/five-finger_50hz",
+  "result": {
+    "passed": true,
+    "category": "five-finger",
+    "fps": 50,
+    "episodes": 200,
+    "frames": 231618,
+    "state_dim": 72,
+    "action_dim": 104,
+    "tactile_shape": [
+      2,
+      1,
+      24,
+      32
+    ],
+    "tasks": [
+      {
+        "task_index": 0,
+        "task": "Walk forward to the oden cooker and turn left. Pinch the bamboo stick of the beef meatball skewer in the lower-right corner of the target compartment and lift it. Place it into the red paper tube on the right-hand side"
+      },
+      {
+        "task_index": 1,
+        "task": "Walk forward to the grill and turn left. Grasp the bamboo stick of the rightmost sausage skewer. Lift the skewer off the sausage grill and place it in the tray on the right."
+      },
+      {
+        "task_index": 2,
+        "task": "Start in front of the short side of the counter. Pick up the dustpan with your left hand and the broom with your right hand. Turn around to your right and walk to the white table to the right of your initial facing direction. Sweep the white paper ball into the dustpan."
+      },
+      {
+        "task_index": 3,
+        "task": "Walk forward to the coffee machine and turn left. Pinch a sugar cube from the bowl with your thumb and index finger, place it into the cup containing coffee, and release it."
+      }
+    ],
+    "sources": [
+      {
+        "source": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/five-finger/S01/50hz",
+        "episodes": 50,
+        "frames": 37758
+      },
+      {
+        "source": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/five-finger/S02/50hz",
+        "episodes": 50,
+        "frames": 55837
+      },
+      {
+        "source": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/five-finger/S03/50hz",
+        "episodes": 50,
+        "frames": 66041
+      },
+      {
+        "source": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/five-finger/S04/50hz",
+        "episodes": 50,
+        "frames": 71982
+      }
+    ],
+    "prepared_at": "2026-12-11T03:37:24+08:00"
+  },
+  "raw_checksum_verification": {
+    "checked_files": 428,
+    "all_original_input_checksums_match": true
+  },
+  "reference_manifest_sha256": "7084022bd87aefd21743479c95a481ae680e6dbdcf1b8553d73c9deb42c5a7c5",
+  "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+  "source_binding_sha256": "cc7207b0b59c06ff2ccc0efca4037d636d89bd740bb3db6bc96cb32f4a0bff0f",
+  "conda_prefix": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t",
+  "python": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/bin/python",
+  "gpu_used": false,
+  "training_started": false,
+  "resampling": false,
+  "new_split": false,
+  "fastwam_text_cache_computed": false,
+  "fastwam_text_cache_required_separately": false,
+  "comparison": {
+    "passed": true,
+    "reference": "/gaozt-test1/guoerxin/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz",
+    "metadata_byte_equal": {
+      "meta/info.json": true,
+      "meta/stats.json": true,
+      "meta/modality.json": true,
+      "meta/tasks.jsonl": true,
+      "meta/episodes.jsonl": true,
+      "meta/episodes_stats.jsonl": true,
+      "meta/tactile_contract.json": true
+    },
+    "array_files": 1000,
+    "different_array_files": [],
+    "episode_semantics_exact": true,
+    "parquet_files": 200,
+    "different_parquet_files": [],
+    "source_videos_identical": true,
+    "prepared_at_and_private_paths_excluded": true,
+    "model_constructed": false,
+    "neural_forward": false
+  }
+}

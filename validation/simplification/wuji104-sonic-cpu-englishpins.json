@@ -1,0 +1,112 @@
+{
+  "schema": "humanoiddojo-wuji104-cpu-sonic-comparison-v1",
+  "status": "passed",
+  "initial_state_version": "english-assets",
+  "full_report_sha256": "45bd15dd53cb595124fb61b8585680aea141395e21d16b87459f3d24b0e1b865",
+  "tasks": 4,
+  "control_ticks_per_trial": 150,
+  "physics_steps_per_trial": 3000,
+  "same_environment_original_vs_repository_exact": true,
+  "original_requirements_sha256": "4b27ea06e7d719fcc635e9dde822ee3d4d081194366011946cf11efb8e4b9a45",
+  "versions": {
+    "python": "3.11.18 (main, Oct 26 2026, 18:19:35) [GCC 14.3.0]",
+    "numpy": "1.26.0",
+    "mujoco": "3.3.1",
+    "onnxruntime": "1.21.0"
+  },
+  "rows": [
+    {
+      "task": "S01",
+      "initial_sha256": "6887a8f15b8909a7bd646f25f81282e6338c0d25c4ca68143ab111a1efca486b",
+      "exact_fields": {
+        "state72": true,
+        "qpos": true,
+        "qvel": true,
+        "qacc_warmstart": true,
+        "ctrl": true,
+        "actuator_force": true,
+        "qfrc_constraint": true,
+        "cfrc_ext": true,
+        "time": true,
+        "token64": true,
+        "command219": true,
+        "decoder_observation994": true,
+        "decoder_raw_action29": true,
+        "tactile": true
+      },
+      "trace_before_sha256": "ad382aeba9cbca3efc0229e5363da3677a6987d8e1353439b57574f4a3ca2e46",
+      "trace_after_sha256": "ad382aeba9cbca3efc0229e5363da3677a6987d8e1353439b57574f4a3ca2e46"
+    },
+    {
+      "task": "S02",
+      "initial_sha256": "93144f5d08ebf2e040388ed6e1d8e4ceeb9006bff88906b1a9de6a81f0c67dae",
+      "exact_fields": {
+        "state72": true,
+        "qpos": true,
+        "qvel": true,
+        "qacc_warmstart": true,
+        "ctrl": true,
+        "actuator_force": true,
+        "qfrc_constraint": true,
+        "cfrc_ext": true,
+        "time": true,
+        "token64": true,
+        "command219": true,
+        "decoder_observation994": true,
+        "decoder_raw_action29": true,
+        "tactile": true
+      },
+      "trace_before_sha256": "391e325677093a95883b958260d8cb9ab4559c0fc7f5ae3af3bff7c3ebec87df",
+      "trace_after_sha256": "391e325677093a95883b958260d8cb9ab4559c0fc7f5ae3af3bff7c3ebec87df"
+    },
+    {
+      "task": "S03",
+      "initial_sha256": "3be9ac29965cbb523d69ca5f6f807e9be7adb5013fe86e2e7dba89a141f59504",
+      "exact_fields": {
+        "state72": true,
+        "qpos": true,
+        "qvel": true,
+        "qacc_warmstart": true,
+        "ctrl": true,
+        "actuator_force": true,
+        "qfrc_constraint": true,
+        "cfrc_ext": true,
+        "time": true,
+        "token64": true,
+        "command219": true,
+        "decoder_observation994": true,
+        "decoder_raw_action29": true,
+        "tactile": true
+      },
+      "trace_before_sha256": "570e3978ef67d1116a7599ef5266aa11fed95ab1a770273f83905b8c63396c1c",
+      "trace_after_sha256": "570e3978ef67d1116a7599ef5266aa11fed95ab1a770273f83905b8c63396c1c"
+    },
+    {
+      "task": "S04",
+      "initial_sha256": "ab9353e35d1ad181ff377762ab13e1769ceb6c14a3305a7ec2ea3853ec1041eb",
+      "exact_fields": {
+        "state72": true,
+        "qpos": true,
+        "qvel": true,
+        "qacc_warmstart": true,
+        "ctrl": true,
+        "actuator_force": true,
+        "qfrc_constraint": true,
+        "cfrc_ext": true,
+        "time": true,
+        "token64": true,
+        "command219": true,
+        "decoder_observation994": true,
+        "decoder_raw_action29": true,
+        "tactile": true
+      },
+      "trace_before_sha256": "ae8c15bcf1be9dd0f1446b7b9725725833ed3c26df88b941dce2292c12c1efd0",
+      "trace_after_sha256": "ae8c15bcf1be9dd0f1446b7b9725725833ed3c26df88b941dce2292c12c1efd0"
+    }
+  ],
+  "formal_denominator": 0,
+  "gpu_used": false,
+  "renderer_used": false,
+  "vla_used": false,
+  "scope": "Same-interpreter original locked public Wuji104 CPU SONIC controller vs repository source and explicit resource path bindings. Four frozen trial-zero scripted hold/finger checks, not VLA task trials or a formal SR."
+}

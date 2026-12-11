@@ -1,0 +1,271 @@
+{
+  "passed": true,
+  "model": "XiaomiXR1",
+  "group": "fivefinger_no_tactile",
+  "admission_run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xiaomi_wuji_dex_cpu_reference_v1",
+  "positions": [
+    0,
+    22656,
+    56170,
+    95797
+  ],
+  "original_sampler_tuple_keys": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      22656,
+      0,
+      1
+    ],
+    [
+      56170,
+      0,
+      2
+    ],
+    [
+      95797,
+      0,
+      3
+    ]
+  ],
+  "formal_first_batch": false,
+  "tensors": {
+    "input_ids": {
+      "shape": [
+        1,
+        1100
+      ],
+      "dtype": "torch.int64",
+      "sha256": "5d33866fc75f674412ada37e57f1294fc1bee36ff217bf2515ed4a2c15f731f3"
+    },
+    "position_ids": {
+      "shape": [
+        3,
+        1,
+        1100
+      ],
+      "dtype": "torch.int64",
+      "sha256": "2146b79239efd2a7d061f0a09dac5253fd1c6b6f473fc816f65521a147ff02b5"
+    },
+    "cu_seq_lens_q": {
+      "shape": [
+        5
+      ],
+      "dtype": "torch.int32",
+      "sha256": "502b3b24454408bb9e21abf3ca2129c07494c5827362191bfe689e0a5b88fd92"
+    },
+    "cu_seq_lens_k": {
+      "shape": [
+        5
+      ],
+      "dtype": "torch.int32",
+      "sha256": "502b3b24454408bb9e21abf3ca2129c07494c5827362191bfe689e0a5b88fd92"
+    },
+    "action_segments": {
+      "shape": [
+        4,
+        2
+      ],
+      "dtype": "torch.int64",
+      "sha256": "1f3ded18e4ad1f89ed249c269231cc42358374f61b03223ece150f2e856806b4"
+    },
+    "action_vlm_condition_segments": {
+      "shape": [
+        4,
+        2
+      ],
+      "dtype": "torch.int64",
+      "sha256": "585dbc3ef78fc016b4cc70393b895ba32742a0c7dc12cc5e5d85c54e5a64de23"
+    },
+    "pixel_values": {
+      "shape": [
+        2240,
+        1536
+      ],
+      "dtype": "torch.float32",
+      "sha256": "c76ac6670eac4420800fddec27a6dffc0cf1b57f1844b10bad9a65b96c20ef85"
+    },
+    "image_grid_thw": {
+      "shape": [
+        4,
+        3
+      ],
+      "dtype": "torch.int64",
+      "sha256": "f366ad2a2a9258a264de06d72e1dfdeef201d1660dcf68637a03bba24567f51d"
+    },
+    "action": {
+      "shape": [
+        4,
+        30,
+        104
+      ],
+      "dtype": "torch.float32",
+      "sha256": "e588560fce1b8958eb95cd9feaac53432bab4c40ca667201ceb7d96e8c3c4cf0"
+    },
+    "action_mask": {
+      "shape": [
+        4,
+        30,
+        104
+      ],
+      "dtype": "torch.int32",
+      "sha256": "f292c997a9c3b2e199277ae845b1d29f7ca1984668f1f30f450bf6f012405189"
+    },
+    "state": {
+      "shape": [
+        4,
+        1,
+        72
+      ],
+      "dtype": "torch.float32",
+      "sha256": "f8b859bc8fa4fdda39552aa1237d0230a5153154514eca121ed9bd627c6a80d8"
+    },
+    "vlm_action_actual_length": {
+      "shape": [
+        4
+      ],
+      "dtype": "torch.int64",
+      "sha256": "3ecf3f666abe30fdf9cda74feb1362112c6f081d255f3dab926d4dc410c19df1"
+    },
+    "vlm_action_target": {
+      "shape": [
+        120,
+        104
+      ],
+      "dtype": "torch.float32",
+      "sha256": "e588560fce1b8958eb95cd9feaac53432bab4c40ca667201ceb7d96e8c3c4cf0"
+    },
+    "vlm_action_mask": {
+      "shape": [
+        120,
+        104
+      ],
+      "dtype": "torch.int32",
+      "sha256": "f292c997a9c3b2e199277ae845b1d29f7ca1984668f1f30f450bf6f012405189"
+    }
+  },
+  "foundation": {
+    "path": "/gaozt-test1/projects/xr1_locomanilab/weights/model_states_sonic80.pt",
+    "bytes": 10228973281,
+    "tensors": 1135,
+    "dtype_counts": {
+      "torch.bfloat16": 1135
+    },
+    "projection_metadata": {
+      "model.state_projector_choice.layers.0.weight": {
+        "shape": [
+          2560,
+          60
+        ],
+        "dtype": "torch.bfloat16"
+      },
+      "model.state_projector_choice.layers.2.weight": {
+        "shape": [
+          2560,
+          2560
+        ],
+        "dtype": "torch.bfloat16"
+      },
+      "model.action_projector_choice.0.layers.0.weight": {
+        "shape": [
+          2560,
+          2560
+        ],
+        "dtype": "torch.bfloat16"
+      },
+      "model.action_projector_choice.0.layers.2.weight": {
+        "shape": [
+          2560,
+          2560
+        ],
+        "dtype": "torch.bfloat16"
+      },
+      "model.action_projector_choice.0.layers.4.weight": {
+        "shape": [
+          2560,
+          2560
+        ],
+        "dtype": "torch.bfloat16"
+      },
+      "model.action_projector_choice.0.layers.6.weight": {
+        "shape": [
+          2560,
+          2560
+        ],
+        "dtype": "torch.bfloat16"
+      },
+      "model.action_projector_choice.1.layers.0.weight": {
+        "shape": [
+          400,
+          2560
+        ],
+        "dtype": "torch.bfloat16"
+      },
+      "model.state_projector.layers.0.weight": {
+        "shape": [
+          1024,
+          60
+        ],
+        "dtype": "torch.bfloat16"
+      },
+      "model.state_projector.layers.2.weight": {
+        "shape": [
+          1024,
+          1024
+        ],
+        "dtype": "torch.bfloat16"
+      },
+      "model.action_projector.layers.0.weight": {
+        "shape": [
+          1024,
+          80
+        ],
+        "dtype": "torch.bfloat16"
+      },
+      "model.action_projector.layers.2.weight": {
+        "shape": [
+          1024,
+          1024
+        ],
+        "dtype": "torch.bfloat16"
+      },
+      "model.action_output_layer.layers.0.weight": {
+        "shape": [
+          1024,
+          1024
+        ],
+        "dtype": "torch.bfloat16"
+      },
+      "model.action_output_layer.layers.2.weight": {
+        "shape": [
+          80,
+          1024
+        ],
+        "dtype": "torch.bfloat16"
+      }
+    },
+    "metadata_only_fake_tensors": true,
+    "tensor_values_read": false,
+    "target_native_dimensions": {
+      "state": 72,
+      "action": 104,
+      "horizon": 30
+    },
+    "original_adaptation": "FormalRunner.configure_model: retain all matching tensors; initialize changed state projections; copy shared first64 motion coordinates for changed action projections; new tactile keys only when enabled"
+  },
+  "original_augmentation_and_deterministic_wrapper_used": true,
+  "original_qwen_processor_and_token_ids_passed": true,
+  "original_full_native_collator_used": true,
+  "physical_action_dim": 104,
+  "state_dim": 72,
+  "tactile": false,
+  "foreign_venv_modules": {},
+  "gpu_used": false,
+  "cuda_initialized": false,
+  "model_constructed": false,
+  "neural_forward": false,
+  "optimizer_updates": 0
+}

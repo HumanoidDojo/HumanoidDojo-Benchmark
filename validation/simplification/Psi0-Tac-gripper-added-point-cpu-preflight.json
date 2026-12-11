@@ -1,0 +1,158 @@
+{
+  "passed": true,
+  "added_support": true,
+  "original_complete_gripper_baseline": false,
+  "model": "Psi0",
+  "data": {
+    "passed": true,
+    "model": "Psi0",
+    "fps": 30,
+    "episodes": 200,
+    "frames": 143324,
+    "datasets": [
+      "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/gripper/H05/30hz",
+      "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/gripper/I01/30hz",
+      "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/gripper/O03/30hz",
+      "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/gripper/R06/30hz"
+    ],
+    "contract": "/gaozt-test1/guoerxin/guobench/dataset_v4_clear/dex/gripper/H05/30hz/meta/tactile_contract.json",
+    "contract_sha256": "f3c65de66c0d7d390c2a862aa4ecd9f41b9d749506006d916c0794f9e64a0579",
+    "contact_samples": [
+      {
+        "task": "H05",
+        "episode": 29,
+        "frame": 298,
+        "index": 24003,
+        "depth_sum": 0.06349559128284454,
+        "nonzero": 3
+      },
+      {
+        "task": "I01",
+        "episode": 11,
+        "frame": 306,
+        "index": 9739,
+        "depth_sum": 0.09168490767478943,
+        "nonzero": 3
+      },
+      {
+        "task": "O03",
+        "episode": 49,
+        "frame": 337,
+        "index": 20701,
+        "depth_sum": 0.12331878393888474,
+        "nonzero": 3
+      },
+      {
+        "task": "R06",
+        "episode": 7,
+        "frame": 253,
+        "index": 6830,
+        "depth_sum": 0.04351493716239929,
+        "nonzero": 4
+      }
+    ],
+    "provenance": {
+      "original_complete_gripper_baseline": false,
+      "original_components": [
+        "native model/loss/optimizer/scheduler/save",
+        "zero-initialized post-DiT8token fusion"
+      ],
+      "added_components": [
+        "point66 taxel-ID MLP and four queries per hand",
+        "four-task Dex3 data reader/repack"
+      ],
+      "real_tactile_values": 66,
+      "resampling": false,
+      "new_split": false
+    },
+    "state_dim": 43,
+    "padded_state_dim": 45,
+    "physical_action_dim": 78,
+    "padded_action_dim": 80,
+    "horizon": 30
+  },
+  "real_contact_nonzero": [
+    3,
+    3,
+    3,
+    4
+  ],
+  "tactile_shape": [
+    4,
+    2,
+    1,
+    3,
+    11
+  ],
+  "token_shape": [
+    4,
+    8,
+    1536
+  ],
+  "state_shapes": [
+    [
+      1,
+      45
+    ],
+    [
+      1,
+      45
+    ],
+    [
+      1,
+      45
+    ],
+    [
+      1,
+      45
+    ]
+  ],
+  "action_shapes": [
+    [
+      30,
+      80
+    ],
+    [
+      30,
+      80
+    ],
+    [
+      30,
+      80
+    ],
+    [
+      30,
+      80
+    ]
+  ],
+  "original_native_loader_batch16_workers4_passed": true,
+  "all_physical78_actions_retained": true,
+  "original_zero_initialized_fusion_preserved": true,
+  "masked_baseline_exact": true,
+  "pretrained_header": {
+    "pretrained_weights_loaded": false,
+    "original_main_head_dimensions": [
+      45,
+      80,
+      30
+    ]
+  },
+  "binding": {
+    "original_source_bytes_changed": false,
+    "original_model_loss_optimizer_save_reused": true
+  },
+  "critical_dependency_origins": {
+    "torch": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-psi0/lib/python3.11/site-packages/torch/__init__.py",
+    "pyarrow": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-psi0/lib/python3.11/site-packages/pyarrow/__init__.py",
+    "transformers": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-psi0/lib/python3.11/site-packages/transformers/__init__.py",
+    "safetensors": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-psi0/lib/python3.11/site-packages/safetensors/__init__.py"
+  },
+  "foreign_venv_modules": {},
+  "cuda_initialized": false,
+  "optimizer_updates": 0,
+  "pretrained_weights_loaded": false,
+  "native_policy_neural_forward": false,
+  "point_encoder_and_fusion_cpu_forward": true,
+  "formal_training_passed": false,
+  "checkpoint_saved": false
+}

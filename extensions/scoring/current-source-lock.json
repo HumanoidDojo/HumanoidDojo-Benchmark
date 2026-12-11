@@ -1,0 +1,75 @@
+{
+  "schema": "humanoiddojo-installed-main-scoring-sources-v1",
+  "reference_commit": "bbe7659c36217ceb8dddc7bd1b8e72df3f73090c",
+  "protocol": "installed-main-phase-completion",
+  "installation_manifest": "resources/scene-bundles/full40-render-control.json",
+  "note": "Current Main installer selection; distinct from the historical extension source-lock.json. Sources are verified and copied byte-for-byte into an isolated temporary namespace. Terminal-only OutcomeMonitor remains a separate protocol.",
+  "files": [
+    {
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/h01-eval/assets/native/robocasa-tools/configs/g1_task_scoring_regrasp_policy.json",
+      "bytes": 926,
+      "sha256": "1217e0e44db1fddc3f8bc3876923de5685aeb94b7164f9e5314e36dae05c83e5",
+      "path": "configs/g1_task_scoring_regrasp_policy.json"
+    },
+    {
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_rubric_20261201_unified_equal_weights.json",
+      "bytes": 97032,
+      "sha256": "75663c503332795a8f341b0c9b6d155e417487d51aa34a8094dfe81b551def84",
+      "path": "configs/g1_task_scoring_rubric_20261201_unified_equal_weights.json"
+    },
+    {
+      "source": "runtime/scene-bundles/xr1-h01-741-v1/runtime/xr1-741/active/runtime_assets/tools/configs/g1_task_scoring_thresholds_20261201_unified_equal_weights.json",
+      "bytes": 6275,
+      "sha256": "f2bee6d989a299f14a06000f2cb612c8b8687771e37580d36deb430d80570054",
+      "path": "configs/g1_task_scoring_thresholds_20261201_unified_equal_weights.json"
+    },
+    {
+      "source": "runtime/scene-bundles/full40-render-control/runtime_assets/tools/g1_equal_quality.py",
+      "bytes": 9205,
+      "sha256": "0cc8f361c236f14c190d9c42a13b3bc799bb4cdbc35ec906f4bdfb010386fd34",
+      "path": "g1_equal_quality.py"
+    },
+    {
+      "source": "runtime/scene-bundles/full40-render-control/runtime_assets/tools/g1_phase_completion.py",
+      "bytes": 3624,
+      "sha256": "5a58508db874ff646caa2ec1ae97fa9e908eafb6221dacacd602cd5ea20cd114",
+      "path": "g1_phase_completion.py"
+    },
+    {
+      "source": "runtime/scene-bundles/full40-render-control/runtime_assets/tools/g1_scoring_copy.py",
+      "bytes": 999,
+      "sha256": "e266a4cfce967c8c2c6a90e8e732eb8c11beeba3f18dd96ea6f80f552c078858",
+      "path": "g1_scoring_copy.py"
+    },
+    {
+      "source": "runtime/scene-bundles/full40-render-control/runtime_assets/tools/g1_task_scoring.py",
+      "bytes": 38990,
+      "sha256": "bd0c7bf94fb02b24e886ade87239d0d9553d94ac9cb2e2754daee6f9d47e3569",
+      "path": "g1_task_scoring.py"
+    },
+    {
+      "source": "benchmark/tools/task_registry.py",
+      "path": "task_registry.py",
+      "bytes": 5528,
+      "sha256": "fe4eb4872a3703ddfb530ebb7fb0ad9c70eb0c3f79c65e59061ccba8fba8f1f5"
+    },
+    {
+      "source": "benchmark/manifests/task-numbering.json",
+      "path": "manifests/task-numbering.json",
+      "bytes": 8799,
+      "sha256": "bc96b3429ddd2d65b7344699998536e6eb167132107bb583eb821caf877c3aee"
+    },
+    {
+      "source": "benchmark/public/tasks.json",
+      "path": "public/tasks.json",
+      "bytes": 65286,
+      "sha256": "b0f345a5b06dc5c26979cbcd24ac3e367c2e3bcaa1f0fd5d26cf81254e039cbc"
+    },
+    {
+      "source": "benchmark/public/scenes.json",
+      "path": "public/scenes.json",
+      "bytes": 456329,
+      "sha256": "4656d7e5052334d95747815ffeadc1f4cc76d77b3ec8f68061537b2cfb6bd665"
+    }
+  ]
+}

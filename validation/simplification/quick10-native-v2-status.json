@@ -1,0 +1,43 @@
+{
+  "status": "completed",
+  "started": 1796967999.6899848,
+  "scope": "10 complete demonstrations / 3 optimizer updates / 3 predictions",
+  "cases": [
+    {
+      "model": "pi05",
+      "suite": "dex",
+      "variant": "fivefinger",
+      "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/pi05_wuji_notac_quick10_native3_v2",
+      "status": "passed",
+      "started": 1796967999.6915758,
+      "launcher_returncode": 0,
+      "native_training_returncode": 0,
+      "inference_returncode": 0,
+      "finished": 1796968587.7365494
+    },
+    {
+      "model": "pi05",
+      "suite": "tac",
+      "variant": "fivefinger",
+      "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/pi05_wuji_tac_quick10_native3_v2",
+      "status": "failed_training",
+      "started": 1796968587.7370005,
+      "launcher_returncode": 2,
+      "native_training_returncode": 1,
+      "finished": 1796968961.6243455
+    },
+    {
+      "model": "pi05",
+      "suite": "tac",
+      "variant": "gripper",
+      "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/pi05_gripper_tac_quick10_native3_v2",
+      "status": "failed_training",
+      "started": 1796968961.6247175,
+      "launcher_returncode": 2,
+      "native_training_returncode": 1,
+      "finished": 1796969318.2642775
+    }
+  ],
+  "finished": 1796969318.2646224,
+  "all_passed": false
+}

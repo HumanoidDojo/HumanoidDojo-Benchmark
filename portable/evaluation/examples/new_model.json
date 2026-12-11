@@ -2,7 +2,6 @@
   "schema": "humanoiddojo-eval-model-v1",
   "name": "MyModel",
   "factory": "new_model:create_policy",
-  "image": "my-model-runtime:local",
   "action_space": "sonic64+hands14",
   "action_rate_hz": 30,
   "action_horizon": 30,

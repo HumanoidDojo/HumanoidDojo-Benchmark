@@ -1,0 +1,52 @@
+{
+  "schema": "humanoiddojo-original-initial-weight-preparation-v1",
+  "passed": true,
+  "scope": "Original initial-weight conversion and full output tensor identity, not new model training or closed-loop scores",
+  "helper": "tools/prepare_model_inputs.py",
+  "helper_sha256": "d8afc093f13178c0585e7e0f1ad05fb98146c985bf548bc1be0aca1380e3f590",
+  "cases": {
+    "FastWAM": {
+      "original_converter_sha256": "2860322c9b0d7e7a47f7698dbfde7c48cf4f3d6750e48894fbf23a76ea28df7a",
+      "converted_bytes": 2042025883,
+      "converted_sha256": "7bd65e1986accaaf2e8dd5e59b5e98ef348d7c2f1d88ab2df010eb954a441445",
+      "tensor_count": 820,
+      "different_tensors": 0,
+      "max_abs_difference": 0.0,
+      "all_parameters_finite": true,
+      "output_file_bytes_equal_reference": true,
+      "training_started": false,
+      "raw_preparation_sha256": "56b46a5caa1e8ba3c2f6b876ee8b96e55b552c38dfbec791930fbae03ed17715",
+      "raw_tensor_comparison_sha256": "c5dbdf3f246759e69900800082418881441344f2a9244cd7f3abd97bf2d95466",
+      "generator_gpu_used": true,
+      "generator_gpu": 2,
+      "comparison_gpu_used": false,
+      "metadata_exact": true,
+      "resource_changes": {
+        "model_id": "/gaozt-test1/projects/Wan2.2-TI2V-5B",
+        "tokenizer_model_id": "/gaozt-test1/projects/Wan2.2-TI2V-5B",
+        "redirect_common_files": false
+      },
+      "numeric_config_or_generator_math_modified": false
+    },
+    "XiaomiXR1": {
+      "original_converter_sha256": "1882ae004bc7b436c047d5a72e66542b7961b93a401683ac55b41d9790c0c725",
+      "converted_bytes": 10228973281,
+      "converted_sha256": "94374422631f36c1fa6167d6f3733a6bdd46072d85e25d31f3338e7eb6783982",
+      "tensor_count": 1135,
+      "different_tensors": 0,
+      "max_abs_difference": 0.0,
+      "all_parameters_finite": true,
+      "output_file_bytes_equal_reference": true,
+      "training_started": false,
+      "raw_preparation_sha256": "326da7f45f269ef73fdbecc2da3c2041a63fd95afc7e7f63177ee3ce0fce624f",
+      "raw_tensor_comparison_sha256": "5e301d119b7898eb6a64c00c26d66b3711059e1357f881d08321a434bd55caef",
+      "generator_gpu_used": false,
+      "comparison_gpu_used": false,
+      "original_zero_extension": true,
+      "action60_to80": true,
+      "n_choices": 5,
+      "input_base_sha256": "94d55a79122050a654b379664b644e874ff90d64ccd30a6a633f816555bcecf7"
+    }
+  },
+  "original_sources_modified": false
+}

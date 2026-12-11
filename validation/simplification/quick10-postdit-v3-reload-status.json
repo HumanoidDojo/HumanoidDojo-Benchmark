@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "cases": [
+    {
+      "model": "XR1",
+      "suite": "dex",
+      "variant": "fivefinger",
+      "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xr1_fivefinger_dex_quick10_native3_v2",
+      "status": "passed",
+      "training_repeated": false,
+      "inference_returncode": 0
+    }
+  ],
+  "optimizer_updates_added": 0,
+  "all_retries_passed": true
+}

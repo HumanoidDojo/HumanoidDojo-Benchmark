@@ -4,6 +4,7 @@ import os
 import shutil
 import sys
 from common import EpisodePolicy, replace_once
+from paths import path, scratch
 
 
 def create_policy(config):
@@ -14,8 +15,8 @@ class Pi05Policy(EpisodePolicy):
     def __init__(self, config):
         # Explicit private overlay: defer the unused PyTorch backend import and
         # bind the tokenizer locally. The archived model computation is unchanged.
-        overlay = Path('/tmp/pi05-source')
-        shutil.copytree('/model-source', overlay)
+        overlay = scratch(config, 'pi05-source')
+        shutil.copytree(path(config, 'source', '/model-source'), overlay)
         root = overlay/'src/openpi'
         replace_once(root/'models/model.py', 'from openpi.models_pytorch import pi0_pytorch\n', '')
         replace_once(root/'models/model.py', '        model = pi0_pytorch.PI0Pytorch(',

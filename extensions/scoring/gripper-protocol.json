@@ -1,0 +1,70 @@
+{
+  "schema": "humanoiddojo-gripper-original-protocol-binding-v1",
+  "protocol": "gripper-archive-phase-completion-v1-20261203",
+  "original_scoring_version": "phase-completion-v1-20261203",
+  "original_plan_sha256": "7eded3d9527010c9b287f523cfc0c27314b1f2fc16a2f5a424bf4a3d49ec8450",
+  "original_source": "benchmark_stage_20261203_183048/results/trajectory_v4_16weights_20261205",
+  "tasks": [
+    "I01",
+    "H04",
+    "O02",
+    "R05"
+  ],
+  "models": [
+    {
+      "weight": "V4_FastWAM_gripper_tactile_40545ef4eafe",
+      "scene": "G",
+      "model": "FastWAM",
+      "use_tactile": true,
+      "tasks": [
+        "I01",
+        "H04",
+        "O02",
+        "R05"
+      ],
+      "target": 80
+    },
+    {
+      "weight": "V4_XiaomiXR1_gripper_tactile_b4f1bb012182",
+      "scene": "G",
+      "model": "Xiaomi-Robotics-1",
+      "use_tactile": true,
+      "tasks": [
+        "I01",
+        "H04",
+        "O02",
+        "R05"
+      ],
+      "target": 80
+    },
+    {
+      "weight": "V4_pi05_gripper_tactile_69b08c73b6ec",
+      "scene": "G",
+      "model": "pi05",
+      "use_tactile": true,
+      "tasks": [
+        "I01",
+        "H04",
+        "O02",
+        "R05"
+      ],
+      "target": 80
+    },
+    {
+      "weight": "V4_GR00T_gripper_tactile_f0a69f311054",
+      "scene": "G",
+      "model": "GR00T",
+      "use_tactile": true,
+      "tasks": [
+        "I01",
+        "H04",
+        "O02",
+        "R05"
+      ],
+      "target": 80
+    }
+  ],
+  "terminal_outcome_is_separate": true,
+  "scope": "Original gripper archive stage-scoring source binding; not trained-policy or hardware acceptance",
+  "public_translation": "The existing public numbering boundary is unchanged; the historical full40 public/tasks.json is not required or claimed restored."
+}

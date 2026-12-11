@@ -1,0 +1,40 @@
+{
+  "name": "xr1_tactile_50hz",
+  "model": "Open-X-Humanoid/XR-1",
+  "fps": 50,
+  "use_tactile": true,
+  "datasets": [
+    "/gaozt-test1/guoerxin/guobench/Dataset.v3/dex/five-finger/S01/50hz",
+    "/gaozt-test1/guoerxin/guobench/Dataset.v3/dex/five-finger/S02/50hz",
+    "/gaozt-test1/guoerxin/guobench/Dataset.v3/dex/five-finger/S03/50hz",
+    "/gaozt-test1/guoerxin/guobench/Dataset.v3/dex/five-finger/S04/50hz"
+  ],
+  "horizon": 30,
+  "state_dim": 72,
+  "action_dim": 104,
+  "tactile_contract": "/gaozt-test1/guoerxin/guobench/jobs/dex_fivefinger_newS01_20261203/assets/50hz/tactile_contract.json",
+  "stats": "/gaozt-test1/guoerxin/guobench/jobs/dex_fivefinger_newS01_20261203/assets/50hz/stats_xr1.json",
+  "output_dir": "/gaozt-test1/guoerxin/guobench/alt/XR-1/dex_fivefinger_newS01_20261203/xr1_tactile_50hz/r03",
+  "steps": 40000,
+  "learning_rate": 0.0001,
+  "per_gpu_batch_size": 16,
+  "world_size": 8,
+  "trainable_scope": "full_model",
+  "zero_stage": 2,
+  "seed": 292285,
+  "precision": "FP32 parameters, BF16 native AMP, TF32 enabled, FP32 gradient communication",
+  "gradient_accumulation_steps": 1,
+  "effective_batch_size": 128,
+  "data_workers": 4,
+  "prefetch_factor": 2,
+  "save_steps": 40000,
+  "warmup_steps": 2000,
+  "min_lr_ratio": 0.01,
+  "optimizer_betas": [
+    0.9,
+    0.95
+  ],
+  "optimizer_eps": 1e-08,
+  "weight_decay": 1e-10,
+  "max_grad_norm": 1.0
+}

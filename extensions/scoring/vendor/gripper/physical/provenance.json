@@ -1,0 +1,266 @@
+{
+  "schema": "humanoiddojo-gripper-physical-observer-source-v1",
+  "source_manifest": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/source/MANIFEST.json",
+  "source_manifest_sha256": "72cd132a3132aaf912d1937bb8861ba9fc8558df0e016c7c9260790ced28135f",
+  "files": [
+    {
+      "path": "humanoidbench/humanoidbench/__init__.py",
+      "source": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/source/humanoidbench/humanoidbench/__init__.py",
+      "bytes": 253,
+      "sha256": "e33a4c674ffef892a058c3b9ec8d01166491bbb3c8caa3e63e51564e49274ff9",
+      "historical_manifest_pin": true,
+      "repository_source": "runtime/scene-bundles/full40-render-control/runtime_assets/humanoidbench/humanoidbench/__init__.py"
+    },
+    {
+      "path": "humanoidbench/humanoidbench/benchmark_extensions.py",
+      "source": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/source/humanoidbench/humanoidbench/benchmark_extensions.py",
+      "bytes": 7013,
+      "sha256": "b2b26762c9d519449b41ad327c368dee716a6e050678e1fa847dc0b02af13fce",
+      "historical_manifest_pin": true,
+      "repository_source": "runtime/scene-bundles/full40-render-control/runtime_assets/humanoidbench/humanoidbench/benchmark_extensions.py"
+    },
+    {
+      "path": "humanoidbench/humanoidbench/deformable.py",
+      "source": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/source/humanoidbench/humanoidbench/deformable.py",
+      "bytes": 1864,
+      "sha256": "b9c80eaa2efde3b08d675c728f05e272e4286231af66f64e6c398965357ce7ed",
+      "historical_manifest_pin": true,
+      "repository_source": "runtime/scene-bundles/full40-render-control/runtime_assets/humanoidbench/humanoidbench/deformable.py"
+    },
+    {
+      "path": "humanoidbench/humanoidbench/env.py",
+      "source": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/source/humanoidbench/humanoidbench/env.py",
+      "bytes": 7687,
+      "sha256": "e86371fcb20b4f2d389454638726e41ff7f566649412c49a88467aa4c89c9cc2",
+      "historical_manifest_pin": true,
+      "repository_source": "runtime/scene-bundles/full40-render-control/runtime_assets/humanoidbench/humanoidbench/env.py"
+    },
+    {
+      "path": "humanoidbench/humanoidbench/execution/__init__.py",
+      "source": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/source/humanoidbench/humanoidbench/execution/__init__.py",
+      "bytes": 77,
+      "sha256": "85e196ae197309de788303e1a9d8f0947dcd30221dd6517e6649b13bcea31f29",
+      "historical_manifest_pin": true,
+      "repository_source": "runtime/scene-bundles/full40-render-control/runtime_assets/humanoidbench/humanoidbench/execution/__init__.py"
+    },
+    {
+      "path": "humanoidbench/humanoidbench/execution/evaluator.py",
+      "source": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/source/humanoidbench/humanoidbench/execution/evaluator.py",
+      "bytes": 8845,
+      "sha256": "0aab2f40186c63ceb878de0bdd30c30205092fc882ecc813e7b8a2582f478ba2",
+      "historical_manifest_pin": true,
+      "repository_source": "runtime/scene-bundles/full40-render-control/runtime_assets/humanoidbench/humanoidbench/execution/evaluator.py"
+    },
+    {
+      "path": "humanoidbench/humanoidbench/execution/geometry.py",
+      "source": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/source/humanoidbench/humanoidbench/execution/geometry.py",
+      "bytes": 5989,
+      "sha256": "c829921d23952b41ab8a75c899ed7b6614167f6b87a8fd41b851def980d3efc8",
+      "historical_manifest_pin": true,
+      "repository_source": "runtime/scene-bundles/full40-render-control/runtime_assets/humanoidbench/humanoidbench/execution/geometry.py"
+    },
+    {
+      "path": "humanoidbench/humanoidbench/execution/i10_pallet.py",
+      "source": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/source/humanoidbench/humanoidbench/execution/i10_pallet.py",
+      "bytes": 3741,
+      "sha256": "fb171701d1bf38a991dfc7551a2d7bb1a2e63928bbd442b940a85c6a177836f9",
+      "historical_manifest_pin": true,
+      "repository_source": "runtime/scene-bundles/full40-render-control/runtime_assets/humanoidbench/humanoidbench/execution/i10_pallet.py"
+    },
+    {
+      "path": "humanoidbench/humanoidbench/magnetic_board.py",
+      "source": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/source/humanoidbench/humanoidbench/magnetic_board.py",
+      "bytes": 4294,
+      "sha256": "977011602769943bd00e4fac514e0cbc3748d96b2e36abf51bfd022ebda81dfc",
+      "historical_manifest_pin": true,
+      "repository_source": "runtime/scene-bundles/full40-render-control/runtime_assets/humanoidbench/humanoidbench/magnetic_board.py"
+    },
+    {
+      "path": "humanoidbench/humanoidbench/r10_cart.py",
+      "source": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/source/humanoidbench/humanoidbench/r10_cart.py",
+      "bytes": 21842,
+      "sha256": "6fa2d8ae52e09580ab732d58a2343e4b511780bcc22c73a2ad630a50b7b2b14c",
+      "historical_manifest_pin": true,
+      "repository_source": "runtime/scene-bundles/full40-render-control/runtime_assets/humanoidbench/humanoidbench/r10_cart.py"
+    },
+    {
+      "path": "humanoidbench/humanoidbench/tasks.py",
+      "source": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/source/humanoidbench/humanoidbench/tasks.py",
+      "bytes": 2280,
+      "sha256": "40c91f2792213dfaa04a2ad96c4ee715c18d5c384e881c4aafcbac7961d26b0e",
+      "historical_manifest_pin": true,
+      "repository_source": "runtime/scene-bundles/full40-render-control/runtime_assets/humanoidbench/humanoidbench/tasks.py"
+    },
+    {
+      "path": "humanoidbench/humanoidbench/whiteboard.py",
+      "source": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/source/humanoidbench/humanoidbench/whiteboard.py",
+      "bytes": 1562,
+      "sha256": "3f701d6f73f6bce0106a403c452d0e605d74f9ceac05ef0af5501ab918077c82",
+      "historical_manifest_pin": true,
+      "repository_source": "extensions/scoring/vendor/gripper/physical/source/humanoidbench/humanoidbench/whiteboard.py"
+    },
+    {
+      "path": "robocasa-tools/factory_scoring_20261123/__init__.py",
+      "source": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/source/robocasa-tools/factory_scoring_20261123/__init__.py",
+      "bytes": 1024,
+      "sha256": "31c23707d6cde8b8dfed786ae283dc585a9a229d8d0db3b445f0f1090b994fe0",
+      "historical_manifest_pin": true,
+      "repository_source": "runtime/scene-bundles/full40-render-control/runtime_assets/tools/factory_scoring_20261123/__init__.py"
+    },
+    {
+      "path": "robocasa-tools/g1_contact_visibility.py",
+      "source": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/source/robocasa-tools/g1_contact_visibility.py",
+      "bytes": 6158,
+      "sha256": "db028039cfceb80bb60e42120f3de58cb9ba9a9b741ec29c130000bb715d0084",
+      "historical_manifest_pin": true,
+      "repository_source": "runtime/scene-bundles/full40-render-control/runtime_assets/tools/g1_contact_visibility.py"
+    },
+    {
+      "path": "robocasa-tools/g1_equal_quality.py",
+      "source": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/source/robocasa-tools/g1_equal_quality.py",
+      "bytes": 9205,
+      "sha256": "0cc8f361c236f14c190d9c42a13b3bc799bb4cdbc35ec906f4bdfb010386fd34",
+      "historical_manifest_pin": true,
+      "repository_source": "extensions/scoring/vendor/full40/g1_equal_quality.py"
+    },
+    {
+      "path": "robocasa-tools/g1_factory_scoring_backend.py",
+      "source": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/source/robocasa-tools/g1_factory_scoring_backend.py",
+      "bytes": 790,
+      "sha256": "e6402789d7a500ccbdfc01df6eb331ec9b007151dbf44dae8f7a18852721d220",
+      "historical_manifest_pin": true,
+      "repository_source": "runtime/scene-bundles/full40-render-control/runtime_assets/tools/g1_factory_scoring_backend.py"
+    },
+    {
+      "path": "robocasa-tools/g1_humanoidbench_bridge.py",
+      "source": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/source/robocasa-tools/g1_humanoidbench_bridge.py",
+      "bytes": 15417,
+      "sha256": "6b4e2237006924938e3c1505bb6484d3403695979738ea90d77dc9e3146b79aa",
+      "historical_manifest_pin": true,
+      "repository_source": "runtime/scene-bundles/full40-render-control/runtime_assets/tools/g1_humanoidbench_bridge.py"
+    },
+    {
+      "path": "robocasa-tools/g1_humanoidbench_camera_mounts.py",
+      "source": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/source/robocasa-tools/g1_humanoidbench_camera_mounts.py",
+      "bytes": 21479,
+      "sha256": "2eb3e61d04c1cf5e31bc68f3ee629bd9280b41c6c2582aea21b93f34c3e635e1",
+      "historical_manifest_pin": true,
+      "repository_source": "runtime/scene-bundles/full40-render-control/runtime_assets/tools/g1_humanoidbench_camera_mounts.py"
+    },
+    {
+      "path": "robocasa-tools/g1_humanoidbench_cameras.py",
+      "source": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/source/robocasa-tools/g1_humanoidbench_cameras.py",
+      "bytes": 6023,
+      "sha256": "ac24d619ff05520ea7f1f1ef8a718ed7633489e2e7be39a97cf6f437afbe628e",
+      "historical_manifest_pin": true,
+      "repository_source": "extensions/scoring/vendor/gripper/physical/source/robocasa-tools/g1_humanoidbench_cameras.py"
+    },
+    {
+      "path": "robocasa-tools/g1_humanoidbench_grasp_assist.py",
+      "source": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/source/robocasa-tools/g1_humanoidbench_grasp_assist.py",
+      "bytes": 7726,
+      "sha256": "1f0051b46b3148c583de8393512e53aa602589e7c5d0a05930ff128765441b2e",
+      "historical_manifest_pin": true,
+      "repository_source": "runtime/scene-bundles/full40-render-control/runtime_assets/tools/g1_humanoidbench_grasp_assist.py"
+    },
+    {
+      "path": "robocasa-tools/g1_humanoidbench_i10_box_contact.py",
+      "source": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/source/robocasa-tools/g1_humanoidbench_i10_box_contact.py",
+      "bytes": 9355,
+      "sha256": "dad11a315d053d3d505c93651e9344f3b30d6b4e68269a3e3bf3b96af093b49c",
+      "historical_manifest_pin": true,
+      "repository_source": "runtime/scene-bundles/full40-render-control/runtime_assets/tools/g1_humanoidbench_i10_box_contact.py"
+    },
+    {
+      "path": "robocasa-tools/g1_humanoidbench_r10_cart.py",
+      "source": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/source/robocasa-tools/g1_humanoidbench_r10_cart.py",
+      "bytes": 239,
+      "sha256": "1fec6a3dfa4141d9ca88ef217db0b9789432beeaf8b2412735df413f05bfd9f6",
+      "historical_manifest_pin": true,
+      "repository_source": "runtime/scene-bundles/full40-render-control/runtime_assets/tools/g1_humanoidbench_r10_cart.py"
+    },
+    {
+      "path": "robocasa-tools/g1_phase_completion.py",
+      "source": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/source/robocasa-tools/g1_phase_completion.py",
+      "bytes": 3624,
+      "sha256": "5a58508db874ff646caa2ec1ae97fa9e908eafb6221dacacd602cd5ea20cd114",
+      "historical_manifest_pin": true,
+      "repository_source": "extensions/scoring/vendor/full40/g1_phase_completion.py"
+    },
+    {
+      "path": "robocasa-tools/g1_scoring_copy.py",
+      "source": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/source/robocasa-tools/g1_scoring_copy.py",
+      "bytes": 999,
+      "sha256": "e266a4cfce967c8c2c6a90e8e732eb8c11beeba3f18dd96ea6f80f552c078858",
+      "historical_manifest_pin": true,
+      "repository_source": "extensions/scoring/vendor/full40/g1_scoring_copy.py"
+    },
+    {
+      "path": "robocasa-tools/g1_scoring_observer.py",
+      "source": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/source/robocasa-tools/g1_scoring_observer.py",
+      "bytes": 176324,
+      "sha256": "bbbd6ea3f85607fbf1c0ecd5bdc485b7170d91905bea7e3377d302b6c4e4bbe4",
+      "historical_manifest_pin": true,
+      "repository_source": "extensions/scoring/vendor/gripper/physical/source/robocasa-tools/g1_scoring_observer.py"
+    },
+    {
+      "path": "robocasa-tools/g1_task_scoring.py",
+      "source": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/source/robocasa-tools/g1_task_scoring.py",
+      "bytes": 39267,
+      "sha256": "9f51a89e3e1eea0afa1fefeec6c4240812ecc78c2e4a4803795f504a5e3b2993",
+      "historical_manifest_pin": true,
+      "repository_source": "extensions/scoring/vendor/full40/g1_task_scoring.py"
+    },
+    {
+      "path": "robocasa-tools/g1_wrist_camera_mounts.py",
+      "source": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/source/robocasa-tools/g1_wrist_camera_mounts.py",
+      "bytes": 14077,
+      "sha256": "c2e48eb4da8ef5592b5a63f1f82ef2582734ebacd2a9f9cccd4cbce4c6ae9fec",
+      "historical_manifest_pin": true,
+      "repository_source": "runtime/scene-bundles/full40-render-control/runtime_assets/tools/g1_wrist_camera_mounts.py"
+    },
+    {
+      "path": "robocasa-tools/configs/g1_task_scoring_regrasp_policy.json",
+      "source": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/source/robocasa-tools/configs/g1_task_scoring_regrasp_policy.json",
+      "bytes": 926,
+      "sha256": "1217e0e44db1fddc3f8bc3876923de5685aeb94b7164f9e5314e36dae05c83e5",
+      "historical_manifest_pin": true,
+      "repository_source": "extensions/scoring/vendor/full40/configs/g1_task_scoring_regrasp_policy.json"
+    },
+    {
+      "path": "robocasa-tools/configs/g1_task_scoring_rubric_20261203_industry_contact_settle.json",
+      "source": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/source/robocasa-tools/configs/g1_task_scoring_rubric_20261203_industry_contact_settle.json",
+      "bytes": 100933,
+      "sha256": "9802333a14af17efffa3f15d6fa0a5869c708e1e98160381f5a15dfa13bf090a",
+      "historical_manifest_pin": true,
+      "repository_source": "extensions/scoring/vendor/full40/configs/g1_task_scoring_rubric_20261203_industry_contact_settle.json"
+    },
+    {
+      "path": "robocasa-tools/configs/g1_task_scoring_thresholds_20261201_unified_equal_weights.json",
+      "source": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/source/robocasa-tools/configs/g1_task_scoring_thresholds_20261201_unified_equal_weights.json",
+      "bytes": 6275,
+      "sha256": "f2bee6d989a299f14a06000f2cb612c8b8687771e37580d36deb430d80570054",
+      "historical_manifest_pin": true,
+      "repository_source": "extensions/scoring/vendor/full40/configs/g1_task_scoring_thresholds_20261201_unified_equal_weights.json"
+    },
+    {
+      "path": "robocasa-tools/configs/humanoidbench_task_overrides.json",
+      "source": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/source/robocasa-tools/configs/humanoidbench_task_overrides.json",
+      "bytes": 23236,
+      "sha256": "f401e8b102b3d633fa379df15426e38825f8a2af027fdc5b98557ccad81dbe93",
+      "historical_manifest_pin": true,
+      "repository_source": "extensions/scoring/vendor/gripper/physical/source/robocasa-tools/configs/humanoidbench_task_overrides.json"
+    },
+    {
+      "path": "robosuite/robosuite/models/assets/robots/g1_dex3/camera_mounts/wrist_cameras.json",
+      "source": "/gaozt-test1/guoerxin/guobench/evalue/benchmark_stage_20261203_183048/source/robosuite/robosuite/models/assets/robots/g1_dex3/camera_mounts/wrist_cameras.json",
+      "bytes": 6184,
+      "sha256": "74a352c7624ec1676796e20404be25d6e46a049ce2fd472605dadfd482d635df",
+      "historical_manifest_pin": "original full40 render-control asset pin",
+      "repository_source": "extensions/scoring/vendor/gripper/physical/source/robosuite/robosuite/models/assets/robots/g1_dex3/camera_mounts/wrist_cameras.json"
+    }
+  ],
+  "new_files": 5,
+  "reused_files": 27,
+  "scope": "Exact original gripper physical observer and dependency bytes from original source MANIFEST; camera JSON matches the independently frozen full40 asset pin. Original algorithm/config files unchanged, existing matching sources reused. No neural weights or hardware resources."
+}

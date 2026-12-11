@@ -1,0 +1,71 @@
+{
+  "passed": true,
+  "schema": "humanoiddojo-postdit-complete-statistics-v2",
+  "original_recipe": "Psi0 Wuji 30Hz200ep138986frames",
+  "new_stats": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/postdit-psi0-stats-v2.json",
+  "statistics_sha256": "c788a9a78ad8046b9155fe4206f4050ce8ef7744ad0f8262ebc6f064914804cf",
+  "generator_sha256": "cee281d4546ed94620beb486fa9f9855efa90855ccb6b9d2755fe9f22c5d011b",
+  "values": [
+    {
+      "field": "observation.state",
+      "stat": "min",
+      "max_abs": 0.0
+    },
+    {
+      "field": "observation.state",
+      "stat": "max",
+      "max_abs": 0.0
+    },
+    {
+      "field": "observation.state",
+      "stat": "mean",
+      "max_abs": 0.0
+    },
+    {
+      "field": "observation.state",
+      "stat": "std",
+      "max_abs": 0.0
+    },
+    {
+      "field": "observation.state",
+      "stat": "q01",
+      "max_abs": 0.0
+    },
+    {
+      "field": "observation.state",
+      "stat": "q99",
+      "max_abs": 0.0
+    },
+    {
+      "field": "action",
+      "stat": "min",
+      "max_abs": 0.0
+    },
+    {
+      "field": "action",
+      "stat": "max",
+      "max_abs": 0.0
+    },
+    {
+      "field": "action",
+      "stat": "mean",
+      "max_abs": 0.0
+    },
+    {
+      "field": "action",
+      "stat": "std",
+      "max_abs": 0.0
+    },
+    {
+      "field": "action",
+      "stat": "q01",
+      "max_abs": 0.0
+    },
+    {
+      "field": "action",
+      "stat": "q99",
+      "max_abs": 0.0
+    }
+  ],
+  "scope": "All original stats fields including unused q01/q99; native default bounds normalization remains unchanged."
+}

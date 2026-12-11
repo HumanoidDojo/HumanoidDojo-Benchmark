@@ -1,0 +1,23 @@
+[
+  {
+    "path": "50hz-info.json",
+    "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_with_tac_R06_5trials_20261207/model/input_meta/info.json",
+    "bytes": 1738,
+    "sha256": "33ee4aba3793ddcdad03543a8ade678db85577ec873e5a47b93c55566587ee1e",
+    "scope": "Original metadata bytes only, no demonstration frames or weights"
+  },
+  {
+    "path": "30hz-info.json",
+    "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_xiaomi_with_tac_R06_5trials_20261208/model/input_meta/info.json",
+    "bytes": 1738,
+    "sha256": "49cdef2430a1e43a79eb8ed3555f74447b867b54f8cb67e66257adabdaaad180",
+    "scope": "Original metadata bytes only, no demonstration frames or weights"
+  },
+  {
+    "path": "modality.json",
+    "source": "/home/ale4638/Documents/ChatGPT/humanoid benchmark/outputs/dex_pi05_with_tac_R06_5trials_20261207/model/input_meta/modality.json",
+    "bytes": 1356,
+    "sha256": "e0c42e9224190b79090507dbe813d509a8a62382908e9ca27b64bcb5dc2332bb",
+    "scope": "Original metadata bytes only, no demonstration frames or weights"
+  }
+]

@@ -1,0 +1,434 @@
+{
+  "schema": "humanoiddojo-main-complete-original-repeat-control-v1",
+  "model": "FastWAM",
+  "contract": "same original40000 checkpoint, native32/stride5/physical160 at50Hz, state43",
+  "status": "completed",
+  "episodes": {
+    "original_reference": {
+      "model": "FastWAM",
+      "policy_source_version": "before",
+      "execution_status": "completed",
+      "task_verdict": "REVIEW",
+      "original_outcome": {
+        "checkpoint": "FastWAM",
+        "task": "H09",
+        "trial": 0,
+        "seed": 4992221321521748927,
+        "checkpoint_sha256": "c077da759578c73c11a09345219265f920c8c86e0e3d161854647ff495141a49",
+        "smoke_test": false,
+        "max_control_steps": 9000,
+        "formal_denominator": 0,
+        "status": "REVIEW",
+        "completed_at_s": null,
+        "candidate": null,
+        "reasons": [
+          "stable"
+        ],
+        "candidate_results": [
+          {
+            "candidate": null,
+            "task_id": "H09",
+            "status": "REVIEW",
+            "success": null,
+            "completed_at_s": null,
+            "reasons": [
+              "stable"
+            ]
+          }
+        ],
+        "ruleset": "humanoiddojo-outcome-only-40-v1-h03-o04-stable-table-20261208",
+        "rules_sha256": "48336beb68bc2951af511b15a8aeebecd03e9fe9e38043c550f6db85674c7be5",
+        "binding_sha256": "2ae62e3adb2fa52c6896d8d6503e2c228435b38a0a5d5f79346960c55eca31b9",
+        "simulated_s": 180.0,
+        "physics_step": 90000,
+        "evidence": "outcome_physics.jsonl.zst",
+        "initialization_valid": true,
+        "binding_valid": true,
+        "coverage": true,
+        "deadline_s": 180.0,
+        "local_run": true,
+        "formal_baseline": false
+      },
+      "policy_calls": 900,
+      "scored_physics_steps": 90000,
+      "scored_simulated_seconds": 180.0,
+      "max_control_steps": 9000,
+      "wall_seconds": 1162.4464186320547,
+      "workers_stopped": true,
+      "checkpoint_sha256": "c077da759578c73c11a09345219265f920c8c86e0e3d161854647ff495141a49",
+      "initial_state_sha256": "3d0487ab06eacaf81cd0f99242967b2a04a54aa42310f1d7dec52f62abc42964",
+      "physics_model_sha256": "9c9ca4e6fbc6edd1da7aa8e25a748dc6d231b71d90f547455d8416ee2f1f3ca6",
+      "case_seed": 4992221321521748927,
+      "source_config_sha256": "375b85bfa9c873bb6f16169c47c65a9ed6efbe4d9d0625cfeb67bd047b8aa44f",
+      "renderer_worker_sha256": "0dcb6f520f3eefb6d1e20597be65d67824fb6954790260bea2294acf9a413c55",
+      "simulation_worker_sha256": "9a205663c7dafb11081dee535131db31fd7890a53003c62cb957777c57a65f7e",
+      "policy_environment_sha256": "ee287f0b715b254024555f377c16323f9cca55d88cfcab380101b8ee467e1050",
+      "simulation_environment_sha256": "6fc3f8703ec490407a8ad0609802ec74100f3025eec619e846e1ef869d374c67",
+      "isaac_environment_sha256": "1f5a19a2fe89f35e472514b39845b3d3350af5df4c2fbe44a4ab21f63359846f",
+      "renderer_frames": 900,
+      "renderer_status": "closed",
+      "primary_ruleset": "humanoiddojo-outcome-only-40-v1-h03-o04-stable-table-20261208",
+      "auxiliary_stage": {
+        "status": "completed",
+        "protocol": "installed-main-phase-completion-outcome-tap-v1",
+        "score": 42.857142857142854,
+        "success": false,
+        "phase_completion": [
+          {
+            "id": "H09-01",
+            "complete": true,
+            "score": 14.285714285714285
+          },
+          {
+            "id": "H09-02",
+            "complete": true,
+            "score": 28.57142857142857
+          },
+          {
+            "id": "H09-03",
+            "complete": false,
+            "score": 0.0
+          },
+          {
+            "id": "H09-04",
+            "complete": false,
+            "score": 0.0
+          }
+        ],
+        "cli_runtime_snapshot_exact": true
+      },
+      "scope": "Policy source version only; same frozen native Main physics/renderer, actual checkpoint and SSH byte transport",
+      "formal_baseline": false
+    },
+    "original_repeat": {
+      "model": "FastWAM",
+      "policy_source_version": "before",
+      "execution_status": "completed",
+      "task_verdict": "FAILURE",
+      "original_outcome": {
+        "checkpoint": "FastWAM",
+        "task": "H09",
+        "trial": 0,
+        "seed": 4992221321521748927,
+        "checkpoint_sha256": "c077da759578c73c11a09345219265f920c8c86e0e3d161854647ff495141a49",
+        "smoke_test": false,
+        "max_control_steps": 9000,
+        "formal_denominator": 0,
+        "status": "FAILURE",
+        "completed_at_s": null,
+        "candidate": null,
+        "reasons": [
+          "location",
+          "released",
+          "contents"
+        ],
+        "candidate_results": [
+          {
+            "candidate": null,
+            "task_id": "H09",
+            "status": "FAILURE",
+            "success": false,
+            "completed_at_s": null,
+            "reasons": [
+              "location",
+              "released",
+              "contents"
+            ]
+          }
+        ],
+        "ruleset": "humanoiddojo-outcome-only-40-v1-h03-o04-stable-table-20261208",
+        "rules_sha256": "48336beb68bc2951af511b15a8aeebecd03e9fe9e38043c550f6db85674c7be5",
+        "binding_sha256": "2ae62e3adb2fa52c6896d8d6503e2c228435b38a0a5d5f79346960c55eca31b9",
+        "simulated_s": 180.0,
+        "physics_step": 90000,
+        "evidence": "outcome_physics.jsonl.zst",
+        "initialization_valid": true,
+        "binding_valid": true,
+        "coverage": true,
+        "deadline_s": 180.0,
+        "local_run": true,
+        "formal_baseline": false
+      },
+      "policy_calls": 900,
+      "scored_physics_steps": 90000,
+      "scored_simulated_seconds": 180.0,
+      "max_control_steps": 9000,
+      "wall_seconds": 1018.1705483119003,
+      "workers_stopped": true,
+      "checkpoint_sha256": "c077da759578c73c11a09345219265f920c8c86e0e3d161854647ff495141a49",
+      "initial_state_sha256": "3d0487ab06eacaf81cd0f99242967b2a04a54aa42310f1d7dec52f62abc42964",
+      "physics_model_sha256": "9c9ca4e6fbc6edd1da7aa8e25a748dc6d231b71d90f547455d8416ee2f1f3ca6",
+      "case_seed": 4992221321521748927,
+      "source_config_sha256": "375b85bfa9c873bb6f16169c47c65a9ed6efbe4d9d0625cfeb67bd047b8aa44f",
+      "renderer_worker_sha256": "0dcb6f520f3eefb6d1e20597be65d67824fb6954790260bea2294acf9a413c55",
+      "simulation_worker_sha256": "9a205663c7dafb11081dee535131db31fd7890a53003c62cb957777c57a65f7e",
+      "policy_environment_sha256": "ee287f0b715b254024555f377c16323f9cca55d88cfcab380101b8ee467e1050",
+      "simulation_environment_sha256": "6fc3f8703ec490407a8ad0609802ec74100f3025eec619e846e1ef869d374c67",
+      "isaac_environment_sha256": "1f5a19a2fe89f35e472514b39845b3d3350af5df4c2fbe44a4ab21f63359846f",
+      "renderer_frames": 900,
+      "renderer_status": "closed",
+      "primary_ruleset": "humanoiddojo-outcome-only-40-v1-h03-o04-stable-table-20261208",
+      "auxiliary_stage": {
+        "status": "completed",
+        "protocol": "installed-main-phase-completion-outcome-tap-v1",
+        "score": 0.0,
+        "success": false,
+        "phase_completion": [
+          {
+            "id": "H09-01",
+            "complete": false,
+            "score": 0.0
+          },
+          {
+            "id": "H09-02",
+            "complete": false,
+            "score": 0.0
+          },
+          {
+            "id": "H09-03",
+            "complete": false,
+            "score": 0.0
+          },
+          {
+            "id": "H09-04",
+            "complete": false,
+            "score": 0.0
+          }
+        ],
+        "cli_runtime_snapshot_exact": true
+      },
+      "scope": "Policy source version only; same frozen native Main physics/renderer, actual checkpoint and SSH byte transport",
+      "formal_baseline": false
+    },
+    "current": {
+      "model": "FastWAM",
+      "policy_source_version": "after",
+      "execution_status": "completed",
+      "task_verdict": "REVIEW",
+      "original_outcome": {
+        "checkpoint": "FastWAM",
+        "task": "H09",
+        "trial": 0,
+        "seed": 4992221321521748927,
+        "checkpoint_sha256": "c077da759578c73c11a09345219265f920c8c86e0e3d161854647ff495141a49",
+        "smoke_test": false,
+        "max_control_steps": 9000,
+        "formal_denominator": 0,
+        "status": "REVIEW",
+        "completed_at_s": null,
+        "candidate": null,
+        "reasons": [
+          "stable"
+        ],
+        "candidate_results": [
+          {
+            "candidate": null,
+            "task_id": "H09",
+            "status": "REVIEW",
+            "success": null,
+            "completed_at_s": null,
+            "reasons": [
+              "stable"
+            ]
+          }
+        ],
+        "ruleset": "humanoiddojo-outcome-only-40-v1-h03-o04-stable-table-20261208",
+        "rules_sha256": "48336beb68bc2951af511b15a8aeebecd03e9fe9e38043c550f6db85674c7be5",
+        "binding_sha256": "2ae62e3adb2fa52c6896d8d6503e2c228435b38a0a5d5f79346960c55eca31b9",
+        "simulated_s": 180.0,
+        "physics_step": 90000,
+        "evidence": "outcome_physics.jsonl.zst",
+        "initialization_valid": true,
+        "binding_valid": true,
+        "coverage": true,
+        "deadline_s": 180.0,
+        "local_run": true,
+        "formal_baseline": false
+      },
+      "policy_calls": 900,
+      "scored_physics_steps": 90000,
+      "scored_simulated_seconds": 180.0,
+      "max_control_steps": 9000,
+      "wall_seconds": 1032.1827831650153,
+      "workers_stopped": true,
+      "checkpoint_sha256": "c077da759578c73c11a09345219265f920c8c86e0e3d161854647ff495141a49",
+      "initial_state_sha256": "3d0487ab06eacaf81cd0f99242967b2a04a54aa42310f1d7dec52f62abc42964",
+      "physics_model_sha256": "9c9ca4e6fbc6edd1da7aa8e25a748dc6d231b71d90f547455d8416ee2f1f3ca6",
+      "case_seed": 4992221321521748927,
+      "source_config_sha256": "375b85bfa9c873bb6f16169c47c65a9ed6efbe4d9d0625cfeb67bd047b8aa44f",
+      "renderer_worker_sha256": "0dcb6f520f3eefb6d1e20597be65d67824fb6954790260bea2294acf9a413c55",
+      "simulation_worker_sha256": "9a205663c7dafb11081dee535131db31fd7890a53003c62cb957777c57a65f7e",
+      "policy_environment_sha256": "ee287f0b715b254024555f377c16323f9cca55d88cfcab380101b8ee467e1050",
+      "simulation_environment_sha256": "6fc3f8703ec490407a8ad0609802ec74100f3025eec619e846e1ef869d374c67",
+      "isaac_environment_sha256": "1f5a19a2fe89f35e472514b39845b3d3350af5df4c2fbe44a4ab21f63359846f",
+      "renderer_frames": 900,
+      "renderer_status": "closed",
+      "primary_ruleset": "humanoiddojo-outcome-only-40-v1-h03-o04-stable-table-20261208",
+      "auxiliary_stage": {
+        "status": "completed",
+        "protocol": "installed-main-phase-completion-outcome-tap-v1",
+        "score": 0.0,
+        "success": false,
+        "phase_completion": [
+          {
+            "id": "H09-01",
+            "complete": false,
+            "score": 0.0
+          },
+          {
+            "id": "H09-02",
+            "complete": false,
+            "score": 0.0
+          },
+          {
+            "id": "H09-03",
+            "complete": false,
+            "score": 0.0
+          },
+          {
+            "id": "H09-04",
+            "complete": false,
+            "score": 0.0
+          }
+        ],
+        "cli_runtime_snapshot_exact": true
+      },
+      "scope": "Policy source version only; same frozen native Main physics/renderer, actual checkpoint and SSH byte transport",
+      "formal_baseline": false
+    }
+  },
+  "controlled_fields_equal": {
+    "original_repeat": {
+      "checkpoint_sha256": true,
+      "initial_state_sha256": true,
+      "physics_model_sha256": true,
+      "case_seed": true,
+      "source_config_sha256": true,
+      "renderer_worker_sha256": true,
+      "simulation_worker_sha256": true,
+      "policy_environment_sha256": true,
+      "simulation_environment_sha256": true,
+      "isaac_environment_sha256": true,
+      "max_control_steps": true,
+      "primary_ruleset": true
+    },
+    "current": {
+      "checkpoint_sha256": true,
+      "initial_state_sha256": true,
+      "physics_model_sha256": true,
+      "case_seed": true,
+      "source_config_sha256": true,
+      "renderer_worker_sha256": true,
+      "simulation_worker_sha256": true,
+      "policy_environment_sha256": true,
+      "simulation_environment_sha256": true,
+      "isaac_environment_sha256": true,
+      "max_control_steps": true,
+      "primary_ruleset": true
+    }
+  },
+  "first_original_original_packet": {
+    "rgb": {
+      "shape": [
+        480,
+        640,
+        3
+      ],
+      "dtype": "uint8",
+      "same_shape_and_dtype": true,
+      "bytes_equal": false,
+      "max_absolute_difference": 26.0,
+      "rms_difference": 1.6530767557547552
+    },
+    "state": {
+      "shape": [
+        43
+      ],
+      "dtype": "float32",
+      "same_shape_and_dtype": true,
+      "bytes_equal": true,
+      "max_absolute_difference": 0.0,
+      "rms_difference": 0.0
+    },
+    "seed": {
+      "shape": [],
+      "dtype": "int64",
+      "same_shape_and_dtype": true,
+      "bytes_equal": true,
+      "max_absolute_difference": 0.0,
+      "rms_difference": 0.0
+    },
+    "actions": {
+      "shape": [
+        160,
+        78
+      ],
+      "dtype": "float32",
+      "same_shape_and_dtype": true,
+      "bytes_equal": false,
+      "max_absolute_difference": 0.05390632152557373,
+      "rms_difference": 0.008319200062565982
+    }
+  },
+  "original_primary_outcome_varied_between_two_processes": true,
+  "original_auxiliary_phase_varied_between_two_processes": true,
+  "original_current_phase_score_equivalence_passed": false,
+  "raw_phase_scores": {
+    "original_reference": 42.857142857142854,
+    "original_repeat": 0.0,
+    "current": 0.0
+  },
+  "raw_primary_outcomes": {
+    "original_reference": "REVIEW",
+    "original_repeat": "FAILURE",
+    "current": "REVIEW"
+  },
+  "all_own_cli_snapshots_exact": true,
+  "physical_unit_report": "FastWAM-stride5-Main-H10-original-repeat-physical-comparison.json",
+  "complete_900_input_source_forward_report": "FastWAM-stride5-900-input-sequence-replay-comparison.json",
+  "complete_900_input_state_anchor_report": "FastWAM-stride5-900-state-anchor-audit.json",
+  "tolerance_applied": false,
+  "general_equivalence_inferred": false,
+  "formal_baseline": false,
+  "background_conditions": "InferenceGPU0 andlocalRTX were dedicated to this original repeat; other jobs used separate remoteGPU cards/CPU/network during the scheduling window. Their wallclock/background load was not an identical controlled condition. No performance comparison is made.",
+  "interpretation": "The unchanged original policy source itself produced distinct complete-episode terminal/phase outcomes on the same checkpoint/reset/seed/configuration. Separately, original/current factories produce byte-identical all900 action chunks for the entire retained original input history. These observations do not identify the cause, establish a distribution or prove equality of independently rendered closed-loop trajectories/phase scores.",
+  "original_repeat_lossless_input_audit": {
+    "schema": "humanoiddojo-lossless-policy-input-sequence-v1",
+    "status": "passed",
+    "calls": 900,
+    "state_shape": [
+      900,
+      43
+    ],
+    "action_shape": [
+      900,
+      160,
+      78
+    ],
+    "rgb_shape": [
+      480,
+      640,
+      3
+    ],
+    "rgb_dtype": "uint8",
+    "state_dtype": "float32",
+    "seed_dtype": "int64",
+    "rgb_codec": "PNG; decoded directly in RGB mode; no conversion, resize, or video reconstruction",
+    "policy_hz": 5,
+    "physics_hz": 500,
+    "first_scored_global_step": 1000,
+    "first_packet_matches": {
+      "rgb": true,
+      "state": true,
+      "seed": true,
+      "actions": true
+    },
+    "episode_seed_stream_exact": true,
+    "instruction": "Pick up the teddy bear from the table with the lamp on the left and put it into the storage box on the stool. Then lift the box with both arms, place it on the desk, and release it.",
+    "requests_npz_sha256": "8f9013cb25a0b18efd569aaca7a02024efed5123d0cc25e8d69638de10820074",
+    "first_packet_npz_sha256": "12409426ed7fdea7ec1e9d9b61b6c76872193c09ee7f796e1fd888f34e3022dd",
+    "packet_wire_bytes_retained": false,
+    "scope": "Exact semantic RGB/state/seed arrays captured at each native inference; original serialized wire bytes were not captured",
+    "ordered_input_sequence_sha256": "f741b09047174700b21f8b8377888d5d62a097599fad10e7cd3ee9a7464101ad"
+  }
+}

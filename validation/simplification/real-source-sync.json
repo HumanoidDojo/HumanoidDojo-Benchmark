@@ -1,0 +1,524 @@
+{
+  "schema": "humanoiddojo-real-source-sync-v1",
+  "remote": "git@github.com:HumanoidDojo/HumanoidDojo-Benchmark.git",
+  "remote_branch": "main",
+  "remote_commit": "bbe7659c36217ceb8dddc7bd1b8e72df3f73090c",
+  "checked_utc": "2026-12-10T16:26:53.552242+00:00",
+  "files": [
+    {
+      "path": "benchmark/public/recipes/realrobot_v3_maching_20261202.json",
+      "sha256": "009809f227d34bb9c6dbb64d6df7e0ef5ab4f124ef93ffc77d631c0f9bd237e8",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/recipes/realrobot_v3_maching_20261202.json",
+      "sha256": "82e53449482e9d7e98b2332d4972f526f2f9f155268f839ca65d646253ce22a2",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/LICENSE",
+      "sha256": "c9c1d218bef6fa109218245e628fc7b15b0a11c2b2baee40a91626fdf661bc55",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/README.md",
+      "sha256": "4858b6c762cdefab9a2042dbd91bcc13d5bd3024b864edd7f82a045433fa14a1",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/SONIC/DEPLOYMENT.md",
+      "sha256": "0f1a6a9af96a0f9be872827c68e8bda9d63374150d4f39275554a05ead8a36a7",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/SONIC/README.md",
+      "sha256": "526b79297566b056d04a5241714b1dc2de983945c4f545b739e83d1b97704604",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/SONIC/dex1_virtual_runtime.py",
+      "sha256": "94a2bf80af33b669a96f086b49ee344e9cc569c182fbfde7d49aaad49fb3ede3",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/SONIC/launch_data_collection_dex1.py",
+      "sha256": "0bae7aa9631cb80aab14e3e59f9fd6b6ddcbacc7774018652a37c276955d6ab3",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/SONIC/psi0_vla_dex1_bridge.py",
+      "sha256": "11fcc27004003f5d76b9a4d892be74f80e1b36ebd2530056d71dd3a872c6ae60",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/SONIC/realsense_server.py",
+      "sha256": "7ce0252e9d155d88ce632d061cbc217f3974b5d3cc9dacfc942e500002ece02c",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/SONIC/run_data_exporter_dex1.py",
+      "sha256": "27d5b52a06da7c1e802ee28ff137900ecc64bf903012f775a6c9cb9b7aed2e97",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/SONIC/run_pico_manager_dex1.py",
+      "sha256": "94a9340796e6928d522630245a6f7a251df390a519f8d404193689adc06bf159",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/SONIC/run_psi0_rtc_sonic_dex1.py",
+      "sha256": "c4c619c8736510c0d6ce9f4bf8701d10b4a0f5695a2334cc25feb387e8737871",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/SONIC/scripts/collect_psi0-sonic-data-manual.sh",
+      "sha256": "bc6dc773837cb96c9a5f87d300eed382a450bc6db44c48ca7672113fa99967b5",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/SONIC/scripts/collect_psi0-sonic-data.sh",
+      "sha256": "da5c3a35eea02535a6216de64ba1fde998cd085590b7701d4b88fae328e021e3",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/SONIC/scripts/sonic_conda_env.sh",
+      "sha256": "bb6cd585dabe3cc874334bae1241be21685c451e564f8bdf42c19136a2c61c6e",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/SONIC/tests/test_dex1_virtual14.py",
+      "sha256": "c5f49a22a3bf5ab5d1912ebd1b736f08a4b23db14aee8bcaa37ad545b0741242",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/deploy/act_inference.py",
+      "sha256": "067a590103cfdef099bc04443186297b0b4ba2d85249b662c209a8563a14ffe1",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/deploy/dp_inference.py",
+      "sha256": "067a590103cfdef099bc04443186297b0b4ba2d85249b662c209a8563a14ffe1",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/deploy/egovla_inference.py",
+      "sha256": "4ada37116575e30dd39fffe56fa0b8da087662f9be673ed652747096de5cc86f",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/deploy/groot_inference.py",
+      "sha256": "b1b3e697de8832e1aa4e6849091fc38c1d99ffaa07a0626f0c5a7bf09ca5b131",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/deploy/groot_policy/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/deploy/groot_policy/policy.py",
+      "sha256": "fee193265384c7544ca0f84246dc366ef5dfcc8d23ab0f8b427d039faf6460e6",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/deploy/groot_policy/server_client.py",
+      "sha256": "a3808352fb3ba1d9e94b76a3b6f461554aaf7a250fb86ea6a3d38c22decb4aec",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/deploy/groot_policy/types.py",
+      "sha256": "492ce9fd166710f0da4bb1733c2edf5a9c69fcbb70d79284a0e1f94b0152227d",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/deploy/groot_policy/utils.py",
+      "sha256": "5aad2a01e5d32fbf4db864f1de7552a0800ba6b111d58f8fe1686f6fbba5ab03",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/deploy/hrdt_inference.py",
+      "sha256": "37087727bf0dc64d6779d7f188188ae0f3cfc4e7187bd570a10be33ec1b8ab68",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/deploy/internvla_inference.py",
+      "sha256": "8238a1c0af9a88d89cb0dd8675c65f8f3680e7f940d15277f9585f6f5bd3fd9d",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/deploy/openpi_inference.py",
+      "sha256": "5ba49a7bdffa6a351ec5a073c1fc5ac6f6d9856d8ccfd21d43480df2ea56cc92",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/deploy/psi-inference.py",
+      "sha256": "762d514405f80b75c993f424c648dfb5995750d4ac8f1141a191fda4a26e1a52",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/deploy/psi-inference_rtc.py",
+      "sha256": "d5fdff8822a5a72b1b5bb6d49ce9b96aae7febe351f757ee93c9924b0eeb4a52",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/psi_deploy_env.yaml",
+      "sha256": "6baf187bf5576a6a4123d98b235e6e8cd3f5df10fe75b0f32288d767c1415dce",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/pyproject.toml",
+      "sha256": "b4af4b5de9aa85fecd695825050c137beece6277c99197b49de1ad0e68e32f63",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/scripts/deploy_psi0-rtc.sh",
+      "sha256": "b88a31e2fbd860cd4774981dba3a36db93c12a67415977b4f2f5ec40e72c5f6b",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/scripts/deploy_psi0-sonic-rtc-client.sh",
+      "sha256": "c3cb98abed7afd8c289711bce14ab16f5d730b2530468801a4a4d10f16feafad",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/scripts/deploy_psi0-sonic-rtc-robot.sh",
+      "sha256": "476b68c8548d45e87ea009b3f80c23a44f2fb08b9333e5768e059f6e30424200",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/TeleVision.py",
+      "sha256": "70f34976d701e2c0aa198e4af10016f9f753d64dcd1c6b37bd9b0434b191c66f",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/constants.py",
+      "sha256": "43fc09947a65bd464c6e2fc43da4876150ce0028ef20e06c202cb60b67396474",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/constants_vuer.py",
+      "sha256": "43c9f0b9f72eb298fd042f5a728298384ce4385625b715c644cd2c2a50cb92be",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/helpers.py",
+      "sha256": "8a947dc61cb7c956cb33ba831f746a29a4b711f56a9081261398bd5c2dc84797",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/image_server/image_client.py",
+      "sha256": "8851ab0031eb3ce41dfe0ec19e270e1f3c8187f217ae1fc94162dc315456cfdb",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/image_server/realsense_server.py",
+      "sha256": "a472d87528ff14ef2e363e96cf3e5b8cd06c935aeb6feb37ca6cb68351afba89",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/main.py",
+      "sha256": "8b282b517a5b02f21bcd76f9c588719d2b28c7e432195bbba554834fea998c86",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/manager.py",
+      "sha256": "2b2d20cd282e6546247954f2210e119611656de9525fdac8d1881efc2ce9b633",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/master_whole_body.py",
+      "sha256": "c19c24cdd9820c4d721044635276aabb22984a488b5647e8145259c6ba608509",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/merger.py",
+      "sha256": "25affbbc20f9fa67a8eb940302b9d50d0829eb5883cbfb4da1d0010903170f95",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/motion_utils.py",
+      "sha256": "a44ccfcd68704578596163917f37ccac3812703ca115377fd97625ef77a5b481",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/odometry.py",
+      "sha256": "159a7593d95d9c61e19b9d09c3e0bb724f0ea5e8b9ae977d216d922e0b4957e3",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/pico_camera_view.py",
+      "sha256": "3d98026971f776c12380a64ebf643e76a1f4c957c60cee8da88628ac1d736364",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/progress.py",
+      "sha256": "0e27674a9102d00d32cf4072ec8be8e121132035bb5e720d0991e0037e30427e",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/replay_whole_body.py",
+      "sha256": "4eab1cc457fb777b5803c2b33969c51f749b0c2b32a245a02158382263d6720b",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/robot_control/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/robot_control/compute_tau.py",
+      "sha256": "e7a468b396d1c63d11381f8bc525c79565409317c204b834876c4b12cebbbe2e",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/robot_control/dex_retargeting/LICENSE",
+      "sha256": "9fe9a2d1a06b91db137b5f50ee4e3914b0b8c1df523b81bdd0a9d930e1ce6106",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/robot_control/dex_retargeting/__init__.py",
+      "sha256": "6db0695c4fcf05ba3f49a23cd3b98330bd10272c03d3fb9f0833e000c9431da1",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/robot_control/dex_retargeting/constants.py",
+      "sha256": "52684f71c72fc4eddd7d95c3f893103c40b49efae6997297a908703a46595571",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/robot_control/dex_retargeting/kinematics_adaptor.py",
+      "sha256": "b0a5ed4eb6243535a945402daa2b8bceb179deca956d151d24a464e97e0b316b",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/robot_control/dex_retargeting/optimizer.py",
+      "sha256": "70b84ac888af4de4622be359abeaa6e9d7708196d174cb43993fb37e7ed23c02",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/robot_control/dex_retargeting/optimizer_utils.py",
+      "sha256": "a86f76f0154ea8a13569186a668ea81a088608195994485b06a0f5bce2fe26fb",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/robot_control/dex_retargeting/retargeting_config.py",
+      "sha256": "32842cc930164af5a26dc4267639000b3dbec3aae25981b100f19a29648f4b15",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/robot_control/dex_retargeting/robot_wrapper.py",
+      "sha256": "12f5f628d1e848151a61e00758bb2b1920fa1b7ef7d33f317076289f70b6de1c",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/robot_control/dex_retargeting/seq_retarget.py",
+      "sha256": "59d9b64ecafc154124fec78faa5a19389f5f5071569ff8369d9dbfb8e2f463a2",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/robot_control/dex_retargeting/yourdfpy.py",
+      "sha256": "48d73f54f0476b111f9b9b14fb507676630d2e9692b5ec99a0938e9c9650d994",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/robot_control/hand_retargeting.py",
+      "sha256": "2aa35d7a45b280f29034ac060c5de2e02379e405f0406e054efacb0f82417645",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/robot_control/multi_target_ik.py",
+      "sha256": "37e9c03bc47792effc27eb90bd0a824298cb6ffd49cc39bba74af4cb0bac9571",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/robot_control/remote_controller.py",
+      "sha256": "bddd839f212a6659ff72a9c3d40b15ba1274294aecdb61ad06a4d52af5585ecd",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/robot_control/robot_arm.py",
+      "sha256": "dd94f6cc607f197bba1aa59fbd562bcae05badf61bebbe02848fa5bc2eba3db6",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/robot_control/robot_arm_ik.py",
+      "sha256": "7e43d84e63b4321352f9f19fbd4dfe270a2ccda0ddaf40f0dcdff20d5bd28a42",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/robot_control/robot_arm_joints.py",
+      "sha256": "a17dc1d80e0670a3f2b4341dd089120cb93ecdf25053c906c241f409ecf3036d",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/robot_control/robot_body.py",
+      "sha256": "23d181f51d8508484b67f8767713a3f9b5c1419f4a0fc9e2682f17cda16f8553",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/robot_control/robot_body_ik.py",
+      "sha256": "4a9729a734745aaf5e2b5ca560e167a791d0cc59d8aace9b4ba5ccac4aedfcdc",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/robot_control/robot_hand_dex1_1.py",
+      "sha256": "a40d9413e5b385959f00944a77f2e38f554baa0d3b74371583f4d0e4ecb12908",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/robot_control/robot_hand_inspire.py",
+      "sha256": "47c19e7d1d861c05159012b9e9ed88e2c5df50a7c6d8ae40a51bde416c762162",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/robot_control/robot_hand_unitree.py",
+      "sha256": "f4d5b61c53532a18dd391a2131b8a2b5204b7a73a803a08717767f55db7172ee",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/task_defs/example.json",
+      "sha256": "4bddde7fd9bc1cc47801d0de09c6b2089cc4ff39944570ae600f1503a215efdd",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/taskcreator.py",
+      "sha256": "d4fe1228759a48258a6535e49e4c0a49fe976faff70ab50518db457a8272acd2",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/tests/test_pico_camera_protocol.py",
+      "sha256": "5058f18bdf9e055ae71ac8fe301d0a86a4817639b7f6934a72e107397cab9023",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/utils/episode_writer.py",
+      "sha256": "05bd1a3a794390484afe28bc45d7ec23a3e1e9c928cf173b729a227a0941fc1f",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/utils/logger.py",
+      "sha256": "7920bfe1bdaf055c2a11d7d140d6d7379bb72e7ac58c79489acc46f3fdb09cd6",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/utils/mat_tool.py",
+      "sha256": "f7fc5388b4601ffddedd59eef42302f55b4c92fa616e9cd40ec5646b9d1105b5",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/utils/rerun_visualizer.py",
+      "sha256": "458e10dac81dd14f0a097f87c0d8c346d0f3440d2caf59fe0d6e311e1b8fdfc7",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/utils/utils.py",
+      "sha256": "473d451f8ebe255887de7a93e9a464ff1bf920516d26dfe40523c317709b21f4",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/utils/weighted_moving_filter.py",
+      "sha256": "13a086052f9484255d25c34c5944e4f221de6a40a290c75b8192619c507dd27d",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/vr.py",
+      "sha256": "faa6b7c7e3883c7eec180e93370543ba97071a2778d2c4e236894625d49f53d3",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/vr_pico.py",
+      "sha256": "92b27e1298cc62ae8fa1b4637daad9f2ec7a2a3424a18e5c8989af1ee0e6f340",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/webrtc/orig_webcam_example.py",
+      "sha256": "91cbcbe07932811936e4f258eda30a727179c4baff6d606b923e1cc0631484d0",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/webrtc/webcam.py",
+      "sha256": "b246f6062bcabcd65d0cc7319dbf8648dc466f4d5381e6b1a92da02455ddcc09",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/webrtc/webcam_server.py",
+      "sha256": "2e3952e2af435f7734c6a36445b41e8ad6868b0762a208e9c31c522a32a6203b",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/webrtc/zed_server.py",
+      "sha256": "d3e8e74bd0e07c788c7ca0e034f161cb996c945e2c0dbe372a8dc2210d88d6f4",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/worker.py",
+      "sha256": "01fefab8852c6ac8300c74f519c9054704101df352acea4472794cf2c3096fe7",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/writers.py",
+      "sha256": "61c98bdc523982894a9f059387dd618eec8990d59df85cebfca1becf8b82c3b7",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/src/gr00t/gr00t/eval/real_robot/SO100/pyproject.toml",
+      "sha256": "43cf4526a9b821eb5cd488db252f5916d58d32f161450a6744be35a1dd4a51ac",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/XR-1/source/deploy/real_robot/root_path.py",
+      "sha256": "530a1ba4506bcf7e67bae9298c10cf4b8537f40f5a14964c2568f09adb0da3bd",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/XR-1/source/deploy/real_robot/xr1_deploy.py",
+      "sha256": "6c1a19932d1831d7aa9fa89bb85b444ff4bee7ef72a33c02dab28747b006118c",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/XR-1/source/deploy/real_robot/xr1_inference.py",
+      "sha256": "03339490f1f0ae3758288568dc9f88ad95ac232042748015960e5888a1e27cb9",
+      "local_matches_remote": true
+    },
+    {
+      "path": "benchmark/sources/models/pi05/external/lerobot/examples/7_get_started_with_real_robot.md",
+      "sha256": "1eb6e1a6f66ee6f6b965982944eedb8ae796e14a17e7277d9e2d4e73f0282e33",
+      "local_matches_remote": true
+    },
+    {
+      "path": "portable/native/sources/groot-source/gr00t/eval/real_robot/SO100/eval_so100.py",
+      "sha256": "c8ec1535e586ebd8544fb671b162f8d63a04a74e173ac6902bdf2e0d0843342f",
+      "local_matches_remote": true
+    },
+    {
+      "path": "portable/native/sources/groot-source/gr00t/eval/real_robot/SO100/pyproject.toml",
+      "sha256": "f362b444ab1cbc11548b7a1a60833fdb1d75c25e60a54bbc8be497e6dfab5129",
+      "local_matches_remote": true
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/deploy/real_robot/root_path.py",
+      "sha256": "530a1ba4506bcf7e67bae9298c10cf4b8537f40f5a14964c2568f09adb0da3bd",
+      "local_matches_remote": true
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/deploy/real_robot/xr1_deploy.py",
+      "sha256": "6c1a19932d1831d7aa9fa89bb85b444ff4bee7ef72a33c02dab28747b006118c",
+      "local_matches_remote": true
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/deploy/real_robot/xr1_inference.py",
+      "sha256": "03339490f1f0ae3758288568dc9f88ad95ac232042748015960e5888a1e27cb9",
+      "local_matches_remote": true
+    }
+  ],
+  "file_count": 102,
+  "all_local_files_match_remote": true,
+  "working_tree_overwritten": false,
+  "changes_pushed": false,
+  "scope": "SSH fetch and byte comparison of Real-related source paths; not four-task judgement or hardware acceptance"
+}

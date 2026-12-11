@@ -1,0 +1,26 @@
+[
+  {
+    "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/pi05_wuji_tac_quick10_native3_v2",
+    "errors": [
+      "  File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/pi05_wuji_tac_quick10_native3_v2/source/project/jobs/dex_bench2dex_v4_16runs_20261205/pi05/train.py\", line 114, in main\n    assert tests[\"real\"]==tests[\"repeat\"] and tests[\"masked\"]==tests[\"masked_zero\"] and tests[\"real\"]!=tests[\"zero\"]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+    ],
+    "exit": {
+      "returncode": 1
+    },
+    "native_progress": [
+      "TRAIN_PROGRESS {\"step\": 3, \"loss\": 1.3838590383529663, \"target_steps\": 3, \"elapsed_training_seconds\": 126.52617356693372, \"time\": \"2026-12-11T14:00:36+08:00\", \"model\": \"pi05\", \"group\": \"fivefinger_tactile\"}"
+    ]
+  },
+  {
+    "run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/pi05_gripper_tac_quick10_native3_v2",
+    "errors": [
+      "  File \"/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/pi05_gripper_tac_quick10_native3_v2/source/project/jobs/dex_bench2dex_v4_16runs_20261205/pi05/train.py\", line 114, in main\n    assert tests[\"real\"]==tests[\"repeat\"] and tests[\"masked\"]==tests[\"masked_zero\"] and tests[\"real\"]!=tests[\"zero\"]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+    ],
+    "exit": {
+      "returncode": 1
+    },
+    "native_progress": [
+      "TRAIN_PROGRESS {\"step\": 3, \"loss\": 1.522674798965454, \"target_steps\": 3, \"elapsed_training_seconds\": 118.24630995001644, \"time\": \"2026-12-11T14:06:37+08:00\", \"model\": \"pi05\", \"group\": \"gripper_tactile\"}"
+    ]
+  }
+]

@@ -1,4 +1,5 @@
-"""Load exactly one adapter in its explicitly selected model container."""
+"""Load exactly one adapter in its explicitly selected Python environment."""
+import argparse
 import importlib
 import json
 from pathlib import Path
@@ -16,10 +17,13 @@ def serve(spec_path='/run-config/model.json', socket_path='/exchange/policy.sock
     import socket
     import numpy as np
     spec = validate_model(read(spec_path))
-    sys.path[:0] = ['/plugin', str(Path(__file__).parent/'adapters')]
+    paths = spec.get('runtime_paths', {})
+    sys.path[:0] = [paths.get('adapter_dir') or '/plugin',
+                    str(Path(__file__).parent/'adapters')]
     module, name = spec['factory'].split(':')
     policy = getattr(importlib.import_module(module), name)(dict(
-        checkpoint='/checkpoint', parameters=spec.get('parameters', {}), model=spec))
+        checkpoint=paths.get('checkpoint', '/checkpoint'), parameters=spec.get('parameters', {}),
+        runtime_paths=paths, model=spec))
     for method in ('reset', 'predict', 'close'):
         if not callable(getattr(policy, method, None)):
             raise TypeError('Adapter is missing ' + method + '()')
@@ -75,4 +79,8 @@ def serve(spec_path='/run-config/model.json', socket_path='/exchange/policy.sock
 
 if __name__ == '__main__':
     signal.signal(signal.SIGTERM, lambda *_: (_ for _ in ()).throw(KeyboardInterrupt()))
-    serve()
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--spec', default='/run-config/model.json')
+    parser.add_argument('--socket', default='/exchange/policy.sock')
+    args = parser.parse_args()
+    serve(args.spec, args.socket)

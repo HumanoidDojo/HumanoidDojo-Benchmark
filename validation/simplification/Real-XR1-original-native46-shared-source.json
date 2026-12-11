@@ -1,0 +1,9 @@
+{
+  "shared_source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xr1_original_real46_cpu_v1/shared-xr1/source",
+  "selected_directory_only": "source",
+  "source_files_exact": 116,
+  "source_archive_and_supplement_verified": true,
+  "tokenizer_path_overlay_not_used": true,
+  "source_numerical_changes": false,
+  "native_builder": "Original real_job/xr1/native/h01_training.py; no current Main trainer substitution"
+}

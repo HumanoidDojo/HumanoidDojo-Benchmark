@@ -1,0 +1,181 @@
+{
+  "passed": true,
+  "model": "XiaomiXR1",
+  "group": "fivefinger_tactile",
+  "admission_run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xiaomi_wuji_tac_cpu_reference_v1",
+  "positions": [
+    187,
+    22819,
+    56833,
+    96397
+  ],
+  "original_sampler_tuple_keys": [
+    [
+      187,
+      0,
+      0
+    ],
+    [
+      22819,
+      0,
+      1
+    ],
+    [
+      56833,
+      0,
+      2
+    ],
+    [
+      96397,
+      0,
+      3
+    ]
+  ],
+  "formal_first_batch": false,
+  "tensors": {
+    "input_ids": {
+      "shape": [
+        1,
+        1100
+      ],
+      "dtype": "torch.int64",
+      "sha256": "5d33866fc75f674412ada37e57f1294fc1bee36ff217bf2515ed4a2c15f731f3"
+    },
+    "position_ids": {
+      "shape": [
+        3,
+        1,
+        1100
+      ],
+      "dtype": "torch.int64",
+      "sha256": "2146b79239efd2a7d061f0a09dac5253fd1c6b6f473fc816f65521a147ff02b5"
+    },
+    "cu_seq_lens_q": {
+      "shape": [
+        5
+      ],
+      "dtype": "torch.int32",
+      "sha256": "502b3b24454408bb9e21abf3ca2129c07494c5827362191bfe689e0a5b88fd92"
+    },
+    "cu_seq_lens_k": {
+      "shape": [
+        5
+      ],
+      "dtype": "torch.int32",
+      "sha256": "502b3b24454408bb9e21abf3ca2129c07494c5827362191bfe689e0a5b88fd92"
+    },
+    "action_segments": {
+      "shape": [
+        4,
+        2
+      ],
+      "dtype": "torch.int64",
+      "sha256": "1f3ded18e4ad1f89ed249c269231cc42358374f61b03223ece150f2e856806b4"
+    },
+    "action_vlm_condition_segments": {
+      "shape": [
+        4,
+        2
+      ],
+      "dtype": "torch.int64",
+      "sha256": "585dbc3ef78fc016b4cc70393b895ba32742a0c7dc12cc5e5d85c54e5a64de23"
+    },
+    "pixel_values": {
+      "shape": [
+        2240,
+        1536
+      ],
+      "dtype": "torch.float32",
+      "sha256": "07456bb93a60d83684ee05705f05238cfdf4bcb4be61e3b4c482470bb767ed46"
+    },
+    "image_grid_thw": {
+      "shape": [
+        4,
+        3
+      ],
+      "dtype": "torch.int64",
+      "sha256": "f366ad2a2a9258a264de06d72e1dfdeef201d1660dcf68637a03bba24567f51d"
+    },
+    "action": {
+      "shape": [
+        4,
+        30,
+        104
+      ],
+      "dtype": "torch.float32",
+      "sha256": "31d1d7d172c508c939ba81ced1df6f547fcaee54fd3a54ce1234e8c380f387cc"
+    },
+    "action_mask": {
+      "shape": [
+        4,
+        30,
+        104
+      ],
+      "dtype": "torch.int32",
+      "sha256": "f292c997a9c3b2e199277ae845b1d29f7ca1984668f1f30f450bf6f012405189"
+    },
+    "state": {
+      "shape": [
+        4,
+        1,
+        72
+      ],
+      "dtype": "torch.float32",
+      "sha256": "ab083ab66a8417596d9945a98e9da26e20af11b1bb7ee7bf8f812a0d5041cf09"
+    },
+    "vlm_action_actual_length": {
+      "shape": [
+        4
+      ],
+      "dtype": "torch.int64",
+      "sha256": "3ecf3f666abe30fdf9cda74feb1362112c6f081d255f3dab926d4dc410c19df1"
+    },
+    "tactile": {
+      "shape": [
+        4,
+        2,
+        1,
+        24,
+        32
+      ],
+      "dtype": "torch.float32",
+      "sha256": "fe1fae914ab3f51c47fe3ee0f1e39aab636c57a66ddda031b00ba8f1b7a357c9"
+    },
+    "tactile_frame_index": {
+      "shape": [
+        4
+      ],
+      "dtype": "torch.int64",
+      "sha256": "d07cf3819354c8e8e348cea8013b7777b3d35a4cc44bd7ea30bcb1eac008a82d"
+    },
+    "vlm_action_target": {
+      "shape": [
+        120,
+        104
+      ],
+      "dtype": "torch.float32",
+      "sha256": "31d1d7d172c508c939ba81ced1df6f547fcaee54fd3a54ce1234e8c380f387cc"
+    },
+    "vlm_action_mask": {
+      "shape": [
+        120,
+        104
+      ],
+      "dtype": "torch.int32",
+      "sha256": "f292c997a9c3b2e199277ae845b1d29f7ca1984668f1f30f450bf6f012405189"
+    }
+  },
+  "foundation": null,
+  "original_augmentation_and_deterministic_wrapper_used": true,
+  "original_qwen_processor_and_token_ids_passed": true,
+  "original_full_native_collator_used": true,
+  "physical_action_dim": 104,
+  "state_dim": 72,
+  "tactile": true,
+  "foreign_venv_modules": {},
+  "gpu_used": false,
+  "cuda_initialized": false,
+  "model_constructed": false,
+  "neural_forward": false,
+  "optimizer_updates": 0
+}

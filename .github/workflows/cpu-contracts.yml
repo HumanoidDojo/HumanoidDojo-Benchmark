@@ -18,5 +18,14 @@ jobs:
       - run: python -I -B tests/test_scene_bundle_split.py
       - run: python -I -B tests/test_full40_phase_scoring.py
       - run: python -I -B tools/resources/refresh_scene_code.py
-      - run: python -m pip install --no-index --no-deps dist/humanoiddojo-0.1.0rc7-py3-none-any.whl
+      - run: python -m pip install --no-deps .
       - run: humanoiddojo --repo "$GITHUB_WORKSPACE" doctor
+  native-portability:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r environments/verification-requirements.txt
+      - run: python -B tools/verify_refactor.py --output /tmp/dojo-native-verification

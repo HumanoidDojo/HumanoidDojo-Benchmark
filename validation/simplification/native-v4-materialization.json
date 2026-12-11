@@ -1,0 +1,299 @@
+{
+  "schema": "humanoiddojo-native-v4-materialization-validation-v1",
+  "scope": "Only source hashes, related-source AST parsing and private sparse-tree path binding in selected real model Conda interpreters. No recovered trainer or ML framework import, training, GPU computation, renderer, simulation or hardware execution.",
+  "passed": true,
+  "combinations": 12,
+  "elapsed_seconds": 21.989462723955512,
+  "materializer_sha256": "c78385de5c0f9489502b80d4c0b288bea3aa69f528f45314bb6f6a7e0ec754f6",
+  "source_manifest_sha256": "73a47ad27e523d1105fa7d5518f657ab9b7662a417a0db455f54cce9e2f8604b",
+  "source_file_count": 552,
+  "source_code_bytes": 6752755,
+  "historical_pin_verified_files": 153,
+  "gpu_used": false,
+  "training_accepted": false,
+  "closed_loop_accepted": false,
+  "rows": [
+    {
+      "model": "GR00T",
+      "suite": "dex",
+      "returncode": 0,
+      "passed": true,
+      "process": {
+        "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:21:38) [GCC 14.3.0]",
+        "executable": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/bin/python",
+        "new_ml_imports": []
+      },
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/native-v4-materialization-20261211-v1/GR00T-dex",
+      "log_sha256": "1dd66ab756fdc561419d009e21ff361aeecb45231ae626352731e9e360937b52",
+      "source_hashes_verified": 552,
+      "selected_files": 107,
+      "path_string_changes": 4,
+      "unbound_absolute_literal_count": 22,
+      "declared_missing_resources": [
+        "/gaozt-test1/guoerxin/guobench/models/GR00T-N1.7-3B",
+        "/gaozt-test1/guoerxin/guobench/models/hub"
+      ],
+      "numeric_or_algorithm_ast_changes": false,
+      "training_started": false
+    },
+    {
+      "model": "GR00T",
+      "suite": "tac",
+      "returncode": 0,
+      "passed": true,
+      "process": {
+        "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:21:38) [GCC 14.3.0]",
+        "executable": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/bin/python",
+        "new_ml_imports": []
+      },
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/native-v4-materialization-20261211-v1/GR00T-tac",
+      "log_sha256": "edc4dc7495cba194524ed8ea9a7e88f968f8ce7f320875b3503a0c5f43609e8c",
+      "source_hashes_verified": 552,
+      "selected_files": 115,
+      "path_string_changes": 5,
+      "unbound_absolute_literal_count": 22,
+      "declared_missing_resources": [
+        "/gaozt-test1/guoerxin/guobench/models/GR00T-N1.7-3B",
+        "/gaozt-test1/guoerxin/guobench/models/hub"
+      ],
+      "numeric_or_algorithm_ast_changes": false,
+      "training_started": false
+    },
+    {
+      "model": "GR00T",
+      "suite": "real",
+      "returncode": 0,
+      "passed": true,
+      "process": {
+        "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:21:38) [GCC 14.3.0]",
+        "executable": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-gr00t/bin/python",
+        "new_ml_imports": []
+      },
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/native-v4-materialization-20261211-v1/GR00T-real",
+      "log_sha256": "d4f23279295c379859e7358e3aab5baa3bd1df0eed466cf031fece6d1d647b91",
+      "source_hashes_verified": 552,
+      "selected_files": 91,
+      "path_string_changes": 1,
+      "unbound_absolute_literal_count": 13,
+      "declared_missing_resources": [
+        "/gaozt-test1/guoerxin/guobench/models/GR00T-N1.7-3B",
+        "/gaozt-test1/guoerxin/guobench/models/hub"
+      ],
+      "numeric_or_algorithm_ast_changes": false,
+      "training_started": false
+    },
+    {
+      "model": "FastWAM",
+      "suite": "dex",
+      "returncode": 0,
+      "passed": true,
+      "process": {
+        "python": "3.11.18 (main, Oct 26 2026, 18:19:35) [GCC 14.3.0]",
+        "executable": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/envs/h10-fastwam/bin/python",
+        "new_ml_imports": []
+      },
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/native-v4-materialization-20261211-v1/FastWAM-dex",
+      "log_sha256": "141e8ea49f370001bd022488685da8f6706ead4a81752b37b27ba6058bae6c8e",
+      "source_hashes_verified": 552,
+      "selected_files": 108,
+      "path_string_changes": 6,
+      "unbound_absolute_literal_count": 28,
+      "declared_missing_resources": [
+        "/gaozt-test1/guoerxin/guobench/models/FastWAM/checkpoints"
+      ],
+      "numeric_or_algorithm_ast_changes": false,
+      "training_started": false
+    },
+    {
+      "model": "FastWAM",
+      "suite": "tac",
+      "returncode": 0,
+      "passed": true,
+      "process": {
+        "python": "3.11.18 (main, Oct 26 2026, 18:19:35) [GCC 14.3.0]",
+        "executable": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/envs/h10-fastwam/bin/python",
+        "new_ml_imports": []
+      },
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/native-v4-materialization-20261211-v1/FastWAM-tac",
+      "log_sha256": "d7dad7fd5bd9bd2b1d491bdb4ee895889c8ee9ca23232d93821a348b1ed17803",
+      "source_hashes_verified": 552,
+      "selected_files": 116,
+      "path_string_changes": 9,
+      "unbound_absolute_literal_count": 32,
+      "declared_missing_resources": [
+        "/gaozt-test1/guoerxin/guobench/models/FastWAM/checkpoints"
+      ],
+      "numeric_or_algorithm_ast_changes": false,
+      "training_started": false
+    },
+    {
+      "model": "FastWAM",
+      "suite": "real",
+      "returncode": 0,
+      "passed": true,
+      "process": {
+        "python": "3.11.18 (main, Oct 26 2026, 18:19:35) [GCC 14.3.0]",
+        "executable": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/envs/h10-fastwam/bin/python",
+        "new_ml_imports": []
+      },
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/native-v4-materialization-20261211-v1/FastWAM-real",
+      "log_sha256": "5db68ec02477df1f4405d5ee4449aa268cf0823df24dc2786bf8e2616380cf6b",
+      "source_hashes_verified": 552,
+      "selected_files": 101,
+      "path_string_changes": 4,
+      "unbound_absolute_literal_count": 25,
+      "declared_missing_resources": [
+        "/gaozt-test1/guoerxin/guobench/models/FastWAM/checkpoints"
+      ],
+      "numeric_or_algorithm_ast_changes": false,
+      "training_started": false
+    },
+    {
+      "model": "XiaomiXR1",
+      "suite": "dex",
+      "returncode": 0,
+      "passed": true,
+      "process": {
+        "python": "3.11.18 (main, Oct 26 2026, 18:19:35) [GCC 14.3.0]",
+        "executable": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/envs/h10-xiaomixr1/bin/python",
+        "new_ml_imports": []
+      },
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/native-v4-materialization-20261211-v1/XiaomiXR1-dex",
+      "log_sha256": "71b7c9dcdfbf69b0fa01f20d57f7c43bd39d0e7dc00c7fb2acf29942c26cc66c",
+      "source_hashes_verified": 552,
+      "selected_files": 110,
+      "path_string_changes": 8,
+      "unbound_absolute_literal_count": 15,
+      "declared_missing_resources": [
+        "/gaozt-test1/guoerxin/guobench/models/Xiaomi-Robotics-1/weights/model_states_sonic80.pt",
+        "/gaozt-test1/guoerxin/guobench/models/Xiaomi-Robotics-1/prebuilt_adam/fused_adam.so"
+      ],
+      "numeric_or_algorithm_ast_changes": false,
+      "training_started": false
+    },
+    {
+      "model": "XiaomiXR1",
+      "suite": "tac",
+      "returncode": 0,
+      "passed": true,
+      "process": {
+        "python": "3.11.18 (main, Oct 26 2026, 18:19:35) [GCC 14.3.0]",
+        "executable": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/envs/h10-xiaomixr1/bin/python",
+        "new_ml_imports": []
+      },
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/native-v4-materialization-20261211-v1/XiaomiXR1-tac",
+      "log_sha256": "adf7682e8fc900659816cc5a851111cd585e84c6609d063bdabf211dda96d28d",
+      "source_hashes_verified": 552,
+      "selected_files": 120,
+      "path_string_changes": 10,
+      "unbound_absolute_literal_count": 15,
+      "declared_missing_resources": [
+        "/gaozt-test1/guoerxin/guobench/models/Xiaomi-Robotics-1/weights/model_states_sonic80.pt",
+        "/gaozt-test1/guoerxin/guobench/models/Xiaomi-Robotics-1/prebuilt_adam/fused_adam.so"
+      ],
+      "numeric_or_algorithm_ast_changes": false,
+      "training_started": false
+    },
+    {
+      "model": "XiaomiXR1",
+      "suite": "real",
+      "returncode": 0,
+      "passed": true,
+      "process": {
+        "python": "3.11.18 (main, Oct 26 2026, 18:19:35) [GCC 14.3.0]",
+        "executable": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/envs/h10-xiaomixr1/bin/python",
+        "new_ml_imports": []
+      },
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/native-v4-materialization-20261211-v1/XiaomiXR1-real",
+      "log_sha256": "8b5c9645c67312390a2d5f74d5eade2a46d300ca0eee433820051be211c6c7bd",
+      "source_hashes_verified": 552,
+      "selected_files": 81,
+      "path_string_changes": 9,
+      "unbound_absolute_literal_count": 16,
+      "declared_missing_resources": [
+        "/gaozt-test1/guoerxin/guobench/models/Xiaomi-Robotics-1/weights/model_states_sonic80.pt",
+        "/gaozt-test1/guoerxin/guobench/models/Xiaomi-Robotics-1/prebuilt_adam/fused_adam.so"
+      ],
+      "numeric_or_algorithm_ast_changes": false,
+      "training_started": false
+    },
+    {
+      "model": "pi05",
+      "suite": "dex",
+      "returncode": 0,
+      "passed": true,
+      "process": {
+        "python": "3.11.18 (main, Oct 26 2026, 18:19:35) [GCC 14.3.0]",
+        "executable": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05/bin/python",
+        "new_ml_imports": []
+      },
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/native-v4-materialization-20261211-v1/pi05-dex",
+      "log_sha256": "e610b5202e29e0ae35c9bdb726a0b024271bd0044723329c62b8e1b46ad24fa1",
+      "source_hashes_verified": 552,
+      "selected_files": 163,
+      "path_string_changes": 3,
+      "unbound_absolute_literal_count": 81,
+      "declared_missing_resources": [
+        "/gaozt-test1/guoerxin/guobench/models/pi05/cache/openpi-assets/checkpoints/pi05_base/params",
+        "/gaozt-test1/guoerxin/guobench/models/pi05/cache/big_vision/paligemma_tokenizer.model"
+      ],
+      "numeric_or_algorithm_ast_changes": false,
+      "training_started": false
+    },
+    {
+      "model": "pi05",
+      "suite": "tac",
+      "returncode": 0,
+      "passed": true,
+      "process": {
+        "python": "3.11.18 (main, Oct 26 2026, 18:19:35) [GCC 14.3.0]",
+        "executable": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05/bin/python",
+        "new_ml_imports": []
+      },
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/native-v4-materialization-20261211-v1/pi05-tac",
+      "log_sha256": "98712903378c4d3af844f57fc830d774d734bd50008926bbd6f9e571c437269d",
+      "source_hashes_verified": 552,
+      "selected_files": 224,
+      "path_string_changes": 3,
+      "unbound_absolute_literal_count": 112,
+      "declared_missing_resources": [
+        "/gaozt-test1/guoerxin/guobench/models/pi05/cache/openpi-assets/checkpoints/pi05_base/params",
+        "/gaozt-test1/guoerxin/guobench/models/pi05/cache/big_vision/paligemma_tokenizer.model"
+      ],
+      "numeric_or_algorithm_ast_changes": false,
+      "training_started": false
+    },
+    {
+      "model": "pi05",
+      "suite": "real",
+      "returncode": 0,
+      "passed": true,
+      "process": {
+        "python": "3.11.18 (main, Oct 26 2026, 18:19:35) [GCC 14.3.0]",
+        "executable": "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/docker-aligned-20261210/envs/h10-pi05/bin/python",
+        "new_ml_imports": []
+      },
+      "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/native-v4-materialization-20261211-v1/pi05-real",
+      "log_sha256": "a9a2976bbe0f1345e8b5f267a47a76cc61cb726983f9c85501bef09596c9761a",
+      "source_hashes_verified": 552,
+      "selected_files": 102,
+      "path_string_changes": 4,
+      "unbound_absolute_literal_count": 51,
+      "declared_missing_resources": [
+        "/gaozt-test1/guoerxin/guobench/models/pi05/cache/openpi-assets/checkpoints/pi05_base/params",
+        "/gaozt-test1/guoerxin/guobench/models/pi05/cache/big_vision/paligemma_tokenizer.model"
+      ],
+      "numeric_or_algorithm_ast_changes": false,
+      "training_started": false
+    }
+  ],
+  "targeted_semantic_tests": {
+    "tests": 2,
+    "passed": true,
+    "source": "tests/test_native_v4_materialization.py",
+    "source_sha256": "815790d2ac1f340331b9166b38f72cc93c47d3cb8e5ab403ee1564ea87388503",
+    "log_sha256": "24546dc9c319575c922f559e9ebce81fa7c652457e435b5ecfba6f03a16b0017",
+    "scope": "Synthetic code fixture: longest-prefix/boundary path binding, sparse original layout, explicit resource alias, numeric/algorithm AST invariance, source nonmutation, tamper/overlap rejection; no model import or execution."
+  },
+  "remote_artifacts": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/native-v4-materialization-20261211-v1"
+}

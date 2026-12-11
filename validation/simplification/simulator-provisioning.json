@@ -1,0 +1,132 @@
+{
+  "schema": "humanoiddojo-simulator-provisioning-acceptance-v1",
+  "status": "passed",
+  "scope": "New Conda simulator installation and original CPU controller preparation; not a closed-loop/task-success assertion",
+  "artifact": {
+    "filename": "humanoiddojo-sim-cp311-linux-x86_64-v1.zip",
+    "bytes": 107907818,
+    "sha256": "be670fb3dde4a01e1bdb08ad030565d7d189f02ccd96c1fbf11ac785498475b6",
+    "directory": "derived-sim-cp311-v1",
+    "release_url": null,
+    "publication_status": "prepared_locally_not_uploaded"
+  },
+  "python_abi": "cp311",
+  "onnxruntime_version": "1.32.0",
+  "onnxruntime_build_info": "ORT Build Info: git-branch=HEAD, git-commit-id=fab30a4, fp8-kv-cache=1, build type=Release",
+  "upstream_wheels": false,
+  "project_derived_distribution": true,
+  "original_onnxruntime_licenses_retained": [
+    "onnxruntime/LICENSE",
+    "onnxruntime/ThirdPartyNotices.txt"
+  ],
+  "fresh_conda_installation": {
+    "first_clean_environment_channel": "conda-forge",
+    "python": "3.11.18",
+    "offline_hash_locked_pip": true,
+    "pip_check_exit_code": 0,
+    "payload_files_byte_identical": 6211
+  },
+  "actual_setup_evaluation_cli": {
+    "status": "passed",
+    "conda_channel": "defaults",
+    "python": "3.11.18",
+    "archive_sha_verified": true,
+    "wheel_hashes_verified": 17,
+    "pip_check_exit_code": 0,
+    "postinstall_original_payload_verified": 6211,
+    "log_sha256": "a816579fdf1391a0362a73b3980ac5fd23e77b4c7f1c59dc2539095fe1916f04",
+    "original_cpu_control_comparison": {
+      "qpos": {
+        "bytes_equal": true,
+        "max_absolute_difference": 0.0
+      },
+      "qvel": {
+        "bytes_equal": true,
+        "max_absolute_difference": 0.0
+      },
+      "ctrl": {
+        "bytes_equal": true,
+        "max_absolute_difference": 0.0
+      },
+      "time": {
+        "bytes_equal": true,
+        "max_absolute_difference": 0.0
+      },
+      "decoder_last_action": {
+        "bytes_equal": true,
+        "max_absolute_difference": 0.0
+      }
+    },
+    "real_original_isaac_frame": {
+      "status": "passed",
+      "shape": [
+        480,
+        640,
+        3
+      ],
+      "dtype": "uint8",
+      "renderer": "PathTracing",
+      "renderer_stopped": true,
+      "rgb_std": 34.85595062632926,
+      "sim_time": 2.0000000000000013,
+      "render_input_sha256": {
+        "qpos": "80e5d1d1e9710c10f3a9b8631261bfbddf0f42a0c7cb28891c61fa1c468b4289",
+        "qvel": "01a034b0813dad2b22ea190480fd8dfade9335fd834b200f0be4dcfe6b1f7b7c",
+        "ctrl": "8f3b86deb2dc3756302745fb3fda6cf17d011ce5ae326fbcb79a7e685780639c"
+      },
+      "original_physical_input_sha256_equal": true,
+      "earlier_operator_path_failure": "First helper attempt sent a relative MJB path to a renderer with a different working directory; retained failed receipt, normalized helper paths, rerun passed. No runtime library change."
+    }
+  },
+  "original_cpu_control_comparison": {
+    "qpos": {
+      "shape": [
+        99
+      ],
+      "dtype": "float64",
+      "bytes_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    "qvel": {
+      "shape": [
+        89
+      ],
+      "dtype": "float64",
+      "bytes_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    "ctrl": {
+      "shape": [
+        43
+      ],
+      "dtype": "float64",
+      "bytes_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    "time": {
+      "shape": [],
+      "dtype": "float64",
+      "bytes_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    "decoder_last_action": {
+      "shape": [
+        29
+      ],
+      "dtype": "float64",
+      "bytes_equal": true,
+      "max_absolute_difference": 0.0
+    }
+  },
+  "evaluation_cpu_tests": {
+    "passed": 72,
+    "log_sha256": "a9de3fd3379c0a4261e0778dc1e15ffb634c2ebee30adc54c142dd4faa6aaaa4"
+  },
+  "limitations": [
+    "Artifact prepared locally; publication URL not yet assigned.",
+    "Original unavailable upstream wheel was not reconstructed or represented as official.",
+    "Retained runtime code/libraries/licenses are byte-identical; wheel containers/RECORD/provenance are project-derived.",
+    "No fresh-machine NVIDIA driver/Isaac environment installation is established here.",
+    "Controller compatibility does not establish model, rendering, task success, or full-suite acceptance."
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "status": "passed",
+  "scope": "Original Isaac Sim 5.1 PathTracing single-frame and original native controller preparation; not a full task episode",
+  "public_task": "H10",
+  "internal_task": "H09",
+  "wall_timeout_s": 1200.0,
+  "renderer_worker_sha256": "0dcb6f520f3eefb6d1e20597be65d67824fb6954790260bea2294acf9a413c55",
+  "original_renderer_sha256": "3ffc671a13d92e6535feabc2aaa8e438b6938b709f2c5d2cab0e6531fea8af71",
+  "frame_sequence": 0,
+  "sim_time": 2.0000000000000013,
+  "sim_time_after": 2.0000000000000013,
+  "shape": [
+    480,
+    640,
+    3
+  ],
+  "dtype": "uint8",
+  "finite": true,
+  "rgb_std": 34.85981014627587,
+  "frame_wall_seconds": 2.696601514937356,
+  "png_sha256": "cd55213d3106115b9611a8ea1eb3c9cb3633872b6b755c511e935830d6c033be",
+  "physics_hz": 500,
+  "control_hz": 50,
+  "preparation_physics_steps": 1000,
+  "renderer": "PathTracing",
+  "reference_render_settings": {
+    "backend": "isaac",
+    "startup_timeout_s": 600,
+    "request_timeout_s": 600,
+    "warmup_frames": 16,
+    "rt_subframes": 4,
+    "save_observations": false,
+    "lighting": {
+      "headlight_intensity": 500,
+      "dome_intensity": 100,
+      "ambient_intensity": 1000,
+      "authored_light_intensity": 3000
+    }
+  },
+  "policy_started": false,
+  "task_score_produced": false,
+  "renderer_stopped": true,
+  "schema": "humanoiddojo-main-rtx-one-frame-acceptance-v1",
+  "source": "runs/acceptance-main-rtx/frame-h10-002/probe.json"
+}

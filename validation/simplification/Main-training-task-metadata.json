@@ -1,0 +1,646 @@
+{
+  "scope": "metadata-only Main40 x existing30/50 source task prompt/index routing; not native training acceptance",
+  "all_passed": true,
+  "rows": [
+    {
+      "task": "H01",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "H01",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "H02",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "H02",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "H03",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "H03",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "H04",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "H04",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "H05",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "H05",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "H06",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "H06",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "H07",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "H07",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "H08",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "H08",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "H09",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "H09",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "H10",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "H10",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "I01",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "I01",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "I02",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "I02",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "I03",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "I03",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "I04",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "I04",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "I05",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "I05",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "I06",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "I06",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "I07",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "I07",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "I08",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "I08",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "I09",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "I09",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "I10",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "I10",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "O01",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "O01",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "O02",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "O02",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "O03",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "O03",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "O04",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "O04",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "O05",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "O05",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "O06",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "O06",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "O07",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "O07",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "O08",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "O08",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "O09",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "O09",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "O10",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "O10",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "R01",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "R01",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "R02",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "R02",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "R03",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "R03",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "R04",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "R04",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "R05",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "R05",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "R06",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "R06",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "R07",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "R07",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "R08",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "R08",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "R09",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "R09",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "R10",
+      "fps": 30,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    },
+    {
+      "task": "R10",
+      "fps": 50,
+      "single_native_prompt_matches": true,
+      "native_task_indices": [
+        0
+      ]
+    }
+  ]
+}

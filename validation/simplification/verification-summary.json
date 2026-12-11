@@ -1,0 +1,645 @@
+{
+  "schema": "humanoiddojo-refactor-review-summary-v1",
+  "generated_utc": "2026-12-10T17:56:43.709407+00:00",
+  "reference_commit": "bbe7659c36217ceb8dddc7bd1b8e72df3f73090c",
+  "branch": "codex/simplify-conda",
+  "full_behavior_equivalence_confirmed": false,
+  "strict_training_comparison_passed_models": [
+    "XR1",
+    "Psi0",
+    "pi05"
+  ],
+  "strict_training_comparison_not_passed_models": [
+    "GR00T",
+    "FastWAM",
+    "XiaomiXR1"
+  ],
+  "original_repeat_controls_pending": [],
+  "original_backup": {
+    "path": "../HumanoidDojo-Benchmark-before-bbe7659.tar.gz",
+    "bytes": 24477017,
+    "sha256": "5c1dfbd5931561e7a8389f39135a81dfb7db103edc8b962dde342ea518f526cb"
+  },
+  "protected_source": {
+    "unchanged": false,
+    "algorithm_source_matched": true,
+    "grouped_file_count": 4280,
+    "non_executable_document_redactions": 1,
+    "raw_identity_preserved_except_document_redaction": true,
+    "redaction_evidence": "resources/publication-redactions.json",
+    "evidence": "validation/simplification/cpu-verification.json"
+  },
+  "cpu": {
+    "passed": true,
+    "tests": {
+      "repository_before": {
+        "passed": true,
+        "tests_run": 62,
+        "skipped": 0
+      },
+      "repository_after": {
+        "passed": true,
+        "tests_run": 213,
+        "skipped": 0
+      },
+      "evaluation_before": {
+        "passed": true,
+        "tests_run": 46,
+        "skipped": 0
+      },
+      "evaluation_after": {
+        "passed": true,
+        "tests_run": 88,
+        "skipped": 0
+      },
+      "dataset_before": {
+        "passed": true,
+        "tests_run": null,
+        "skipped": 0
+      },
+      "dataset_after": {
+        "passed": true,
+        "tests_run": null,
+        "skipped": 0
+      }
+    },
+    "snapshot": "paired-cpu-current-20261211-v6",
+    "latest_report_sha256": "43a900f5ea958a2a192b254ec7c882bca478d8cb25fe9ba7f6a93f978f088b44",
+    "latest_run": "paired-cpu-current-20261211-v12"
+  },
+  "training": [
+    {
+      "model": "XR1",
+      "scope": "two-update native behavior comparison, not convergence acceptance",
+      "optimizer_updates_each": 2,
+      "strict_comparison_passed": true,
+      "parameter_comparison_passed": true,
+      "tensor_count": 815,
+      "different_tensors": 0,
+      "max_abs_difference": 0,
+      "all_values_finite_checked": true,
+      "loss_records_available": true,
+      "loss_records_equal": true,
+      "acceptance_conditions": {
+        "same_data": true,
+        "same_config": true,
+        "same_environment": true,
+        "same_worker_sources": true,
+        "two_updates": true,
+        "loss_records_present": true,
+        "loss_records_equal": true,
+        "parameters_nonempty": true,
+        "parameters_equal": true,
+        "parameters_finite_checked": true,
+        "same_actual_gpu_selection": true,
+        "same_episode_count_and_fps": true,
+        "independent_run_artifacts": true
+      },
+      "evidence": "validation/simplification/XR1-comparison.json",
+      "behavior_accepted": true,
+      "behavior_acceptance_scope": "Recorded H10 two-update pair only",
+      "behavior_acceptance_criterion": "exact_native_pair",
+      "decision_evidence": "resources/acceptance-policy.json"
+    },
+    {
+      "model": "Psi0",
+      "scope": "two-update native behavior comparison, not convergence acceptance",
+      "optimizer_updates_each": 2,
+      "strict_comparison_passed": true,
+      "parameter_comparison_passed": true,
+      "tensor_count": 961,
+      "different_tensors": 0,
+      "max_abs_difference": 0,
+      "all_values_finite_checked": true,
+      "loss_records_available": true,
+      "loss_records_equal": true,
+      "acceptance_conditions": {
+        "same_data": true,
+        "same_config": true,
+        "same_environment": true,
+        "same_worker_sources": true,
+        "two_updates": true,
+        "loss_records_present": true,
+        "loss_records_equal": true,
+        "parameters_nonempty": true,
+        "parameters_equal": true,
+        "parameters_finite_checked": true,
+        "same_actual_gpu_selection": true,
+        "same_episode_count_and_fps": true,
+        "independent_run_artifacts": true
+      },
+      "evidence": "validation/simplification/Psi0-comparison.json",
+      "behavior_accepted": true,
+      "behavior_acceptance_scope": "Recorded H10 two-update pair only",
+      "behavior_acceptance_criterion": "exact_native_pair",
+      "decision_evidence": "resources/acceptance-policy.json"
+    },
+    {
+      "model": "pi05",
+      "scope": "two-update native behavior comparison, not convergence acceptance",
+      "optimizer_updates_each": 2,
+      "strict_comparison_passed": true,
+      "parameter_comparison_passed": true,
+      "tensor_count": 51,
+      "different_tensors": 0,
+      "max_abs_difference": 0,
+      "all_values_finite_checked": true,
+      "loss_records_available": true,
+      "loss_records_equal": true,
+      "acceptance_conditions": {
+        "same_data": true,
+        "same_config": true,
+        "same_environment": true,
+        "same_worker_sources": true,
+        "two_updates": true,
+        "loss_records_present": true,
+        "loss_records_equal": true,
+        "parameters_nonempty": true,
+        "parameters_equal": true,
+        "parameters_finite_checked": true,
+        "same_actual_gpu_selection": true,
+        "same_episode_count_and_fps": true,
+        "independent_run_artifacts": true
+      },
+      "evidence": "validation/simplification/pi05-comparison.json",
+      "behavior_accepted": true,
+      "behavior_acceptance_scope": "Recorded H10 two-update pair only",
+      "behavior_acceptance_criterion": "exact_native_pair",
+      "decision_evidence": "resources/acceptance-policy.json"
+    },
+    {
+      "model": "GR00T",
+      "scope": "two-update native behavior comparison, not convergence acceptance",
+      "optimizer_updates_each": 2,
+      "strict_comparison_passed": false,
+      "parameter_comparison_passed": false,
+      "tensor_count": 1030,
+      "different_tensors": 1025,
+      "max_abs_difference": 0.0001973174512386322,
+      "all_values_finite_checked": true,
+      "loss_records_available": true,
+      "loss_records_equal": true,
+      "acceptance_conditions": {
+        "same_data": true,
+        "same_config": true,
+        "same_environment": true,
+        "same_worker_sources": true,
+        "two_updates": true,
+        "loss_records_present": true,
+        "loss_records_equal": true,
+        "parameters_nonempty": true,
+        "parameters_equal": false,
+        "parameters_finite_checked": true,
+        "same_actual_gpu_selection": true,
+        "same_episode_count_and_fps": true,
+        "independent_run_artifacts": true
+      },
+      "evidence": "validation/simplification/GR00T-comparison.json",
+      "original_repeat_control": {
+        "evidence": "validation/simplification/GR00T-original-repeat-comparison.json",
+        "scope": "original versus original two-update control",
+        "parameters_exact": false,
+        "max_abs_difference": 0.00019949628040194511,
+        "interpretation": "A control measures original self variation. It does not change or waive the separate before/after exact parameter acceptance condition."
+      },
+      "behavior_accepted": true,
+      "behavior_acceptance_scope": "Recorded H10 two-update pair only",
+      "behavior_acceptance_criterion": "explicit_user_accepted_native_self_variation",
+      "decision_evidence": "resources/acceptance-policy.json"
+    },
+    {
+      "model": "FastWAM",
+      "scope": "two-update native behavior comparison, not convergence acceptance",
+      "optimizer_updates_each": 2,
+      "strict_comparison_passed": false,
+      "parameter_comparison_passed": false,
+      "tensor_count": 1651,
+      "different_tensors": 1350,
+      "max_abs_difference": 0.00048828125,
+      "all_values_finite_checked": true,
+      "loss_records_available": false,
+      "loss_records_equal": null,
+      "acceptance_conditions": {
+        "same_data": true,
+        "same_config": true,
+        "same_environment": true,
+        "same_worker_sources": true,
+        "two_updates": true,
+        "loss_records_present": false,
+        "loss_records_equal": true,
+        "parameters_nonempty": true,
+        "parameters_equal": false,
+        "parameters_finite_checked": true,
+        "same_actual_gpu_selection": true,
+        "same_episode_count_and_fps": true,
+        "independent_run_artifacts": true
+      },
+      "evidence": "validation/simplification/FastWAM-comparison.json",
+      "original_repeat_control": {
+        "evidence": "validation/simplification/FastWAM-original-repeat-comparison.json",
+        "scope": "original versus original two-update control",
+        "parameters_exact": false,
+        "max_abs_difference": 0.00048828125,
+        "interpretation": "A control measures original self variation. It does not change or waive the separate before/after exact parameter acceptance condition."
+      },
+      "behavior_accepted": true,
+      "behavior_acceptance_scope": "Recorded H10 two-update pair only",
+      "behavior_acceptance_criterion": "explicit_user_accepted_native_self_variation",
+      "decision_evidence": "resources/acceptance-policy.json"
+    },
+    {
+      "model": "XiaomiXR1",
+      "scope": "two-update native behavior comparison, not convergence acceptance",
+      "optimizer_updates_each": 2,
+      "strict_comparison_passed": false,
+      "parameter_comparison_passed": false,
+      "tensor_count": 1135,
+      "different_tensors": 728,
+      "max_abs_difference": 3.814697265625e-06,
+      "all_values_finite_checked": true,
+      "loss_records_available": false,
+      "loss_records_equal": null,
+      "acceptance_conditions": {
+        "same_data": true,
+        "same_config": true,
+        "same_environment": true,
+        "same_worker_sources": true,
+        "two_updates": true,
+        "loss_records_present": false,
+        "loss_records_equal": true,
+        "parameters_nonempty": true,
+        "parameters_equal": false,
+        "parameters_finite_checked": true,
+        "same_actual_gpu_selection": true,
+        "same_episode_count_and_fps": true,
+        "independent_run_artifacts": true
+      },
+      "evidence": "validation/simplification/XiaomiXR1-comparison.json",
+      "original_repeat_control": {
+        "evidence": "validation/simplification/XiaomiXR1-original-repeat-comparison.json",
+        "scope": "original versus original two-update control",
+        "parameters_exact": false,
+        "max_abs_difference": 3.814697265625e-06,
+        "interpretation": "A control measures original self variation. It does not change or waive the separate before/after exact parameter acceptance condition."
+      },
+      "behavior_accepted": true,
+      "behavior_acceptance_scope": "Recorded H10 two-update pair only",
+      "behavior_acceptance_criterion": "explicit_user_accepted_native_self_variation",
+      "decision_evidence": "resources/acceptance-policy.json"
+    }
+  ],
+  "inference": [
+    {
+      "model": "XR1",
+      "exact_equal": true,
+      "max_abs_delta": 0.0,
+      "shape": [
+        30,
+        78
+      ],
+      "scope": "One recorded observation; not a closed-loop task or RTX acceptance",
+      "evidence": "validation/simplification/XR1-inference-comparison.json"
+    },
+    {
+      "model": "Psi0",
+      "exact_equal": true,
+      "max_abs_delta": 0.0,
+      "shape": [
+        30,
+        78
+      ],
+      "scope": "One recorded observation; not a closed-loop task or RTX acceptance",
+      "evidence": "validation/simplification/Psi0-inference-comparison.json"
+    },
+    {
+      "model": "pi05",
+      "exact_equal": false,
+      "max_abs_delta": 0.00254058837890625,
+      "shape": [
+        16,
+        78
+      ],
+      "scope": "One recorded observation; not a closed-loop task or RTX acceptance",
+      "evidence": "validation/simplification/pi05-inference-comparison.json",
+      "independent_process_bitwise_acceptance": "not_passed",
+      "controls": [
+        "validation/simplification/pi05-native-variation-controls.json",
+        "validation/simplification/pi05-shared-wrapper-control.json"
+      ],
+      "cause": "unresolved; original independent repeats also vary"
+    },
+    {
+      "model": "GR00T",
+      "exact_equal": true,
+      "max_abs_delta": 0.0,
+      "shape": [
+        40,
+        78
+      ],
+      "scope": "One recorded observation; not a closed-loop task or RTX acceptance",
+      "evidence": "validation/simplification/GR00T-inference-comparison.json"
+    },
+    {
+      "model": "FastWAM",
+      "exact_equal": true,
+      "max_abs_delta": 0.0,
+      "shape": [
+        160,
+        78
+      ],
+      "scope": "Original existing real40000-step checkpoint and one recorded observation; not equivalence of the new stride1 training branch or a closed-loop task/RTX acceptance",
+      "evidence": "validation/simplification/FastWAM-stride5-inference-comparison.json",
+      "training_stride1_reload": "validation/simplification/FastWAM-stride1-reload.json",
+      "note": "Original stride5 and newly supported training stride1 are separate contracts."
+    },
+    {
+      "model": "XiaomiXR1",
+      "exact_equal": true,
+      "max_abs_delta": 0.0,
+      "shape": [
+        30,
+        78
+      ],
+      "scope": "One recorded observation; actual two-update50Hz DScheckpoint, not a claim about the historical30Hz preset, closed-loop task or RTX acceptance",
+      "evidence": "validation/simplification/XiaomiXR1-inference-comparison.json"
+    }
+  ],
+  "inference_reference": "Original adapters with path literals relocated, executed in the same selected model Conda environment. Not a Docker-image-to-Conda or clean-machine-install certification.",
+  "physics": {
+    "evidence": "validation/simplification/Main-preflight-comparison.json",
+    "scope": "40 tasks, 80 CPU reset/controller preflights; same-seed arrays exact; no policy, renderer, closed-loop task or SR acceptance."
+  },
+  "scoring": {
+    "evidence": [
+      "extensions/scoring/validation/gripper-archive-comparison.json",
+      "extensions/scoring/validation/main-stage-observer-comparison.json"
+    ],
+    "scope": "Original recorded evidence comparisons and bounded read-only physics checks; terminal outcome and stage diagnostic protocols remain separate."
+  },
+  "specialized_source": {
+    "evidence": "validation/simplification/native-v4-materialization.json",
+    "scope": "552 recovered original files, 153 historical pins; 12 interpreter/path-only cases passed, not model training or closed-loop acceptance."
+  },
+  "real_source_sync": {
+    "evidence": "validation/simplification/real-source-sync.json",
+    "scope": "102 Real-related paths match fetched main; no complete Real4 judge/hardware acceptance."
+  },
+  "full_suite_acceptance": {
+    "required_cells": 24,
+    "accepted_cells": 0,
+    "complete": false,
+    "evidence": "resources/acceptance-matrix.json",
+    "required_suites": [
+      "main",
+      "dex",
+      "tac",
+      "real"
+    ],
+    "excluded_suites": [],
+    "scoring_required_suites": [
+      "main",
+      "dex",
+      "tac"
+    ],
+    "real_scope": "Software startup/offline data/training; no hardware or scoring"
+  },
+  "remaining": [
+    "Main complete paired real-renderer/model closed loops for all six methods; independent renderer process variability must be controlled and reported",
+    "Dex/Tac method-specific training and checkpoint reload, real VLA/renderer/physical/scoring integration; CPU contract cases are not policy trials",
+    "Complete missing suite/method adapters including XR1/Psi0 Tac gripper and Xiaomi Wuji serving; newly enabled combinations have separate acceptance; record original implementations separately from newly enabled combinations",
+    "Real fresh method training and deployment adapters beyond the already loaded existing original Psi0 40k model; no hardware or scoring requirement",
+    "StarVLA/OpenWAM remain archived records, not newly implemented training support",
+    "Finish final source/test/inventory/candidate checks after ongoing code settles",
+    "Push to GuoErXing/Humanoid_clear and upload fixed sim runtime artifact after acceptance; current GitHub SSH identity ale4638 lacks target Write permission"
+  ],
+  "training_location": {
+    "ssh": "ssh -p 48655 root@115.191.40.142",
+    "root": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210",
+    "outputs": [
+      "project_before/runs/",
+      "project_after/runs/"
+    ]
+  },
+  "committed": false,
+  "pushed": false,
+  "gpu_validation_queue_finished": false,
+  "gpu_release_observation": {
+    "host": "115.191.40.142:48655",
+    "gpu_count": 8,
+    "model": "NVIDIA A800-SXM4-80GB",
+    "memory_used_each_mib": 1,
+    "utilization_each_percent": 0,
+    "note": "Historical idle snapshot only; GR00T Main pair currently allocated remote GPU0 and local RTX. Not a current all-idle claim."
+  },
+  "real_acceptance_scope": {
+    "required": true,
+    "accepted": false,
+    "requirements": [
+      "deployment_software_startup",
+      "collection_software_startup_and_offline_data",
+      "training"
+    ],
+    "scoring_required": false,
+    "live_hardware_required": false,
+    "evidence": "resources/acceptance-policy.json"
+  },
+  "recorded_training_behavior_accepted_models": [
+    "XR1",
+    "Psi0",
+    "pi05",
+    "GR00T",
+    "FastWAM",
+    "XiaomiXR1"
+  ],
+  "real_software_startup": {
+    "passed": true,
+    "evidence": "validation/simplification/real-software-startup.json",
+    "scope": "Original common software and existing Psi0 40k checkpoint health/info only; no fresh six-method Real training or hardware"
+  },
+  "real_offline_data": {
+    "passed": true,
+    "episodes": 200,
+    "frames": 187929,
+    "videos": 200,
+    "evidence": "validation/simplification/real-fourtask-offline-data.json"
+  },
+  "simulator_provisioning": {
+    "passed": true,
+    "evidence": "validation/simplification/simulator-provisioning.json",
+    "scope": "Fresh isolated Conda prefix install through actual public setup CLI, not a clean physical host or six-policy installation test",
+    "artifact_uploaded": false
+  },
+  "gpu_validation_queues": {
+    "main_full_closed_loop": "XR1/Psi0/GR00T H10 paired180s complete; installer CPU window active; FastWAM stride5 pair and stride1 new run, XiaomiXR1 and pi05 queued",
+    "specialized_training": "GR00T Dex2update/strict reload complete; Tac fivefinger50update pair+original repeat/strict full reload/20 real-contact action forwards complete; remaining method/variant proofs pending"
+  },
+  "current_evidence_updated_utc": "2026-12-10T23:24:18.890803+00:00",
+  "main_complete_h10_closed_loop_pairs": {
+    "XR1": {
+      "completed": true,
+      "evidence": "validation/simplification/XR1-Main-H10-closed-loop-comparison.json",
+      "score_replay_exact": true,
+      "whole_suite_accepted": false,
+      "full_trajectory_bitwise_equal": false
+    },
+    "Psi0": {
+      "completed": true,
+      "evidence": "validation/simplification/Psi0-Main-H10-closed-loop-comparison.json",
+      "score_replay_exact": true,
+      "whole_suite_accepted": false,
+      "full_trajectory_bitwise_equal": false
+    },
+    "GR00T": {
+      "completed": true,
+      "evidence": "validation/simplification/GR00T-Main-H10-closed-loop-comparison.json",
+      "score_replay_exact": true,
+      "whole_suite_accepted": false,
+      "full_trajectory_bitwise_equal": false
+    },
+    "XiaomiXR1": {
+      "evidence": "validation/simplification/XiaomiXR1-Main-H10-closed-loop-comparison.json",
+      "evidence_sha256": "6604b62586e45431350172d709a9afbb0874e44607fcb822a83f18824f856f04",
+      "completed": true,
+      "public_task": "H10",
+      "runtime_task": "H09",
+      "episodes_each": 1,
+      "simulated_seconds_each": 180,
+      "vla_calls_each": 900,
+      "scored_physics_steps_each": 90000,
+      "same_controlled_fields": true,
+      "original_terminal_outcome_each": {
+        "before": "FAILURE",
+        "after": "FAILURE"
+      },
+      "auxiliary_stage_score_each": {
+        "before": 0.0,
+        "after": 0.0
+      },
+      "each_native_score_replay_exact": true,
+      "full_trajectory_bitwise_equal": false,
+      "formal_baseline": false,
+      "whole_suite_accepted": false,
+      "scope": "Paired original/current policy source, actual same short-trained checkpoint, frozen native physics/renderer and SSH byte transport. Two independent concurrent renderers on one RTX; not all-task or historical Docker-backend equivalence.",
+      "concurrency": {
+        "independent_processes_and_cache": true,
+        "barrier_added": false,
+        "observed_peak_rtx_mib": 11108,
+        "peak_sampling_seconds": 1,
+        "whole_episode_constant_two_renderer_overlap_claimed": false
+      }
+    }
+  },
+  "specialized_gr00t_tactile": {
+    "evidence": "validation/simplification/GR00T-Tac-fivefinger-native-variation-control.json",
+    "evidence_sha256": "902c4b5e1b2eab80712674740374016ac49e47f9fb52ec036e1413fde3cc9fd2",
+    "short_training_accepted_with_original_repeat": true,
+    "strict_equality": false,
+    "whole_tac_suite_accepted": false,
+    "predictions_evidence": "validation/simplification/GR00T-Tac-fivefinger-native-prediction-v1.json"
+  },
+  "real_xr1_added_support": {
+    "evidence": "validation/simplification/Real-XR1-added-native-neural-v2.json",
+    "evidence_sha256": "d9f9761b857c6dd29d065b259d6f51e72c708580cb8bb569d38752e326e51347",
+    "cpu_manifest_and_neural_preflight_passed": true,
+    "optimizer_updates": 0,
+    "formal_training": "pending",
+    "scope": "Optional new Real43 recipe only; the complete original native-v4 Real46 baseline exists and is being connected separately"
+  },
+  "isaac_provisioning": {
+    "evidence": "validation/simplification/isaac-conda-provisioning.json",
+    "evidence_sha256": "647831107f224009a639a67568cfb4a7f6dbda71e29313f3ea65cf143c435ec6",
+    "actual_fresh_public_installer_passed": true,
+    "fresh_sim_plus_fresh_sdk_rgb_frame_passed": true,
+    "clean_physical_host_tested": false
+  },
+  "real_xr1_original_support": {
+    "existing_step40000_and_source_identity_passed": true,
+    "neural_reload": "passed_existing_original40000_strict815_and_four_task_predictions",
+    "fresh_training": "pending",
+    "evidence": "validation/simplification/Real-XR1-original-native46-baseline-identity.json",
+    "cpu_preflight": "validation/simplification/Real-XR1-original-native46-conda-preflight.json",
+    "neural_evidence": "validation/simplification/Real-XR1-original-native46-existing40000-prediction-v2.json"
+  },
+  "native_video_provisioning": {
+    "passed": true,
+    "evidence": "validation/simplification/native-video-conda-provisioning.json",
+    "original_conda_builds": 74,
+    "selected_real_rgb_frames_exact": 36,
+    "fresh_policy_environment_acceptance": false
+  },
+  "fixed_model_inputs": {
+    "evidence": "validation/simplification/fixed-model-input-acquisition.json",
+    "scope": "Fixed file identities/cache/freshQwen+pi tokenizer; no fullfresh6weight download"
+  },
+  "original_initial_weight_conversion": {
+    "evidence": "validation/simplification/original-initial-weight-preparation.json",
+    "FastWAM_tensors_exact": 820,
+    "XiaomiXR1_tensors_exact": 1135,
+    "training_started": false
+  },
+  "native_v4_xiaomi_extension": {
+    "evidence": "validation/simplification/xiaomi-native-adam-provisioning.json",
+    "original_binary_sha_guard_unchanged": true,
+    "release_uploaded": false
+  },
+  "main_fastwam_pending_difference": {
+    "evidence": "validation/simplification/FastWAM-stride5-Main-H10-closed-loop-comparison.json",
+    "completed_pair": true,
+    "before_phase_score": 42.857142857142854,
+    "after_phase_score": 0,
+    "primary_outcome": "REVIEW/null both",
+    "phase_score_equivalence_passed": false,
+    "investigation": "Completed900 same-input stateful replay exact0; completeoriginalrepeat FAILURE/PS0 versusoriginalreference REVIEW/PS42.857. Independent phase equality false retained; native selfvariation observed, no statistical equivalence or solecause claim.",
+    "no_definitive_render_noise_cause_assertion": true
+  },
+  "main_fastwam_full_recorded_sequence": {
+    "evidence": "validation/simplification/FastWAM-stride5-900-input-sequence-replay-comparison.json",
+    "evidence_sha256": "bf64d2d4ccb02d44dcaf289dee216d7bb532531051f4aa73202de3bbec71c92a",
+    "calls": 900,
+    "reset_count_each": 1,
+    "physical_action_chunks_shape": [
+      900,
+      160,
+      78
+    ],
+    "all_action_bytes_exact": true,
+    "max_abs_difference": 0.0,
+    "each_also_exact_to_original_closed_loop_saved_actions": true,
+    "independent_closed_loop_phase_equivalence_passed": false
+  },
+  "main_fastwam_original_repeat_control": {
+    "evidence": "validation/simplification/FastWAM-stride5-Main-H10-original-repeat-control.json",
+    "completed": true,
+    "phase_score": 0,
+    "terminal_outcome": "FAILURE",
+    "statistical_equivalence_proven": false
+  },
+  "fresh_gr00t_install": {
+    "evidence": "validation/simplification/GR00T-fresh-conda-provisioning-v1.json",
+    "fresh_conda_installed": true,
+    "same_recorded_input_actions_exact": true,
+    "model_training_started": false
+  },
+  "specialized_native_tactile_batch": {
+    "evidence": "validation/simplification/native-tactile-batch-v2-results.json",
+    "overall_passed": false,
+    "XiaomiXR1_after50_training_exit0": true,
+    "XiaomiXR1_before50_all_rank_exit_failed": true,
+    "FastWAM_before_and_after2_both_original_tactile_ablation_failed": true
+  },
+  "specialized_xiaomi_tac_native50": {
+    "prediction_evidence": "validation/simplification/XiaomiXR1-Tac-fivefinger-native50-prediction-v1.json",
+    "socket_evidence": "validation/simplification/XiaomiXR1-Tac-native50-selftrained-socket-v3.json",
+    "strict_tensors": 1153,
+    "all_four_real_zero_action_effects_observed": false,
+    "paired_training_equivalence_accepted": false
+  },
+  "current_quick_acceptance": {
+    "status": "checks_completed_with_failures",
+    "passed": 10,
+    "failed": 8,
+    "pending": 0,
+    "report": "validation/simplification/quick10-acceptance-status.json",
+    "full_behavior_equivalence_confirmed": false
+  }
+}

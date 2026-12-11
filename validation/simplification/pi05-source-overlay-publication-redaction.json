@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "source_files": 306,
+  "documented_nonexecutable_redaction": {
+    "path": "benchmark/sources/models/pi05/external/lerobot/README.md",
+    "before_sha256": "04cb0f18066c8d591b81b88a8bc403c76f0493473a2eb5952aa822b37e1de4c5",
+    "after_sha256": "e04aa10652db524b6236e1afb7e4d3dd59793363596f0f4f7aaae7fb6138517d",
+    "removed_parameters": [
+      {
+        "name": "token",
+        "count": 1
+      },
+      {
+        "name": "X-Amz-Signature",
+        "count": 1
+      }
+    ],
+    "non_executable_doc_only": true
+  },
+  "original_algorithm_source_checks_retained": true,
+  "supplemented_lerobot_present": true,
+  "gpu_used": false,
+  "scope": "Actual source verification/copy/tokenizer-path preparation; no model/weights/training"
+}

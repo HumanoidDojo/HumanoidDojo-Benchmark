@@ -1,3 +1,5 @@
+> Current status: method archive only. A runnable, accepted Conda training/evaluation adapter has not been implemented for this method.
+
 # StarVLA Method Archive
 
 This directory archives the source inventory, recipe metadata, and observed dependency versions for `StarVLA` ([`github.com/starVLA/starVLA`](https://github.com/starVLA/starVLA) / [`huggingface.co/StarVLA`](https://huggingface.co/StarVLA)). Model weights are not redistributed.

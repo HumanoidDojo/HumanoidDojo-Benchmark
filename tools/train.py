@@ -1,4 +1,4 @@
-"""Run one of the six accepted Conda training adapters."""
+"""Run one of six native Conda training adapters on an existing Main task dataset."""
 from pathlib import Path
 import subprocess
 import sys

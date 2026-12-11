@@ -2,3 +2,4 @@
 *.whl binary
 # Preserve original third-party license bytes for integrity verification.
 third_party/pyopengl-3.1.10/freeglut_COPYING.txt -text
+runtime/suites/real/GR00T-WholeBodyControl/legal/* -text

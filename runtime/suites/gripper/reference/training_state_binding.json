@@ -1,0 +1,22 @@
+{
+  "schema": "humanoiddojo-original-gripper-training-state-binding-v1",
+  "original_training_info_sha256": "b4176707a5d82c5deae7d47f3349aceefe146db48f465ad002b41bbf6cfdb835",
+  "original_training_info": "training_info.json",
+  "saved_original_profile_metadata": {
+    "pi05-gripper-tac": {
+      "info.json": "33ee4aba3793ddcdad03543a8ade678db85577ec873e5a47b93c55566587ee1e",
+      "modality.json": "e0c42e9224190b79090507dbe813d509a8a62382908e9ca27b64bcb5dc2332bb"
+    },
+    "FastWAM-gripper-tac": {
+      "info.json": "33ee4aba3793ddcdad03543a8ade678db85577ec873e5a47b93c55566587ee1e",
+      "modality.json": "e0c42e9224190b79090507dbe813d509a8a62382908e9ca27b64bcb5dc2332bb"
+    },
+    "XiaomiXR1-gripper-tac": {
+      "info.json": "49cdef2430a1e43a79eb8ed3555f74447b867b54f8cb67e66257adabdaaad180",
+      "modality.json": "e0c42e9224190b79090507dbe813d509a8a62382908e9ca27b64bcb5dc2332bb"
+    }
+  },
+  "state_contract": "Saved raw state follows original preflight metadata: body29, left index-first7, right index-first7, gravity3.",
+  "action_contract": "Physical actions remain SONIC64+left/right DDS thumb-first7, as explicitly defined by original FrozenScene action_names/action_to_state_hand and original Full40 HAND_NAMES. Original preflight action.names labels are index-first and are not used to reorder actual action values.",
+  "scope": "Explicit missing-names binding for the three original step40000 R06 trained exports. Source metadata bytes preserved, native model and normalization are unchanged; user-altered metadata requires a custom adapter."
+}

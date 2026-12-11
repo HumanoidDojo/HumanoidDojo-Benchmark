@@ -1,0 +1,28 @@
+{
+  "status": "completed",
+  "groups": {
+    "real_robot": {
+      "status": "PASS",
+      "episodes": 160,
+      "frames": 158911,
+      "tasks": 4,
+      "task_ids": [
+        "drawer_pick_toy",
+        "kneel_pick_toy_to_basket",
+        "place_cushion_on_chair",
+        "throw_trash_long_dis"
+      ],
+      "fps": 30,
+      "source_unchanged": true,
+      "source": "/gaozt-test1/guoerxin/guobench/Dataset.v3/maching",
+      "sampling": "uniform_over_frames",
+      "data_kind": "psi0",
+      "psi0_action": "motion_token64 + recorded teleop hands14; prepacked real episodes preserved exactly",
+      "native_action": "motion_token64 + teleop hands14",
+      "held_out_validation": false,
+      "prepared_at": "2026-12-02T18:34:03+08:00"
+    }
+  },
+  "source": "/gaozt-test1/guoerxin/guobench/Dataset.v3/maching",
+  "updated_at": "2026-12-02T21:53:01+08:00"
+}

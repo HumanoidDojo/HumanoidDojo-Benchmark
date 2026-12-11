@@ -1,0 +1,119 @@
+{
+  "passed": true,
+  "groups": [
+    {
+      "group": "dex",
+      "passed": true,
+      "all_native_collated_tensors_exact": true,
+      "native_sampler_tuple_keys": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          22656,
+          0,
+          1
+        ],
+        [
+          56170,
+          0,
+          2
+        ],
+        [
+          95797,
+          0,
+          3
+        ]
+      ],
+      "tensor_fields": [
+        "input_ids",
+        "position_ids",
+        "cu_seq_lens_q",
+        "cu_seq_lens_k",
+        "action_segments",
+        "action_vlm_condition_segments",
+        "pixel_values",
+        "image_grid_thw",
+        "action",
+        "action_mask",
+        "state",
+        "vlm_action_actual_length",
+        "vlm_action_target",
+        "vlm_action_mask"
+      ],
+      "state_dim": 72,
+      "action_dim": 104,
+      "horizon": 30,
+      "tactile": false,
+      "formal_first_batch": false,
+      "neural_forward": false,
+      "optimizer_updates": 0,
+      "reports": [
+        "xiaomi-wuji-dex-reference-native-cpu-batch-v2.json",
+        "xiaomi-wuji-dex-bound-native-cpu-batch-v2.json"
+      ]
+    },
+    {
+      "group": "tac",
+      "passed": true,
+      "all_native_collated_tensors_exact": true,
+      "native_sampler_tuple_keys": [
+        [
+          187,
+          0,
+          0
+        ],
+        [
+          22819,
+          0,
+          1
+        ],
+        [
+          56833,
+          0,
+          2
+        ],
+        [
+          96397,
+          0,
+          3
+        ]
+      ],
+      "tensor_fields": [
+        "input_ids",
+        "position_ids",
+        "cu_seq_lens_q",
+        "cu_seq_lens_k",
+        "action_segments",
+        "action_vlm_condition_segments",
+        "pixel_values",
+        "image_grid_thw",
+        "action",
+        "action_mask",
+        "state",
+        "vlm_action_actual_length",
+        "tactile",
+        "tactile_frame_index",
+        "vlm_action_target",
+        "vlm_action_mask"
+      ],
+      "state_dim": 72,
+      "action_dim": 104,
+      "horizon": 30,
+      "tactile": true,
+      "formal_first_batch": false,
+      "neural_forward": false,
+      "optimizer_updates": 0,
+      "reports": [
+        "xiaomi-wuji-tac-reference-native-cpu-batch-v2.json",
+        "xiaomi-wuji-tac-bound-native-cpu-batch-v2.json"
+      ]
+    }
+  ],
+  "gpu_used": false,
+  "original_sampler_seed_and_augmentation_preserved": true,
+  "correction": "The earlier v1 diagnostic called DeterministicDataset with integer keys, which bypasses its seeded tuple-key branch; only pixel_values then differed. v2 uses the native (index,epoch,position) tuple-key API and all tensors match. Original dataset/sampler code was unchanged. These chosen four-task diagnostic positions are not the actual formal first global minibatch.",
+  "original_v1_failure_evidence_preserved": true
+}

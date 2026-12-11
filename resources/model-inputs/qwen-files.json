@@ -1,0 +1,81 @@
+{
+  "resource_id": "qwen-original-config-processor",
+  "repository": "Qwen/Qwen3-VL-4B-Instruct",
+  "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+  "files": [
+    {
+      "path": "chat_template.json",
+      "bytes": 5502,
+      "sha256": "6f8a6a55027e3da5160105556cda5dd69f6423f1c32645f6730d32de7773d0c4",
+      "url": "https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct/resolve/ebb281ec70b05090aa6165b016eac8ec08e71b17/chat_template.json",
+      "verification": "actual_original_cached_bytes_and_original_download_metadata",
+      "original_metadata_sha256": "5ee9866c2b30e87dbda01e68adb064275dd14f428494af2b05e6370a96ab6b3c"
+    },
+    {
+      "path": "config.json",
+      "bytes": 1505,
+      "sha256": "edac7703329133edfc53e46ac0081835144c99d7eebf28b71c732694d435224d",
+      "url": "https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct/resolve/ebb281ec70b05090aa6165b016eac8ec08e71b17/config.json",
+      "verification": "actual_original_cached_bytes_and_original_download_metadata",
+      "original_metadata_sha256": "79cc21b85207b9da77fc1d7902898a2d36290cb15f2c7c3750f15e51cd25ba7f"
+    },
+    {
+      "path": "generation_config.json",
+      "bytes": 269,
+      "sha256": "8469742d1fce0de951c8909b26a2c0c0d8490837ce476efb114da9e0cefc4d44",
+      "url": "https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct/resolve/ebb281ec70b05090aa6165b016eac8ec08e71b17/generation_config.json",
+      "verification": "actual_original_cached_bytes_and_original_download_metadata",
+      "original_metadata_sha256": "55460294debe9a02bfe0cdf8359650274c0c977b3c406783cbedc09c454e2c36"
+    },
+    {
+      "path": "merges.txt",
+      "bytes": 1671839,
+      "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "url": "https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct/resolve/ebb281ec70b05090aa6165b016eac8ec08e71b17/merges.txt",
+      "verification": "actual_original_cached_bytes_and_original_download_metadata",
+      "original_metadata_sha256": "9de1379f2752af699bee1309e853a5c1da420e7f7e5b221c6307722ad85d6974"
+    },
+    {
+      "path": "preprocessor_config.json",
+      "bytes": 390,
+      "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+      "url": "https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct/resolve/ebb281ec70b05090aa6165b016eac8ec08e71b17/preprocessor_config.json",
+      "verification": "actual_original_cached_bytes_and_original_download_metadata",
+      "original_metadata_sha256": "d1185751b5164611ef305f896e3e4b0d7b22c72f8820003582a4bc1f329c5566"
+    },
+    {
+      "path": "tokenizer.json",
+      "bytes": 7032403,
+      "sha256": "a5d85b6dcc535e6b93115a9ef287e6132fdbf30270da6218194ba742261173c7",
+      "url": "https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct/resolve/ebb281ec70b05090aa6165b016eac8ec08e71b17/tokenizer.json",
+      "verification": "actual_original_cached_bytes_and_original_download_metadata",
+      "original_metadata_sha256": "996f133ee8ed81991019b466e250ba52064a630faf114cb8351539087fa3f995"
+    },
+    {
+      "path": "tokenizer_config.json",
+      "bytes": 10868,
+      "sha256": "c2da771801886ad9ae98181793ffd3dfb7f1af30f6f7c6a4e15d7dbba52e2399",
+      "url": "https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct/resolve/ebb281ec70b05090aa6165b016eac8ec08e71b17/tokenizer_config.json",
+      "verification": "actual_original_cached_bytes_and_original_download_metadata",
+      "original_metadata_sha256": "53ea1572585b82a6043cd2dfcef0a0329b5ad90792ac9816b0a4e1f1d18b2042"
+    },
+    {
+      "path": "video_preprocessor_config.json",
+      "bytes": 385,
+      "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+      "url": "https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct/resolve/ebb281ec70b05090aa6165b016eac8ec08e71b17/video_preprocessor_config.json",
+      "verification": "actual_original_cached_bytes_and_original_download_metadata",
+      "original_metadata_sha256": "6548812a0305df83587a0647e1d536af36367d032991ff4c94ae2aee847879c5"
+    },
+    {
+      "path": "vocab.json",
+      "bytes": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+      "url": "https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct/resolve/ebb281ec70b05090aa6165b016eac8ec08e71b17/vocab.json",
+      "verification": "actual_original_cached_bytes_and_original_download_metadata",
+      "original_metadata_sha256": "a81b637cecae2ba9d2ce9d1f0a196d57dc12640eec0b644ae518eaf16aa353a2"
+    }
+  ],
+  "total_bytes": 11499994,
+  "scope": "Original configuration/processor/tokenizer files required by Xiaomi Qwen3VLConfig and AutoProcessor; original model weights are supplied by the separate complete Xiaomi foundation checkpoint, no Qwen weight shards included"
+}

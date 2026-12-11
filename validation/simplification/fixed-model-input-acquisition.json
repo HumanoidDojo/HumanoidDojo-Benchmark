@@ -1,0 +1,64 @@
+{
+  "schema": "humanoiddojo-fixed-model-input-acquisition-v1",
+  "passed": true,
+  "scope": "Fixed-file identity checks, private offline hub-cache preparation, fresh Qwen config/tokenizer and pi05 tokenizer downloads; not fresh anonymous full model downloads or six-method training",
+  "original_gr00t": {
+    "repository": "nvidia/GR00T-N1.7-3B",
+    "revision": "2fc962b973bccdd5d8ce4f67cc63b264d6886495",
+    "files": 27,
+    "bytes": 6927370664,
+    "all_manifest_hashes_match": true
+  },
+  "original_cosmos": {
+    "repository": "nvidia/Cosmos-Reason2-2B",
+    "revision": "9ce19a195e423419c349abfc86fd07178b230561",
+    "files": 10,
+    "bytes": 4888970298,
+    "all_manifest_hashes_match": true,
+    "private_hub_cache_created": true,
+    "original_huggingface_hub_all10_files_resolved_offline": true
+  },
+  "pi05_tokenizer": {
+    "fresh_download": true,
+    "gcs_generation": "1711547605575873",
+    "bytes": 4264023,
+    "sha256": "8986bb4f423f07f8c7f70d0dbe3526fb2316056c17bae71b1ea975e77a168fc6",
+    "payload_under_readme_project_models_path": true,
+    "source_other_paths_rejected_by_tests": true,
+    "raw_receipt_sha256": "f3bd52856d2e013cf34326effc4952c03fbf23dbb2ae4ad63f7aec91bc0ad25d"
+  },
+  "raw_record_sha256": {
+    "gr00t-verify-v1.json": "5ebc23bf82b5b8b365e3b860bd9187986ef9f9bad1e239acc3b9d72766ec1f57",
+    "cosmos-verify-v1.json": "f401dabb174a6558b37b393a6ba6528afb1bfa416e36378a88231197deefb158",
+    "cosmos-hub-verify-v2.json": "4f858d37ea29d36fab988261531f8910f6a08d52de2e23128770bc44390eb633",
+    "cosmos-hub-offline-resolution-v2.json": "e23a074f519a062ad0eed2b94e60af44c5b13af51bbfec51ad27e606f32cc16d",
+    "xiaomi-adam-installation.json": "de96a5e4de48c7f9f220494c68c5e4e4916186ec1847d5862cbdad66686401f4"
+  },
+  "helper": "tools/fetch_model_inputs.py",
+  "helper_sha256": "fe9c7d349d476dc2539ef270c58a36ecf6ccfacf209afd97254f38cbbca9b771",
+  "gpu_used": false,
+  "model_imported": false,
+  "credential_value_persisted": false,
+  "original_qwen_config_tokenizer": {
+    "repository": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+    "files": 9,
+    "bytes": 11499994,
+    "all_manifest_hashes_match": true,
+    "fresh_download": true,
+    "credentials_passed": false,
+    "private_hub_cache_created": true,
+    "scope": "Original required config/tokenizer only; no Qwen weight shards",
+    "raw_receipt_sha256": "9a23e1c6edfaa36221cb7d97a451d0333e5f6a3deda48e2b33e153289610c668"
+  },
+  "original_wan_foundation": {
+    "repository": "Wan-AI/Wan2.2-TI2V-5B",
+    "revision": "921dbaf3f1674a56f47e83fb80a34bac8a8f203e",
+    "files": 12,
+    "bytes": 34201521212,
+    "all_manifest_hashes_match": true,
+    "actual_original_payload_rehashed": true,
+    "full_fresh_download_performed": false,
+    "raw_receipt_sha256": "37e973b4dfa28f5806cb5f8edee08a151f2fb0a9b904567e38aadc107683e006"
+  }
+}

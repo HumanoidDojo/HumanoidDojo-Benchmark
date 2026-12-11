@@ -1,0 +1,26 @@
+{
+  "XR1": {
+    "python": "3.11.18",
+    "mismatches": {}
+  },
+  "Psi0": {
+    "python": "3.11.18",
+    "mismatches": {}
+  },
+  "pi05": {
+    "python": "3.11.18",
+    "mismatches": {}
+  },
+  "FastWAM": {
+    "python": "3.11.18",
+    "mismatches": {}
+  },
+  "GR00T": {
+    "python": "3.12.16",
+    "mismatches": {}
+  },
+  "XiaomiXR1": {
+    "python": "3.11.18",
+    "mismatches": {}
+  }
+}

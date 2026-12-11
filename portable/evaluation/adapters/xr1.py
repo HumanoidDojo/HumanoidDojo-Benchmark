@@ -1,8 +1,8 @@
 """XR-1 adapter reusing the checkpoint-aware builder from the H01 runtime."""
-import importlib.util
 import json
 from pathlib import Path
 import sys
+from paths import path, load_path_relocated_module
 
 
 def create_policy(config):
@@ -13,11 +13,14 @@ class XR1Policy:
     def __init__(self, config):
         import numpy as np
         import torch
-        sys.path[:0] = ['/xr', '/xr/source', '/reference/deployment']
-        source = Path('/reference/deployment/policy_server.py')
-        spec = importlib.util.spec_from_file_location('accepted_xr1_builder', source)
-        accepted = importlib.util.module_from_spec(spec)
-        spec.loader.exec_module(accepted)
+        xr = path(config, 'xr', '/xr')
+        reference = path(config, 'reference', '/reference')
+        sys.path[:0] = [str(xr), str(xr/'source'), str(reference/'deployment')]
+        source = reference/'deployment/policy_server.py'
+        replacements = {'/xr': xr, '/reference': reference, '/checkpoint': Path(config['checkpoint'])}
+        if config.get('runtime_paths', {}).get('tokenizer'):
+            replacements['/xr/pretrained/paligemma-3b-pt-224'] = config['runtime_paths']['tokenizer']
+        accepted = load_path_relocated_module('accepted_xr1_builder', source, replacements)
         self.model, self.report = accepted.build()
         self.model.to('cuda').eval().requires_grad_(False)
         self.batch_size = config['parameters'].get('batch_size', 8)

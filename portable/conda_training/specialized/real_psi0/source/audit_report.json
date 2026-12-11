@@ -1,0 +1,37 @@
+{
+  "summary": {
+    "root": "/gaozt-test1/guoerxin/guobench/Dataset.v3/maching",
+    "status": "completed",
+    "errors": [],
+    "episodes": 160,
+    "frames": 158911,
+    "fps": 30
+  },
+  "tasks": {
+    "drawer_pick_toy": {
+      "episodes": 40,
+      "frames": 24695,
+      "files_checked": 168,
+      "fps": 30
+    },
+    "kneel_pick_toy_to_basket": {
+      "episodes": 40,
+      "frames": 33159,
+      "files_checked": 128,
+      "fps": 30
+    },
+    "place_cushion_on_chair": {
+      "episodes": 40,
+      "frames": 48305,
+      "files_checked": 145,
+      "fps": 30
+    },
+    "throw_trash_long_dis": {
+      "episodes": 40,
+      "frames": 52752,
+      "files_checked": 183,
+      "fps": 30
+    }
+  },
+  "checked_at": "2026-12-02T18:33:53+08:00"
+}

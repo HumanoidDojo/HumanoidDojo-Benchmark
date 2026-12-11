@@ -1,0 +1,154 @@
+{
+  "passed": true,
+  "model": "XiaomiXR1",
+  "group": "fivefinger_no_tactile",
+  "actual_completed_updates": 2,
+  "scheduler_steps": 40000,
+  "inference_optimizer_updates": 0,
+  "native_full_model_strict_load": {
+    "all_expected_keys_loaded": true,
+    "strict": true,
+    "tensors": 1135,
+    "parameter_elements": 5502875136,
+    "saved_values_dtypes_exact": true,
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "projection_expansion": false,
+    "foundation_weights_not_used": true,
+    "original_core_sha256": "c1ddb44748f1d1270a1bc8783ab6c448003aeff0b2bb851b9d14ff46e4bf49bf",
+    "original_core_path": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xiaomi_wuji_notac_after_2updates_v1/source/project/jobs/xiaomi_xr1_oden50_40k_20261130/code/xr1/mibot/models/VLA/XR1.py",
+    "actual_completed_updates": 2,
+    "scheduler_steps": 40000,
+    "state_dim": 72,
+    "physical_action_dim": 104,
+    "horizon": 30,
+    "precision": "Original OLD constructor and deploy load_model global BF16; original auto_cast forward",
+    "optimizer_updates": 0
+  },
+  "observations": [
+    {
+      "index": 0,
+      "prompt": "Walk forward to the oden cooker and turn left. Pinch the bamboo stick of the beef meatball skewer in the lower-right corner of the target compartment and lift it. Place it into the red paper tube on the right-hand side",
+      "raw_state_shape": [
+        72
+      ],
+      "raw_state_sha256": "16d769dd67d35c5a904b1b31c778e3c2c1a87325223675f947bcc47bd3d61a52",
+      "rgb_shape": [
+        480,
+        640,
+        3
+      ],
+      "rgb_sha256": "71ea9faf10df2088a8ec33c311e6989683a71b9942e0d02a9c7eda21ebac82a7",
+      "physical_action_shape": [
+        30,
+        104
+      ],
+      "finite": true,
+      "physical_action_absmax": 3.6047959327697754,
+      "physical_action_sha256": "7487bc81915d97c4970d507c5feb6e8d1315f270907148460a83a460cf5e98c6",
+      "same_input_same_noise_exact": true,
+      "repeated_max_abs_difference": 0.0,
+      "demonstrated_future_actions_passed_to_predictor": false
+    },
+    {
+      "index": 22656,
+      "prompt": "Walk forward to the grill and turn left. Grasp the bamboo stick of the rightmost sausage skewer. Lift the skewer off the sausage grill and place it in the tray on the right.",
+      "raw_state_shape": [
+        72
+      ],
+      "raw_state_sha256": "482aa0a2f28d7251c48f4722f6503902b53deb63443e9c81690326b177acb797",
+      "rgb_shape": [
+        480,
+        640,
+        3
+      ],
+      "rgb_sha256": "ca1f0d73d397814e595462e6d855408ef9de13bdb37550bccfd9f64f6e1e9949",
+      "physical_action_shape": [
+        30,
+        104
+      ],
+      "finite": true,
+      "physical_action_absmax": 3.5817837715148926,
+      "physical_action_sha256": "c9e7af5a915229decd8284d367587a79767d2f690afaedb3dad6c68556003e19",
+      "same_input_same_noise_exact": true,
+      "repeated_max_abs_difference": 0.0,
+      "demonstrated_future_actions_passed_to_predictor": false
+    },
+    {
+      "index": 56170,
+      "prompt": "Start in front of the short side of the counter. Pick up the dustpan with your left hand and the broom with your right hand. Turn around to your right and walk to the white table to the right of your initial facing direction. Sweep the white paper ball into the dustpan.",
+      "raw_state_shape": [
+        72
+      ],
+      "raw_state_sha256": "d8c4893ce538fdb88c5f172f9c0721cbabd9a7074d3449ebb63457ce1037c5b8",
+      "rgb_shape": [
+        480,
+        640,
+        3
+      ],
+      "rgb_sha256": "a70479029af20ea9b68e27e7014a0e88f74f81b439fb8075886f91ec4b3bd7c3",
+      "physical_action_shape": [
+        30,
+        104
+      ],
+      "finite": true,
+      "physical_action_absmax": 3.5817837715148926,
+      "physical_action_sha256": "6e10671ce426c222f3f2c4e66e8a76cf62d526dbab1cab20ebe2f914afd37ca8",
+      "same_input_same_noise_exact": true,
+      "repeated_max_abs_difference": 0.0,
+      "demonstrated_future_actions_passed_to_predictor": false
+    },
+    {
+      "index": 95797,
+      "prompt": "Walk forward to the coffee machine and turn left. Pinch a sugar cube from the bowl with your thumb and index finger, place it into the cup containing coffee, and release it.",
+      "raw_state_shape": [
+        72
+      ],
+      "raw_state_sha256": "70de9a77e8fd3af449768296c1a97c20ae8ffcc37a7e6b2cddfdd02f8ef4b46f",
+      "rgb_shape": [
+        480,
+        640,
+        3
+      ],
+      "rgb_sha256": "82b3817df8397fb3982351d59d6485efe8f8663443271e3e72629d1b65b83680",
+      "physical_action_shape": [
+        30,
+        104
+      ],
+      "finite": true,
+      "physical_action_absmax": 3.535759925842285,
+      "physical_action_sha256": "947d4659ec11d8a27ef3cb6400d2822a09fba8ac319c625f14448a028395b03d",
+      "same_input_same_noise_exact": true,
+      "repeated_max_abs_difference": 0.0,
+      "demonstrated_future_actions_passed_to_predictor": false
+    }
+  ],
+  "original_neural_generate_path": true,
+  "original_flow_steps": 5,
+  "augmentation": false,
+  "ground_truth_future_actions_input": false,
+  "original_full_native_state_and_action_dimensions_preserved": true,
+  "no_projection_expansion_or_random_missing_weights": true,
+  "model_parameter_versions_unchanged": true,
+  "foreign_venv_modules": {},
+  "physical_gpu": "1",
+  "visible_device_count": 1,
+  "gpu_name": "NVIDIA A800-SXM4-80GB",
+  "peak_allocated_bytes": 11073840640,
+  "peak_reserved_bytes": 11096031232,
+  "elapsed_seconds": 93.72774830460548,
+  "evidence_sha256": {
+    "loader": "36c477466b0aedf7c72f4cbcccba9fe49840fb2819745b06bfe5e0b1d865a9a8",
+    "verifier": "9496335d14af76ad0d0e170e58a888b2a0131ddd90147e64e1a290d87a5e6bab",
+    "model_config": "6207e92073f3f2317649fae5d1e01edfdf08ca7a38f4adbc821e55820157756a",
+    "normalization": "a70f8c53ac33d116ffe4f83d9dfb92d1e78244886e82e1376e4d533a3860be1a",
+    "native_integrity": "267e553cdc44b1a30dee4dd505f4c0795329bbcefdac2e4672f738728f8e0780",
+    "saved_physical_actions": "9041d4baa88e3fe2bb4b98f848377ec9ac1191d33c70847deb7d4ad7ca167a99"
+  },
+  "actions_artifact": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/xiaomi-wuji-notac-native-two-step-prediction-v1.actions.npz",
+  "full40000_training_accepted": false,
+  "closed_loop_evaluation": false,
+  "scoring": false,
+  "real_hardware_connected": false,
+  "scope": "Strict reconstruction of a real early-stop native export and four real-observation physical action forwards; not long training or closed-loop scoring."
+}

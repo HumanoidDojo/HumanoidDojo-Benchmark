@@ -25,7 +25,7 @@ def pinned_requirements(model):
 
 def installation_plan(model, project, conda, wheelhouse=None, offline=False, clone=None):
     profile = PROFILES[model]
-    prefix = project / 'envs' / ('h10-' + model.lower())
+    prefix = project / 'envs' / model.lower()
     py = prefix / 'bin/python'
     create = [conda, 'create', '-y', '--copy', '--prefix', str(prefix)]
     if offline:
@@ -38,20 +38,29 @@ def installation_plan(model, project, conda, wheelhouse=None, offline=False, clo
     base = [str(py), '-I', '-m', 'pip', 'install', '--no-deps', '--no-build-isolation']
     if offline:
         base += ['--no-index']
-    else:
-        base += ['--extra-index-url', profile['torch_index']]
     if wheelhouse:
         base += ['--find-links', str(wheelhouse)]
     pins = pinned_requirements(model)
     build_names = {'pip', 'setuptools', 'wheel', 'packaging', 'ninja', 'psutil'}
     torch_names = {'torch', 'torchvision', 'torchaudio', 'torchcodec'}
     extension_names = {'deepspeed', 'flash-attn'}
+    vendor_names = {name for name in pins if name.startswith('tensorrt')}
     commands = [create]
-    for names in [build_names, set(pins) - build_names - torch_names - extension_names,
-                  torch_names, extension_names]:
+    for names in [build_names, set(pins) - build_names - torch_names - extension_names - vendor_names,
+                  torch_names, vendor_names, extension_names]:
         requirements = [f'{name}=={pins[name]}' for name in sorted(names) if name in pins]
         if requirements:
-            commands.append(base + requirements)
+            selected = list(base)
+            if names is torch_names and not offline:
+                selected += ['--extra-index-url', profile['torch_index']]
+            if names is vendor_names:
+                # NVIDIA source stubs fetch the pinned binary wheels through a
+                # PEP 517 backend. Disabling isolation here requires an absent
+                # wheel_stub.buildapi in an otherwise clean Conda prefix.
+                selected.remove('--no-build-isolation')
+                if not offline:
+                    selected += ['--extra-index-url', 'https://pypi.nvidia.com']
+            commands.append(selected + requirements)
     return prefix, commands
 
 
@@ -59,6 +68,21 @@ def patch_deepspeed(prefix):
     script = ROOT / 'portable/conda_training/patch_deepspeed.py'
     subprocess.run([str(prefix / 'bin/python'), '-I', str(script),
                     '--receipt', str(prefix / 'deepspeed-patch.json')], check=True)
+
+
+def cuda_build_environment(env, cuda_home):
+    """Expose NVIDIA Conda's target layout to host C++ and linker tools."""
+    env = dict(env)
+    home = Path(cuda_home)
+    includes = [home/'include', home/'targets/x86_64-linux/include']
+    libraries = [home/'lib64', home/'lib', home/'targets/x86_64-linux/lib']
+    for key, paths in [('CPATH', includes), ('LIBRARY_PATH', libraries)]:
+        values = [str(path) for path in paths if path.is_dir()]
+        if env.get(key):
+            values.append(env[key])
+        if values:
+            env[key] = os.pathsep.join(values)
+    return env
 
 
 def install(model, args):
@@ -73,19 +97,24 @@ def install(model, args):
     if shutil.which(args.conda) is None:
         raise ValueError('Conda is not on PATH; install Miniconda or pass --conda /path/to/conda')
     marker = prefix / '.dojo-setup.json'
-    if prefix.exists():
-        if not args.resume or not marker.is_file() or json.loads(marker.read_text())['model'] != model:
-            raise ValueError('Environment exists. Use a new --project, or --resume this installer\'s own prefix.')
-    else:
+    if prefix.exists() and (not args.resume or not marker.is_file() or json.loads(marker.read_text())['model'] != model):
+        raise ValueError('Environment exists. Use a new --project, or --resume this installer\'s own prefix.')
+    install_env = dict(os.environ)
+    cache = project / 'runs/.cache/training-install' / model.lower()
+    for key, directory in [('TMPDIR', cache/'tmp'), ('PIP_CACHE_DIR', cache/'pip')]:
+        install_env[key] = install_env.get(key) or str(directory)
+        Path(install_env[key]).expanduser().mkdir(parents=True, exist_ok=True)
+    if not prefix.exists():
         prefix.parent.mkdir(parents=True, exist_ok=True)
-        subprocess.run(commands[0], check=True)
+        subprocess.run(commands[0], env=install_env, check=True)
         marker.write_text(json.dumps({'model': model, 'status': 'created'}) + '\n')
-    env = dict(os.environ, CUDA_HOME=str(args.cuda_home.resolve() if args.cuda_home else prefix),
+    env = dict(install_env, CUDA_HOME=str(args.cuda_home.resolve() if args.cuda_home else prefix),
                PATH=str(prefix / 'bin') + ':' + os.environ.get('PATH', ''),
                DS_BUILD_OPS='0', FLASH_ATTENTION_FORCE_BUILD='TRUE',
                MAX_JOBS=os.environ.get('MAX_JOBS', '4'), PYTHONNOUSERSITE='1')
     for key in ['PYTHONPATH', 'PYTHONHOME', 'VIRTUAL_ENV', 'LD_PRELOAD']:
         env.pop(key, None)
+    env = cuda_build_environment(env, env['CUDA_HOME'])
     for command in commands[1:]:
         subprocess.run(command, env=env, check=True)
     if PROFILES[model]['deepspeed_patch']:

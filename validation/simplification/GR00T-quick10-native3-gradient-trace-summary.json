@@ -1,0 +1,279 @@
+{
+  "schema": "gr00t-ten-episode-three-update-read-only-gradient-trace-v1",
+  "ranks": [
+    {
+      "rank": "rank0.jsonl",
+      "lr": [
+        0.0,
+        5.0000000000000004e-08,
+        1.0000000000000001e-07
+      ],
+      "first_cnn_gradient_norm_max": 0.0,
+      "encoder_output_gradient_norm_max": 4.086965432748002e-08,
+      "fusion_output_gradient_norm_max": 0.12860029935836792,
+      "fusion_output_weight_change": 1.5087425708770752e-07,
+      "encoder_weight_change_max": 0.0,
+      "global_step_counters": [
+        {
+          "global_steps": 1,
+          "micro_steps": 1,
+          "skipped_steps": 0
+        },
+        {
+          "global_steps": 2,
+          "micro_steps": 2,
+          "skipped_steps": 0
+        },
+        {
+          "global_steps": 3,
+          "micro_steps": 3,
+          "skipped_steps": 0
+        }
+      ],
+      "tactile_nonzero_forward_calls": 0
+    },
+    {
+      "rank": "rank1.jsonl",
+      "lr": [
+        0.0,
+        5.0000000000000004e-08,
+        1.0000000000000001e-07
+      ],
+      "first_cnn_gradient_norm_max": 0.0,
+      "encoder_output_gradient_norm_max": 4.086965432748002e-08,
+      "fusion_output_gradient_norm_max": 0.12860029935836792,
+      "fusion_output_weight_change": 1.5087425708770752e-07,
+      "encoder_weight_change_max": 0.0,
+      "global_step_counters": [
+        {
+          "global_steps": 1,
+          "micro_steps": 1,
+          "skipped_steps": 0
+        },
+        {
+          "global_steps": 2,
+          "micro_steps": 2,
+          "skipped_steps": 0
+        },
+        {
+          "global_steps": 3,
+          "micro_steps": 3,
+          "skipped_steps": 0
+        }
+      ],
+      "tactile_nonzero_forward_calls": 0
+    },
+    {
+      "rank": "rank2.jsonl",
+      "lr": [
+        0.0,
+        5.0000000000000004e-08,
+        1.0000000000000001e-07
+      ],
+      "first_cnn_gradient_norm_max": 0.0,
+      "encoder_output_gradient_norm_max": 4.086965432748002e-08,
+      "fusion_output_gradient_norm_max": 0.12860029935836792,
+      "fusion_output_weight_change": 1.5087425708770752e-07,
+      "encoder_weight_change_max": 0.0,
+      "global_step_counters": [
+        {
+          "global_steps": 1,
+          "micro_steps": 1,
+          "skipped_steps": 0
+        },
+        {
+          "global_steps": 2,
+          "micro_steps": 2,
+          "skipped_steps": 0
+        },
+        {
+          "global_steps": 3,
+          "micro_steps": 3,
+          "skipped_steps": 0
+        }
+      ],
+      "tactile_nonzero_forward_calls": 0
+    },
+    {
+      "rank": "rank3.jsonl",
+      "lr": [
+        0.0,
+        5.0000000000000004e-08,
+        1.0000000000000001e-07
+      ],
+      "first_cnn_gradient_norm_max": 0.0,
+      "encoder_output_gradient_norm_max": 4.086965432748002e-08,
+      "fusion_output_gradient_norm_max": 0.12860029935836792,
+      "fusion_output_weight_change": 1.5087425708770752e-07,
+      "encoder_weight_change_max": 0.0,
+      "global_step_counters": [
+        {
+          "global_steps": 1,
+          "micro_steps": 1,
+          "skipped_steps": 0
+        },
+        {
+          "global_steps": 2,
+          "micro_steps": 2,
+          "skipped_steps": 0
+        },
+        {
+          "global_steps": 3,
+          "micro_steps": 3,
+          "skipped_steps": 0
+        }
+      ],
+      "tactile_nonzero_forward_calls": 0
+    },
+    {
+      "rank": "rank4.jsonl",
+      "lr": [
+        0.0,
+        5.0000000000000004e-08,
+        1.0000000000000001e-07
+      ],
+      "first_cnn_gradient_norm_max": 0.0,
+      "encoder_output_gradient_norm_max": 4.086965432748002e-08,
+      "fusion_output_gradient_norm_max": 0.12860029935836792,
+      "fusion_output_weight_change": 1.5087425708770752e-07,
+      "encoder_weight_change_max": 0.0,
+      "global_step_counters": [
+        {
+          "global_steps": 1,
+          "micro_steps": 1,
+          "skipped_steps": 0
+        },
+        {
+          "global_steps": 2,
+          "micro_steps": 2,
+          "skipped_steps": 0
+        },
+        {
+          "global_steps": 3,
+          "micro_steps": 3,
+          "skipped_steps": 0
+        }
+      ],
+      "tactile_nonzero_forward_calls": 0
+    },
+    {
+      "rank": "rank5.jsonl",
+      "lr": [
+        0.0,
+        5.0000000000000004e-08,
+        1.0000000000000001e-07
+      ],
+      "first_cnn_gradient_norm_max": 0.0,
+      "encoder_output_gradient_norm_max": 4.086965432748002e-08,
+      "fusion_output_gradient_norm_max": 0.12860029935836792,
+      "fusion_output_weight_change": 1.5087425708770752e-07,
+      "encoder_weight_change_max": 0.0,
+      "global_step_counters": [
+        {
+          "global_steps": 1,
+          "micro_steps": 1,
+          "skipped_steps": 0
+        },
+        {
+          "global_steps": 2,
+          "micro_steps": 2,
+          "skipped_steps": 0
+        },
+        {
+          "global_steps": 3,
+          "micro_steps": 3,
+          "skipped_steps": 0
+        }
+      ],
+      "tactile_nonzero_forward_calls": 0
+    },
+    {
+      "rank": "rank6.jsonl",
+      "lr": [
+        0.0,
+        5.0000000000000004e-08,
+        1.0000000000000001e-07
+      ],
+      "first_cnn_gradient_norm_max": 0.0,
+      "encoder_output_gradient_norm_max": 4.086965432748002e-08,
+      "fusion_output_gradient_norm_max": 0.12860029935836792,
+      "fusion_output_weight_change": 1.5087425708770752e-07,
+      "encoder_weight_change_max": 0.0,
+      "global_step_counters": [
+        {
+          "global_steps": 1,
+          "micro_steps": 1,
+          "skipped_steps": 0
+        },
+        {
+          "global_steps": 2,
+          "micro_steps": 2,
+          "skipped_steps": 0
+        },
+        {
+          "global_steps": 3,
+          "micro_steps": 3,
+          "skipped_steps": 0
+        }
+      ],
+      "tactile_nonzero_forward_calls": 0
+    },
+    {
+      "rank": "rank7.jsonl",
+      "lr": [
+        0.0,
+        5.0000000000000004e-08,
+        1.0000000000000001e-07
+      ],
+      "first_cnn_gradient_norm_max": 0.0,
+      "encoder_output_gradient_norm_max": 4.086965432748002e-08,
+      "fusion_output_gradient_norm_max": 0.12860029935836792,
+      "fusion_output_weight_change": 1.5087425708770752e-07,
+      "encoder_weight_change_max": 0.0,
+      "global_step_counters": [
+        {
+          "global_steps": 1,
+          "micro_steps": 1,
+          "skipped_steps": 0
+        },
+        {
+          "global_steps": 2,
+          "micro_steps": 2,
+          "skipped_steps": 0
+        },
+        {
+          "global_steps": 3,
+          "micro_steps": 3,
+          "skipped_steps": 0
+        }
+      ],
+      "tactile_nonzero_forward_calls": 0
+    }
+  ],
+  "raw_evidence": "validation/simplification/GR00T-quick10-native3-gradient-trace-raw.json",
+  "raw_sha256": "3d4ed8535185e925ad1a2fb00c3a01795b08890e45fc5af44d6188ee85bc6b42",
+  "original_model_loss_optimizer_scheduler_source_unchanged": true,
+  "original_train_end_assertion_failed": true,
+  "passed": false,
+  "conclusion": "The original loader returns a sequential DataLoader and does not use the defined BalancedSampler override. All actually traced tactile tensors in the first three updates are zero; the selected episode starts before contact. Fusion output weights receive gradients/updates, but first CNN gradients and encoder updates remain zero, so the preserved native health assertion fails.",
+  "limits": "Shows where gradients stop in this three-update run; does not uniquely establish the numerical mechanism farther inside the CNN or prove before/after equivalence. Post-ZeRO raw optimizer parameter-ID membership is not a valid coverage test; the original pre-wrapping optimizer_coverage.json passes and is retained.",
+  "actual_model_tactile_inputs_all_zero": true,
+  "original_loader_behavior": {
+    "source": "portable/conda_training/specialized/native_v4/source/dependencies/groot/gr00t/experiment/trainer.py",
+    "sha256": "10701c09cb0aacae75f8d9a764d0e83bdddef5b06c8126152cad8b6d7b4a1616",
+    "method": "Gr00tTrainer.get_train_dataloader",
+    "behavior": "Direct DataLoader without sampler/shuffle; does not invoke the subclass _get_train_sampler override",
+    "sampler_changed": false
+  },
+  "source_episode_prefix": {
+    "fivefinger": {
+      "frames_0_to_47_all_zero": true,
+      "first_contact_frame": 306
+    },
+    "gripper": {
+      "frames_0_to_47_all_zero": true,
+      "first_contact_frame": 761
+    }
+  },
+  "earlier_balanced_sampler_reconstruction_was_actual_training_order": false
+}

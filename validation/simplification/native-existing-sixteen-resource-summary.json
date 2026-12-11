@@ -1,0 +1,455 @@
+{
+  "schema": "humanoiddojo-native-sixteen-resource-summary-v1",
+  "expected_cases": 16,
+  "actual_expected_payload_paths_present": 10,
+  "notes": [
+    "Five required FastWAM/Xiaomi Wu/gripper weight files are actually absent, not inferred present from a transfer list.",
+    "GR00T Real has an older40000 candidate requiring independent source/shape admission; no automatic replacement of native-v4 source.",
+    "FastWAM Real has a verified independent copy receipt and result40000 rather than EXPORT_MANIFEST.",
+    "GR original40k export train.py differs from restored host only by the added resume get_train_dataloader override; exact byte comparison stays false."
+  ],
+  "cases": [
+    {
+      "model": "FastWAM",
+      "group": "gripper_tactile",
+      "weight": "/gaozt-test1/guoerxin/guobench/alt/FastWAM/v4_20runs_20261205/gripper_tactile/q-v4-40545ef4eafe-r02/checkpoints/weights/step_040000.pt",
+      "weight_exists": true,
+      "status": "existing_export_not_yet_neural_verified",
+      "result_step": 40000,
+      "result_passed": true,
+      "specification": {
+        "model": "FastWAM",
+        "group": "gripper_tactile",
+        "state": 46,
+        "action": 78,
+        "horizon": 32,
+        "fps": 50,
+        "shape": [
+          2,
+          1,
+          3,
+          11
+        ],
+        "tactile": true,
+        "episodes": 200,
+        "view": "/pfs/workspace/benchmark/guobench_v4_16runs_20261205/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/gripper_50hz",
+        "architecture": "Bench2Dex_post_DiT_residual"
+      },
+      "tensor_headers": null,
+      "source_exact_count": 12,
+      "source_checked_count": 12,
+      "copy_receipt": null,
+      "older_source_candidate": null
+    },
+    {
+      "model": "FastWAM",
+      "group": "fivefinger_tactile",
+      "weight": "/gaozt-test1/guoerxin/guobench/alt/FastWAM/v4_20runs_20261205/fivefinger_tactile/q-v4-114252fc32eb-r01/checkpoints/weights/step_040000.pt",
+      "weight_exists": false,
+      "status": "missing_actual_payload",
+      "result_step": null,
+      "result_passed": null,
+      "specification": null,
+      "tensor_headers": null,
+      "source_exact_count": null,
+      "source_checked_count": null,
+      "copy_receipt": null,
+      "older_source_candidate": null
+    },
+    {
+      "model": "FastWAM",
+      "group": "fivefinger_no_tactile",
+      "weight": "/gaozt-test1/guoerxin/guobench/alt/FastWAM/v4_20runs_20261205/fivefinger_no_tactile/q-v4-e2b834ed8415-r01/checkpoints/weights/step_040000.pt",
+      "weight_exists": false,
+      "status": "missing_actual_payload",
+      "result_step": null,
+      "result_passed": null,
+      "specification": null,
+      "tensor_headers": null,
+      "source_exact_count": null,
+      "source_checked_count": null,
+      "copy_receipt": null,
+      "older_source_candidate": null
+    },
+    {
+      "model": "FastWAM",
+      "group": "real_robot",
+      "weight": "/gaozt-test1/guoerxin/guobench/alt/FastWAM/v4_20runs_20261205/real_robot/q-real-fastwam-20261205-r01/checkpoints/weights/step_040000.pt",
+      "weight_exists": true,
+      "status": "existing_result_and_independent_copy_receipt_not_yet_neural_verified",
+      "result_step": 40000,
+      "result_passed": true,
+      "specification": {
+        "model": "FastWAM",
+        "group": "real_robot",
+        "state": 46,
+        "action": 78,
+        "horizon": 32,
+        "fps": 30,
+        "shape": null,
+        "tactile": false,
+        "episodes": 200,
+        "view": "/gaozt-test1/guoerxin/guobench/jobs/real_priority_3models_20261205/data/real_30hz",
+        "architecture": "native_policy_without_tactile"
+      },
+      "tensor_headers": null,
+      "source_exact_count": null,
+      "source_checked_count": null,
+      "copy_receipt": {
+        "path": "/gaozt-test1/guoerxin/guobench/alt/FastWAM/v4_20runs_20261205/real_robot/q-real-fastwam-20261205-r01/fastwam_real_copy_receipt.json",
+        "sha256": "f414cc91c9a5a8e3fa43260be4cc2aa0b4e8caea7522c12d11c3e69cbd1743e0",
+        "optimizer_step": 40000,
+        "state": "verified",
+        "bytes": 12042337785,
+        "sha256_equal": true,
+        "destination_sha256": "6311e022f7413977854f4e3f04d5ab0c91543cefd27f56c20e76b12032e39fbc"
+      },
+      "older_source_candidate": null
+    },
+    {
+      "model": "XiaomiXR1",
+      "group": "gripper_tactile",
+      "weight": "/gaozt-test1/guoerxin/guobench/alt/Xiaomi-Robotics-1/v4_20runs_20261205/gripper_tactile/q-v4-b4f1bb012182-r02/final_model/model_states.pt",
+      "weight_exists": false,
+      "status": "missing_actual_payload",
+      "result_step": null,
+      "result_passed": null,
+      "specification": null,
+      "tensor_headers": null,
+      "source_exact_count": null,
+      "source_checked_count": null,
+      "copy_receipt": null,
+      "older_source_candidate": null
+    },
+    {
+      "model": "XiaomiXR1",
+      "group": "fivefinger_tactile",
+      "weight": "/gaozt-test1/guoerxin/guobench/alt/Xiaomi-Robotics-1/v4_20runs_20261205/fivefinger_tactile/q-v4-f3206145d824-r02/final_model/model_states.pt",
+      "weight_exists": false,
+      "status": "missing_actual_payload",
+      "result_step": null,
+      "result_passed": null,
+      "specification": null,
+      "tensor_headers": null,
+      "source_exact_count": null,
+      "source_checked_count": null,
+      "copy_receipt": null,
+      "older_source_candidate": null
+    },
+    {
+      "model": "XiaomiXR1",
+      "group": "fivefinger_no_tactile",
+      "weight": "/gaozt-test1/guoerxin/guobench/alt/Xiaomi-Robotics-1/v4_20runs_20261205/fivefinger_no_tactile/q-v4-74d89c717dad-r02/final_model/model_states.pt",
+      "weight_exists": false,
+      "status": "missing_actual_payload",
+      "result_step": null,
+      "result_passed": null,
+      "specification": null,
+      "tensor_headers": null,
+      "source_exact_count": null,
+      "source_checked_count": null,
+      "copy_receipt": null,
+      "older_source_candidate": null
+    },
+    {
+      "model": "XiaomiXR1",
+      "group": "real_robot",
+      "weight": "/gaozt-test1/guoerxin/guobench/alt/Xiaomi-Robotics-1/v4_20runs_20261205/real_robot/q-real-1d81a1ca307c-r02/final_model/model_states.pt",
+      "weight_exists": true,
+      "status": "existing_export_not_yet_neural_verified",
+      "result_step": 40000,
+      "result_passed": true,
+      "specification": {
+        "model": "XiaomiXR1",
+        "group": "real_robot",
+        "state": 46,
+        "action": 78,
+        "horizon": 30,
+        "fps": 30,
+        "shape": null,
+        "tactile": false,
+        "episodes": 200,
+        "view": "/gaozt-test1/guoerxin/guobench/jobs/real_priority_3models_20261205/data/real_30hz",
+        "architecture": "native_policy_without_tactile"
+      },
+      "tensor_headers": null,
+      "source_exact_count": 8,
+      "source_checked_count": 8,
+      "copy_receipt": null,
+      "older_source_candidate": null
+    },
+    {
+      "model": "pi05",
+      "group": "gripper_tactile",
+      "weight": "/gaozt-test1/guoerxin/guobench/alt/pi05/v4_20runs_20261205/gripper_tactile/q-v4-69b08c73b6ec-r03/checkpoints/40000/params",
+      "weight_exists": true,
+      "status": "existing_export_not_yet_neural_verified",
+      "result_step": 40000,
+      "result_passed": true,
+      "specification": {
+        "model": "pi05",
+        "group": "gripper_tactile",
+        "state": 46,
+        "action": 78,
+        "horizon": 16,
+        "fps": 50,
+        "shape": [
+          2,
+          1,
+          3,
+          11
+        ],
+        "tactile": true,
+        "episodes": 200,
+        "view": "/pfs/workspace/benchmark/guobench_v4_16runs_20261205/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/gripper_50hz",
+        "architecture": "Bench2Dex_post_DiT_residual"
+      },
+      "tensor_headers": null,
+      "source_exact_count": 54,
+      "source_checked_count": 54,
+      "copy_receipt": null,
+      "older_source_candidate": null
+    },
+    {
+      "model": "pi05",
+      "group": "fivefinger_tactile",
+      "weight": "/gaozt-test1/guoerxin/guobench/alt/pi05/v4_20runs_20261205/fivefinger_tactile/q-v4-492173d21a5f-r03/checkpoints/40000/params",
+      "weight_exists": true,
+      "status": "existing_export_not_yet_neural_verified",
+      "result_step": 40000,
+      "result_passed": true,
+      "specification": {
+        "model": "pi05",
+        "group": "fivefinger_tactile",
+        "state": 72,
+        "action": 104,
+        "horizon": 16,
+        "fps": 50,
+        "shape": [
+          2,
+          1,
+          24,
+          32
+        ],
+        "tactile": true,
+        "episodes": 200,
+        "view": "/pfs/workspace/benchmark/guobench_v4_16runs_20261205/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz",
+        "architecture": "Bench2Dex_post_DiT_residual"
+      },
+      "tensor_headers": null,
+      "source_exact_count": 54,
+      "source_checked_count": 54,
+      "copy_receipt": null,
+      "older_source_candidate": null
+    },
+    {
+      "model": "pi05",
+      "group": "fivefinger_no_tactile",
+      "weight": "/gaozt-test1/guoerxin/guobench/alt/pi05/v4_20runs_20261205/fivefinger_no_tactile/q-v4-5523660793e9-r03/checkpoints/40000/params",
+      "weight_exists": true,
+      "status": "existing_export_not_yet_neural_verified",
+      "result_step": 40000,
+      "result_passed": true,
+      "specification": {
+        "model": "pi05",
+        "group": "fivefinger_no_tactile",
+        "state": 72,
+        "action": 104,
+        "horizon": 16,
+        "fps": 50,
+        "shape": [
+          2,
+          1,
+          24,
+          32
+        ],
+        "tactile": false,
+        "episodes": 200,
+        "view": "/pfs/workspace/benchmark/guobench_v4_16runs_20261205/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz",
+        "architecture": "Bench2Dex_post_DiT_residual"
+      },
+      "tensor_headers": null,
+      "source_exact_count": 54,
+      "source_checked_count": 54,
+      "copy_receipt": null,
+      "older_source_candidate": null
+    },
+    {
+      "model": "pi05",
+      "group": "real_robot",
+      "weight": "/gaozt-test1/guoerxin/guobench/alt/pi05/v4_20runs_20261205/real_robot/q-real-0432e2fd1d45-r02/checkpoints/40000/params",
+      "weight_exists": true,
+      "status": "existing_export_not_yet_neural_verified",
+      "result_step": 40000,
+      "result_passed": true,
+      "specification": {
+        "model": "pi05",
+        "group": "real_robot",
+        "state": 46,
+        "action": 78,
+        "horizon": 16,
+        "fps": 30,
+        "shape": null,
+        "tactile": false,
+        "episodes": 200,
+        "view": "/gaozt-test1/guoerxin/guobench/jobs/real_priority_3models_20261205/data/real_30hz",
+        "architecture": "native_policy_without_tactile"
+      },
+      "tensor_headers": null,
+      "source_exact_count": 6,
+      "source_checked_count": 6,
+      "copy_receipt": null,
+      "older_source_candidate": null
+    },
+    {
+      "model": "GR00T",
+      "group": "gripper_tactile",
+      "weight": "/gaozt-test1/guoerxin/guobench/alt/GR00T-N1.7-3B/v4_20runs_20261205/gripper_tactile/q-v4-f0a69f311054-r01/final_model",
+      "weight_exists": true,
+      "status": "existing_export_not_yet_neural_verified",
+      "result_step": 40000,
+      "result_passed": true,
+      "specification": {
+        "model": "GR00T",
+        "group": "gripper_tactile",
+        "state": 46,
+        "action": 78,
+        "horizon": 64,
+        "fps": 50,
+        "shape": [
+          2,
+          1,
+          3,
+          11
+        ],
+        "tactile": true,
+        "episodes": 200,
+        "view": "/pfs/workspace/benchmark/guobench_v4_16runs_20261205/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/gripper_50hz",
+        "architecture": "Bench2Dex_post_DiT_residual"
+      },
+      "tensor_headers": {
+        "tensor_count": 1049,
+        "dtype_counts": {
+          "BF16": 1049
+        },
+        "encoder_keys": 10,
+        "fusion_keys": 8,
+        "complete_index_keys_match": true
+      },
+      "source_exact_count": 9,
+      "source_checked_count": 10,
+      "copy_receipt": null,
+      "older_source_candidate": null
+    },
+    {
+      "model": "GR00T",
+      "group": "fivefinger_tactile",
+      "weight": "/gaozt-test1/guoerxin/guobench/alt/GR00T-N1.7-3B/v4_20runs_20261205/fivefinger_tactile/q-v4-33dae310f7b6-r01/final_model",
+      "weight_exists": true,
+      "status": "existing_export_not_yet_neural_verified",
+      "result_step": 40000,
+      "result_passed": true,
+      "specification": {
+        "model": "GR00T",
+        "group": "fivefinger_tactile",
+        "state": 72,
+        "action": 104,
+        "horizon": 64,
+        "fps": 50,
+        "shape": [
+          2,
+          1,
+          24,
+          32
+        ],
+        "tactile": true,
+        "episodes": 200,
+        "view": "/pfs/workspace/benchmark/guobench_v4_16runs_20261205/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz",
+        "architecture": "Bench2Dex_post_DiT_residual"
+      },
+      "tensor_headers": {
+        "tensor_count": 1049,
+        "dtype_counts": {
+          "BF16": 1049
+        },
+        "encoder_keys": 10,
+        "fusion_keys": 8,
+        "complete_index_keys_match": true
+      },
+      "source_exact_count": 9,
+      "source_checked_count": 10,
+      "copy_receipt": null,
+      "older_source_candidate": null
+    },
+    {
+      "model": "GR00T",
+      "group": "fivefinger_no_tactile",
+      "weight": "/gaozt-test1/guoerxin/guobench/alt/GR00T-N1.7-3B/v4_20runs_20261205/fivefinger_no_tactile/q-v4-5bc38b402263-r01/final_model",
+      "weight_exists": true,
+      "status": "existing_export_not_yet_neural_verified",
+      "result_step": 40000,
+      "result_passed": true,
+      "specification": {
+        "model": "GR00T",
+        "group": "fivefinger_no_tactile",
+        "state": 72,
+        "action": 104,
+        "horizon": 64,
+        "fps": 50,
+        "shape": [
+          2,
+          1,
+          24,
+          32
+        ],
+        "tactile": false,
+        "episodes": 200,
+        "view": "/pfs/workspace/benchmark/guobench_v4_16runs_20261205/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz",
+        "architecture": "Bench2Dex_post_DiT_residual"
+      },
+      "tensor_headers": {
+        "tensor_count": 1031,
+        "dtype_counts": {
+          "BF16": 1031
+        },
+        "encoder_keys": 0,
+        "fusion_keys": 0,
+        "complete_index_keys_match": true
+      },
+      "source_exact_count": 9,
+      "source_checked_count": 10,
+      "copy_receipt": null,
+      "older_source_candidate": null
+    },
+    {
+      "model": "GR00T",
+      "group": "real_robot",
+      "weight": null,
+      "weight_exists": false,
+      "status": "missing_actual_payload",
+      "result_step": null,
+      "result_passed": null,
+      "specification": null,
+      "tensor_headers": null,
+      "source_exact_count": null,
+      "source_checked_count": null,
+      "copy_receipt": null,
+      "older_source_candidate": {
+        "path": "/gaozt-test1/guoerxin/guobench/alt/GR00T-N1.7-3B/realrobot_v3_20261202/real_robot/train40k_batch128_8gpu_q-4a8847a80aa64fc6-a1_di-20261104190854-nzbn5/final_model",
+        "exists": true,
+        "source_family": "realrobot_v3_20261202",
+        "automatically_admitted_as_native_v4": false,
+        "completion_validation": {
+          "status": "passed",
+          "final_step": 40000,
+          "weight_path": "/gaozt-test1/guoerxin/guobench/alt/GR00T-N1.7-3B/realrobot_v3_20261202/real_robot/train40k_batch128_8gpu_q-4a8847a80aa64fc6-a1_di-20261104190854-nzbn5/final_model",
+          "resume_state_saved": false,
+          "validated_at": "2026-12-03T10:23:09+08:00"
+        }
+      }
+    }
+  ],
+  "inventory": "native-existing-sixteen-artifact-inventory-v2.json",
+  "gpu_used": false,
+  "fresh_training_validated": false
+}

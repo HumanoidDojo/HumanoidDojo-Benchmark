@@ -45,9 +45,15 @@ def verify(path, row):
 def validate_model(model):
     if model.get('schema') != SCHEMA:
         raise ValueError('Expected model schema ' + SCHEMA)
-    for key in ('name', 'factory', 'image'):
+    for key in ('name', 'factory'):
         if not isinstance(model.get(key), str) or not model[key].strip():
             raise ValueError('Missing model field: ' + key)
+    suite = model.get('suite', 'Main')
+    if not isinstance(suite, str) or suite.lower() != 'main':
+        raise ValueError('This worker implements Main only; Dex/Tac/Real require their native suite adapters')
+    for key in ('image', 'policy_python'):
+        if key in model and (not isinstance(model[key], str) or not model[key].strip()):
+            raise ValueError('Invalid model field: ' + key)
     module, sep, factory = model['factory'].partition(':')
     if not sep or not factory.isidentifier() or not all(x.isidentifier() for x in module.split('.')):
         raise ValueError('factory must be an importable module:function')
@@ -96,6 +102,30 @@ def validate_deadline(seconds):
     if ticks < 1 or abs(ticks / CONTROL_HZ - seconds) > 1e-8:
         raise ValueError('max_seconds must align to a 50 Hz control tick')
     return ticks
+
+
+def validate_fastwam_timebase(spec, native_horizon, stride):
+    """Keep original stride5 and the actual stride1 native training contract."""
+    if type(stride) is not int or stride not in (1, 5) or native_horizon != 32:
+        raise ValueError('FastWAM requires 32 native actions with declared training stride 1 or 5')
+    if (spec['action_rate_hz'], spec['action_horizon'], spec['state_dim']) != (50, 32*stride, 43):
+        raise ValueError('FastWAM action horizon must equal 32 times its saved training stride')
+    return stride
+
+
+def native_training_contract(manifest):
+    """Read the actual training clock; never infer it from a historical preset."""
+    name, fps, horizon = manifest.get('model'), manifest.get('fps'), manifest.get('action_horizon')
+    rates = {'XR1': (50,), 'Psi0': (30,), 'pi05': (50,), 'GR00T': (50,),
+             'FastWAM': (50,), 'XiaomiXR1': (30, 50)}
+    if name not in rates or type(fps) is not int or fps not in rates[name]:
+        raise ValueError('Unsupported saved native training frame rate for '+str(name))
+    if type(horizon) is not int or not 1 <= horizon <= 1000:
+        raise ValueError('Training manifest must declare its action_horizon')
+    fixed = {'XR1': 30, 'Psi0': 30, 'XiaomiXR1': 30, 'GR00T': 40, 'FastWAM': 32}
+    if name in fixed and horizon != fixed[name]:
+        raise ValueError(str(name)+' evaluator requires the native saved horizon '+str(fixed[name]))
+    return fps, horizon
 
 
 def action_indices(rate, horizon, ticks=10):

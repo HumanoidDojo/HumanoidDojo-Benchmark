@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "initial_state_version": "english-assets",
+  "task_id": "S04",
+  "trial": 0,
+  "physics_steps": 40,
+  "original_control_exact": {
+    "qpos": true,
+    "qvel": true,
+    "qacc_warmstart": true,
+    "ctrl": true,
+    "actuator_force": true,
+    "qfrc_constraint": true,
+    "cfrc_ext": true,
+    "command219": true,
+    "token64": true
+  },
+  "live_replay_exact_except_episode_uuid": true,
+  "wrong_default_bank_rejected": true,
+  "formal_denominator": 0,
+  "vla_used": false,
+  "gpu_used": false,
+  "scope": "New true-HF S04 initial bank, two CPU SONIC ticks, same-bank original control and stage-replay comparison. Not VLA/renderer or formal SR."
+}

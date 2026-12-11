@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "source": "portable/conda_training/specialized/native_v4/source/dependencies/groot/gr00t/policy/gr00t_policy.py",
+  "sha256": "0d7c7c82513db4f891fcd5d6fb49d270c2a52f00d9baf8956e0f68a821035448",
+  "restored_original_source_identity_verified": true,
+  "model_to_line": 111,
+  "original_statement": "model.to(device=device, dtype=torch.bfloat16)",
+  "all_model_parameters_and_buffers_cast": true,
+  "nonpersistent_buffers_included": true,
+  "inference_precision_reference": "Original OLD Gr00tPolicy.__init__; native-v4 strict adapter follows same full-module BF16 cast",
+  "training_autocast_equivalence_claim": false,
+  "new_gpu_run": false,
+  "prior_prediction_report_unchanged": true
+}

@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "id": "XR1-wuji-noTac-original-profile-r02",
+      "path": "/gaozt-test1/guoerxin/guobench/alt/XR-1/dex_fourtask_20261201/xr1_no_tactile_50hz/r02/checkpoint-40000/pretrained_model/model.safetensors",
+      "bytes": 8283697312,
+      "sha256": "e889bd9f2d2e211b1a6ec69356bba80b511410bf62498fb50bb8cec93d6bb4e1",
+      "original_verified_sha256": "e889bd9f2d2e211b1a6ec69356bba80b511410bf62498fb50bb8cec93d6bb4e1",
+      "exact_equal": true
+    },
+    {
+      "id": "XR1-wuji-Tac-postdit-original-profile",
+      "path": "/gaozt-test1/guoerxin/guobench/jobs/psi0_xr1_bench2dex_smoke_20261204/formal_runs/xr1_20261203_180035_1646229/train/checkpoint-40000/pretrained_model/model.safetensors",
+      "bytes": 16593941344,
+      "sha256": "115421d226743caa58e79c5e40be3815c2b316b2616ee0612baa1b9aa2c54966",
+      "original_verified_sha256": "115421d226743caa58e79c5e40be3815c2b316b2616ee0612baa1b9aa2c54966",
+      "exact_equal": true
+    },
+    {
+      "id": "Psi0-wuji-noTac-original-profile-r01",
+      "path": "/gaozt-test1/guoerxin/guobench/alt/Psi0/dex_fourtask_20261201/psi0_no_tactile_30hz/r01/checkpoints/ckpt_40000/model.safetensors",
+      "bytes": 6958509736,
+      "sha256": "68d65a67a37941a29f230bfaf56cdb857afafa3234548865749b38881ecb1cc2",
+      "original_verified_sha256": "68d65a67a37941a29f230bfaf56cdb857afafa3234548865749b38881ecb1cc2",
+      "exact_equal": true
+    },
+    {
+      "id": "Psi0-wuji-Tac-concat-original-profile-r01",
+      "path": "/gaozt-test1/guoerxin/guobench/alt/Psi0/dex_fourtask_20261201/psi0_tactile_30hz/r01/checkpoints/ckpt_40000/model.safetensors",
+      "bytes": 6959713120,
+      "sha256": "04d91ea3ae2ee0883dc512bdd06ac022841af2adee58f1a29c47817078ddff22",
+      "original_verified_sha256": "04d91ea3ae2ee0883dc512bdd06ac022841af2adee58f1a29c47817078ddff22",
+      "exact_equal": true
+    },
+    {
+      "id": "Psi0-wuji-Tac-postdit-original-training",
+      "path": "/gaozt-test1/guoerxin/guobench/jobs/psi0_xr1_bench2dex_smoke_20261204/formal_runs/psi0_20261203_182744_2887327/train/checkpoints/ckpt_40000/model.safetensors",
+      "bytes": 6997512016,
+      "sha256": "b2b18c9ab0ebf8e53ecb5e5080003580ecad38213fedf228b1f41e32d5520ce3",
+      "original_verified_sha256": "b2b18c9ab0ebf8e53ecb5e5080003580ecad38213fedf228b1f41e32d5520ce3",
+      "exact_equal": true
+    }
+  ],
+  "gpu_used": false
+}

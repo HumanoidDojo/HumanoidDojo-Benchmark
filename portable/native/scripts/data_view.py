@@ -12,7 +12,7 @@ def create(source,target):
  for key,width in zip(ORDER,WIDTHS):
   s=mod['state'][key];assert s['end']-s['start']==width and s['original_key']=='observation.state'
   order.extend(range(s['start'],s['end']));new[key]=dict(start=offset,end=offset+width,original_key='observation.state');offset+=width
- assert len(set(order))==43 and info['total_episodes']==50
+ assert len(set(order))==43 and type(info['total_episodes']) is int and info['total_episodes']>0
  names=info['features']['observation.state']['names'];assert not any(names[i].startswith('gravity') for i in order)
  info['features']['observation.state'].update(shape=[43],names=[names[i] for i in order]);mod['state']=new;proof=[];rows=[]
  action_columns=[('motion_token','action.motion_token'),('left_hand_joints','teleop.left_hand_joints'),('right_hand_joints','teleop.right_hand_joints')]

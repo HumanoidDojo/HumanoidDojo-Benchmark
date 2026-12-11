@@ -1,0 +1,676 @@
+{
+  "schema": "humanoiddojo-restored-source-notice-review-v1",
+  "reviewed_utc": "2026-12-10T23:01:11.300031+00:00",
+  "scope": "Source-code attribution and retained license inventory only; excludes weights/datasets/vendor assets and is not hardware or numerical acceptance",
+  "original_license_notice_files": 123,
+  "all_original_license_notice_bytes_preserved": true,
+  "original_files": [
+    {
+      "path": "LICENSE",
+      "baseline_sha256": "33bc684d409a311d6e13efec25325b4ec629c946e82be847e317e26f0489a3b8",
+      "current_sha256": "33bc684d409a311d6e13efec25325b4ec629c946e82be847e317e26f0489a3b8"
+    },
+    {
+      "path": "benchmark/manifests/license-files.json",
+      "baseline_sha256": "0aa8e755cd1250e5c7a568ccf0fa6c7790d48dc1b9e36c44d8beb74a063ed865",
+      "current_sha256": "0aa8e755cd1250e5c7a568ccf0fa6c7790d48dc1b9e36c44d8beb74a063ed865"
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/LICENSE",
+      "baseline_sha256": "ecd08146e38bea71633224053365eb27cd999a49e77f9ced002fb16b4c921c9c",
+      "current_sha256": "ecd08146e38bea71633224053365eb27cd999a49e77f9ced002fb16b4c921c9c"
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/LICENSE",
+      "baseline_sha256": "c9c1d218bef6fa109218245e628fc7b15b0a11c2b2baee40a91626fdf661bc55",
+      "current_sha256": "c9c1d218bef6fa109218245e628fc7b15b0a11c2b2baee40a91626fdf661bc55"
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/real/teleop/robot_control/dex_retargeting/LICENSE",
+      "baseline_sha256": "9fe9a2d1a06b91db137b5f50ee4e3914b0b8c1df523b81bdd0a9d930e1ce6106",
+      "current_sha256": "9fe9a2d1a06b91db137b5f50ee4e3914b0b8c1df523b81bdd0a9d930e1ce6106"
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/src/h_rdt/LICENSE",
+      "baseline_sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04",
+      "current_sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04"
+    },
+    {
+      "path": "benchmark/sources/models/Psi0/src/openpi/LICENSE",
+      "baseline_sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1",
+      "current_sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1"
+    },
+    {
+      "path": "benchmark/sources/models/XR-1/source/LICENSE",
+      "baseline_sha256": "abafad282966e08882d2210a7696dfd34f38a422b87d642d05b5e13ff2b4679d",
+      "current_sha256": "abafad282966e08882d2210a7696dfd34f38a422b87d642d05b5e13ff2b4679d"
+    },
+    {
+      "path": "benchmark/sources/models/pi05/external/lerobot/LICENSE",
+      "baseline_sha256": "0583375a0ec642ec79c447781f34322b0cfa66baff31258214d040f1f6d86d7c",
+      "current_sha256": "0583375a0ec642ec79c447781f34322b0cfa66baff31258214d040f1f6d86d7c"
+    },
+    {
+      "path": "benchmark/sources/models/pi05/external/openpi/LICENSE",
+      "baseline_sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1",
+      "current_sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1"
+    },
+    {
+      "path": "benchmark/sources/models/pi05/external/openpi/LICENSE_GEMMA.txt",
+      "baseline_sha256": "3e2c24001f9ef57bf7ec959a3658fbb49cdad113cdf394c264da9d16f9bdd132",
+      "current_sha256": "3e2c24001f9ef57bf7ec959a3658fbb49cdad113cdf394c264da9d16f9bdd132"
+    },
+    {
+      "path": "docs/LICENSE-REVIEW.md",
+      "baseline_sha256": "15f91f86731546da1296aea2d2968231d348fa5295dd3402c8b417bc1b421e74",
+      "current_sha256": "15f91f86731546da1296aea2d2968231d348fa5295dd3402c8b417bc1b421e74"
+    },
+    {
+      "path": "docs/asset-license-review/IPD-NOTICE.txt",
+      "baseline_sha256": "e22ef0d075a2c23be2a7dc084027343b1278e6db3313be3a72701ebdcc88dab4",
+      "current_sha256": "e22ef0d075a2c23be2a7dc084027343b1278e6db3313be3a72701ebdcc88dab4"
+    },
+    {
+      "path": "portable/native/sources/fastwam-source/LICENSE",
+      "baseline_sha256": "8379dddfbbb1154ad9cc57f008f1f8d4a8d26c3de99bd6b36aa4d8067888aa92",
+      "current_sha256": "8379dddfbbb1154ad9cc57f008f1f8d4a8d26c3de99bd6b36aa4d8067888aa92"
+    },
+    {
+      "path": "portable/native/sources/groot-source/LICENSE",
+      "baseline_sha256": "93363510f62ce25ad1a47605b0b06ab335edd82f1a444531c58dd30b6e5a5a0c",
+      "current_sha256": "93363510f62ce25ad1a47605b0b06ab335edd82f1a444531c58dd30b6e5a5a0c"
+    },
+    {
+      "path": "portable/psi0/dependency-build/LICENSE",
+      "baseline_sha256": "33bc684d409a311d6e13efec25325b4ec629c946e82be847e317e26f0489a3b8",
+      "current_sha256": "33bc684d409a311d6e13efec25325b4ec629c946e82be847e317e26f0489a3b8"
+    },
+    {
+      "path": "portable/psi0/dependency-build/LICENSE-SOURCES.json",
+      "baseline_sha256": "58dcc240a1ccc9b582f67289d56b88f92be3185f3e25593a2c217a72099df576",
+      "current_sha256": "58dcc240a1ccc9b582f67289d56b88f92be3185f3e25593a2c217a72099df576"
+    },
+    {
+      "path": "portable/psi0/dependency-build/licenses/ANTLR4-LICENSE.txt",
+      "baseline_sha256": "b1b379fcaf3219593a4c433feb1b35c780bed23fafaae440b1ae2771a9521e3a",
+      "current_sha256": "b1b379fcaf3219593a4c433feb1b35c780bed23fafaae440b1ae2771a9521e3a"
+    },
+    {
+      "path": "portable/psi0/dependency-build/licenses/evdev-LICENSE",
+      "baseline_sha256": "55fd76d7b3f90d312f161d318631b93c58a0e69d662d07c4f5aca2c6c9ecc85e",
+      "current_sha256": "55fd76d7b3f90d312f161d318631b93c58a0e69d662d07c4f5aca2c6c9ecc85e"
+    },
+    {
+      "path": "portable/psi0/dependency-build/licenses/lerobot-LICENSE",
+      "baseline_sha256": "0583375a0ec642ec79c447781f34322b0cfa66baff31258214d040f1f6d86d7c",
+      "current_sha256": "0583375a0ec642ec79c447781f34322b0cfa66baff31258214d040f1f6d86d7c"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/h01-eval/assets/sonic/LICENSE",
+      "baseline_sha256": "24ab66be50d1aca4fc5e029ef76ce4ceaac6557ea21665caf4b140695a76ffee",
+      "current_sha256": "24ab66be50d1aca4fc5e029ef76ce4ceaac6557ea21665caf4b140695a76ffee"
+    },
+    {
+      "path": "portable/xr1_h01/runtime-template/runtime/xr1-assets/source/LICENSE",
+      "baseline_sha256": "abafad282966e08882d2210a7696dfd34f38a422b87d642d05b5e13ff2b4679d",
+      "current_sha256": "abafad282966e08882d2210a7696dfd34f38a422b87d642d05b5e13ff2b4679d"
+    },
+    {
+      "path": "resources/asset-notices.json",
+      "baseline_sha256": "4a8f2d831e06abc92662171daaaa6e04e8d99a02e42ba1088004ea3eb0e8da2e",
+      "current_sha256": "4a8f2d831e06abc92662171daaaa6e04e8d99a02e42ba1088004ea3eb0e8da2e"
+    },
+    {
+      "path": "runtime/scene-bundles/fivefinger-cpu/python/g1_wuji/tactile_assets/LICENSE_DexTaG",
+      "baseline_sha256": "c7e120676bda1f197f8091f3414763793433b937d3401ab5df731fb9b48a0851",
+      "current_sha256": "c7e120676bda1f197f8091f3414763793433b937d3401ab5df731fb9b48a0851"
+    },
+    {
+      "path": "runtime/scene-bundles/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/computer_printer_barcode_a01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "runtime/scene-bundles/full40-render-control/runtime_assets/humanoidbench/licenses/RoboCasa_LICENSE",
+      "baseline_sha256": "5da18670b3f00c59847b1ded9c28dee59940d963b1e03b528b0108d9c5a09885",
+      "current_sha256": "5da18670b3f00c59847b1ded9c28dee59940d963b1e03b528b0108d9c5a09885"
+    },
+    {
+      "path": "runtime/scene-bundles/full40-render-control/runtime_assets/humanoidbench/licenses/Unitree_LICENSE.txt",
+      "baseline_sha256": "84aac59fd3246e3ddc49d1387644e8fcf43b0def4f0b9fe687f372e90446df2d",
+      "current_sha256": "84aac59fd3246e3ddc49d1387644e8fcf43b0def4f0b9fe687f372e90446df2d"
+    },
+    {
+      "path": "runtime/scene-bundles/full40-render-control/runtime_assets/humanoidbench/models/groot_wbc/LICENSE.source",
+      "baseline_sha256": "24ab66be50d1aca4fc5e029ef76ce4ceaac6557ea21665caf4b140695a76ffee",
+      "current_sha256": "24ab66be50d1aca4fc5e029ef76ce4ceaac6557ea21665caf4b140695a76ffee"
+    },
+    {
+      "path": "runtime/scene-bundles/full40-render-control/runtime_assets/humanoidbench/models/groot_wbc/LICENSE.weights",
+      "baseline_sha256": "a0c4f6a35dd2c858c86069d84140052831820e78f3074a2fb758bb4156b66994",
+      "current_sha256": "a0c4f6a35dd2c858c86069d84140052831820e78f3074a2fb758bb4156b66994"
+    },
+    {
+      "path": "runtime/scene-bundles/full40-render-control/runtime_assets/robosuite/LICENSE",
+      "baseline_sha256": "177978cbece0a4c454c2aaec5b3f145b39270814874c43109da9e829c39d9cba",
+      "current_sha256": "177978cbece0a4c454c2aaec5b3f145b39270814874c43109da9e829c39d9cba"
+    },
+    {
+      "path": "third_party/audits/general-20261206/notice-index.json",
+      "baseline_sha256": "627b588883399ce552c547f06bcfa7533c23b02de41b49b915072278d75caaf9",
+      "current_sha256": "627b588883399ce552c547f06bcfa7533c23b02de41b49b915072278d75caaf9"
+    },
+    {
+      "path": "third_party/audits/general-20261206/notices/fivefinger-cpu/python/g1_wuji/tactile_assets/LICENSE_DexTaG",
+      "baseline_sha256": "c7e120676bda1f197f8091f3414763793433b937d3401ab5df731fb9b48a0851",
+      "current_sha256": "c7e120676bda1f197f8091f3414763793433b937d3401ab5df731fb9b48a0851"
+    },
+    {
+      "path": "third_party/audits/general-20261206/notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/computer_printer_barcode_a01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/general-20261206/notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/computer_scanner_barcode_b01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/general-20261206/notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/computer_terminal_pos_c01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/general-20261206/notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/dishware_cup_paper_stacked_a01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/general-20261206/notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/facilityEquipment_beverageFridge_display_a01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/general-20261206/notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_beverage_beerBottle_a01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/general-20261206/notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_beverage_bottledDrink_a01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/general-20261206/notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_beverage_bottledDrink_b01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/general-20261206/notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_beverage_bottledWater_b01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/general-20261206/notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_beverage_can_b01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/general-20261206/notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_beverage_can_c01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/general-20261206/notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_beverage_can_d01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/general-20261206/notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_box_cracker_a01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/general-20261206/notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_canned_fruit_a01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/general-20261206/notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_packaged_bread_loaf_a01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/general-20261206/notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_produce_apple_b01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/general-20261206/notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_produce_apple_grannySmith_a01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/general-20261206/notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_produce_lemon_a01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/general-20261206/notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_produce_orange_a01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/general-20261206/notices/fivefinger-render-control/python/g1_wuji/tactile_assets/LICENSE_DexTaG",
+      "baseline_sha256": "c7e120676bda1f197f8091f3414763793433b937d3401ab5df731fb9b48a0851",
+      "current_sha256": "c7e120676bda1f197f8091f3414763793433b937d3401ab5df731fb9b48a0851"
+    },
+    {
+      "path": "third_party/audits/general-20261206/notices/full40-render-control/figure_dojo/工厂_IsaacSim_USD/assets/licenses/NVIDIA_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/general-20261206/notices/full40-render-control/runtime_assets/humanoidbench/licenses/Hunyuan3D_LICENSE",
+      "baseline_sha256": "b79ac5e11ce063b6c6570dbe9686a45a03ba08bd248aa6aa82fb342a23a81c0c",
+      "current_sha256": "b79ac5e11ce063b6c6570dbe9686a45a03ba08bd248aa6aa82fb342a23a81c0c"
+    },
+    {
+      "path": "third_party/audits/general-20261206/notices/full40-render-control/runtime_assets/humanoidbench/licenses/ReplicaCAD_LICENSE.txt",
+      "baseline_sha256": "25940e79f7b3bce9419a98bd862c75d35d589c2c560165876340b5245ff7f036",
+      "current_sha256": "25940e79f7b3bce9419a98bd862c75d35d589c2c560165876340b5245ff7f036"
+    },
+    {
+      "path": "third_party/audits/general-20261206/notices/full40-render-control/runtime_assets/humanoidbench/licenses/RoboCasa_LICENSE",
+      "baseline_sha256": "5da18670b3f00c59847b1ded9c28dee59940d963b1e03b528b0108d9c5a09885",
+      "current_sha256": "5da18670b3f00c59847b1ded9c28dee59940d963b1e03b528b0108d9c5a09885"
+    },
+    {
+      "path": "third_party/audits/general-20261206/notices/full40-render-control/runtime_assets/humanoidbench/licenses/Unitree_LICENSE.txt",
+      "baseline_sha256": "84aac59fd3246e3ddc49d1387644e8fcf43b0def4f0b9fe687f372e90446df2d",
+      "current_sha256": "84aac59fd3246e3ddc49d1387644e8fcf43b0def4f0b9fe687f372e90446df2d"
+    },
+    {
+      "path": "third_party/audits/general-20261206/notices/full40-render-control/runtime_assets/humanoidbench/models/groot_wbc/LICENSE.source",
+      "baseline_sha256": "24ab66be50d1aca4fc5e029ef76ce4ceaac6557ea21665caf4b140695a76ffee",
+      "current_sha256": "24ab66be50d1aca4fc5e029ef76ce4ceaac6557ea21665caf4b140695a76ffee"
+    },
+    {
+      "path": "third_party/audits/general-20261206/notices/full40-render-control/runtime_assets/humanoidbench/models/groot_wbc/LICENSE.weights",
+      "baseline_sha256": "a0c4f6a35dd2c858c86069d84140052831820e78f3074a2fb758bb4156b66994",
+      "current_sha256": "a0c4f6a35dd2c858c86069d84140052831820e78f3074a2fb758bb4156b66994"
+    },
+    {
+      "path": "third_party/audits/general-20261206/notices/full40-render-control/runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/license.md",
+      "baseline_sha256": "8a31b4c478adcb1d71bc26a99f2f4339d1b544cd80795893ecb1a6f8053afcd2",
+      "current_sha256": "8a31b4c478adcb1d71bc26a99f2f4339d1b544cd80795893ecb1a6f8053afcd2"
+    },
+    {
+      "path": "third_party/audits/general-20261206/notices/full40-render-control/runtime_assets/humanoidbench/third_party/SIMPLE/license.md",
+      "baseline_sha256": "9d9e250c9e7e509c17754287646f6f99a958aba45bbabdeadb3e3c4f76350d98",
+      "current_sha256": "9d9e250c9e7e509c17754287646f6f99a958aba45bbabdeadb3e3c4f76350d98"
+    },
+    {
+      "path": "third_party/audits/general-20261206/notices/full40-render-control/runtime_assets/humanoidbench/third_party/SIMPLE/third_party/evdev/LICENSE",
+      "baseline_sha256": "d4554960d6496150c88c1fd02d7973121a9a57b961ea58fe349fbf8ada3816b2",
+      "current_sha256": "d4554960d6496150c88c1fd02d7973121a9a57b961ea58fe349fbf8ada3816b2"
+    },
+    {
+      "path": "third_party/audits/general-20261206/notices/full40-render-control/runtime_assets/robosuite/LICENSE",
+      "baseline_sha256": "177978cbece0a4c454c2aaec5b3f145b39270814874c43109da9e829c39d9cba",
+      "current_sha256": "177978cbece0a4c454c2aaec5b3f145b39270814874c43109da9e829c39d9cba"
+    },
+    {
+      "path": "third_party/audits/retail-20261206/resources/texture-license-review.json",
+      "baseline_sha256": "7596dbf2fd4880991bb200b39422a5c5d90388b77ff7db20dd77739eb4e4375d",
+      "current_sha256": "7596dbf2fd4880991bb200b39422a5c5d90388b77ff7db20dd77739eb4e4375d"
+    },
+    {
+      "path": "third_party/audits/retail-20261206/third_party/simready-notices/computer_printer_barcode_a01/LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/retail-20261206/third_party/simready-notices/computer_scanner_barcode_b01/LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/retail-20261206/third_party/simready-notices/computer_terminal_pos_c01/LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/retail-20261206/third_party/simready-notices/dishware_cup_paper_stacked_a01/LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/retail-20261206/third_party/simready-notices/facilityEquipment_beverageFridge_display_a01/LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/retail-20261206/third_party/simready-notices/food_beverage_beerBottle_a01/LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/retail-20261206/third_party/simready-notices/food_beverage_bottledDrink_a01/LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/retail-20261206/third_party/simready-notices/food_beverage_bottledDrink_b01/LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/retail-20261206/third_party/simready-notices/food_beverage_bottledWater_b01/LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/retail-20261206/third_party/simready-notices/food_beverage_can_b01/LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/retail-20261206/third_party/simready-notices/food_beverage_can_c01/LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/retail-20261206/third_party/simready-notices/food_beverage_can_d01/LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/retail-20261206/third_party/simready-notices/food_box_cracker_a01/LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/retail-20261206/third_party/simready-notices/food_canned_fruit_a01/LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/retail-20261206/third_party/simready-notices/food_produce_apple_b01/LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/retail-20261206/third_party/simready-notices/food_produce_apple_grannySmith_a01/LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/retail-20261206/third_party/simready-notices/food_produce_lemon_a01/LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/retail-20261206/third_party/simready-notices/food_produce_orange_a01/LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/audits/robot-20261206/resources/robot-license-sources.json",
+      "baseline_sha256": "6aeb1c316aa44ada345b6539e02b494041aaa5b672c89b820619ddb8c84b5390",
+      "current_sha256": "6aeb1c316aa44ada345b6539e02b494041aaa5b672c89b820619ddb8c84b5390"
+    },
+    {
+      "path": "third_party/audits/robot-20261206/third_party/robot-notices/amo/LICENSE",
+      "baseline_sha256": "b3d7e79e8ddb68ce86e077bf41ae6d4d2660d98d4854de6eae0c1d9110f4084b",
+      "current_sha256": "b3d7e79e8ddb68ce86e077bf41ae6d4d2660d98d4854de6eae0c1d9110f4084b"
+    },
+    {
+      "path": "third_party/audits/robot-20261206/third_party/robot-notices/dextag/LICENSE",
+      "baseline_sha256": "c7e120676bda1f197f8091f3414763793433b937d3401ab5df731fb9b48a0851",
+      "current_sha256": "c7e120676bda1f197f8091f3414763793433b937d3401ab5df731fb9b48a0851"
+    },
+    {
+      "path": "third_party/audits/robot-20261206/third_party/robot-notices/robosuite_models/LICENSE",
+      "baseline_sha256": "b9ea06504ab608a9dbc14fe5a512dbdea0d269518ab812b027bf2a0ac6248e09",
+      "current_sha256": "b9ea06504ab608a9dbc14fe5a512dbdea0d269518ab812b027bf2a0ac6248e09"
+    },
+    {
+      "path": "third_party/audits/robot-20261206/third_party/robot-notices/unitree_mujoco/LICENSE",
+      "baseline_sha256": "a5d73fc4aca9074e3e6fe0b1a0ba763cf9514b2249b7390ed20fe8d53630bf25",
+      "current_sha256": "a5d73fc4aca9074e3e6fe0b1a0ba763cf9514b2249b7390ed20fe8d53630bf25"
+    },
+    {
+      "path": "third_party/audits/robot-20261206/third_party/robot-notices/unitree_ros/LICENSE",
+      "baseline_sha256": "84aac59fd3246e3ddc49d1387644e8fcf43b0def4f0b9fe687f372e90446df2d",
+      "current_sha256": "84aac59fd3246e3ddc49d1387644e8fcf43b0def4f0b9fe687f372e90446df2d"
+    },
+    {
+      "path": "third_party/audits/robot-20261206/third_party/robot-notices/wuji/LICENSE",
+      "baseline_sha256": "38b27e3155e0c1c8d6f3e909e7a00359a302085dfd9ae963b52a91cbbe25afa3",
+      "current_sha256": "38b27e3155e0c1c8d6f3e909e7a00359a302085dfd9ae963b52a91cbbe25afa3"
+    },
+    {
+      "path": "third_party/audits/robot-20261206/validation/robot-license-supplement.json",
+      "baseline_sha256": "52a5f4574be1010bc2f013c0b59b072924cd3e8b5cbff86ddadca14b14b7d804",
+      "current_sha256": "52a5f4574be1010bc2f013c0b59b072924cd3e8b5cbff86ddadca14b14b7d804"
+    },
+    {
+      "path": "third_party/pyopengl-3.1.10/license.txt",
+      "baseline_sha256": "d37ec6e00a4f88bf80ec0b7b3b9dbea88534c1c66c2f529dc64c7c02e07a6a1b",
+      "current_sha256": "d37ec6e00a4f88bf80ec0b7b3b9dbea88534c1c66c2f529dc64c7c02e07a6a1b"
+    },
+    {
+      "path": "third_party/scene-notices/fivefinger-cpu/python/g1_wuji/tactile_assets/LICENSE_DexTaG",
+      "baseline_sha256": "c7e120676bda1f197f8091f3414763793433b937d3401ab5df731fb9b48a0851",
+      "current_sha256": "c7e120676bda1f197f8091f3414763793433b937d3401ab5df731fb9b48a0851"
+    },
+    {
+      "path": "third_party/scene-notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/computer_printer_barcode_a01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/scene-notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/computer_scanner_barcode_b01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/scene-notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/computer_terminal_pos_c01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/scene-notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/dishware_cup_paper_stacked_a01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/scene-notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/facilityEquipment_beverageFridge_display_a01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/scene-notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_beverage_beerBottle_a01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/scene-notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_beverage_bottledDrink_a01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/scene-notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_beverage_bottledDrink_b01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/scene-notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_beverage_bottledWater_b01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/scene-notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_beverage_can_b01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/scene-notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_beverage_can_c01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/scene-notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_beverage_can_d01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/scene-notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_box_cracker_a01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/scene-notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_canned_fruit_a01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/scene-notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_packaged_bread_loaf_a01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/scene-notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_produce_apple_b01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/scene-notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_produce_apple_grannySmith_a01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/scene-notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_produce_lemon_a01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/scene-notices/fivefinger-render-control/Right80_Portable/Store_Right80/licenses/food_produce_orange_a01_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/scene-notices/fivefinger-render-control/python/g1_wuji/tactile_assets/LICENSE_DexTaG",
+      "baseline_sha256": "c7e120676bda1f197f8091f3414763793433b937d3401ab5df731fb9b48a0851",
+      "current_sha256": "c7e120676bda1f197f8091f3414763793433b937d3401ab5df731fb9b48a0851"
+    },
+    {
+      "path": "third_party/scene-notices/full40-render-control/figure_dojo/工厂_IsaacSim_USD/assets/licenses/NVIDIA_LICENSE.txt",
+      "baseline_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "current_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "third_party/scene-notices/full40-render-control/runtime_assets/humanoidbench/licenses/Hunyuan3D_LICENSE",
+      "baseline_sha256": "b79ac5e11ce063b6c6570dbe9686a45a03ba08bd248aa6aa82fb342a23a81c0c",
+      "current_sha256": "b79ac5e11ce063b6c6570dbe9686a45a03ba08bd248aa6aa82fb342a23a81c0c"
+    },
+    {
+      "path": "third_party/scene-notices/full40-render-control/runtime_assets/humanoidbench/licenses/ReplicaCAD_LICENSE.txt",
+      "baseline_sha256": "25940e79f7b3bce9419a98bd862c75d35d589c2c560165876340b5245ff7f036",
+      "current_sha256": "25940e79f7b3bce9419a98bd862c75d35d589c2c560165876340b5245ff7f036"
+    },
+    {
+      "path": "third_party/scene-notices/full40-render-control/runtime_assets/humanoidbench/licenses/RoboCasa_LICENSE",
+      "baseline_sha256": "5da18670b3f00c59847b1ded9c28dee59940d963b1e03b528b0108d9c5a09885",
+      "current_sha256": "5da18670b3f00c59847b1ded9c28dee59940d963b1e03b528b0108d9c5a09885"
+    },
+    {
+      "path": "third_party/scene-notices/full40-render-control/runtime_assets/humanoidbench/licenses/Unitree_LICENSE.txt",
+      "baseline_sha256": "84aac59fd3246e3ddc49d1387644e8fcf43b0def4f0b9fe687f372e90446df2d",
+      "current_sha256": "84aac59fd3246e3ddc49d1387644e8fcf43b0def4f0b9fe687f372e90446df2d"
+    },
+    {
+      "path": "third_party/scene-notices/full40-render-control/runtime_assets/humanoidbench/models/groot_wbc/LICENSE.source",
+      "baseline_sha256": "24ab66be50d1aca4fc5e029ef76ce4ceaac6557ea21665caf4b140695a76ffee",
+      "current_sha256": "24ab66be50d1aca4fc5e029ef76ce4ceaac6557ea21665caf4b140695a76ffee"
+    },
+    {
+      "path": "third_party/scene-notices/full40-render-control/runtime_assets/humanoidbench/models/groot_wbc/LICENSE.weights",
+      "baseline_sha256": "a0c4f6a35dd2c858c86069d84140052831820e78f3074a2fb758bb4156b66994",
+      "current_sha256": "a0c4f6a35dd2c858c86069d84140052831820e78f3074a2fb758bb4156b66994"
+    },
+    {
+      "path": "third_party/scene-notices/full40-render-control/runtime_assets/humanoidbench/third_party/SIMPLE/docs/source/license.md",
+      "baseline_sha256": "8a31b4c478adcb1d71bc26a99f2f4339d1b544cd80795893ecb1a6f8053afcd2",
+      "current_sha256": "8a31b4c478adcb1d71bc26a99f2f4339d1b544cd80795893ecb1a6f8053afcd2"
+    },
+    {
+      "path": "third_party/scene-notices/full40-render-control/runtime_assets/humanoidbench/third_party/SIMPLE/license.md",
+      "baseline_sha256": "9d9e250c9e7e509c17754287646f6f99a958aba45bbabdeadb3e3c4f76350d98",
+      "current_sha256": "9d9e250c9e7e509c17754287646f6f99a958aba45bbabdeadb3e3c4f76350d98"
+    },
+    {
+      "path": "third_party/scene-notices/full40-render-control/runtime_assets/humanoidbench/third_party/SIMPLE/third_party/evdev/LICENSE",
+      "baseline_sha256": "d4554960d6496150c88c1fd02d7973121a9a57b961ea58fe349fbf8ada3816b2",
+      "current_sha256": "d4554960d6496150c88c1fd02d7973121a9a57b961ea58fe349fbf8ada3816b2"
+    },
+    {
+      "path": "third_party/scene-notices/full40-render-control/runtime_assets/robosuite/LICENSE",
+      "baseline_sha256": "177978cbece0a4c454c2aaec5b3f145b39270814874c43109da9e829c39d9cba",
+      "current_sha256": "177978cbece0a4c454c2aaec5b3f145b39270814874c43109da9e829c39d9cba"
+    }
+  ],
+  "restored_components": [
+    {
+      "component": "XR1/Psi0 Wuji and post-DiT",
+      "terms": [
+        "Apache-2.0 upstream source",
+        "MIT project adapters"
+      ],
+      "notice": "portable/conda_training/specialized/postdit/NOTICE.md",
+      "upstream_license_copies": [
+        "portable/conda_training/specialized/postdit/licenses/XR1-LICENSE",
+        "portable/conda_training/specialized/postdit/licenses/Psi0-LICENSE",
+        "portable/conda_training/specialized/postdit/inference_source/xr1/LICENSE.encoder"
+      ],
+      "historical_disposition_preserved": "hold_third_party_source remains archival fact in provenance, not current publication status"
+    },
+    {
+      "component": "native-v4 GR00T/OpenPI/FastWAM/Xiaomi and project training",
+      "terms": [
+        "GR00T Apache-2.0",
+        "OpenPI Apache-2.0 and separate Gemma terms",
+        "FastWAM MIT",
+        "Xiaomi upstream Apache-2.0",
+        "MIT project extensions"
+      ],
+      "original_license_files_preserved": true,
+      "xiaomi_original_snapshot_root_license_absent": true,
+      "xiaomi_original_readme_declares": "Apache-2.0",
+      "xiaomi_supplemental_license": "third_party/restored-source-notices/Xiaomi-Robotics-1-LICENSE",
+      "xiaomi_upstream_license_commit": "0dd7aef8dc87296246aae812a1f59ccb708e5546",
+      "xiaomi_upstream_license_blob": "d56e75ebe7c98409c7b490d2eb068e65feab8001",
+      "no_claim_historical_source_commit_matches_current_upstream": true
+    },
+    {
+      "component": "Real Psi0/XR1 and minimal SONIC/SIMPLE",
+      "terms": [
+        "Apache-2.0 upstream model/controller",
+        "MIT project/SIMPLE components"
+      ],
+      "licenses_preserved": true,
+      "scope": "Python software/startup paths only; no vendor SDK or controller weights distributed"
+    },
+    {
+      "component": "Target repository initial MIT notice",
+      "path": "third_party/restored-source-notices/Humanoid_clear-original-MIT",
+      "sha256": "39a3b488d3bc2c6726f1b717bf4830ec72fe1ba2035f08b7a07096fb28da2e38",
+      "copyright": "Copyright (c) 2026 GuoErXing"
+    }
+  ],
+  "authorization": "User explicitly requested modification and subsequent publication to GuoErXing/Humanoid_clear; no source files are relicensed by restoration",
+  "source_historical_hashes_rewritten": false,
+  "weights_or_vendor_payload_distribution_authorized_by_this_review": false,
+  "historical_release_gates_unchanged": true
+}

@@ -1,0 +1,49 @@
+{
+  "tasks": {
+    "ODEN": {
+      "prompt": "Walk forward to the oden cooker and turn left. Pinch the bamboo stick of the beef meatball skewer in the lower-right corner of the target compartment and lift it. Place it into the red paper tube on the right-hand side"
+    },
+    "S02": {
+      "prompt": "Walk forward to the grill and turn left. Grasp the bamboo stick of the rightmost sausage skewer. Lift the skewer off the sausage grill and place it in the tray on the right."
+    },
+    "S03": {
+      "prompt": "Start in front of the short side of the counter. Pick up the dustpan with your left hand and the broom with your right hand. Turn around to your right and walk to the white table to the right of your initial facing direction. Sweep the white paper ball into the dustpan."
+    },
+    "COFFEE": {
+      "prompt": "Walk forward to the coffee machine and turn left. Pinch a sugar cube from the bowl with your thumb and index finger, place it into the cup containing coffee, and release it."
+    }
+  },
+  "source_metadata": [
+    {
+      "alias": "ODEN",
+      "raw_path": "/gaozt-test1/guoerxin/guobench/Dataset.v3/dex/five-finger/S01/30hz/meta/tasks.jsonl",
+      "bytes": 248,
+      "sha256": "c78b69c7a765c51538a8dd5d8eb714aeb739289957806b22489b9f2731c63d62"
+    },
+    {
+      "alias": "S02",
+      "raw_path": "/gaozt-test1/guoerxin/guobench/Dataset.v3/dex/five-finger/S02/30hz/meta/tasks.jsonl",
+      "bytes": 203,
+      "sha256": "873c01c8b892c342ead23f651cf530174172fac7fecc7133b42e8881770c0d2a"
+    },
+    {
+      "alias": "S03",
+      "raw_path": "/gaozt-test1/guoerxin/guobench/Dataset.v3/dex/five-finger/S03/30hz/meta/tasks.jsonl",
+      "bytes": 300,
+      "sha256": "0120d6d27567a964ad138b21afe7e084a1ef2b1408ef8646e938d743c820a804"
+    },
+    {
+      "alias": "COFFEE",
+      "raw_path": "/gaozt-test1/guoerxin/guobench/Dataset.v3/dex/five-finger/S04/30hz/meta/tasks.jsonl",
+      "bytes": 203,
+      "sha256": "7b1530f2d6d8f0d871eb2f93be0ea1073b8a58b118a943bbfa05aadd79546ba0"
+    }
+  ],
+  "original_run_config": "/gaozt-test1/guoerxin/guobench/jobs/psi0_xr1_bench2dex_smoke_20261204/formal_runs/psi0_20261203_182744_2887327/train/run_config.json",
+  "original_run_config_sha256": "8eede2a0dac7cd113b0345acdb92f8189b01f2b1227a976e022d5e52d751e764",
+  "original_clip": "/gaozt-test1/guoerxin/guobench/jobs/psi0_xr1_bench2dex_smoke_20261204/formal_runs/psi0_20261203_182744_2887327/clip.pt",
+  "original_clip_sha256": "4189f321011bad3c46dec185eaaaab0a8b1083fcb4ab9f561c51b2715b0d7552",
+  "all_four_original_cache_keys_present": true,
+  "scene_or_reset_configuration": false,
+  "scope": "Exact original postdit training prompts from saved dataset config, validated against its stored CLIP vectors. Prompts only; does not assert a deployment initial-state bank."
+}

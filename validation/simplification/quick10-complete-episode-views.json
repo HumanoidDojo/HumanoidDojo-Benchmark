@@ -1,0 +1,490 @@
+[
+  {
+    "schema": "humanoiddojo-complete-episode-smoke-view-v1",
+    "kind": "prepared",
+    "source": "/gaozt-test1/guoerxin/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_30hz",
+    "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/quick10_data_v1/five-finger_30hz",
+    "source_episodes": 200,
+    "episodes": 10,
+    "frames": 7258,
+    "fps": 30,
+    "selection": "Round-robin source task coverage, then original episode order",
+    "selected": [
+      {
+        "source_prepared_episode_index": 0,
+        "source_episode": 0,
+        "task_index": 0,
+        "frames": 517,
+        "state_sha256": "d33e5b74860462dc6fb1dbe3e36e2debb6f88385fbefcad9f2662d011874a56c",
+        "action_sha256": "ec38c7cb1a3bbbce69f5896e783bb93ee514d8012aea73c1023c58d10c76b475",
+        "video_sha256": "8fa4fe6931228c5d7e967c8c6b31098d7b2159f08a340fcaaa235f56474cd44c",
+        "original_tactile_sha256": "e25e9256fe313fa679571760878e4aed70ec27c4b19aacab9f032a9d23515ac9"
+      },
+      {
+        "source_prepared_episode_index": 1,
+        "source_episode": 1,
+        "task_index": 0,
+        "frames": 511,
+        "state_sha256": "26182db8d9d5e5db7f185737ac68e36bb23183d8f3a8000755e4422cbcbdfc00",
+        "action_sha256": "49ddc0bbd9e38afa6dd0f2c4bee33e3bc1c1edf09a911df920502c8be6759359",
+        "video_sha256": "71b2236d71ea9d1b37b518c00a15293e387020858bd282d3fc5e97d47aaf56b1",
+        "original_tactile_sha256": "39d07cb511b549cdf6235ed427ab4a32d11c86b8cba241e95c1222b6003c8546"
+      },
+      {
+        "source_prepared_episode_index": 2,
+        "source_episode": 2,
+        "task_index": 0,
+        "frames": 611,
+        "state_sha256": "e0ec2f069fa95fb36b1f825343753892e6da7718276b6a08429ec7fc4beecad4",
+        "action_sha256": "57837a853e8a32bdc34ffbdb21f9cea3f1ceb71dd404e0b061028dc940bf9af9",
+        "video_sha256": "c3c137b95ad8df36f0d45900ec0f1b56986691ca0668ffc74fe1f6185e3bccfb",
+        "original_tactile_sha256": "0826b1eb7f262fbb12329cd02bdb127cceca0963fb74464d017021a414f215bd"
+      },
+      {
+        "source_prepared_episode_index": 50,
+        "source_episode": 0,
+        "task_index": 1,
+        "frames": 742,
+        "state_sha256": "84aa9881770af5f59f21c0eacb9d40393e87e7d74664b046e605eb43f18e6856",
+        "action_sha256": "b706d8032e60a1f52fcd5f7b64a7dd46f713281179e6c94924aab1d91d3dd2c1",
+        "video_sha256": "866be1512d539dcd6c149417fe09e6662fab64edff05daa7ec8c73e3b36fa3fc",
+        "original_tactile_sha256": "361093097757e856a81b60add179595c56f014e5cfd4b13a4638721999abed80"
+      },
+      {
+        "source_prepared_episode_index": 51,
+        "source_episode": 1,
+        "task_index": 1,
+        "frames": 608,
+        "state_sha256": "5626bde4f01354e6b4a559373e5efba1dd7a500e29e6ef26278d17b854242b22",
+        "action_sha256": "630effa4abf40f386a7b6c7ac279a7cfb914046fd7d4085356abe01043674e87",
+        "video_sha256": "79b2fda696cce58e524a85a99ca4d220c7d1c933fd08b6aa4a92c67ffa262303",
+        "original_tactile_sha256": "4a3db20a20094a7ec0f3955bdd1b4c7e3d7376e74b50196139b2e7a5e8a3efb2"
+      },
+      {
+        "source_prepared_episode_index": 52,
+        "source_episode": 2,
+        "task_index": 1,
+        "frames": 586,
+        "state_sha256": "8d63ddb1495b79d73c37b8af3d7b72c7bd737e73faae95e6326b51812bf5737e",
+        "action_sha256": "8af17a661b368d4a1c24eb8e7afc8a6a634c7fe00d8bd935cfe390d39eb74415",
+        "video_sha256": "c9074bc023d5c6788fd7fd39efdbb6a76bfc6b3f608fc5d2662ffc4474568673",
+        "original_tactile_sha256": "577f69cf17325145327800ffb878615454f11b685fe68f0e90f285304b42e27a"
+      },
+      {
+        "source_prepared_episode_index": 100,
+        "source_episode": 0,
+        "task_index": 2,
+        "frames": 1225,
+        "state_sha256": "f99b329e9873e38a5c3c03f6afac5b79693702a52987015f2e27345fcc2e3ae8",
+        "action_sha256": "e1af5ae69882734f03961639f5e34507abb9120995bec362e084b91be375e17c",
+        "video_sha256": "9bda17b0ae2ba8e18625b7c3f961f68a911dd93e330e5371945876ea87ed249c",
+        "original_tactile_sha256": "b83d5be788154de3e8a89f2fe87d1cc45050d31697a2061dcaca0d1a382339d3"
+      },
+      {
+        "source_prepared_episode_index": 101,
+        "source_episode": 1,
+        "task_index": 2,
+        "frames": 741,
+        "state_sha256": "a08ede91a9998185e268e23d20e6a89f7f328afb3c51de6fa346f92afd5d24fd",
+        "action_sha256": "9c50114f2f24ec180a45328ea2ed1022129ff97ce9fe113041a9a1ab39a141e5",
+        "video_sha256": "cb48e6713c1824e30ef01725d47667e6a0619fbe6db69515064d185fdc46489d",
+        "original_tactile_sha256": "47c9a9cceca3cc7de6f68c0c3a82caa54780360d9830acfc46fe464d4e37a4f5"
+      },
+      {
+        "source_prepared_episode_index": 150,
+        "source_episode": 0,
+        "task_index": 3,
+        "frames": 896,
+        "state_sha256": "e8a1858ffe7f787a456d812b3d3463142e0e803b6605d84d054617d6f1727efa",
+        "action_sha256": "97964ed22799fe904491c43d0712684ea233e5bf6831b76600edda610766a05e",
+        "video_sha256": "8f09e1a8bd9c692202c7696c2b105e599e898e5d8731f6cbd173c470f0e2529d",
+        "original_tactile_sha256": "f69ca9fed1d52463ac101b53a0558ea820b58afc70ea5500ff9a820ee85f0e73"
+      },
+      {
+        "source_prepared_episode_index": 151,
+        "source_episode": 1,
+        "task_index": 3,
+        "frames": 821,
+        "state_sha256": "4e6c918934c5e699f8afef160f32a2336991aa2f6b647c39b4d22d9f0417643e",
+        "action_sha256": "1b94c8ea4a736ad99c1f5943b3cf1090034950304d02b7551cc58aa0be6ac107",
+        "video_sha256": "fc99457101cbb5998090e8c21bc9adf953b1047dd26e0502f71e7cb10cf933d2",
+        "original_tactile_sha256": "ce8916598aa68682d054a79af82bc77a9e80b4a4018520f99080698a8fef6d48"
+      }
+    ],
+    "numerical_arrays_and_video_bytes_unchanged": true,
+    "resampling": false,
+    "frames_removed_inside_episodes": false,
+    "task_indices_renumbered": false,
+    "index_columns_rebased": true,
+    "stats": "Original float64 population/quantile and Xiaomi per-offset formulas on selected complete episodes",
+    "source_modified": false,
+    "formal_dataset": false,
+    "prepared_sources_metadata_inherited_from_full_view": true
+  },
+  {
+    "schema": "humanoiddojo-complete-episode-smoke-view-v1",
+    "kind": "prepared",
+    "source": "/gaozt-test1/guoerxin/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/five-finger_50hz",
+    "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/quick10_data_v1/five-finger_50hz",
+    "source_episodes": 200,
+    "episodes": 10,
+    "frames": 12095,
+    "fps": 50,
+    "selection": "Round-robin source task coverage, then original episode order",
+    "selected": [
+      {
+        "source_prepared_episode_index": 0,
+        "source_episode": 0,
+        "task_index": 0,
+        "frames": 861,
+        "state_sha256": "40e8721a29da3feed27d8cd156bbde3a692b366d3db7aa98e8894e4c00f6005e",
+        "action_sha256": "4d51d59c856530eb3305bb184f203ccc46952b199aee506c3ca6827f534ee940",
+        "video_sha256": "c3c40fd00953c93b975cd552fece848fe19a169c03740fabdf409aecababd391",
+        "original_tactile_sha256": "890dea83079dda50eccb23d64bdde19d447f495476d13b308bd910eeb6ec42b4"
+      },
+      {
+        "source_prepared_episode_index": 1,
+        "source_episode": 1,
+        "task_index": 0,
+        "frames": 851,
+        "state_sha256": "ea22d85dfef49c10b8094db1bdbd9624b7a697629e1a9baf880fe05e3166d6dd",
+        "action_sha256": "20cc72cbcb4944798465531f45a260e83d0d33bed60995f301f3c070fa75eccc",
+        "video_sha256": "b32f94f937c2ab823fc04df8be53c050d423ed693e77d07d8becb93b9b42826d",
+        "original_tactile_sha256": "dff7156c15572ee4223d538bb8336afa983b0e0e376b50766f646748b37d78d3"
+      },
+      {
+        "source_prepared_episode_index": 2,
+        "source_episode": 2,
+        "task_index": 0,
+        "frames": 1019,
+        "state_sha256": "f967923429cd8a13ef8f8f40853395d9111262474a338eeade1344d5c7b5c7ff",
+        "action_sha256": "4a7e1607cc997d1fc370e283fbecec81299253c3c687bbae7e8cc44423110bfb",
+        "video_sha256": "c347620dc78d25d13781b8dfc08c06d8dac34deed8757b5d97a748d1681d1bb2",
+        "original_tactile_sha256": "4612ab71d05bcc7c98be4136c1924c6726e1576ac8f669e867bd024a3c41c218"
+      },
+      {
+        "source_prepared_episode_index": 50,
+        "source_episode": 0,
+        "task_index": 1,
+        "frames": 1236,
+        "state_sha256": "28e354bee15705747f206f3e1ddd28ff8780f61de432a653aa952c0b1b5cfcd8",
+        "action_sha256": "eddb84785817cdd88dab76dd5733b63072e7e50d9414e03779f56c6755b46801",
+        "video_sha256": "e1c7c2c4a349dc8cd0658b3566a8581a2e85cab672b1139d74a7d77e78bd4eef",
+        "original_tactile_sha256": "f0b557a7fc8244f5cbad000596611326765126c33349d95cab71b28fad1db306"
+      },
+      {
+        "source_prepared_episode_index": 51,
+        "source_episode": 1,
+        "task_index": 1,
+        "frames": 1013,
+        "state_sha256": "e1ba7cc0e1108052395162292b54cc46856fb540134f9359333b622ef52b205a",
+        "action_sha256": "0057d638cbe71b1aa8cc2087c7e1232065e6ef6eb8f589437571ef52d4dd32cf",
+        "video_sha256": "e1b6dde501bdd00ae68a31175bf5e406b7c090aa7e8414fb1f32e62efbd93c07",
+        "original_tactile_sha256": "2191c8c0eb54d03914c76d55af9354392a05478826a823420073995e058d1100"
+      },
+      {
+        "source_prepared_episode_index": 52,
+        "source_episode": 2,
+        "task_index": 1,
+        "frames": 976,
+        "state_sha256": "accab049504626f755c7e270caa56394a1ddd4c8e0bbead6f431af264efa9f9e",
+        "action_sha256": "612905db8efafc792219728d5235a7d6c7b93d0a4fe2fe277f6a3a226f7d172c",
+        "video_sha256": "368b42906e7869beb1a59330df37c1aaf48b68236ae23471b8978b5ac7fa0f94",
+        "original_tactile_sha256": "7c5bd5e5c4eaf153a270e62837e7b9ce11bf16d2cd1bb0027a67f9eccaecd6c7"
+      },
+      {
+        "source_prepared_episode_index": 100,
+        "source_episode": 0,
+        "task_index": 2,
+        "frames": 2042,
+        "state_sha256": "6f6217668672c97d4cc26f039bc19a31fbd2cb7b245bf842ebdd3756441c3754",
+        "action_sha256": "c4866cbae5b61e20a2ce365a0b9100e91f8ef327a948849a0903de82379354b6",
+        "video_sha256": "b96d9f30cf991545372c3ed77e0c71deef3371f964dd935452bbc8ff4f04700f",
+        "original_tactile_sha256": "57dd2a8993e97eb6b68965538000fec3ef7a4a988b6a458ae0e78463e4c8fcbe"
+      },
+      {
+        "source_prepared_episode_index": 101,
+        "source_episode": 1,
+        "task_index": 2,
+        "frames": 1235,
+        "state_sha256": "f7b3e2739f77c7133b0b894fbad2ccc91e907f933c5e5e3dd0cc7d0481ecbc2c",
+        "action_sha256": "6c858f028f81a67792d799be35f13844a91b47ee1cfbc48ac42b931f44c3d318",
+        "video_sha256": "2edc9545f1ad95036bd736eab8a38f58cd12269046a114390094dee06ab0e7dd",
+        "original_tactile_sha256": "d78fce5dc98e380251349a5082d77d9285aa532d42b240c8b311177a55efe968"
+      },
+      {
+        "source_prepared_episode_index": 150,
+        "source_episode": 0,
+        "task_index": 3,
+        "frames": 1494,
+        "state_sha256": "52f3f475d7f780f693d241a36a38167c3f294b189890490aadc1d741dd61de64",
+        "action_sha256": "82dc915f49123bea47ce04f523f1db704635c1c68a50cc3de132b44c7f4ccb42",
+        "video_sha256": "fd080057f32cfca70fcaa5e40e4c707869216678bd6ca3dd5455e6f15cdd3555",
+        "original_tactile_sha256": "9fc6fe019f14900d2dcc6715de01417bc682ae1ee9f8f7460bfd4c758feb107f"
+      },
+      {
+        "source_prepared_episode_index": 151,
+        "source_episode": 1,
+        "task_index": 3,
+        "frames": 1368,
+        "state_sha256": "ead2d59d21f2778676c5ad9a758218a91d05298b7b8d8689d579399affc77db5",
+        "action_sha256": "b9334ab3409d73d6a2d40d732e62f92b585917b6ad3197c2ec5ac11313a268ac",
+        "video_sha256": "d28baad9c15f798e3e5112626df161aa6842e912b5b21948c356527ab836f90a",
+        "original_tactile_sha256": "dafc4755a11877566d27aa1c0ddbf8cba2ba21a6615db10bbd4b841f44e9020d"
+      }
+    ],
+    "numerical_arrays_and_video_bytes_unchanged": true,
+    "resampling": false,
+    "frames_removed_inside_episodes": false,
+    "task_indices_renumbered": false,
+    "index_columns_rebased": true,
+    "stats": "Original float64 population/quantile and Xiaomi per-offset formulas on selected complete episodes",
+    "source_modified": false,
+    "formal_dataset": false,
+    "prepared_sources_metadata_inherited_from_full_view": true
+  },
+  {
+    "schema": "humanoiddojo-complete-episode-smoke-view-v1",
+    "kind": "prepared",
+    "source": "/gaozt-test1/guoerxin/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/gripper_30hz",
+    "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/quick10_data_v1/gripper_30hz",
+    "source_episodes": 200,
+    "episodes": 10,
+    "frames": 7829,
+    "fps": 30,
+    "selection": "Round-robin source task coverage, then original episode order",
+    "selected": [
+      {
+        "source_prepared_episode_index": 0,
+        "source_episode": 0,
+        "task_index": 0,
+        "frames": 823,
+        "state_sha256": "e0c0ed23f531bf16e57b647d4e3ec20b556893e87d54bc67209d8bf8521fa4a0",
+        "action_sha256": "2a90685642cc184473b4eae054118e9808775731c95c99619597feb66603ba5c",
+        "video_sha256": "2603880b2a13171650333817f3d7879d43efb3d324070460018084a9ba45b2e5",
+        "original_tactile_sha256": "6eec8a61a6d1e743093e7c8c1102553be6c2d7cd05264c914a5f16445f3e71c6"
+      },
+      {
+        "source_prepared_episode_index": 1,
+        "source_episode": 1,
+        "task_index": 0,
+        "frames": 787,
+        "state_sha256": "aa52991267dedcb1d41e69a988c611113f7a2614cb34227f83461ef0de439f1e",
+        "action_sha256": "aa3d2d232e3652d7fb98afc6944abfc19aea804e249cbdd3cc024ab031b42fe2",
+        "video_sha256": "34cffd48d5d72cc3bb29e6bc166a92e89acae1fbe82257fb411e29ab1342c92c",
+        "original_tactile_sha256": "cad7407f77b4d0c009bcd72d05a9c810f6db9da4aaf03e9a7f13f076fc5dfcb9"
+      },
+      {
+        "source_prepared_episode_index": 2,
+        "source_episode": 2,
+        "task_index": 0,
+        "frames": 982,
+        "state_sha256": "2993f3e93fc1dd3b57a7c523951dd3c4cbbe5d242595fd598739ed15cc3a6b06",
+        "action_sha256": "e7a165d7a4b07a1ce03b470b4d1268858792734473811094c032e3737ff9df45",
+        "video_sha256": "354e0eadc45802334a2ead1a0ef70bd3c479410bc66eb9e9659d1fbcbd536989",
+        "original_tactile_sha256": "7d76b326d283e3f4aed635101c1e44a56b54db3be4f8a040dbb5f3eb9601315f"
+      },
+      {
+        "source_prepared_episode_index": 50,
+        "source_episode": 0,
+        "task_index": 1,
+        "frames": 847,
+        "state_sha256": "394882381c6733726f818a2742f5cb61ca657ba9cdd18ca14b602f26cdaeddbd",
+        "action_sha256": "9303baca69abf9d1f0c8c77396e5c1b921cd7e7bb6ff6b61a6d67f0890578b54",
+        "video_sha256": "d01900bdf183df7a1d3f7fe08a7e726d350a1ffb9668d45837aad39cab8c5d68",
+        "original_tactile_sha256": "472f8b29fddf984a0fe5b0a6fc63dc0ea63dfba7325100485833cde5019cd980"
+      },
+      {
+        "source_prepared_episode_index": 51,
+        "source_episode": 1,
+        "task_index": 1,
+        "frames": 904,
+        "state_sha256": "cfb897f89520d2e33396c0cdc91cb1554c652ceec5530f04b8a7b26788df85d8",
+        "action_sha256": "85a48de94091f94d781d9c6378dd28e69be75fd09f7fe617cd056cdc0caa4681",
+        "video_sha256": "af3abc9a903eb32ea96a609fad78ae9fa6eccfca0579db8959d8e983085295fd",
+        "original_tactile_sha256": "ea32906c5df60342a488f3dd558f71922864a1b251249eb58c228b0b8b6ea3af"
+      },
+      {
+        "source_prepared_episode_index": 52,
+        "source_episode": 2,
+        "task_index": 1,
+        "frames": 963,
+        "state_sha256": "d42e7fabc8d872a9da559dbacc28bd34569182ab7057b0d49327fb9cb32234b5",
+        "action_sha256": "94c3e2682de6fa72d3643e84510eb5c4bb52471a5158f305e902f3cac220dc8d",
+        "video_sha256": "d023caa9e77a55abf478dc38dd79c9a97b6a0f34a1b78511d587956b12c79f49",
+        "original_tactile_sha256": "2d9f5cd54243811c6e2718f75866b1fed717e928feba02cecf73a0e9facd0cf7"
+      },
+      {
+        "source_prepared_episode_index": 100,
+        "source_episode": 0,
+        "task_index": 2,
+        "frames": 332,
+        "state_sha256": "7410b76de8fcdd9f4b6e76db2863a0a421903f7c78fa4a5564d0a96ca09bc8d4",
+        "action_sha256": "3d2b57ef5073660b9fc9b8a0812b67d31e7d4516f695d64a43fbadc0c7e96b2c",
+        "video_sha256": "b1f295a24b8d5ffc6600d63f99fe9c3198d8514d185203e866fd909008d02cc5",
+        "original_tactile_sha256": "18b8ec9fd18e3ebf50e42b3edd4435851698fb361bf712474492d9375be4ff16"
+      },
+      {
+        "source_prepared_episode_index": 101,
+        "source_episode": 1,
+        "task_index": 2,
+        "frames": 287,
+        "state_sha256": "db4773f8b8c218e05f67edcd77250f29da611cdc70112afabfb855da0de526a9",
+        "action_sha256": "8dfb8573b8c3b52c9d4f8e367c5094699447d20b985dca6eaafdd0b2970774dd",
+        "video_sha256": "e8f55dc2fbf7677a92e83a92a9c1157ece08f97780950e583af790a9ccd07df0",
+        "original_tactile_sha256": "22d32d1bcf4a3c8f43faffa2d5661ed5d162cb2383b9e6a23f72145176658bcd"
+      },
+      {
+        "source_prepared_episode_index": 150,
+        "source_episode": 0,
+        "task_index": 3,
+        "frames": 1031,
+        "state_sha256": "3e3de940d040fa4eee07c097385a1ea274125e8bed9371a0fe1798e3690a7343",
+        "action_sha256": "52dea071dba6e13fdbe832fe13e5f34ca232da2a6f96855153dd06b7a686f2bc",
+        "video_sha256": "33e8a640cd8b88ba2d8687138a69a3df080d29169b029e2d9cfbe7407f44dbf5",
+        "original_tactile_sha256": "8b6a204fda7d06863d567be30b0f21fcdb3313f5bf67d9797069124f0b36ccdf"
+      },
+      {
+        "source_prepared_episode_index": 151,
+        "source_episode": 1,
+        "task_index": 3,
+        "frames": 873,
+        "state_sha256": "22f0bf032cd9797f425f0023ef9dfd61f1afc15bb26f924d493ed31612b8771a",
+        "action_sha256": "192a7f2c8ee2c6bb99988d9cf999827c7ad98a93841e60818876b39d2369ab9f",
+        "video_sha256": "8373e157413bd35d63ca6c8ae63a8165c1c382926cc3a00662a149a0b90bd2d6",
+        "original_tactile_sha256": "244a78f3ec42434e5ed31891dc720edb1dad884f3d6b53b241ed7c64ef5195d2"
+      }
+    ],
+    "numerical_arrays_and_video_bytes_unchanged": true,
+    "resampling": false,
+    "frames_removed_inside_episodes": false,
+    "task_indices_renumbered": false,
+    "index_columns_rebased": true,
+    "stats": "Original float64 population/quantile and Xiaomi per-offset formulas on selected complete episodes",
+    "source_modified": false,
+    "formal_dataset": false,
+    "prepared_sources_metadata_inherited_from_full_view": true
+  },
+  {
+    "schema": "humanoiddojo-complete-episode-smoke-view-v1",
+    "kind": "prepared",
+    "source": "/gaozt-test1/guoerxin/guobench/jobs/dex_bench2dex_v4_16runs_20261205/data/gripper_50hz",
+    "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/quick10_data_v1/gripper_50hz",
+    "source_episodes": 200,
+    "episodes": 10,
+    "frames": 13042,
+    "fps": 50,
+    "selection": "Round-robin source task coverage, then original episode order",
+    "selected": [
+      {
+        "source_prepared_episode_index": 0,
+        "source_episode": 0,
+        "task_index": 0,
+        "frames": 1371,
+        "state_sha256": "fb3d25367de46a424ae8bef4e4773c16cfb5987192105ab788a6268b017668fc",
+        "action_sha256": "90e1fe328952d05078531698bebb980e360e9d5aa1b8f88fb0534f67b1abedbd",
+        "video_sha256": "8cbfaf595d1b2670d8692a564b7dea577a29dd0499070ab3ba08ec80002eac4e",
+        "original_tactile_sha256": "b3fa46fba41a8979f52cd01c3a3f5cebfecd5c98d29f7a0e6a04108b0f0d6401"
+      },
+      {
+        "source_prepared_episode_index": 1,
+        "source_episode": 1,
+        "task_index": 0,
+        "frames": 1311,
+        "state_sha256": "bca3ea6805ef41c1278a9e133bd3760fd6aaf565db35857f0b4ff614a75b33fa",
+        "action_sha256": "ae82a5dc07484773089f76b9831f5c8c0c3cbe6a7ef5d76fe6f4d229f902f603",
+        "video_sha256": "efa0ff6818a49a0e6e2f790d23f2325e67337d5b091f4b921bf73a66067d4ff4",
+        "original_tactile_sha256": "bd2ec0d5478d89b8fc0bf846f9d79d875e5215e55a94498625aa69af6b3e0c3c"
+      },
+      {
+        "source_prepared_episode_index": 2,
+        "source_episode": 2,
+        "task_index": 0,
+        "frames": 1636,
+        "state_sha256": "fbed4280faecba690dabd09eccaf9ee8e4f43cc812945cd21b87f1abc0cdd822",
+        "action_sha256": "5cf2ffb8a30b61a33767f3384e6379578462bf73921db2fd073215540cef58a2",
+        "video_sha256": "0b914cf2c332405550d21e6fbe546e7ff967290814462551f74bea6d010743cc",
+        "original_tactile_sha256": "352f293e12d010800c2dbb3cd872f6e366a6b761d926c94443978a29db5f1b4f"
+      },
+      {
+        "source_prepared_episode_index": 50,
+        "source_episode": 0,
+        "task_index": 1,
+        "frames": 1411,
+        "state_sha256": "c7f98545c9d370aca8b8c1a8a6ce2c733a3ede21e9cc4d850dc22dfe116b19be",
+        "action_sha256": "f5038aeb8b4f43c528050996becffdbcea4c54623c1906f199357c588d96bb88",
+        "video_sha256": "8dcff5f7f9e3db2b4da01dc2c648929ceb9953aee9169116193a612b65bef294",
+        "original_tactile_sha256": "aa0b79717a8a6907166d06d9197cf6e4f155eb434bb368029b7c18ca9440daa8"
+      },
+      {
+        "source_prepared_episode_index": 51,
+        "source_episode": 1,
+        "task_index": 1,
+        "frames": 1506,
+        "state_sha256": "d8bc383b816f2db391f64d2fc97cd104887e029690ba24b306a9b67ea17c9da6",
+        "action_sha256": "d55a14b58011619754768e11830c3947589d244c2671e29f87513931fe39d477",
+        "video_sha256": "dfc0ba187be60f6053ac328316541c6fb82243133ccd6b1b7bc3fba87d3af4f7",
+        "original_tactile_sha256": "38a73fa8c3428f0034b98946f7a89d95228bb471c864301883b77d97070eb74b"
+      },
+      {
+        "source_prepared_episode_index": 52,
+        "source_episode": 2,
+        "task_index": 1,
+        "frames": 1605,
+        "state_sha256": "90293ddcd51f10070006a31000583923486bf65527b0993524a2df757bfcad1e",
+        "action_sha256": "eddf864f6d6cd4eb9b5d274d726e25a3eba7b6bfd5c4213544c824c88b71ae9d",
+        "video_sha256": "6966783960d20ae61b8598fed0dcab3183b230c60709eca88c2ed2a19fc2fa0c",
+        "original_tactile_sha256": "104744333cc9e23bc0ed7635f33f17269b33cf0e42dac1fea5508187fb85d1dc"
+      },
+      {
+        "source_prepared_episode_index": 100,
+        "source_episode": 0,
+        "task_index": 2,
+        "frames": 553,
+        "state_sha256": "8d9545f7c963ffcb1d9dc2aaf2ae46e12efed13191257e35011d2b61816b294c",
+        "action_sha256": "15870a4e129750e23bce065c85300d9a8251480dd1c806e917e1387100e2d0be",
+        "video_sha256": "323cbe47a5d894fc6256032a44f884743d07de5fc53f46adb3f25bcf2915e9f6",
+        "original_tactile_sha256": "4b7aff6a70c2bee74d4bfd2cad70f2e1005d028ea9223063d4499875e5e66294"
+      },
+      {
+        "source_prepared_episode_index": 101,
+        "source_episode": 1,
+        "task_index": 2,
+        "frames": 477,
+        "state_sha256": "30030f451c60f0ec266aee0f690c20d4bdc6114d6cf5e7fc80d16b3578e74f91",
+        "action_sha256": "6adb755747c15ff1b938f45a4b4a0c3afbbf0bbe0dfe22faba68dab2219aacce",
+        "video_sha256": "d7d295f98d6e5c09fc60f86bc68b780edc2315b976f9e8550e64c85d25d552c6",
+        "original_tactile_sha256": "25d28cbb525430664aaaa9f8e9921bb6e3124f2919c7914e3113f859381c43b7"
+      },
+      {
+        "source_prepared_episode_index": 150,
+        "source_episode": 0,
+        "task_index": 3,
+        "frames": 1718,
+        "state_sha256": "e99f64d4c9c9bfa7d73337f0f8f32b6b663d69be0655b357acf381e43ea2db34",
+        "action_sha256": "4c1ab9ab7377c9b8e230bacc242eaecda866be59ba2dc154597e7f71bfa2b416",
+        "video_sha256": "c39b84f4167c42ae99ecec036a6a0031f21e908350bbcc573d0067d666a34625",
+        "original_tactile_sha256": "37020dae463d75553ca9ecfc66d2ca35603a0f1a2a78d1d042881f0c25134387"
+      },
+      {
+        "source_prepared_episode_index": 151,
+        "source_episode": 1,
+        "task_index": 3,
+        "frames": 1454,
+        "state_sha256": "93b395bb332f1453e4f32a4a3f24fa22a1664bd91a4605269590dc2187b6e49f",
+        "action_sha256": "19f194cc1dc6a549468a0eafad0e1a66311f00740bb924873fdb478989fa7560",
+        "video_sha256": "a8cb082ac0915c7d7b4380d7a0c59ebf6b57e14dfd81c690cc0be68dbf6fdc15",
+        "original_tactile_sha256": "a0af32a082df204c4d3528da98d19a7b20da47548fca6a11db0393e8c2b9231f"
+      }
+    ],
+    "numerical_arrays_and_video_bytes_unchanged": true,
+    "resampling": false,
+    "frames_removed_inside_episodes": false,
+    "task_indices_renumbered": false,
+    "index_columns_rebased": true,
+    "stats": "Original float64 population/quantile and Xiaomi per-offset formulas on selected complete episodes",
+    "source_modified": false,
+    "formal_dataset": false,
+    "prepared_sources_metadata_inherited_from_full_view": true
+  }
+]

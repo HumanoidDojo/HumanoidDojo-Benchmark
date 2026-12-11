@@ -1,5 +1,5 @@
 """Read-only dense native archive reader. No simulation or source-side compilation."""
-import ctypes,hashlib,json,struct
+import ctypes,hashlib,json,os,struct
 from pathlib import Path
 import mujoco
 import numpy as np
@@ -21,7 +21,17 @@ class NativeSnapshot:
   if mujoco.__version__!='3.3.1':raise ValueError('MuJoCo ABI must be 3.3.1')
   # Load pinned wheel library globally before the relocatable adapter.
   self.mj=ctypes.CDLL(str(next(Path(mujoco.__file__).parent.glob('libmujoco.so*'))),mode=ctypes.RTLD_GLOBAL)
-  self.lib=ctypes.CDLL(str(ROOT/'native/libphysics_snapshot.so'))
+  selected=os.environ.get('HUMANOIDDOJO_SCORING_NATIVE')
+  library=Path(selected).expanduser().absolute() if selected else ROOT/'native/libphysics_snapshot.so'
+  if not library.is_file():
+   raise ValueError('Build the pinned snapshot reader with extensions/scoring/build_native.py and pass --native-library')
+  if selected:
+   receipt=library.with_suffix('.build.json')
+   if not receipt.is_file():raise ValueError('Explicit native scoring library requires its .build.json receipt')
+   identity=json.loads(receipt.read_text())
+   if identity.get('mujoco_version')!='3.3.1' or identity.get('source_sha256')!=sha(ROOT/'native/physics_snapshot.cc') or identity.get('binary_sha256')!=sha(library):
+    raise ValueError('Native scoring library/source/ABI identity mismatch')
+  self.lib=ctypes.CDLL(str(library))
   self.lib.gb_snapshot_error.restype=ctypes.c_char_p
   self.lib.gb_snapshot_restore.argtypes=[ctypes.c_void_p,ctypes.c_void_p,ctypes.c_void_p,ctypes.c_size_t]
   self.lib.gb_snapshot_pack.argtypes=[ctypes.c_void_p,ctypes.c_void_p,ctypes.c_void_p,ctypes.c_size_t]

@@ -1,0 +1,27 @@
+{
+  "version": "s01-s04-stage-only-image-20261203",
+  "repository": "https://github.com/ale4638/guobench",
+  "aggregation_source": {
+    "branch": "data-collection",
+    "commit": "750269cbc570cba2ce63ea2b09422e4d2857da90",
+    "path": "BenchMark/robocasa-tools/g1_phase_completion.py"
+  },
+  "physical_observer_base_commit": "903314a3d265e1e7a79ef896f8031508d02de207",
+  "changes": [
+    "Only completed-stage budgets; no quality multipliers or event deductions",
+    "S04 d/k: (1,2), (3,3), (2,3)",
+    "Bind detached contact queries after observer import and verify captured-force equality",
+    "Keep established runtime class imports, S03 factory, and physical completion predicates"
+  ],
+  "files": {
+    "g1_stage_runtime.py": "6f292dc95e22c5beb65ea2937fd88727fbbc5e5fffc977bb8d877668e6c22feb",
+    "g1_phase_completion.py": "5a58508db874ff646caa2ec1ae97fa9e908eafb6221dacacd602cd5ea20cd114",
+    "g1_contact_queries.py": "3522e5d5fa7c9174b63d0a8ad50dafa7de2c97ad7feb33ca7f0b1ea701480ac4",
+    "g1_coffee_observer.py": "2c2cddbd004cb27b83ffefb3f67a2136cba00321ab4cb3f5c2eefd9e6bbf427e",
+    "rubric.json": "df3711b7ebd280e0fe6ae5812914d7aaae298b9c71e3c6933d4d1320d6cbcc6a",
+    "g1_grill_runtime.py": "9676c02a442606eafb6e7b645875d6805fad5c2735856da4494d6e5a1f6977cd",
+    "g1_oden_runtime.py": "2cf7a63c49bd6bb231efd8ba4a2644666662b9127f16115ca01eb53a87f10686",
+    "g1_sweep_runtime.py": "ca5595502da96e54c037856de0ff7f5b2f48146dd7f5b8c3efaae4d7df769e4c",
+    "g1_coffee_runtime.py": "42fa3265c7301f88b872d17d98c2b07a4d404f52aef4068b73350f3393460ce5"
+  }
+}

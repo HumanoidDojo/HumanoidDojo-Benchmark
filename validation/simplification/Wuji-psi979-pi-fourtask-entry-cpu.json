@@ -1,0 +1,280 @@
+{
+  "schema": "humanoiddojo-psi979-pi-fourtask-entry-cpu-v1",
+  "status": "passed_source_and_contract_scope",
+  "psi979_cpu_resource_binding": {
+    "schema": "humanoiddojo-psi979-source-binding-cpu-v1",
+    "passed": true,
+    "python": "3.11.18 (main, Oct 26 2026, 18:19:35) [GCC 14.3.0]",
+    "source": {
+      "resources": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/wuji_psi0_postdit_profile_resources_v1",
+      "code": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/wuji_psi0_postdit_profile_resources_v1/code",
+      "source_files_verified": 109,
+      "base_inventory_files_verified": 108,
+      "additional_original_fusion_file_verified": true,
+      "original_core_sha256": "70eb19b38e3c530c81cbb8ac502a7f1de3ea9b4ac4bf13fd846c4b557473ff8a",
+      "prompt_binding_sha256": "60a89bf7534d2f30aec8e4907730c487871b5eb2f2215c48c6fd284bb134a741",
+      "helper_sha256": "1caca3945bef4db606710b51d35263d7e0f9352690780bf6ed6c7bd259e697f8",
+      "variant": "original_wuji_postdit_979",
+      "neural_weights_loaded": false,
+      "gpu_used": false
+    },
+    "model_view": "/gaozt-test1/guoerxin/guobench/side_runs/codex_acceptance_20261211/training_v4/wuji_psi0_postdit_public_api_COFFEE_v1/model",
+    "saved_tensor_header_count": 979,
+    "actual_saved_step": 40000,
+    "checkpoint_bytes": 6997512016,
+    "checkpoint_integrity": {
+      "bytes": 6997512016,
+      "sha256": "b2b18c9ab0ebf8e53ecb5e5080003580ecad38213fedf228b1f41e32d5520ce3"
+    },
+    "original_config_sha256": "11b521a083ba2528a8c5de30ea501c3743655a932cc54e4bccdf4e46a8f21f7d",
+    "contracts": [
+      {
+        "model": "Psi0",
+        "horizon": 64,
+        "policy_hz": 30,
+        "mode": "rtc",
+        "replan_frames": 25,
+        "tactile": true,
+        "postdit": true,
+        "tasks": [
+          "S01",
+          "S02",
+          "S03",
+          "S04"
+        ],
+        "profile": "Psi0-wuji-postdit",
+        "suite": "tac",
+        "task": "S01",
+        "state_dim": 72,
+        "action_dim": 104,
+        "checkpoint_step_contract": "original_loader_40000_fixed",
+        "actual_checkpoint_step": 40000,
+        "execution": "rtc"
+      },
+      {
+        "model": "Psi0",
+        "horizon": 64,
+        "policy_hz": 30,
+        "mode": "rtc",
+        "replan_frames": 25,
+        "tactile": true,
+        "postdit": true,
+        "tasks": [
+          "S01",
+          "S02",
+          "S03",
+          "S04"
+        ],
+        "profile": "Psi0-wuji-postdit",
+        "suite": "tac",
+        "task": "S02",
+        "state_dim": 72,
+        "action_dim": 104,
+        "checkpoint_step_contract": "original_loader_40000_fixed",
+        "actual_checkpoint_step": 40000,
+        "execution": "rtc"
+      },
+      {
+        "model": "Psi0",
+        "horizon": 64,
+        "policy_hz": 30,
+        "mode": "rtc",
+        "replan_frames": 25,
+        "tactile": true,
+        "postdit": true,
+        "tasks": [
+          "S01",
+          "S02",
+          "S03",
+          "S04"
+        ],
+        "profile": "Psi0-wuji-postdit",
+        "suite": "tac",
+        "task": "S03",
+        "state_dim": 72,
+        "action_dim": 104,
+        "checkpoint_step_contract": "original_loader_40000_fixed",
+        "actual_checkpoint_step": 40000,
+        "execution": "rtc"
+      },
+      {
+        "model": "Psi0",
+        "horizon": 64,
+        "policy_hz": 30,
+        "mode": "rtc",
+        "replan_frames": 25,
+        "tactile": true,
+        "postdit": true,
+        "tasks": [
+          "S01",
+          "S02",
+          "S03",
+          "S04"
+        ],
+        "profile": "Psi0-wuji-postdit",
+        "suite": "tac",
+        "task": "S04",
+        "state_dim": 72,
+        "action_dim": 104,
+        "checkpoint_step_contract": "original_loader_40000_fixed",
+        "actual_checkpoint_step": 40000,
+        "execution": "rtc"
+      }
+    ],
+    "resource_bindings_read_only": true,
+    "gpu_used": false,
+    "ml_packages_imported": false,
+    "strict_weights_loaded": false,
+    "neural_inference_verified": false,
+    "closed_loop_accepted": false,
+    "formal_denominator": 0,
+    "scope": "Real original postdit resource topology and complete979-header only; source hashes/prompt/processor checked. No ML import, no weight tensors decoded, no GPU or closed loop. Independent strict load and neural evidence are separate."
+  },
+  "psi979_saved_integrity": {
+    "step": 40000,
+    "model_bytes": 6997512016,
+    "model_sha256": "b2b18c9ab0ebf8e53ecb5e5080003580ecad38213fedf228b1f41e32d5520ce3",
+    "scope": "Original saved integrity declaration; full saved-tensor restoration and actual model evidence in separately referenced original/API reports."
+  },
+  "pi05_fourtask_prompt_binding": [
+    {
+      "profile": "pi05-wuji-fourtask-noTac",
+      "saved_tasks_sha256": "d434163b7c3f45fc5863939d5f6fa5c8fb8bd62fd3252be5f77d01f8b21282fe",
+      "saved_tasks_bytes": 954,
+      "checks": [
+        {
+          "task": "S01",
+          "prompt_binding": {
+            "version": "pi05-wuji-fourtask-saved-prompt-shim-v1",
+            "original_profile": "pi05-wuji-noTac",
+            "constructor_task": "S04",
+            "actual_task": "S01",
+            "source_metadata_sha256": "d434163b7c3f45fc5863939d5f6fa5c8fb8bd62fd3252be5f77d01f8b21282fe",
+            "original_neural_implementation_unchanged": true,
+            "original_fourtask_runtime_equivalence": false
+          }
+        },
+        {
+          "task": "S02",
+          "prompt_binding": {
+            "version": "pi05-wuji-fourtask-saved-prompt-shim-v1",
+            "original_profile": "pi05-wuji-noTac",
+            "constructor_task": "S04",
+            "actual_task": "S02",
+            "source_metadata_sha256": "d434163b7c3f45fc5863939d5f6fa5c8fb8bd62fd3252be5f77d01f8b21282fe",
+            "original_neural_implementation_unchanged": true,
+            "original_fourtask_runtime_equivalence": false
+          }
+        },
+        {
+          "task": "S03",
+          "prompt_binding": {
+            "version": "pi05-wuji-fourtask-saved-prompt-shim-v1",
+            "original_profile": "pi05-wuji-noTac",
+            "constructor_task": "S04",
+            "actual_task": "S03",
+            "source_metadata_sha256": "d434163b7c3f45fc5863939d5f6fa5c8fb8bd62fd3252be5f77d01f8b21282fe",
+            "original_neural_implementation_unchanged": true,
+            "original_fourtask_runtime_equivalence": false
+          }
+        },
+        {
+          "task": "S04",
+          "prompt_binding": {
+            "version": "pi05-wuji-fourtask-saved-prompt-shim-v1",
+            "original_profile": "pi05-wuji-noTac",
+            "constructor_task": "S04",
+            "actual_task": "S04",
+            "source_metadata_sha256": "d434163b7c3f45fc5863939d5f6fa5c8fb8bd62fd3252be5f77d01f8b21282fe",
+            "original_neural_implementation_unchanged": true,
+            "original_fourtask_runtime_equivalence": false
+          }
+        }
+      ]
+    },
+    {
+      "profile": "pi05-wuji-fourtask-tac",
+      "saved_tasks_sha256": "d434163b7c3f45fc5863939d5f6fa5c8fb8bd62fd3252be5f77d01f8b21282fe",
+      "saved_tasks_bytes": 954,
+      "checks": [
+        {
+          "task": "S01",
+          "prompt_binding": {
+            "version": "pi05-wuji-fourtask-saved-prompt-shim-v1",
+            "original_profile": "pi05-wuji-tac",
+            "constructor_task": "S04",
+            "actual_task": "S01",
+            "source_metadata_sha256": "d434163b7c3f45fc5863939d5f6fa5c8fb8bd62fd3252be5f77d01f8b21282fe",
+            "original_neural_implementation_unchanged": true,
+            "original_fourtask_runtime_equivalence": false
+          }
+        },
+        {
+          "task": "S02",
+          "prompt_binding": {
+            "version": "pi05-wuji-fourtask-saved-prompt-shim-v1",
+            "original_profile": "pi05-wuji-tac",
+            "constructor_task": "S04",
+            "actual_task": "S02",
+            "source_metadata_sha256": "d434163b7c3f45fc5863939d5f6fa5c8fb8bd62fd3252be5f77d01f8b21282fe",
+            "original_neural_implementation_unchanged": true,
+            "original_fourtask_runtime_equivalence": false
+          }
+        },
+        {
+          "task": "S03",
+          "prompt_binding": {
+            "version": "pi05-wuji-fourtask-saved-prompt-shim-v1",
+            "original_profile": "pi05-wuji-tac",
+            "constructor_task": "S04",
+            "actual_task": "S03",
+            "source_metadata_sha256": "d434163b7c3f45fc5863939d5f6fa5c8fb8bd62fd3252be5f77d01f8b21282fe",
+            "original_neural_implementation_unchanged": true,
+            "original_fourtask_runtime_equivalence": false
+          }
+        },
+        {
+          "task": "S04",
+          "prompt_binding": {
+            "version": "pi05-wuji-fourtask-saved-prompt-shim-v1",
+            "original_profile": "pi05-wuji-tac",
+            "constructor_task": "S04",
+            "actual_task": "S04",
+            "source_metadata_sha256": "d434163b7c3f45fc5863939d5f6fa5c8fb8bd62fd3252be5f77d01f8b21282fe",
+            "original_neural_implementation_unchanged": true,
+            "original_fourtask_runtime_equivalence": false
+          }
+        }
+      ]
+    }
+  ],
+  "reused_neural_evidence": [
+    {
+      "path": "validation/simplification/Psi0-Tac-Wuji-postdit-public-api-equivalence.json",
+      "sha256": "340af40faa444747bd7889fbc075e4eabd0503a205b2b285d75f77f9523799c5",
+      "scope": "Existing independently tested stable API five physical-action modes match original direct call; no new neural experiment by this entry."
+    }
+  ],
+  "source_sha256": {
+    "runtime/suites/dex_tac/evaluate.py": "6a6fd89626f8c3aeb350313693119cf8eb5ee5e75789e57a93f6afefdf12f1fd",
+    "runtime/suites/dex_tac/native_policy.py": "b2d487d3612fd5ca874775015053ff65bc6e54d048da1d079034b03e764f831f",
+    "runtime/suites/dex_tac/policy_worker.py": "c9aa3b2926f9e837ce16cf45668ec47b79f1aef098fec68e5684ceba2261f995"
+  },
+  "tests": {
+    "python": "3.10.20",
+    "suite_contract_tests": 31,
+    "passed": true
+  },
+  "ml_imported_in_source_checks": false,
+  "gpu_used": false,
+  "neural_forward_count": 0,
+  "closed_loop_accepted": false,
+  "formal_denominator": 0,
+  "scope": "Distinct original Psi979 postdit sources/resources and pi original saved fourtask prompts connected to entry. CPU source/header/contract/path checks only. Original concat profile and frozen policy sources unchanged. No new VLA/render/SONIC closed-loop or SR claim.",
+  "source_snapshot_scope": "Current entry snapshot; fresh remote source/resource/header probe v2 included the model-view CLI guard and separate109 total vs108 base-inventory count. No CLI model-view creation or new neural inference was run.",
+  "frozen_policy_reference_verified": {
+    "files": 40,
+    "provenance_sha256": "a3da4527b9c5e0c1da27ec0b30cd4b868063bffdab78ec6e9d486dca1bd49c18",
+    "all_original_size_and_sha256_matched": true
+  }
+}

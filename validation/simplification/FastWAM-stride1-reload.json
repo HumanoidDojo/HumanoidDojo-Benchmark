@@ -1,0 +1,632 @@
+{
+  "schema": "humanoiddojo-native-reload-acceptance-v1",
+  "model": "FastWAM",
+  "contract": {
+    "fps": 50,
+    "native_horizon": 32,
+    "global_sample_stride": 1,
+    "physical_horizon": 32
+  },
+  "acceptance_classification": {
+    "real_trained_checkpoint_export": "passed",
+    "strict_real_checkpoint_reload": "passed",
+    "finite_real_observation_forward": "passed",
+    "original_stride5_equivalence": "not_claimed",
+    "closed_loop_task": "not_run"
+  },
+  "output_shape": [
+    32,
+    78
+  ],
+  "finite": true,
+  "output_max_abs": 2.625,
+  "provenance": {
+    "model": "FastWAM",
+    "checkpoint": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/fastwam-export/checkpoint",
+    "toolkit": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/current/portable/evaluation",
+    "repo": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/after",
+    "input_sha256": "fe8264070f528e768bd32166e62305dd923ea8f34ff5f69b59655b16cf696e9f",
+    "seed": 12345,
+    "shape": [
+      32,
+      78
+    ],
+    "finite": true,
+    "seconds": 81.94154641684145,
+    "environment": {
+      "version": "3.11.18 (main, Oct 26 2026, 18:19:35) [GCC 14.3.0]",
+      "prefix": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/envs/h10-fastwam",
+      "platform": "Linux-5.4.250-9-velinux1-amd64-x86_64-with-glibc2.35",
+      "packages": [
+        [
+          "GitPython",
+          "3.1.45"
+        ],
+        [
+          "Jinja2",
+          "3.1.6"
+        ],
+        [
+          "MarkupSafe",
+          "3.0.4"
+        ],
+        [
+          "PyYAML",
+          "6.0.3"
+        ],
+        [
+          "Pygments",
+          "2.21.0"
+        ],
+        [
+          "accelerate",
+          "1.12.0"
+        ],
+        [
+          "aiohappyeyeballs",
+          "2.7.1"
+        ],
+        [
+          "aiohttp",
+          "3.14.5"
+        ],
+        [
+          "aiosignal",
+          "1.4.0"
+        ],
+        [
+          "annotated-types",
+          "0.8.0"
+        ],
+        [
+          "antlr4-python3-runtime",
+          "4.9.3"
+        ],
+        [
+          "attrs",
+          "26.1.0"
+        ],
+        [
+          "av",
+          "16.0.1"
+        ],
+        [
+          "boto3",
+          "1.35.99"
+        ],
+        [
+          "botocore",
+          "1.35.99"
+        ],
+        [
+          "certifi",
+          "2026.10.23"
+        ],
+        [
+          "charset-normalizer",
+          "3.5.2"
+        ],
+        [
+          "click",
+          "8.5.1"
+        ],
+        [
+          "datasets",
+          "3.6.0"
+        ],
+        [
+          "deepspeed",
+          "0.18.5"
+        ],
+        [
+          "dill",
+          "0.3.8"
+        ],
+        [
+          "einops",
+          "0.8.1"
+        ],
+        [
+          "fastwam",
+          "0.1.0"
+        ],
+        [
+          "filelock",
+          "4.2.10"
+        ],
+        [
+          "frozenlist",
+          "1.8.0"
+        ],
+        [
+          "fsspec",
+          "2025.3.0"
+        ],
+        [
+          "gitdb",
+          "4.0.12"
+        ],
+        [
+          "hjson",
+          "3.1.0"
+        ],
+        [
+          "huggingface-hub",
+          "0.29.2"
+        ],
+        [
+          "hydra-core",
+          "1.3.2"
+        ],
+        [
+          "idna",
+          "3.20"
+        ],
+        [
+          "imageio",
+          "2.37.0"
+        ],
+        [
+          "imageio-ffmpeg",
+          "0.6.0"
+        ],
+        [
+          "jmespath",
+          "1.1.0"
+        ],
+        [
+          "jsonlines",
+          "4.0.0"
+        ],
+        [
+          "markdown-it-py",
+          "4.3.0"
+        ],
+        [
+          "mdurl",
+          "0.1.2"
+        ],
+        [
+          "modelscope",
+          "1.34.0"
+        ],
+        [
+          "mpmath",
+          "1.3.0"
+        ],
+        [
+          "msgpack",
+          "1.2.4"
+        ],
+        [
+          "msgpack-numpy",
+          "0.4.8"
+        ],
+        [
+          "multidict",
+          "7.2.1"
+        ],
+        [
+          "multiprocess",
+          "0.70.16"
+        ],
+        [
+          "networkx",
+          "3.6.1"
+        ],
+        [
+          "ninja",
+          "1.13.2"
+        ],
+        [
+          "numpy",
+          "1.26.4"
+        ],
+        [
+          "nvidia-cublas-cu12",
+          "12.8.3.14"
+        ],
+        [
+          "nvidia-cuda-cupti-cu12",
+          "12.8.57"
+        ],
+        [
+          "nvidia-cuda-nvrtc-cu12",
+          "12.8.61"
+        ],
+        [
+          "nvidia-cuda-runtime-cu12",
+          "12.8.57"
+        ],
+        [
+          "nvidia-cudnn-cu12",
+          "9.7.1.26"
+        ],
+        [
+          "nvidia-cufft-cu12",
+          "11.3.3.41"
+        ],
+        [
+          "nvidia-cufile-cu12",
+          "1.13.0.11"
+        ],
+        [
+          "nvidia-curand-cu12",
+          "10.3.9.55"
+        ],
+        [
+          "nvidia-cusolver-cu12",
+          "11.7.2.55"
+        ],
+        [
+          "nvidia-cusparse-cu12",
+          "12.5.7.53"
+        ],
+        [
+          "nvidia-cusparselt-cu12",
+          "0.6.3"
+        ],
+        [
+          "nvidia-nccl-cu12",
+          "2.26.2"
+        ],
+        [
+          "nvidia-nvjitlink-cu12",
+          "12.8.61"
+        ],
+        [
+          "nvidia-nvtx-cu12",
+          "12.8.55"
+        ],
+        [
+          "omegaconf",
+          "2.3.0"
+        ],
+        [
+          "packaging",
+          "25.0"
+        ],
+        [
+          "pandas",
+          "2.2.3"
+        ],
+        [
+          "pillow",
+          "12.0.0"
+        ],
+        [
+          "pip",
+          "26.2.2"
+        ],
+        [
+          "platformdirs",
+          "4.14.5"
+        ],
+        [
+          "propcache",
+          "0.5.4"
+        ],
+        [
+          "protobuf",
+          "6.33.6"
+        ],
+        [
+          "psutil",
+          "7.2.2"
+        ],
+        [
+          "py-cpuinfo",
+          "9.0.0"
+        ],
+        [
+          "pyarrow",
+          "23.0.0"
+        ],
+        [
+          "pydantic",
+          "2.13.5"
+        ],
+        [
+          "pydantic_core",
+          "2.46.5"
+        ],
+        [
+          "python-dateutil",
+          "2.9.0.post0"
+        ],
+        [
+          "pytz",
+          "2026.6"
+        ],
+        [
+          "pyzmq",
+          "27.3.0"
+        ],
+        [
+          "regex",
+          "2025.11.3"
+        ],
+        [
+          "requests",
+          "2.34.2"
+        ],
+        [
+          "rich",
+          "14.2.0"
+        ],
+        [
+          "s3transfer",
+          "0.10.4"
+        ],
+        [
+          "safetensors",
+          "0.5.3"
+        ],
+        [
+          "sentencepiece",
+          "0.2.1"
+        ],
+        [
+          "sentry-sdk",
+          "2.75.0"
+        ],
+        [
+          "setuptools",
+          "84.2.1"
+        ],
+        [
+          "six",
+          "1.17.0"
+        ],
+        [
+          "smmap",
+          "5.0.3"
+        ],
+        [
+          "sympy",
+          "1.14.0"
+        ],
+        [
+          "termcolor",
+          "2.5.0"
+        ],
+        [
+          "tokenizers",
+          "0.21.4"
+        ],
+        [
+          "torch",
+          "2.7.1+cu128"
+        ],
+        [
+          "torchcodec",
+          "0.5+cu128"
+        ],
+        [
+          "torchvision",
+          "0.22.1+cu128"
+        ],
+        [
+          "tqdm",
+          "4.66.5"
+        ],
+        [
+          "transformers",
+          "4.49.0"
+        ],
+        [
+          "triton",
+          "3.3.1"
+        ],
+        [
+          "typing-inspection",
+          "0.4.5"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ],
+        [
+          "tzdata",
+          "2026.6"
+        ],
+        [
+          "urllib3",
+          "2.8.0"
+        ],
+        [
+          "wandb",
+          "0.23.1"
+        ],
+        [
+          "wheel",
+          "0.48.0"
+        ],
+        [
+          "xxhash",
+          "4.1.0"
+        ],
+        [
+          "yarl",
+          "1.25.1"
+        ]
+      ],
+      "python": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/envs/h10-fastwam/bin/python",
+      "sha256": "ee287f0b715b254024555f377c16323f9cca55d88cfcab380101b8ee467e1050"
+    },
+    "relocation": [],
+    "toolkit_source_sha256": {
+      "adapters/common.py": "e5eab8bf9ccb5a01e3606dcd60510ac1f463be79ab6120399d337282e0401917",
+      "adapters/fastwam_adapter.py": "0eb038dff160459026aef2fdd7c26d80a238ee897367c3601d4d6db51808e6bb",
+      "adapters/groot.py": "db767815e1bb3962d4139c4a969c1b358d676ab42efd24a87f43fd193ec5d3c6",
+      "adapters/pi05.py": "38f3db818b577f138256c74e7275edd47a878a2e54e42bf97ac0dd8b9efe1d73",
+      "adapters/psi0.py": "e1f273f0753e42df805b12d07650f26c1424b9d27a826cfcabb94e37a8dfafc4",
+      "adapters/xiaomi.py": "4e57eed039b94853d319489db095bcc1212d2f2e98801b9831f95575cb00a63c",
+      "adapters/xr1.py": "2681c1507e4442385e0b3eb0ddfae4519455b84c579dd0ae5b39bc465c1e17ae",
+      "checkpoint_layout.py": "768ef37486d50ab02c864189d1ce96d25e4715bb31973a040757eab13a42a4cd",
+      "configuration.py": "f44720de4ac9ffc0eb7d243519759809c3803c30e3c9c528a2f27df8ff8073b3",
+      "core.py": "8b1e347d1fa1142d244c568d01346b980f41786932b7550394f1d5a10ceb4d33",
+      "evaluate.py": "6dcc27fc3a6849dcc090889a26ed3cf736d96dbee9d6ee67b6d380e0195c01fe",
+      "examples/new_model.py": "0d898c1711d6dd3b60c20c2f2393f805a488c0ed27cf7621a71f3be73c980ffb",
+      "execution.py": "1c601d0139b79c26a735360fa92b6f0a17b7cd798bdb894ae53abf3ecf3bc64a",
+      "export_checkpoint.py": "eaf8360abd96a1df2bb73372c6027c2c43338d1155675b62cfd56b1ad2808d42",
+      "paths.py": "3b4f560dd0d7a919560b6ad46294180722fea6aa026e3ffddd1ea310cfa4c676",
+      "policy_api.py": "6c0754dbdf79c2e01d0dde8999f2bea83433340cd47fe07e4377f42413c36fab",
+      "policy_worker.py": "f7988c8b952c2b5ad08985c1852621e08a04c2d544e71dd5076a92fc8079a85f",
+      "prepare.py": "1f1b0d2f3c138585542ee4cdf69cf8e889e010560af91cdc6266916002e9d6bf",
+      "random_start.py": "0fbd1732a34bbb934f4c0a407d6b90650b6d3ebe0c03742d9c39a4651a427eed",
+      "renderer_worker.py": "0dcb6f520f3eefb6d1e20597be65d67824fb6954790260bea2294acf9a413c55",
+      "runtime/build.py": "6cc38e5f077f54f0c6ac564f41bce1ee73938f877be3d481e683658851a1ee57",
+      "simulation_worker.py": "9a205663c7dafb11081dee535131db31fd7890a53003c62cb957777c57a65f7e",
+      "stage_observer.py": "87717106cb6201340ad33bfa574be5cf12ec29599c5dfb2179d2e61b2d457e68",
+      "tests/compare_inference.py": "cb3897ecba0dbd33dce3ca786412da3f28bc270c3dc8331b1af79d6e2a0a069e",
+      "tests/fastwam_runtime_check.py": "1042e2e0f73884d921582b65e2f09defd603ce7bc85a31c48ec514bac014602b",
+      "tests/preflight_probe.py": "6a732ddfdf721352eb4898ff835c8e518a3cccffb94d48aeeae8201acb5c245d",
+      "tests/prepare_preflight_comparison.py": "21434aa83651155bd664d8914af9cfbc46ae87adc8ad6684198b7471bfe4698c",
+      "tests/recorded_input.py": "d7bbd3ca4a2c5badefebb4e02623ba015fc15e1cdc1e04f548d05af6170b9eb3",
+      "tests/test_adapters.py": "8e28bd3a3d44d909b34d85b63a01577662bf8ec35bf2ce50ed41aa4e66ed756e",
+      "tests/test_checkpoint_export.py": "11b6525e7885d6fdae1dc0d98847eee256225e8b6764ce7c5e6c5f66f1e357e9",
+      "tests/test_configuration.py": "65d418e582560e37f26f993bc2a8ced54949c9362b8f4ecebb94cf3670251c2b",
+      "tests/test_evaluation.py": "3da8578f5723e2d1550f60dddd52a6217ad47df51535ecfc4fd4f4816b942254",
+      "tests/test_fastwam.py": "abd4545d801ffec1b571a7644ceee1c7a79fdd7a7ab455ab7f506af5acd613fb",
+      "tests/test_native_execution.py": "cd6174ae91c6bbe6cfc7c408f1ca66b9d6d25b14e678bdb23f59ea1c3bd435e0"
+    },
+    "runtime_environment": {
+      "LD_LIBRARY_PATH": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/envs/h10-fastwam/lib",
+      "CUDA_VISIBLE_DEVICES": "0",
+      "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+      "CUDA_HOME": null,
+      "XLA_FLAGS": null,
+      "XLA_PYTHON_CLIENT_PREALLOCATE": null,
+      "DOJO_TOKENIZER": null
+    },
+    "loaded_cuda_libraries": [
+      "/gaozt-test1/guoerxin/workspaces/HumanoidDojo-Benchmark/envs/h10-fastwam/lib/python3.11/site-packages/nvidia/cublas/lib/libcublas.so.12",
+      "/usr/lib/x86_64-linux-gnu/libcuda.so.550.127.05"
+    ],
+    "legacy_path_relocation": false,
+    "model_configuration": {
+      "schema": "humanoiddojo-eval-model-v1",
+      "name": "FastWAM",
+      "factory": "fastwam_adapter:create_policy",
+      "image": "humanoiddojo-fastwam-inference:eval-v1",
+      "source": "portable/native/sources/fastwam-source",
+      "action_space": "sonic64+hands14",
+      "action_rate_hz": 50,
+      "action_horizon": 32,
+      "state_dim": 43,
+      "state_joint_names": [
+        "left_hip_pitch_joint",
+        "left_hip_roll_joint",
+        "left_hip_yaw_joint",
+        "left_knee_joint",
+        "left_ankle_pitch_joint",
+        "left_ankle_roll_joint",
+        "right_hip_pitch_joint",
+        "right_hip_roll_joint",
+        "right_hip_yaw_joint",
+        "right_knee_joint",
+        "right_ankle_pitch_joint",
+        "right_ankle_roll_joint",
+        "waist_yaw_joint",
+        "waist_roll_joint",
+        "waist_pitch_joint",
+        "left_shoulder_pitch_joint",
+        "left_shoulder_roll_joint",
+        "left_shoulder_yaw_joint",
+        "left_elbow_joint",
+        "left_wrist_roll_joint",
+        "left_wrist_pitch_joint",
+        "left_wrist_yaw_joint",
+        "left_hand_index_0_joint",
+        "left_hand_index_1_joint",
+        "left_hand_middle_0_joint",
+        "left_hand_middle_1_joint",
+        "left_hand_thumb_0_joint",
+        "left_hand_thumb_1_joint",
+        "left_hand_thumb_2_joint",
+        "right_shoulder_pitch_joint",
+        "right_shoulder_roll_joint",
+        "right_shoulder_yaw_joint",
+        "right_elbow_joint",
+        "right_wrist_roll_joint",
+        "right_wrist_pitch_joint",
+        "right_wrist_yaw_joint",
+        "right_hand_index_0_joint",
+        "right_hand_index_1_joint",
+        "right_hand_middle_0_joint",
+        "right_hand_middle_1_joint",
+        "right_hand_thumb_0_joint",
+        "right_hand_thumb_1_joint",
+        "right_hand_thumb_2_joint"
+      ],
+      "required_resources": [
+        "wan",
+        "text_cache"
+      ],
+      "parameters": {
+        "inference_steps": 10,
+        "hand_order": [
+          "thumb_0",
+          "thumb_1",
+          "thumb_2",
+          "index_0",
+          "index_1",
+          "middle_0",
+          "middle_1"
+        ],
+        "checkpoint_file": "model.pt"
+      },
+      "checkpoint_format": "FastWAM",
+      "environment": {
+        "DIFFSYNTH_SKIP_DOWNLOAD": "true"
+      },
+      "training_timebase": {
+        "fps": 50,
+        "native_action_horizon": 32,
+        "source": "saved native training manifest"
+      },
+      "resources": {
+        "wan": "/gaozt-test1/wenff/robotics_finetune/models/fastwam/Wan-AI/Wan2.2-TI2V-5B",
+        "text_cache": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/fastwam-two-update/text-cache"
+      },
+      "policy_python": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/envs/h10-fastwam/bin/python"
+    },
+    "scope": "One real recorded observation; no simulator, renderer, robot command or task verdict"
+  },
+  "export_receipt": {
+    "schema": "humanoiddojo-evaluation-export-v1",
+    "model": "FastWAM",
+    "suite": "Main",
+    "training_manifest": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/fastwam-two-update/checkpoint-manifest.json",
+    "training_manifest_sha256": "682fbef1597b49ded0fc9fa430ab77c7d266387ad68e17007de300dff5743489",
+    "training_report_sha256": "91ad020f208be422cf21c086ef44df1760534c6b4a1501ca8f210c789df586b2",
+    "completed_optimizer_steps": 2,
+    "checkpoint": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/fastwam-export/checkpoint",
+    "model_config": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/fastwam-export/model.json",
+    "files": [
+      {
+        "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/fastwam-two-update/checkpoints/weights/step_000002.pt",
+        "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/fastwam-export/checkpoint/model.pt",
+        "sha256": "1dc02d57a3d422e8f9b9be13b7e07ebbc49c5fae2b04cb51de34993d1eed29bd",
+        "bytes": 12042313209
+      },
+      {
+        "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/fastwam-two-update/effective-config.yaml",
+        "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/fastwam-export/checkpoint/config.yaml",
+        "sha256": "a9b168d2859b6a577b2ee692e54eea9a016df4fc58e7bd92f5332e3fb64eb8dd",
+        "bytes": 4499
+      },
+      {
+        "source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/fastwam-two-update/dataset_stats.json",
+        "output": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/evaluation_checks/fastwam-export/checkpoint/dataset_stats.json",
+        "sha256": "5eab4f4ce79ab1438ff19f55f238a13e9234c5fe8323d158f0ddeade1fb2a3e8",
+        "bytes": 366747
+      }
+    ],
+    "transformations": [],
+    "evaluation_reload_validated": false,
+    "statistics_recomputed": false
+  },
+  "scope": "Actual native two-update stride1 checkpoint; one recorded observation; new training-matching contract, separate from original stride5 adapter equivalence. No simulator/renderer/robot or task verdict."
+}

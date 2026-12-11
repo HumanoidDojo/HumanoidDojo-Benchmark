@@ -1,0 +1,531 @@
+{
+  "scope": "Generated native FastWAM inputs; no cache/statistics replacement or altered preparation",
+  "diagnostic_only": true,
+  "exit_status_semantics": "report_generated_only; inspect explicit JSON comparison fields",
+  "harness_sha256": "bfda395983eb09441473688a75b83ef33272da561b304b63569367aaf7812c99",
+  "before_run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_before/runs/fastwam-two-update",
+  "after_run": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/fastwam-two-update",
+  "cache_files": [
+    {
+      "path": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_before/runs/fastwam-two-update/text-cache/3f38ce3e2a963567620d5a1e8eb886784c1e04a579f4d3869ea9db3a3a279f36.t5_len128.wan22ti2v5b.pt",
+      "sha256": "1e5c54b429f93a88639ec1554ca32da68469b08bcafe6c39a2b2daffa6cd9a3f"
+    },
+    {
+      "path": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/fastwam-two-update/text-cache/3f38ce3e2a963567620d5a1e8eb886784c1e04a579f4d3869ea9db3a3a279f36.t5_len128.wan22ti2v5b.pt",
+      "sha256": "1e5c54b429f93a88639ec1554ca32da68469b08bcafe6c39a2b2daffa6cd9a3f"
+    }
+  ],
+  "statistics_files": [
+    {
+      "path": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_before/runs/fastwam-two-update/dataset_stats.json",
+      "sha256": "1f1d6293b5d9d97ff6f874a0702cabd5ada113d53f8f9a0d605d5ab5b365e50f"
+    },
+    {
+      "path": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/project_after/runs/fastwam-two-update/dataset_stats.json",
+      "sha256": "5eab4f4ce79ab1438ff19f55f238a13e9234c5fe8323d158f0ddeade1fb2a3e8"
+    }
+  ],
+  "cache_tensors": [
+    {
+      "name": "context",
+      "shape": [
+        128,
+        4096
+      ],
+      "dtype": "torch.bfloat16",
+      "elements": 524288,
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "mask",
+      "shape": [
+        128
+      ],
+      "dtype": "torch.bool",
+      "elements": 128,
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    }
+  ],
+  "cache_tensors_exact_equal": true,
+  "statistics_fields": [
+    {
+      "name": "/action/left_hand_joints/global_max",
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/left_hand_joints/global_mean",
+      "exact_equal": false,
+      "max_abs_difference": 1.7881393432617188e-07,
+      "differing_elements": 2,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/left_hand_joints/global_min",
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/left_hand_joints/global_q01",
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/left_hand_joints/global_q99",
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/left_hand_joints/global_std",
+      "exact_equal": false,
+      "max_abs_difference": 5.960464477539063e-08,
+      "differing_elements": 2,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/left_hand_joints/stepwise_max",
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/left_hand_joints/stepwise_mean",
+      "exact_equal": false,
+      "max_abs_difference": 1.1920928955078125e-07,
+      "differing_elements": 88,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/left_hand_joints/stepwise_min",
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/left_hand_joints/stepwise_q01",
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/left_hand_joints/stepwise_q99",
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/left_hand_joints/stepwise_std",
+      "exact_equal": false,
+      "max_abs_difference": 1.1920928955078125e-07,
+      "differing_elements": 58,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/motion_token/global_max",
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/motion_token/global_mean",
+      "exact_equal": false,
+      "max_abs_difference": 1.4901161193847656e-08,
+      "differing_elements": 31,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/motion_token/global_min",
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/motion_token/global_q01",
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/motion_token/global_q99",
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/motion_token/global_std",
+      "exact_equal": false,
+      "max_abs_difference": 2.9802322387695312e-08,
+      "differing_elements": 16,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/motion_token/stepwise_max",
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/motion_token/stepwise_mean",
+      "exact_equal": false,
+      "max_abs_difference": 4.470348358154297e-08,
+      "differing_elements": 981,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/motion_token/stepwise_min",
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/motion_token/stepwise_q01",
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/motion_token/stepwise_q99",
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/motion_token/stepwise_std",
+      "exact_equal": false,
+      "max_abs_difference": 2.9802322387695312e-08,
+      "differing_elements": 590,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/right_hand_joints/global_max",
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/right_hand_joints/global_mean",
+      "exact_equal": false,
+      "max_abs_difference": 1.1920928955078125e-07,
+      "differing_elements": 5,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/right_hand_joints/global_min",
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/right_hand_joints/global_q01",
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/right_hand_joints/global_q99",
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/right_hand_joints/global_std",
+      "exact_equal": false,
+      "max_abs_difference": 5.960464477539063e-08,
+      "differing_elements": 2,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/right_hand_joints/stepwise_max",
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/right_hand_joints/stepwise_mean",
+      "exact_equal": false,
+      "max_abs_difference": 2.384185791015625e-07,
+      "differing_elements": 68,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/right_hand_joints/stepwise_min",
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/right_hand_joints/stepwise_q01",
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/right_hand_joints/stepwise_q99",
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/action/right_hand_joints/stepwise_std",
+      "exact_equal": false,
+      "max_abs_difference": 5.960464477539063e-08,
+      "differing_elements": 46,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/num_episodes",
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/num_transition",
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/state/default/global_max",
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/state/default/global_mean",
+      "exact_equal": false,
+      "max_abs_difference": 1.1920928955078125e-07,
+      "differing_elements": 15,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/state/default/global_min",
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/state/default/global_q01",
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/state/default/global_q99",
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/state/default/global_std",
+      "exact_equal": false,
+      "max_abs_difference": 5.960464477539063e-08,
+      "differing_elements": 8,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/state/default/stepwise_max",
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/state/default/stepwise_mean",
+      "exact_equal": false,
+      "max_abs_difference": 1.1920928955078125e-07,
+      "differing_elements": 15,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/state/default/stepwise_min",
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/state/default/stepwise_q01",
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/state/default/stepwise_q99",
+      "exact_equal": true,
+      "max_abs_difference": 0.0,
+      "differing_elements": 0,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    },
+    {
+      "name": "/state/default/stepwise_std",
+      "exact_equal": false,
+      "max_abs_difference": 5.960464477539063e-08,
+      "differing_elements": 8,
+      "finite_values": true,
+      "finite_checked": true,
+      "empty_tensor": false
+    }
+  ],
+  "dataset_stats_exact_equal": false,
+  "statistics_max_abs_difference": 2.384185791015625e-07,
+  "normalization_modes": [
+    {
+      "norm_default_mode": "min/max",
+      "norm_exception_mode": null,
+      "use_stepwise_action_norm": false
+    },
+    {
+      "norm_default_mode": "min/max",
+      "norm_exception_mode": null,
+      "use_stepwise_action_norm": false
+    }
+  ],
+  "active_global_minmax_fields_exact_equal": true,
+  "all_values_finite_checked": true,
+  "native_statistics_source": "/gaozt-test1/guoerxin/guobench/side_runs/codex_refactor_20261210/before/portable/native/sources/fastwam-source/src/fastwam/datasets/lerobot/base_lerobot_dataset.py",
+  "native_statistics_source_sha256": "b55d1f21380216d7b6409d54a7b948a594c7fbc6de79d4575f5ea7248416343c",
+  "source_inspection_inference": "Original normalization appends episode means/variances in ThreadPoolExecutor as_completed order, then uses float32 stack/mean reductions. Completion order can vary reduction rounding. The accepted configuration uses global min/max: mean/std differences do not affect those normalization coefficients when active min/max fields match. No cause of parameter differences is established here."
+}
