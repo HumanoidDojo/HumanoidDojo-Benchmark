@@ -61,12 +61,6 @@ export DOJO_DATA_HOME="$PROJECT/data"
 
 Run subsequent commands from the repository root. `PROJECT` contains the code, `DOJO_DATA_HOME` contains existing or downloaded data, and `DOJO_EVAL_HOME` contains scenes and shared runtime resources. Set these variables again in a new terminal. Replace example paths such as `/absolute/path/...` with real paths.
 
-Keep the code and Conda environments in paths without spaces to avoid incorrect argument splitting in some native-extension compilers.
-
-The Git repository does not contain large weights, demonstration data, or Conda environments. The frozen data inventory totals 20,251,307,179 bytes; downloaded model views, weights, environments, and training outputs require additional storage.
-
-Reserve additional storage for every training checkpoint. Snapshots containing optimizer state can occupy tens of GiB. The original native-v4 launchers generally require at least 500 GiB free; this is only a startup threshold, and total training storage also depends on how many checkpoints are saved.
-
 ### 2. Install only the policies you need
 
 Start with XR1:
