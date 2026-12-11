@@ -361,48 +361,6 @@ The template raises `NotImplementedError` until a real model is implemented. Mai
 
 Use the [suite-specific templates](examples/custom_policy/suites/README.md) for your Dex/Tac model: five-finger state 72/action 104, or gripper state 46/action 78 with 66 tactile values. Implement loading and prediction, connect `Custom-wuji` or the gripper entry to the original scenes and scorer, and validate the actual model output and score in a closed-loop run.
 
-### 9. Troubleshooting
-
-| Symptom | Action |
-|---|---|
-| `conda` not found | Open a new terminal or source your `miniconda3/etc/profile.d/conda.sh` |
-| Environment directory exists | Resume an interrupted installation with that installer's `--resume`; choose a new directory for training outputs |
-| Data not found | Check `meta/info.json`, Main's `%20` directory name, and the selected 30/50 Hz view |
-| HTTP 401 / 403 | Confirm access to the model/dataset and use the download tool's supported authentication method |
-| `Resource missing` | Provide the configured initial weights, tokenizer, and auxiliary resources for that model |
-| CUDA OOM | Check GPU usage with the original eight-GPU recipe; record any batch/accumulation changes |
-| `nvcc` not found | Complete the selected environment's CUDA toolkit installation; for an existing matching toolkit, pass training `--cuda-home /absolute/path/to/toolkit` containing `bin/nvcc` |
-| π0.5 JAX crash | Run `--check-env` first; if needed, explicitly select an existing CUDA compatibility library with `--cuda-compat-lib`, as described in the environment guide |
-| Isaac cannot initialize RTX | Check the RTX GPU, driver, and Vulkan/EGL; A800 does not provide the required RTX renderer |
-| Pinned simulation runtime missing | Download the CP311 ZIP from Releases and pass `--sim-runtime`; keep the pinned package versions |
-| Incomplete scoring evidence | Check the fields required by the scoring protocol; model outputs and complete physics logs provide different evidence |
-
-### 10. Code layout and comparison evidence
-
-| Location | Contents |
-|---|---|
-| `tools/` | Installation, training, task discovery, scoring, and regression entry points |
-| `environments/conda/` | Separate model environments and shared evaluation environments |
-| `configs/smoke/`, `configs/train/` | Short-training and long-training configurations |
-| `policies/` | Integration references and current scope for eight methods |
-| `benchmark/tasks/`, `benchmark/recipes/` | Suite registry and original task/training recipes |
-| `portable/` | Model training, evaluation, and Real software tools |
-| `runtime/`, `extensions/scoring/` | Original scenes, controllers, and versioned scoring rules |
-| `resources/`, `validation/` | Pinned inventories, baseline identities, and scoped validation evidence |
-
-Source preservation, training numerics, inference, control, and scoring are recorded separately; passing one does not establish the others:
-
-```bash
-conda env create -f environments/verification.yml
-conda activate dojo-cpu-verification
-python3 tools/verify_refactor.py \
-  --baseline /path/to/unmodified-original-checkout --output /path/to/new-regression-report
-```
-
-This runs original/current CPU regressions and frozen-source checks; it does not automatically establish GPU closed-loop or real-hardware acceptance. Native trainers, model sources, and required compatibility directories remain to preserve behavior and provenance. See [LICENSE](LICENSE) and [THIRD_PARTY.md](THIRD_PARTY.md).
-
-See the [acceptance record](docs/ACCEPTANCE.md) and [acceptance matrix](resources/acceptance-matrix.json) for results and their scope.
-
 ## 📖 Documentation
 
 | Guide | Description |
