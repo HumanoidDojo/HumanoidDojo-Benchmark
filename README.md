@@ -196,13 +196,13 @@ Checkpoint resume has not been accepted for the unified training entry point; it
 
 Evaluation runs three local processes: **policy inference → simulation and control → Isaac camera rendering**. Each uses its own Python and communicates locally. One launcher command manages their lifecycles; three separate terminals are unnecessary.
 
-Download this project's [pinned runtime distribution](https://github.com/GuoErXing/Humanoid_clear/releases/tag/conda-runtime-v1), then install the shared evaluation environments:
+Download this project's [pinned runtime distribution](https://github.com/HumanoidDojo/HumanoidDojo-Benchmark/releases/tag/conda-runtime-v1), then install the shared evaluation environments:
 
 ```bash
 mkdir -p "$PROJECT/downloads"
 curl -fL --retry 3 \
   -o "$PROJECT/downloads/humanoiddojo-sim-cp311-linux-x86_64-v1.zip" \
-  https://github.com/GuoErXing/Humanoid_clear/releases/download/conda-runtime-v1/humanoiddojo-sim-cp311-linux-x86_64-v1.zip
+  https://github.com/HumanoidDojo/HumanoidDojo-Benchmark/releases/download/conda-runtime-v1/humanoiddojo-sim-cp311-linux-x86_64-v1.zip
 export SIM_RUNTIME_ZIP="$PROJECT/downloads/humanoiddojo-sim-cp311-linux-x86_64-v1.zip"
 python3 tools/setup_evaluation.py sim --sim-runtime "$SIM_RUNTIME_ZIP"
 python3 tools/setup_evaluation.py isaac

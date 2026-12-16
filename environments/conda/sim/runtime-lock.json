@@ -13,7 +13,7 @@
     "bytes": 107907818,
     "sha256": "be670fb3dde4a01e1bdb08ad030565d7d189f02ccd96c1fbf11ac785498475b6",
     "directory": "derived-sim-cp311-v1",
-    "release_url": "https://github.com/GuoErXing/Humanoid_clear/releases/download/conda-runtime-v1/humanoiddojo-sim-cp311-linux-x86_64-v1.zip",
+    "release_url": "https://github.com/HumanoidDojo/HumanoidDojo-Benchmark/releases/download/conda-runtime-v1/humanoiddojo-sim-cp311-linux-x86_64-v1.zip",
     "publication_status": "uploaded_github_prerelease"
   },
   "manifest_sha256": "7b35c0f2d40e755dc70be44d07e052b0a3a18fadaaec5b3bfdbec2a9594b9d76",
