@@ -74,6 +74,10 @@ def score_full40(row):
  folder=activate('full40')
  from task_registry import TaskRegistry,replay_runtime
  registry=TaskRegistry(folder);runtime=registry.to_runtime_episode(row)
+ from leaderboard import PROTOCOL, replay
+ # Keep previously exported observer streams on their recorded semantics.
+ if row.get('protocol') == PROTOCOL:
+  return dict(suite='full40',protocol=PROTOCOL,**registry.public_result(row['episode_id'],replay(runtime)))
  return dict(suite='full40',**registry.public_result(row['episode_id'],replay_runtime(runtime)))
 
 def create_main(task,numbering_version):

@@ -15,6 +15,7 @@ import time
 HERE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(HERE))
 from core import read, write, sha, validate_model
+from formal_scoring import compact
 from execution import identity, environment, stop_processes
 
 
@@ -102,11 +103,11 @@ def main():
         if simulation.returncode:
             raise RuntimeError('Original simulation failed; inspect simulation.log')
         outcome = read(args.output/'simulation/outcome.json')
-        report.update(status='completed', benchmark_outcome=outcome,
-                      benchmark_status=outcome.get('status'), simulated_limit_changed=False)
-        stage = args.output/'simulation/stage-score.json'
-        if stage.is_file():
-            report['auxiliary_stage_score'] = read(stage)
+        score = compact(read(args.output/'simulation/stage-score.json'))
+        status = outcome['status']
+        report.update(status='completed', benchmark_outcome=outcome, online_status=status,
+                      benchmark_status=score['status'] if status in ('SUCCESS', 'FAILURE', 'REVIEW') else status,
+                      scoring_protocol=score['protocol'], stage_score=score, simulated_limit_changed=False)
     except BaseException as error:
         report.update(status='error', error=type(error).__name__+': '+str(error))
         raise

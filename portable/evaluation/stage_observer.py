@@ -284,11 +284,11 @@ def install_outcome_tap(outcome_module, scoring_dir, *, observer_class=StageObse
         def _stage_failed(self, error):
             self._stage_error = type(error).__name__+': '+str(error)
             try:
-                if self._stage is not None:
+                if getattr(self._stage, 'stream', None) is not None:
                     self._stage.stream.close()
                 _write(Path(self.root)/'stage-score.json', dict(
-                    schema='humanoiddojo-auxiliary-stage-score-v1', protocol=PROTOCOL,
-                    status='unavailable', error=self._stage_error,
+                    schema=getattr(observer_class, 'schema', 'humanoiddojo-auxiliary-stage-score-v1'),
+                    protocol=getattr(observer_class, 'protocol', PROTOCOL), status='unavailable', error=self._stage_error,
                     terminal_outcome_is_separate=True, formal_baseline=False))
             except Exception:
                 pass

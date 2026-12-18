@@ -1,5 +1,5 @@
 {
-  "candidate_id": "benchmark-sync-6b0bce0-20261211",
+  "candidate_id": "main-leaderboard-phase-completion-v1",
   "scope": "local technical review candidate; not a publication decision",
   "files": [
     {
@@ -54,8 +54,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 33181,
-      "sha256": "23d0c403ed20a48b9e23ae811151da8ca7fe9b1214d16823507bd811b8bccbb8"
+      "bytes": 33192,
+      "sha256": "1c61a6ec0ecbe3febf355f2487d1cf57892f4f6891b702d6ac85bb2794a9f50f"
     },
     {
       "path": "README.original.md",
@@ -8294,8 +8294,8 @@
     },
     {
       "path": "extensions/scoring/bootstrap.py",
-      "bytes": 3224,
-      "sha256": "7fb7d1253be33dda7daadf90030ffab94bdac567a340cce7428063763e9219ee"
+      "bytes": 3444,
+      "sha256": "e3cf4d0e95badf7d6a1c13a25191a2b04aaeb7881c646d99c0718031a250dc08"
     },
     {
       "path": "extensions/scoring/build_native.py",
@@ -8343,9 +8343,14 @@
       "sha256": "232347089072aec6ba191a4d536940115ddf6bd76bd1d14883014ae13a40ca2f"
     },
     {
+      "path": "extensions/scoring/python/leaderboard.py",
+      "bytes": 6339,
+      "sha256": "3d4437926add3b6aceb515540469f53cddc48787408a0d4ee716d32a0c7823b9"
+    },
+    {
       "path": "extensions/scoring/python/scoring.py",
-      "bytes": 9237,
-      "sha256": "a6e536977b88a508fda2bc666c830e456613f5b2110032fdfcdb576190e6b07e"
+      "bytes": 9498,
+      "sha256": "8a39af1d618efd9183e77d47816015d0d6f15f512e07f74ac1ca8a82cf4e1e4b"
     },
     {
       "path": "extensions/scoring/python/sources.py",
@@ -13299,8 +13304,8 @@
     },
     {
       "path": "portable/evaluation/README.md",
-      "bytes": 14390,
-      "sha256": "b732c7e443247c42f6d19249620ed051fd48800914e55d78fd713d8be3e6d691"
+      "bytes": 15750,
+      "sha256": "d9b343e43ca0bb7a07c5c3f936504f848ab8f516e9b280a515850e9ac15c7ebe"
     },
     {
       "path": "portable/evaluation/VALIDATION.md",
@@ -13319,8 +13324,8 @@
     },
     {
       "path": "portable/evaluation/acceptance/compare_closed_loop.py",
-      "bytes": 6393,
-      "sha256": "e602c435fdc1bbb61b72b843b441a2bcb959e6b23eb87819359e70c623c22117"
+      "bytes": 6473,
+      "sha256": "6c9d9069c79232fa3d924903e2b38f47870687f0b8614f65c7c88735e539b550"
     },
     {
       "path": "portable/evaluation/acceptance/compare_physical_trajectory.py",
@@ -13379,8 +13384,8 @@
     },
     {
       "path": "portable/evaluation/acceptance/run_forwarded_episode.py",
-      "bytes": 7151,
-      "sha256": "1c01bdf968a05f9eddcfe4586afa83435cf8ccc8feaf495f0a352e51c4b0adb0"
+      "bytes": 7301,
+      "sha256": "77d9432793b9dbe6cf89a95414ad990468c5374600280378715751668b447b12"
     },
     {
       "path": "portable/evaluation/adapters/common.py",
@@ -13429,13 +13434,13 @@
     },
     {
       "path": "portable/evaluation/core.py",
-      "bytes": 9101,
-      "sha256": "8b1e347d1fa1142d244c568d01346b980f41786932b7550394f1d5a10ceb4d33"
+      "bytes": 10362,
+      "sha256": "1ec3bbe0965ff9634a052db053a0ded3c09ad08ed2c130a2310aef72b8a378be"
     },
     {
       "path": "portable/evaluation/evaluate.py",
-      "bytes": 36857,
-      "sha256": "3ca22c994c35291053a90e3be10375b49077629b5cc65466216f93d7beaae745"
+      "bytes": 38239,
+      "sha256": "32300ba738fc24a423794ed4361c009ff024eba9e7c386c0dede87e4c3758563"
     },
     {
       "path": "portable/evaluation/examples/README.md",
@@ -13461,6 +13466,11 @@
       "path": "portable/evaluation/export_checkpoint.py",
       "bytes": 14658,
       "sha256": "eaf8360abd96a1df2bb73372c6027c2c43338d1155675b62cfd56b1ad2808d42"
+    },
+    {
+      "path": "portable/evaluation/formal_scoring.py",
+      "bytes": 4320,
+      "sha256": "852d629c88fc774911bf7a5aa11c816633fca9954a205acbfecdfa5ba5d6c3b1"
     },
     {
       "path": "portable/evaluation/models.json",
@@ -13534,13 +13544,13 @@
     },
     {
       "path": "portable/evaluation/simulation_worker.py",
-      "bytes": 9320,
-      "sha256": "9a205663c7dafb11081dee535131db31fd7890a53003c62cb957777c57a65f7e"
+      "bytes": 8573,
+      "sha256": "6b03f05f0cc40c0fc809195279b591530f59d814aeebd7961e47887407bef6af"
     },
     {
       "path": "portable/evaluation/stage_observer.py",
-      "bytes": 15931,
-      "sha256": "c4c5b7874f49f5d28260a84691c5461926a103ae97adf2c4e71ae2fed67e3a08"
+      "bytes": 16028,
+      "sha256": "e8dc593c61efa1e45618a8a2023dc8da41871c2c198fc2ca5a078bc19b32684b"
     },
     {
       "path": "portable/evaluation/tests/compare_inference.py",
@@ -13601,6 +13611,11 @@
       "path": "portable/evaluation/tests/test_fastwam.py",
       "bytes": 5184,
       "sha256": "abd4545d801ffec1b571a7644ceee1c7a79fdd7a7ab455ab7f506af5acd613fb"
+    },
+    {
+      "path": "portable/evaluation/tests/test_leaderboard.py",
+      "bytes": 6709,
+      "sha256": "6c297b1c075b2270abc219db79af2e87f81554bbb8c4e44c34094aa0c967f639"
     },
     {
       "path": "portable/evaluation/tests/test_native_execution.py",
@@ -32093,6 +32108,6 @@
       "sha256": "852fd6cce769ec3d40092776d2dabf28dc98a1e16d3c6b506b0086db55aea9d9"
     }
   ],
-  "file_count": 6418,
-  "bytes": 137756512
+  "file_count": 6421,
+  "bytes": 137777955
 }

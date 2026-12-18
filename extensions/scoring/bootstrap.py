@@ -24,7 +24,7 @@ def main():
             raise ValueError(source_status['reason'])
         import scoring
         if request['suite'] in ('main', 'full40') or (request['suite']=='tac' and request.get('variant')=='gripper'):
-            seen = set()
+            seen, protocols = set(), set()
             target = output / 'scores.jsonl'
             partial = target.with_suffix('.jsonl.partial')
             try:
@@ -38,6 +38,7 @@ def main():
                         seen.add(row['episode_id'])
                         result = (scoring.score_gripper(row) if request['suite']=='tac'
                                   else scoring.score_full40(row))
+                        protocols.add(result.get('protocol', source_status['protocol']))
                         destination.write(json.dumps(result, ensure_ascii=False, allow_nan=False) + '\n')
                 if not seen:
                     raise ValueError('Empty observer evidence input')
@@ -45,7 +46,9 @@ def main():
             except BaseException:
                 partial.unlink(missing_ok=True)
                 raise
-            result = dict(status='completed', episodes=len(seen), protocol=source_status['protocol'])
+            result = dict(status='completed', episodes=len(seen),
+                          protocol=next(iter(protocols)) if len(protocols) == 1 else 'mixed',
+                          protocols=sorted(protocols))
         else:
             result = scoring.score_archive(request['input'], request['task'], request['trial'],
                                            request['checkpoint'], output)

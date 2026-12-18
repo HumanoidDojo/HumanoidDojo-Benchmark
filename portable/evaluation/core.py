@@ -138,12 +138,28 @@ def action_indices(rate, horizon, ticks=10):
 def aggregate(results, requested_count):
     valid = [r for r in results if r.get('status') in ('SUCCESS', 'FAILURE')]
     successes = sum(r['status'] == 'SUCCESS' for r in valid)
-    return dict(requested=requested_count, completed=len(results), valid_attempts=len(valid),
+    report = dict(requested=requested_count, completed=len(results), valid_attempts=len(valid),
                 successes=successes, failures=sum(r['status'] == 'FAILURE' for r in valid),
                 invalid_or_review=len(results)-len(valid),
                 success_rate_valid=successes/len(valid) if valid else None,
                 success_rate_all_requested=successes/requested_count if requested_count else None,
                 scope='Selected cases only; not an aggregate benchmark result', results=results)
+    protocols = {r.get('scoring_protocol') for r in results}
+    if len(protocols) == 1 and None not in protocols and not any(r.get('preflight_only') for r in results):
+        scores = [r['stage_score'] for r in valid]
+        report.update(scoring_protocol=next(iter(protocols)),
+                      sr=100*successes/requested_count if requested_count else None,
+                      ps=math.fsum(s['official_score'] for s in scores)/len(scores) if scores else None,
+                      judged=len(scores))
+        # Phase indices have meaning only within the same task.
+        if len({r['public_task'] for r in results}) == 1:
+            phases = [s['phases'] for s in scores]
+            if len({len(row) for row in phases}) > 1:
+                raise ValueError('Inconsistent phase counts')
+            columns = [[v for v in col if v is not None] for col in zip(*phases)]
+            report.update(stage_rates=[100*sum(c)/len(c) if c else None for c in columns],
+                          stage_counts=[len(c) for c in columns])
+    return report
 
 
 def grouped_summary(results):
@@ -158,7 +174,8 @@ def grouped_summary(results):
         if not row.get('checkpoint_sha256'):
             continue
         key = (row['model'], row['checkpoint_sha256'], row.get('model_configuration_sha256'),
-               row.get('max_seconds'), row.get('rules_sha256'))
+               row.get('max_seconds'), row.get('rules_sha256'), row.get('scoring_protocol'),
+               row['public_task'], row.get('initial_state_selection'))
         cases = groups.setdefault(key, {})
         case = (row['public_task'], 'fresh', row['random_seed']) if row.get('initial_state_selection') == 'fresh_spatial_randomization' else (row['public_task'], row['trial'])
         if case not in cases or row['run'] > cases[case]['run']:
@@ -167,7 +184,8 @@ def grouped_summary(results):
     for key, cases in sorted(groups.items(), key=lambda item: str(item[0])):
         report = aggregate(list(cases.values()), len(cases))
         report.update(model=key[0], checkpoint_sha256=key[1], model_configuration_sha256=key[2],
-                      max_seconds=key[3], rules_sha256=key[4])
+                      max_seconds=key[3], rules_sha256=key[4], scoring_protocol=key[5],
+                      public_task=key[6], initial_state_selection=key[7])
         reports.append(report)
     return dict(scope='Local selected cases; fresh random seeds counted separately; saved cases retain latest attempt',
                 preflights_excluded=excluded_preflights, groups=reports)

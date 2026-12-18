@@ -96,7 +96,28 @@ The exporter uses that model's Python. It binds the saved native weights, model 
 
 Use `--tasks H01 R01` for multiple tasks and `--episodes 5` for fresh starts. `--max-seconds 180` retains the native scoring horizon; shorter horizons are diagnostics and grouped separately. `--dry-run` checks configuration, selected interpreters and checkpoint layout without launching simulation or loading the model. Preflight tests reset/controller initialization only; it does not launch the policy or renderer.
 
-Each episode keeps the existing fresh valid random-start behavior. Its generated state is reused for preflight and execution and saved with the seed. These local runs retain `formal_baseline=false`; they are not the paper's fixed-bank aggregate. The original terminal outcome protocol still determines `result.status` and its SR summary. An independent observer now writes `simulation/stage-score.json`, `stage-events.jsonl`, and replayable `observations.jsonl` from actual physics-step callbacks. It uses the current locked phase-completion core in a private namespace together with the pinned installed physical observer; both sources are recorded in its report. Its explicit protocol is `installed-main-phase-completion-outcome-tap-v1`: phase completion measured over the original outcome-controlled episode, with no authority to stop it. This is separate from a complete run controlled by the original stage-scoring termination protocol. Observer/source-check errors are reported as `unavailable` and do not change the original outcome. The 50 Hz trajectory is never treated as a full-rate physics log.
+### Main scoring
+
+The default Main protocol is `phase-completion-v1-20261203`. Each episode still uses a fresh valid random start shared by preflight and execution. Local runs keep `formal_baseline=false`. Scoring the same evidence does not guarantee identical observations or trajectories on a new rollout.
+
+The online monitor determines when simulation stops. Its verdict is stored in `online_status` and `simulation/outcome.json`. The leaderboard observer samples the scored start, the 12 Hz grid on the 500 Hz physics clock and the final step. It preserves irreversible failures and checks retained phase conditions at the last observation. A valid run succeeds when all required phases, terminal conditions and constraints pass with no terminating failure. An online review can therefore receive a definitive leaderboard score. Execution errors, invalid runs and missing evidence cannot produce successes.
+
+| Field | Definition |
+| --- | --- |
+| `status` | Leaderboard verdict for a completed episode. See `simulation/stage-score.json` for the runtime snapshot and source hashes. |
+| `sr` | Percentage of all requested episodes scored as successes. Existing `success_rate_all_requested` and `success_rate_valid` are fractions. |
+| `ps` | Mean of known scores, including failed episodes. A completed phase earns its entire budget. An incomplete phase earns zero. Unknown evidence remains unscored. Quality metrics and recoverable events add no points or deductions. |
+| `stage_rates` | Completion percentages by phase within a task. `stage_counts` lists the denominators. Each phase is counted separately. |
+
+For example, public H10 uses phase weights 1, 2, 2 and 2 out of 7. Completing only phases 2 and 3 earns 4/7 of 100 points. The score uses full precision before display rounding.
+
+Use `evaluate.py summarize` to group results by task, initialization, scoring protocol and model configuration. Existing terminal-only results retain their recorded verdicts. Each new run writes `stage-events.jsonl` and a versioned `observations.jsonl` under `simulation/`. Use a new output directory when replaying that evidence.
+
+```bash
+python3 -I -B tools/score.py --suite main --input "$RUN/simulation" --output "$RUN/replayed-main-score"
+```
+
+The offline scorer uses the same final phase checks for these versioned observations. Older observation files keep their original replay behavior. The 50 Hz state trace alone does not capture all contacts on the scoring grid.
 
 ## 3. Connect your own model
 
