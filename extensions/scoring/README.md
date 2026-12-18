@@ -7,12 +7,10 @@ conflict. Main observer-event replay uses the Python standard library only.
 
 ## Source and protocol selection
 
-- `main` / `full40`: the **current scene installer's** unchanged Main stage
-  scorer, rubric, thresholds and recovery policy. `current-source-lock.json`
-  independently pins all 11 required source/config/numbering files. They are
-  checked against the installer manifest and materialized byte-for-byte in a
-  temporary import namespace. This protocol remains separate from the evaluation
-  launcher's terminal-only `OutcomeMonitor`; its success definition is not changed.
+- `main` / `full40`: versioned `phase-completion-v1-20261203` records use the
+  pinned December 3 phase budgets, observer evidence and finalizer. The runtime
+  numbering registry maps public and source task IDs. Unversioned records use
+  the original installer scorer from `current-source-lock.json`.
 - `fivefinger` / `dex`: original S01–S04 stage observers and `100*d*k/sum(d*k)`
   budgets, restored from the exact identities already declared by the historical
   `source-lock.json`. `restored-sources.json` records the restoration, and
@@ -39,11 +37,9 @@ python tools/score.py --suite tac --variant fivefinger --check
 python tools/score.py --suite tac --variant gripper --check
 ```
 
-The historical `source-lock.json` names a different Main snapshot from the current
-installer. Its original scorer/config files are used only for the restored gripper
-archive protocol. `gripper-protocol.json` and the original `vendor/gripper/scorer-pins.json`
-bind those hashes to the historical gripper plan and archive replay source. The
-two rubrics and terminal/stage success definitions are not silently mixed.
+The archived Main and gripper sources are pinned by `source-lock.json`
+and `vendor/gripper/scorer-pins.json`. Each suite retains its own evidence
+format. Gripper inputs additionally require `gripper-protocol.json`.
 
 ## Main observer evidence
 
@@ -71,22 +67,15 @@ physical observer events from the actual runtime; model-generated success flags
 are not physical evidence. `main_registry().public_result(...)` provides the
 unchanged public result mapping. Use one scoring suite per process.
 
-The Conda Main simulation worker also installs a read-only auxiliary observer
-through `portable/evaluation/stage_observer.py`. It calls the original physical
-observer after every 2 ms physics step, samples the original geometric predicates
-at their configured 20 Hz cadence, and saves `simulation/stage-score.json` plus
-`simulation/observations.jsonl`. Replay that simulation directory with the command
-above to compare the exact live scorer snapshot with independent CLI scoring.
-The installed XR1 outcome runtime retains its original scoring imports; the
-current phase core runs in a private import namespace from its unchanged locked
-source bytes. The tap never advances physics or stops the episode. Its errors
-produce `status: unavailable` and leave the original outcome result intact.
-
-`outcome.json` is still the original terminal-only protocol. Its success rate and
-the auxiliary phase scorer's success rate must be reported separately. The tap
-does not capture the full 100 Hz motion-quality/recovery diagnostic pipeline and
-does not certify policy or hardware acceptance. Stage budgets use the original
-phase-completion policy, where those diagnostics do not change the score.
+The [Main launcher](../../portable/evaluation/README.md#main-scoring) writes
+`simulation/stage-score.json` and `simulation/observations.jsonl`. The latter
+keeps 12 Hz observations, an explicit final sample when needed, and verified
+20 Hz review observations for terminal/process conflicts. The CLI uses the same
+phase finalizer and review checks. The simulator's `outcome.json` controls
+stopping independently of the leaderboard verdict. The versioned scorer uses
+compensated phase summation across Python versions. Earlier observations retain
+their original interpretation. Replaying them cannot restore missing contacts
+or correct a timing error already present in a physical predicate.
 
 ## Tac gripper observer evidence
 

@@ -102,22 +102,26 @@ The default Main protocol is `phase-completion-v1-20261203`. Each episode still 
 
 The online monitor determines when simulation stops. Its verdict is stored in `online_status` and `simulation/outcome.json`. The leaderboard observer samples the scored start, the 12 Hz grid on the 500 Hz physics clock and the final step. It preserves irreversible failures and checks retained phase conditions at the last observation. A valid run succeeds when all required phases, terminal conditions and constraints pass with no terminating failure. An online review can therefore receive a definitive leaderboard score. Execution errors, invalid runs and missing evidence cannot produce successes.
 
+New runs use observer revision `main-grid-v2`. All 40 tasks use the pinned December 3 physical predicates, including the three industrial part tasks. The online collector keeps its own stop rules. Phase and terminal timers snap to a 2 ms tick only within 1 ns of that tick. The last observation bypasses sampling throttling while retaining the elapsed time since the previous sample. The ordinary pass still measures the archived 12 Hz grid, including for drawer and cushion stability.
+
+When the final goal passes but required process phases are missing (`record_review`), the simulation worker replays recorded actuator controls on a private copy of the initial scored state. It checks the physics and contact digest across every step, captures at 500 Hz and observes at 20 Hz plus the last step. Only a matching reconstruction can resolve the conflict. A verified complete record with an unmet process phase is a failure with its earned points. Missing evidence stays unresolved. Review evidence accompanies the primary observations and the CLI recomputes the verdict from both. The extra pass runs only for conflicts and may extend wall time. No policy calls or camera renders are repeated.
+
 | Field | Definition |
 | --- | --- |
 | `status` | Leaderboard verdict for a completed episode. See `simulation/stage-score.json` for the runtime snapshot and source hashes. |
-| `sr` | Percentage of all requested episodes scored as successes. Existing `success_rate_all_requested` and `success_rate_valid` are fractions. |
+| `sr` | Percentage of judged episodes scored as successes, null when none are judged. The separate `success_rate_all_requested` and `success_rate_valid` fields are fractions. |
 | `ps` | Mean of known scores, including failed episodes. A completed phase earns its entire budget. An incomplete phase earns zero. Unknown evidence remains unscored. Quality metrics and recoverable events add no points or deductions. |
 | `stage_rates` | Completion percentages by phase within a task. `stage_counts` lists the denominators. Each phase is counted separately. |
 
 For example, public H10 uses phase weights 1, 2, 2 and 2 out of 7. Completing only phases 2 and 3 earns 4/7 of 100 points. The score uses full precision before display rounding.
 
-Use `evaluate.py summarize` to group results by task, initialization, scoring protocol and model configuration. Existing terminal-only results retain their recorded verdicts. Each new run writes `stage-events.jsonl` and a versioned `observations.jsonl` under `simulation/`. Use a new output directory when replaying that evidence.
+Use `evaluate.py summarize` to group results by task, initialization, scoring protocol, observer revision and model configuration. Existing terminal-only results retain their recorded verdicts. Each new run writes `stage-events.jsonl` and a versioned `observations.jsonl` under `simulation/`. Use a new output directory when replaying that evidence.
 
 ```bash
 python3 -I -B tools/score.py --suite main --input "$RUN/simulation" --output "$RUN/replayed-main-score"
 ```
 
-The offline scorer uses the same final phase checks for these versioned observations. Older observation files keep their original replay behavior. The 50 Hz state trace alone does not capture all contacts on the scoring grid.
+The offline scorer uses the same final phase checks for these versioned observations. Older observation files keep their recorded semantics. A missing physical interval cannot be recovered from those events alone. The 50 Hz state trace alone does not capture all contacts on the scoring grid.
 
 ## 3. Connect your own model
 

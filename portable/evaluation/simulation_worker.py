@@ -138,8 +138,8 @@ def main():
     output = Path(request['run_dir'])/'simulation'
     import outcome_monitor
     from stage_observer import install_outcome_tap
-    from formal_scoring import LiveScorer
-    restore_stage = install_outcome_tap(outcome_monitor, config['scoring_dir'], observer_class=LiveScorer)
+    from formal_scoring import ReviewedLiveScorer
+    restore_stage = install_outcome_tap(outcome_monitor, config['scoring_dir'], observer_class=ReviewedLiveScorer)
     try:
         collect(types.SimpleNamespace(config=request['capture_config'], checkpoint=request['checkpoint_descriptor'],
                 task=request['internal_task'], trial=request['trial'], output=str(output),
