@@ -23,6 +23,7 @@ from core import read, write, sha, verify, validate_model, validate_selection, v
 from prepare import prepare
 from configuration import configure, default_config, init_adapter
 import execution
+from formal_scoring import PROTOCOL, compact
 
 
 def select_cases(tasks, episodes=1):
@@ -151,6 +152,30 @@ def snapshot_checkpoint(path, model):
     return rows, hashlib.sha256(canonical).hexdigest()
 
 
+def apply_stage_score(result, simulation):
+    """Use only leaderboard evidence from the scheduled task, reset and seed."""
+    stage_path = simulation/'stage-score.json'
+    try:
+        manifest = read(simulation/'episode_manifest.json')
+        task, trial = result['internal_task'], result['trial']
+        raw = f"{result['random_seed']}/{task}/{trial}".encode()
+        seed = int.from_bytes(hashlib.sha256(raw).digest()[:8], 'big') & ((1 << 63)-1)
+        if (manifest['seed'] != seed or manifest['trial'] != trial or manifest['task'] != task
+                or manifest['initial_sha256'] != result['initial_state_sha256']
+                or manifest['checkpoint_sha256'] != result['checkpoint_sha256']):
+            raise ValueError('Collected episode differs from scheduled case')
+        report = read(stage_path)
+        score = compact(report)
+        if report['runtime_snapshot']['task_id'] != task:
+            raise ValueError('Score belongs to a different task')
+        result['stage_score'] = dict(score, path=str(stage_path))
+        if not result.get('error') and result['status'] in ('SUCCESS', 'FAILURE', 'REVIEW'):
+            result['status'] = score['status']
+    except (OSError, ValueError, KeyError, TypeError, AttributeError) as error:
+        result.update(status='ERROR', error=result.get('error') or str(error),
+                      stage_score=dict(status='unavailable', error=str(error)))
+
+
 def load_result(path):
     """Read results including metadata from runs made by earlier local versions."""
     row = read(path)
@@ -207,11 +232,17 @@ def docker_command(name, image, local, run, kind, model=None, checkpoint=None):
         mounts(command, paths)
         return command + [image, model.get('python', 'python'), '-I', '-B', '/toolkit/policy_worker.py']
     command += ['--env', 'MUJOCO_GL=disable', '--env', 'GUOBENCH_RENDER_SOCKET=/exchange/figure.sock']
-    mounts(command, [(HERE, '/toolkit', False), (reference, reference, False),
+    root = HERE.parents[1]
+    mounts(command, [(HERE, '/repo/portable/evaluation', False), (reference, reference, False),
+                     (root/'benchmark/manifests', '/repo/benchmark/manifests', False),
+                     (root/'extensions/scoring', '/repo/extensions/scoring', False),
+                     (root/'resources/scene-bundles', '/repo/resources/scene-bundles', False),
+                     (root/'runtime/scene-bundles/full40-render-control/runtime_assets/tools',
+                      '/repo/runtime/scene-bundles/full40-render-control/runtime_assets/tools', False),
                      (Path(local['workspace'])/'assets-manifest.json', Path(local['workspace'])/'assets-manifest.json', False),
                      (Path(local['workspace'])/'scenes', Path(local['workspace'])/'scenes', False),
                      (run, run, True), (run/'exchange', '/exchange', True)])
-    return command + [image, 'python', '-I', '-B', '/toolkit/simulation_worker.py', '--request', str(run/'request.json')]
+    return command + [image, 'python', '-I', '-B', '/repo/portable/evaluation/simulation_worker.py', '--request', str(run/'request.json')]
 
 
 def run_case(args, local, model, checkpoint_rows, checkpoint_hash, sim_image, policy_image, public, trial):
@@ -268,7 +299,7 @@ def run_case(args, local, model, checkpoint_rows, checkpoint_hash, sim_image, po
                     backend=local.get('backend', 'docker'), runtime_paths=runtime_paths,
                     isaac_environment=local.get('isaac_environment'),
                     max_seconds=args.max_seconds, preflight_only=args.preflight_only,
-                    rules_sha256=sha(service/'outcome_rules_v1/terminal_only_rules.json'),
+                    scoring_protocol=PROTOCOL, rules_sha256=sha(service/'outcome_rules_v1/terminal_only_rules.json'),
                     toolkit_files={p.relative_to(HERE).as_posix(): sha(p) for p in sorted(HERE.rglob('*.py'))},
                     task_numbering_sha256=sha(Path(local['scene_bundle'])/'task-numbering.json'),
                     local_run=True, formal_baseline=False)
@@ -394,26 +425,13 @@ def run_case(args, local, model, checkpoint_rows, checkpoint_hash, sim_image, po
                       spatial_episode_seed=initial.get('episode_seed'),
                       checkpoint_sha256=checkpoint_hash, model_configuration_sha256=evidence['model_configuration_sha256'],
                       max_seconds=args.max_seconds, preflight_only=args.preflight_only,
-                      rules_sha256=evidence['rules_sha256'],
+                      scoring_protocol=PROTOCOL, rules_sha256=evidence['rules_sha256'],
+                      online_status=outcome.get('status') if outcome else None,
                       status='ERROR' if failure else outcome['status'] if outcome else 'ERROR',
                       outcome=outcome, error=failure, run=str(run), workers_stopped=containers_stopped and processes_stopped,
-                      scope='Single selected case under the recorded reference outcome rules', formal_baseline=False)
+                      scope='Main leaderboard phase completion on selected episodes', formal_baseline=False)
         if not args.preflight_only:
-            stage_path = run/'simulation/stage-score.json'
-            try:
-                stage = read(stage_path)
-                if not isinstance(stage, dict):
-                    raise ValueError('Invalid auxiliary stage report')
-                snapshot = stage.get('runtime_snapshot', {})
-                if not isinstance(snapshot, dict):
-                    raise ValueError('Invalid auxiliary stage report')
-                result['stage_score'] = dict(path=str(stage_path), protocol=stage.get('protocol'),
-                    status=stage.get('status'), error=stage.get('error'),
-                    official_score=snapshot.get('official_score'), success=snapshot.get('success'),
-                    terminal_outcome_is_separate=True)
-            except (OSError, ValueError, TypeError) as error:
-                result['stage_score'] = dict(status='unavailable', error=type(error).__name__+': '+str(error),
-                                            terminal_outcome_is_separate=True)
+            apply_stage_score(result, run/'simulation')
         write(run/'result.json', result)
         write(workspace/'latest-run.json', result)
     if failure and failure.startswith('KeyboardInterrupt'):
@@ -512,7 +530,10 @@ def main():
         if args.command == 'summarize':
             runs = Path(local['workspace'])/'runs'
             rows = [load_result(path) for path in sorted(runs.glob('*/result.json'))] if runs.exists() else []
-            rows = [row for row in rows if row.get('initial_state_selection') == 'fresh_spatial_randomization']
+            rows = [row for row in rows if row.get('initial_state_selection') == 'fresh_spatial_randomization'
+                    or row.get('scoring_protocol') == PROTOCOL]
+            if args.task or args.tasks:
+                rows = [row for row in rows if row['public_task'] in (args.tasks or [args.task])]
             print(json.dumps(grouped_summary(rows), ensure_ascii=False, indent=2))
             return 0
         tasks = args.tasks or ([args.task] if args.task else [f'H{i:02d}' for i in range(1, 11)] if args.command == 'prepare' else None)

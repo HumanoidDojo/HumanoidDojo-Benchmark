@@ -250,7 +250,7 @@ python3 -I -B evaluate.py summarize
 
 Export preserves the actual training normalization, FPS, and horizon. Use the exported `model.json` and `checkpoint` together. Do not overwrite a checkpoint's action clock with an older preset, especially FastWAM stride1/stride5 or Xiaomi 30/50 Hz presets.
 
-Episodes retain the original random initialization, action processing, physics parameters, and terminal verdict. The original terminal outcome determines success rate. An independent stage observer writes `simulation/stage-score.json`; its protocol is reported separately from terminal SR. Short smoke tests, short-training checkpoints, and individual episodes are not formal aggregate benchmark results.
+Main episodes use the [December 3 leaderboard phase score](portable/evaluation/README.md#main-scoring) for success rate, mean process score and stage rates. The online monitor controls stopping and records a separate verdict. Each completed phase earns its full weight. Motion quality is diagnostic. Local runs use fresh random starts, so scoring parity alone does not reproduce a fixed set of leaderboard rollouts.
 
 Inspect tasks and run offline scoring:
 
