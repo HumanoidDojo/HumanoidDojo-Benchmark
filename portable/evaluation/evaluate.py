@@ -23,7 +23,7 @@ from core import read, write, sha, verify, validate_model, validate_selection, v
 from prepare import prepare
 from configuration import configure, default_config, init_adapter
 import execution
-from formal_scoring import PROTOCOL, compact
+from formal_scoring import OBSERVER_REVISION, PROTOCOL, compact
 
 
 def select_cases(tasks, episodes=1):
@@ -165,6 +165,8 @@ def apply_stage_score(result, simulation):
                 or manifest['checkpoint_sha256'] != result['checkpoint_sha256']):
             raise ValueError('Collected episode differs from scheduled case')
         report = read(stage_path)
+        if report.get('observer_revision') != result.get('observer_revision'):
+            raise ValueError('Scoring evidence belongs to a different observer revision')
         score = compact(report)
         if report['runtime_snapshot']['task_id'] != task:
             raise ValueError('Score belongs to a different task')
@@ -299,7 +301,7 @@ def run_case(args, local, model, checkpoint_rows, checkpoint_hash, sim_image, po
                     backend=local.get('backend', 'docker'), runtime_paths=runtime_paths,
                     isaac_environment=local.get('isaac_environment'),
                     max_seconds=args.max_seconds, preflight_only=args.preflight_only,
-                    scoring_protocol=PROTOCOL, rules_sha256=sha(service/'outcome_rules_v1/terminal_only_rules.json'),
+                    scoring_protocol=PROTOCOL, observer_revision=OBSERVER_REVISION, rules_sha256=sha(service/'outcome_rules_v1/terminal_only_rules.json'),
                     toolkit_files={p.relative_to(HERE).as_posix(): sha(p) for p in sorted(HERE.rglob('*.py'))},
                     task_numbering_sha256=sha(Path(local['scene_bundle'])/'task-numbering.json'),
                     local_run=True, formal_baseline=False)
@@ -425,7 +427,7 @@ def run_case(args, local, model, checkpoint_rows, checkpoint_hash, sim_image, po
                       spatial_episode_seed=initial.get('episode_seed'),
                       checkpoint_sha256=checkpoint_hash, model_configuration_sha256=evidence['model_configuration_sha256'],
                       max_seconds=args.max_seconds, preflight_only=args.preflight_only,
-                      scoring_protocol=PROTOCOL, rules_sha256=evidence['rules_sha256'],
+                      scoring_protocol=PROTOCOL, observer_revision=OBSERVER_REVISION, rules_sha256=evidence['rules_sha256'],
                       online_status=outcome.get('status') if outcome else None,
                       status='ERROR' if failure else outcome['status'] if outcome else 'ERROR',
                       outcome=outcome, error=failure, run=str(run), workers_stopped=containers_stopped and processes_stopped,

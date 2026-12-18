@@ -148,7 +148,7 @@ def aggregate(results, requested_count):
     if len(protocols) == 1 and None not in protocols and not any(r.get('preflight_only') for r in results):
         scores = [r['stage_score'] for r in valid]
         report.update(scoring_protocol=next(iter(protocols)),
-                      sr=100*successes/requested_count if requested_count else None,
+                      sr=100*successes/len(valid) if valid else None,
                       ps=math.fsum(s['official_score'] for s in scores)/len(scores) if scores else None,
                       judged=len(scores))
         # Phase indices have meaning only within the same task.
@@ -175,7 +175,7 @@ def grouped_summary(results):
             continue
         key = (row['model'], row['checkpoint_sha256'], row.get('model_configuration_sha256'),
                row.get('max_seconds'), row.get('rules_sha256'), row.get('scoring_protocol'),
-               row['public_task'], row.get('initial_state_selection'))
+               row['public_task'], row.get('initial_state_selection'), row.get('observer_revision'))
         cases = groups.setdefault(key, {})
         case = (row['public_task'], 'fresh', row['random_seed']) if row.get('initial_state_selection') == 'fresh_spatial_randomization' else (row['public_task'], row['trial'])
         if case not in cases or row['run'] > cases[case]['run']:
@@ -185,7 +185,7 @@ def grouped_summary(results):
         report = aggregate(list(cases.values()), len(cases))
         report.update(model=key[0], checkpoint_sha256=key[1], model_configuration_sha256=key[2],
                       max_seconds=key[3], rules_sha256=key[4], scoring_protocol=key[5],
-                      public_task=key[6], initial_state_selection=key[7])
+                      public_task=key[6], initial_state_selection=key[7], observer_revision=key[8])
         reports.append(report)
     return dict(scope='Local selected cases; fresh random seeds counted separately; saved cases retain latest attempt',
                 preflights_excluded=excluded_preflights, groups=reports)
